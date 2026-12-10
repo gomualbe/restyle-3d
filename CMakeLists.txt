@@ -61,3 +61,42 @@ add_executable(recomp_diff_tests
 target_include_directories(recomp_diff_tests PRIVATE include src ${doctest_SOURCE_DIR} ${FIX_GEN_DIR})
 target_link_libraries(recomp_diff_tests PRIVATE fabstyle_runtime)
 add_test(NAME recomp_diff_tests COMMAND recomp_diff_tests)
+
+# Boot executables (milestone M1): generated C for each game variant, built only when the ROM
+# assets exist. Generation runs at configure time when missing and as a custom target otherwise.
+set(FAB_ASSETS "${CMAKE_SOURCE_DIR}/original_assets")
+set(FAB_MODS "${CMAKE_SOURCE_DIR}/mods")
+set(FAB_VAR_DIR "${CMAKE_BINARY_DIR}/generated/variants")
+if(EXISTS "${FAB_ASSETS}/exefs/code.bin" AND EXISTS "${FAB_ASSETS}/exheader.json")
+  foreach(v jp en)
+    if(v STREQUAL "en" AND NOT EXISTS "${FAB_MODS}/0004000000071D00/exefs/code.ips")
+      continue()
+    endif()
+    set(G "${CMAKE_BINARY_DIR}/generated/${v}")
+    set(GEN_ARGS -DVARIANT=${v} -DPY=${FABSTYLE_PYTHON} -DASSETS=${FAB_ASSETS} -DMODS=${FAB_MODS}
+        -DVAR_DIR=${FAB_VAR_DIR} -DOUT=${G} -DSRC=${CMAKE_SOURCE_DIR})
+    if(NOT EXISTS "${G}/manifest.json")
+      execute_process(COMMAND ${CMAKE_COMMAND} ${GEN_ARGS} -P ${CMAKE_SOURCE_DIR}/cmake/generate.cmake
+                      RESULT_VARIABLE gen_rc)
+      if(NOT gen_rc EQUAL 0)
+        message(FATAL_ERROR "generation for ${v} failed")
+      endif()
+    endif()
+    add_custom_command(
+      OUTPUT "${G}/manifest.json"
+      COMMAND ${CMAKE_COMMAND} ${GEN_ARGS} -P ${CMAKE_SOURCE_DIR}/cmake/generate.cmake
+      DEPENDS ${FABSTYLE_RECOMP_PY} ${CMAKE_SOURCE_DIR}/cmake/generate.cmake
+              "${FAB_ASSETS}/exefs/code.bin"
+      COMMENT "Generating C for ${v}"
+      VERBATIM)
+    add_custom_target(fab_gen_${v} DEPENDS "${G}/manifest.json")
+    file(GLOB FAB_GEN_SRCS CONFIGURE_DEPENDS "${G}/*.c")
+    add_executable(fabstyle_${v} src/platform/main.cpp ${FAB_GEN_SRCS})
+    add_dependencies(fabstyle_${v} fab_gen_${v})
+    target_include_directories(fabstyle_${v} PRIVATE include src ${G})
+    target_link_libraries(fabstyle_${v} PRIVATE fabstyle_runtime)
+    if(v STREQUAL "en")
+      target_compile_definitions(fabstyle_${v} PRIVATE FAB_CODE_FILE="${FAB_VAR_DIR}/code_en.bin")
+    endif()
+  endforeach()
+endif()

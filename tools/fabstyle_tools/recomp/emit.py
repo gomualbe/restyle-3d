@@ -174,8 +174,10 @@ def body_lines(f: Function, known: set, call_at) -> list:
             out.append("}")
         else:
             cls = cls_for(i.word, i.kind)
+            # a branch to an address outside this function is a tail jump, not a goto
+            is_tail = a in f.tail_calls or (i.kind == "b" and i.target not in insns)
             out.extend(leaf_lines(a, i.cond, i.kind, i.word, i.target,
-                                  a in f.tail_calls, known, cls, call))
+                                  is_tail, known, cls, call))
             if cls == "vfp":
                 # Stops the C optimizer folding VFP ops on constants it saw stored into ctx
                 # (it ignores FPSCR.FZ, which only the host MXCSR mirror applies at run time).

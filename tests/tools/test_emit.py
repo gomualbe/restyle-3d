@@ -115,3 +115,14 @@ def test_lr_setter_detection():
     assert is_lr_pc_setter(0xE1A0E00F)      # mov lr, pc
     assert not is_lr_pc_setter(0xE1A0E001)  # mov lr, r1
     assert not is_lr_pc_setter(0xE59FE000)  # ldr lr, [pc]
+
+
+def test_branch_out_of_function_is_tail_jump():
+    from fabstyle_tools.recomp.emit import body_lines
+    start = 0x100000
+    b_word = 0xEA000000 | (((0x100200 - (start + 8)) >> 2) & 0xFFFFFF)  # b 0x100200 (outside)
+    f = Function(start=start)
+    f.insns[start] = classify(start, b_word)
+    text = "\n".join(body_lines(f, {start}, lambda a, k: False))
+    assert "goto" not in text
+    assert "dispatch_indirect(ctx, 0x00100200u);\nreturn;" in text
