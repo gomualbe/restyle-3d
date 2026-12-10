@@ -88,6 +88,15 @@ def pc_lower(kind: str, word: int, call: bool, ret_label: bool = True) -> list:
     return [f"dispatch_jump(ctx, {d}, lr0, sp0);", "return;"]
 
 
+def ret_stmts(word: int, h) -> list:
+    """Statements for a return: run the helper, then return to lr0 or dispatch the target."""
+    tgt = "ctx->r[14]" if h is None else "ctx->r[15]"
+    out = [h] if h else []
+    out.append(f"if ({tgt} != lr0) {{ dispatch_jump(ctx, {tgt}, lr0, sp0); return; }}")
+    out.append("return;")
+    return out
+
+
 def leaf_lines(a: int, cond: int, kind: str, word: int, target, is_tail: bool,
                known: set, cls, call: bool = False) -> list:
     """C statement lines for one instruction at address a (pc = a + 8)."""
@@ -127,7 +136,7 @@ def leaf_lines(a: int, cond: int, kind: str, word: int, target, is_tail: bool,
     if kind == "bx":
         return G(pc_lower("bx", word, call))
     if kind == "ret":
-        return G(([h] if h else []) + ["return;"])
+        return G(ret_stmts(word, h))
     if kind in ("dp_pc", "ldr_pc", "ldm_pc"):
         return G(([h] if h else []) + pc_lower(kind, word, call))
     return []

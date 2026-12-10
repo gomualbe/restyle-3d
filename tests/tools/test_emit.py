@@ -57,8 +57,8 @@ def test_fixture_words_disassemble_as_intended():
     first = next(cs.disasm(struct.pack("<I", struct.unpack_from("<I", text, 0)[0]), 0x100000))
     assert (first.mnemonic, first.op_str) == ("mov", "r0, #7")
     assert addr_of["f_ret"] == 0x100000
-    # 36 fixture functions
-    assert len(fixtures.FUNCTIONS) == 36
+    # 39 fixture functions
+    assert len(fixtures.FUNCTIONS) == 39
 
 
 def test_post_indexed_ldr_pc_is_return():

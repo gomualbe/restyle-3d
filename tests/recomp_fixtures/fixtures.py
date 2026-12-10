@@ -143,6 +143,14 @@ FUNCTIONS = [
     ("f_movcall", [PUSH(0x4010), ("LDRLIT", 3, "lit.mc"), 0xE1A0E00F,
                    dp_reg(13, 15, 0, 3), MOV(0, 0x44), POP(0x8010),
                    ("L", "lit.mc"), ("LIT", "f_add3")]),
+    # overwrites lr, then bx lr to an in-function continuation (not lr0): the continuation pops pc
+    ("f_lr_overwrite", [PUSH(0x4010), ("LDRLIT", 14, "lit.lro"), BX(14), ("L", "lro.cont"),
+                        MOV(0, 0x66), POP(0x8010), ("L", "lit.lro"), ("LIT", "lro.cont")]),
+    # conditional pop: popne {r4,pc} returns; otherwise fall through to the unconditional pop
+    ("f_cond_popne", [PUSH(0x4010), CMPI(0, 0), block(1, 13, 0x8010, 0, 1, 1, cond=1),
+                      MOV(0, 9), POP(0x8010)]),
+    # conditional bx: bxeq lr (cond EQ) returns when r0 == 0, else the mov and bx lr
+    ("f_cond_bxeq", [CMPI(0, 0), 0x012FFF1E, MOV(0, 9), BX(14)]),
 ]
 
 
