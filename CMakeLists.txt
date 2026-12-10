@@ -25,7 +25,13 @@ add_executable(fabstyle_tests
   tests/cpp/smoke_test.cpp
   tests/cpp/memory_test.cpp
   tests/cpp/arm_int_test.cpp
+  tests/cpp/arm_v6_vfp_test.cpp
   tests/cpp/arm_exec_c_check.c)
 target_include_directories(fabstyle_tests PRIVATE include src ${doctest_SOURCE_DIR})
 target_link_libraries(fabstyle_tests PRIVATE fabstyle_runtime)
 add_test(NAME fabstyle_tests COMMAND fabstyle_tests)
+
+# Test-only DLL for the unicorn differential oracle (tests/tools/test_arm_oracle.py).
+add_library(fabstyle_armtest SHARED tests/cpp/armtest_dll.cpp)
+target_include_directories(fabstyle_armtest PRIVATE include src)
+target_link_libraries(fabstyle_armtest PRIVATE fabstyle_runtime)

@@ -13,6 +13,7 @@
 #include <stdlib.h>
 #include "fabstyle/cpu_context.h"
 #include "fabstyle/mem.h"
+#include "fabstyle/arm_exec_vfp.h"
 
 #ifdef __cplusplus
 extern "C" {
@@ -315,6 +316,7 @@ static inline void arm_exec_ldst(CPUContext* c, uint32_t insn, uint32_t pc)
 
     {
         uint32_t sh = (insn >> 5) & 3u;
+        if (!l && sh >= 2u && (rd & 1u)) { fab_unimplemented(insn); return; }   /* LDRD/STRD, odd Rt */
         if (l) {
             uint32_t v;
             switch (sh) {
@@ -410,6 +412,328 @@ static inline void arm_exec_misc(CPUContext* c, uint32_t insn, uint32_t pc)
     }
 }
 
+/* ---- ARMv6 media instructions ---- */
+static inline int64_t arm_sat_signed(CPUContext* c, int64_t v, uint32_t bits)
+{
+    int64_t mx = ((int64_t)1 << (bits - 1u)) - 1, mn = -mx - 1;
+    if (v > mx) { c->q = 1; return mx; }
+    if (v < mn) { c->q = 1; return mn; }
+    return v;
+}
+
+static inline int64_t arm_sat_unsigned(CPUContext* c, int64_t v, uint32_t bits)
+{
+    int64_t mx = ((int64_t)1 << bits) - 1;
+    if (v > mx) { c->q = 1; return mx; }
+    if (v < 0) { c->q = 1; return 0; }
+    return v;
+}
+
+/* Parallel add/subtract. prefix = insn[22:20] (1 S, 2 Q, 3 SH, 5 U, 6 UQ, 7 UH), op2 = insn[7:5]
+ * (0 ADD16, 1 ASX, 2 SAX, 3 SUB16, 4 ADD8, 7 SUB8). Returns 0 in *ok on an undefined encoding. */
+static inline uint32_t arm_parallel_addsub(CPUContext* c, uint32_t prefix, uint32_t op2,
+                                           uint32_t rn, uint32_t rm, int* ok)
+{
+    uint32_t mode = prefix & 3u;                 /* 1 flags, 2 saturate, 3 halve */
+    int sgn = (prefix >> 2) == 0u;
+    uint32_t w, nl, i, res = 0, ge = 0, mask;
+    *ok = 1;
+    if (mode == 0u || prefix == 4u) { *ok = 0; return 0; }
+    switch (op2) {
+    case 0: case 1: case 2: case 3: w = 16u; nl = 2u; break;
+    case 4: case 7: w = 8u; nl = 4u; break;
+    default: *ok = 0; return 0;
+    }
+    mask = (1u << w) - 1u;
+    for (i = 0; i < nl; i++) {
+        uint32_t bi = (w == 16u && (op2 == 1u || op2 == 2u)) ? (1u - i) : i;   /* exchanged Rm lane */
+        uint32_t av = (rn >> (i * w)) & mask, bv = (rm >> (bi * w)) & mask;
+        int32_t a, b, ex;
+        int add;
+        if (op2 == 0u || op2 == 4u) add = 1;
+        else if (op2 == 3u || op2 == 7u) add = 0;
+        else if (op2 == 1u) add = (i == 1u);     /* ASX: hi adds, lo subtracts */
+        else add = (i == 0u);                    /* SAX: hi subtracts, lo adds */
+        if (sgn) {
+            a = (int32_t)(av << (32u - w)) >> (32u - w);
+            b = (int32_t)(bv << (32u - w)) >> (32u - w);
+        } else { a = (int32_t)av; b = (int32_t)bv; }
+        ex = add ? a + b : a - b;
+        if (mode == 1u) {
+            int g = sgn ? (ex >= 0) : (add ? (ex >= (int32_t)(1u << w)) : (ex >= 0));
+            if (g) ge |= (w == 16u) ? (3u << (2u * i)) : (1u << i);
+        } else if (mode == 2u) {
+            int32_t mx = sgn ? (int32_t)((1u << (w - 1u)) - 1u) : (int32_t)mask;
+            int32_t mn = sgn ? -mx - 1 : 0;
+            if (ex > mx) ex = mx;
+            if (ex < mn) ex = mn;
+        } else {
+            ex >>= 1;
+        }
+        res |= ((uint32_t)ex & mask) << (i * w);
+    }
+    if (mode == 1u) c->ge = ge;
+    return res;
+}
+
+static inline uint32_t arm_bswap32(uint32_t v)
+{
+    return (v >> 24) | ((v >> 8) & 0xFF00u) | ((v << 8) & 0xFF0000u) | (v << 24);
+}
+
+static inline void arm_exec_media(CPUContext* c, uint32_t insn, uint32_t pc)
+{
+    uint32_t rd = (insn >> 12) & 0xFu, rn_i = (insn >> 16) & 0xFu, rm_i = insn & 0xFu;
+    uint32_t rnv = arm_reg(c, rn_i, pc), rmv = arm_reg(c, rm_i, pc);
+
+    if ((insn & 0x0F900FF0u) == 0x01000050u) {                /* QADD / QSUB / QDADD / QDSUB */
+        uint32_t op = (insn >> 21) & 3u;
+        int64_t a = (int32_t)rmv, b = (int32_t)rnv, r;
+        if (op >= 2u) b = arm_sat_signed(c, 2 * b, 32);
+        r = (op & 1u) ? a - b : a + b;
+        c->r[rd] = (uint32_t)arm_sat_signed(c, r, 32);
+        return;
+    }
+    if ((insn & 0x0F800F10u) == 0x06000F10u) {                /* parallel add/subtract */
+        int ok;
+        uint32_t r = arm_parallel_addsub(c, (insn >> 20) & 7u, (insn >> 5) & 7u, rnv, rmv, &ok);
+        if (!ok) { fab_unimplemented(insn); return; }
+        c->r[rd] = r;
+        return;
+    }
+    if ((insn & 0x0FF00FF0u) == 0x06800FB0u) {                /* SEL */
+        uint32_t r = 0, i;
+        for (i = 0; i < 4u; i++)
+            r |= (((c->ge >> i) & 1u) ? rnv : rmv) & (0xFFu << (8u * i));
+        c->r[rd] = r;
+        return;
+    }
+    if ((insn & 0x0FB00FF0u) == 0x06A00F30u) {                /* SSAT16 / USAT16 */
+        uint32_t sat = (insn >> 16) & 0xFu, lo, hi;
+        if (insn & (1u << 22)) {
+            lo = (uint32_t)arm_sat_unsigned(c, (int16_t)rmv, sat);
+            hi = (uint32_t)arm_sat_unsigned(c, (int16_t)(rmv >> 16), sat);
+        } else {
+            lo = (uint32_t)arm_sat_signed(c, (int16_t)rmv, sat + 1u);
+            hi = (uint32_t)arm_sat_signed(c, (int16_t)(rmv >> 16), sat + 1u);
+        }
+        c->r[rd] = (lo & 0xFFFFu) | (hi << 16);
+        return;
+    }
+    if ((insn & 0x0FA00030u) == 0x06A00010u) {               /* SSAT / USAT */
+        uint32_t sat = (insn >> 16) & 0x1Fu, imm = (insn >> 7) & 0x1Fu;
+        int64_t v;
+        if (insn & (1u << 6)) v = (int32_t)rmv >> (imm ? imm : 31u);   /* ASR, #0 means #32 */
+        else v = (int32_t)(rmv << imm);                                  /* LSL */
+        if (insn & (1u << 22)) c->r[rd] = (uint32_t)arm_sat_unsigned(c, v, sat);
+        else c->r[rd] = (uint32_t)arm_sat_signed(c, v, sat + 1u);
+        return;
+    }
+    if ((insn & 0x0FFF0FF0u) == 0x06BF0F30u) { c->r[rd] = arm_bswap32(rmv); return; }      /* REV */
+    if ((insn & 0x0FFF0FF0u) == 0x06BF0FB0u) {                                              /* REV16 */
+        c->r[rd] = ((rmv & 0x00FF00FFu) << 8) | ((rmv >> 8) & 0x00FF00FFu);
+        return;
+    }
+    if ((insn & 0x0FFF0FF0u) == 0x06FF0FB0u) {                                              /* REVSH */
+        c->r[rd] = (uint32_t)(int32_t)(int16_t)(uint16_t)(((rmv & 0xFFu) << 8) | ((rmv >> 8) & 0xFFu));
+        return;
+    }
+    if ((insn & 0x0F8003F0u) == 0x06800070u) {               /* SXT/UXT (B, H, B16) with optional add */
+        uint32_t op = (insn >> 20) & 7u, rot = ((insn >> 10) & 3u) * 8u;
+        uint32_t v = arm_ror32(rmv, rot);
+        uint32_t acc = (rn_i == 15u) ? 0u : c->r[rn_i];
+        int has_acc = rn_i != 15u;
+        switch (op) {
+        case 0: case 4: {                                    /* SXTB16 / UXTB16 */
+            uint32_t lo, hi;
+            if (op == 0u) { lo = (uint32_t)(int32_t)(int8_t)v; hi = (uint32_t)(int32_t)(int8_t)(v >> 16); }
+            else { lo = v & 0xFFu; hi = (v >> 16) & 0xFFu; }
+            if (has_acc) { lo += acc; hi += acc >> 16; }
+            c->r[rd] = (lo & 0xFFFFu) | (hi << 16);
+            return;
+        }
+        case 2: v = (uint32_t)(int32_t)(int8_t)v; break;     /* SXTB */
+        case 3: v = (uint32_t)(int32_t)(int16_t)v; break;    /* SXTH */
+        case 6: v &= 0xFFu; break;                           /* UXTB */
+        case 7: v &= 0xFFFFu; break;                         /* UXTH */
+        default: fab_unimplemented(insn); return;
+        }
+        c->r[rd] = has_acc ? acc + v : v;
+        return;
+    }
+    if ((insn & 0x0FF00030u) == 0x06800010u) {               /* PKHBT / PKHTB */
+        uint32_t imm = (insn >> 7) & 0x1Fu;
+        if (insn & (1u << 6)) {                              /* PKHTB: Rm ASR imm (0 = 32) */
+            uint32_t sh = (uint32_t)((int32_t)rmv >> (imm ? imm : 31u));   /* #0 means #32 */
+            c->r[rd] = (rnv & 0xFFFF0000u) | (sh & 0xFFFFu);
+        } else {                                             /* PKHBT: Rm LSL imm */
+            c->r[rd] = ((rmv << imm) & 0xFFFF0000u) | (rnv & 0xFFFFu);
+        }
+        return;
+    }
+    if ((insn & 0x0FF000F0u) == 0x07800010u) {               /* USAD8 / USADA8 */
+        uint32_t ra = (insn >> 12) & 0xFu, rd2 = (insn >> 16) & 0xFu;
+        uint32_t rmm = arm_reg(c, (insn >> 8) & 0xFu, pc), rnn = arm_reg(c, insn & 0xFu, pc);
+        uint32_t sum = 0, i;
+        for (i = 0; i < 4u; i++) {
+            int32_t x = (int32_t)((rnn >> (8u * i)) & 0xFFu), y = (int32_t)((rmm >> (8u * i)) & 0xFFu);
+            sum += (uint32_t)(x > y ? x - y : y - x);
+        }
+        if (ra != 15u) sum += c->r[ra];
+        c->r[rd2] = sum;
+        return;
+    }
+    if ((insn & 0x0F800010u) == 0x07000010u) {               /* dual multiplies, MSW multiplies */
+        uint32_t op = (insn >> 20) & 0xFu;
+        uint32_t hi_i = (insn >> 16) & 0xFu, lo_i = (insn >> 12) & 0xFu;
+        uint32_t rmm = arm_reg(c, (insn >> 8) & 0xFu, pc), rnn = arm_reg(c, insn & 0xFu, pc);
+        uint32_t o2 = (insn >> 5) & 7u;                      /* bit 7 must be 0 for 0x70/0x74 */
+        if (op == 0u || op == 4u) {                          /* SMLAD/SMLSD/SMUAD/SMUSD/SMLALD/SMLSLD */
+            int32_t p1, p2;
+            int64_t sum;
+            uint32_t m = (o2 & 1u) ? ((rmm << 16) | (rmm >> 16)) : rmm;   /* X: swap halves of Rm */
+            if (insn & 0x80u) { fab_unimplemented(insn); return; }
+            p1 = (int32_t)(int16_t)rnn * (int32_t)(int16_t)m;
+            p2 = (int32_t)(int16_t)(rnn >> 16) * (int32_t)(int16_t)(m >> 16);
+            sum = ((insn >> 6) & 1u) ? (int64_t)p1 - p2 : (int64_t)p1 + p2;
+            if (op == 0u) {
+                uint32_t ra = lo_i;
+                if (ra != 15u) sum += (int32_t)c->r[ra];
+                if (sum != (int32_t)sum) c->q = 1;
+                c->r[hi_i] = (uint32_t)sum;
+            } else {
+                uint64_t cur = ((uint64_t)c->r[hi_i] << 32) | c->r[lo_i];
+                cur += (uint64_t)sum;
+                c->r[lo_i] = (uint32_t)cur;
+                c->r[hi_i] = (uint32_t)(cur >> 32);
+            }
+            return;
+        }
+        if (op == 5u) {                                      /* SMMUL/SMMLA/SMMLS */
+            int64_t prod = (int64_t)(int32_t)rnn * (int64_t)(int32_t)rmm;
+            uint32_t ra = lo_i, kind = (insn >> 6) & 3u;
+            int64_t acc = (ra == 15u) ? 0 : (int64_t)((uint64_t)c->r[ra] << 32);
+            int64_t r;
+            if (kind == 0u) r = acc + prod;
+            else if (kind == 3u) r = acc - prod;
+            else { fab_unimplemented(insn); return; }
+            if (insn & (1u << 5)) r += (int64_t)0x80000000ll;
+            c->r[hi_i] = (uint32_t)((uint64_t)r >> 32);
+            return;
+        }
+    }
+    fab_unimplemented(insn);
+}
+
+/* ---- exclusive load/store (single-address local monitor) and CLREX ---- */
+static inline void arm_exec_excl(CPUContext* c, uint32_t insn, uint32_t pc)
+{
+    uint32_t size = (insn >> 21) & 3u;          /* 0 word, 1 doubleword, 2 byte, 3 halfword */
+    uint32_t rn = (insn >> 16) & 0xFu;
+    (void)pc;
+    if (insn == 0xF57FF01Fu) { c->excl_valid = 0; return; }   /* CLREX */
+    if (rn == 15u) { fab_unimplemented(insn); return; }
+    if ((insn & 0x0F900FFFu) == 0x01900F9Fu) {                /* LDREX{,D,B,H} */
+        uint32_t rt = (insn >> 12) & 0xFu, addr = c->r[rn];
+        if (size == 1u && ((rt & 1u) || rt == 14u)) { fab_unimplemented(insn); return; }
+        if (rt == 15u) { fab_unimplemented(insn); return; }
+        c->excl_addr = addr; c->excl_valid = 1;
+        switch (size) {
+        case 0: c->r[rt] = MEM_READ32(addr); break;
+        case 1: c->r[rt] = MEM_READ32(addr); c->r[rt + 1u] = MEM_READ32(addr + 4u); break;
+        case 2: c->r[rt] = MEM_READ8(addr); break;
+        default: c->r[rt] = MEM_READ16(addr); break;
+        }
+        return;
+    }
+    if ((insn & 0x0F900FF0u) == 0x01800F90u) {                /* STREX{,D,B,H} */
+        uint32_t rd = (insn >> 12) & 0xFu, rt = insn & 0xFu, addr = c->r[rn];
+        int ok = c->excl_valid && c->excl_addr == addr;
+        if (rd == 15u || rt == 15u || (size == 1u && ((rt & 1u) || rt == 14u))) { fab_unimplemented(insn); return; }
+        if (ok) {
+            switch (size) {
+            case 0: MEM_WRITE32(addr, c->r[rt]); break;
+            case 1: MEM_WRITE32(addr, c->r[rt]); MEM_WRITE32(addr + 4u, c->r[rt + 1u]); break;
+            case 2: MEM_WRITE8(addr, c->r[rt]); break;
+            default: MEM_WRITE16(addr, c->r[rt]); break;
+            }
+        }
+        c->excl_valid = 0;
+        c->r[rd] = ok ? 0u : 1u;
+        return;
+    }
+    fab_unimplemented(insn);
+}
+
+/* ---- CP15 (user-mode subset) ---- */
+static inline void arm_exec_cp15(CPUContext* c, uint32_t insn, uint32_t pc)
+{
+    uint32_t opc1 = (insn >> 21) & 7u, crn = (insn >> 16) & 0xFu, rt = (insn >> 12) & 0xFu;
+    uint32_t opc2 = (insn >> 5) & 7u, crm = insn & 0xFu, l = (insn >> 20) & 1u;
+    (void)pc;
+    if (((insn >> 24) & 0xFu) != 0xEu || !(insn & 0x10u) || ((insn >> 8) & 0xFu) != 0xFu || opc1 != 0u) {
+        fab_unimplemented(insn);
+        return;
+    }
+    if (l && crn == 13u && crm == 0u && opc2 == 3u && rt != 15u) { c->r[rt] = c->tls; return; }
+    if (!l && crn == 7u && ((crm == 10u && (opc2 == 4u || opc2 == 5u)) || (crm == 5u && opc2 == 4u)))
+        return;                                  /* DSB / DMB / prefetch flush: no-ops */
+    fab_unimplemented(insn);
+}
+
+/* ---- instruction-class dispatch ----
+ * Executes one non-control-flow ARM instruction whose condition has already passed. B/BL/BLX/BX/SVC
+ * and anything unclassified go to fab_unimplemented. With a constant insn, clang folds the switch
+ * down to a single helper call. */
+static inline void arm_exec_normal(CPUContext* c, uint32_t insn, uint32_t pc)
+{
+    if ((insn >> 28) == 0xFu) {                     /* unconditional space */
+        if (insn == 0xF57FF01Fu) arm_exec_excl(c, insn, pc);                      /* CLREX */
+        else if ((insn & 0xFF70F000u) == 0xF550F000u) { /* PLD [Rn, #imm]: hint */ }
+        else if ((insn & 0xFF70F010u) == 0xF750F000u) { /* PLD [Rn, Rm...]: hint */ }
+        else fab_unimplemented(insn);
+        return;
+    }
+    switch ((insn >> 25) & 7u) {
+    case 0:
+        if ((insn & 0x90u) == 0x90u) {              /* bit 7 and bit 4 set */
+            if ((insn & 0x0F8000F0u) == 0x00000090u || (insn & 0x0F8000F0u) == 0x00800090u)
+                arm_exec_multiply(c, insn, pc);
+            else if ((insn & 0x0FB00FF0u) == 0x01000090u) arm_exec_misc(c, insn, pc);    /* SWP */
+            else if ((insn & 0x0F800FF0u) == 0x01800F90u || (insn & 0x0F900FFFu) == 0x01900F9Fu)
+                arm_exec_excl(c, insn, pc);
+            else if (insn & 0x60u) arm_exec_ldst(c, insn, pc);                           /* LDRH.. */
+            else fab_unimplemented(insn);
+        } else if ((insn & 0x0F900000u) == 0x01000000u) {   /* miscellaneous space */
+            if (insn & 0x80u) arm_exec_multiply(c, insn, pc);                            /* SMLAxy.. */
+            else switch ((insn >> 4) & 7u) {
+            case 0: case 1: arm_exec_misc(c, insn, pc); break;                           /* MRS/MSR/CLZ */
+            case 5: arm_exec_media(c, insn, pc); break;                                  /* QADD.. */
+            default: fab_unimplemented(insn);                                            /* BX/BLX/BKPT */
+            }
+        } else arm_exec_dataproc(c, insn, pc);
+        return;
+    case 1:
+        if ((insn & 0x0F900000u) == 0x03000000u) {          /* MSR immediate / hints / MOVW,MOVT */
+            if ((insn & 0x0FB00000u) == 0x03200000u) arm_exec_misc(c, insn, pc);
+            else fab_unimplemented(insn);
+        } else arm_exec_dataproc(c, insn, pc);
+        return;
+    case 2: arm_exec_ldst(c, insn, pc); return;
+    case 3:
+        if (insn & 0x10u) arm_exec_media(c, insn, pc);
+        else arm_exec_ldst(c, insn, pc);
+        return;
+    case 4: arm_exec_ldstm(c, insn, pc); return;
+    case 5: fab_unimplemented(insn); return;               /* B / BL */
+    case 6: arm_exec_vfp(c, insn, pc); return;             /* checks the coprocessor number */
+    default:                                               /* 7 */
+        if (insn & (1u << 24)) fab_unimplemented(insn);    /* SVC */
+        else if (((insn >> 8) & 0xFu) == 0xFu) arm_exec_cp15(c, insn, pc);
+        else arm_exec_vfp(c, insn, pc);
+        return;
+    }
+}
 #ifdef __cplusplus
 }
 #endif
