@@ -19,18 +19,35 @@ class Function:
     jump_tables: dict = field(default_factory=dict)
     tail_calls: set = field(default_factory=set)
     source: str = ""
+    fallthrough: int = None  # start of the next function reached by falling off this body
 
 
 def cmp_bound(img, addr: int, reg: int):
-    """N (= imm + 1) from a preceding `cmp rReg, #imm`, or None."""
-    want = 0x03500000 | (reg << 16)
-    for i in range(1, 5):
+    """N (= imm + 1) from a `cmp rReg, #imm` up to 16 words back, or None.
+
+    Stops at a block boundary (unconditional branch/return), at a word that writes reg,
+    or at any other flag-setting word (its flags would replace the cmp's).
+    """
+    for i in range(1, 17):
+        a = addr - 4 * i
         try:
-            w = img.word(addr - 4 * i)
+            w = img.word(a)
         except ValueError:
             return None
-        if (w & 0x0FFFF000) == want and (w & 0xF00) == 0:
+        if (w & 0x0FFFF000) == (0x03500000 | (reg << 16)) and (w & 0xF00) == 0:
             return (w & 0xFF) + 1
+        ins = classify(a, w)
+        if ins.kind in ("b", "ret", "bx", "ldr_pc", "ldm_pc") and ins.cond == 14:
+            return None
+        top = (w >> 26) & 3
+        if top == 0:  # data processing
+            opcode = (w >> 21) & 0xF
+            if ((w >> 20) & 1) == 1:  # sets flags (incl. cmp/cmn/tst/teq)
+                return None
+            if (w >> 12) & 0xF == reg and not (8 <= opcode <= 11):
+                return None
+        elif top == 1 and ((w >> 20) & 1) == 1 and (w >> 12) & 0xF == reg:  # ldr into reg
+            return None
     return None
 
 
@@ -69,14 +86,26 @@ def jump_table(img, addr: int, insn: int):
     return None
 
 
+def _is_boundary(img, a: int, start: int) -> bool:
+    """A push-lr word that is not this walk's own start begins another function."""
+    return a != start and img.in_text(a) and _is_prologue(img.word(a))
+
+
 def walk_function(img, start: int, starts: set, callees: set) -> Function:
     f = Function(start=start)
-    stack, seen, ends = [start], set(), set()
+    stack, seen, ends, falls = [start], set(), set(), set()
+
+    def fall(a):  # sequential successor of a
+        stack.append(a + 4)
+        falls.add(a + 4)
+
     while stack:
         a = stack.pop()
         if a in seen or not img.in_text(a):
             continue
-        if a != start and _is_prologue(img.word(a)):  # next function begins here
+        if _is_boundary(img, a, start):
+            if a in falls and f.fallthrough is None:
+                f.fallthrough = a
             continue
         seen.add(a)
         ins = classify(a, img.word(a))
@@ -92,31 +121,31 @@ def walk_function(img, start: int, starts: set, callees: set) -> Function:
                 stack.extend(tbl)
                 if cond == 14:
                     ends.add(a + 4)
-                    continue
-                stack.append(a + 4)
+                else:
+                    fall(a)
                 continue
         if k == "b":
             t = ins.target
-            if t != start and t in starts:
+            if t != start and (t in starts or _is_boundary(img, t, start)):
                 f.tail_calls.add(a)
             else:
                 stack.append(t)
             if cond == 14:
                 ends.add(a + 4)
             else:
-                stack.append(a + 4)
+                fall(a)
             continue
         if k == "bl":
             callees.add(ins.target)
-            stack.append(a + 4)
+            fall(a)
             continue
         if k in ("blx_imm", "blx_reg", "svc", "normal"):
-            stack.append(a + 4)
+            fall(a)
             continue
         if cond == 14:  # ret, bx, ldr_pc, ldm_pc, dp_pc: path ends
             ends.add(a + 4)
             continue
-        stack.append(a + 4)
+        fall(a)
     bset = {start} | ends
     for ins in f.insns.values():
         if ins.kind == "b":
@@ -204,6 +233,7 @@ def to_json(funcs: dict) -> dict:
                                 for a, ts in f.jump_tables.items()},
                 "tail_calls": [f"0x{a:08X}" for a in sorted(f.tail_calls)],
                 "source": f.source,
+                "fallthrough": None if f.fallthrough is None else f"0x{f.fallthrough:08X}",
             }
             for s, f in funcs.items()
         }

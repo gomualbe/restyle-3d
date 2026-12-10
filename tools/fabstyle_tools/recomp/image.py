@@ -2,8 +2,7 @@
 import struct
 
 TEXT_BASE = 0x100000
-TEXT_SIZE = 0x1841FC
-TEXT_END = TEXT_BASE + TEXT_SIZE  # 0x2841FC; file offset = VA - 0x100000
+TEXT_END = 0x285000  # text VA [0x100000, 0x285000); file offset = VA - 0x100000 (rodata starts here)
 RODATA_BASE = 0x285000
 RODATA_SIZE = 0x3434C
 DATA_BASE = 0x2BA000

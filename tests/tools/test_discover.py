@@ -84,8 +84,56 @@ def test_jp_prologues_are_function_starts(jp_image_funcs):
     assert hit >= 0.95 * len(pro)
 
 
+MOV_R2_R0 = 0xE1A02000  # mov r2, r0
+MOV_R1_R0 = 0xE1A01000  # mov r1, r0
+PUSH_R4_LR = 0xE92D4010  # push {r4, lr}
+MOV_R5_R5 = 0xE1A05005  # mov r5, r5
+LDRCC_PC_R0 = 0x379FF100  # ldrcc pc, [pc, r0, lsl #2]
+CMP_R0_3 = 0xE3500003   # cmp r0, #3
+
+
+def test_fallthrough_into_next_start_is_recorded():
+    img = make_image({
+        0x100000: MOV_R1_R0,
+        0x100004: MOV_R2_R0,
+        0x100008: PUSH_R4_LR,
+        0x10000C: BX_LR,
+    })
+    funcs = discover(img, OVERRIDES)
+    assert funcs[0x100000].fallthrough == 0x100008
+    assert funcs[0x100008].fallthrough is None
+    assert funcs[0x100008].source == "prologue"
+
+
+def test_ldrcc_dispatch_with_distant_cmp():
+    table = [0x100030, 0x100034, 0x100038]
+    words = {
+        0x100000: CMP_R0_3,
+        0x100004: MOV_R5_R5, 0x100008: MOV_R5_R5, 0x10000C: MOV_R5_R5, 0x100010: MOV_R5_R5,
+        0x100014: LDRCC_PC_R0,
+        0x100018: BX_LR,
+        0x100030: BX_LR, 0x100034: BX_LR, 0x100038: BX_LR,
+    }
+    for i, t in enumerate(table):
+        words[0x10001C + 4 * i] = t
+    funcs = discover(make_image(words), OVERRIDES)
+    assert funcs[0x100000].jump_tables[0x100014] == table
+
+
+CAVE_EDGE_SRC, CAVE_EDGE_DST = 0x1E6178, 0x284F80
+
+
 def test_en_variant_discovers_code_cave(assets_path, mods_path):
     img = Image(build_variant("en", assets_path, mods_path))
     funcs = discover(img, OVERRIDES)
+    assert CAVE_EDGE_DST in funcs or any(
+        CAVE_EDGE_DST in f.blocks for f in funcs.values())
     addrs = [b for f in funcs.values() for b in f.blocks]
-    assert any(0x184200 <= a < 0x185000 for a in addrs)
+    assert any(0x284200 <= a < 0x285000 for a in addrs)
+    assert any(0x284200 <= a < 0x285000 for a in funcs)
+
+
+def test_jp_has_no_code_in_cave(assets_path, mods_path):
+    img = Image(build_variant("jp", assets_path, mods_path))
+    funcs = discover(img, OVERRIDES)
+    assert not any(0x284200 <= a < 0x285000 for a in funcs)
