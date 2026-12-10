@@ -16,6 +16,10 @@ copia della ROM dell'utente. Motivazioni dell'utente:
 Piattaforma iniziale: Windows x64. Linux e macOS sono rimandati, ma il codice non deve
 precluderli.
 
+Il progetto sarà rilasciato con la **licenza più libera possibile**. Proposta: MIT, che
+è compatibile con tutte le dipendenze previste (SDL2 zlib, Capstone BSD, Teakra MIT,
+glad MIT). Il codice sorgente è su GitHub, `gomualbe/restyle-3d`, per ora privato.
+
 ## 2. Obiettivi, non-obiettivi, anti-obiettivi
 
 **Obiettivi**
@@ -39,9 +43,14 @@ precluderli.
 - Un emulatore 3DS generico: si implementa solo ciò che serve a questo titolo.
 
 **Anti-obiettivi (anche se funzionasse, sarebbe un fallimento)**
-- Copiare o adattare codice di Citra, Azahar o altri emulatori GPL. L'utente ha scelto la
-  strada "tutto da zero": come riferimento valgono le specifiche pubbliche (3dbrew,
-  documentazione del PICA200, specifiche ARM) e le osservazioni dirette sul gioco.
+- Includere, adattare o consultare come riferimento implementativo codice GPL (Citra,
+  Azahar). Il motivo è la licenza: il progetto deve restare rilasciabile con una licenza
+  permissiva. Regole:
+  - **consentito**: specifiche pubbliche (3dbrew, specifiche ARM, documentazione PICA200);
+  - **consentito**: librerie con licenza permissiva (MIT/BSD/zlib);
+  - **consentito**: usare Azahar come **oracolo a scatola chiusa**, cioè eseguirlo e
+    confrontarne le uscite (immagini, tracce, dump) con le nostre;
+  - **non consentito**: aprire il sorgente GPL.
 - Includere nel repository o distribuire dati del gioco: ROM, asset estratti, codice
   generato dalla ROM.
 - Modificare `original_assets/` dopo l'estrazione.
@@ -84,18 +93,29 @@ precluderli.
   | `.shbin` | 6 | — | shader |
 
   Il codice accede ai file come `rom:/...`. Il salvataggio è `data:/hama_save.bin`.
-- Toolchain disponibile: MSVC 14.44 e clang-cl (VS 2022 in `F:\`), Python 3.10,
-  Node 24.16, Java 21. **CMake e Ninja non sono installati.**
+- Toolchain disponibile:
+  - MSVC 14.44 e clang-cl (VS 2022 in `F:\`);
+  - CMake e Ninja (installati con winget il 2026-12-10);
+  - Python 3.10 e Java 21;
+  - Ghidra 12.2 in `%USERPROFILE%\tools`;
+  - Node 24.22.3, che serve a REA.
+- **Chi usa la pipeline** (decisione del costruttore): per ora solo l'utente. Deve però
+  restare riproducibile da chiunque abbia la propria ROM, con build da un solo comando e
+  senza mai distribuire codice generato.
 
 ## 4. Approcci considerati
 
 | Approccio | Pro | Contro |
 |---|---|---|
-| **A. Ricompilazione statica + runtime scritto da zero** | Controllo totale, codice compreso fino in fondo, licenza libera | Il renderer PICA200 e l'audio DSP sono il grosso del lavoro e allungano i tempi |
+| **A. Ricompilazione statica + runtime scritto da zero** (con librerie permissive dove esistono) | Controllo totale, codice compreso fino in fondo, licenza libera | Il renderer PICA200 è il grosso del lavoro e allunga i tempi |
 | B. Ricompilazione + moduli GPU/audio di Azahar | Arrivo rapido, upscaling già pronto | Progetto vincolato alla GPLv2, dipendenza corposa |
 | C. Azahar impacchettato come player del solo gioco | Il più rapido | È un'emulazione: non dà i benefici cercati e probabilmente il blocco resta |
 
-**Scelta dell'utente: A.**
+**Scelta dell'utente: A.** Il motivo è la licenza permissiva. L'utente ha lasciato al
+costruttore la libertà di mescolare le strade se conviene. Decisione: si resta su A
+senza alcun codice GPL. Si usano però componenti permissivi che evitano lavoro
+"alla cieca", in particolare Teakra (MIT) per l'audio (vedi 5.6). B resta esclusa
+perché imporrebbe la GPLv2 all'intero progetto.
 
 ## 5. Architettura
 
@@ -222,9 +242,20 @@ ROM (.3ds dell'utente)
   comparsa). Il mouse sullo schermo inferiore genera il touch.
 
 ### 5.6 Audio (`src/audio`)
-- HLE dell'interfaccia del firmware DSP, ricavata dalla documentazione pubblica: pipe,
-  strutture di memoria condivisa, 24 sorgenti con formati PCM8, PCM16 e DSP-ADPCM,
-  loop, interpolazione, mix e effetti di base.
+- Il firmware DSP è **incluso nel codice del gioco**: magic `DSP1` a VA 0x2BCAEC, inizio
+  del firmware a 0x2BC9EC, circa 0xBD60 byte in `.data`. Il gioco lo carica con
+  `dsp::DSP` LoadComponent.
+- Soluzione scelta: **LLE con Teakra** (emulatore del DSP Teak, licenza MIT, come
+  dipendenza esterna). Il servizio `dsp::DSP` diventa un ponte tra il gioco e Teakra:
+  - caricamento del firmware;
+  - semafori e interrupt;
+  - pipe;
+  - accesso DMA alla FCRAM tramite AHBM.
+
+  L'audio risulta fedele senza dover reimplementare il firmware e senza codice GPL.
+- **Rischio prestazioni**: Teakra va eseguito su un thread dedicato, sincronizzato a
+  blocchi di campioni. Se non regge il tempo reale, si scriverà un HLE dell'interfaccia
+  del firmware usando Teakra come oracolo per il confronto.
 - Output a 32.728 Hz convertito alla frequenza del device SDL.
 
 ### 5.7 Video `.moflex`
@@ -234,10 +265,38 @@ ROM (.3ds dell'utente)
   soluzione in quel momento.
 
 ### 5.8 Traduzione inglese
-- I file della patch vanno in `mods/romfs/` e sostituiscono quelli della RomFS a parità
-  di percorso.
-- Se la patch modifica anche il codice (`code.bin` / exefs), il ricompilatore la prende
-  come input alternativo e genera il codice dalla versione patchata.
+Patch di riferimento: **FabStyle-English-v0.9.5-beta** (copia locale in `patch/`,
+ignorata da git), formato Citra/Luma `0004000000071D00/{romfs/, exefs/code.ips}`.
+
+- **romfs/**: 379 MB circa di file sostitutivi.
+  - testi: tutti i 147 `Msg/*.dat`;
+  - video sottotitolati: tutti i 21 `Movie/*.moflex`;
+  - `Event3D`, `GameData`, texture UI e altri.
+- **exefs/code.ips**: IPS con 335 record, circa 9,7 KB in totale.
+  - 137 record nel `.text`, circa 3,9 KB;
+  - 170 in `.rodata`, circa 5,5 KB;
+  - 28 in `.data`;
+  - un blocco di **2.453 byte a 0x184200**, cioè **codice nuovo** messo nello spazio
+    libero tra la fine del `.text` (0x1841FC) e l'inizio della `.rodata` (0x185000).
+
+Conseguenze per il design:
+
+- Il ricompilatore applica l'IPS in memoria prima dell'analisi. Si producono **due
+  build**: `jp` (codice originale) ed `en` (codice patchato).
+  - l'individuazione delle funzioni deve coprire il blocco a 0x184200;
+  - gli override manuali e gli hook del runtime sono legati allo SHA-256 del codice
+    effettivo.
+- Il runtime cerca le mod in `mods/0004000000071D00/romfs/`, con lo stesso layout di
+  Citra, così l'utente copia la cartella della patch così com'è.
+  - La build `en` richiede anche `exefs/code.ips`, verificato tramite hash.
+- **Blocco post-cutscene**: le modifiche al codice (hook nel `.text`, codice aggiunto) e
+  i video ri-codificati sono sospettati quanto `y2r`. La diagnosi parte dal confronto
+  `jp`/`en` sullo stesso punto del gioco.
+- **Dove può stare la correzione** (decisione del costruttore): ovunque serva.
+  - nel runtime o nei servizi;
+  - tramite sostituzione o hook di una funzione guest, legata all'hash del codice;
+  - in casi estremi, con file corretti distribuiti come overlay separato. Questi
+    richiedono l'accordo dell'autore della patch, dato che è un'opera di terzi.
 
 ### 5.9 Piattaforma (`src/platform`)
 - SDL2: finestra, contesto GL (con glad), input, audio, gamepad.
@@ -263,8 +322,10 @@ restyle-3d/
   src/platform/           SDL, configurazione, main
   tests/                  unit test e test differenziali
   original_assets/        (generato dall'utente, ignorato da git)
-  build/                  (generato: build/generated/*.c, binari)
+  build/                  (generato: build/generated/{jp,en}/*.c, binari)
   mods/                   (patch dell'utente, ignorato da git)
+  patch/                  (copia locale della patch inglese, ignorata da git)
+  third_party/            (dipendenze permissive scaricate da CMake: SDL2, glad, Teakra)
 ```
 
 `src/recompiled/` viene eliminata: il codice generato deriva dalla ROM e sta solo in
@@ -297,6 +358,8 @@ restyle-3d/
 - Strategia dei flag (eager o lazy) e ottimizzazioni del C generato.
 - Uso di Capstone o di un decoder proprio dentro il ricompilatore.
 - Formato dei log e del dump GPU.
+- Licenza finale: MIT è la proposta. 0BSD o Unlicense sono alternative ancora più libere,
+  se l'utente le preferisce.
 - Allocazione dei compiti al modello locale (LM Studio, `qwen4-35b-a3b`, contesto 16k):
   pezzi isolati come decoder delle texture, tabelle di istruzioni e stub dei servizi,
   sempre revisionati e testati prima di essere integrati.
