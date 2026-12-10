@@ -16,8 +16,14 @@ FetchContent_MakeAvailable(doctest)
 
 enable_testing()
 
+file(GLOB FABSTYLE_RUNTIME_SOURCES CONFIGURE_DEPENDS src/runtime/*.cpp)
+add_library(fabstyle_runtime STATIC ${FABSTYLE_RUNTIME_SOURCES})
+target_include_directories(fabstyle_runtime PUBLIC include src)
+
 add_executable(fabstyle_tests
   tests/cpp/test_main.cpp
-  tests/cpp/smoke_test.cpp)
-target_include_directories(fabstyle_tests PRIVATE include ${doctest_SOURCE_DIR})
+  tests/cpp/smoke_test.cpp
+  tests/cpp/memory_test.cpp)
+target_include_directories(fabstyle_tests PRIVATE include src ${doctest_SOURCE_DIR})
+target_link_libraries(fabstyle_tests PRIVATE fabstyle_runtime)
 add_test(NAME fabstyle_tests COMMAND fabstyle_tests)
