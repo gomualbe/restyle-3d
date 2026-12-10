@@ -64,17 +64,24 @@ def test_tail_call_detected():
 
 
 @pytest.fixture(scope="module")
-def jp_funcs(assets_path, mods_path):
+def jp_image_funcs(assets_path, mods_path):
     img = Image(build_variant("jp", assets_path, mods_path))
-    return discover(img, OVERRIDES)
+    return img, discover(img, OVERRIDES)
 
 
-def test_jp_variant_function_count(jp_funcs):
-    # Spec said >= 4000, but the jp text is only 0x85000 bytes (136k words) and the
-    # spec sources reach ~1660 functions (81% word coverage); see task-8-report.md.
-    assert len(jp_funcs) >= 1500
-    assert 0x100000 in jp_funcs
-    assert all(0x100000 <= s < 0x185000 for s in jp_funcs)
+def test_jp_variant_function_count(jp_image_funcs):
+    img, funcs = jp_image_funcs
+    assert len(funcs) >= 4000
+    assert 0x100000 in funcs
+    assert all(img.in_text(s) for s in funcs)
+
+
+def test_jp_prologues_are_function_starts(jp_image_funcs):
+    img, funcs = jp_image_funcs
+    pro = [a for a in range(0x100000, 0x2841FC, 4) if (img.word(a) & 0xFFFF4000) == 0xE92D4000]
+    hit = sum(1 for a in pro if a in funcs)
+    assert len(pro) == 4121
+    assert hit >= 0.95 * len(pro)
 
 
 def test_en_variant_discovers_code_cave(assets_path, mods_path):

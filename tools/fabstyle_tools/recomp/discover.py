@@ -5,8 +5,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 from .classify import branch_imm, classify, decodes
-from .image import Image, TEXT_BASE, RODATA_BASE, RODATA_SIZE, DATA_BASE, DATA_SIZE
-from .image import TEXT_END
+from .image import Image, TEXT_BASE, TEXT_END, RODATA_BASE, RODATA_SIZE, DATA_BASE, DATA_SIZE
 
 ENTRY = 0x100000
 OVERRIDES_PATH = Path(__file__).parent / "overrides" / "common.json"
@@ -19,6 +18,7 @@ class Function:
     insns: dict = field(default_factory=dict)
     jump_tables: dict = field(default_factory=dict)
     tail_calls: set = field(default_factory=set)
+    source: str = ""
 
 
 def cmp_bound(img, addr: int, reg: int):
@@ -76,6 +76,8 @@ def walk_function(img, start: int, starts: set, callees: set) -> Function:
         a = stack.pop()
         if a in seen or not img.in_text(a):
             continue
+        if a != start and _is_prologue(img.word(a)):  # next function begins here
+            continue
         seen.add(a)
         ins = classify(a, img.word(a))
         f.insns[a] = ins
@@ -127,31 +129,10 @@ def _is_prologue(w: int) -> bool:
     return (w & 0xFFFF4000) == 0xE92D4000
 
 
-def literal_pool_words(img) -> set:
-    """Addresses referenced by a pc-relative `ldr rX, [pc, #+-imm12]` in text."""
-    out = set()
-    for a in range(TEXT_BASE, TEXT_END, 4):
-        w = img.word(a)
-        if ((w >> 26) & 3) == 1 and ((w >> 25) & 1) == 0 and ((w >> 16) & 0xF) == 15:
-            off = w & 0xFFF
-            t = a + 8 + off if (w >> 23) & 1 else a + 8 - off
-            if t % 4 == 0:
-                out.add(t)
-    return out
-
-
-def prologue_starts(img) -> set:
-    """stmdb sp!, {..., lr} preceded by a return, an unconditional branch, or a literal."""
-    lits = literal_pool_words(img)
-    out = set()
-    for a in range(TEXT_BASE + 4, TEXT_END, 4):
-        if not _is_prologue(img.word(a)):
-            continue
-        prev = classify(a - 4, img.word(a - 4))
-        if (a - 4) in lits or prev.kind in ("ret", "ldm_pc", "ldr_pc", "undef") \
-                or (prev.kind == "b" and prev.cond == 14):
-            out.add(a)
-    return out
+def new_prologue_starts(img, covered: set, known: set) -> set:
+    """push {..., lr} words in text that are not inside a known body and not known starts."""
+    return {a for a in range(TEXT_BASE, TEXT_END, 4)
+            if _is_prologue(img.word(a)) and a not in covered and a not in known}
 
 
 def pointer_starts(img) -> set:
@@ -166,25 +147,48 @@ def pointer_starts(img) -> set:
 
 
 def discover(img: Image, overrides: dict) -> dict:
-    """Return {start: Function} for every function reachable from the start sources."""
+    """Return {start: Function}. Sources, in order: entry/extra, pointers, BL targets,
+    then push-lr prologues not inside an already-discovered body (iterated to a fixpoint)."""
     not_starts = set(overrides.get("not_starts", []))
-    starts = {ENTRY} | set(overrides.get("extra_starts", []))
-    starts |= prologue_starts(img) | pointer_starts(img)
-    starts = {s for s in starts if img.in_text(s) and s not in not_starts}
-    pending, done = set(starts), set()
-    while pending:
-        s = pending.pop()
-        if s in done:
-            continue
-        done.add(s)
-        callees: set = set()
-        walk_function(img, s, starts, callees)
-        for c in callees:
-            if c not in starts and c not in not_starts and img.in_text(c):
-                starts.add(c)
-                pending.add(c)
+    source = {ENTRY: "entry"}
+    for x in overrides.get("extra_starts", []):
+        source.setdefault(x, "extra")
+    for x in pointer_starts(img):
+        source.setdefault(x, "pointer")
+    seeds = {x for x in source if img.in_text(x) and x not in not_starts}
+    starts = set(seeds)
+    funcs = {}
+    covered = set()
+    pending = sorted(starts)
+    while True:
+        while pending:
+            s0 = pending.pop()
+            if s0 in funcs:
+                continue
+            callees: set = set()
+            f = walk_function(img, s0, starts, callees)
+            f.source = source.get(s0, "bl")
+            funcs[s0] = f
+            covered |= set(f.insns)
+            for c in callees:
+                if c not in starts and c not in not_starts and img.in_text(c):
+                    starts.add(c)
+                    source[c] = "bl"
+                    pending.append(c)
+        cand = new_prologue_starts(img, covered, starts) - not_starts
+        if not cand:
+            break
+        for c in cand:
+            starts.add(c)
+            source[c] = "prologue"
+        pending = sorted(cand)
     # Second pass: re-walk with the final start set so tail calls are complete.
-    return {s: walk_function(img, s, starts, set()) for s in sorted(done)}
+    final = {}
+    for s0 in sorted(funcs):
+        f = walk_function(img, s0, starts, set())
+        f.source = funcs[s0].source
+        final[s0] = f
+    return final
 
 
 def load_overrides(path: Path = OVERRIDES_PATH) -> dict:
@@ -199,6 +203,7 @@ def to_json(funcs: dict) -> dict:
                 "jump_tables": {f"0x{a:08X}": [f"0x{t:08X}" for t in ts]
                                 for a, ts in f.jump_tables.items()},
                 "tail_calls": [f"0x{a:08X}" for a in sorted(f.tail_calls)],
+                "source": f.source,
             }
             for s, f in funcs.items()
         }
