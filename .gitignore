@@ -1,0 +1,32 @@
+# --- Game data: never commit (copyrighted, user-supplied) ---
+*.3ds
+*.cci
+*.cia
+*.cxi
+*.app
+*.3dsx
+/original_assets/*
+!/original_assets/.gitkeep
+/patch/
+/mods/
+
+# --- Build output and code generated from the ROM ---
+/build/
+/out/
+/src/recompiled/*
+!/src/recompiled/.gitkeep
+
+# --- Tooling / editors ---
+__pycache__/
+*.pyc
+.venv/
+.vs/
+.vscode/
+.idea/
+*.user
+CMakeUserPresets.json
+.claude/settings.local.json
+
+# --- Runtime data ---
+/saves/
+*.log
