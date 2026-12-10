@@ -19,6 +19,10 @@ extern const size_t g_func_count;
 GuestFunc lookup_func(uint32_t addr);                      /* binary search, NULL if absent */
 /* Call semantics: runs target until it returns to ctx->r[14]. */
 void dispatch_indirect(CPUContext* ctx, uint32_t target);
+/* Computed jump (not a call) out of generated code: lr0/sp0 are the LR and SP captured at the
+ * entry of the calling function. A registered target is called (tail call; it returns to the
+ * current r14). Otherwise the target is interpreted until pc == lr0 with r13 == sp0. */
+void dispatch_jump(CPUContext* ctx, uint32_t target, uint32_t lr0, uint32_t sp0);
 /* Provided by the kernel layer (exe-only), a stub in tests. pc = address of the SVC insn. */
 void svc_dispatch(CPUContext* ctx, uint32_t imm, uint32_t pc);
 /* Thumb target reached: prints "unimplemented: thumb at 0x%08X", exit code 4. */

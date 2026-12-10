@@ -29,11 +29,10 @@ bool writes_pc_ldm(uint32_t insn)
 
 }  // namespace
 
-void interp_run(CPUContext* ctx, uint32_t pc, uint32_t stop_pc)
+void interp_run_until(CPUContext* ctx, uint32_t pc, uint32_t stop_pc, uint32_t stop_sp)
 {
-    const uint32_t sp0 = ctx->r[13];
     for (;;) {
-        if (pc == stop_pc && ctx->r[13] == sp0) return;
+        if (pc == stop_pc && ctx->r[13] == stop_sp) return;
         if (pc & 1u) fab_fatal_thumb(pc & ~1u);
 
         const uint32_t insn = MEM_READ32(pc);
@@ -82,7 +81,7 @@ void interp_run(CPUContext* ctx, uint32_t pc, uint32_t stop_pc)
         if (kind == 1) {
             if (GuestFunc fn = lookup_func(target)) { fn(ctx); next = pc + 4; }
             else next = target;
-        } else if (target == stop_pc && ctx->r[13] == sp0) {
+        } else if (target == stop_pc && ctx->r[13] == stop_sp) {
             return;
         } else if (GuestFunc fn = lookup_func(target)) {
             // Tail transfer into native code: the callee returns to our caller's LR.
@@ -94,6 +93,11 @@ void interp_run(CPUContext* ctx, uint32_t pc, uint32_t stop_pc)
         }
         pc = next;
     }
+}
+
+void interp_run(CPUContext* ctx, uint32_t pc, uint32_t stop_pc)
+{
+    interp_run_until(ctx, pc, stop_pc, ctx->r[13]);
 }
 
 }  // namespace fab

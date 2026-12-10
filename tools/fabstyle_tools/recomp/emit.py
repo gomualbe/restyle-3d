@@ -7,7 +7,9 @@ import hashlib
 import json
 from pathlib import Path
 
+from .classify import is_computed_call
 from .discover import Function
+from .image import Image
 
 MAX_FUNCS_PER_FILE = 500
 TERMINAL_KINDS = ("b", "ret", "bx", "dp_pc", "ldr_pc", "ldm_pc", "undef")
@@ -67,15 +69,29 @@ def helper_for(insn: int):
     return "vfp"
 
 
+def helper_stmt(a: int, word: int, cls):
+    """C statement running the class helper for the word at a (pc = a + 8), or None."""
+    if cls == "UNIMPL":
+        return f"fab_unimplemented(0x{word:08X}u);"
+    if cls is None:
+        return None
+    return f"arm_exec_{cls}(ctx, 0x{word:08X}u, 0x{a + 8:08X}u);"
+
+
+def pc_lower(kind: str, word: int, call: bool, ret_label: bool = True) -> list:
+    """Lowering of a PC write that is not a plain return: indirect call or computed jump."""
+    d = "ctx->r[15] & ~3u" if kind == "dp_pc" else "ctx->r[15]"
+    if kind == "bx":
+        d = f"ctx->r[{word & 15}]"
+    if call:
+        return [f"dispatch_indirect(ctx, {d});"]
+    return [f"dispatch_jump(ctx, {d}, lr0, sp0);", "return;"]
+
+
 def leaf_lines(a: int, cond: int, kind: str, word: int, target, is_tail: bool,
-               known: set, cls) -> list:
+               known: set, cls, call: bool = False) -> list:
     """C statement lines for one instruction at address a (pc = a + 8)."""
-    def helper():
-        if cls == "UNIMPL":
-            return f"fab_unimplemented(0x{word:08X}u);"
-        if cls is None:
-            return None
-        return f"arm_exec_{cls}(ctx, 0x{word:08X}u, 0x{a + 8:08X}u);"
+    h = helper_stmt(a, word, cls)
 
     def G(stmts):
         stmts = [s for s in stmts if s]
@@ -83,7 +99,6 @@ def leaf_lines(a: int, cond: int, kind: str, word: int, target, is_tail: bool,
             return list(stmts)
         return [f"if (arm_cond_pass(ctx, {cond})) {{"] + ["    " + s for s in stmts] + ["}"]
 
-    h = helper()
     if kind == "normal":
         return G([h]) if h else []
     if kind == "b":
@@ -94,9 +109,9 @@ def leaf_lines(a: int, cond: int, kind: str, word: int, target, is_tail: bool,
             inner = [f"goto L_{target:08X};"]
         return G(inner)
     if kind == "bl":
-        call = (f"func_{target:08X}(ctx);" if target in known
-                else f"dispatch_indirect(ctx, 0x{target:08X}u);")
-        return G([f"ctx->r[14] = 0x{a + 4:08X}u;", call])
+        callee = (f"func_{target:08X}(ctx);" if target in known
+                  else f"dispatch_indirect(ctx, 0x{target:08X}u);")
+        return G([f"ctx->r[14] = 0x{a + 4:08X}u;", callee])
     if kind == "blx_imm":
         return [f"fab_fatal_thumb(0x{target:08X}u);"]
     if kind == "svc":
@@ -108,13 +123,11 @@ def leaf_lines(a: int, cond: int, kind: str, word: int, target, is_tail: bool,
         return G([f"{{ uint32_t t = ctx->r[{m}]; ctx->r[14] = 0x{a + 4:08X}u; "
                   f"dispatch_indirect(ctx, t); }}"])
     if kind == "bx":
-        m = word & 15
-        return G([f"dispatch_indirect(ctx, ctx->r[{m}]);", "return;"])
+        return G(pc_lower("bx", word, call))
     if kind == "ret":
         return G(([h] if h else []) + ["return;"])
     if kind in ("dp_pc", "ldr_pc", "ldm_pc"):
-        d = "ctx->r[15] & ~3u" if kind == "dp_pc" else "ctx->r[15]"
-        return G(([h] if h else []) + [f"dispatch_indirect(ctx, {d});", "return;"])
+        return G(([h] if h else []) + pc_lower(kind, word, call))
     return []
 
 
@@ -127,8 +140,11 @@ def cls_for(word: int, kind: str):
     return helper_for(word)
 
 
-def body_lines(f: Function, known: set) -> list:
-    """C lines for one function body, in address order (labels, jump tables, tails)."""
+def body_lines(f: Function, known: set, call_at) -> list:
+    """C lines for one function body, in address order (labels, jump tables, tails).
+
+    call_at(addr, kind) -> bool tells whether a PC write is an indirect call (shared with discovery).
+    """
     insns = f.insns
     labels = {i.target for a, i in insns.items()
               if i.kind == "b" and a not in f.tail_calls and i.target in insns}
@@ -138,7 +154,9 @@ def body_lines(f: Function, known: set) -> list:
         i = insns[a]
         if a in labels:
             out.append(f"L_{a:08X}: ;")
+        call = i.kind in ("dp_pc", "ldr_pc", "bx") and call_at(a, i.kind)
         if i.kind in ("dp_pc", "ldr_pc") and a in f.jump_tables and i.cond != 14:
+            cls = cls_for(i.word, i.kind)
             out.append(f"if (arm_cond_pass(ctx, {i.cond})) {{")
             out.append(f"    switch (ctx->r[{i.word & 15}]) {{")
             for idx, t in enumerate(f.jump_tables[a]):
@@ -149,18 +167,21 @@ def body_lines(f: Function, known: set) -> list:
                 else:
                     jump = f"dispatch_indirect(ctx, 0x{t:08X}u); return;"
                 out.append(f"        case {idx}: {jump}")
-            out.append("        default: break;")
+            # index out of range while the condition passed: run the instruction, then lower it
+            default = [helper_stmt(a, i.word, cls)] + pc_lower(i.kind, i.word, call)
+            out.append("        default: " + " ".join(s for s in default if s))
             out.append("    }")
             out.append("}")
         else:
             cls = cls_for(i.word, i.kind)
             out.extend(leaf_lines(a, i.cond, i.kind, i.word, i.target,
-                                  a in f.tail_calls, known, cls))
+                                  a in f.tail_calls, known, cls, call))
             if cls == "vfp":
                 # Stops the C optimizer folding VFP ops on constants it saw stored into ctx
                 # (it ignores FPSCR.FZ, which only the host MXCSR mirror applies at run time).
                 out.append("FAB_COMPILER_BARRIER();")
-        falls = not (i.cond == 14 and i.kind in TERMINAL_KINDS)
+        terminal = i.kind in TERMINAL_KINDS and not call
+        falls = not (i.cond == 14 and terminal)
         if falls and (a + 4) not in insns:
             if a + 4 in known:
                 out.append(f"func_{a + 4:08X}(ctx); return;")
@@ -171,13 +192,19 @@ def body_lines(f: Function, known: set) -> list:
 
 FILE_HEADER = ('#include "funcs.h"\n#include "fabstyle/arm_exec.h"\n#include "fabstyle/arm_exec_vfp.h"\n'
                '#include "fabstyle/dispatch.h"\n#include "fabstyle/mem.h"\n\n'
-               '#if defined(_MSC_VER)\n#include <intrin.h>\n#define FAB_COMPILER_BARRIER() _ReadWriteBarrier()\n'
-               '#else\n#define FAB_COMPILER_BARRIER() __asm__ __volatile__("" ::: "memory")\n#endif\n\n')
+               '#if defined(__clang__) || defined(__GNUC__)\n'
+               '#define FAB_COMPILER_BARRIER() __asm__ __volatile__("" ::: "memory")\n'
+               '#elif defined(_MSC_VER)\n#include <intrin.h>\n'
+               '#define FAB_COMPILER_BARRIER() _ReadWriteBarrier()\n'
+               '#else\n#define FAB_COMPILER_BARRIER() ((void)0)\n#endif\n\n')
 
 
-def func_text(f: Function, known: set) -> str:
+def func_text(f: Function, known: set, call_at) -> str:
     """Full C definition of one guest function."""
-    body = "\n".join("    " + ln for ln in body_lines(f, known))
+    lines = body_lines(f, known, call_at)
+    if any("dispatch_jump(" in ln for ln in lines):
+        lines = ["const uint32_t lr0 = ctx->r[14], sp0 = ctx->r[13];"] + lines
+    body = "\n".join("    " + ln for ln in lines)
     return f"void func_{f.start:08X}(CPUContext* ctx)\n{{\n{body}\n}}\n"
 
 
@@ -192,9 +219,14 @@ def emit_all(code: bytes, funcs: dict, out_dir) -> dict:
     out_dir.mkdir(parents=True, exist_ok=True)
     starts = sorted(funcs)
     known = set(starts)
+    img = Image(code)
+
+    def call_at(a, kind):
+        return is_computed_call(img.word, a, kind)
+
     protos = []
     for n, chunk in enumerate(split_chunks(starts)):
-        text = FILE_HEADER + "\n".join(func_text(funcs[s], known) for s in chunk)
+        text = FILE_HEADER + "\n".join(func_text(funcs[s], known, call_at) for s in chunk)
         (out_dir / f"funcs_{n:03d}.c").write_text(text, encoding="utf-8")
         protos += [f"void func_{s:08X}(CPUContext* ctx);" for s in chunk]
     header = ('#ifndef FABSTYLE_FUNCS_H\n#define FABSTYLE_FUNCS_H\n'

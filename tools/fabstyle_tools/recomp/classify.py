@@ -59,8 +59,8 @@ def pc_write_kind(insn: int):
         U = (insn >> 23) & 1
         I = (insn >> 25) & 1
         Rn = (insn >> 16) & 0xF
-        if P == 0 and U == 1 and I == 0 and Rn == 13 and (insn & 0xFFF) == 4:
-            return "ret"  # ldr pc, [sp], #4
+        if P == 0 and U == 1 and I == 0 and Rn == 13:
+            return "ret"  # ldr pc, [sp], #imm (frame pop + return)
         return "ldr_pc"
     if ((insn >> 25) & 0x7) == 0b100 and ((insn >> 20) & 1) == 1 \
             and ((insn >> 15) & 1) == 1:
@@ -121,3 +121,65 @@ def classify(addr: int, insn: int) -> Insn:
             if p is not None:
                 kind = p
     return Insn(addr, insn, cond, kind, target, rp)
+
+
+BLOCK_END = {"b", "bl", "blx_imm", "blx_reg", "bx", "ret", "dp_pc", "ldr_pc", "ldm_pc",
+             "svc", "undef"}
+COMPUTED_CALL_KINDS = ("dp_pc", "ldr_pc", "bx")
+
+
+def _ror(v: int, n: int) -> int:
+    return ((v >> n) | (v << (32 - n))) & 0xFFFFFFFF if n else v
+
+
+def is_lr_setter(s: int, w: int, want: int) -> bool:
+    """True if word w at s, unconditional, sets LR to `want` (add lr,pc,#imm / mov lr,pc)."""
+    if (w >> 28) != 14:
+        return False
+    if (w & 0x0FFFF000) == 0x028FE000:  # ADD LR, PC, #imm
+        return ((s + 8 + _ror(w & 0xFF, 2 * ((w >> 8) & 0xF))) & 0xFFFFFFFF) == want
+    if (w & 0x0FFF0FFF) == 0x01A0E00F:  # MOV LR, PC
+        return ((s + 8) & 0xFFFFFFFF) == want
+    return False
+
+
+def may_write_lr(w: int) -> bool:
+    """Conservative: False only when the word provably does not write R14."""
+    w &= 0xFFFFFFFF
+    if (w >> 28) == 15:
+        return True
+    if (w & 0x90) == 0x90 and ((w >> 25) & 7) == 0:
+        return True
+    t = (w >> 26) & 3
+    if t == 0:
+        opcode = (w >> 21) & 0xF
+        s_bit = (w >> 20) & 1
+        if 8 <= opcode <= 11:
+            # S=1 compares never write Rd; S=0 is the misc space (MRS etc.) and may
+            return s_bit == 0 and ((w >> 12) & 0xF) == 14
+        return ((w >> 12) & 0xF) == 14
+    if t == 1:
+        return ((w >> 20) & 1) == 1 and ((w >> 12) & 0xF) == 14
+    if ((w >> 25) & 7) == 4:
+        return ((w >> 20) & 1) == 1 and bool((w >> 14) & 1)
+    return True
+
+
+def is_computed_call(read_word, a: int, kind: str) -> bool:
+    """True if the PC write at `a` is an indirect call: LR was set to a+4 earlier in the same
+    basic block (add lr,pc,#imm or mov lr,pc) and nothing wrote LR in between."""
+    if kind not in COMPUTED_CALL_KINDS:
+        return False
+    for i in range(1, 17):
+        s = a - 4 * i
+        try:
+            w = read_word(s)
+        except ValueError:
+            return False
+        if classify(s, w).kind in BLOCK_END:
+            return False
+        if is_lr_setter(s, w, a + 4):
+            return True
+        if may_write_lr(w):
+            return False
+    return False

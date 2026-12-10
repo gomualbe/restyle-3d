@@ -4,7 +4,7 @@ import sys
 from dataclasses import dataclass, field
 from pathlib import Path
 
-from .classify import branch_imm, classify, decodes
+from .classify import branch_imm, classify, decodes, is_computed_call
 from .image import Image, TEXT_BASE, TEXT_END, RODATA_BASE, RODATA_SIZE, DATA_BASE, DATA_SIZE
 
 ENTRY = 0x100000
@@ -18,6 +18,7 @@ class Function:
     insns: dict = field(default_factory=dict)
     jump_tables: dict = field(default_factory=dict)
     tail_calls: set = field(default_factory=set)
+    calls: set = field(default_factory=set)  # PC writes that are indirect calls (return to a+4)
     source: str = ""
     fallthrough: int = None  # start of the next function reached by falling off this body
 
@@ -124,6 +125,10 @@ def walk_function(img, start: int, starts: set, callees: set) -> Function:
                 else:
                     fall(a)
                 continue
+        if k in ("dp_pc", "ldr_pc", "bx") and is_computed_call(img.word, a, k):
+            f.calls.add(a)
+            fall(a)
+            continue
         if k == "b":
             t = ins.target
             if t != start and (t in starts or _is_boundary(img, t, start)):
@@ -232,6 +237,7 @@ def to_json(funcs: dict) -> dict:
                 "jump_tables": {f"0x{a:08X}": [f"0x{t:08X}" for t in ts]
                                 for a, ts in f.jump_tables.items()},
                 "tail_calls": [f"0x{a:08X}" for a in sorted(f.tail_calls)],
+                "computed_calls": [f"0x{a:08X}" for a in sorted(f.calls)],
                 "source": f.source,
                 "fallthrough": None if f.fallthrough is None else f"0x{f.fallthrough:08X}",
             }

@@ -57,5 +57,28 @@ def test_fixture_words_disassemble_as_intended():
     first = next(cs.disasm(struct.pack("<I", struct.unpack_from("<I", text, 0)[0]), 0x100000))
     assert (first.mnemonic, first.op_str) == ("mov", "r0, #7")
     assert addr_of["f_ret"] == 0x100000
-    # 30 fixture functions, each with a non-empty body
-    assert len(fixtures.FUNCTIONS) == 30
+    # 33 fixture functions
+    assert len(fixtures.FUNCTIONS) == 33
+
+
+def test_post_indexed_ldr_pc_is_return():
+    # ldr pc, [sp], #0x14 (frame pop) and #4 are both returns
+    assert classify(0x100000, 0xE49DF014).kind == "ret"
+    assert classify(0x100000, 0xE49DF004).kind == "ret"
+
+
+def test_computed_call_detected_only_with_lr_setter():
+    from fabstyle_tools.recomp.classify import is_computed_call
+    base = fixtures.assemble()[1]["f_compcall"]
+    text, _ = fixtures.assemble()
+    code = bytearray(0x1BA000 + 0xEB04)
+    code[:len(text)] = text
+    read = lambda a: struct.unpack_from("<I", code, a - 0x100000)[0]
+    call_site = base + 28                          # add pc, r3, r5
+    assert read(call_site) == 0xE083F005
+    assert is_computed_call(read, call_site, "dp_pc")
+    assert not is_computed_call(read, call_site, "bl")   # kind check
+    # the jump in f_midjump has no LR setter before it
+    mj = fixtures.assemble()[1]["f_midjump"] + 12       # mov pc, r3
+    assert read(mj) == 0xE1A0F003
+    assert not is_computed_call(read, mj, "dp_pc")

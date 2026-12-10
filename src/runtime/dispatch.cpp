@@ -25,3 +25,16 @@ extern "C" void dispatch_indirect(CPUContext* ctx, uint32_t target)
     if (seen.insert(a).second) std::fprintf(stderr, "INTERP fallback 0x%08X\n", a);
     fab::interp_run(ctx, a, ctx->r[14]);
 }
+
+extern "C" void dispatch_jump(CPUContext* ctx, uint32_t target, uint32_t lr0, uint32_t sp0)
+{
+    const uint32_t a = target & ~1u;
+    if (target & 1u) fab_fatal_thumb(a);
+    if (GuestFunc fn = lookup_func(a)) {   // tail call: the callee returns to the current r14
+        fn(ctx);
+        return;
+    }
+    static std::unordered_set<uint32_t> seen;
+    if (seen.insert(a).second) std::fprintf(stderr, "INTERP jump fallback 0x%08X\n", a);
+    fab::interp_run_until(ctx, a, lr0, sp0);
+}

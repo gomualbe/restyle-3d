@@ -17,4 +17,8 @@ namespace fab {
 // Thumb targets call fab_fatal_thumb.
 void interp_run(CPUContext* ctx, uint32_t pc, uint32_t stop_pc);
 
+// As interp_run, but the stop test also requires ctx->r[13] == stop_sp (the SP at the
+// function entry the caller wants to return to).
+void interp_run_until(CPUContext* ctx, uint32_t pc, uint32_t stop_pc, uint32_t stop_sp);
+
 }  // namespace fab

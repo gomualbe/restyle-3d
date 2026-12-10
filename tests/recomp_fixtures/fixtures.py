@@ -118,6 +118,18 @@ FUNCTIONS = [
     ("f_cond_tail", [CMPI(0, 0), ("B", 1, "f_ret"), BX(14)]),
     ("f_fall", [MOV(0, 2)]),
     ("f_push_ret", [PUSH(0x4010), MOV(0, 9), POP(0x8010)]),
+    # bl, then frame pop with a post-indexed ldr pc (return; SP restored to entry)
+    ("f_ldrsp_ret", [dp_imm(2, 13, 13, 0x18), ldst_imm(0, 14, 13, 4), ("BL", AL, "f_add3"),
+                     dp_imm(4, 13, 13, 4), 0xE49DF014]),
+    # computed call: add lr,pc,#4 ; ldr r3,[table] ; add pc,r3,r5 ; return point; pop
+    ("f_compcall", [PUSH(0x4010), R4_SCRATCH, ("LDRLIT", 5, "lit.compcall"),
+                    ldst_imm(0, 5, 4, 16), MOV(5, 0), dp_imm(4, 14, 15, 4),
+                    ldst_imm(1, 3, 4, 16), dp_reg(4, 15, 3, 5), MOV(0, 0x55), POP(0x8010),
+                    ("L", "lit.compcall"), ("LIT", "f_ret")]),
+    # computed jump (not a call) to a label inside the function; dispatch_jump interprets to return
+    ("f_midjump", [PUSH(0x4010), dp_imm(2, 13, 13, 8), ("LDRLIT", 3, "lit.mj"),
+                   dp_reg(13, 15, 0, 3), ("L", "mj.target"), dp_imm(4, 13, 13, 8), POP(0x8010),
+                   ("L", "lit.mj"), ("LIT", "mj.target")]),
 ]
 
 
@@ -131,7 +143,7 @@ def assemble():
                 pos += 4
             elif it[0] == "L":
                 addr_of[it[1]] = pos
-            elif it[0] in ("B", "BL", "LIT", "LDRPC1"):
+            elif it[0] in ("B", "BL", "LIT", "LDRPC1", "LDRLIT"):
                 pos += 4
             else:
                 pos += 4 * len(it[1])
@@ -152,6 +164,11 @@ def assemble():
                 pos += 4
             elif it[0] == "LIT":
                 words.append(addr_of[it[1]])
+                pos += 4
+            elif it[0] == "LDRLIT":  # ldr rd, [pc, #off] to a label placed later in the image
+                off = addr_of[it[2]] - (pos + 8)
+                assert 0 <= off < 4096, it
+                words.append(0xE59F0000 | (it[1] << 12) | off)
                 pos += 4
             elif it[0] == "LDRPC1":
                 words.append(0xE59F1004)  # ldr r1, [pc, #4] -> the LIT two words later
@@ -176,7 +193,7 @@ def build():
     return bytes(code), text, addr_of
 
 
-def write_fixture_c(path, text, starts):
+def write_fixture_c(path, text, starts, fz_denorm):
     """C file the differential test links: image bytes and the fixture start addresses."""
     body = ",".join(str(b) for b in text)
     starts_c = ",".join(f"0x{s:08X}u" for s in starts)
@@ -185,7 +202,8 @@ def write_fixture_c(path, text, starts):
            f"const uint8_t g_fixture_text[{len(text)}] = {{{body}}};\n"
            f"const size_t g_fixture_text_size = {len(text)};\n"
            f"const uint32_t g_fixture_starts[] = {{{starts_c}}};\n"
-           f"const size_t g_fixture_count = {len(starts)};\n")
+           f"const size_t g_fixture_count = {len(starts)};\n"
+           f"const uint32_t g_fixture_fz_denorm = 0x{fz_denorm:08X}u;\n")
     Path(path).write_text(src, encoding="utf-8")
 
 
@@ -199,7 +217,7 @@ def main(argv=None):
     starts = sorted(addr_of[name] for name, _ in FUNCTIONS)
     funcs = discover(Image(code), {"extra_starts": starts, "not_starts": []})
     emit_all(code, funcs, out)
-    write_fixture_c(out / "fixture_image.c", text, starts)
+    write_fixture_c(out / "fixture_image.c", text, starts, addr_of["f_vfp_denorm"])
     print(f"{len(funcs)} functions discovered, {len(starts)} fixtures -> {out}")
     return 0
 

@@ -21,6 +21,7 @@ extern const uint8_t g_fixture_text[];
 extern const size_t g_fixture_text_size;
 extern const uint32_t g_fixture_starts[];
 extern const size_t g_fixture_count;
+extern const uint32_t g_fixture_fz_denorm;
 }
 
 // svc_dispatch stub shared by both paths: deterministic, so a mismatch means a real divergence.
@@ -33,7 +34,6 @@ const uint32_t kScratch = 0x08000000u;
 const uint32_t kScratchSize = 0x2000u;
 const uint32_t kStackTop = kScratch + 0x1000u;
 const uint32_t kSeeds = 200;
-const uint32_t kFzDenormFixture = 0x0010019Cu;  // f_vfp_denorm: VMUL giving a denormal, FZ=1
 
 struct Rng {
     uint64_t s;
@@ -117,6 +117,7 @@ TEST_CASE("all_fixtures_match") {
         MEM_WRITE8(g_fixture_base + i, g_fixture_text[i]);
 
     int mismatches = 0;
+    bool fz_seen = false;
     for (size_t f = 0; f < g_fixture_count; ++f) {
         const uint32_t start = g_fixture_starts[f];
         GuestFunc fn = lookup_func(start);
@@ -143,9 +144,13 @@ TEST_CASE("all_fixtures_match") {
                     std::fprintf(stderr, "MISMATCH fixture 0x%08X seed %u: %s\n", start, seed,
                                  d.c_str());
             }
-            if (start == kFzDenormFixture && seed == 0)
-                CHECK(gen.ctx.vfp.u32[0] == 0u);  // denormal product flushed to zero (FZ=1)
+            if (start == g_fixture_fz_denorm) {
+                fz_seen = true;
+                if (seed == 0)
+                    CHECK(gen.ctx.vfp.u32[0] == 0u);  // denormal product flushed to zero (FZ=1)
+            }
         }
     }
+    REQUIRE(fz_seen);  // the FZ fixture must have run
     CHECK(mismatches == 0);
 }
