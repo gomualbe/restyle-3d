@@ -26,6 +26,7 @@ add_executable(fabstyle_tests
   tests/cpp/memory_test.cpp
   tests/cpp/arm_int_test.cpp
   tests/cpp/arm_v6_vfp_test.cpp
+  tests/cpp/interpreter_test.cpp
   tests/cpp/arm_exec_c_check.c)
 target_include_directories(fabstyle_tests PRIVATE include src ${doctest_SOURCE_DIR})
 target_link_libraries(fabstyle_tests PRIVATE fabstyle_runtime)

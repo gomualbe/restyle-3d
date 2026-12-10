@@ -1,0 +1,30 @@
+#ifndef FABSTYLE_DISPATCH_H
+#define FABSTYLE_DISPATCH_H
+#include <stddef.h>
+#include <stdint.h>
+#include "fabstyle/cpu_context.h"
+#include "fabstyle/arm_exec.h"   /* fab_unimplemented */
+
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+typedef void (*GuestFunc)(CPUContext*);
+typedef struct { uint32_t addr; GuestFunc fn; } FuncEntry;
+
+/* Sorted by addr; provided by generated code (tests provide their own). */
+extern const FuncEntry g_func_table[];
+extern const size_t g_func_count;
+
+GuestFunc lookup_func(uint32_t addr);                      /* binary search, NULL if absent */
+/* Call semantics: runs target until it returns to ctx->r[14]. */
+void dispatch_indirect(CPUContext* ctx, uint32_t target);
+/* Provided by the kernel layer (exe-only), a stub in tests. pc = address of the SVC insn. */
+void svc_dispatch(CPUContext* ctx, uint32_t imm, uint32_t pc);
+/* Thumb target reached: prints "unimplemented: thumb at 0x%08X", exit code 4. */
+void fab_fatal_thumb(uint32_t addr);
+
+#ifdef __cplusplus
+}
+#endif
+#endif
