@@ -10,6 +10,9 @@
 static int fault_probe() {
     if (!fab::mem_init()) return 1;
     fab::fault_install(nullptr);
+    // one entry at the lowest host address: every fault names guest function 0x00100000
+    static const FuncEntry tab[] = {{0x00100000u, reinterpret_cast<GuestFunc>(uintptr_t{1})}};
+    fab::fault_set_func_table(tab, 1);
     volatile uint32_t v = MEM_READ32(0x50000000u);
     (void)v;
     return 0;

@@ -61,6 +61,7 @@ int main(int argc, char** argv)
     }
     if (!fab::mem_init()) return 1;
     fab::fault_install(current_ctx);
+    fab::fault_set_func_table(g_func_table, g_func_count);
     if (!fab::load_code(code, eh, g_ctx)) {
         std::fprintf(stderr, "error: load_code failed\n");
         return 1;
