@@ -1,0 +1,59 @@
+#pragma once
+
+#include <filesystem>
+#include <map>
+#include <string>
+
+namespace fab {
+
+enum class WindowMode { Windowed, Borderless, Fullscreen };
+enum class ScreenLayout { Vertical, Side, LargeSmall, TopOnly };
+enum class Filter { Nearest, Linear };
+enum class ButtonLayout { Positional, ByName };
+enum class GameVariant { En, Jp };
+
+struct VideoConfig {
+    int scale = 2;                                 // 1..8
+    WindowMode window_mode = WindowMode::Windowed;
+    int width = 1200;
+    int height = 720;
+    bool vsync = true;
+    ScreenLayout layout = ScreenLayout::Vertical;
+    Filter filter = Filter::Linear;
+};
+
+struct InputConfig {
+    ButtonLayout button_layout = ButtonLayout::Positional;
+    double deadzone = 0.2;                         // 0..0.9
+    double cursor_speed = 1.0;                     // 0.1..5
+    std::string touch_button = "right_stick_press";
+    std::map<std::string, std::string> keyboard;   // action -> key name (defaults: Task 4)
+    std::map<std::string, std::string> gamepad;    // action -> button name (defaults: Task 4)
+};
+
+struct AudioConfig {
+    int master = 80;  // 0..100
+    int music = 80;
+    int voice = 80;
+    int sfx = 80;
+};
+
+struct GameConfig {
+    GameVariant variant = GameVariant::En;
+};
+
+struct Config {
+    VideoConfig video;
+    InputConfig input;
+    AudioConfig audio;
+    GameConfig game;
+};
+
+// Missing file -> defaults, returns true. Returns false only if the file exists but cannot be read.
+// Unknown keys and sections are ignored; out-of-range numbers are clamped; bad enums/numbers -> default.
+bool load_config(const std::filesystem::path& path, Config& out);
+
+// Writes <path>.tmp then renames over <path>. Returns false (and removes the .tmp) on failure.
+bool save_config(const std::filesystem::path& path, const Config& cfg);
+
+}  // namespace fab

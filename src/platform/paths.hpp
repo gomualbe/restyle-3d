@@ -1,0 +1,30 @@
+#pragma once
+
+#include <filesystem>
+#include <optional>
+
+namespace fab {
+
+struct DataDirs {
+    std::filesystem::path root;
+    std::filesystem::path assets;
+    std::filesystem::path mods;    // mods/ root; title subfolders are created by later tasks
+    std::filesystem::path cache;
+    std::filesystem::path logs;
+    std::filesystem::path saves;
+    std::filesystem::path config_file;
+};
+
+// Portable mode: <exe_dir>/portable.txt exists -> root is <exe_dir>/data.
+// Otherwise root is <user data base>/FabStyle (Linux: fabstyle), where the base is
+// %APPDATA% (Windows), ~/Library/Application Support (macOS) or $XDG_DATA_HOME
+// falling back to ~/.local/share (Linux). Missing directories are created.
+// `user_data_base` replaces the platform base; it exists so tests never touch the real profile.
+DataDirs resolve_data_dirs(const std::filesystem::path& exe_dir,
+                           const std::optional<std::filesystem::path>& user_data_base);
+
+inline DataDirs resolve_data_dirs(const std::filesystem::path& exe_dir) {
+    return resolve_data_dirs(exe_dir, std::nullopt);
+}
+
+}  // namespace fab
