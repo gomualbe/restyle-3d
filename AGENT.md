@@ -16,7 +16,8 @@ Current plan: `docs/superpowers/plans/2026-12-10-plan1-foundation-cpu.md`.
   (`g_mem_base + (uint32_t)addr`).
 
 ## CPU architecture rulings
-- `CPUContext` holds `uint32_t r[16]`, CPSR and VFP state.
+- `CPUContext` holds `uint32_t r[16]`, split NZCVQ and GE flags (no CPSR word), the Thumb flag,
+  FPSCR and VFP state.
 - All instruction semantics live in `include/fabstyle/arm_exec.h` (C11, `static inline`).
   Every helper has the uniform signature `(CPUContext* c, uint32_t insn, uint32_t pc)`.
   `arm_exec_normal(c, insn, pc)` decodes the instruction class and is used by BOTH the
@@ -49,7 +50,7 @@ Current plan: `docs/superpowers/plans/2026-12-10-plan1-foundation-cpu.md`.
   Every command: `.venv\Scripts\python -I ...` (e.g. `-I -m pytest -q`).
 - C/C++ build: CMake + Ninja + clang-cl. `scripts\build.cmd` (locates VS via vswhere, loads
   vcvars64) then `ctest --preset win-clang`. C++ tests use doctest (`tests/cpp`).
-- Coding: C11 for runtime-core and generated code, C++17 for HLE/platform layers.
+- Coding: generated code is C11; the runtime (src/runtime, src/hle, src/platform) is C++17.
   Generated C is split into chunks (max ~500 functions per file).
 
 ## Layout
@@ -58,9 +59,8 @@ Current plan: `docs/superpowers/plans/2026-12-10-plan1-foundation-cpu.md`.
     docs/           design, plans, reverse-engineering notes
     include/        shared headers (fabstyle/*.h: mem, cpu_context, dispatch, arm_exec)
     scripts/        build.cmd
-    tools/extract/  ROM extractor (Python)
-    tools/recomp/   recompiler (Python + Capstone)
-    tools/fabstyle_tools/  the installable Python package
+    tools/fabstyle_tools/  the installable Python package: extract.py (ROM extractor),
+                           variants.py + ips.py (jp/en code images), recomp/ (recompiler, Capstone)
     src/runtime/    memory, context, dispatch, ARM interpreter, kernel, threads
     src/hle/        services (srv, apt, fs, hid, gsp, dsp, y2r, cfg, stubs)
     src/gpu/        PICA200 -> OpenGL

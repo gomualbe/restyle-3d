@@ -1,10 +1,20 @@
 # restyle-3d
 
-Static-recompilation port of the Nintendo 3DS game FabStyle to Windows (SDL2 + OpenGL).
-MIT licensed. No game data, ROM or generated code is ever committed: the user supplies
-their own ROM and extracts it locally.
+Static-recompilation port of the Nintendo 3DS game FabStyle (CTR-P-AFVJ) to Windows (SDL2 + OpenGL).
+MIT licensed. No game data, patch content or generated code is committed.
 
 See `docs/superpowers/specs/` for the design and `AGENT.md` for contributor rules.
+
+## What you provide
+
+- A **decrypted** Japanese dump of CTR-P-AFVJ as `.3ds`/`.cci`, or a decrypted `.cia`.
+  Encrypted NCCH images are rejected.
+- The English patch (FabStyle-English v0.9.5-beta), obtained separately. Copy its contents to
+  `mods/0004000000071D00/romfs/` and `mods/0004000000071D00/exefs/code.ips`.
+
+## Extract
+
+    .venv\Scripts\python -I -m fabstyle_tools.extract "<dump.3ds>" original_assets
 
 ## Build (Windows)
 
@@ -12,6 +22,20 @@ Requires Visual Studio 2022 (clang-cl), CMake >= 3.25 and Ninja on PATH.
 
     scripts\build.cmd
     ctest --preset win-clang
+
+The only preset is `win-clang`. `build\win-clang\fabstyle_jp.exe` is built when
+`original_assets` is extracted. `fabstyle_en.exe` is built only when
+`mods\0004000000071D00\exefs\code.ips` is present.
+
+The list of generated `funcs_NNN.c` chunks is read at configure time. After a recompiler change
+that adds or removes a chunk, run `scripts\build.cmd` a second time.
+
+## Run
+
+    build\win-clang\fabstyle_jp.exe --assets original_assets
+
+Milestone M1 loads the code, runs it up to the first SVC, prints
+`SVC 0x21 at 0x00104B30 ...` and exits 0.
 
 ## Python tools
 
