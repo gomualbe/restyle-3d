@@ -120,7 +120,12 @@
     - `services: list[str]`
   - `ncsd.read_exefs(f, ncch) -> dict[str, bytes]`
   - `romfs.iter_files(f, romfs_offset) -> Iterator[tuple[str, int, int]]` che restituisce `(path, abs_offset, size)`, con path del tipo `/Msg/msgsec000.dat`
-  - `extract.extract(rom: Path, out: Path) -> None`, che scrive `out/exefs/code.bin` (decompresso), `out/exefs/{banner,icon,logo}.bin`, `out/exheader.json` e `out/romfs/...`
+  - `ncsd.locate_ncch(f: BinaryIO) -> int`: restituisce l'offset assoluto della partizione NCCH del programma.
+    - Se a 0x100 c'è il magic `NCSD`, è un `.3ds/.cci` e si usa la partizione 0.
+    - Altrimenti, se `u32@0x0 == 0x2020`, è un `.cia` decriptato. I blocchi sono allineati a 64 byte, nell'ordine header, cert chain, ticket, TMD, content; il content 0 è all'offset `align64(0x2020) + align64(cert) + align64(ticket) + align64(tmd)`, con le dimensioni lette dall'header CIA a 0x08/0x0C/0x10.
+    - In ogni altro caso solleva `ValueError("unsupported dump format")`.
+    - Se l'NCCH trovato non ha NoCrypto, solleva `ValueError("encrypted NCCH not supported")`.
+  - `extract.extract(rom: Path, out: Path) -> None`, che accetta sia `.3ds/.cci` sia `.cia` decriptato e scrive `out/exefs/code.bin` (decompresso), `out/exefs/{banner,icon,logo}.bin`, `out/exheader.json` e `out/romfs/...`
 
 - [ ] **Step 1: Test BLZ con un vettore costruito a mano**
   - `test_blz_literals_only`: costruisce uno stream con soli letterali.
@@ -140,6 +145,8 @@
     - `bss_size == 0x2FEE4`, `stack_size == 0x4000`;
     - `"gsp::Gpu" in services`.
   - `test_romfs_listing`: 3436 file, tra cui `/Msg/msgsec000.dat` e `/Movie/3DS_FAB_OP.moflex`.
+  - `locate_ncch_cia`: un CIA sintetico è composto da header 0x2020 con cert=0xA00, ticket=0x350, tmd=0xB34, seguito da un NCCH finto con magic `NCCH` e product code `CTR-P-AFVJ`. `locate_ncch` restituisce `0x2040 + 0xA00 + 0x380 + 0xB40`.
+  - `locate_ncch_rejects_unknown`: 0x200 byte a zero fanno sollevare `ValueError` con il messaggio "unsupported dump format".
   - `extract_rejects_wrong_product_code`: una copia di header NCCH con product code alterato fa sollevare `ValueError` con un messaggio che contiene `"CTR-P-AFVJ"`.
 - [ ] **Step 3: Verificare che falliscano** — `python -m pytest tests/tools -q`, con fallimenti per import.
 - [ ] **Step 4: Implementare**
