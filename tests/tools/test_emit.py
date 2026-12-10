@@ -57,8 +57,8 @@ def test_fixture_words_disassemble_as_intended():
     first = next(cs.disasm(struct.pack("<I", struct.unpack_from("<I", text, 0)[0]), 0x100000))
     assert (first.mnemonic, first.op_str) == ("mov", "r0, #7")
     assert addr_of["f_ret"] == 0x100000
-    # 33 fixture functions
-    assert len(fixtures.FUNCTIONS) == 33
+    # 35 fixture functions
+    assert len(fixtures.FUNCTIONS) == 35
 
 
 def test_post_indexed_ldr_pc_is_return():
@@ -82,3 +82,36 @@ def test_computed_call_detected_only_with_lr_setter():
     mj = fixtures.assemble()[1]["f_midjump"] + 12       # mov pc, r3
     assert read(mj) == 0xE1A0F003
     assert not is_computed_call(read, mj, "dp_pc")
+
+
+def _emit_fixtures(tmp_path):
+    from fabstyle_tools.recomp.discover import discover
+    from fabstyle_tools.recomp.image import Image
+    code, _text, addr_of = fixtures.build()
+    starts = sorted(addr_of[name] for name, _ in fixtures.FUNCTIONS)
+    funcs = discover(Image(code), {"extra_starts": starts, "not_starts": []})
+    emit_all(code, funcs, tmp_path)
+    return (tmp_path / "funcs_000.c").read_text(encoding="utf-8"), addr_of, funcs
+
+
+def test_local_subroutine_call_becomes_interp_thunk(tmp_path):
+    src, addr_of, _ = _emit_fixtures(tmp_path)
+    a = addr_of["f_localcall"]
+    assert (f"void func_{a:08X}(CPUContext* ctx)\n{{\n"
+            f"    interp_run_c(ctx, 0x{a:08X}u, ctx->r[14]);\n}}") in src
+
+
+def test_known_start_jump_is_not_thunk_and_uses_dispatch_jump(tmp_path):
+    src, addr_of, _ = _emit_fixtures(tmp_path)
+    a = addr_of["f_jr_known"]
+    body = src.split(f"void func_{a:08X}(CPUContext* ctx)", 1)[1].split("\n}\n", 1)[0]
+    assert "dispatch_jump(" in body
+    assert "interp_run_c" not in body
+
+
+def test_lr_setter_detection():
+    from fabstyle_tools.recomp.classify import is_lr_pc_setter
+    assert is_lr_pc_setter(0xE28FE004)      # add lr, pc, #4
+    assert is_lr_pc_setter(0xE1A0E00F)      # mov lr, pc
+    assert not is_lr_pc_setter(0xE1A0E001)  # mov lr, r1
+    assert not is_lr_pc_setter(0xE59FE000)  # ldr lr, [pc]

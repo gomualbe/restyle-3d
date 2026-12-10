@@ -23,6 +23,8 @@ void dispatch_indirect(CPUContext* ctx, uint32_t target);
  * entry of the calling function. A registered target is called (tail call; it returns to the
  * current r14). Otherwise the target is interpreted until pc == lr0 with r13 == sp0. */
 void dispatch_jump(CPUContext* ctx, uint32_t target, uint32_t lr0, uint32_t sp0);
+/* Interpreter entry for thunked functions: runs from pc until pc == stop_pc. */
+void interp_run_c(CPUContext* ctx, uint32_t pc, uint32_t stop_pc);
 /* Provided by the kernel layer (exe-only), a stub in tests. pc = address of the SVC insn. */
 void svc_dispatch(CPUContext* ctx, uint32_t imm, uint32_t pc);
 /* Thumb target reached: prints "unimplemented: thumb at 0x%08X", exit code 4. */

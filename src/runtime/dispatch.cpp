@@ -26,12 +26,22 @@ extern "C" void dispatch_indirect(CPUContext* ctx, uint32_t target)
     fab::interp_run(ctx, a, ctx->r[14]);
 }
 
+extern "C" void interp_run_c(CPUContext* ctx, uint32_t pc, uint32_t stop_pc)
+{
+    fab::interp_run(ctx, pc, stop_pc);
+}
+
 extern "C" void dispatch_jump(CPUContext* ctx, uint32_t target, uint32_t lr0, uint32_t sp0)
 {
+    if (target == lr0 && ctx->r[13] == sp0) return;   // plain return to the entry continuation
     const uint32_t a = target & ~1u;
     if (target & 1u) fab_fatal_thumb(a);
-    if (GuestFunc fn = lookup_func(a)) {   // tail call: the callee returns to the current r14
+    if (GuestFunc fn = lookup_func(a)) {
+        // jump to a real start; if it returns to an in-function continuation (r14 != lr0),
+        // or with the stack moved, finish that continuation in the interpreter
+        const uint32_t ret = ctx->r[14];
         fn(ctx);
+        if (ret != lr0 || ctx->r[13] != sp0) fab::interp_run_until(ctx, ret, lr0, sp0);
         return;
     }
     static std::unordered_set<uint32_t> seen;

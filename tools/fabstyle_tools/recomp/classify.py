@@ -183,3 +183,35 @@ def is_computed_call(read_word, a: int, kind: str) -> bool:
         if may_write_lr(w):
             return False
     return False
+
+
+def is_lr_pc_setter(w: int) -> bool:
+    """True if w is a data-processing write to LR of a PC-relative value (add lr,pc,#imm / mov lr,pc)."""
+    return ((w >> 26) & 3) == 0 and ((w >> 12) & 15) == 14 and reads_pc(w)
+
+
+def has_lr_local_call(insns: dict, read_word) -> bool:
+    """True if some PC write that is not a computed call is preceded, in its basic block, by an LR
+    setter: a local subroutine call (add lr,pc,#4 ; b sub) whose continuation is in this function."""
+    for a in insns:
+        kind = insns[a].kind
+        if kind not in ("b", "ret", "bx", "dp_pc", "ldr_pc", "ldm_pc"):
+            continue
+        try:
+            if is_computed_call(read_word, a, kind):
+                continue
+        except ValueError:
+            continue
+        for i in range(1, 17):
+            s = a - 4 * i
+            try:
+                w = read_word(s)
+            except ValueError:
+                break
+            if classify(s, w).kind in BLOCK_END:
+                break
+            if is_lr_pc_setter(w):
+                return True
+            if may_write_lr(w):
+                break
+    return False

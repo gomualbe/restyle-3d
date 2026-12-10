@@ -7,7 +7,7 @@ import hashlib
 import json
 from pathlib import Path
 
-from .classify import is_computed_call
+from .classify import has_lr_local_call, is_computed_call
 from .discover import Function
 from .image import Image
 
@@ -199,8 +199,16 @@ FILE_HEADER = ('#include "funcs.h"\n#include "fabstyle/arm_exec.h"\n#include "fa
                '#else\n#define FAB_COMPILER_BARRIER() ((void)0)\n#endif\n\n')
 
 
-def func_text(f: Function, known: set, call_at) -> str:
-    """Full C definition of one guest function."""
+def thunk_text(a: int) -> str:
+    """Interpreter thunk: run the function from its start until it returns to r14."""
+    return (f"void func_{a:08X}(CPUContext* ctx)\n{{\n"
+            f"    interp_run_c(ctx, 0x{a:08X}u, ctx->r[14]);\n}}\n")
+
+
+def func_text(f: Function, known: set, call_at, thunk: bool = False) -> str:
+    """Full C definition of one guest function (an interpreter thunk when `thunk`)."""
+    if thunk:
+        return thunk_text(f.start)
     lines = body_lines(f, known, call_at)
     if any("dispatch_jump(" in ln for ln in lines):
         lines = ["const uint32_t lr0 = ctx->r[14], sp0 = ctx->r[13];"] + lines
@@ -224,9 +232,13 @@ def emit_all(code: bytes, funcs: dict, out_dir) -> dict:
     def call_at(a, kind):
         return is_computed_call(img.word, a, kind)
 
+    def is_thunk(s):
+        return has_lr_local_call(funcs[s].insns, img.word)
+
     protos = []
     for n, chunk in enumerate(split_chunks(starts)):
-        text = FILE_HEADER + "\n".join(func_text(funcs[s], known, call_at) for s in chunk)
+        text = FILE_HEADER + "\n".join(func_text(funcs[s], known, call_at, is_thunk(s))
+                                       for s in chunk)
         (out_dir / f"funcs_{n:03d}.c").write_text(text, encoding="utf-8")
         protos += [f"void func_{s:08X}(CPUContext* ctx);" for s in chunk]
     header = ('#ifndef FABSTYLE_FUNCS_H\n#define FABSTYLE_FUNCS_H\n'
@@ -241,6 +253,7 @@ def emit_all(code: bytes, funcs: dict, out_dir) -> dict:
     manifest = {
         "code_sha256": hashlib.sha256(code).hexdigest(),
         "function_count": len(starts),
+        "thunks": [f"0x{s:08X}" for s in starts if is_thunk(s)],
         "jump_tables": {f"0x{a:08X}": [f"0x{t:08X}" for t in ts]
                         for f in funcs.values() for a, ts in f.jump_tables.items()},
     }

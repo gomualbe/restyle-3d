@@ -130,6 +130,15 @@ FUNCTIONS = [
     ("f_midjump", [PUSH(0x4010), dp_imm(2, 13, 13, 8), ("LDRLIT", 3, "lit.mj"),
                    dp_reg(13, 15, 0, 3), ("L", "mj.target"), dp_imm(4, 13, 13, 8), POP(0x8010),
                    ("L", "lit.mj"), ("LIT", "mj.target")]),
+    # local subroutine call: add lr,pc,#4 ; b sub ; dead word ; continuation (lr = pc+12)
+    ("f_localcall", [PUSH(0x4010), dp_imm(4, 14, 15, 4), ("B", AL, "lc.sub"), MOV(0, 0x77),
+                     ("L", "lc.cont"), ADDI(0, 0, 1), POP(0x8010),
+                     ("L", "lc.sub"), MOV(1, 3), BX(14)]),
+    # computed jump to a real start (f_add3) while r14 is an in-function continuation (not lr0)
+    ("f_jr_known", [PUSH(0x4010), ("LDRLIT", 3, "lit.jk"), ("LDRLIT", 14, "lit.cont"),
+                    dp_reg(13, 15, 0, 3), ("L", "jk.cont"), MOV(0, 0x33), POP(0x8010),
+                    ("L", "lit.jk"), ("LIT", "f_add3"),
+                    ("L", "lit.cont"), ("LIT", "jk.cont")]),
 ]
 
 
