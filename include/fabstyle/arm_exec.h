@@ -682,57 +682,76 @@ static inline void arm_exec_cp15(CPUContext* c, uint32_t insn, uint32_t pc)
     fab_unimplemented(insn);
 }
 
+/* Single source of truth for the class decode. arm_exec_normal and the recompiler's helper_for
+ * (tools/fabstyle_tools/recomp/emit.py) must agree; tests/tools/test_arm_class.py checks it. */
+enum ArmInsnClass {
+    ARM_CLS_UNIMPL, ARM_CLS_EXCL, ARM_CLS_PLD_NOP, ARM_CLS_DATAPROC, ARM_CLS_MULTIPLY,
+    ARM_CLS_MISC, ARM_CLS_MEDIA, ARM_CLS_LDST, ARM_CLS_LDSTM, ARM_CLS_VFP, ARM_CLS_CP15
+};
+
+static inline enum ArmInsnClass arm_class_of(uint32_t insn)
+{
+    if ((insn >> 28) == 0xF) {
+        if (insn == 0xF57FF01Fu) return ARM_CLS_EXCL;
+        if ((insn & 0xFF70F000u) == 0xF550F000u || (insn & 0xFF70F010u) == 0xF750F000u)
+            return ARM_CLS_PLD_NOP;
+        return ARM_CLS_UNIMPL;
+    }
+    switch ((insn >> 25) & 7u) {
+    case 0:
+        if ((insn & 0x90u) == 0x90u) {
+            if ((insn & 0x0F8000F0u) == 0x00000090u || (insn & 0x0F8000F0u) == 0x00800090u)
+                return ARM_CLS_MULTIPLY;
+            if ((insn & 0x0FB00FF0u) == 0x01000090u) return ARM_CLS_MISC;     /* SWP */
+            if ((insn & 0x0F800FF0u) == 0x01800F90u || (insn & 0x0F900FFFu) == 0x01900F9Fu)
+                return ARM_CLS_EXCL;
+            if (insn & 0x60u) return ARM_CLS_LDST;                              /* LDRH.. */
+            return ARM_CLS_UNIMPL;
+        } else if ((insn & 0x0F900000u) == 0x01000000u) {                       /* misc space */
+            uint32_t s;
+            if (insn & 0x80u) return ARM_CLS_MULTIPLY;                          /* SMLAxy.. */
+            s = (insn >> 4) & 7u;
+            if (s == 0u || s == 1u) return ARM_CLS_MISC;                        /* MRS/MSR/CLZ */
+            if (s == 5u) return ARM_CLS_MEDIA;                                  /* QADD.. */
+            return ARM_CLS_UNIMPL;                                              /* BX/BLX/BKPT */
+        }
+        return ARM_CLS_DATAPROC;
+    case 1:
+        if ((insn & 0x0F900000u) == 0x03000000u) {
+            if ((insn & 0x0FB00000u) == 0x03200000u) return ARM_CLS_MISC;
+            return ARM_CLS_UNIMPL;
+        }
+        return ARM_CLS_DATAPROC;
+    case 2: return ARM_CLS_LDST;
+    case 3: return (insn & 0x10u) ? ARM_CLS_MEDIA : ARM_CLS_LDST;
+    case 4: return ARM_CLS_LDSTM;
+    case 5: return ARM_CLS_UNIMPL;                                              /* B / BL */
+    case 6: return ARM_CLS_VFP;
+    default:
+        if (insn & (1u << 24)) return ARM_CLS_UNIMPL;                           /* SVC */
+        if (((insn >> 8) & 0xFu) == 0xFu) return ARM_CLS_CP15;
+        return ARM_CLS_VFP;
+    }
+}
+
 /* ---- instruction-class dispatch ----
  * Executes one non-control-flow ARM instruction whose condition has already passed. B/BL/BLX/BX/SVC
  * and anything unclassified go to fab_unimplemented. With a constant insn, clang folds the switch
  * down to a single helper call. */
 static inline void arm_exec_normal(CPUContext* c, uint32_t insn, uint32_t pc)
 {
-    if ((insn >> 28) == 0xFu) {                     /* unconditional space */
-        if (insn == 0xF57FF01Fu) arm_exec_excl(c, insn, pc);                      /* CLREX */
-        else if ((insn & 0xFF70F000u) == 0xF550F000u) { /* PLD [Rn, #imm]: hint */ }
-        else if ((insn & 0xFF70F010u) == 0xF750F000u) { /* PLD [Rn, Rm...]: hint */ }
-        else fab_unimplemented(insn);
-        return;
-    }
-    switch ((insn >> 25) & 7u) {
-    case 0:
-        if ((insn & 0x90u) == 0x90u) {              /* bit 7 and bit 4 set */
-            if ((insn & 0x0F8000F0u) == 0x00000090u || (insn & 0x0F8000F0u) == 0x00800090u)
-                arm_exec_multiply(c, insn, pc);
-            else if ((insn & 0x0FB00FF0u) == 0x01000090u) arm_exec_misc(c, insn, pc);    /* SWP */
-            else if ((insn & 0x0F800FF0u) == 0x01800F90u || (insn & 0x0F900FFFu) == 0x01900F9Fu)
-                arm_exec_excl(c, insn, pc);
-            else if (insn & 0x60u) arm_exec_ldst(c, insn, pc);                           /* LDRH.. */
-            else fab_unimplemented(insn);
-        } else if ((insn & 0x0F900000u) == 0x01000000u) {   /* miscellaneous space */
-            if (insn & 0x80u) arm_exec_multiply(c, insn, pc);                            /* SMLAxy.. */
-            else switch ((insn >> 4) & 7u) {
-            case 0: case 1: arm_exec_misc(c, insn, pc); break;                           /* MRS/MSR/CLZ */
-            case 5: arm_exec_media(c, insn, pc); break;                                  /* QADD.. */
-            default: fab_unimplemented(insn);                                            /* BX/BLX/BKPT */
-            }
-        } else arm_exec_dataproc(c, insn, pc);
-        return;
-    case 1:
-        if ((insn & 0x0F900000u) == 0x03000000u) {          /* MSR immediate / hints / MOVW,MOVT */
-            if ((insn & 0x0FB00000u) == 0x03200000u) arm_exec_misc(c, insn, pc);
-            else fab_unimplemented(insn);
-        } else arm_exec_dataproc(c, insn, pc);
-        return;
-    case 2: arm_exec_ldst(c, insn, pc); return;
-    case 3:
-        if (insn & 0x10u) arm_exec_media(c, insn, pc);
-        else arm_exec_ldst(c, insn, pc);
-        return;
-    case 4: arm_exec_ldstm(c, insn, pc); return;
-    case 5: fab_unimplemented(insn); return;               /* B / BL */
-    case 6: arm_exec_vfp(c, insn, pc); return;             /* checks the coprocessor number */
-    default:                                               /* 7 */
-        if (insn & (1u << 24)) fab_unimplemented(insn);    /* SVC */
-        else if (((insn >> 8) & 0xFu) == 0xFu) arm_exec_cp15(c, insn, pc);
-        else arm_exec_vfp(c, insn, pc);
-        return;
+    switch (arm_class_of(insn)) {
+    case ARM_CLS_EXCL:     arm_exec_excl(c, insn, pc); return;
+    case ARM_CLS_PLD_NOP:  return;                                              /* PLD: hint */
+    case ARM_CLS_DATAPROC: arm_exec_dataproc(c, insn, pc); return;
+    case ARM_CLS_MULTIPLY: arm_exec_multiply(c, insn, pc); return;
+    case ARM_CLS_MISC:     arm_exec_misc(c, insn, pc); return;
+    case ARM_CLS_MEDIA:    arm_exec_media(c, insn, pc); return;
+    case ARM_CLS_LDST:     arm_exec_ldst(c, insn, pc); return;
+    case ARM_CLS_LDSTM:    arm_exec_ldstm(c, insn, pc); return;
+    case ARM_CLS_VFP:      arm_exec_vfp(c, insn, pc); return;
+    case ARM_CLS_CP15:     arm_exec_cp15(c, insn, pc); return;
+    default:               fab_unimplemented(insn); return;                     /* ARM_CLS_UNIMPL */
     }
 }
 #ifdef __cplusplus

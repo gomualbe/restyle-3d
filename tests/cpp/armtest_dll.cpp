@@ -32,6 +32,8 @@ extern "C" {
 __declspec(dllexport) uint32_t at_scratch_size(void) { return kScratchSize; }
 __declspec(dllexport) uint32_t at_ctx_size(void) { return (uint32_t)sizeof(CPUContext); }
 __declspec(dllexport) int at_last_unimplemented(void) { return g_unimpl; }
+// ArmInsnClass value of a word (the decode shared with arm_exec_normal)
+__declspec(dllexport) int at_class_of(uint32_t insn) { return (int)arm_class_of(insn); }
 
 __declspec(dllexport) void at_step(CPUContext* c, uint32_t insn, uint8_t* scratch, uint32_t scratch_addr)
 {
