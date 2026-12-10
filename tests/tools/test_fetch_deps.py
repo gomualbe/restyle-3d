@@ -1,0 +1,94 @@
+"""Tests for scripts/fetch_deps.py and deps/versions.json (pinned third-party artifacts)."""
+import functools
+import hashlib
+import importlib.util
+import json
+import re
+import threading
+import zipfile
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+
+import pytest
+
+REPO = Path(__file__).resolve().parents[2]
+ALLOWED = {"MIT", "BSD-2-Clause", "BSD-3-Clause", "Zlib", "BSL-1.0", "Apache-2.0",
+           "Apache-2.0 WITH LLVM-exception", "PSF-2.0", "ZPL-2.1", "LicenseRef-public-domain"}
+REQUIRED = {"name", "version", "url", "sha256", "license", "license_file"}
+
+
+def load_fetch_module():
+    spec = importlib.util.spec_from_file_location("fetch_deps", REPO / "scripts" / "fetch_deps.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+@pytest.fixture
+def served(tmp_path):
+    """Serve tmp_path/www on 127.0.0.1 and yield (base_url, www_dir)."""
+    www = tmp_path / "www"
+    www.mkdir()
+
+    class Quiet(SimpleHTTPRequestHandler):
+        def log_message(self, *args):
+            pass
+
+    handler = functools.partial(Quiet, directory=str(www))
+    server = ThreadingHTTPServer(("127.0.0.1", 0), handler)
+    thread = threading.Thread(target=server.serve_forever, daemon=True)
+    thread.start()
+    try:
+        yield f"http://127.0.0.1:{server.server_address[1]}", www
+    finally:
+        server.shutdown()
+        server.server_close()
+
+
+def make_zip(path: Path) -> str:
+    with zipfile.ZipFile(path, "w") as z:
+        z.writestr("pkg-1.0/hello.txt", "hi\n")
+        z.writestr("pkg-1.0/LICENSE.txt", "MIT\n")
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def entry_for(base, name, sha, fname):
+    return {"name": name, "version": "1.0", "url": f"{base}/{fname}", "sha256": sha,
+            "license": "MIT", "license_file": "LICENSE.txt"}
+
+
+def test_fetch_rejects_hash_mismatch(served, tmp_path):
+    base, www = served
+    make_zip(www / "pkg.zip")
+    fd = load_fetch_module()
+    dest = tmp_path / "third_party" / "pkg"
+    entry = entry_for(base, "pkg", "0" * 64, "pkg.zip")
+    with pytest.raises(fd.FetchError):
+        fd.fetch(entry, dest)
+    assert not dest.exists()
+    assert not list(dest.parent.glob("*.part"))
+
+
+def test_fetch_extracts_zip_atomically(served, tmp_path):
+    base, www = served
+    sha = make_zip(www / "pkg.zip")
+    fd = load_fetch_module()
+    parent = tmp_path / "third_party"
+    dest = parent / "pkg"
+    result = fd.fetch(entry_for(base, "pkg", sha, "pkg.zip"), dest)
+    assert Path(result) == dest
+    assert (dest / "hello.txt").read_text() == "hi\n"  # single common root stripped
+    assert (dest / "LICENSE.txt").exists()
+    assert not list(parent.glob("*.part"))
+
+
+def test_versions_json_complete():
+    data = json.loads((REPO / "deps" / "versions.json").read_text(encoding="utf-8"))
+    entries = data["artifacts"] if isinstance(data, dict) else data
+    names = {e["name"] for e in entries}
+    assert {"llvm-mingw", "sdl3", "imgui", "cpython-embed", "capstone"} <= names
+    for e in entries:
+        assert REQUIRED <= set(e), e["name"]
+        assert re.fullmatch(r"[0-9a-f]{64}", e["sha256"]), e["name"]
+        assert e["license"] in ALLOWED, e["name"]
+        assert e["url"].startswith("https://"), e["name"]

@@ -1,0 +1,160 @@
+"""Fetch the pinned third-party artifacts listed in deps/versions.json into third_party/<name>/.
+
+Usage: .venv/Scripts/python -I scripts/fetch_deps.py [--only name,name,...] [--dest DIR]
+
+Each artifact is downloaded to a .part file, verified against its pinned SHA-256, extracted
+into a staging directory (single common archive root stripped) and renamed into place, so a
+failed fetch never leaves a partial target behind.
+"""
+import argparse
+import hashlib
+import json
+import os
+import shutil
+import sys
+import urllib.request
+import zipfile
+from pathlib import Path
+
+REPO = Path(__file__).resolve().parents[1]
+VERSIONS = REPO / "deps" / "versions.json"
+MARKER = ".sha256"
+
+
+class FetchError(RuntimeError):
+    pass
+
+
+def sha256_file(path: Path) -> str:
+    digest = hashlib.sha256()
+    with open(path, "rb") as handle:
+        while chunk := handle.read(1024 * 1024):
+            digest.update(chunk)
+    return digest.hexdigest()
+
+
+def extract_zip(archive: Path, dest: Path) -> None:
+    with zipfile.ZipFile(archive) as zf:
+        names = [n for n in zf.namelist() if n]
+
+        root = None
+        if names and all("/" in n for n in names):
+            firsts = {n.split("/", 1)[0] + "/" for n in names}
+            if len(firsts) == 1:
+                root = next(iter(firsts))
+
+        dest.mkdir(parents=True, exist_ok=True)
+        dest_resolved = Path(os.path.realpath(dest))
+
+        for info in zf.infolist():
+            name = info.filename
+            if not name or info.is_dir() or name.endswith("/"):
+                continue
+
+            stripped = name[len(root):] if root is not None else name
+            if not stripped:
+                continue
+
+            target = Path(os.path.realpath(dest / stripped))
+            if target != dest_resolved and dest_resolved not in target.parents:
+                raise ValueError(f"Zip slip detected: {name!r}")
+
+            target.parent.mkdir(parents=True, exist_ok=True)
+            with zf.open(info) as src, open(target, "wb") as out:
+                while True:
+                    chunk = src.read(65536)
+                    if not chunk:
+                        break
+                    out.write(chunk)
+
+
+def download(url: str, part: Path) -> None:
+    req = urllib.request.Request(url, headers={"User-Agent": "fabstyle-fetch-deps/1"})
+    try:
+        with urllib.request.urlopen(req, timeout=120) as resp, open(part, "wb") as fh:
+            while True:
+                chunk = resp.read(1024 * 1024)
+                if not chunk:
+                    break
+                fh.write(chunk)
+    except BaseException:
+        try:
+            part.unlink()
+        except FileNotFoundError:
+            pass
+        raise
+
+
+def fetch(entry: dict, dest: Path) -> Path:
+    """Download, verify and extract one artifact into dest; returns dest."""
+    dest = Path(dest)
+    parent = dest.parent
+    parent.mkdir(parents=True, exist_ok=True)
+    want = entry["sha256"].lower()
+
+    marker = dest / MARKER
+    if marker.exists() and marker.read_text(encoding="ascii").strip() == want:
+        return dest
+
+    url = entry["url"]
+    if not (url.endswith(".zip") or url.endswith(".whl")):
+        raise FetchError(f"{entry['name']}: unsupported archive type: {url}")
+
+    part = parent / (dest.name + ".download.part")
+    staging = parent / (dest.name + ".staging")
+    try:
+        download(url, part)
+    except Exception as exc:
+        raise FetchError(f"{entry['name']}: download failed: {exc}") from exc
+
+    try:
+        got = sha256_file(part)
+        if got != want:
+            raise FetchError(f"{entry['name']}: sha256 mismatch: got {got}, pinned {want}")
+        if staging.exists():
+            shutil.rmtree(staging)
+        extract_zip(part, staging)
+        (staging / MARKER).write_text(want + "\n", encoding="ascii")
+        if dest.exists():
+            shutil.rmtree(dest)
+        staging.rename(dest)
+    except BaseException:
+        shutil.rmtree(staging, ignore_errors=True)
+        raise
+    finally:
+        part.unlink(missing_ok=True)
+    return dest
+
+
+def load_entries() -> list:
+    data = json.loads(VERSIONS.read_text(encoding="utf-8"))
+    return data["artifacts"] if isinstance(data, dict) else data
+
+
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    ap.add_argument("--only", default="", help="comma-separated artifact names")
+    ap.add_argument("--dest", default=str(REPO / "third_party"))
+    args = ap.parse_args(argv)
+
+    entries = load_entries()
+    wanted = {n for n in args.only.split(",") if n}
+    known = {e["name"] for e in entries}
+    if wanted - known:
+        print(f"unknown artifact(s): {sorted(wanted - known)}", file=sys.stderr)
+        return 2
+    dest_root = Path(args.dest)
+    for entry in entries:
+        if wanted and entry["name"] not in wanted:
+            continue
+        try:
+            target = fetch(entry, dest_root / entry["name"])
+        except FetchError as exc:
+            print(f"error: {exc}", file=sys.stderr)
+            return 1
+        print(f"{entry['name']} {entry['version']} -> {target}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

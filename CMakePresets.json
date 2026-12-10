@@ -10,15 +10,35 @@
         "CMAKE_CXX_COMPILER": "clang-cl",
         "CMAKE_BUILD_TYPE": "RelWithDebInfo"
       }
+    },
+    {
+      "name": "win-mingw",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/win-mingw",
+      "cacheVariables": {
+        "CMAKE_C_COMPILER": "${sourceDir}/third_party/llvm-mingw/bin/clang.exe",
+        "CMAKE_CXX_COMPILER": "${sourceDir}/third_party/llvm-mingw/bin/clang++.exe",
+        "CMAKE_BUILD_TYPE": "RelWithDebInfo",
+        "CMAKE_EXE_LINKER_FLAGS": "-static",
+        "CMAKE_SHARED_LINKER_FLAGS": "-static",
+        "CMAKE_C_FLAGS": "--target=x86_64-w64-windows-gnu",
+        "CMAKE_CXX_FLAGS": "--target=x86_64-w64-windows-gnu"
+      }
     }
   ],
   "buildPresets": [
-    { "name": "win-clang", "configurePreset": "win-clang" }
+    { "name": "win-clang", "configurePreset": "win-clang" },
+    { "name": "win-mingw", "configurePreset": "win-mingw" }
   ],
   "testPresets": [
     {
       "name": "win-clang",
       "configurePreset": "win-clang",
+      "output": { "outputOnFailure": true }
+    },
+    {
+      "name": "win-mingw",
+      "configurePreset": "win-mingw",
       "output": { "outputOnFailure": true }
     }
   ]
