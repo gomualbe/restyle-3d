@@ -1,4 +1,5 @@
 """ROM extractor CLI: python -I -m fabstyle_tools.extract <rom.3ds|cia> <out_dir>"""
+import hashlib
 import json
 import sys
 from pathlib import Path
@@ -6,6 +7,8 @@ from pathlib import Path
 from . import blz, ncsd, romfs
 
 PRODUCT_CODE = "CTR-P-AFVJ"
+CODE_LENGTH = 0x1C9000
+CODE_SHA256 = "584ff53761d99437638c19dc3dcbff84a4832c0f4211b0e2befdfef5e4348375"
 CHUNK = 1 << 20
 
 
@@ -18,11 +21,17 @@ def extract(rom: Path, out: Path) -> None:
                 f"unexpected product code {ncch.product_code!r}, expected {PRODUCT_CODE}")
         exh = ncsd.parse_exheader(ncch.exheader)
         exefs = ncsd.read_exefs(f, ncch)
-        efs_dir = out / "exefs"
-        efs_dir.mkdir(parents=True, exist_ok=True)
         code = exefs[".code"]
         if exh["code_compressed"]:
             code = blz.decompress(code)
+        found = hashlib.sha256(code).hexdigest()
+        if len(code) != CODE_LENGTH or found != CODE_SHA256:
+            raise ValueError(
+                f"code.bin mismatch (modified or patched ROM?): found length "
+                f"{len(code):#x} sha256 {found}, expected length {CODE_LENGTH:#x} "
+                f"sha256 {CODE_SHA256}")
+        efs_dir = out / "exefs"
+        efs_dir.mkdir(parents=True, exist_ok=True)
         (efs_dir / "code.bin").write_bytes(code)
         for name in ("banner", "icon", "logo"):
             if name in exefs:

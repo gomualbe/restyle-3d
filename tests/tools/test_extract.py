@@ -92,3 +92,14 @@ def test_romfs_listing(rom):
     assert len(files) == 3436
     assert "/Msg/msgsec000.dat" in files
     assert "/Movie/3DS_FAB_OP.moflex" in files
+
+
+def test_extract_rejects_wrong_code_hash(rom_path, tmp_path, monkeypatch):
+    from fabstyle_tools import extract as ex
+    assert ex.CODE_SHA256.startswith("584ff537")
+    monkeypatch.setattr(ex, "CODE_SHA256", "0" * 64)
+    out = tmp_path / "out"
+    with pytest.raises(ValueError, match="584ff537") as e:
+        ex.extract(rom_path, out)
+    assert "0" * 64 in str(e.value) or "expected" in str(e.value)
+    assert not out.exists()
