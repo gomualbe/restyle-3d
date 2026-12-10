@@ -201,7 +201,7 @@ def _vfp_templates():
     for g in (0x0, 0x1, 0x2, 0x3, 0x8):                      # mac family, mul, add/sub, div
         for sz in (0, 1):
             out.append((0x0E000A00 | g << 20 | sz << 8, 0x0FB00F10))
-    for opc2 in (0x0, 0x1, 0x4, 0x5, 0x7, 0x8, 0xC, 0xD, 0xA, 0xB, 0xE, 0xF):   # extension space
+    for opc2 in (0x0, 0x1, 0x4, 0x5, 0x7, 0x8, 0xC, 0xD):   # extension space (fixed-point/imm are VFPv3)
         for sz in (0, 1):
             out.append((0x0EB00A00 | opc2 << 16 | sz << 8, 0x0FBF0F10))
     out.append((0x0E000A10, 0x0FE00F7F))                     # vmov Sn <-> Rt
@@ -282,8 +282,24 @@ def accept(cls, d):
     if cls == "vfp":
         if BAD_VREG.search(d.op_str) or "f16" in d.mnemonic or d.mnemonic.startswith(("vcvtb", "vcvtt")):
             return False
+        if is_vfpv3_only(d):
+            return False
         return base.startswith(VFP_ARITH)
     return False
+
+
+def is_vfpv3_only(d):
+    """Fixed-point VCVT and VMOV #imm exist only in VFPv3: ARM1176 (unicorn) raises undefined."""
+    base = d.mnemonic.split(".")[0]
+    return "#" in d.op_str and base.startswith(("vcvt", "vmov"))
+
+
+def vldm_range_ok(w):
+    """Register list must stay inside s0-s31 / d0-d15 (otherwise UNPREDICTABLE; unicorn faults)."""
+    imm8, vd4, D, dbl = w & 0xFF, (w >> 12) & 0xF, (w >> 22) & 1, (w >> 8) & 1
+    if dbl:
+        return not D and imm8 % 2 == 0 and imm8 > 0 and vd4 + imm8 // 2 <= 16
+    return imm8 > 0 and ((vd4 << 1) | D) + imm8 <= 32
 
 
 def accept_ldst(d):
@@ -339,6 +355,8 @@ def accept_ldst(d):
             return False
     else:                                          # VFP
         if BAD_VREG.search(d.op_str):
+            return False
+        if not ((w >> 24) & 1 and not wb_bit) and not vldm_range_ok(w):
             return False
         if wb and rn == 15:
             return False
@@ -409,9 +427,16 @@ def compare(insn, d, ours, ref):
     return diffs
 
 
+# unicorn faults are tolerated ONLY for these families (ARM1176 is VFPv2; none are generated any more,
+# the allowlist is a safety net that must stay empty in practice).
+def fault_allowed(d):
+    return is_vfpv3_only(d)
+
+
 def run_class(dll, uc, cls, rng, md, n, ldst_setup=None):
     stats = {"cases": 0, "unimpl": 0, "uc_fault": 0}
     discrepancies, unimpl_list, fault_list = [], {}, {}
+    disallowed_faults = []
     for insn, d in gen_class(cls, rng, md, n):
         st = rand_state(rng)
         mem = bytearray(rng.getrandbits(8) for _ in range(0x3000))
@@ -421,6 +446,8 @@ def run_class(dll, uc, cls, rng, md, n, ldst_setup=None):
             ref = uc_run(uc, insn, st, mem)
         except UcError as e:
             stats["uc_fault"] += 1
+            if not fault_allowed(d):
+                disallowed_faults.append(f"{insn:08x} {d.mnemonic} {d.op_str}: {e}")
             fault_list.setdefault(d.mnemonic, []).append(f"{insn:08x} {d.mnemonic} {d.op_str}: {e}")
             continue
         ours = our_run(dll, insn, st, mem)
@@ -434,6 +461,7 @@ def run_class(dll, uc, cls, rng, md, n, ldst_setup=None):
             discrepancies.append(f"{insn:08x} {d.mnemonic} {d.op_str}\n    state={st['r'][:8]}... "
                                  f"flags={st['n']}{st['z']}{st['c']}{st['v']}{st['q']} ge={st['ge']:x} "
                                  f"fpscr={st['fpscr']:#x}\n    " + "\n    ".join(diffs))
+    stats["bad_faults"] = disallowed_faults
     return stats, discrepancies, unimpl_list, fault_list
 
 
@@ -460,4 +488,8 @@ def test_oracle_class(env, cls, capsys):
             fam.setdefault(k.split(".")[0][:4] + (" #imm" if "#" in v[0].split(":")[0] else ""), []).extend(v)
         for k, v in sorted(fam.items()):
             print(f"[oracle]   unicorn-undefined {k}: {len(v)} e.g. {v[0][:90]}")
+    assert not unimpl, f"generated encodings we do not implement: {unimpl}"
+    assert not stats["bad_faults"], "unicorn faulted outside the allowlist:\n" + "\n".join(stats["bad_faults"][:5])
+    assert stats["cases"] >= 1500 and stats["cases"] >= 0.9 * CASES_PER_CLASS, \
+        f"only {stats['cases']} of {CASES_PER_CLASS} cases compared"
     assert not disc, f"{len(disc)} discrepancies, first:\n" + "\n".join(disc[:5])

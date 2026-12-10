@@ -610,15 +610,16 @@ static inline void arm_exec_media(CPUContext* c, uint32_t insn, uint32_t pc)
             return;
         }
         if (op == 5u) {                                      /* SMMUL/SMMLA/SMMLS */
-            int64_t prod = (int64_t)(int32_t)rnn * (int64_t)(int32_t)rmm;
+            /* all in uint64_t: the accumulate/round steps wrap modulo 2^64 (no signed overflow) */
+            uint64_t prod = (uint64_t)((int64_t)(int32_t)rnn * (int64_t)(int32_t)rmm);
             uint32_t ra = lo_i, kind = (insn >> 6) & 3u;
-            int64_t acc = (ra == 15u) ? 0 : (int64_t)((uint64_t)c->r[ra] << 32);
-            int64_t r;
+            uint64_t acc = (ra == 15u) ? 0u : ((uint64_t)c->r[ra] << 32);
+            uint64_t r;
             if (kind == 0u) r = acc + prod;
             else if (kind == 3u) r = acc - prod;
             else { fab_unimplemented(insn); return; }
-            if (insn & (1u << 5)) r += (int64_t)0x80000000ll;
-            c->r[hi_i] = (uint32_t)((uint64_t)r >> 32);
+            if (insn & (1u << 5)) r += 0x80000000u;
+            c->r[hi_i] = (uint32_t)(r >> 32);
             return;
         }
     }

@@ -31,30 +31,15 @@ static inline FP_U FN(nan2)(const CPUContext* c, FP_U a, FP_U b)
     return (c->fpscr & VFP_DN) ? (FP_U)FP_DNAN : r;
 }
 
-/* op: 0 add, 1 sub, 2 mul, 3 div, 4 sqrt. rmode 0 = host default (round to nearest). */
-static inline FP_T FN(raw)(int op, FP_T a, FP_T b, uint32_t rmode)
+/* op: 0 add, 1 sub, 2 mul, 3 div, 4 sqrt. Native: rounding mode and FTZ/DAZ come from the host MXCSR. */
+static inline FP_T FN(raw)(int op, FP_T a, FP_T b)
 {
-    if (rmode == 0) {
-        switch (op) {
-        case 0: return a + b;
-        case 1: return a - b;
-        case 2: return a * b;
-        case 3: return a / b;
-        default: return FP_SQRT(a);
-        }
-    } else {
-        int old = fegetround();
-        volatile FP_T va = a, vb = b, vr;
-        fesetround(vfp_fe_mode(rmode));
-        switch (op) {
-        case 0: vr = va + vb; break;
-        case 1: vr = va - vb; break;
-        case 2: vr = va * vb; break;
-        case 3: vr = va / vb; break;
-        default: vr = FP_SQRT(va); break;
-        }
-        fesetround(old);
-        return vr;
+    switch (op) {
+    case 0: return a + b;
+    case 1: return a - b;
+    case 2: return a * b;
+    case 3: return a / b;
+    default: return FP_SQRT(a);
     }
 }
 
@@ -62,11 +47,9 @@ static inline FP_U FN(binop)(const CPUContext* c, int op, FP_U a, FP_U b)
 {
     FP_U r;
     if (FN(isnan)(a) || FN(isnan)(b)) return FN(nan2)(c, a, b);
-    a = FN(flush)(c, a);
-    b = FN(flush)(c, b);
-    r = FN(tou)(FN(raw)(op, FN(tof)(a), FN(tof)(b), (c->fpscr >> 22) & 3u));
-    if (FN(isnan)(r)) return FP_DNAN;
-    return FN(flush)(c, r);
+    r = FN(tou)(FN(raw)(op, FN(tof)(a), FN(tof)(b)));
+    if (FN(isnan)(r)) return FP_DNAN;          /* invalid operation: default NaN (DN or not) */
+    return r;
 }
 
 static inline FP_U FN(sqrt)(const CPUContext* c, FP_U a)
@@ -97,8 +80,8 @@ static inline uint32_t FN(cmp)(const CPUContext* c, FP_U a, FP_U b)
 {
     FP_T fa, fb;
     if (FN(isnan)(a) || FN(isnan)(b)) return 0x3u;
-    fa = FN(tof)(FN(flush)(c, a));
-    fb = FN(tof)(FN(flush)(c, b));
+    fa = FN(tof)(a);                           /* DAZ (if FZ) flushes denormals in the compare */
+    fb = FN(tof)(b);
     if (fa < fb) return 0x8u;
     if (fa == fb) return 0x6u;
     return 0x2u;

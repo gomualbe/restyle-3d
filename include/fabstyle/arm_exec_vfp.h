@@ -10,15 +10,21 @@
  * (FPSCR[7,4:0]) and trapped exceptions (games do not read them); short vectors (LEN != 0 ->
  * fab_unimplemented); D16-D31; double-precision fixed-point VCVT.
  *
- * Rounding: round-to-nearest uses plain host arithmetic. Other modes switch the host rounding mode
- * around a volatile operation and restore it, so the host environment is unchanged on return.
+ * Rounding/FZ: native host operations under a mirrored MXCSR (arm_fpenv_sync). DN is applied in software.
  */
 #include <stdint.h>
 #include <string.h>
 #include <math.h>
-#include <fenv.h>
+#if defined(__x86_64__) || defined(_M_X64)
+#include <xmmintrin.h>
+#else
+#error "arm_fpenv_sync: host not supported yet"
+#endif
 #include "fabstyle/cpu_context.h"
 #include "fabstyle/mem.h"
+
+/* native ops must honour the dynamic rounding mode (never build with fast-math) */
+#pragma STDC FENV_ACCESS ON
 
 #ifdef __cplusplus
 extern "C" {
@@ -29,14 +35,20 @@ void fab_unimplemented(uint32_t insn);
 #define VFP_FZ (1u << 24)
 #define VFP_DN (1u << 25)
 
-static inline int vfp_fe_mode(uint32_t rmode)
+/*
+ * Host FP environment mirroring. VFP arithmetic runs as plain native operations, so the host SSE
+ * control register must mirror FPSCR: rounding control from FPSCR.RMode (ARM RN/RP/RM/RZ = 0/1/2/3
+ * -> x86 RC 00/10/01/11), FTZ+DAZ iff FPSCR.FZ, all exceptions masked, status flags cleared.
+ * Contract: the runtime calls arm_fpenv_sync(ctx) at guest thread entry (and VMSR does it after every
+ * FPSCR write); HLE/host code that runs between guest instructions must save and restore the host
+ * MXCSR around itself (Plan 2). Tininess follows x86 rules under FTZ (accepted difference).
+ */
+static inline void arm_fpenv_sync(const CPUContext* c)
 {
-    switch (rmode & 3u) {
-    case 1:  return FE_UPWARD;
-    case 2:  return FE_DOWNWARD;
-    case 3:  return FE_TOWARDZERO;
-    default: return FE_TONEAREST;
-    }
+    static const unsigned rc_of_rmode[4] = { 0u, 2u, 1u, 3u };
+    unsigned csr = 0x1F80u | (rc_of_rmode[(c->fpscr >> 22) & 3u] << 13);
+    if (c->fpscr & VFP_FZ) csr |= 0x8000u | 0x0040u;     /* FTZ | DAZ */
+    _mm_setcsr(csr);
 }
 
 /* ---- per-precision arithmetic (see arm_exec_vfp_fp.inc) ---- */
@@ -135,46 +147,24 @@ static inline uint32_t vfp_dbl_to_fixed(double x, uint32_t size, uint32_t fbits,
     return (uint32_t)r;
 }
 
-/* integer -> float with FPSCR rounding */
+/* integer -> float (host rounding mode mirrors FPSCR, see arm_fpenv_sync) */
 static inline float vfp_i64_to_f32(const CPUContext* c, int64_t v)
 {
-    uint32_t rmode = (c->fpscr >> 22) & 3u;
-    if (rmode == 0) return (float)v;
-    {
-        int old = fegetround();
-        volatile int64_t vv = v;
-        volatile float vr;
-        fesetround(vfp_fe_mode(rmode));
-        vr = (float)vv;
-        fesetround(old);
-        return vr;
-    }
+    (void)c;
+    return (float)v;
 }
 
-/* double -> float with FPSCR rounding, NaN and FZ handling; returns bits */
+/* double -> float: NaN handling per ARM, rounding and FZ via the host environment; returns bits */
 static inline uint32_t vfp_f64_to_f32(const CPUContext* c, uint64_t a)
 {
-    uint32_t r;
     float fr;
-    uint32_t rmode = (c->fpscr >> 22) & 3u;
     if (vfp_isnan_f64(a)) {
         if (c->fpscr & VFP_DN) return 0x7FC00000u;
         fr = (float)vfp_tof_f64(a);
         return vfp_tou_f32(fr) | 0x00400000u;
     }
-    a = vfp_flush_f64(c, a);
-    if (rmode == 0) fr = (float)vfp_tof_f64(a);
-    else {
-        int old = fegetround();
-        volatile double va = vfp_tof_f64(a);
-        volatile float vr;
-        fesetround(vfp_fe_mode(rmode));
-        vr = (float)va;
-        fesetround(old);
-        fr = vr;
-    }
-    r = vfp_tou_f32(fr);
-    return vfp_flush_f32(c, r);
+    fr = (float)vfp_tof_f64(a);
+    return vfp_tou_f32(fr);
 }
 
 static inline uint64_t vfp_f32_to_f64(const CPUContext* c, uint32_t a)
@@ -183,7 +173,7 @@ static inline uint64_t vfp_f32_to_f64(const CPUContext* c, uint32_t a)
         if (c->fpscr & VFP_DN) return 0x7FF8000000000000ull;
         return vfp_tou_f64((double)vfp_tof_f32(a)) | 0x0008000000000000ull;
     }
-    return vfp_tou_f64((double)vfp_tof_f32(vfp_flush_f32(c, a)));
+    return vfp_tou_f64((double)vfp_tof_f32(a));
 }
 
 /* ---- decode helpers ---- */
@@ -360,7 +350,7 @@ static inline void vfp_xfer(CPUContext* c, uint32_t insn)
                 c->r[rt] = v;
             } else {
                 if (rt == 15u) { fab_unimplemented(insn); return; }
-                if (vn4 == 1u) c->fpscr = c->r[rt];
+                if (vn4 == 1u) { c->fpscr = c->r[rt]; arm_fpenv_sync(c); }
                 else if (vn4 != 0u && vn4 != 8u) fab_unimplemented(insn);
             }
             return;

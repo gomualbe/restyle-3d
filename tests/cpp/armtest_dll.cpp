@@ -3,6 +3,7 @@
 #include <cstddef>
 #include <cstdint>
 #include <cstring>
+#include <xmmintrin.h>
 #include "fabstyle/arm_exec.h"
 #include "runtime/memory.hpp"
 
@@ -46,7 +47,12 @@ __declspec(dllexport) void at_step(CPUContext* c, uint32_t insn, uint8_t* scratc
     }
     g_unimpl = 0;
     std::memcpy(MEM_PTR(scratch_addr), scratch, kScratchSize);
-    if (arm_cond_pass(c, insn >> 28)) arm_exec_normal(c, insn, kInsnPc);
+    {   // simulate guest thread entry: mirror FPSCR into the host MXCSR, restore afterwards
+        unsigned saved_csr = _mm_getcsr();
+        arm_fpenv_sync(c);
+        if (arm_cond_pass(c, insn >> 28)) arm_exec_normal(c, insn, kInsnPc);
+        _mm_setcsr(saved_csr);
+    }
     std::memcpy(scratch, MEM_PTR(scratch_addr), kScratchSize);
 }
 

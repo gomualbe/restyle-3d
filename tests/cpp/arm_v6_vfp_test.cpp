@@ -1,6 +1,7 @@
 #include "doctest/doctest.h"
 #include <cstring>
 #include <cmath>
+#include <xmmintrin.h>
 #include "fabstyle/arm_exec.h"
 #include "runtime/memory.hpp"
 
@@ -17,6 +18,21 @@ static float fb(uint32_t u) { float f; std::memcpy(&f, &u, 4); return f; }
 static uint32_t bf(float f) { uint32_t u; std::memcpy(&u, &f, 4); return u; }
 static double db(uint64_t u) { double f; std::memcpy(&f, &u, 8); return f; }
 static uint64_t bd(double f) { uint64_t u; std::memcpy(&u, &f, 8); return u; }
+
+// Restores the host MXCSR when a test that mirrors FPSCR into it ends.
+struct FpGuard {
+    unsigned saved = _mm_getcsr();
+    ~FpGuard() { _mm_setcsr(saved); }
+};
+static void SYNC(const CPUContext& c) { arm_fpenv_sync(&c); }
+// Opaque to the optimiser: clang would otherwise constant-fold the native FP op with the default
+// rounding mode / without FTZ (LLVM does not model the dynamic MXCSR for exact results).
+#if defined(_MSC_VER) && !defined(__clang__)
+#define NOINLINE __declspec(noinline)
+#else
+#define NOINLINE __attribute__((noinline))
+#endif
+static NOINLINE void vx(CPUContext* c, uint32_t insn) { arm_exec_vfp(c, insn, 8); }
 
 // ---------------------------------------------------------------- media
 TEST_CASE("uadd8_ge") {
@@ -145,6 +161,23 @@ TEST_CASE("smmul_family") {
     CHECK(c.r[0] == 0xFFFFFFFFu);
     arm_exec_media(&c, 0xE750F231u, 8);              // smmulr
     CHECK(c.r[0] == 0u);
+}
+TEST_CASE("smmla_smmls_64bit_wraparound") {
+    CPUContext c = mk();
+    // smmla: Ra=0x7FFFFFFF, Rn=Rm=0x80000000: (0x7FFFFFFF<<32) + 2^62 wraps modulo 2^64
+    c.r[1] = 0x80000000u; c.r[2] = 0x80000000u; c.r[3] = 0x7FFFFFFFu;
+    arm_exec_media(&c, 0xE7503211u, 8);              // smmla r0,r1,r2,r3
+    CHECK(c.r[0] == 0xBFFFFFFFu);
+    arm_exec_media(&c, 0xE7503231u, 8);              // smmlar: + 0x80000000 before the top word
+    CHECK(c.r[0] == 0xBFFFFFFFu);
+    // smmls: Ra=0x80000000, product = +2^62: (0x80000000<<32) - 2^62 = 0x4000000000000000
+    c.r[1] = 0x80000000u; c.r[2] = 0x80000000u; c.r[3] = 0x80000000u;
+    arm_exec_media(&c, 0xE75032D1u, 8);              // smmls r0,r1,r2,r3
+    CHECK(c.r[0] == 0x40000000u);
+    // smmls with a negative-product wrap: Ra=0x80000000, Rn=0x7FFFFFFF, Rm=0x7FFFFFFF
+    c.r[1] = 0x7FFFFFFFu; c.r[2] = 0x7FFFFFFFu;
+    arm_exec_media(&c, 0xE75032D1u, 8);
+    CHECK(c.r[0] == 0x40000000u);                    // (2^63 - (2^62 - 2^32 + 1)) = 2^62 + 0xFFFFFFFF
 }
 TEST_CASE("usad8") {
     CPUContext c = mk(); c.r[1] = 0x01020304; c.r[2] = 0x04030201; c.r[3] = 100;
@@ -309,6 +342,7 @@ TEST_CASE("vcmp_flags") {
     CHECK(c.n == 1); CHECK(c.z == 0); CHECK(c.c == 0); CHECK(c.v == 0);
 }
 TEST_CASE("vmrs_vmsr_fpscr") {
+    FpGuard g;
     CPUContext c = mk(); c.r[0] = 0x03C00000;
     arm_exec_vfp(&c, 0xEEE10A10u, 8);                // vmsr fpscr,r0
     CHECK(c.fpscr == 0x03C00000u);
@@ -339,6 +373,7 @@ TEST_CASE("vcvt_saturation") {
     arm_exec_vfp(&c, 0xEEBD0AE0u, 8);  CHECK(c.vfp.u32[0] == 0x7FFFFFFFu);   // +inf
 }
 TEST_CASE("vcvtr_uses_fpscr_rounding") {
+    FpGuard g;
     CPUContext c = mk(); c.vfp.s[1] = 2.5f;
     arm_exec_vfp(&c, 0xEEBD0A60u, 8);                // vcvtr.s32.f32, RN: ties to even
     CHECK((int32_t)c.vfp.u32[0] == 2);
@@ -372,27 +407,45 @@ TEST_CASE("vcvt_fixed") {
     CHECK((int32_t)c.vfp.u32[0] == -384);
 }
 TEST_CASE("vfp_rounding_mode_arith") {
+    FpGuard g;
     CPUContext c = mk(); c.vfp.s[1] = 1.0f; c.vfp.s[2] = 3.0f;
-    arm_exec_vfp(&c, 0xEE800A81u, 8);  CHECK(c.vfp.u32[0] == 0x3EAAAAABu);  // RN
-    c.fpscr = 3u << 22;
-    arm_exec_vfp(&c, 0xEE800A81u, 8);  CHECK(c.vfp.u32[0] == 0x3EAAAAAAu);  // RZ
-    c.fpscr = 2u << 22;
-    arm_exec_vfp(&c, 0xEE800A81u, 8);  CHECK(c.vfp.u32[0] == 0x3EAAAAAAu);  // RM
-    c.fpscr = 1u << 22;
-    arm_exec_vfp(&c, 0xEE800A81u, 8);  CHECK(c.vfp.u32[0] == 0x3EAAAAABu);  // RP
-    // the host environment must be left in round-to-nearest
-    volatile float a = 1.0f, b = 3.0f;
-    CHECK(bf(a / b) == 0x3EAAAAABu);
+    SYNC(c);
+    vx(&c, 0xEE800A81u);  CHECK(c.vfp.u32[0] == 0x3EAAAAABu);  // RN
+    c.fpscr = 3u << 22; SYNC(c);
+    vx(&c, 0xEE800A81u);  CHECK(c.vfp.u32[0] == 0x3EAAAAAAu);  // RZ
+    c.fpscr = 2u << 22; SYNC(c);
+    vx(&c, 0xEE800A81u);  CHECK(c.vfp.u32[0] == 0x3EAAAAAAu);  // RM
+    c.fpscr = 1u << 22; SYNC(c);
+    vx(&c, 0xEE800A81u);  CHECK(c.vfp.u32[0] == 0x3EAAAAABu);  // RP
+}
+TEST_CASE("vadd_rz_vs_rn_last_bit") {
+    FpGuard g;
+    CPUContext c = mk(); c.vfp.s[1] = 1.0f; c.vfp.u32[2] = 0x33C00000;       // 1.5 * 2^-24
+    SYNC(c);
+    vx(&c, 0xEE300A81u);  CHECK(c.vfp.u32[0] == 0x3F800001u);  // RN rounds up
+    c.fpscr = 3u << 22; SYNC(c);
+    vx(&c, 0xEE300A81u);  CHECK(c.vfp.u32[0] == 0x3F800000u);  // RZ truncates
+}
+TEST_CASE("vmsr_mirrors_fpscr_into_host_mxcsr") {
+    FpGuard g;
+    CPUContext c = mk(); c.r[0] = (3u << 22) | (1u << 24);
+    arm_exec_vfp(&c, 0xEEE10A10u, 8);                // vmsr fpscr,r0
+    unsigned csr = _mm_getcsr();
+    CHECK(((csr >> 13) & 3u) == 3u);                 // RZ
+    CHECK((csr & 0x8040u) == 0x8040u);               // FTZ | DAZ
+    CHECK((csr & 0x1F80u) == 0x1F80u);               // exceptions masked
 }
 TEST_CASE("vfp_flush_to_zero") {
+    FpGuard g;
     CPUContext c = mk(); c.vfp.u32[1] = 0x00400000; c.vfp.s[2] = 2.0f;      // denormal * 2
-    arm_exec_vfp(&c, 0xEE200A81u, 8);  CHECK(c.vfp.u32[0] == 0x00800000u);
-    c.fpscr = 1u << 24;
-    arm_exec_vfp(&c, 0xEE200A81u, 8);  CHECK(c.vfp.u32[0] == 0u);           // input flushed
+    SYNC(c);
+    vx(&c, 0xEE200A81u);  CHECK(c.vfp.u32[0] == 0x00800000u);
+    c.fpscr = 1u << 24; SYNC(c);
+    vx(&c, 0xEE200A81u);  CHECK(c.vfp.u32[0] == 0u);           // input flushed
     c.vfp.u32[1] = 0x00800000; c.vfp.s[2] = 0.5f;
-    arm_exec_vfp(&c, 0xEE200A81u, 8);  CHECK(c.vfp.u32[0] == 0u);           // output flushed
-    c.fpscr = 0;
-    arm_exec_vfp(&c, 0xEE200A81u, 8);  CHECK(c.vfp.u32[0] == 0x00400000u);
+    vx(&c, 0xEE200A81u);  CHECK(c.vfp.u32[0] == 0u);           // output flushed (denormal result -> 0)
+    c.fpscr = 0; SYNC(c);
+    vx(&c, 0xEE200A81u);  CHECK(c.vfp.u32[0] == 0x00400000u);
 }
 TEST_CASE("vfp_nan_handling") {
     CPUContext c = mk(); c.vfp.u32[1] = 0x7FC12345; c.vfp.s[2] = 1.0f;
@@ -404,6 +457,10 @@ TEST_CASE("vfp_nan_handling") {
     arm_exec_vfp(&c, 0xEE300A81u, 8);  CHECK(c.vfp.u32[0] == 0x7FC00000u);
     c.fpscr = 0; c.vfp.u32[1] = 0x7F800000; c.vfp.u32[2] = 0x7F800000;       // inf - inf
     arm_exec_vfp(&c, 0xEE300AC1u, 8);  CHECK(c.vfp.u32[0] == 0x7FC00000u);
+    c.fpscr = 1u << 25; c.vfp.u32[1] = 0xFFC12345;                           // DN: any NaN result
+    arm_exec_vfp(&c, 0xEE200A81u, 8);  CHECK(c.vfp.u32[0] == 0x7FC00000u);
+    c.vfp.u64[1] = 0xFFF8123400000001ull; c.vfp.d[2] = 1.0;                  // f64, DN
+    arm_exec_vfp(&c, 0xEE310B02u, 8);  CHECK(c.vfp.u64[0] == 0x7FF8000000000000ull);
 }
 TEST_CASE("vmov_core_transfers") {
     CPUContext c = mk(); c.r[1] = 0x3F800000;
