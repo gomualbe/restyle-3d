@@ -34,9 +34,10 @@ GuestStatus GuestRunner::status() const {
     return status_;
 }
 
-void GuestRunner::set_status(GuestState state, const char* msg) {
+void GuestRunner::set_status(GuestState state, int exit_code, const char* msg) {
     std::lock_guard<std::mutex> lk(mu_);
     status_.state = state;
+    status_.exit_code = exit_code;
     status_.message = msg ? msg : "";
 }
 
@@ -62,9 +63,10 @@ void GuestRunner::wait_while_paused() {
     cv_.wait(lk, [this] { return !paused_.load(std::memory_order_acquire); });
 }
 
-void GuestRunner::on_stop(int kind, const char* msg, void* user) {
+void GuestRunner::on_stop(int kind, int exit_code, const char* msg, void* user) {
     auto* self = static_cast<GuestRunner*>(user);
-    self->set_status(kind == FAB_STOP_HALTED ? GuestState::Halted : GuestState::Faulted, msg);
+    self->set_status(kind == FAB_STOP_HALTED ? GuestState::Halted : GuestState::Faulted,
+                     exit_code, msg);
 }
 
 void GuestRunner::on_safe_point() {
@@ -79,7 +81,7 @@ void GuestRunner::run(CPUContext* ctx, GuestFunc entry) {
         fab_set_safe_point_hook(&GuestRunner::on_safe_point);
         fab_stop_arm(&jb, &GuestRunner::on_stop, this);
         entry(ctx);
-        set_status(GuestState::Halted, "guest returned to host");
+        set_status(GuestState::Halted, 0, "guest returned to host");
     }
     fab_stop_disarm();
     fab_set_safe_point_hook(nullptr);

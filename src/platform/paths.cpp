@@ -53,7 +53,22 @@ std::filesystem::path default_user_data_base() {
 
 }  // namespace
 
-// Draft from local LLM (reviewed), helpers above.
+DataDirs data_dirs_for_root(const std::filesystem::path& root) {
+    DataDirs d;
+    d.root = root;
+    d.assets = root / "assets";
+    d.mods = root / "mods";
+    d.cache = root / "cache";
+    d.logs = root / "logs";
+    d.saves = root / "saves";
+    d.config_file = root / "config.ini";
+
+    std::error_code ec;
+    for (const auto& dir : {d.assets, d.mods, d.cache, d.logs, d.saves})
+        std::filesystem::create_directories(dir, ec);  // errors ignored
+    return d;
+}
+
 DataDirs resolve_data_dirs(const std::filesystem::path& exe_dir,
                            const std::optional<std::filesystem::path>& user_data_base) {
     DataDirs dirs;
@@ -70,18 +85,7 @@ DataDirs resolve_data_dirs(const std::filesystem::path& exe_dir,
         }
     }
 
-    dirs.assets      = dirs.root / "assets";
-    dirs.mods        = dirs.root / "mods";
-    dirs.cache       = dirs.root / "cache";
-    dirs.logs        = dirs.root / "logs";
-    dirs.saves       = dirs.root / "saves";
-    dirs.config_file = dirs.root / "config.ini";
-
-    for (const auto& dir : {dirs.assets, dirs.mods, dirs.cache, dirs.logs, dirs.saves}) {
-        std::filesystem::create_directories(dir, ec);
-    }
-
-    return dirs;
+    return data_dirs_for_root(dirs.root);
 }
 
 }  // namespace fab

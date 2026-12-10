@@ -55,7 +55,7 @@ static LONG CALLBACK fault_handler(PEXCEPTION_POINTERS p) {
     std::fprintf(stderr, "%s\n", msg);
     std::fflush(stderr);
     // Armed (windowed or headless runner): records the fault and resumes at the runner; no return.
-    stop_from_exception(msg);
+    stop_from_exception(5, msg);
     ExitProcess(5);
 }
 

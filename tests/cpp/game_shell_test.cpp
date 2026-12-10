@@ -38,6 +38,14 @@ void looping_guest(CPUContext* c) {
     svc_dispatch(c, 0x21, 0x00104B30u);
 }
 
+void unimpl_guest(CPUContext*) {
+    fab_unimplemented(0xE7F000F0u);
+}
+
+void thumb_guest(CPUContext*) {
+    fab_fatal_thumb(0x00001000u);
+}
+
 void unmapped_guest(CPUContext*) {
     volatile uint32_t v = MEM_READ32(0x50000000u);
     (void)v;
@@ -100,6 +108,7 @@ TEST_CASE("guest_runner_reports_halt_message") {
     runner.join();
     auto st = runner.status();
     CHECK(st.state == GuestState::Halted);
+    CHECK(st.exit_code == 0);
     CHECK(st.message == "SVC 0x21 at 0x00104B30 r0=0FFFFFE8 r1=00000000 r2=00000000 r3=00000000");
 }
 
@@ -131,5 +140,28 @@ TEST_CASE("guest_fault_is_reported_and_process_survives") {
     auto st = runner.status();
     CHECK(st.state == GuestState::Faulted);
     CHECK(st.message.rfind("GUEST FAULT", 0) == 0);
+    CHECK(st.exit_code == 5);
     CHECK(st.message.find("addr=0x50000000") != std::string::npos);
+}
+
+TEST_CASE("unimplemented_instruction_exits_4") {
+    CPUContext ctx{};
+    GuestRunner runner;
+    runner.start(ctx, unimpl_guest);
+    runner.join();
+    auto st = runner.status();
+    CHECK(st.state == GuestState::Faulted);
+    CHECK(st.exit_code == 4);
+    CHECK(st.message == "unimplemented insn 0xE7F000F0");
+}
+
+TEST_CASE("thumb_target_exits_4") {
+    CPUContext ctx{};
+    GuestRunner runner;
+    runner.start(ctx, thumb_guest);
+    runner.join();
+    auto st = runner.status();
+    CHECK(st.state == GuestState::Faulted);
+    CHECK(st.exit_code == 4);
+    CHECK(st.message == "unimplemented: thumb at 0x00001000");
 }

@@ -92,6 +92,7 @@ int run_window(const fab::Config& cfg, fab::GuestRunner& runner) {
         fill_screen(ren, rc.bottom);
         ImGui_ImplSDLRenderer3_RenderDrawData(ImGui::GetDrawData(), ren);
         SDL_RenderPresent(ren);
+        if (!cfg.video.vsync) SDL_Delay(1);  // no vsync: avoid a 100% CPU spin
     }
 
     ImGui_ImplSDLRenderer3_Shutdown();

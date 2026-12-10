@@ -215,3 +215,20 @@ TEST_CASE("config_save_is_atomic") {
     CHECK(read_all(p2) == "[video]\nscale = 3\n");
     CHECK_FALSE(fs::exists(fs::path(p2).concat(".tmp")));
 }
+
+TEST_CASE("data_dirs_for_root_fills_and_creates_all") {
+    fs::path root = scratch("for_root") / "custom data";
+    auto d = fab::data_dirs_for_root(root);
+    CHECK(d.root == root);
+    CHECK(d.assets == root / "assets");
+    CHECK(d.mods == root / "mods");
+    CHECK(d.cache == root / "cache");
+    CHECK(d.logs == root / "logs");
+    CHECK(d.saves == root / "saves");
+    CHECK(d.config_file == root / "config.ini");
+    CHECK(fs::is_directory(d.assets));
+    CHECK(fs::is_directory(d.mods));
+    CHECK(fs::is_directory(d.cache));
+    CHECK(fs::is_directory(d.logs));
+    CHECK(fs::is_directory(d.saves));
+}

@@ -2,9 +2,6 @@
 //   FabStyleGame_<v> [--data <dir>] [--assets <dir>] [--code <code.bin>] [--headless] [--trace-calls]
 // --headless runs only the guest, prints the halt message on stdout and exits 0 (exit 5 on a fault,
 // 4 for an unimplemented instruction). Otherwise a window is opened; the guest keeps its status.
-#define NOMINMAX
-#include <windows.h>
-
 #include <cstdio>
 #include <filesystem>
 #include <fstream>
@@ -59,10 +56,10 @@ bool parse_args(int argc, char** argv, Options& o) {
     return true;
 }
 
+// SDL returns UTF-8 and owns the string; u8path keeps non-ASCII profile paths intact.
 fs::path exe_dir() {
-    wchar_t buf[MAX_PATH];
-    DWORD n = GetModuleFileNameW(nullptr, buf, MAX_PATH);
-    return n ? fs::path(std::wstring(buf, n)).parent_path() : fs::current_path();
+    const char* base = SDL_GetBasePath();
+    return base ? fs::u8path(base) : fs::current_path();
 }
 
 bool read_file(const fs::path& path, std::vector<uint8_t>& out) {
@@ -106,7 +103,7 @@ GuestFunc boot_guest(const fs::path& assets, const std::optional<fs::path>& code
 int run_headless(fab::GuestRunner& runner) {
     runner.join();
     const fab::GuestStatus st = runner.status();
-    if (st.state == fab::GuestState::Faulted) return 5;  // fault line already on stderr
+    if (st.state == fab::GuestState::Faulted) return st.exit_code;  // line already on stderr
     std::printf("%s\n", st.message.c_str());
     std::fflush(stdout);
     return 0;
@@ -120,12 +117,8 @@ int main(int argc, char** argv) {
         std::fprintf(stderr, "usage: FabStyleGame [--data <dir>] [--assets <dir>] [--code <file>] [--headless] [--trace-calls]\n");
         return 2;
     }
-    fab::DataDirs dirs = fab::resolve_data_dirs(exe_dir());
-    if (opt.data) {
-        dirs.root = *opt.data;
-        dirs.assets = *opt.data / "assets";
-        dirs.config_file = *opt.data / "config.ini";
-    }
+    const fab::DataDirs dirs = opt.data ? fab::data_dirs_for_root(*opt.data)
+                                        : fab::resolve_data_dirs(exe_dir());
     const fs::path assets = opt.assets ? *opt.assets : dirs.assets;
 
     fab::Config cfg;

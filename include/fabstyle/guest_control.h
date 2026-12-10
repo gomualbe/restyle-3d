@@ -3,7 +3,8 @@
  *
  * Longjmp note: generated code and the dispatch path hold no C++ objects with destructors
  * between the jmp_buf setjmp and fab_guest_stop / the fault trampoline. On clang-cl the longjmp
- * performs SEH unwinding, which is acceptable because no such frames exist. */
+ * performs SEH unwinding, which is acceptable because no such frames exist. On mingw longjmp runs
+ * no destructors at all, so the same invariant is what keeps this path safe there. */
 #ifndef FABSTYLE_GUEST_CONTROL_H
 #define FABSTYLE_GUEST_CONTROL_H
 #include <stdint.h>
@@ -14,8 +15,9 @@ extern "C" {
 
 enum { FAB_STOP_HALTED = 0, FAB_STOP_FAULTED = 1 };
 
-/* Called on the guest thread with the message; must not longjmp or throw. */
-typedef void (*FabStopHook)(int kind, const char* msg, void* user);
+/* Called on the guest thread with the kind, the exit code the caller asked for (4 unimplemented or
+ * thumb, 5 guest fault, 0 halt) and the message. Must not longjmp or throw. */
+typedef void (*FabStopHook)(int kind, int exit_code, const char* msg, void* user);
 
 /* Arms the stop path for the calling thread. jmp is a jmp_buf* that was set by setjmp on this
  * same thread and is still live. Disarm before that frame returns. */

@@ -15,6 +15,10 @@ struct DataDirs {
     std::filesystem::path config_file;
 };
 
+// Every field derived from `root` (assets, mods, cache, logs, saves, config.ini); creates the
+// directories. Used by resolve_data_dirs and by the --data override.
+DataDirs data_dirs_for_root(const std::filesystem::path& root);
+
 // Portable mode: <exe_dir>/portable.txt exists -> root is <exe_dir>/data.
 // Otherwise root is <user data base>/FabStyle (Linux: fabstyle), where the base is
 // %APPDATA% (Windows), ~/Library/Application Support (macOS) or $XDG_DATA_HOME

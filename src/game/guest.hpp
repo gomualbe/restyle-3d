@@ -16,6 +16,7 @@ enum class GuestState { Running, Halted, Faulted };
 
 struct GuestStatus {
     GuestState state = GuestState::Running;
+    int exit_code = 0;    // 0 halt, 4 unimplemented/thumb, 5 guest fault
     std::string message;  // halt: "SVC 0x.. at 0x.."; fault: "GUEST FAULT ..."
 };
 
@@ -40,9 +41,9 @@ public:
 
 private:
     void run(CPUContext* ctx, GuestFunc entry);
-    void set_status(GuestState state, const char* msg);
+    void set_status(GuestState state, int exit_code, const char* msg);
     void wait_while_paused();
-    static void on_stop(int kind, const char* msg, void* user);
+    static void on_stop(int kind, int exit_code, const char* msg, void* user);
     static void on_safe_point();
 
     std::thread thread_;
