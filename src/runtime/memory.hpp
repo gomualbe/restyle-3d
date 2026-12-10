@@ -15,7 +15,7 @@ bool mem_is_mapped(uint32_t addr);
 
 // Installs a vectored exception handler that reports guest access violations
 // ("GUEST FAULT addr=... last_pc_write=... host_rip=... guest_fn=...") on stderr and exits
-// with code 3. current_ctx may be null.
+// with code 5 (headless). current_ctx may be null.
 void fault_install(CPUContext* (*current_ctx)());
 // Optional: lets the fault report name the guest function (greatest host fn <= RIP).
 // Called by the executable; the table is copied and sorted once.

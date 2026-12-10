@@ -55,7 +55,7 @@ TEST_CASE("fault_reports_guest_address") {
     DWORD code = 0;
     GetExitCodeProcess(pi.hProcess, &code);
     CloseHandle(pi.hProcess); CloseHandle(pi.hThread); CloseHandle(rd);
-    CHECK(code == 3);
+    CHECK(code == 5);
     CHECK(out.find("addr=0x50000000") != std::string::npos);
     CHECK(out.find("last_pc_write=0x") != std::string::npos);
     CHECK(out.find("host_rip=0x") != std::string::npos);

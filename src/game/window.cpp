@@ -1,0 +1,104 @@
+// Windowed shell: SDL3 window and renderer, ImGui status overlay, screen rectangles.
+#include <SDL3/SDL.h>
+
+#include <cstdio>
+#include <string>
+
+#include "imgui.h"
+#include "backends/imgui_impl_sdl3.h"
+#include "backends/imgui_impl_sdlrenderer3.h"
+
+#include "game/guest.hpp"
+#include "game/screens.hpp"
+#include "game/window.hpp"
+#include "platform/config.hpp"
+
+namespace {
+
+std::string status_text(const fab::GuestStatus& st) {
+    switch (st.state) {
+    case fab::GuestState::Halted:
+        return "Not playable yet: reached " + st.message + " (milestone M1)";
+    case fab::GuestState::Faulted:
+        return "Guest fault: " + st.message;
+    default:
+        return "Guest running";
+    }
+}
+
+void draw_status(const fab::GuestStatus& st) {
+    ImGui::SetNextWindowPos(ImVec2(8.0f, 8.0f), ImGuiCond_Always);
+    ImGui::Begin("status", nullptr,
+                 ImGuiWindowFlags_NoDecoration | ImGuiWindowFlags_AlwaysAutoResize |
+                 ImGuiWindowFlags_NoSavedSettings | ImGuiWindowFlags_NoFocusOnAppearing |
+                 ImGuiWindowFlags_NoNav);
+    const std::string text = status_text(st);
+    ImGui::TextUnformatted(text.c_str());
+    ImGui::End();
+}
+
+void fill_screen(SDL_Renderer* ren, const fab::ScreenRect& r) {
+    if (r.w <= 0 || r.h <= 0) return;
+    const SDL_FRect fr{(float)r.x, (float)r.y, (float)r.w, (float)r.h};
+    SDL_RenderFillRect(ren, &fr);
+}
+
+}  // namespace
+
+int run_window(const fab::Config& cfg, fab::GuestRunner& runner) {
+    if (!SDL_Init(SDL_INIT_VIDEO)) {
+        std::fprintf(stderr, "error: SDL_Init failed: %s\n", SDL_GetError());
+        return 1;
+    }
+    SDL_WindowFlags flags = SDL_WINDOW_RESIZABLE;
+    if (cfg.video.window_mode == fab::WindowMode::Borderless) flags |= SDL_WINDOW_BORDERLESS;
+    if (cfg.video.window_mode == fab::WindowMode::Fullscreen) flags |= SDL_WINDOW_FULLSCREEN;
+    SDL_Window* win = SDL_CreateWindow("FabStyle", cfg.video.width, cfg.video.height, flags);
+    SDL_Renderer* ren = win ? SDL_CreateRenderer(win, nullptr) : nullptr;
+    if (!ren) {
+        std::fprintf(stderr, "error: window/renderer: %s\n", SDL_GetError());
+        SDL_Quit();
+        return 1;
+    }
+    SDL_SetRenderVSync(ren, cfg.video.vsync ? 1 : 0);
+
+    IMGUI_CHECKVERSION();
+    ImGui::CreateContext();
+    ImGui::GetIO().IniFilename = nullptr;
+    ImGui_ImplSDL3_InitForSDLRenderer(win, ren);
+    ImGui_ImplSDLRenderer3_Init(ren);
+
+    bool quit = false;
+    while (!quit) {
+        SDL_Event e;
+        while (SDL_PollEvent(&e)) {
+            ImGui_ImplSDL3_ProcessEvent(&e);
+            if (e.type == SDL_EVENT_QUIT) quit = true;
+        }
+        ImGui_ImplSDLRenderer3_NewFrame();
+        ImGui_ImplSDL3_NewFrame();
+        ImGui::NewFrame();
+        const fab::GuestStatus st = runner.status();
+        draw_status(st);
+        ImGui::Render();
+
+        int w = 0, h = 0;
+        SDL_GetWindowSize(win, &w, &h);
+        const fab::ScreenRects rc = fab::layout_screens(cfg.video.layout, w, h);
+        SDL_SetRenderDrawColor(ren, 0x30, 0x30, 0x30, 0xFF);
+        SDL_RenderClear(ren);
+        SDL_SetRenderDrawColor(ren, 0x00, 0x00, 0x00, 0xFF);
+        fill_screen(ren, rc.top);
+        fill_screen(ren, rc.bottom);
+        ImGui_ImplSDLRenderer3_RenderDrawData(ImGui::GetDrawData(), ren);
+        SDL_RenderPresent(ren);
+    }
+
+    ImGui_ImplSDLRenderer3_Shutdown();
+    ImGui_ImplSDL3_Shutdown();
+    ImGui::DestroyContext();
+    SDL_DestroyRenderer(ren);
+    SDL_DestroyWindow(win);
+    SDL_Quit();
+    return 0;
+}

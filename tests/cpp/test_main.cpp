@@ -6,7 +6,7 @@
 #include "runtime/memory.hpp"
 
 // Subprocess mode used by the fault_reports_guest_address test: read an
-// unmapped guest address; the fault handler must report it and exit(3).
+// unmapped guest address; the fault handler must report it and exit(5).
 static int fault_probe() {
     if (!fab::mem_init()) return 1;
     fab::fault_install(nullptr);

@@ -20,6 +20,35 @@ enable_testing()
 add_library(fabstyle_platform STATIC src/platform/paths.cpp src/platform/config.cpp)
 target_include_directories(fabstyle_platform PUBLIC src)
 
+# Third-party SDL3 and Dear ImGui (fetched into third_party/ by scripts/fetch_deps.py).
+set(FAB_TP "${CMAKE_SOURCE_DIR}/third_party")
+if(NOT EXISTS "${FAB_TP}/sdl3/CMakeLists.txt" OR NOT EXISTS "${FAB_TP}/imgui/imgui.cpp")
+  message(FATAL_ERROR "third_party/ is missing SDL3 or ImGui. Run: .venv/Scripts/python -I scripts/fetch_deps.py")
+endif()
+set(SDL_STATIC ON CACHE BOOL "" FORCE)
+set(SDL_SHARED OFF CACHE BOOL "" FORCE)
+set(SDL_TEST_LIBRARY OFF CACHE BOOL "" FORCE)
+set(SDL_TESTS OFF CACHE BOOL "" FORCE)
+set(SDL_EXAMPLES OFF CACHE BOOL "" FORCE)
+add_subdirectory("${FAB_TP}/sdl3" "${CMAKE_BINARY_DIR}/sdl3")
+add_library(fab_sdl3 INTERFACE)
+target_link_libraries(fab_sdl3 INTERFACE SDL3-static)
+
+add_library(fab_imgui STATIC
+  third_party/imgui/imgui.cpp
+  third_party/imgui/imgui_draw.cpp
+  third_party/imgui/imgui_tables.cpp
+  third_party/imgui/imgui_widgets.cpp
+  third_party/imgui/backends/imgui_impl_sdl3.cpp
+  third_party/imgui/backends/imgui_impl_sdlrenderer3.cpp)
+target_include_directories(fab_imgui PUBLIC third_party/imgui third_party/imgui/backends)
+target_link_libraries(fab_imgui PUBLIC fab_sdl3)
+
+# Shell logic without SDL: guest thread, screen layout, SVC trap.
+add_library(fabstyle_game STATIC src/game/guest.cpp src/game/screens.cpp src/game/svc_trap.cpp)
+target_include_directories(fabstyle_game PUBLIC include src)
+target_link_libraries(fabstyle_game PUBLIC fabstyle_runtime fabstyle_platform)
+
 file(GLOB FABSTYLE_RUNTIME_SOURCES CONFIGURE_DEPENDS src/runtime/*.cpp)
 add_library(fabstyle_runtime STATIC ${FABSTYLE_RUNTIME_SOURCES})
 target_include_directories(fabstyle_runtime PUBLIC include src)
@@ -36,6 +65,13 @@ add_executable(fabstyle_tests
 target_include_directories(fabstyle_tests PRIVATE include src ${doctest_SOURCE_DIR})
 target_link_libraries(fabstyle_tests PRIVATE fabstyle_runtime fabstyle_platform)
 add_test(NAME fabstyle_tests COMMAND fabstyle_tests)
+
+add_executable(game_shell_tests
+  tests/cpp/test_main.cpp
+  tests/cpp/game_shell_test.cpp)
+target_include_directories(game_shell_tests PRIVATE include src ${doctest_SOURCE_DIR})
+target_link_libraries(game_shell_tests PRIVATE fabstyle_game)
+add_test(NAME game_shell_tests COMMAND game_shell_tests)
 
 # Test-only DLL for the unicorn differential oracle (tests/tools/test_arm_oracle.py).
 add_library(fabstyle_armtest SHARED tests/cpp/armtest_dll.cpp)
@@ -107,12 +143,13 @@ if(EXISTS "${FAB_ASSETS}/exefs/code.bin" AND EXISTS "${FAB_ASSETS}/exheader.json
     # every chunk compiles only after the generator has rewritten it in this same build
     set_source_files_properties(${FAB_GEN_SRCS} PROPERTIES OBJECT_DEPENDS "${G}/manifest.json")
     add_custom_target(fab_gen_${v} DEPENDS "${G}/manifest.json")
-    add_executable(fabstyle_${v} src/platform/main.cpp src/platform/svc_trap.cpp ${FAB_GEN_SRCS})
-    add_dependencies(fabstyle_${v} fab_gen_${v})
-    target_include_directories(fabstyle_${v} PRIVATE include src ${G})
-    target_link_libraries(fabstyle_${v} PRIVATE fabstyle_runtime)
+    add_executable(FabStyleGame_${v} src/game/main.cpp src/game/window.cpp ${FAB_GEN_SRCS})
+    add_dependencies(FabStyleGame_${v} fab_gen_${v})
+    target_include_directories(FabStyleGame_${v} PRIVATE include src ${G})
+    target_link_libraries(FabStyleGame_${v} PRIVATE fabstyle_game fab_imgui fab_sdl3
+                          fabstyle_runtime fabstyle_platform)
     if(v STREQUAL "en")
-      target_compile_definitions(fabstyle_${v} PRIVATE FAB_CODE_FILE="${FAB_VAR_DIR}/code_en.bin")
+      target_compile_definitions(FabStyleGame_${v} PRIVATE FAB_CODE_FILE="${FAB_VAR_DIR}/code_en.bin")
     endif()
   endforeach()
 endif()

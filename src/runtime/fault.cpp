@@ -5,6 +5,7 @@
 #include <vector>
 #include "fabstyle/dispatch.h"
 #include "fabstyle/mem.h"
+#include "runtime/guest_control.hpp"
 
 namespace fab {
 
@@ -44,12 +45,18 @@ static LONG CALLBACK fault_handler(PEXCEPTION_POINTERS p) {
     const uint32_t pc = ctx ? ctx->r[15] : 0u;
     const uintptr_t rip = static_cast<uintptr_t>(p->ContextRecord->Rip);
     const FuncEntry* fe = guest_func_for_host(rip);
-    std::fprintf(stderr, "GUEST FAULT addr=0x%08X last_pc_write=0x%08X host_rip=0x%016llX ",
-                 addr, pc, static_cast<unsigned long long>(rip));
-    if (fe) std::fprintf(stderr, "guest_fn=0x%08X\n", fe->addr);
-    else std::fprintf(stderr, "guest_fn=none\n");
+    char msg[256];
+    if (fe)
+        std::snprintf(msg, sizeof msg, "GUEST FAULT addr=0x%08X last_pc_write=0x%08X host_rip=0x%016llX guest_fn=0x%08X",
+                      addr, pc, static_cast<unsigned long long>(rip), fe->addr);
+    else
+        std::snprintf(msg, sizeof msg, "GUEST FAULT addr=0x%08X last_pc_write=0x%08X host_rip=0x%016llX guest_fn=none",
+                      addr, pc, static_cast<unsigned long long>(rip));
+    std::fprintf(stderr, "%s\n", msg);
     std::fflush(stderr);
-    ExitProcess(3);
+    // Armed (windowed or headless runner): records the fault and resumes at the runner; no return.
+    stop_from_exception(msg);
+    ExitProcess(5);
 }
 
 void fault_install(CPUContext* (*current_ctx)()) {

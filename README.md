@@ -23,8 +23,8 @@ Requires Visual Studio 2022 (clang-cl), CMake >= 3.25 and Ninja on PATH.
     scripts\build.cmd
     ctest --preset win-clang
 
-`build\win-clang\fabstyle_jp.exe` is built when `original_assets` is extracted.
-`fabstyle_en.exe` is built only when `mods\0004000000071D00\exefs\code.ips` is present.
+`build\win-clang\FabStyleGame_jp.exe` is built when `original_assets` is extracted.
+`FabStyleGame_en.exe` is built only when `mods\0004000000071D00\exefs\code.ips` is present.
 
 ## Release build (llvm-mingw, `win-mingw` preset)
 
@@ -40,14 +40,14 @@ Then:
     ctest --preset win-mingw
 
 The executables link statically (libgcc, libstdc++, winpthread), so they need no extra DLLs.
-`build\win-mingw\fabstyle_jp.exe --assets original_assets` prints the same M1 line.
+`build\win-mingw\FabStyleGame_jp.exe --assets original_assets` prints the same M1 line.
 
 The list of generated `funcs_NNN.c` chunks is read at configure time. After a recompiler change
 that adds or removes a chunk, run `scripts\build.cmd` a second time.
 
 ## Run
 
-    build\win-clang\fabstyle_jp.exe --assets original_assets
+    build\win-clang\FabStyleGame_jp.exe --assets original_assets
 
 Milestone M1 loads the code, runs it up to the first SVC, prints
 `SVC 0x21 at 0x00104B30 ...` and exits 0.

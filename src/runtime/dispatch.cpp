@@ -1,6 +1,7 @@
 #include <cstdio>
 #include <unordered_set>
 #include "fabstyle/dispatch.h"
+#include "fabstyle/guest_control.h"
 #include "runtime/interpreter.hpp"
 
 extern "C" int fab_trace_calls = 0;   // --trace-calls: log every function reached via dispatch
@@ -19,6 +20,7 @@ extern "C" GuestFunc lookup_func(uint32_t addr)
 
 extern "C" void dispatch_indirect(CPUContext* ctx, uint32_t target)
 {
+    fab_safe_point();
     const uint32_t a = target & ~1u;
     if (target & 1u) fab_fatal_thumb(a);                 // Thumb target: never a registered ARM start
     if (GuestFunc fn = lookup_func(a)) {
@@ -39,6 +41,7 @@ extern "C" void interp_run_c(CPUContext* ctx, uint32_t pc, uint32_t stop_pc)
 
 extern "C" void dispatch_jump(CPUContext* ctx, uint32_t target, uint32_t lr0, uint32_t sp0)
 {
+    fab_safe_point();
     if (target == lr0 && ctx->r[13] == sp0) return;   // plain return to the entry continuation
     const uint32_t a = target & ~1u;
     if (target & 1u) fab_fatal_thumb(a);
