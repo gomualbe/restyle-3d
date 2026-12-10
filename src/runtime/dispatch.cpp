@@ -19,13 +19,13 @@ extern "C" GuestFunc lookup_func(uint32_t addr)
 
 extern "C" void dispatch_indirect(CPUContext* ctx, uint32_t target)
 {
-    uint32_t a = target & ~1u;
+    const uint32_t a = target & ~1u;
+    if (target & 1u) fab_fatal_thumb(a);                 // Thumb target: never a registered ARM start
     if (GuestFunc fn = lookup_func(a)) {
         if (fab_trace_calls) std::fprintf(stderr, "CALL 0x%08X\n", a);
         fn(ctx);
         return;
     }
-    if (target & 1u) fab_fatal_thumb(a);
     // Single guest-thread model: no locking.
     static std::unordered_set<uint32_t> seen;
     if (seen.insert(a).second) std::fprintf(stderr, "INTERP fallback 0x%08X\n", a);

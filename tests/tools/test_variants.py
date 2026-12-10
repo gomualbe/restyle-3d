@@ -10,8 +10,8 @@ def test_variant_en_matches_hash(assets_path, mods_path):
     assert hashlib.sha256(en).hexdigest() == variants.EN_SHA256
 
 
-def test_variant_jp_is_base(assets_path, mods_path):
-    jp = variants.build_variant("jp", assets_path, mods_path)
+def test_variant_jp_is_base(assets_path):
+    jp = variants.build_variant("jp", assets_path, None)
     assert hashlib.sha256(jp).hexdigest() == variants.CODE_SHA256
 
 
@@ -31,6 +31,6 @@ def test_variant_en_rejects_wrong_ips(assets_path, tmp_path):
         variants.build_variant("en", assets_path, tmp_path)
 
 
-def test_variant_unknown_name(assets_path, mods_path):
+def test_variant_unknown_name(assets_path):
     with pytest.raises(ValueError):
-        variants.build_variant("fr", assets_path, mods_path)
+        variants.build_variant("fr", assets_path, None)

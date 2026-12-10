@@ -64,8 +64,8 @@ def test_tail_call_detected():
 
 
 @pytest.fixture(scope="module")
-def jp_image_funcs(assets_path, mods_path):
-    img = Image(build_variant("jp", assets_path, mods_path))
+def jp_image_funcs(assets_path):
+    img = Image(build_variant("jp", assets_path, None))
     return img, discover(img, OVERRIDES)
 
 
@@ -133,7 +133,7 @@ def test_en_variant_discovers_code_cave(assets_path, mods_path):
     assert any(0x284200 <= a < 0x285000 for a in funcs)
 
 
-def test_jp_has_no_code_in_cave(assets_path, mods_path):
-    img = Image(build_variant("jp", assets_path, mods_path))
+def test_jp_has_no_code_in_cave(assets_path):
+    img = Image(build_variant("jp", assets_path, None))
     funcs = discover(img, OVERRIDES)
     assert not any(0x284200 <= a < 0x285000 for a in funcs)
