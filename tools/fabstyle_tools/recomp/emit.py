@@ -9,7 +9,7 @@ from pathlib import Path
 
 from .classify import has_lr_local_call, is_computed_call
 from .discover import Function
-from .image import Image
+from .image import TEXT_BASE, TEXT_END, Image
 
 MAX_FUNCS_PER_FILE = 500
 TERMINAL_KINDS = ("b", "ret", "bx", "dp_pc", "ldr_pc", "ldm_pc", "undef")
@@ -102,6 +102,8 @@ def leaf_lines(a: int, cond: int, kind: str, word: int, target, is_tail: bool,
     if kind == "normal":
         return G([h]) if h else []
     if kind == "b":
+        if not (TEXT_BASE <= target < TEXT_END):   # branch out of the image: fault, never dispatch
+            return G([f"fab_unimplemented(0x{word:08X}u);", "return;"])
         if is_tail:
             inner = ([f"func_{target:08X}(ctx);", "return;"] if target in known
                      else [f"dispatch_indirect(ctx, 0x{target:08X}u);", "return;"])

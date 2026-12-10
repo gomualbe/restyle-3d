@@ -138,7 +138,7 @@ def is_lr_setter(s: int, w: int, want: int) -> bool:
         return False
     if (w & 0x0FFFF000) == 0x028FE000:  # ADD LR, PC, #imm
         return ((s + 8 + _ror(w & 0xFF, 2 * ((w >> 8) & 0xF))) & 0xFFFFFFFF) == want
-    if (w & 0x0FFF0FFF) == 0x01A0E00F:  # MOV LR, PC
+    if (w & 0x0FFFFFFF) == 0x01A0E00F:  # MOV LR, PC
         return ((s + 8) & 0xFFFFFFFF) == want
     return False
 
@@ -170,6 +170,7 @@ def is_computed_call(read_word, a: int, kind: str) -> bool:
     basic block (add lr,pc,#imm or mov lr,pc) and nothing wrote LR in between."""
     if kind not in COMPUTED_CALL_KINDS:
         return False
+    pc_cond = (read_word(a) >> 28) & 0xF
     for i in range(1, 17):
         s = a - 4 * i
         try:
@@ -178,7 +179,8 @@ def is_computed_call(read_word, a: int, kind: str) -> bool:
             return False
         if classify(s, w).kind in BLOCK_END:
             return False
-        if is_lr_setter(s, w, a + 4):
+        # a setter under the same condition as the PC write is part of the same call
+        if w >> 28 in (14, pc_cond) and is_lr_setter(s, (w & 0x0FFFFFFF) | 0xE0000000, a + 4):
             return True
         if may_write_lr(w):
             return False
@@ -186,8 +188,19 @@ def is_computed_call(read_word, a: int, kind: str) -> bool:
 
 
 def is_lr_pc_setter(w: int) -> bool:
-    """True if w is a data-processing write to LR of a PC-relative value (add lr,pc,#imm / mov lr,pc)."""
-    return ((w >> 26) & 3) == 0 and ((w >> 12) & 15) == 14 and reads_pc(w)
+    """True if w is a data-processing write to LR of a PC-relative value (add lr,pc,#imm / mov lr,pc),
+    under any condition."""
+    if ((w >> 26) & 3) != 0:
+        return False
+    if (w & 0x0E000090) == 0x00000090:
+        return False
+    op = (w >> 21) & 15
+    s = (w >> 20) & 1
+    if 8 <= op <= 11 and s == 0:
+        return False
+    if ((w >> 12) & 15) != 14 or not reads_pc(w):
+        return False
+    return True
 
 
 def has_lr_local_call(insns: dict, read_word) -> bool:
@@ -204,6 +217,8 @@ def has_lr_local_call(insns: dict, read_word) -> bool:
             continue
         for i in range(1, 17):
             s = a - 4 * i
+            if s not in insns:          # stay inside this function's decoded instructions
+                break
             try:
                 w = read_word(s)
             except ValueError:

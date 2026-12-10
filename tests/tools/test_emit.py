@@ -57,8 +57,8 @@ def test_fixture_words_disassemble_as_intended():
     first = next(cs.disasm(struct.pack("<I", struct.unpack_from("<I", text, 0)[0]), 0x100000))
     assert (first.mnemonic, first.op_str) == ("mov", "r0, #7")
     assert addr_of["f_ret"] == 0x100000
-    # 35 fixture functions
-    assert len(fixtures.FUNCTIONS) == 35
+    # 36 fixture functions
+    assert len(fixtures.FUNCTIONS) == 36
 
 
 def test_post_indexed_ldr_pc_is_return():
@@ -126,3 +126,48 @@ def test_branch_out_of_function_is_tail_jump():
     text = "\n".join(body_lines(f, {start}, lambda a, k: False))
     assert "goto" not in text
     assert "dispatch_indirect(ctx, 0x00100200u);\nreturn;" in text
+
+
+def test_mov_lr_pc_setter_is_recognised():
+    from fabstyle_tools.recomp.classify import is_lr_setter
+    assert is_lr_setter(0x100000, 0xE1A0E00F, 0x100008)      # mov lr, pc
+    assert not is_lr_setter(0x100000, 0xE1A0E00F, 0x10000C)
+    assert is_lr_setter(0x100000, 0xE28FE004, 0x10000C)      # add lr, pc, #4 (pc+8+4)
+
+
+def test_lr_pc_setter_rejects_misc_and_multiply_space():
+    from fabstyle_tools.recomp.classify import is_lr_pc_setter
+    assert not is_lr_pc_setter(0xE10FE00F)     # mrs lr, cpsr (misc space, S=0)
+    assert not is_lr_pc_setter(0xE02EE391)     # multiply space: bits 7:4 = 1001
+    assert is_lr_pc_setter(0x128FE004)         # add lr, pc, #4 under cond NE (any condition)
+
+
+def test_mov_lr_pc_computed_call_is_not_a_thunk(tmp_path):
+    src, addr_of, _ = _emit_fixtures(tmp_path)
+    a = addr_of["f_movcall"]
+    body = src.split(f"void func_{a:08X}(CPUContext* ctx)", 1)[1].split("\n}\n", 1)[0]
+    assert "interp_run_c" not in body
+    assert "dispatch_indirect(" in body
+
+
+def test_branch_out_of_image_is_fault_stub():
+    from fabstyle_tools.recomp.emit import body_lines
+    start = 0x100000
+    b_word = 0xEA000000 | (((0x300000 - (start + 8)) >> 2) & 0xFFFFFF)  # b 0x300000 (outside text)
+    f = Function(start=start)
+    f.insns[start] = classify(start, b_word)
+    text = "\n".join(body_lines(f, {start}, lambda a, k: False))
+    assert f"fab_unimplemented(0x{b_word:08X}u);" in text
+    assert "dispatch_indirect" not in text
+    assert "goto" not in text
+
+
+def test_jp_thunk_count_is_18(assets_path, tmp_path):
+    from fabstyle_tools.recomp.discover import discover, load_overrides
+    from fabstyle_tools.recomp.image import Image
+    code = (assets_path / "exefs" / "code.bin").read_bytes()
+    funcs = discover(Image(code), load_overrides())
+    emit_all(code, funcs, tmp_path)
+    import json
+    manifest = json.loads((tmp_path / "manifest.json").read_text(encoding="utf-8"))
+    assert len(manifest["thunks"]) == 18

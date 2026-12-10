@@ -91,7 +91,7 @@ if(EXISTS "${FAB_ASSETS}/exefs/code.bin" AND EXISTS "${FAB_ASSETS}/exheader.json
       VERBATIM)
     add_custom_target(fab_gen_${v} DEPENDS "${G}/manifest.json")
     file(GLOB FAB_GEN_SRCS CONFIGURE_DEPENDS "${G}/*.c")
-    add_executable(fabstyle_${v} src/platform/main.cpp ${FAB_GEN_SRCS})
+    add_executable(fabstyle_${v} src/platform/main.cpp src/platform/svc_trap.cpp ${FAB_GEN_SRCS})
     add_dependencies(fabstyle_${v} fab_gen_${v})
     target_include_directories(fabstyle_${v} PRIVATE include src ${G})
     target_link_libraries(fabstyle_${v} PRIVATE fabstyle_runtime)

@@ -139,6 +139,10 @@ FUNCTIONS = [
                     dp_reg(13, 15, 0, 3), ("L", "jk.cont"), MOV(0, 0x33), POP(0x8010),
                     ("L", "lit.jk"), ("LIT", "f_add3"),
                     ("L", "lit.cont"), ("LIT", "jk.cont")]),
+    # computed call: mov lr,pc ; mov pc,r3 (r3 = f_add3) ; continuation returns to mov+8
+    ("f_movcall", [PUSH(0x4010), ("LDRLIT", 3, "lit.mc"), 0xE1A0E00F,
+                   dp_reg(13, 15, 0, 3), MOV(0, 0x44), POP(0x8010),
+                   ("L", "lit.mc"), ("LIT", "f_add3")]),
 ]
 
 
