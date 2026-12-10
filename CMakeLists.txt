@@ -36,3 +36,28 @@ add_test(NAME fabstyle_tests COMMAND fabstyle_tests)
 add_library(fabstyle_armtest SHARED tests/cpp/armtest_dll.cpp)
 target_include_directories(fabstyle_armtest PRIVATE include src)
 target_link_libraries(fabstyle_armtest PRIVATE fabstyle_runtime)
+
+# Recompiler differential test: generate C for the synthetic fixture image at build time
+# (tests/recomp_fixtures) and run it against the interpreter.
+set(FABSTYLE_PYTHON "${CMAKE_SOURCE_DIR}/.venv/Scripts/python.exe" CACHE FILEPATH
+    "Python with fabstyle_tools installed (code generation)")
+set(FIX_GEN_DIR "${CMAKE_BINARY_DIR}/recomp_fixtures")
+file(GLOB FABSTYLE_RECOMP_PY CONFIGURE_DEPENDS
+  "${CMAKE_SOURCE_DIR}/tools/fabstyle_tools/recomp/*.py"
+  "${CMAKE_SOURCE_DIR}/tests/recomp_fixtures/*.py")
+add_custom_command(
+  OUTPUT ${FIX_GEN_DIR}/funcs_000.c ${FIX_GEN_DIR}/func_table.c ${FIX_GEN_DIR}/funcs.h
+         ${FIX_GEN_DIR}/fixture_image.c ${FIX_GEN_DIR}/manifest.json
+  COMMAND ${FABSTYLE_PYTHON} -I ${CMAKE_SOURCE_DIR}/tests/recomp_fixtures/fixtures.py ${FIX_GEN_DIR}
+  DEPENDS ${FABSTYLE_RECOMP_PY}
+  COMMENT "Generating recompiler fixture C"
+  VERBATIM)
+add_executable(recomp_diff_tests
+  tests/cpp/test_main.cpp
+  tests/cpp/recomp_diff_test.cpp
+  ${FIX_GEN_DIR}/funcs_000.c
+  ${FIX_GEN_DIR}/func_table.c
+  ${FIX_GEN_DIR}/fixture_image.c)
+target_include_directories(recomp_diff_tests PRIVATE include src ${doctest_SOURCE_DIR} ${FIX_GEN_DIR})
+target_link_libraries(recomp_diff_tests PRIVATE fabstyle_runtime)
+add_test(NAME recomp_diff_tests COMMAND recomp_diff_tests)

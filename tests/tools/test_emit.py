@@ -1,0 +1,61 @@
+import struct
+import sys
+from pathlib import Path
+
+from capstone import Cs, CS_ARCH_ARM, CS_MODE_ARM
+
+from fabstyle_tools.recomp.classify import classify
+from fabstyle_tools.recomp.discover import Function
+from fabstyle_tools.recomp.emit import emit_all, helper_for, split_chunks
+
+REPO = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(REPO / "tests" / "recomp_fixtures"))
+import fixtures  # noqa: E402
+
+BX_LR = 0xE12FFF1E
+
+
+def fake_function(start: int) -> Function:
+    f = Function(start=start)
+    f.insns[start] = classify(start, BX_LR)
+    return f
+
+
+def test_splits_500_per_file(tmp_path):
+    funcs = {0x100000 + 8 * i: fake_function(0x100000 + 8 * i) for i in range(1201)}
+    emit_all(b"\0" * 16, funcs, tmp_path)
+    files = sorted(tmp_path.glob("funcs_*.c"))
+    assert len(files) == 3
+    assert [len(split_chunks(sorted(funcs))[i]) for i in range(3)] == [500, 500, 201]
+
+
+def test_name_format(tmp_path):
+    funcs = {0x100000: fake_function(0x100000)}
+    emit_all(b"\0" * 16, funcs, tmp_path)
+    text = (tmp_path / "funcs_000.c").read_text(encoding="utf-8")
+    assert "void func_00100000(CPUContext* ctx)" in text
+    assert "func_00100000" in (tmp_path / "funcs.h").read_text(encoding="utf-8")
+    assert "{0x00100000u, func_00100000}" in (tmp_path / "func_table.c").read_text(encoding="utf-8")
+
+
+def test_helper_for_matches_arm_exec_normal_classes():
+    assert helper_for(0xE0800001) == "dataproc"    # ADD
+    assert helper_for(0xE0000291) == "multiply"    # MUL
+    assert helper_for(0xE16F0F11) == "misc"        # CLZ
+    assert helper_for(0xE6BF0F31) == "media"       # REV
+    assert helper_for(0xE92D4010) == "ldstm"       # PUSH
+    assert helper_for(0xEE300A81) == "vfp"         # VADD.F32
+    assert helper_for(0xEE1D0F70) == "cp15"        # MRC p15
+    assert helper_for(0xF57FF01F) == "excl"       # CLREX
+    assert helper_for(0xF5D1F000) is None          # PLD hint
+    assert helper_for(0xF7000010) == "UNIMPL"      # SVC space with bit 24 set
+
+
+def test_fixture_words_disassemble_as_intended():
+    cs = Cs(CS_ARCH_ARM, CS_MODE_ARM)
+    text, addr_of = fixtures.assemble()
+    first = next(cs.disasm(struct.pack("<I", struct.unpack_from("<I", text, 0)[0]), 0x100000))
+    assert (first.mnemonic, first.op_str) == ("mov", "r0, #7")
+    assert addr_of["f_ret"] == 0x100000
+    # 30 fixture functions, each with a non-empty body
+    assert len(fixtures.FUNCTIONS) == 30

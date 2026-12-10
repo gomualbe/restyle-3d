@@ -1,0 +1,216 @@
+"""C emitter for the static recompiler (ARMv6K ARM state).
+
+Each guest instruction becomes one C statement built from the shared class helpers in
+include/fabstyle/arm_exec.h, so the generated code and the interpreter share semantics.
+"""
+import hashlib
+import json
+from pathlib import Path
+
+from .discover import Function
+
+MAX_FUNCS_PER_FILE = 500
+TERMINAL_KINDS = ("b", "ret", "bx", "dp_pc", "ldr_pc", "ldm_pc", "undef")
+BX_MASK = 0x0FFFFFF0
+BX_BASE = 0x012FFF10
+
+
+def helper_for(insn: int):
+    """Class helper name (as in arm_exec_normal), "UNIMPL", or None for a hint (PLD)."""
+    insn &= 0xFFFFFFFF
+    if (insn >> 28) == 0xF:
+        if insn == 0xF57FF01F:
+            return "excl"
+        if (insn & 0xFF70F000) == 0xF550F000 or (insn & 0xFF70F010) == 0xF750F000:
+            return None
+        return "UNIMPL"
+    t = (insn >> 25) & 7
+    if t == 0:
+        if (insn & 0x90) == 0x90:
+            if (insn & 0x0F8000F0) in (0x90, 0x00800090):
+                return "multiply"
+            if (insn & 0x0FB00FF0) == 0x01000090:
+                return "misc"
+            if (insn & 0x0F800FF0) == 0x01800F90 or (insn & 0x0F900FFF) == 0x01900F9F:
+                return "excl"
+            if insn & 0x60:
+                return "ldst"
+            return "UNIMPL"
+        elif (insn & 0x0F900000) == 0x01000000:
+            if insn & 0x80:
+                return "multiply"
+            s = (insn >> 4) & 7
+            if s in (0, 1):
+                return "misc"
+            if s == 5:
+                return "media"
+            return "UNIMPL"
+        return "dataproc"
+    if t == 1:
+        if (insn & 0x0F900000) == 0x03000000:
+            return "misc" if (insn & 0x0FB00000) == 0x03200000 else "UNIMPL"
+        return "dataproc"
+    if t == 2:
+        return "ldst"
+    if t == 3:
+        return "media" if (insn & 0x10) else "ldst"
+    if t == 4:
+        return "ldstm"
+    if t == 5:
+        return "UNIMPL"
+    if t == 6:
+        return "vfp"
+    if insn & (1 << 24):
+        return "UNIMPL"
+    if ((insn >> 8) & 0xF) == 0xF:
+        return "cp15"
+    return "vfp"
+
+
+def leaf_lines(a: int, cond: int, kind: str, word: int, target, is_tail: bool,
+               known: set, cls) -> list:
+    """C statement lines for one instruction at address a (pc = a + 8)."""
+    def helper():
+        if cls == "UNIMPL":
+            return f"fab_unimplemented(0x{word:08X}u);"
+        if cls is None:
+            return None
+        return f"arm_exec_{cls}(ctx, 0x{word:08X}u, 0x{a + 8:08X}u);"
+
+    def G(stmts):
+        stmts = [s for s in stmts if s]
+        if cond in (14, 15):
+            return list(stmts)
+        return [f"if (arm_cond_pass(ctx, {cond})) {{"] + ["    " + s for s in stmts] + ["}"]
+
+    h = helper()
+    if kind == "normal":
+        return G([h]) if h else []
+    if kind == "b":
+        if is_tail:
+            inner = ([f"func_{target:08X}(ctx);", "return;"] if target in known
+                     else [f"dispatch_indirect(ctx, 0x{target:08X}u);", "return;"])
+        else:
+            inner = [f"goto L_{target:08X};"]
+        return G(inner)
+    if kind == "bl":
+        call = (f"func_{target:08X}(ctx);" if target in known
+                else f"dispatch_indirect(ctx, 0x{target:08X}u);")
+        return G([f"ctx->r[14] = 0x{a + 4:08X}u;", call])
+    if kind == "blx_imm":
+        return [f"fab_fatal_thumb(0x{target:08X}u);"]
+    if kind == "svc":
+        return G([f"svc_dispatch(ctx, 0x{word & 0xFFFFFF:06X}u, 0x{a:08X}u);"])
+    if kind == "undef":
+        return G([f"fab_unimplemented(0x{word:08X}u);"])
+    if kind == "blx_reg":
+        m = word & 15
+        return G([f"{{ uint32_t t = ctx->r[{m}]; ctx->r[14] = 0x{a + 4:08X}u; "
+                  f"dispatch_indirect(ctx, t); }}"])
+    if kind == "bx":
+        m = word & 15
+        return G([f"dispatch_indirect(ctx, ctx->r[{m}]);", "return;"])
+    if kind == "ret":
+        return G(([h] if h else []) + ["return;"])
+    if kind in ("dp_pc", "ldr_pc", "ldm_pc"):
+        d = "ctx->r[15] & ~3u" if kind == "dp_pc" else "ctx->r[15]"
+        return G(([h] if h else []) + [f"dispatch_indirect(ctx, {d});", "return;"])
+    return []
+
+
+def cls_for(word: int, kind: str):
+    """Helper class for a leaf; bx/blx register forms never use the normal decoder."""
+    if kind not in ("normal", "ret", "dp_pc", "ldr_pc", "ldm_pc"):
+        return None
+    if (word & BX_MASK) in (BX_BASE, BX_BASE + 0x20):
+        return None
+    return helper_for(word)
+
+
+def body_lines(f: Function, known: set) -> list:
+    """C lines for one function body, in address order (labels, jump tables, tails)."""
+    insns = f.insns
+    labels = {i.target for a, i in insns.items()
+              if i.kind == "b" and a not in f.tail_calls and i.target in insns}
+    labels |= {t for tbl in f.jump_tables.values() for t in tbl if t in insns}
+    out = []
+    for a in sorted(insns):
+        i = insns[a]
+        if a in labels:
+            out.append(f"L_{a:08X}: ;")
+        if i.kind in ("dp_pc", "ldr_pc") and a in f.jump_tables and i.cond != 14:
+            out.append(f"if (arm_cond_pass(ctx, {i.cond})) {{")
+            out.append(f"    switch (ctx->r[{i.word & 15}]) {{")
+            for idx, t in enumerate(f.jump_tables[a]):
+                if t in insns:
+                    jump = f"goto L_{t:08X};"
+                elif t in known:
+                    jump = f"func_{t:08X}(ctx); return;"
+                else:
+                    jump = f"dispatch_indirect(ctx, 0x{t:08X}u); return;"
+                out.append(f"        case {idx}: {jump}")
+            out.append("        default: break;")
+            out.append("    }")
+            out.append("}")
+        else:
+            cls = cls_for(i.word, i.kind)
+            out.extend(leaf_lines(a, i.cond, i.kind, i.word, i.target,
+                                  a in f.tail_calls, known, cls))
+            if cls == "vfp":
+                # Stops the C optimizer folding VFP ops on constants it saw stored into ctx
+                # (it ignores FPSCR.FZ, which only the host MXCSR mirror applies at run time).
+                out.append("FAB_COMPILER_BARRIER();")
+        falls = not (i.cond == 14 and i.kind in TERMINAL_KINDS)
+        if falls and (a + 4) not in insns:
+            if a + 4 in known:
+                out.append(f"func_{a + 4:08X}(ctx); return;")
+            else:
+                out.append(f"dispatch_indirect(ctx, 0x{a + 4:08X}u); return;")
+    return out
+
+
+FILE_HEADER = ('#include "funcs.h"\n#include "fabstyle/arm_exec.h"\n#include "fabstyle/arm_exec_vfp.h"\n'
+               '#include "fabstyle/dispatch.h"\n#include "fabstyle/mem.h"\n\n'
+               '#if defined(_MSC_VER)\n#include <intrin.h>\n#define FAB_COMPILER_BARRIER() _ReadWriteBarrier()\n'
+               '#else\n#define FAB_COMPILER_BARRIER() __asm__ __volatile__("" ::: "memory")\n#endif\n\n')
+
+
+def func_text(f: Function, known: set) -> str:
+    """Full C definition of one guest function."""
+    body = "\n".join("    " + ln for ln in body_lines(f, known))
+    return f"void func_{f.start:08X}(CPUContext* ctx)\n{{\n{body}\n}}\n"
+
+
+def split_chunks(starts: list, size: int = MAX_FUNCS_PER_FILE) -> list:
+    """Group sorted function starts into chunks of at most `size`."""
+    return [starts[i:i + size] for i in range(0, len(starts), size)]
+
+
+def emit_all(code: bytes, funcs: dict, out_dir) -> dict:
+    """Write funcs_NNN.c, func_table.c, funcs.h and manifest.json into out_dir."""
+    out_dir = Path(out_dir)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    starts = sorted(funcs)
+    known = set(starts)
+    protos = []
+    for n, chunk in enumerate(split_chunks(starts)):
+        text = FILE_HEADER + "\n".join(func_text(funcs[s], known) for s in chunk)
+        (out_dir / f"funcs_{n:03d}.c").write_text(text, encoding="utf-8")
+        protos += [f"void func_{s:08X}(CPUContext* ctx);" for s in chunk]
+    header = ('#ifndef FABSTYLE_FUNCS_H\n#define FABSTYLE_FUNCS_H\n'
+              '#include "fabstyle/cpu_context.h"\n#ifdef __cplusplus\nextern "C" {\n#endif\n'
+              + "\n".join(protos) + "\n#ifdef __cplusplus\n}\n#endif\n#endif\n")
+    (out_dir / "funcs.h").write_text(header, encoding="utf-8")
+    rows = ",\n".join(f"    {{0x{s:08X}u, func_{s:08X}}}" for s in starts)
+    table = ('#include "funcs.h"\n#include "fabstyle/dispatch.h"\n\n'
+             f"const FuncEntry g_func_table[] = {{\n{rows}\n}};\n"
+             f"const size_t g_func_count = {len(starts)};\n")
+    (out_dir / "func_table.c").write_text(table, encoding="utf-8")
+    manifest = {
+        "code_sha256": hashlib.sha256(code).hexdigest(),
+        "function_count": len(starts),
+        "jump_tables": {f"0x{a:08X}": [f"0x{t:08X}" for t in ts]
+                        for f in funcs.values() for a, ts in f.jump_tables.items()},
+    }
+    (out_dir / "manifest.json").write_text(json.dumps(manifest, indent=1), encoding="utf-8")
+    return manifest
