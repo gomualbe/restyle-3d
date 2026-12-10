@@ -67,6 +67,9 @@ add_test(NAME recomp_diff_tests COMMAND recomp_diff_tests)
 set(FAB_ASSETS "${CMAKE_SOURCE_DIR}/original_assets")
 set(FAB_MODS "${CMAKE_SOURCE_DIR}/mods")
 set(FAB_VAR_DIR "${CMAKE_BINARY_DIR}/generated/variants")
+set(FAB_TOOLS_PY "${CMAKE_SOURCE_DIR}/tools/fabstyle_tools/variants.py"
+                 "${CMAKE_SOURCE_DIR}/tools/fabstyle_tools/ips.py"
+                 "${CMAKE_SOURCE_DIR}/tools/fabstyle_tools/extract.py")
 if(EXISTS "${FAB_ASSETS}/exefs/code.bin" AND EXISTS "${FAB_ASSETS}/exheader.json")
   foreach(v jp en)
     if(v STREQUAL "en" AND NOT EXISTS "${FAB_MODS}/0004000000071D00/exefs/code.ips")
@@ -75,6 +78,11 @@ if(EXISTS "${FAB_ASSETS}/exefs/code.bin" AND EXISTS "${FAB_ASSETS}/exheader.json
     set(G "${CMAKE_BINARY_DIR}/generated/${v}")
     set(GEN_ARGS -DVARIANT=${v} -DPY=${FABSTYLE_PYTHON} -DASSETS=${FAB_ASSETS} -DMODS=${FAB_MODS}
         -DVAR_DIR=${FAB_VAR_DIR} -DOUT=${G} -DSRC=${CMAKE_SOURCE_DIR})
+    set(GEN_DEPS ${FABSTYLE_RECOMP_PY} ${FAB_TOOLS_PY} ${CMAKE_SOURCE_DIR}/cmake/generate.cmake
+                 "${FAB_ASSETS}/exefs/code.bin")
+    if(v STREQUAL "en")
+      list(APPEND GEN_DEPS "${FAB_MODS}/0004000000071D00/exefs/code.ips")
+    endif()
     if(NOT EXISTS "${G}/manifest.json")
       execute_process(COMMAND ${CMAKE_COMMAND} ${GEN_ARGS} -P ${CMAKE_SOURCE_DIR}/cmake/generate.cmake
                       RESULT_VARIABLE gen_rc)
@@ -82,15 +90,18 @@ if(EXISTS "${FAB_ASSETS}/exefs/code.bin" AND EXISTS "${FAB_ASSETS}/exheader.json
         message(FATAL_ERROR "generation for ${v} failed")
       endif()
     endif()
+    # chunk list is read at configure time; a changed chunk count needs a second build (README)
+    file(GLOB FAB_GEN_SRCS CONFIGURE_DEPENDS "${G}/*.c")
     add_custom_command(
       OUTPUT "${G}/manifest.json"
+      BYPRODUCTS "${G}/funcs.h" ${FAB_GEN_SRCS}
       COMMAND ${CMAKE_COMMAND} ${GEN_ARGS} -P ${CMAKE_SOURCE_DIR}/cmake/generate.cmake
-      DEPENDS ${FABSTYLE_RECOMP_PY} ${CMAKE_SOURCE_DIR}/cmake/generate.cmake
-              "${FAB_ASSETS}/exefs/code.bin"
+      DEPENDS ${GEN_DEPS}
       COMMENT "Generating C for ${v}"
       VERBATIM)
+    # every chunk compiles only after the generator has rewritten it in this same build
+    set_source_files_properties(${FAB_GEN_SRCS} PROPERTIES OBJECT_DEPENDS "${G}/manifest.json")
     add_custom_target(fab_gen_${v} DEPENDS "${G}/manifest.json")
-    file(GLOB FAB_GEN_SRCS CONFIGURE_DEPENDS "${G}/*.c")
     add_executable(fabstyle_${v} src/platform/main.cpp src/platform/svc_trap.cpp ${FAB_GEN_SRCS})
     add_dependencies(fabstyle_${v} fab_gen_${v})
     target_include_directories(fabstyle_${v} PRIVATE include src ${G})

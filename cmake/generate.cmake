@@ -2,7 +2,7 @@
 # Inputs (-D): VARIANT (jp|en), PY (python with fabstyle_tools), ASSETS, MODS,
 #              VAR_DIR (variant code images), OUT (generated C directory), SRC (repo root).
 execute_process(
-  COMMAND "${PY}" -I -m fabstyle_tools.variants "${ASSETS}" "${MODS}" "${VAR_DIR}"
+  COMMAND "${PY}" -I -m fabstyle_tools.variants "${ASSETS}" "${MODS}" "${VAR_DIR}" "${VARIANT}"
   WORKING_DIRECTORY "${SRC}/tools"
   RESULT_VARIABLE rc)
 if(NOT rc EQUAL 0)

@@ -1,5 +1,8 @@
-"""Code variants: python -I -m fabstyle_tools.variants <assets_dir> <mods_dir> <out_dir>"""
+"""Code variants: python -I -m fabstyle_tools.variants <assets_dir> <mods_dir> <out_dir> <jp|en>
+
+Writes only the requested variant, atomically, so jp and en can build in parallel."""
 import hashlib
+import os
 import sys
 from pathlib import Path
 
@@ -35,19 +38,36 @@ def build_variant(name: str, assets: Path, mods: Path) -> bytes:
     return out
 
 
+def write_atomic(path: Path, data: bytes) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.parent / (path.name + ".tmp")
+    try:
+        with open(tmp, "wb") as f:
+            f.write(data)
+            f.flush()
+            os.fsync(f.fileno())
+        os.replace(tmp, path)
+    except BaseException:
+        if tmp.exists():
+            tmp.unlink()
+        raise
+
+
 def main(argv=None) -> int:
     argv = sys.argv[1:] if argv is None else argv
-    if len(argv) != 3:
-        print("usage: python -I -m fabstyle_tools.variants <assets_dir> <mods_dir> <out_dir>",
-              file=sys.stderr)
+    if len(argv) != 4:
+        print("usage: python -I -m fabstyle_tools.variants "
+              "<assets_dir> <mods_dir> <out_dir> <jp|en>", file=sys.stderr)
         return 2
-    assets, mods, out = map(Path, argv)
-    out.mkdir(parents=True, exist_ok=True)
-    (out / "code_jp.bin").write_bytes(build_variant("jp", assets, mods))
-    if (mods / IPS_REL).exists():
-        (out / "code_en.bin").write_bytes(build_variant("en", assets, mods))
-    else:
-        print(f"warning: {mods / IPS_REL} missing, skipping en variant", file=sys.stderr)
+    assets, mods, out = map(Path, argv[:3])
+    variant = argv[3]
+    if variant not in ("jp", "en"):
+        print(f"unknown variant {variant!r}", file=sys.stderr)
+        return 2
+    if variant == "en" and not (mods / IPS_REL).exists():
+        print(f"error: {mods / IPS_REL} missing", file=sys.stderr)
+        return 2
+    write_atomic(out / f"code_{variant}.bin", build_variant(variant, assets, mods))
     return 0
 
 
