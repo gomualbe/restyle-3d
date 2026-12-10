@@ -1,0 +1,25 @@
+{
+  "version": 6,
+  "configurePresets": [
+    {
+      "name": "win-clang",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/win-clang",
+      "cacheVariables": {
+        "CMAKE_C_COMPILER": "clang-cl",
+        "CMAKE_CXX_COMPILER": "clang-cl",
+        "CMAKE_BUILD_TYPE": "RelWithDebInfo"
+      }
+    }
+  ],
+  "buildPresets": [
+    { "name": "win-clang", "configurePreset": "win-clang" }
+  ],
+  "testPresets": [
+    {
+      "name": "win-clang",
+      "configurePreset": "win-clang",
+      "output": { "outputOnFailure": true }
+    }
+  ]
+}
