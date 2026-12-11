@@ -3,6 +3,8 @@ import re
 import struct
 import subprocess
 import sys
+import threading
+import time
 from pathlib import Path
 
 import pytest
@@ -195,20 +197,6 @@ def _run(capsys, *args):
     return rc, lines
 
 
-def test_en_without_patch_fails_in_patch_phase(tmp_path, monkeypatch, capsys):
-    data = _make_data(tmp_path / "d")
-    sdk = _make_sdk(tmp_path / "sdk")
-    _wire(monkeypatch, tmp_path)
-    rc, lines = _run(capsys, "game", "--variant", "en", "--data", str(data),
-                     "--sdk", str(sdk), "--toolchain", str(tmp_path))
-    assert rc != 0
-    last = lines[-1]
-    assert last["phase"] == "error"
-    assert "patch" in last["message"] or "patch" in last["phase"]
-    assert "English patch is missing" in last["message"]
-    assert not (data / "cache" / "en" / "manifest.json").exists()
-
-
 def test_jp_build_then_cache_hit(tmp_path, monkeypatch, capsys):
     data = _make_data(tmp_path / "d")
     sdk = _make_sdk(tmp_path / "sdk")
@@ -235,7 +223,7 @@ def test_failed_compile_leaves_no_manifest(tmp_path, monkeypatch, capsys):
     assert rc != 0
     last = lines[-1]
     assert last["phase"] == "error"
-    assert "compile" in last["message"] and "log" in last
+    assert last["failed_phase"] == "compile" and "log" in last
     assert Path(last["log"]).exists()
     assert not (data / "cache" / "jp" / "manifest.json").exists()
 
@@ -324,7 +312,7 @@ def test_game_build_jp_real(tmp_path, capsys):
     if not (toolchain / "bin" / "clang.exe").exists():
         pytest.skip(f"missing toolchain clang.exe under {toolchain}")
     if not (sdk_dir / "build.json").exists():
-        pytest.skip(f"missing SDK build.json under {sdk_dir}")
+        pytest.skip(f"no SDK at {sdk_dir}: run cmake --build build/win-mingw --target fab_sdk")
 
     data = tmp_path / "data"
     build.import_rom(rom, data)
@@ -340,3 +328,188 @@ def test_game_build_jp_real(tmp_path, capsys):
     assert proc.returncode == 0, combined[-2000:]
     assert M1_LINE.search(proc.stdout), proc.stdout[-2000:]
     assert "GUEST FAULT" not in combined
+
+
+def test_import_missing_rom_error_line(tmp_path, capsys):
+    rc, lines = _run(
+        capsys,
+        "import",
+        "--rom", str(tmp_path / "missing.3ds"),
+        "--data", str(tmp_path / "data"),
+    )
+    assert rc == 1
+    last = lines[-1]
+    assert last["phase"] == "error"
+    assert last["failed_phase"] == "import"
+    assert not (tmp_path / "data").exists()
+
+
+def test_invalid_build_json_error_line(tmp_path, monkeypatch, capsys):
+    data = _make_data(tmp_path / "d")
+    sdk = _make_sdk(tmp_path / "sdk")
+    _wire(monkeypatch, tmp_path)
+    (sdk / "build.json").write_text("{not json", encoding="utf-8")
+
+    rc, lines = _run(
+        capsys,
+        "game", "--variant", "jp",
+        "--data", str(data), "--sdk", str(sdk),
+        "--toolchain", str(tmp_path),
+    )
+    assert rc == 1
+    assert lines[-1]["failed_phase"] == "sdk"
+    assert not (data / "cache" / "jp" / "manifest.json").exists()
+
+
+def test_missing_compiler_error_line(tmp_path, monkeypatch, capsys):
+    data = _make_data(tmp_path / "d")
+    sdk = _make_sdk(tmp_path / "sdk")
+    _wire(monkeypatch, tmp_path)
+    monkeypatch.setattr(
+        build, "tool_argv", lambda toolchain, cc: [str(tmp_path / "nope" / "clang.exe")]
+    )
+
+    rc, lines = _run(
+        capsys,
+        "game", "--variant", "jp",
+        "--data", str(data), "--sdk", str(sdk),
+        "--toolchain", str(tmp_path),
+    )
+    assert rc == 1
+    last = lines[-1]
+    assert last["failed_phase"] == "compile"
+    assert Path(last["log"]).exists()
+    assert not (data / "cache" / "jp" / "manifest.json").exists()
+
+
+def test_recomp_exception_is_reported(tmp_path, monkeypatch, capsys):
+    data = _make_data(tmp_path / "d")
+    sdk = _make_sdk(tmp_path / "sdk")
+    _wire(monkeypatch, tmp_path)
+
+    def boom(code_path, gen_dir, log):
+        raise RuntimeError("boom")
+
+    monkeypatch.setattr(build, "generate_c", boom)
+
+    rc, lines = _run(
+        capsys,
+        "game", "--variant", "jp",
+        "--data", str(data), "--sdk", str(sdk),
+        "--toolchain", str(tmp_path),
+    )
+    assert rc == 1
+    last = lines[-1]
+    assert last["failed_phase"] == "recomp"
+    assert "boom" in last["message"]
+    assert not (data / "cache" / "jp" / "manifest.json").exists()
+
+
+def test_error_output_is_ascii_through_pipe(tmp_path):
+    missing = tmp_path / "日本" / "missing.3ds"
+    data = tmp_path / "データ"
+    proc = subprocess.run(
+        [sys.executable, "-I", "-m", "fabstyle_tools.build", "import",
+         "--rom", str(missing), "--data", str(data)],
+        capture_output=True, cwd=str(REPO / "tools"),
+    )
+    assert proc.returncode == 1
+    assert proc.stdout.isascii()
+    lines = [json.loads(l) for l in proc.stdout.decode("ascii").splitlines() if l.strip()]
+    last = lines[-1]
+    assert last["failed_phase"] == "import"
+    assert "日本" in last["message"]
+
+
+def test_en_without_patch_fails_in_patch_phase(tmp_path, monkeypatch, capsys):
+    data = _make_data(tmp_path / "d")
+    sdk = _make_sdk(tmp_path / "sdk")
+    _wire(monkeypatch, tmp_path)
+
+    rc, lines = _run(
+        capsys,
+        "game", "--variant", "en",
+        "--data", str(data), "--sdk", str(sdk),
+        "--toolchain", str(tmp_path),
+    )
+    assert rc == 1
+    last = lines[-1]
+    assert last["failed_phase"] == "patch"
+    assert "English patch is missing" in last["message"]
+
+
+def test_cancel_terminates_running_compiles(tmp_path, monkeypatch):
+    _fake_tool(monkeypatch, tmp_path)
+    monkeypatch.setenv("FAKE_SLEEP", "30")
+    srcs = [tmp_path / f"u{i}.c" for i in range(4)]
+    for s in srcs:
+        s.write_bytes(b"int a;")
+    result = {}
+
+    def worker():
+        try:
+            build.compile_all(srcs, [sys.executable, "-I", str(FAKE)], [], tmp_path / "obj",
+                              2, tmp_path / "build.log")
+        except build.BuildError as e:
+            result["err"] = e
+
+    t = threading.Thread(target=worker)
+    t.start()
+    time.sleep(1.0)
+    build.cancel_all()
+    t.join(timeout=20)
+    assert not t.is_alive()
+    err = result.get("err")
+    assert isinstance(err, build.BuildError) and err.phase == "compile"
+    assert not any((tmp_path / "obj" / f"u{i}.o").exists() for i in range(4))
+
+
+def test_game_copies_variant_code_next_to_exe(tmp_path, monkeypatch, capsys):
+    data = _make_data(tmp_path / "d")
+    sdk = _make_sdk(tmp_path / "sdk")
+    _wire(monkeypatch, tmp_path)
+    rc, lines = _run(capsys, "game", "--variant", "jp", "--data", str(data),
+                     "--sdk", str(sdk), "--toolchain", str(tmp_path))
+    assert rc == 0
+    assert (data / "cache" / "jp" / "code.bin").read_bytes() == b"\x01" * 0x20
+
+
+def test_cache_key_changes_with_build_json_flags(tmp_path, monkeypatch, capsys):
+    data = _make_data(tmp_path / "d")
+    sdk = _make_sdk(tmp_path / "sdk")
+    log = _wire(monkeypatch, tmp_path)
+    args = ("game", "--variant", "jp", "--data", str(data), "--sdk", str(sdk),
+            "--toolchain", str(tmp_path))
+    rc, _ = _run(capsys, *args)
+    assert rc == 0
+    k1 = json.loads((data / "cache" / "jp" / "manifest.json").read_text())["cache_key"]
+    n1 = len(log.read_text().splitlines())
+    bj = json.loads((sdk / "build.json").read_text())
+    bj["c_flags"] = ["-O1"]
+    (sdk / "build.json").write_text(json.dumps(bj))
+    rc, _ = _run(capsys, *args)
+    assert rc == 0
+    k2 = json.loads((data / "cache" / "jp" / "manifest.json").read_text())["cache_key"]
+    assert k1 != k2
+    assert len(log.read_text().splitlines()) > n1
+
+
+def test_keyboard_interrupt_emits_error_and_cancels(tmp_path, monkeypatch, capsys):
+    data = _make_data(tmp_path / "d")
+    sdk = _make_sdk(tmp_path / "sdk")
+    _wire(monkeypatch, tmp_path)
+    called = []
+    monkeypatch.setattr(build, "cancel_all", lambda: called.append(True))
+
+    def interrupted(*a, **k):
+        raise KeyboardInterrupt
+
+    monkeypatch.setattr(build, "run_game", interrupted)
+    rc, lines = _run(capsys, "game", "--variant", "jp", "--data", str(data),
+                     "--sdk", str(sdk), "--toolchain", str(tmp_path))
+    assert rc == 1
+    assert called
+    last = lines[-1]
+    assert last["phase"] == "error" and "cancel" in last["message"]
+    assert "failed_phase" in last
+    assert not (data / "cache" / "jp" / "manifest.json").exists()

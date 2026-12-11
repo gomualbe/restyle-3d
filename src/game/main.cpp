@@ -77,10 +77,11 @@ GuestFunc boot_guest(const fs::path& assets, const std::optional<fs::path>& code
         return nullptr;
     }
 #ifdef FAB_CODE_FILE
-    fs::path code_path = code_override ? *code_override : fs::path(FAB_CODE_FILE);
+    const fs::path fallback = FAB_CODE_FILE;
 #else
-    fs::path code_path = code_override ? *code_override : assets / "exefs" / "code.bin";
+    const fs::path fallback = assets / "exefs" / "code.bin";
 #endif
+    const fs::path code_path = fab::resolve_code_path(exe_dir(), code_override, fallback);
     std::vector<uint8_t> code;
     if (!read_file(code_path, code)) {
         std::fprintf(stderr, "error: cannot read %s\n", code_path.string().c_str());

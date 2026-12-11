@@ -3,6 +3,7 @@
 #include "platform/config.hpp"
 
 #include <filesystem>
+#include <optional>
 #include <fstream>
 #include <sstream>
 #include <string>
@@ -231,4 +232,23 @@ TEST_CASE("data_dirs_for_root_fills_and_creates_all") {
     CHECK(fs::is_directory(d.cache));
     CHECK(fs::is_directory(d.logs));
     CHECK(fs::is_directory(d.saves));
+}
+
+TEST_CASE("code_path_explicit_wins") {
+    auto dir = scratch("code_explicit");
+    write_all(dir / "code.bin", "a");
+    CHECK(fab::resolve_code_path(dir, fs::path("x/override.bin"), fs::path("fb/code.bin")) ==
+          fs::path("x/override.bin"));
+}
+
+TEST_CASE("code_path_exe_dir_when_present") {
+    auto dir = scratch("code_exedir");
+    write_all(dir / "code.bin", "a");
+    CHECK(fab::resolve_code_path(dir, std::nullopt, fs::path("fb/code.bin")) == dir / "code.bin");
+}
+
+TEST_CASE("code_path_falls_back_when_no_exe_dir_code") {
+    auto dir = scratch("code_fallback");
+    CHECK(fab::resolve_code_path(dir, std::nullopt, fs::path("fb/code.bin")) ==
+          fs::path("fb/code.bin"));
 }

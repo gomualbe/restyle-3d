@@ -13,8 +13,10 @@ import os
 import shutil
 import struct
 import subprocess
+import signal
 import sys
 import tempfile
+import threading
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
@@ -25,14 +27,6 @@ from .variants import IPS_REL, build_variant, write_atomic
 
 class ImportRejected(ValueError):
     pass
-
-
-def emit(phase: str, progress: float, message: str, log: str | None = None) -> None:
-    obj = {"phase": phase, "progress": float(progress), "message": message}
-    if log is not None:
-        obj["log"] = log
-    sys.stdout.write(json.dumps(obj, ensure_ascii=False) + "\n")
-    sys.stdout.flush()
 
 
 def cache_key(code_sha256: str, runtime_version: str, toolchain_version: str) -> str:
@@ -74,40 +68,6 @@ def tool_argv(toolchain: Path, cc: str) -> list[str]:
     if os.name == "nt" and not exe.suffix:
         exe = exe.with_suffix(".exe")
     return [str(exe)]
-
-
-def run_logged(argv: list[str], log: Path) -> int:
-    log.parent.mkdir(parents=True, exist_ok=True)
-    with open(log, "a", encoding="utf-8") as f:
-        f.write("$ " + " ".join(argv) + "\n")
-        proc = subprocess.run(argv, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
-        text = (proc.stdout or b"").decode("utf-8", errors="replace")
-        f.write(text)
-    return proc.returncode
-
-
-def compile_all(sources, cc_argv, flags, out_dir, jobs, log, on_progress=None):
-    out_dir.mkdir(parents=True, exist_ok=True)
-    objs = [out_dir / (s.stem + ".o") for s in sources]
-    pool = ThreadPoolExecutor(max_workers=max(1, jobs))
-    futs = {pool.submit(run_logged, cc_argv + flags + ["-c", str(s), "-o", str(o)], log): s
-            for s, o in zip(sources, objs)}
-    done = 0
-    try:
-        for fut in as_completed(futs):
-            done += 1
-            if on_progress is not None:
-                on_progress(done, len(sources))
-            rc = fut.result()
-            if rc != 0:
-                for other in futs:
-                    other.cancel()
-                pool.shutdown(wait=True)
-                raise BuildError("compile",
-                                 f"compile failed: {futs[fut].name} exited {rc}; see log", log)
-    finally:
-        pool.shutdown(wait=True)
-    return objs
 
 
 def load_sdk(sdk: Path) -> dict:
@@ -155,63 +115,228 @@ def read_manifest(cache: Path) -> dict | None:
         return None
 
 
+_phase: str = "import"
+_RUNNING: set = set()
+_RUNNING_LOCK = threading.Lock()
+_LOG_LOCK = threading.Lock()
+_CANCEL = threading.Event()
+
+
+def emit(phase: str, progress: float, message: str, log: str | None = None) -> None:
+    global _phase
+    _phase = phase
+    obj = {"phase": phase, "progress": float(progress), "message": message}
+    if log is not None:
+        obj["log"] = log
+    sys.stdout.write(json.dumps(obj) + "\n")
+    sys.stdout.flush()
+
+
+def emit_error(failed_phase: str, message: str, log: str | None = None) -> None:
+    obj = {"phase": "error", "failed_phase": failed_phase, "progress": 1.0, "message": message}
+    if log is not None:
+        obj["log"] = log
+    sys.stdout.write(json.dumps(obj) + "\n")
+    sys.stdout.flush()
+
+
+def run_logged(argv: list[str], log: Path) -> int:
+    log.parent.mkdir(parents=True, exist_ok=True)
+    header = "$ " + " ".join(argv) + "\n"
+
+    def _append(text: str) -> None:
+        with _LOG_LOCK:
+            with open(log, "a", encoding="utf-8") as fh:
+                fh.write(header + text)
+
+    if _CANCEL.is_set():
+        _append("cancelled before start\n")
+        return 130
+
+    out = tempfile.TemporaryFile()
+    try:
+        proc = subprocess.Popen(argv, stdout=out, stderr=subprocess.STDOUT)
+    except OSError as e:
+        _append(f"error: cannot start {argv[0]}: {e}\n")
+        out.close()
+        return 127
+
+    with _RUNNING_LOCK:
+        _RUNNING.add(proc)
+    try:
+        rc = proc.wait()
+    finally:
+        with _RUNNING_LOCK:
+            _RUNNING.discard(proc)
+
+    out.seek(0)
+    body = out.read().decode("utf-8", errors="replace")
+    out.close()
+    _append(body)
+    return rc
+
+
+def cancel_all() -> None:
+    _CANCEL.set()
+    with _RUNNING_LOCK:
+        procs = list(_RUNNING)
+    for p in procs:
+        if os.name == "nt":
+            try:
+                subprocess.run(
+                    ["taskkill", "/T", "/F", "/PID", str(p.pid)],
+                    stdout=subprocess.DEVNULL,
+                    stderr=subprocess.DEVNULL,
+                    check=False,
+                )
+            except OSError:
+                pass
+        try:
+            p.terminate()
+        except OSError:
+            pass
+
+
+def compile_all(sources: list[Path], cc_argv: list[str], flags: list[str], out_dir: Path,
+                jobs: int, log: Path, on_progress=None) -> list[Path]:
+    out_dir.mkdir(parents=True, exist_ok=True)
+    objs = [out_dir / (s.stem + ".o") for s in sources]
+
+    pool = ThreadPoolExecutor(max_workers=max(1, jobs))
+    futs = {
+        pool.submit(run_logged, cc_argv + flags + ["-c", str(s), "-o", str(o)], log): s
+        for s, o in zip(sources, objs)
+    }
+
+    done = 0
+    try:
+        for fut in as_completed(futs):
+            done += 1
+            if on_progress is not None:
+                on_progress(done, len(sources))
+            rc = fut.result()
+            if _CANCEL.is_set():
+                raise BuildError("compile", "compile cancelled", log)
+            if rc != 0:
+                raise BuildError(
+                    "compile", f"compile failed: {futs[fut].name} exited {rc}; see log", log
+                )
+    except BaseException:
+        for other in futs:
+            other.cancel()
+        cancel_all()
+        raise
+    finally:
+        pool.shutdown(wait=True)
+
+    return objs
+
+
 def run_game(variant: str, data: Path, sdk_dir: Path, toolchain: Path, jobs: int) -> int:
     assets = data / "assets"
     mods = data / "mods"
     cache = data / "cache" / variant
     log = data / "logs" / "build.log"
 
+    emit("sdk", 0.0, "reading sdk")
     sdk = load_sdk(sdk_dir)
+    sdk_hash = hashlib.sha256((sdk_dir / "build.json").read_bytes()).hexdigest()[:12]
 
     if not (assets / "exefs" / "code.bin").exists():
         raise BuildError("import", "no imported ROM; run import first")
     if variant == "en" and not (mods / IPS_REL).exists():
         raise BuildError("patch", f"English patch is missing: {mods / IPS_REL}")
 
-    emit("variant", 0.0, f"building {variant}", None)
+    emit("variant", 0.0, f"building {variant}")
     try:
         code = build_variant(variant, assets, mods)
     except ValueError as e:
         raise BuildError("variant", str(e)) from e
 
-    key = cache_key(hashlib.sha256(code).hexdigest(), sdk["runtime_version"], sdk["toolchain_version"])
+    code_sha = hashlib.sha256(code).hexdigest()
+    key = cache_key(
+        code_sha,
+        f"{sdk['runtime_version']}+{sdk_hash}",
+        sdk["toolchain_version"],
+    )
+
     manifest = read_manifest(cache)
-    if isinstance(manifest, dict) and manifest.get("cache_key") == key and (cache / "FabStyleGame.exe").exists():
+    if (
+        isinstance(manifest, dict)
+        and manifest.get("cache_key") == key
+        and (cache / "FabStyleGame.exe").exists()
+    ):
         emit("done", 1.0, "up to date")
         return 0
 
     (cache / "manifest.json").unlink(missing_ok=True)
-    write_atomic(cache / f"code_{variant}.bin", code)
+    code_path = cache / "code.bin"
+    write_atomic(code_path, code)
 
     emit("recomp", 0.0, "generating C")
     gen = cache / "gen"
     shutil.rmtree(gen, ignore_errors=True)
-    rc = generate_c(cache / f"code_{variant}.bin", gen, log)
+    rc = generate_c(code_path, gen, log)
     if rc != 0:
         raise BuildError("recomp", f"recomp failed: exit {rc}", log)
 
     cc = tool_argv(toolchain, sdk["cc"])
-    flags = (sdk["c_flags"] + [f"-D{d}" for d in sdk["defines"]]
-             + [f"-I{p}" for p in list(sdk["include_dirs"]) + [str(gen)]])
-    srcs = sorted(gen.glob("*.c"))
+    flags = (
+        sdk["c_flags"]
+        + [f"-D{d}" for d in sdk["defines"]]
+        + [f"-I{p}" for p in list(sdk["include_dirs"]) + [str(gen)]]
+    )
     objs = compile_all(
-        srcs, cc, flags, cache / "obj", jobs, log,
+        sorted(gen.glob("*.c")),
+        cc,
+        flags,
+        cache / "obj",
+        jobs,
+        log,
         on_progress=lambda d, t: emit("compile", d / t, f"{d}/{t} units"),
     )
 
     emit("link", 0.0, "linking")
     link_exe(cc, sdk["link_flags"], objs, sdk["libs"], cache / "FabStyleGame.exe", log)
 
-    write_atomic(cache / "manifest.json", json.dumps({
-        "cache_key": key,
-        "variant": variant,
-        "code_sha256": hashlib.sha256(code).hexdigest(),
-        "runtime_version": sdk["runtime_version"],
-        "toolchain_version": sdk["toolchain_version"],
-    }, indent=2).encode("utf-8"))
+    write_atomic(
+        cache / "manifest.json",
+        json.dumps(
+            {
+                "cache_key": key,
+                "variant": variant,
+                "code_sha256": code_sha,
+                "runtime_version": sdk["runtime_version"],
+                "toolchain_version": sdk["toolchain_version"],
+            },
+            indent=2,
+        ).encode("utf-8"),
+    )
 
     emit("done", 1.0, f"{variant} built: {cache / 'FabStyleGame.exe'}")
     return 0
+
+
+def _dispatch(args) -> int:
+    global _phase
+    _CANCEL.clear()
+    if args.cmd == "import":
+        _phase = "import"
+        import_rom(args.rom, args.data)
+        emit("done", 1.0, "imported")
+        return 0
+    _phase = "sdk"
+    return run_game(
+        args.variant,
+        args.data,
+        args.sdk,
+        args.toolchain,
+        args.jobs,
+    )
+
+
+def _raise_interrupt(signum, frame) -> None:
+    raise KeyboardInterrupt
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -231,21 +356,24 @@ def main(argv: list[str] | None = None) -> int:
 
     args = ap.parse_args(argv)
 
-    if args.cmd == "import":
-        try:
-            import_rom(args.rom, args.data)
-            emit("done", 1.0, "imported")
-            return 0
-        except ImportRejected as e:
-            emit("error", 1.0, f"import: {e}")
-            return 1
-
+    prev = signal.signal(signal.SIGTERM, _raise_interrupt)
     try:
-        return run_game(args.variant, args.data, args.sdk, args.toolchain, args.jobs)
+        return _dispatch(args)
     except BuildError as e:
-        emit("error", 1.0, f"{e.phase}: {e}",
-             log=str(e.log) if e.log is not None else None)
+        emit_error(e.phase, str(e), log=str(e.log) if e.log is not None else None)
         return 1
+    except ImportRejected as e:
+        emit_error("import", str(e))
+        return 1
+    except KeyboardInterrupt:
+        cancel_all()
+        emit_error(_phase, "cancelled: interrupted before completion")
+        return 1
+    except Exception as e:
+        emit_error(_phase, f"{type(e).__name__}: {e}")
+        return 1
+    finally:
+        signal.signal(signal.SIGTERM, prev)
 
 
 if __name__ == "__main__":

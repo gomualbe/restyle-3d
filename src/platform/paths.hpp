@@ -31,4 +31,10 @@ inline DataDirs resolve_data_dirs(const std::filesystem::path& exe_dir) {
     return resolve_data_dirs(exe_dir, std::nullopt);
 }
 
+// Code image the executable runs: an explicit path wins; else <exe_dir>/code.bin when that file
+// exists (variant builds copy it there, see fabstyle_tools.build); else `fallback`.
+std::filesystem::path resolve_code_path(const std::filesystem::path& exe_dir,
+                                        const std::optional<std::filesystem::path>& explicit_code,
+                                        const std::filesystem::path& fallback);
+
 }  // namespace fab

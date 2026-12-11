@@ -89,3 +89,17 @@ DataDirs resolve_data_dirs(const std::filesystem::path& exe_dir,
 }
 
 }  // namespace fab
+
+namespace fab {
+
+std::filesystem::path resolve_code_path(const std::filesystem::path& exe_dir,
+                                        const std::optional<std::filesystem::path>& explicit_code,
+                                        const std::filesystem::path& fallback) {
+    if (explicit_code.has_value()) return *explicit_code;
+    const auto candidate = exe_dir / "code.bin";
+    std::error_code ec;
+    if (std::filesystem::is_regular_file(candidate, ec)) return candidate;
+    return fallback;
+}
+
+}  // namespace fab

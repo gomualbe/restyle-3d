@@ -1,4 +1,4 @@
-import json, os, sys
+import json, os, sys, time
 
 
 def main():
@@ -11,6 +11,8 @@ def main():
     if fail and any(fail in a for a in args):
         sys.stderr.write("fake failure\n")
         return 1
+    if os.environ.get("FAKE_SLEEP"):
+        time.sleep(float(os.environ["FAKE_SLEEP"]))
     if "-o" in args:
         i = args.index("-o")
         if i + 1 < len(args):
