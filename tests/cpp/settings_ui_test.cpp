@@ -343,3 +343,35 @@ TEST_CASE("escape_cancels_capture_instead_of_binding") {
     CHECK_FALSE(m.capturing());
     CHECK(m.bindings().keyboard.at("A") == before);
 }
+
+namespace {
+
+SDL_Event settings_pad_button_event(SDL_JoystickID id, SDL_GamepadButton b, bool down)
+{
+    SDL_Event e{};
+    if (down) {
+        e.type = SDL_EVENT_GAMEPAD_BUTTON_DOWN;
+    } else {
+        e.type = SDL_EVENT_GAMEPAD_BUTTON_UP;
+    }
+    e.gbutton.which = id;
+    e.gbutton.button = static_cast<Uint8>(b);
+    e.gbutton.down = down;
+    return e;
+}
+
+}  // namespace
+
+TEST_CASE("binding_label_shows_pad_rebind")
+{
+    InputMapper m;
+
+    m.begin_capture(Btn::A);
+    CHECK(m.capturing());
+
+    feed_mapper_event(m, settings_pad_button_event(1, SDL_GAMEPAD_BUTTON_NORTH, true));
+    CHECK_FALSE(m.capturing());
+
+    CHECK(binding_label(m.bindings(), "A", Btn::A, Device::Xbox, ButtonLayout::Positional) == std::string("Y"));
+    CHECK(binding_label(m.bindings(), "A", Btn::A, Device::PlayStation, ButtonLayout::Positional) == std::string("Triangle"));
+}

@@ -93,12 +93,42 @@ SettingsResult set_video_size(SettingsContext& ctx, int width, int height) {
     return persist(ctx);
 }
 
-std::string binding_label(const InputConfig& eff, const std::string& action, Btn b, Device d, ButtonLayout layout) {
-    bool use_keyboard = (d == Device::Keyboard) || (eff.gamepad.find(action) == eff.gamepad.end());
-    if (use_keyboard) {
-        auto it = eff.keyboard.find(action);
-        if (it != eff.keyboard.end()) return it->second;
+std::string pad_button_label(const std::string& button, Device d) {
+    const SDL_GamepadButton b = SDL_GetGamepadButtonFromString(button.c_str());
+
+    if (b == SDL_GAMEPAD_BUTTON_INVALID) return button;
+
+    const bool ps = (d == Device::PlayStation);
+
+    switch (b) {
+        case SDL_GAMEPAD_BUTTON_SOUTH:
+            return ps ? "Cross" : "A";
+        case SDL_GAMEPAD_BUTTON_EAST:
+            return ps ? "Circle" : "B";
+        case SDL_GAMEPAD_BUTTON_WEST:
+            return ps ? "Square" : "X";
+        case SDL_GAMEPAD_BUTTON_NORTH:
+            return ps ? "Triangle" : "Y";
+        case SDL_GAMEPAD_BUTTON_LEFT_SHOULDER:
+            return ps ? "L1" : "LB";
+        case SDL_GAMEPAD_BUTTON_RIGHT_SHOULDER:
+            return ps ? "R1" : "RB";
+        case SDL_GAMEPAD_BUTTON_START:
+            return ps ? "Options" : "Start";
+        case SDL_GAMEPAD_BUTTON_BACK:
+            return ps ? "Share" : "Select";
+        default:
+            return button;
     }
+}
+
+std::string binding_label(const InputConfig& eff, const std::string& action, Btn b, Device d, ButtonLayout layout) {
+    if (d != Device::Keyboard) {
+        auto it = eff.gamepad.find(action);
+        if (it != eff.gamepad.end()) return pad_button_label(it->second, d);
+    }
+    auto it = eff.keyboard.find(action);
+    if (it != eff.keyboard.end()) return it->second;
     return std::string(glyph_for(b, d, layout));
 }
 
@@ -162,11 +192,13 @@ SettingsResult video_window_items(SettingsContext& ctx) {
     }
 
     int w = v.width;
-    if (ImGui::InputInt("Width", &w, 40, 160, ImGuiInputTextFlags_EnterReturnsTrue))
+    const bool w_enter = ImGui::InputInt("Width", &w, 0, 0, ImGuiInputTextFlags_EnterReturnsTrue);
+    if (w_enter || ImGui::IsItemDeactivatedAfterEdit())
         result = set_video_size(ctx, w, v.height);
 
     int h = v.height;
-    if (ImGui::InputInt("Height", &h, 30, 120, ImGuiInputTextFlags_EnterReturnsTrue))
+    const bool h_enter = ImGui::InputInt("Height", &h, 0, 0, ImGuiInputTextFlags_EnterReturnsTrue);
+    if (h_enter || ImGui::IsItemDeactivatedAfterEdit())
         result = set_video_size(ctx, v.width, h);
 
     if (ImGui::Checkbox("VSync", &v.vsync))

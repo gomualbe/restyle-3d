@@ -419,7 +419,7 @@ void InputMapper::on_event(const SDL_Event& ev)
 
 void InputMapper::tick(double dt_seconds)
 {
-    if (active_pad_ == 0) return;
+    if (suppressed_ || active_pad_ == 0) return;
     auto it = pads_.find(active_pad_);
     if (it == pads_.end()) return;
 
