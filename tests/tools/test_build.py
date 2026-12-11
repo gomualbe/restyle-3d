@@ -558,3 +558,13 @@ def test_keyboard_interrupt_emits_error_and_cancels(tmp_path, monkeypatch, capsy
     assert last["phase"] == "error" and "cancel" in last["message"]
     assert "failed_phase" in last
     assert not (data / "cache" / "jp" / "manifest.json").exists()
+
+
+def test_cancel_signals_includes_sigbreak_when_present(monkeypatch):
+    monkeypatch.setattr(build.signal, "SIGBREAK", 21, raising=False)
+    signals = build.cancel_signals()
+    assert build.signal.SIGTERM in signals
+    assert 21 in signals
+
+    monkeypatch.delattr(build.signal, "SIGBREAK", raising=False)
+    assert 21 not in build.cancel_signals()

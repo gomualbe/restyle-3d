@@ -86,6 +86,21 @@ target_include_directories(settings_ui_tests PRIVATE include src ${doctest_SOURC
 target_link_libraries(settings_ui_tests PRIVATE fabstyle_ui)
 add_test(NAME settings_ui_tests COMMAND settings_ui_tests)
 
+# Launcher core: first-run wizard state machine and child process runner (no UI).
+add_library(fab_launcher_core STATIC src/launcher/wizard.cpp src/launcher/process.cpp)
+target_include_directories(fab_launcher_core PUBLIC src)
+target_link_libraries(fab_launcher_core PUBLIC fabstyle_platform)
+
+# Launcher window (FabStyle.exe): first-run wizard, build progress, game start.
+add_executable(FabStyle src/launcher/main.cpp)
+target_include_directories(FabStyle PRIVATE src)
+target_link_libraries(FabStyle PRIVATE fab_launcher_core fabstyle_ui fabstyle_platform fab_imgui fab_sdl3)
+
+add_executable(launcher_tests tests/cpp/launcher_test.cpp)
+target_include_directories(launcher_tests PRIVATE src ${doctest_SOURCE_DIR})
+target_link_libraries(launcher_tests PRIVATE fab_launcher_core)
+add_test(NAME launcher_tests COMMAND launcher_tests)
+
 # Test-only DLL for the unicorn differential oracle (tests/tools/test_arm_oracle.py).
 add_library(fabstyle_armtest SHARED tests/cpp/armtest_dll.cpp)
 target_include_directories(fabstyle_armtest PRIVATE include src)

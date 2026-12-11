@@ -357,6 +357,14 @@ def _raise_interrupt(signum, frame) -> None:
     raise KeyboardInterrupt
 
 
+def cancel_signals() -> list[int]:
+    """Signals that cancel a running build; Windows CTRL_BREAK arrives as SIGBREAK."""
+    signals = [signal.SIGTERM]
+    if hasattr(signal, "SIGBREAK"):
+        signals.append(signal.SIGBREAK)
+    return signals
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(prog="fabstyle_tools.build")
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -380,7 +388,7 @@ def main(argv: list[str] | None = None) -> int:
 
     args = ap.parse_args(argv)
 
-    prev = signal.signal(signal.SIGTERM, _raise_interrupt)
+    prev = {sig: signal.signal(sig, _raise_interrupt) for sig in cancel_signals()}
     try:
         return _dispatch(args)
     except BuildError as e:
@@ -397,7 +405,8 @@ def main(argv: list[str] | None = None) -> int:
         emit_error(_phase, f"{type(e).__name__}: {e}")
         return 1
     finally:
-        signal.signal(signal.SIGTERM, prev)
+        for sig, handler in prev.items():
+            signal.signal(sig, handler)
 
 
 if __name__ == "__main__":
