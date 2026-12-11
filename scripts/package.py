@@ -229,7 +229,7 @@ def main(argv: list[str] | None = None) -> int:
 
     if args.version is None:
         cmake_text = (REPO / "CMakeLists.txt").read_text(encoding="utf-8")
-        version = project_version(cmake_text)
+        version = f"{project_version(cmake_text)}-preview"
     else:
         version = args.version
 

@@ -24,6 +24,21 @@
         "CMAKE_C_FLAGS": "--target=x86_64-w64-windows-gnu",
         "CMAKE_CXX_FLAGS": "--target=x86_64-w64-windows-gnu"
       }
+    },
+    {
+      "name": "linux-x64",
+      "hidden": true,
+      "description": "Placeholder: Linux x64 build not yet supported (needs POSIX ProcessRunner, fault handler and memory sources)."
+    },
+    {
+      "name": "macos-arm64",
+      "hidden": true,
+      "description": "Placeholder: macOS arm64 build not yet supported (needs POSIX ProcessRunner, fault handler and memory sources)."
+    },
+    {
+      "name": "macos-x64",
+      "hidden": true,
+      "description": "Placeholder: macOS x64 build not yet supported (needs POSIX ProcessRunner, fault handler and memory sources)."
     }
   ],
   "buildPresets": [
