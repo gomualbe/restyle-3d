@@ -256,3 +256,51 @@ TEST_CASE("secondary thread fault ends the run with its exit code and does not h
     CHECK(runner.status().state == fab::GuestState::Faulted);
     CHECK(runner.status().exit_code == 4);
 }
+
+#include "game/frame_loop.hpp"
+#include <string>
+
+namespace {
+
+std::string captured;
+int captured_kind = -1;
+int captured_code = -1;
+
+void capture_sink(int kind, int exit_code, const char* msg) {
+    captured_kind = kind;
+    captured_code = exit_code;
+    captured = msg ? msg : "";
+}
+
+} // namespace
+
+TEST_CASE("frame loop reports M2 after N consecutive vblank waits of the gsp event on one thread") {
+    captured.clear();
+    captured_kind = -1;
+    captured_code = -1;
+    fab::kern::set_process_stop_sink(&capture_sink);
+
+    fab::FrameLoop fl(3, [](uint32_t h) { return h == 7u; });
+
+    uint32_t h_gsp[1] = {7u};
+    uint32_t h_other[1] = {9u};
+
+    fl.on_wait_wake(1, 0x100u, h_gsp, 1, 0);
+    CHECK_FALSE(fl.reached());
+    CHECK(captured_kind == -1);
+
+    // Non-GSP event must not count toward the consecutive run.
+    fl.on_wait_wake(1, 0x104u, h_other, 1, 0);
+    CHECK(fl.count() == 1u);
+
+    fl.on_wait_wake(1, 0x104u, h_gsp, 1, 0);
+    CHECK(fl.count() == 2u);
+
+    fl.on_wait_wake(1, 0x108u, h_gsp, 1, 0);
+    CHECK(fl.reached());
+    CHECK(captured_kind == FAB_STOP_HALTED);
+    CHECK(captured_code == 0);
+    CHECK(captured == "M2: frame loop reached (3 vblank waits) thread=1 pc=0x00000108");
+
+    fab::kern::set_process_stop_sink(nullptr);
+}
