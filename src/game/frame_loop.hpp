@@ -2,6 +2,7 @@
 #ifndef FABSTYLE_GAME_FRAME_LOOP_HPP
 #define FABSTYLE_GAME_FRAME_LOOP_HPP
 
+#include <atomic>
 #include <cstdint>
 #include <functional>
 #include <mutex>
@@ -39,6 +40,10 @@ private:
 
 // Installs `loop` as the process wait hook. Passing nullptr removes it.
 void install_frame_loop(FrameLoop* loop);
+
+// VBlank source at 59.83 Hz on the calling host thread: runs gsp_vblank() and hid_update()
+// each period until `quit` is set. No guest thread is involved.
+void vblank_loop(const std::atomic<bool>& quit);
 
 }  // namespace fab
 

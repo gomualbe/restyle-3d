@@ -1,10 +1,14 @@
 #include "game/frame_loop.hpp"
 
+#include <chrono>
 #include <cstdio>
 #include <mutex>
+#include <thread>
 #include <utility>
 
 #include "fabstyle/guest_control.h"
+#include "hle/gsp.hpp"
+#include "hle/hid.hpp"
 #include "runtime/kernel/svc.hpp"
 
 namespace fab {
@@ -61,6 +65,19 @@ void wait_trampoline(uint32_t thread_id, uint32_t pc, const uint32_t* handles, i
 void install_frame_loop(FrameLoop* loop) {
     g_loop = loop;
     kern::set_wait_wake_hook(loop != nullptr ? &wait_trampoline : nullptr);
+}
+
+void vblank_loop(const std::atomic<bool>& quit) {
+    const auto period = std::chrono::nanoseconds(static_cast<int64_t>(1000000000.0 / 59.83));
+    auto next = std::chrono::steady_clock::now();
+
+    while (!quit.load(std::memory_order_acquire)) {
+        next += period;
+        std::this_thread::sleep_until(next);
+        if (quit.load(std::memory_order_acquire)) break;
+        fab::hle::gsp_vblank();
+        fab::hle::hid_update(fab::kern::system_tick_now());
+    }
 }
 
 }  // namespace fab

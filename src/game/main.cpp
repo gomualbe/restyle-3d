@@ -1,13 +1,19 @@
 // FabStyleGame entry. Usage:
 //   FabStyleGame_<v> [--data <dir>] [--assets <dir>] [--code <code.bin>] [--headless] [--trace-calls]
+//                    [--trace-svc] [--frames N] [--strict | --tolerant]
 // --headless runs only the guest, prints the halt message on stdout and exits 0 (exit 5 on a fault,
 // 4 for an unimplemented instruction). Otherwise a window is opened; the guest keeps its status.
+// --frames N (headless) stops with exit 0 after N consecutive GSP vblank waits by one thread.
+#include <atomic>
 #include <cstdio>
+#include <cstdlib>
 #include <filesystem>
 #include <fstream>
+#include <functional>
 #include <iterator>
 #include <optional>
 #include <string>
+#include <thread>
 #include <vector>
 
 #include <SDL3/SDL.h>
@@ -19,12 +25,22 @@
 #include "fabstyle/arm_exec_vfp.h"
 #include "fabstyle/cpu_context.h"
 #include "fabstyle/dispatch.h"
+#include "game/frame_loop.hpp"
 #include "game/guest.hpp"
+#include "game/input.hpp"
 #include "game/screens.hpp"
 #include "game/window.hpp"
+#include "hle/fs_archive.hpp"
+#include "hle/gsp.hpp"
+#include "hle/hid.hpp"
+#include "hle/misc_services.hpp"
+#include "hle/service.hpp"
 #include "platform/config.hpp"
 #include "platform/paths.hpp"
 #include "platform/utf8path.hpp"
+#include "runtime/kernel/kthread.hpp"
+#include "runtime/kernel/scheduler.hpp"
+#include "runtime/kernel/svc.hpp"
 #include "runtime/loader.hpp"
 #include "runtime/memory.hpp"
 
@@ -42,19 +58,36 @@ struct Options {
     std::optional<fs::path> assets;
     std::optional<fs::path> code;
     bool headless = false;
-    bool trace = false;
+    bool trace = false;               // --trace-calls
+    bool trace_svc = false;           // --trace-svc
+    std::optional<uint32_t> frames;   // --frames N
+    std::optional<bool> strict;       // --strict (true) / --tolerant (false); unset = mode default
 };
 
 // argv is UTF-8: SDL_main.h's WinMain wrapper converts the wide command line (see SDL_RunApp).
 bool parse_args(int argc, char** argv, Options& o) {
     for (int i = 1; i < argc; ++i) {
         const std::string a = argv[i];
-        if (a == "--data" && i + 1 < argc) o.data = fab::path_from_utf8(argv[++i]);
-        else if (a == "--assets" && i + 1 < argc) o.assets = fab::path_from_utf8(argv[++i]);
-        else if (a == "--code" && i + 1 < argc) o.code = fab::path_from_utf8(argv[++i]);
-        else if (a == "--headless") o.headless = true;
-        else if (a == "--trace-calls") o.trace = true;
-        else return false;
+        if (a == "--data" || a == "--assets" || a == "--code") {
+            if (i + 1 >= argc) return false;
+            const fs::path p = fab::path_from_utf8(std::string(argv[++i]));
+            if (a == "--data") o.data = p;
+            else if (a == "--assets") o.assets = p;
+            else o.code = p;
+        } else if (a == "--headless") { o.headless = true; }
+        else if (a == "--trace-calls") { o.trace = true; }
+        else if (a == "--trace-svc") { o.trace_svc = true; }
+        else if (a == "--frames") {
+            if (i + 1 >= argc) return false;
+            const std::string v(argv[++i]);
+            if (v.empty()) return false;
+            char* end = nullptr;
+            const unsigned long n = std::strtoul(v.c_str(), &end, 10);
+            if (end == nullptr || *end != '\0') return false;
+            o.frames = static_cast<uint32_t>(n);
+        } else if (a == "--strict") { o.strict = true; }
+        else if (a == "--tolerant") { o.strict = false; }
+        else { return false; }
     }
     return true;
 }
@@ -113,12 +146,68 @@ int run_headless(fab::GuestRunner& runner) {
     return 0;
 }
 
+fab::hle::FsRoots make_fs_roots(const fab::DataDirs& dirs, const fs::path& assets, fab::GameVariant variant) {
+    fab::hle::FsRoots roots{};
+
+    roots.romfs = assets / "romfs";
+    roots.romfs_overlay = (variant == fab::GameVariant::En)
+                              ? dirs.mods / "0004000000071D00" / "romfs"
+                              : fs::path{};
+    roots.savedata = dirs.saves / "savedata";
+    roots.extdata = dirs.saves / "extdata";
+    roots.romfs_image = dirs.cache / (variant == fab::GameVariant::En ? "romfs_en.bin" : "romfs_jp.bin");
+
+    return roots;
+}
+
+void configure_runtime(const fab::DataDirs& dirs, const fs::path& assets, fab::GameVariant variant, bool strict) {
+    fab::hle::set_strict(strict);
+
+    fab::kern::set_entry_resolver(&lookup_func);
+
+    fab::hle::install();
+    fab::hle::install_misc_services();
+    fab::hle::install_hid_service();
+    fab::hle::install_gsp_gpu();
+
+    fab::hle::install_fs(make_fs_roots(dirs, assets, variant));
+
+    fab::hle::set_system_language(variant == fab::GameVariant::En ? 1 : 0);
+
+    fab::hle::set_cfg_username(fab::hle::read_ini_username(dirs.config_file));
+
+    fab::hle::set_pad_source(&fab::input_snapshot);
+}
+
+// The guest's main thread is kernel thread 1 at priority 0x30 (the brief's main-thread rule).
+GuestFunc g_real_entry = nullptr;
+
+void adopted_entry(CPUContext* c) {
+    static fab::kern::KThread main_thread{};
+    main_thread.id = 1;
+    main_thread.priority = 0x30;
+    main_thread.processor = 0;
+    fab::kern::Scheduler::get().adopt_current(&main_thread);
+    g_real_entry(c);
+}
+
+void log_line(const std::string& line, fab::FrameLoop* loop) {
+    if (loop != nullptr && line.rfind("UNIMPL", 0) == 0) {
+        loop->on_unimpl();
+    }
+    std::fprintf(stderr, "%s\n", line.c_str());
+    std::fflush(stderr);
+}
+
 }  // namespace
 
 int main(int argc, char** argv) {
     Options opt;
     if (!parse_args(argc, argv, opt)) {
-        std::fprintf(stderr, "usage: FabStyleGame [--data <dir>] [--assets <dir>] [--code <file>] [--headless] [--trace-calls]\n");
+        std::fprintf(stderr,
+                     "usage: %s [--data DIR] [--assets DIR] [--code FILE] [--headless] "
+                     "[--trace-calls] [--trace-svc] [--frames N] [--strict|--tolerant]\n",
+                     argv[0]);
         return 2;
     }
     const fab::DataDirs dirs = opt.data ? fab::data_dirs_for_root(*opt.data)
@@ -130,11 +219,33 @@ int main(int argc, char** argv) {
         std::fprintf(stderr, "warning: cannot read %s, using defaults\n", fab::path_to_utf8(dirs.config_file).c_str());
 
     fab_trace_calls = opt.trace ? 1 : 0;
+    fab::kern::g_trace_svc = opt.trace_svc;
     GuestFunc entry = boot_guest(assets, opt.code);
     if (!entry) return 1;
 
+    const bool strict = opt.strict.value_or(opt.headless);
+    configure_runtime(dirs, assets, cfg.game.variant, strict);
+    g_real_entry = entry;
+
+    std::optional<fab::FrameLoop> loop;
+    fab::FrameLoop* loop_ptr = nullptr;
+    if (opt.headless && opt.frames) {
+        loop.emplace(*opt.frames, [](uint32_t h) { return fab::hle::gsp_is_interrupt_event(h); });
+        loop_ptr = &*loop;
+    }
+    fab::install_frame_loop(loop_ptr);
+    fab::kern::set_log_sink([loop_ptr](const std::string& line) { log_line(line, loop_ptr); });
+
+    std::atomic<bool> quit{false};
+    std::thread vblank([&quit] { fab::vblank_loop(quit); });
+
     fab::GuestRunner runner;
-    runner.start(g_ctx, entry);
-    if (opt.headless) return run_headless(runner);
-    return run_window(cfg, runner, dirs.config_file, exe_dir());
+    runner.start(g_ctx, &adopted_entry);
+    const int rc = opt.headless ? run_headless(runner)
+                                : run_window(cfg, runner, dirs.config_file, exe_dir());
+
+    quit.store(true, std::memory_order_release);
+    vblank.join();
+    fab::install_frame_loop(nullptr);
+    return rc;
 }
