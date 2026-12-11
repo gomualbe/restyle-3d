@@ -72,7 +72,9 @@ private:
     uint32_t count_ = 0;
 };
 
-constexpr uint32_t kErrSemaphoreOverflow = 0xD8E007F2u;
+// 3dbrew result codes: InvalidEnumValue (1005) and OutOfRange (1021).
+constexpr uint32_t kErrInvalidEnum = 0xD8E007EDu;
+constexpr uint32_t kErrOutOfRange = 0xD8E007FDu;
 
 class KSemaphore : public KObject {
 public:

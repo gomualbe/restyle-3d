@@ -59,7 +59,7 @@ bool KSemaphore::should_wait(KThread*) const { return count_ <= 0; }
 void KSemaphore::acquire(KThread*) { --count_; }
 
 uint32_t KSemaphore::release(int32_t count, int32_t* prev_count) {
-    if (count <= 0 || count_ + count > max_) return kErrSemaphoreOverflow;
+    if (count <= 0 || count_ + count > max_) return kErrOutOfRange;
     if (prev_count != nullptr) *prev_count = count_;
     count_ += count;
     notify_locked(this);

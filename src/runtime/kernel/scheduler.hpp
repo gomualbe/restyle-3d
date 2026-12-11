@@ -34,16 +34,14 @@ class Scheduler {
   // floating-point behaviour survives context switches.
   void adopt_current(KThread* t);
 
-  // Blocks the calling guest thread until it is woken.
-  // The caller must NOT hold the kernel lock when invoking this function.
-  // Record the wait inside with_kernel_lock() first, then call block_current()
-  // outside it: block_current takes the scheduler mutex itself, so calling it
-  // from within with_kernel_lock() deadlocks.
-  // It releases the lock and sleeps until wake() or wake_locked() targets this
-  // thread, returning the reason passed to that wake.
-  // If a wake already arrived before this call, it returns immediately with that
-  // pending wake's reason and does not sleep.
-  // Calling from a non-guest host thread is a bug (asserted).
+  // Scheduler::block_current()
+  // Must be called WITHOUT the kernel lock held; it acquires the lock itself,
+  // releases it while the caller sleeps, and re-acquires it before returning.
+  // Record the wait inside with_kernel_lock() BEFORE calling this function: a
+  // wake arriving in between is kept as a pending wake, so block_current() then
+  // returns immediately instead of sleeping.
+  // Returns the reason passed to the wake that resumed the caller.
+  // Calling from a non-guest host thread is a bug and is asserted against.
   uint32_t block_current();
 
   // Wakes `t`, handing it `reason` for its next block_current() return. Takes
@@ -56,9 +54,13 @@ class Scheduler {
   // avoid recursive locking.
   void wake_locked(KThread* t, uint32_t reason = 0);
 
-  // Runs `fn` while holding the kernel lock. Usable from any host thread,
-  // including non-guest threads. Inside `fn`, kernel object state is protected
-  // by the scheduler mutex, so use wake_locked() rather than wake().
+  // Scheduler::with_kernel_lock(fn)
+  // Runs fn with the kernel lock held; fn must not call block_current(),
+  // yield(), exit_current(), or anything else that takes the kernel lock.
+  // fab_guest_stop() (the guest's stop entry point) must never be called from
+  // inside such a callback: it joins guest threads that need this same lock.
+  // Usable from any host thread, including non-guest threads; inside fn use
+  // wake_locked() rather than wake().
   void with_kernel_lock(const std::function<void()>& fn);
 
   // Voluntarily gives up the remainder of this time slice (svcSleepThread(0)),

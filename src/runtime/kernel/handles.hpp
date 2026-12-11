@@ -5,6 +5,7 @@
 #include <functional>
 #include <map>
 #include <memory>
+#include <mutex>
 
 #include "runtime/kernel/objects.hpp"
 
@@ -19,20 +20,18 @@ constexpr uint32_t kArbDecrementAndWaitIfLessThan = 2;
 constexpr uint32_t kArbWaitIfLessThanTimeout = 3;
 constexpr uint32_t kArbDecrementAndWaitIfLessThanTimeout = 4;
 
-// Returned by arbitrate() when `type` is not one of the kArb* values above.
-constexpr uint32_t kErrInvalidEnum = 0xD8E007F2u;
 
+// Handle table. It has its own leaf lock (mu_): it may be used with or without
+// the kernel lock, but it must never take the kernel lock or the timer lock while
+// holding mu_. Allowed lock order: kernel lock -> mu_.
 class HandleTable {
 public:
-    // Returns a new nonzero handle owning `obj`.
     uint32_t add(std::shared_ptr<KObject> obj);
-    // nullptr if unknown; pseudo handles resolve as documented elsewhere.
     std::shared_ptr<KObject> get(uint32_t handle) const;
-    // false if unknown.
     bool close(uint32_t handle);
     void clear();
-
 private:
+    mutable std::mutex mu_;
     std::map<uint32_t, std::shared_ptr<KObject>> objects_;
     uint32_t next_ = 1;
 };
@@ -51,8 +50,8 @@ uint32_t wait_sync_n(const uint32_t* handles, int32_t n, bool wait_all,
 uint32_t arbitrate(KAddressArbiter& arb, uint32_t addr, uint32_t type,
                    int32_t value, int64_t timeout_ns);
 
-// Arms `timer` via the shared timer thread (takes the kernel lock).
-void timer_arm(KTimer& timer, int64_t initial_ns, int64_t period_ns);
+// Arms `timer` via the shared timer thread. Takes the kernel lock internally; must not be called with it held.
+void timer_arm(std::shared_ptr<KTimer> timer, int64_t initial_ns, int64_t period_ns);
 
 // Runs `fn` under the kernel lock (signal operations), then yields if a thread of higher priority than the caller was woken.
 void signal_and_yield(const std::function<void()>& fn);

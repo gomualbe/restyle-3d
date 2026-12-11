@@ -1,4 +1,4 @@
-﻿#include "doctest/doctest.h"
+#include "doctest/doctest.h"
 #include "runtime/kernel/handles.hpp"
 #include "runtime/kernel/scheduler.hpp"
 #include "fabstyle/mem.h"
@@ -130,7 +130,7 @@ TEST_CASE("semaphore count and max") {
         fab::kern::Scheduler::get().with_kernel_lock([&] { err = s->release(1u, &prev); });
         CHECK(err == 0u); CHECK(prev == 0);
         fab::kern::Scheduler::get().with_kernel_lock([&] { err = s->release(2u, &prev); });
-        CHECK(err == fab::kern::kErrSemaphoreOverflow);
+        CHECK(err == fab::kern::kErrOutOfRange);
         CHECK(fab::kern::wait_sync_n(hs, 1, false, 0, &idx) == 0u);
     }, std::chrono::milliseconds(5000));
     CHECK(ok);
@@ -150,7 +150,6 @@ TEST_CASE("wait all needs every handle") {
         fab::kern::Scheduler::get().with_kernel_lock([&] { b->set(); });
         idx = -1;
         CHECK(fab::kern::wait_sync_n(hs, 2, true, 0u, &idx) == 0u);
-        return true;
     }, std::chrono::milliseconds(5000));
     CHECK(ok);
 }
@@ -170,7 +169,6 @@ TEST_CASE("wait any returns lowest signalled index") {
         idx = -1;
         CHECK(fab::kern::wait_sync_n(hs, 2, false, 0u, &idx) == 0u);
         CHECK(idx == 0);
-        return true;
     }, std::chrono::milliseconds(5000));
     CHECK(ok);
 }
@@ -181,7 +179,6 @@ TEST_CASE("invalid handle is reported") {
         uint32_t hs[1] = {0xDEADBEEFu};
         int32_t idx = -1;
         CHECK(fab::kern::wait_sync_n(hs, 1, false, 0u, &idx) == fab::kern::kErrInvalidHandle);
-        return true;
     }, std::chrono::milliseconds(5000));
     CHECK(ok);
 }
@@ -193,7 +190,6 @@ TEST_CASE("poll with no signalled handle times out at once") {
         uint32_t hs[1] = {fab::kern::process_handle_table().add(a)};
         int32_t idx = -1;
         CHECK(fab::kern::wait_sync_n(hs, 1, false, 0u, &idx) == fab::kern::kErrTimeout);
-        return true;
     }, std::chrono::milliseconds(5000));
     CHECK(ok);
 }
@@ -252,43 +248,110 @@ TEST_CASE("satisfied wait leaves no stale timeout") {
     }, std::chrono::milliseconds(20000));
     CHECK(ok);
 }
-
-TEST_CASE("arbiter signal wakes waiters in priority order") {
+TEST_CASE("arbiter signal wakes the highest priority waiter first") {
     static bool mem_ok = fab::mem_init();
     REQUIRE(mem_ok);
     MEM_WRITE32(0x08000100u, 0u);
-    auto arb = std::make_shared<fab::kern::KAddressArbiter>();
-    fab::kern::process_handle_table().add(arb);
+
     auto blocked = std::make_shared<std::atomic<int>>(0);
     auto done = std::make_shared<std::atomic<int>>(0);
     auto log = std::make_shared<std::vector<int>>();
-    auto make_waiter = [arb, blocked, done, log](int id) -> std::function<void(fab::kern::KThread*)> {
-        return [arb, blocked, done, log, id](fab::kern::KThread*) {
-            blocked->fetch_add(1);
-            uint32_t r = fab::kern::arbitrate(*arb, 0x08000100u, fab::kern::kArbWaitIfLessThan, 1, -1);
-            CHECK(r == 0u);
-            log->push_back(id);
-            done->fetch_add(1);
+
+    bool ok = run_guest([blocked, done, log](fab::kern::KThread*) {
+        auto arb = std::make_shared<fab::kern::KAddressArbiter>();
+        fab::kern::process_handle_table().add(arb);
+
+        auto make_waiter = [arb, blocked, done, log](int id) {
+            return [arb, blocked, done, log, id](fab::kern::KThread*) {
+                blocked->fetch_add(1);
+                uint32_t r = fab::kern::arbitrate(*arb, 0x08000100u,
+                                                  fab::kern::kArbWaitIfLessThan, 1, -1);
+                CHECK(r == 0u);
+                log->push_back(id);
+                done->fetch_add(1);
+            };
         };
-    };
-    bool ok = run_guest([&](fab::kern::KThread*) {
+
         fab::kern::Scheduler::get().spawn(0x30, 0, make_waiter(1));
         fab::kern::Scheduler::get().spawn(0x20, 0, make_waiter(2));
         fab::kern::Scheduler::get().spawn(0x20, 0, make_waiter(3));
-        while (blocked->load() < 3) {
-            fab::kern::Scheduler::get().yield();
-        }
+
+        while (blocked->load() < 3) fab::kern::Scheduler::get().yield();
+
+        fab::kern::arbitrate(*arb, 0x08000100u, fab::kern::kArbSignal, 1, 0);
+        CHECK(log->size() == 1);
+        CHECK((*log)[0] == 2);
+
         fab::kern::arbitrate(*arb, 0x08000100u, fab::kern::kArbSignal, -1, 0);
-        while (done->load() < 3) {
-            fab::kern::Scheduler::get().yield();
-        }
+        while (done->load() < 3) fab::kern::Scheduler::get().yield();
+
+        CHECK(log->size() == 3);
+        CHECK((*log)[1] == 3);
+        CHECK((*log)[2] == 1);
+    }, std::chrono::milliseconds(10000));
+
+    CHECK(ok);
+}
+
+TEST_CASE("one-shot timer fires once and wakes a waiter") {
+    bool ok = run_guest([](fab::kern::KThread*) {
+        auto t = std::make_shared<fab::kern::KTimer>(fab::kern::ResetType::OneShot);
+        uint32_t h = fab::kern::process_handle_table().add(t);
+        fab::kern::timer_arm(t, 5000000LL, 0);
+
+        uint32_t hs[1] = {h};
+        int32_t idx = -1;
+        uint32_t r = fab::kern::wait_sync_n(hs, 1, false, 1000000000LL, &idx);
+        CHECK(r == 0u);
+
+        idx = -1;
+        r = fab::kern::wait_sync_n(hs, 1, false, 0, &idx);
+        CHECK(r == fab::kern::kErrTimeout);
+
+        fab::kern::process_handle_table().close(h);
     }, std::chrono::milliseconds(10000));
     CHECK(ok);
-    REQUIRE(log->size() == 3);
-    CHECK((*log)[0] == 2);
-    CHECK((*log)[1] == 3);
-    CHECK((*log)[2] == 1);
 }
+
+TEST_CASE("periodic timer fires repeatedly") {
+    bool ok = run_guest([](fab::kern::KThread*) {
+        auto t = std::make_shared<fab::kern::KTimer>(fab::kern::ResetType::OneShot);
+        uint32_t h = fab::kern::process_handle_table().add(t);
+        fab::kern::timer_arm(t, 1000000LL, 1000000LL);
+
+        uint32_t hs[1] = {h};
+        for (int i = 0; i < 5; ++i) {
+            int32_t idx = -1;
+            uint32_t r = fab::kern::wait_sync_n(hs, 1, false, 1000000000LL, &idx);
+            CHECK(r == 0u);
+        }
+
+        fab::kern::process_handle_table().close(h);
+    }, std::chrono::milliseconds(10000));
+    CHECK(ok);
+}
+
+TEST_CASE("destroyed armed timer does not crash or wake anyone") {
+    bool ok = run_guest([](fab::kern::KThread*) {
+        auto t = std::make_shared<fab::kern::KTimer>(fab::kern::ResetType::OneShot);
+        uint32_t h = fab::kern::process_handle_table().add(t);
+        fab::kern::timer_arm(t, 2000000LL, 0);
+
+        fab::kern::process_handle_table().close(h);
+        t.reset();
+
+        auto e = std::make_shared<fab::kern::KEvent>(fab::kern::ResetType::Sticky);
+        uint32_t he = fab::kern::process_handle_table().add(e);
+        uint32_t hs[1] = {he};
+        int32_t idx = -1;
+        uint32_t r = fab::kern::wait_sync_n(hs, 1, false, 20000000LL, &idx);
+        CHECK(r == fab::kern::kErrTimeout);
+
+        fab::kern::process_handle_table().close(he);
+    }, std::chrono::milliseconds(10000));
+    CHECK(ok);
+}
+
 
 TEST_CASE("arbiter timed wait expires") {
     static bool mem_ok = fab::mem_init();
@@ -328,6 +391,17 @@ TEST_CASE("signal_and_yield lets a higher priority waiter run first") {
         fab::kern::signal_and_yield([ev] { ev->set(); });
 
         CHECK(ran->load() == 1);
+    }, std::chrono::milliseconds(5000));
+    CHECK(ok);
+}
+
+TEST_CASE("wait with a negative handle count is out of range") {
+    bool ok = run_guest([](fab::kern::KThread*) {
+        uint32_t hs[1] = {0u};
+        int32_t idx = -1;
+        CHECK(fab::kern::wait_sync_n(hs, -1, false, 0, &idx) == fab::kern::kErrOutOfRange);
+        CHECK(idx == -1);
+        CHECK(fab::kern::wait_sync_n(hs, 0, false, 0, &idx) == fab::kern::kErrInvalidHandle);
     }, std::chrono::milliseconds(5000));
     CHECK(ok);
 }
