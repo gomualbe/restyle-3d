@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.25)
-project(fabstyle C CXX)
+project(fabstyle LANGUAGES C CXX VERSION 0.2.0)
 
 set(CMAKE_C_STANDARD 11)
 set(CMAKE_C_STANDARD_REQUIRED ON)
@@ -166,3 +166,56 @@ if(EXISTS "${FAB_ASSETS}/exefs/code.bin" AND EXISTS "${FAB_ASSETS}/exheader.json
     endif()
   endforeach()
 endif()
+
+# Game entry (main and window) as a library for the SDK: the user links it with the generated C.
+add_library(fabstyle_game_main STATIC src/game/main.cpp src/game/window.cpp)
+target_include_directories(fabstyle_game_main PUBLIC include src)
+target_link_libraries(fabstyle_game_main PUBLIC fabstyle_ui fabstyle_game fabstyle_platform
+                      fab_imgui fab_sdl3 fabstyle_runtime)
+
+# SDK tree at <build>/sdk (include/fabstyle, lib, build.json) for every preset. build.json is the
+# contract read by fabstyle_tools.build (game command) and installed in Plan 2 Task 9.
+set(FAB_SDK "${CMAKE_BINARY_DIR}/sdk")
+set(FAB_SDK_LIBS fabstyle_game_main fabstyle_ui fabstyle_game fabstyle_runtime
+                 fabstyle_platform fab_imgui SDL3-static)
+set(FAB_SDK_COPY)
+set(FAB_LIB_ARGS "--lib=-Wl,--start-group")
+foreach(t IN LISTS FAB_SDK_LIBS)
+  list(APPEND FAB_SDK_COPY COMMAND ${CMAKE_COMMAND} -E copy_if_different
+       "$<TARGET_FILE:${t}>" "${FAB_SDK}/lib/$<TARGET_FILE_NAME:${t}>")
+  list(APPEND FAB_LIB_ARGS "--lib=lib/$<TARGET_FILE_NAME:${t}>")
+endforeach()
+list(APPEND FAB_LIB_ARGS "--lib=-Wl,--end-group")
+
+get_filename_component(FAB_CC_NAME "${CMAKE_C_COMPILER}" NAME_WE)
+separate_arguments(FAB_C_FLAGS_LIST NATIVE_COMMAND "${CMAKE_C_FLAGS} -O2")
+separate_arguments(FAB_LINK_FLAGS_LIST NATIVE_COMMAND "${CMAKE_EXE_LINKER_FLAGS}")
+set(FAB_C_ARGS)
+foreach(f IN LISTS FAB_C_FLAGS_LIST)
+  list(APPEND FAB_C_ARGS "--c-flag=${f}")
+endforeach()
+set(FAB_LINK_ARGS)
+foreach(f IN LISTS FAB_LINK_FLAGS_LIST)
+  list(APPEND FAB_LINK_ARGS "--link-flag=${f}")
+endforeach()
+if(CMAKE_C_FLAGS MATCHES "windows-gnu")
+  # llvm-mingw: C++ runtime and the Windows system libraries SDL3 needs when linked statically
+  list(APPEND FAB_LIB_ARGS "--lib=-lc++" "--lib=-lunwind" "--lib=-lsetupapi" "--lib=-lversion"
+       "--lib=-limm32" "--lib=-lole32" "--lib=-loleaut32" "--lib=-lwinmm" "--lib=-lgdi32"
+       "--lib=-luser32" "--lib=-lkernel32" "--lib=-lshell32" "--lib=-ladvapi32"
+       "--lib=-luuid" "--lib=-lmfuuid" "--lib=-ldxguid" "--lib=-lcfgmgr32" "--lib=-lhid")
+endif()
+
+add_custom_target(fab_sdk ALL
+  COMMAND ${CMAKE_COMMAND} -E make_directory "${FAB_SDK}/lib" "${FAB_SDK}/include"
+  COMMAND ${CMAKE_COMMAND} -E copy_directory "${CMAKE_SOURCE_DIR}/include/fabstyle"
+          "${FAB_SDK}/include/fabstyle"
+  ${FAB_SDK_COPY}
+  COMMAND "${FABSTYLE_PYTHON}" -I -m fabstyle_tools.sdk "${FAB_SDK}"
+          "--cc=${FAB_CC_NAME}" "--project-version=${PROJECT_VERSION}"
+          "--versions=${CMAKE_SOURCE_DIR}/deps/versions.json" "--include-dir=include"
+          ${FAB_C_ARGS} ${FAB_LIB_ARGS} ${FAB_LINK_ARGS}
+  WORKING_DIRECTORY "${CMAKE_SOURCE_DIR}/tools"
+  COMMENT "Writing SDK tree to ${FAB_SDK}"
+  VERBATIM)
+add_dependencies(fab_sdk ${FAB_SDK_LIBS})
