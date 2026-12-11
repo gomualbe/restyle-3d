@@ -45,94 +45,6 @@ bool run_as_driver(std::function<void()> body, std::chrono::milliseconds limit =
     Scheduler::get().adopt_current(d.get()); body(); Scheduler::get().exit_current(); pr->set_value(); }).detach();
   return fut.wait_for(limit) == std::future_status::ready; }
 }  // namespace
-
-TEST_CASE("control_memory commits heap and query reports it") {
-    setup_guest();
-
-    CPUContext c{};
-    // SVC 0x01 ControlMemory: r0 = operation (3 = COMMIT), no linear flag,
-    // addr0 = 0x08000000, addr1 = 0, size = 0x2000.
-    c.r[0]  = 3;          // operation: Commit
-    c.r[1]  = 0x08000000; // address 0
-    c.r[2]  = 0;          // address 1 (unused)
-    c.r[3]  = 0x2000;     // size
-    c.r[13] = 0x0FFE0800; // scratch stack top
-
-    MEM_WRITE32(0x0FFE0800, 3); // [sp+0] = permissions
-
-    svc(c, 0x01);
-
-    CHECK(c.r[0] == 0);            // result code: success
-    CHECK(c.r[1] == 0x08000000);   // resulting base address
-
-    MemRegion mr{};
-    CHECK(query_memory(0x08000000, &mr) == 0);
-    CHECK(mr.base == 0x08000000);
-    CHECK(mr.size >= 0x2000);
-    CHECK(mr.state != 0);          // region is mapped/committed
-}
-
-TEST_CASE("linear commit returns linear address and va_to_pa maps it") {
-    using namespace fab::kern;
-
-    setup_guest();
-
-    CPUContext c{};
-    c.r[0] = 0x10003;              // COMMIT | LINEAR region flag
-    c.r[1] = 0;                    // addr0
-    c.r[2] = 0;                    // addr1
-    c.r[3] = 0x3000;               // size
-    c.r[13] = 0x0FFE0800;          // scratch stack top
-    MEM_WRITE32(0x0FFE0800, 3);    // permissions at [sp+0]
-
-    svc(c, 0x01);                  // ControlMemory
-
-    CHECK(c.r[0] == 0);            // success
-    const uint32_t va = c.r[1];    // resulting base address
-
-    CHECK(va >= kLinearBase);
-    CHECK(va < kLinearBase + kLinearSize);
-
-    const uint32_t pa = va_to_pa(va);
-    CHECK(pa == va - kLinearBase + kLinearPhysBase);
-    CHECK(pa_to_va(pa) == va);
-
-    // identity region: low addresses map 1:1
-    CHECK(va_to_pa(0x00100000u) == 0);
-}
-
-TEST_CASE("event signal then wait returns index zero") {
-    setup_guest();
-
-    CHECK(run_as_driver([]{
-        CPUContext c{};
-        c.r[0] = 0;              // OneShot reset type
-        c.r[13] = 0x0FFE0800;
-        MEM_WRITE32(0x0FFE0800, 0);
-        svc(c, 0x17);            // CreateEvent
-        CHECK(c.r[0] == 0);
-        uint32_t h = c.r[1];
-
-        CPUContext s{};
-        s.r[0] = h;
-        svc(s, 0x18);            // SignalEvent
-        CHECK(s.r[0] == 0);
-
-        MEM_WRITE32(0x0FFE0100, h);
-
-        CPUContext w{};
-        w.r[0] = 0x0FFE0100;     // handles array pointer
-        w.r[1] = 1;              // count
-        w.r[2] = 0;              // wait_all = false
-        w.r[3] = 0;              // timeout low word (ns)
-        w.r[13] = 0x0FFE0800;
-        MEM_WRITE32(0x0FFE0800, 0); // timeout high word at [sp+0]
-        svc(w, 0x25);            // WaitSynchronizationN
-        CHECK(w.r[0] == 0);
-        CHECK(w.r[1] == 0);      // first handle satisfied the wait
-    }));
-}
-
 TEST_CASE("unknown svc stops with exit 4 and exact message") {
     setup_guest();
     CPUContext c{};
@@ -193,98 +105,6 @@ TEST_CASE("exit process halts with exit 0") {
     CHECK(st.msg == "ExitProcess");
 }
 
-
-static void thread_body(CPUContext* c) { MEM_WRITE32(0x0FFE0200u, c->r[0]); }
-static GuestFunc entry_resolver(uint32_t addr) { return addr == 0x00200000u ? &thread_body : nullptr; }
-
-TEST_CASE("create thread runs entry and wait on thread handle joins it") {
-    setup_guest();
-    set_entry_resolver(entry_resolver);
-    CHECK(run_as_driver([]{
-        MEM_WRITE32(0x0FFE0800u, 0u);
-        CPUContext c{};
-        c.r[13] = 0x0FFE0800u;
-        c.r[0] = 0x00200000u;
-        c.r[1] = 0x1234u;
-        c.r[2] = 0x0FFE0800u;
-        c.r[3] = 0x30u;
-        svc(c, 0x08);
-        CHECK(c.r[0] == 0u);
-        MEM_WRITE32(0x0FFE0100u, c.r[1]);
-
-        CPUContext w{};
-        w.r[13] = 0x0FFE0800u;
-        w.r[0] = 0x0FFE0100u;
-        w.r[1] = 1u;
-        w.r[2] = 0u;
-        w.r[3] = 0xFFFFFFFFu;
-        svc(w, 0x25);
-        CHECK(w.r[0] == 0u);
-
-        CHECK(MEM_READ32(0x0FFE0200u) == 0x1234u);
-    }));
-    set_entry_resolver(nullptr);
-}
-
-static void exit_body(CPUContext* c) {
-    MEM_WRITE32(0x0FFE0300u, 0x55u);
-    svc_dispatch(c, 0x09, 0x00104B30u);          // ExitThread: never returns
-    MEM_WRITE32(0x0FFE0304u, 0xAAu);            // must NEVER execute
-}
-
-TEST_CASE("exit thread stops the thread and wakes its waiter") {
-    setup_guest();
-    set_entry_resolver([](uint32_t addr) -> GuestFunc {
-        return addr == 0x00300000u ? &exit_body : nullptr;
-    });
-    CHECK(run_as_driver([]{
-        CPUContext c{};
-        c.r[13] = 0x0FFE0800;
-        c.r[0] = 0x00300000u;
-        c.r[1] = 0;
-        c.r[2] = 0x0FFE0800;
-        c.r[3] = 0x30;
-        MEM_WRITE32(0x0FFE0800, 0);
-        svc(c, 0x08);                            // create/start thread
-        CHECK(c.r[0] == 0);
-        MEM_WRITE32(0x0FFE0100, c.r[1]);         // publish handle
-        CPUContext w{};
-        w.r[13] = 0x0FFE0800;
-        w.r[0] = 0x0FFE0100u;
-        w.r[1] = 1;
-        w.r[2] = 0;
-        w.r[3] = 0xFFFFFFFFu;
-        svc(w, 0x25);                            // wait on the exiting thread
-        CHECK(w.r[0] == 0);
-        CHECK(MEM_READ32(0x0FFE0300u) == 0x55u); // body ran
-        CHECK(MEM_READ32(0x0FFE0304u) == 0u);    // post-exit code never ran
-    }));
-    set_entry_resolver(nullptr);
-}
-
-TEST_CASE("wait with zero timeout on unsignalled event reports timeout code") {
-    setup_guest();
-    CHECK(run_as_driver([]{
-        CPUContext c{};
-        c.r[0] = 0;                 // OneShot
-        c.r[13] = 0x0FFE0800;
-        MEM_WRITE32(0x0FFE0800, 0);
-        svc(c, 0x17);               // CreateEvent
-        CHECK(c.r[0] == 0);
-        MEM_WRITE32(0x0FFE0100, c.r[1]);
-
-        CPUContext w{};
-        w.r[0] = 0x0FFE0100;        // handles ptr
-        w.r[1] = 1;                 // count
-        w.r[2] = 0;                 // wait_all
-        w.r[3] = 0;                 // timeout low (poll)
-        w.r[13] = 0x0FFE0800;
-        MEM_WRITE32(0x0FFE0800, 0); // timeout high at [sp+0]
-        svc(w, 0x25);               // WaitSynchronizationN
-        CHECK(w.r[0] == 0x09401BFEu);
-    }));
-}
-
 TEST_CASE("sleep thread with timeout waits at least the requested time") {
     setup_guest();
     CHECK(run_as_driver([]{
@@ -300,133 +120,12 @@ TEST_CASE("sleep thread with timeout waits at least the requested time") {
     }));
 }
 
-TEST_CASE("semaphore release lets a wait succeed") {
-    setup_guest();
-    CHECK(run_as_driver([]{
-        CPUContext c{}; c.r[13] = 0x0FFE0800; MEM_WRITE32(0x0FFE0800, 0);
-        c.r[0] = 0; c.r[1] = 2; svc(c, 0x15);
-        const uint32_t hnd = c.r[1]; MEM_WRITE32(0x0FFE0100, hnd);
-        CPUContext p{}; p.r[13] = 0x0FFE0800; MEM_WRITE32(0x0FFE0800, 0);
-        p.r[0] = 0x0FFE0100; p.r[1] = 1; p.r[2] = 0; p.r[3] = 0; svc(p, 0x25);
-        CHECK(p.r[0] == 0x09401BFEu);
-        CPUContext r{}; r.r[13] = 0x0FFE0800; MEM_WRITE32(0x0FFE0800, 0);
-        r.r[0] = hnd; r.r[1] = 1; svc(r, 0x16);
-        CHECK(r.r[0] == 0u);
-        CPUContext w{}; w.r[13] = 0x0FFE0800; MEM_WRITE32(0x0FFE0800, 0);
-        w.r[0] = 0x0FFE0100; w.r[1] = 1; w.r[2] = 0; w.r[3] = 0; svc(w, 0x25);
-        CHECK(w.r[0] == 0u);
-        CHECK(w.r[1] == 0u);
-    }));
-}
-
-TEST_CASE("mutex release by owner succeeds and close handle invalid fails") {
-    setup_guest();
-    CHECK(run_as_driver([]{
-        CPUContext c{};
-        c.r[0] = 1;              // initially owned by caller
-        svc(c, 0x13);            // CreateMutex
-        CHECK(c.r[0] == 0);      // success
-        uint32_t h = c.r[1];     // handle
-
-        CPUContext r{};
-        r.r[0] = h;
-        svc(r, 0x14);            // ReleaseMutex by owner
-        CHECK(r.r[0] == 0);      // success
-
-        CPUContext cl{};
-        cl.r[0] = h;
-        svc(cl, 0x23);           // CloseHandle
-        CHECK(cl.r[0] == 0);     // success
-
-        CPUContext bad{};
-        bad.r[0] = h;
-        svc(bad, 0x23);          // CloseHandle on closed handle
-        CHECK(bad.r[0] == 0xD8E007F7u);
-    }));
-}
-
-TEST_CASE("address arbiter signal with no waiters succeeds") {
-    setup_guest();
-    CHECK(run_as_driver([]{
-        CPUContext c{};
-        svc(c, 0x21);                       // CreateAddressArbiter
-        CHECK(c.r[0] == 0);
-        uint32_t h = c.r[1];
-
-        CPUContext a{};
-        a.r[0]  = h;                        // handle
-        a.r[1]  = 0x08001000u;              // address
-        a.r[2]  = 0;                        // ArbitrationType::Signal
-        a.r[3]  = 0xFFFFFFFFu;              // value: all waiters
-        a.r[13] = 0x0FFE0800;               // stack top
-
-        MEM_WRITE32(0x0FFE0800, uint32_t{0});   // timeout low
-        MEM_WRITE32(0x0FFE0804, uint32_t{0});   // timeout high
-
-        svc(a, 0x22);                       // ArbitrateAddress
-        CHECK(a.r[0] == 0);
-    }));
-}
-
-TEST_CASE("connect to port without hook stops as unimplemented svc") {
-    setup_guest();
-    set_ipc_hooks(nullptr, nullptr);
-    MEM_WRITE8(0x0FFE0200u, 's');
-    MEM_WRITE8(0x0FFE0201u, 'r');
-    MEM_WRITE8(0x0FFE0202u, 'v');
-    MEM_WRITE8(0x0FFE0203u, ':');
-    MEM_WRITE8(0x0FFE0204u, 0);
-    CPUContext c{};
-    c.r[0] = 0x0FFE0200u;
-    StopRecord st = run_guarded([&] { svc_dispatch(&c, 0x2D, 0x00104B30u); });
-    CHECK(st.stopped);
-    CHECK(st.kind == 1);
-    CHECK(st.exit_code == 4);
-    CHECK(st.msg == "UNIMPL SVC 0x2D at 0x00104B30");
-}
-
 static uint32_t fake_connect(const std::string& name, uint32_t* out_handle) {
     if (name == "srv:") {
         *out_handle = 0x2A;
         return 0;
     }
     return 0xD8E007F7u;
-}
-
-TEST_CASE("connect to port with hook returns session handle") {
-    setup_guest();
-    fab::kern::set_ipc_hooks(fake_connect, nullptr);
-
-    const uint32_t name_addr = 0x0FFE0200u;
-    for (const char* p = "srv:"; *p != '\0'; ++p) {
-        MEM_WRITE8(name_addr + static_cast<uint32_t>(p - "srv:"),
-                   static_cast<uint8_t>(*p));
-    }
-    MEM_WRITE8(name_addr + 4u, 0u);
-
-    CPUContext c{};
-    c.r[0] = name_addr;
-    svc(c, 0x2D);
-
-    CHECK(c.r[0] == 0);
-    CHECK(c.r[1] == 0x2Au);
-
-    fab::kern::set_ipc_hooks(nullptr, nullptr);
-}
-
-TEST_CASE("duplicate handle and process id answer for pseudo handles") {
-    setup_guest();
-    CHECK(run_as_driver([]{
-        CPUContext c{};
-        MEM_WRITE32(0x0FFE0800u, 0u);
-        c.r[13] = 0x0FFE0800u;
-        c.r[0] = 0u; svc(c, 0x17u); CHECK(c.r[0] == 0u); const uint32_t h = c.r[1];
-        c.r[0] = h; svc(c, 0x18u); CHECK(c.r[0] == 0u);
-        c.r[0] = h; svc(c, 0x27u); CHECK(c.r[0] == 0u); const uint32_t d = c.r[1]; CHECK(d != h);
-        MEM_WRITE32(0x0FFE0100u, d);
-        c.r[0] = 0x0FFE0100u; c.r[1] = 1u; c.r[2] = 0u; c.r[3] = 0u; svc(c, 0x25u); CHECK(c.r[0] == 0u);
-        c.r[0] = 0xFFFF8001u; svc(c, 0x35u); CHECK(c.r[0] == 0u); CHECK(c.r[1] != 0u);
-    }));
 }
 
 TEST_CASE("system memory init maps config and shared pages") {
@@ -437,58 +136,6 @@ TEST_CASE("system memory init maps config and shared pages") {
 
     CHECK(fab::mem_is_mapped(0x1FF80000u));
     CHECK(fab::mem_is_mapped(0x1FF81000u));
-}
-
-TEST_CASE("current thread pseudo handle is waitable and times out while running") {
-    setup_guest();
-
-    const uint32_t kPseudoHandle = 0xFFFF8000u; // current thread
-    const uint32_t kTimeoutErr   = 0x09401BFEu; // Timeout, thread still alive
-
-    bool ok = run_as_driver([] {
-        CPUContext c{};
-        c.r[0] = 0xFFFF8000u; // handle: current thread pseudo handle
-        c.r[1] = 0u;          // timeout low
-        c.r[2] = 0u;          // timeout high -> poll, no blocking
-        svc(c, 0x24);         // WaitSynchronization1
-        CHECK(c.r[0] == 0x09401BFEu);
-    });
-
-    REQUIRE(ok);
-}
-
-TEST_CASE("timer set fires and wait succeeds") {
-    setup_guest();
-    CHECK(run_as_driver([]{
-        CPUContext c{};
-        c.r[0] = 0;                 // OneShot reset type
-        c.r[13] = 0x0FFE0800;       // stack top
-        MEM_WRITE32(0x0FFE0800, 0);
-        svc(c, 0x1A);               // CreateTimer
-        CHECK(c.r[0] == 0);
-        uint32_t h = c.r[1];
-        MEM_WRITE32(0x0FFE0100, h);
-
-        CPUContext t{};             // SetTimer: initial 10 ms, interval 0
-        t.r[0] = h;
-        t.r[1] = 10000000u;         // initial low
-        t.r[2] = 0;                 // initial high
-        t.r[3] = 0;                 // interval low
-        t.r[13] = 0x0FFE0800;
-        MEM_WRITE32(0x0FFE0800, 0); // interval high at [sp+0]
-        svc(t, 0x1B);
-        CHECK(t.r[0] == 0);
-
-        CPUContext w{};             // WaitSynchronizationN with 1 s timeout
-        w.r[0] = 0x0FFE0100;        // handles ptr
-        w.r[1] = 1;                 // count
-        w.r[2] = 0;                 // wait_all = false
-        w.r[3] = 1000000000u;       // timeout low
-        w.r[13] = 0x0FFE0800;
-        MEM_WRITE32(0x0FFE0800, 0); // timeout high at [sp+0]
-        svc(w, 0x25);
-        CHECK(w.r[0] == 0);
-    }));
 }
 
 TEST_CASE("trace flag logs each svc to the log sink") {
@@ -525,4 +172,515 @@ TEST_CASE("get system tick is monotonic and near 268111856 Hz") {
                          << " s, expected ~= " << expected);
     CHECK(got > expected * 0.95);
     CHECK(got < expected * 1.05);
+}
+
+
+TEST_CASE("control_memory commits heap and query reports it") {
+    setup_guest();
+    CPUContext c{};
+    c.r[0] = 3;              // op: COMMIT
+    c.r[1] = 0x08000000u;    // addr0
+    c.r[2] = 0;              // addr1
+    c.r[3] = 0x2000u;        // size
+    c.r[4] = 3;              // permission
+    svc(c, 0x01);            // ControlMemory
+
+    CHECK(c.r[0] == 0);
+    CHECK(c.r[1] == 0x08000000u);
+
+    MemRegion mr{};
+    CHECK(query_memory(0x08000000u, &mr) == 0);
+    CHECK(mr.base == 0x08000000u);
+    CHECK(mr.size >= 0x2000u);
+    CHECK(mr.state != 0);
+}
+
+TEST_CASE("linear commit returns linear address and va_to_pa maps it") {
+    setup_guest();
+    CPUContext c{};
+    c.r[0] = 0x10003u; // ControlMemory: COMMIT in LINEAR region
+    c.r[1] = 0u;       // addr0: kernel picks
+    c.r[2] = 0u;       // addr1
+    c.r[3] = 0x3000u;  // size
+    c.r[4] = 3u;       // permissions
+    svc(c, 0x01);
+
+    CHECK(c.r[0] == 0);
+    const uint32_t va = c.r[1];
+    CHECK(va >= kLinearBase);
+    CHECK(va < kLinearBase + kLinearSize);
+
+    const uint32_t pa = va_to_pa(va);
+    CHECK(pa == va - kLinearBase + kLinearPhysBase);
+    CHECK(pa_to_va(pa) == va);
+    CHECK(va_to_pa(0x00100000u) == 0);
+}
+
+TEST_CASE("event created with nonzero out slot and wait returns index zero") {
+    setup_guest();
+    bool ok = run_as_driver([]{
+        CPUContext c{};
+        c.r[0] = 0x0FFE0100u; // unused out-pointer slot, deliberately nonzero
+        c.r[1] = 0;           // reset type: OneShot
+        svc(c, 0x17);         // CreateEvent
+        CHECK(c.r[0] == 0);
+        const uint32_t h = c.r[1];
+
+        CPUContext s{};
+        s.r[0] = h;
+        svc(s, 0x18);         // SignalEvent
+        CHECK(s.r[0] == 0);
+
+        MEM_WRITE32(0x0FFE0100u, h);
+
+        CPUContext w{};
+        w.r[0] = 0;           // timeout low
+        w.r[1] = 0x0FFE0100u; // handles array pointer
+        w.r[2] = 1;           // count
+        w.r[3] = 0;           // wait_all
+        w.r[4] = 0;           // timeout high
+        svc(w, 0x25);         // WaitSynchronizationN
+        CHECK(w.r[0] == 0);
+        CHECK(w.r[1] == 0);   // index of the signaled handle
+    });
+    CHECK(ok);
+}
+
+TEST_CASE("wait with zero timeout on unsignalled event reports timeout code") {
+    setup_guest();
+    CHECK(run_as_driver([]{
+        CPUContext c{};
+        c.r[1] = 0;                 // reset type: none
+        svc(c, 0x17);               // CreateEvent
+        CHECK(c.r[0] == 0);         // handle in r1
+        MEM_WRITE32(0x0FFE0100u, c.r[1]);
+
+        CPUContext w{};
+        w.r[0] = 0;                 // timeout low  -> poll
+        w.r[1] = 0x0FFE0100u;       // handles array pointer
+        w.r[2] = 1;                 // count
+        w.r[3] = 0;                 // wait_all
+        w.r[4] = 0;                 // timeout high
+        svc(w, 0x25);               // WaitSynchronizationN
+        CHECK(w.r[0] == 0x09401BFEu);
+    }));
+}
+
+TEST_CASE("query memory through svc returns registers r1 to r5 with heap and linear states") {
+    setup_guest();
+
+    CPUContext c{};
+    c.r[0] = 3u;              // ControlMemory: COMMIT
+    c.r[1] = 0x08000000u;     // addr0
+    c.r[2] = 0x08000000u;     // addr1
+    c.r[3] = 0x2000u;         // size
+    c.r[4] = 3u;              // permission RW
+    svc(c, 0x01);
+
+    CPUContext q{};
+    q.r[2] = 0x08000000u;     // QueryMemory address
+    svc(q, 0x02);
+    CHECK(q.r[0] == 0);       // result: success
+    CHECK(q.r[1] == 0x08000000u);
+    CHECK(q.r[2] >= 0x2000u);
+    CHECK(q.r[3] == 3u);      // permission RW
+    CHECK(q.r[4] == 5u);      // state: PRIVATE (heap)
+    CHECK(q.r[5] == 0u);      // page flags
+
+    c = CPUContext{};
+    c.r[0] = 0x10003u;        // COMMIT linear memory
+    c.r[1] = 0u;              // addr0: kernel picks base
+    c.r[2] = 0u;
+    c.r[3] = 0x3000u;
+    c.r[4] = 3u;
+    svc(c, 0x01);
+    uint32_t lin = c.r[1];
+
+    q = CPUContext{};
+    q.r[2] = lin;
+    svc(q, 0x02);
+    CHECK(q.r[0] == 0);
+    CHECK(q.r[1] == lin);
+    CHECK(q.r[4] == 7u);      // state: CONTINUOUS (linear)
+
+    q = CPUContext{};
+    q.r[2] = 0x09000000u;     // unmapped
+    svc(q, 0x02);
+    CHECK(q.r[4] == 0u);      // state: free
+}
+
+TEST_CASE("system config memory and shared page carry the 3DS values") {
+    setup_guest();
+
+    fab::kern::SysConfig cfg{};
+    fab::kern::init_system_memory(cfg);
+
+    CHECK(MEM_READ32(0x1FF80030u) == cfg.app_mem_type);
+    CHECK(MEM_READ32(0x1FF80040u) == cfg.app_mem_size);
+    CHECK(MEM_READ32(0x1FF80000u) == cfg.kernel_version);
+    CHECK(MEM_READ32(0x1FF80060u) == cfg.firm_version);
+    CHECK(MEM_READ32(0x1FF81004u) == 1u);
+    CHECK(cfg.kernel_version == 0x022E0000u);
+    CHECK(MEM_READ32(0x1FF80040u) == 0x04000000u);
+}
+
+TEST_CASE("shared page date time record is refreshed and selector flips") {
+    setup_guest();
+    fab::kern::SysConfig cfg{};
+    fab::kern::init_system_memory(cfg);
+
+    const uint32_t before = MEM_READ32(0x1FF81000u) & 1u;
+    update_shared_page_time();
+    const uint32_t after = MEM_READ32(0x1FF81000u) & 1u;
+    CHECK(after != before);
+
+    const uint32_t rec = after ? 0x1FF81040u : 0x1FF81020u;
+    const uint64_t tick = (uint64_t(MEM_READ32(rec + 4u)) << 32) | MEM_READ32(rec + 0u);
+    const uint64_t ms   = (uint64_t(MEM_READ32(rec + 12u)) << 32) | MEM_READ32(rec + 8u);
+
+    CHECK(tick != 0u);
+    CHECK(ms > 2208988800000ull);
+}
+
+static void thread_body_r1(CPUContext* c) { MEM_WRITE32(0x0FFE0200u, c->r[0]); }
+
+static GuestFunc entry_resolver_r1(uint32_t addr) {
+    return addr == 0x00200000u ? &thread_body_r1 : nullptr;
+}
+
+TEST_CASE("create thread runs entry and wait on thread handle joins it") {
+    setup_guest();
+    set_entry_resolver(entry_resolver_r1);
+    CHECK(run_as_driver([] {
+        CPUContext c{};
+        c.r[0] = 0x30u;         // priority
+        c.r[1] = 0x00200000u;   // entry
+        c.r[2] = 0x1234u;       // arg
+        c.r[3] = 0x0FFE0800u;   // stack top
+        c.r[4] = 0;             // processor
+        svc(c, 0x08);           // CreateThread
+        CHECK(c.r[0] == 0);     // result ok
+        MEM_WRITE32(0x0FFE0100u, c.r[1]);
+
+        CPUContext w{};
+        w.r[0] = 0xFFFFFFFFu;   // timeout low
+        w.r[1] = 0x0FFE0100u;   // handles ptr
+        w.r[2] = 1;             // count
+        w.r[3] = 0;             // wait_all
+        w.r[4] = 0xFFFFFFFFu;   // timeout high (infinite)
+        svc(w, 0x25);           // WaitSynchronizationN
+        CHECK(w.r[0] == 0);
+
+        CHECK(MEM_READ32(0x0FFE0200u) == 0x1234u);
+    }));
+    set_entry_resolver(nullptr);
+}
+
+static void exit_body_r1(CPUContext* c) {
+    MEM_WRITE32(0x0FFE0300u, 0x55u);
+    svc_dispatch(c, 0x09, 0x00104B30u);          // ExitThread: never returns
+    MEM_WRITE32(0x0FFE0304u, 0xAAu);            // must NEVER execute
+}
+
+TEST_CASE("exit thread stops the thread and wakes its waiter") {
+    setup_guest();
+    set_entry_resolver([](uint32_t addr) -> GuestFunc {
+        return addr == 0x00300000u ? &exit_body_r1 : nullptr;
+    });
+
+    CHECK(run_as_driver([] {
+        CPUContext c{};
+        c.r[0] = 0x30u;
+        c.r[1] = 0x00300000u;
+        c.r[2] = 0u;
+        c.r[3] = 0x0FFE0800u;
+        c.r[4] = 0u;
+        svc(c, 0x08);
+        CHECK(c.r[0] == 0u);
+        MEM_WRITE32(0x0FFE0100u, c.r[1]);
+
+        CPUContext w{};
+        w.r[0] = 0xFFFFFFFFu;
+        w.r[1] = 0x0FFE0100u;
+        w.r[2] = 1u;
+        w.r[3] = 0u;
+        w.r[4] = 0xFFFFFFFFu;
+        svc(w, 0x25);
+        CHECK(w.r[0] == 0u);
+
+        CHECK(MEM_READ32(0x0FFE0300u) == 0x55u);
+        CHECK(MEM_READ32(0x0FFE0304u) == 0u);
+    }));
+
+    set_entry_resolver(nullptr);
+}
+
+static void tls_body_r1(CPUContext* c) { svc_dispatch(c, 0x09, 0x00104B30u); }
+
+TEST_CASE("thread slots are recycled across many sequential threads") {
+    setup_guest();
+    set_entry_resolver(
+        [](uint32_t addr) -> GuestFunc { return addr == 0x00300000u ? &tls_body_r1 : nullptr; });
+
+    CHECK(run_as_driver([] {
+        for (int i = 0; i < 12; ++i) {
+            CPUContext c{};
+            c.r[0] = 0x30u;
+            c.r[1] = 0x00300000u;
+            c.r[2] = 0u;
+            c.r[3] = 0x0FFE0800u;
+            c.r[4] = 0u;
+            svc(c, 0x08);
+            CHECK(c.r[0] == 0u);
+
+            MEM_WRITE32(0x0FFE0100u, c.r[1]);
+
+            CPUContext w{};
+            w.r[0] = 0xFFFFFFFFu;
+            w.r[1] = 0x0FFE0100u;
+            w.r[2] = 1u;
+            w.r[3] = 0u;
+            w.r[4] = 0xFFFFFFFFu;
+            svc(w, 0x25);
+            CHECK(w.r[0] == 0u);
+
+            CPUContext cl{};
+            cl.r[0] = MEM_READ32(0x0FFE0100u);
+            svc(cl, 0x23);
+            CHECK(cl.r[0] == 0u);
+        }
+    }));
+
+    set_entry_resolver(nullptr);
+}
+
+TEST_CASE("semaphore release lets a wait succeed") {
+    setup_guest();
+    CHECK(run_as_driver([]{
+        CPUContext c{};
+        c.r[1] = 0;   // initial count
+        c.r[2] = 2;   // max count
+        svc(c, 0x15); // CreateSemaphore
+        CHECK(c.r[0] == 0);
+        const uint32_t h = c.r[1];
+        MEM_WRITE32(0x0FFE0100u, h);
+
+        CPUContext p{};
+        p.r[0] = 0;            // timeout low (poll)
+        p.r[1] = 0x0FFE0100u;  // handles ptr
+        p.r[2] = 1;            // count
+        p.r[3] = 0;            // wait_all
+        p.r[4] = 0;            // timeout high
+        svc(p, 0x25);          // WaitSynchronizationN -> should time out
+        CHECK(p.r[0] == 0x09401BFEu);
+
+        CPUContext r{};
+        r.r[1] = h;
+        r.r[2] = 1;            // release count
+        svc(r, 0x16);          // ReleaseSemaphore
+        CHECK(r.r[0] == 0);
+        CHECK(r.r[1] == 0u);   // previous count
+
+        CPUContext w{};
+        w.r[0] = 0;
+        w.r[1] = 0x0FFE0100u;
+        w.r[2] = 1;
+        w.r[3] = 0;
+        w.r[4] = 0;
+        svc(w, 0x25);          // WaitSynchronizationN -> should succeed now
+        CHECK(w.r[0] == 0);
+        CHECK(w.r[1] == 0u);   // index of the satisfied handle
+    }));
+}
+
+TEST_CASE("mutex release by owner succeeds and close handle invalid fails") {
+    setup_guest();
+    CHECK(run_as_driver([]{
+        CPUContext c{};
+        c.r[1] = 1;              // initially locked
+        svc(c, 0x13);            // CreateMutex
+        CHECK(c.r[0] == 0);      // result OK
+        const uint32_t h = c.r[1];
+
+        CPUContext r{};
+        r.r[0] = h;
+        svc(r, 0x14);            // ReleaseMutex by owner
+        CHECK(r.r[0] == 0);
+
+        CPUContext cl{};
+        cl.r[0] = h;
+        svc(cl, 0x23);           // CloseHandle
+        CHECK(cl.r[0] == 0);
+
+        CPUContext bad{};
+        bad.r[0] = h;
+        svc(bad, 0x23);          // CloseHandle on closed handle
+        CHECK(bad.r[0] == 0xD8E007F7u);
+    }));
+}
+
+TEST_CASE("address arbiter signal with no waiters succeeds") {
+    setup_guest();
+    CHECK(run_as_driver([]{
+        CPUContext c{};
+        svc(c, 0x21);              // CreateAddressArbiter -> r1 handle
+        CHECK(c.r[0] == 0);
+
+        CPUContext a{};
+        a.r[0] = c.r[1];           // handle
+        a.r[1] = 0x08001000u;      // address
+        a.r[2] = 0;                // ArbitrationType::Signal
+        a.r[3] = 0xFFFFFFFFu;      // value (unused for Signal)
+        a.r[4] = 0;                // timeout low
+        a.r[5] = 0;                // timeout high
+        svc(a, 0x22);              // ArbitrateAddress -> r0 result
+        CHECK(a.r[0] == 0);
+    }));
+}
+
+TEST_CASE("connect to port without hook stops as unimplemented svc") {
+    setup_guest();
+    set_ipc_hooks(nullptr, nullptr);
+    MEM_WRITE8(0x0FFE0200u, 's');
+    MEM_WRITE8(0x0FFE0201u, 'r');
+    MEM_WRITE8(0x0FFE0202u, 'v');
+    MEM_WRITE8(0x0FFE0203u, ':');
+    MEM_WRITE8(0x0FFE0204u, 0);
+
+    CPUContext c{};
+    c.r[1] = 0x0FFE0200u;
+    StopRecord st = run_guarded([&]{ svc_dispatch(&c, 0x2D, 0x00104B30u); });
+
+    CHECK(st.stopped);
+    CHECK(st.kind == 1);
+    CHECK(st.exit_code == 4);
+    CHECK(st.msg == "UNIMPL SVC 0x2D at 0x00104B30");
+}
+
+TEST_CASE("connect to port with hook returns session handle") {
+    setup_guest();
+    set_ipc_hooks(fake_connect, nullptr);
+
+    const uint32_t name_addr = 0x0FFE0200u;
+    const char name[] = "srv:";
+    for (size_t i = 0; i <= sizeof(name) - 1; ++i) {
+        MEM_WRITE8(name_addr + static_cast<uint32_t>(i), static_cast<uint8_t>(name[i]));
+    }
+
+    CPUContext c{};
+    c.r[1] = name_addr;
+    svc(c, 0x2D);
+
+    CHECK(c.r[0] == 0u);
+    CHECK(c.r[1] == 0x2Au);
+
+    set_ipc_hooks(nullptr, nullptr);
+}
+
+TEST_CASE("duplicate handle and process id answer for pseudo handles") {
+    setup_guest();
+    CHECK(run_as_driver([]{
+        CPUContext e{};
+        e.r[1] = 0;
+        svc(e, 0x17);
+        CHECK(e.r[0] == 0);
+        const uint32_t h = e.r[1];
+
+        CPUContext s{};
+        s.r[0] = h;
+        svc(s, 0x18);
+        CHECK(s.r[0] == 0);
+
+        CPUContext d{};
+        d.r[1] = h;
+        svc(d, 0x27);
+        CHECK(d.r[0] == 0);
+        const uint32_t nh = d.r[1];
+        CHECK(nh != h);
+
+        MEM_WRITE32(0x0FFE0100u, nh);
+        CPUContext w{};
+        w.r[0] = 0;
+        w.r[1] = 0x0FFE0100u;
+        w.r[2] = 1;
+        w.r[3] = 0;
+        w.r[4] = 0;
+        svc(w, 0x25);
+        CHECK(w.r[0] == 0);
+
+        CPUContext p{};
+        p.r[1] = 0xFFFF8001u;
+        svc(p, 0x35);
+        CHECK(p.r[0] == 0);
+        CHECK(p.r[1] != 0u);
+    }));
+}
+
+TEST_CASE("current thread pseudo handle is waitable and times out while running") {
+    setup_guest();
+    bool ok = run_as_driver([]{
+        CPUContext c{};
+        c.r[0] = 0xFFFF8000u; // current-thread pseudo handle
+        c.r[1] = 0u;          // unused
+        c.r[2] = 0u;          // timeout low
+        c.r[3] = 0u;          // timeout high
+        svc(c, 0x24);         // WaitSynchronization1
+        CHECK(c.r[0] == 0x09401BFEu); // still-alive driver thread => not signaled
+    });
+    CHECK(ok);
+}
+
+TEST_CASE("timer set fires and wait succeeds") {
+    setup_guest();
+    bool ok = run_as_driver([]{
+        CPUContext t{};
+        t.r[1] = 0;                 // reset type: none
+        svc(t, 0x1A);               // CreateTimer
+        CHECK(t.r[0] == 0);         // result OK
+        const uint32_t h = t.r[1];  // timer handle
+
+        MEM_WRITE32(0x0FFE0100u, h);
+
+        CPUContext st{};            // SetTimer
+        st.r[0] = h;
+        st.r[1] = 0;                // interval low
+        st.r[2] = 10000000u;        // initial low (10 ms)
+        st.r[3] = 0;                // initial high
+        st.r[4] = 0;                // interval high
+        svc(st, 0x1B);
+        CHECK(st.r[0] == 0);
+
+        CPUContext w{};             // WaitSynchronizationN
+        w.r[0] = 1000000000u;       // timeout low (1 s)
+        w.r[1] = 0x0FFE0100u;       // handles ptr
+        w.r[2] = 1;                 // count
+        w.r[3] = 0;                 // wait_all
+        w.r[4] = 0;                 // timeout high
+        svc(w, 0x25);
+        CHECK(w.r[0] == 0);         // signaled within timeout
+    });
+    CHECK(ok);
+}
+
+TEST_CASE("map memory block with address zero maps the block at its own address") {
+    setup_guest();
+    CHECK(run_as_driver([]{
+        CPUContext b{};
+        b.r[0] = 3u;          // other permission
+        b.r[1] = 0x08200000u; // block address
+        b.r[2] = 0x1000u;     // size
+        b.r[3] = 3u;          // my permission
+        svc(b, 0x1E);         // CreateMemoryBlock
+        CHECK(b.r[0] == 0);
+
+        CPUContext m{};
+        m.r[0] = b.r[1];      // handle from create
+        m.r[1] = 0u;          // address zero -> kernel picks block address
+        m.r[2] = 3u;          // my permission
+        m.r[3] = 3u;          // other permission
+        svc(m, 0x1F);         // MapMemoryBlock
+        CHECK(m.r[0] == 0);
+
+        CHECK(fab::mem_is_mapped(0x08200000u));
+    }));
 }

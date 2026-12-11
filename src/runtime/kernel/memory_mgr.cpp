@@ -153,19 +153,22 @@ uint32_t control_memory(uint32_t op, uint32_t addr0, uint32_t addr1,
     }
 }
 
+
+// Fills *out for the region containing addr; state 5 = heap (PRIVATE), 7 = linear (CONTINUOUS), 0 = free.
 uint32_t query_memory(uint32_t addr, MemRegion* out) {
     if (out == nullptr) return 0xD8E007FDu;
-
     const std::map<uint32_t, Alloc>* maps[2] = {&g_heap, &g_linear};
-    for (const auto* m : maps) {
+    const uint32_t states[2] = {5u /*MEMSTATE_PRIVATE*/, 7u /*MEMSTATE_CONTINUOUS*/};
+    for (size_t i = 0; i < 2; ++i) {
+        const std::map<uint32_t, Alloc>* m = maps[i];
         auto it = m->upper_bound(addr);
-        if (it == m->begin()) continue;   // no key <= addr: nothing to consider
-        --it;                             // largest key <= addr
+        if (it == m->begin()) continue;
+        --it;
         const uint32_t key = it->first;
         const Alloc& a = it->second;
-        const uint64_t end = static_cast<uint64_t>(key) + a.size;  // avoid wraparound
+        const uint64_t end = static_cast<uint64_t>(key) + a.size;
         if (static_cast<uint64_t>(addr) < end) {
-            out->base = key; out->size = a.size; out->perm = a.perm; out->state = 3; return 0;
+            out->base = key; out->size = a.size; out->perm = a.perm; out->state = states[i]; return 0;
         }
     }
     out->base = addr & ~0xFFFu; out->size = 0x1000u; out->perm = 0; out->state = 0;
