@@ -75,21 +75,40 @@ def extract_title_subtree(zip_path: Path, staging: Path) -> None:
         raise PatchError("release has no exefs/code.ips")
 
 
+_DOWNLOAD_FH = None
+
+
+def abort_download() -> None:
+    """Close the in-flight download handle so a partial file can be deleted (Windows)."""
+    fh = _DOWNLOAD_FH
+    if fh is not None:
+        try:
+            fh.close()
+        except OSError:
+            pass
+
+
 def download_zip(url: str, dest: Path, expected_size: int, on_progress=None) -> None:
+    global _DOWNLOAD_FH
     dest.parent.mkdir(parents=True, exist_ok=True)
     try:
-        with urllib.request.urlopen(url, timeout=TIMEOUT_S) as resp, open(dest, "wb") as fh:
-            done = 0
-            while True:
-                chunk = resp.read(CHUNK)
-                if not chunk:
-                    break
-                done += len(chunk)
-                if done > expected_size:
-                    raise PatchError(f"download exceeds expected size {expected_size}")
-                fh.write(chunk)
-                if on_progress is not None:
-                    on_progress(done, expected_size)
+        with urllib.request.urlopen(url, timeout=TIMEOUT_S) as resp:
+            with open(dest, "wb") as fh:
+                _DOWNLOAD_FH = fh
+                try:
+                    done = 0
+                    while True:
+                        chunk = resp.read(CHUNK)
+                        if not chunk:
+                            break
+                        done += len(chunk)
+                        if done > expected_size:
+                            raise PatchError(f"download exceeds expected size {expected_size}")
+                        fh.write(chunk)
+                        if on_progress is not None:
+                            on_progress(done, expected_size)
+                finally:
+                    _DOWNLOAD_FH = None
     except (OSError, http.client.HTTPException) as e:
         raise PatchError(f"unreachable or interrupted download: {e}") from e
     if done != expected_size:
@@ -163,6 +182,12 @@ def recover_old_install(mods: Path) -> None:
     os.rename(old, target)
 
 
+def cleanup_partial(mods: Path) -> None:
+    """Removes an unfinished download and staging folder; never touches the installed title."""
+    (mods / ".download.part").unlink(missing_ok=True)
+    shutil.rmtree(mods / ".staging", ignore_errors=True)
+
+
 def reject_symlinks(root: Path) -> None:
     for path in root.rglob("*"):
         if path.is_symlink():
@@ -180,8 +205,7 @@ def run_patch(data: Path, *, download: bool, src: Path | None = None, emit=None)
     staging = mods / ".staging"
 
     recover_old_install(mods)
-    shutil.rmtree(staging, ignore_errors=True)
-    part.unlink(missing_ok=True)
+    cleanup_partial(mods)
 
     try:
         if download:
@@ -198,5 +222,4 @@ def run_patch(data: Path, *, download: bool, src: Path | None = None, emit=None)
         verify_ips(staging)
         return install_title(staging, mods)
     finally:
-        part.unlink(missing_ok=True)
-        shutil.rmtree(staging, ignore_errors=True)
+        cleanup_partial(mods)

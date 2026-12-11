@@ -123,6 +123,7 @@ _LOG_LOCK = threading.Lock()
 _CANCEL = threading.Event()
 _OUT_LOCK = threading.Lock()
 _HARD_EXIT = False  # set with --cancel-on-stdin-eof: skip interpreter shutdown (daemon reader)
+_DATA: Path | None = None  # data root of the running command (partial-download cleanup)
 
 
 def emit(phase: str, progress: float, message: str, log: str | None = None, **extra) -> None:
@@ -266,17 +267,18 @@ def run_game(variant: str, data: Path, sdk_dir: Path, toolchain: Path, jobs: int
         sdk["toolchain_version"],
     )
 
+    code_path = cache / "code.bin"
     manifest = read_manifest(cache)
     if (
         isinstance(manifest, dict)
         and manifest.get("cache_key") == key
         and (cache / "FabStyleGame.exe").exists()
+        and code_path.exists()
     ):
         emit("done", 1.0, "up to date")
         return 0
 
     (cache / "manifest.json").unlink(missing_ok=True)
-    code_path = cache / "code.bin"
     write_atomic(code_path, code)
 
     emit("recomp", 0.0, "generating C")
@@ -337,8 +339,11 @@ def run_patch_cmd(data: Path, download: bool, src: Path | None) -> int:
 
 
 def _dispatch(args) -> int:
-    global _phase
+    global _phase, _DATA
     _CANCEL.clear()
+    _DATA = args.data
+    # A download cancelled earlier (process killed) leaves partial files; drop them on every start.
+    patch.cleanup_partial(args.data / "mods")
     if args.cmd == "import":
         _phase = "import"
         import_rom(args.rom, args.data)
@@ -374,6 +379,12 @@ def _on_stdin_eof() -> None:
     """Cancel from the launcher: kill children, report the error line, exit without a manifest."""
     _CANCEL.set()
     cancel_all()
+    patch.abort_download()
+    if _DATA is not None:
+        try:
+            patch.cleanup_partial(_DATA / "mods")
+        except OSError:
+            pass
     emit_error(_phase, "cancelled: launcher closed stdin")
     os._exit(130)
 

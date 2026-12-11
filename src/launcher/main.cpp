@@ -21,6 +21,7 @@
 
 #include "game/input.hpp"
 #include "launcher/commands.hpp"
+#include "launcher/game_log.hpp"
 #include "launcher/process.hpp"
 #include "platform/utf8path.hpp"
 #include "launcher/wizard.hpp"
@@ -80,6 +81,7 @@ struct App {
     bool proc_is_game = false;
     bool proc_cancelled = false;      // cancel requested; its exit must not reach the wizard
     Command queued;                   // started once the previous child is gone
+    GameLog game_log;                 // <data>/logs/game.log while the game runs
 };
 
 std::optional<std::string> arg_value(int argc, char** argv, const char* name) {
@@ -98,6 +100,21 @@ void show_startup_error(const std::string& message) {
     SDL_ShowSimpleMessageBox(SDL_MESSAGEBOX_ERROR, "FabStyle", message.c_str(), nullptr);
 }
 
+// Yes/No before the 338 MB download starts: the user consents first (spec: "chiede consenso").
+bool confirm_download(SDL_Window* win) {
+    const SDL_MessageBoxButtonData buttons[] = {
+        {SDL_MESSAGEBOX_BUTTON_RETURNKEY_DEFAULT, 1, "Yes"},
+        {SDL_MESSAGEBOX_BUTTON_ESCAPEKEY_DEFAULT, 0, "No"},
+    };
+    const SDL_MessageBoxData data = {
+        SDL_MESSAGEBOX_INFORMATION, win, "FabStyle",
+        "Download the 338 MB English patch from the author's GitHub release (github.com)?",
+        2, buttons, nullptr};
+    int button = -1;
+    if (!SDL_ShowMessageBox(&data, &button)) return false;
+    return button == 1;
+}
+
 void start_command(App& app, const Command& c) {
     if (c.kind == CommandKind::None) return;
     if (app.proc && app.proc->running()) { app.queued = c; return; }
@@ -108,7 +125,11 @@ void start_command(App& app, const Command& c) {
         app.proc_is_game = (cmd.kind == CommandKind::Launch);
         app.proc_cancelled = false;
         if (app.proc->start(argv)) {
-            if (app.proc_is_game && app.win) SDL_MinimizeWindow(app.win);
+            if (app.proc_is_game) {
+                app.game_log.open(app.paths.data / "logs" / "game.log",
+                                  "=== FabStyle game launch: " + path_to_utf8(cmd.path) + " ===");
+                if (app.win) SDL_MinimizeWindow(app.win);
+            }
             return;
         }
         app.proc.reset();
@@ -132,6 +153,10 @@ void pump_process(App& app) {
     const bool exited = app.proc->try_wait(code);
     for (const std::string& line : app.proc->read_lines()) {
         if (app.proc_cancelled) break;  // output of a cancelled child is discarded
+        if (app.proc_is_game) {
+            app.game_log.append(line);
+            continue;
+        }
         Progress p;
         if (parse_progress_line(line, p)) app.wiz->on_progress(p);
     }
@@ -145,6 +170,8 @@ void pump_process(App& app) {
 
     Command next{};
     if (was_game) {
+        app.game_log.append("=== game exited with code " + std::to_string(code) + " ===");
+        app.game_log.close();
         if (app.win) SDL_RestoreWindow(app.win);
         Config fresh;
         if (load_config(app.config_file, fresh)) {
@@ -175,7 +202,8 @@ void handle_action(App& app, UiAction a) {
             SDL_ShowOpenFolderDialog(on_dialog_result, dialog_userdata(a), app.win, nullptr, false);
             break;
         case UiAction::ChooseDownload:
-            start_command(app, app.wiz->on_patch_choice(PatchChoice{PatchKind::Download, {}}));
+            if (confirm_download(app.win))
+                start_command(app, app.wiz->on_patch_choice(PatchChoice{PatchKind::Download, {}}));
             break;
         case UiAction::ChooseJapanese:
             start_command(app, app.wiz->on_patch_choice(PatchChoice{PatchKind::Japanese, {}}));
@@ -235,11 +263,11 @@ UiAction draw_choose_patch(const Wizard& w) {
     }
     ImGui::TextWrapped("The game needs an English patch to show English text. Choose how to get it:");
 
-    // Option 1: download the official English patch.
+    // Option 1: download the official English patch. Source and size are shown before the button.
+    ImGui::TextWrapped("Source: English translation by No-Check9467, GitHub release "
+                       "\xE2\x80\x94 https://github.com/No-Check9467/FabStyle-English");
+    ImGui::TextWrapped("Size: 338 MB.");
     if (ImGui::Button("Download English patch")) act = UiAction::ChooseDownload;
-    ImGui::TextWrapped("English translation by No-Check9467 \xE2\x80\x94 "
-                       "https://github.com/No-Check9467/FabStyle-English");
-    ImGui::TextWrapped("Size: 338 MB. Clicking Download fetches this file from GitHub.");
 
     // Option 2: a patch the user already has.
     ImGui::Spacing();
@@ -264,7 +292,7 @@ UiAction draw_progress(const Wizard& w) {
     const Progress& p = w.progress();
     UiAction act = UiAction::None;
 
-    const std::string title = (p.phase == "patch") ? "Downloading / installing English patch" : "Building game";
+    const std::string title = progress_title(w.active_command());
     ImGui::TextUnformatted(title.c_str());
     if (!p.message.empty()) ImGui::TextWrapped("%s", p.message.c_str());
 

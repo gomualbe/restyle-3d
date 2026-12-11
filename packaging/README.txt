@@ -47,7 +47,8 @@ FIRST RUN
 4. The wizard builds the game on your PC with the bundled toolchain. Progress is shown in the
    window. Expected time: under a minute on the development PC; slower PCs take longer. The build log is in the data folder at logs\build.log.
 
-5. The game starts. You should reach the "Not playable yet" message (technical preview).
+5. When the build finishes, the launcher shows a Play button. Press Play to start the game. You should
+   reach the "Not playable yet" message (technical preview).
 
 
 DATA FOLDER AND PORTABLE MODE

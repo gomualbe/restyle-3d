@@ -44,9 +44,10 @@ jobs:
           cmake --build --preset win-mingw
           ctest --preset win-mingw
 
-      # Only the release-file tests run here for now. The rest of tests/tools is not run in CI yet.
-      - name: Release-file tests
-        run: .venv/Scripts/python -I -m pytest -q tests/tools/test_release_files.py
+      # Every tests/tools test runs here. Tests that need original_assets/, mods/, the .3ds or
+      # third_party/ skip when those are absent (conftest.py fixtures), so CI stays green.
+      - name: Python tests (tests/tools)
+        run: .venv/Scripts/python -I -m pytest -q tests/tools
 
       - name: Assemble and check the package
         run: |

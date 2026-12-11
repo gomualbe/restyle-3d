@@ -8,6 +8,7 @@
 
 #include "imgui.h"
 
+#include "platform/utf8path.hpp"
 #include "ui/glyphs.hpp"
 
 namespace fab {
@@ -341,7 +342,7 @@ SettingsResult draw_language_tab(SettingsContext& ctx) {
 
 void draw_system_tab(const SettingsContext& ctx) {
     ImGui::TextUnformatted(ctx.in_game ? "Running: in game" : "Running: launcher");
-    ImGui::TextWrapped("Config file: %s", ctx.config_file.string().c_str());
+    ImGui::TextWrapped("Config file: %s", fab::path_to_utf8(ctx.config_file).c_str());
     ImGui::TextDisabled("Changes apply on save. Language changes need a restart.");
 }
 

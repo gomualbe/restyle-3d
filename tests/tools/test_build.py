@@ -1,3 +1,4 @@
+import http.server
 import os
 import json
 import re
@@ -664,3 +665,88 @@ sys.exit(build.main(["game", "--variant", "jp", "--data", {str(data_dir)!r}, "--
     assert last["phase"] == "error"
     assert "closed stdin" in last["message"]
     assert not (data_dir / "cache" / "jp" / "manifest.json").exists()
+
+
+def test_cancel_mid_download_leaves_no_partial_files(tmp_path):
+    data = tmp_path / "data"
+
+    class Handler(http.server.BaseHTTPRequestHandler):
+        def log_message(self, *a):
+            pass
+
+        def do_GET(self):
+            self.send_response(200)
+            self.send_header("Content-Length", "337809216")
+            self.end_headers()
+            try:
+                self.wfile.write(b"x" * 65536)
+                self.wfile.flush()
+                time.sleep(60)
+            except Exception:
+                pass
+
+    server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), Handler)
+    port = server.server_address[1]
+    thread = threading.Thread(target=server.serve_forever, daemon=True)
+    thread.start()
+    child = (
+        "import sys\nfrom pathlib import Path\n"
+        "from fabstyle_tools import build, patch\n"
+        f'patch.RELEASE_URL = "http://127.0.0.1:{port}/release.zip"\n'
+        f'sys.exit(build.main(["patch", "--data", {str(data)!r}, "--download", "--cancel-on-stdin-eof"]))\n'
+    )
+    proc = subprocess.Popen(
+        [sys.executable, "-I", "-c", child], stdin=subprocess.PIPE,
+        stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, cwd=str(tmp_path))
+    part = data / "mods" / ".download.part"
+    try:
+        deadline = time.time() + 30
+        while time.time() < deadline and not (part.exists() and part.stat().st_size > 0):
+            if proc.poll() is not None:
+                break
+            time.sleep(0.1)
+        assert part.exists() and part.stat().st_size > 0, "download never started"
+        proc.stdin.close()
+        try:
+            rc = proc.wait(timeout=30)
+        except subprocess.TimeoutExpired:
+            pytest.fail("child did not exit after cancel")
+        assert rc == 130
+        assert not part.exists(), "partial download left behind"
+        assert not (data / "mods" / ".staging").exists()
+    finally:
+        if proc.poll() is None:
+            proc.kill()
+            proc.wait(timeout=10)
+        server.shutdown()
+        server.server_close()
+        thread.join(timeout=5)
+
+
+def test_cache_hit_requires_code_bin(tmp_path, monkeypatch, capsys):
+    data = _make_data(tmp_path / "d")
+    sdk = _make_sdk(tmp_path / "sdk")
+    _wire(monkeypatch, tmp_path)
+    args = ("game", "--variant", "jp", "--data", str(data),
+            "--sdk", str(sdk), "--toolchain", str(tmp_path))
+    rc, _ = _run(capsys, *args)
+    assert rc == 0
+    (data / "cache" / "jp" / "code.bin").unlink()
+    rc, lines = _run(capsys, *args)
+    assert rc == 0
+    assert lines[-1]["message"] != "up to date"
+    assert (data / "cache" / "jp" / "code.bin").exists()
+
+
+def test_dispatch_removes_stale_partial_download(tmp_path, monkeypatch, capsys):
+    data = _make_data(tmp_path / "d")
+    sdk = _make_sdk(tmp_path / "sdk")
+    _wire(monkeypatch, tmp_path)
+    mods = data / "mods"
+    (mods / ".staging").mkdir(parents=True)
+    (mods / ".download.part").write_bytes(b"partial")
+    rc, _ = _run(capsys, "game", "--variant", "jp", "--data", str(data),
+                 "--sdk", str(sdk), "--toolchain", str(tmp_path))
+    assert rc == 0
+    assert not (mods / ".download.part").exists()
+    assert not (mods / ".staging").exists()

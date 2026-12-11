@@ -160,6 +160,20 @@ bool parse_progress_line(const std::string& line, Progress& out) {
     return true;
 }
 
+std::string progress_title(CommandKind kind) {
+    switch (kind) {
+        case CommandKind::Import:
+            return "Importing game files";
+        case CommandKind::PatchDownload:
+        case CommandKind::PatchFrom:
+            return "Installing English patch";
+        case CommandKind::Build:
+            return "Building game";
+        default:
+            return "Working...";
+    }
+}
+
 Wizard::Wizard(Config cfg, DataDirs dirs)
     : cfg_(std::move(cfg)), dirs_(std::move(dirs)) {}
 
@@ -201,7 +215,9 @@ Command Wizard::advance() {
         return Command{};
     }
 
-    if (cache_valid()) {
+    // A cache from an earlier release may hold a stale exe: trust it only after build.py has
+    // checked its key once in this session (a Build exit 0 sets verified_variant_).
+    if (cache_valid() && verified_variant_ == variant_name(cfg_.game.variant)) {
         if (relaunch_) {
             relaunch_ = false;
             state_ = LauncherState::Running;
@@ -280,6 +296,7 @@ Command Wizard::on_process_exited(int code) {
                 return advance();
             case CommandKind::Build:
                 pending_error_.clear();
+                verified_variant_ = variant_name(cfg_.game.variant);
                 if (relaunch_) {
                     relaunch_ = false;
                     state_ = LauncherState::Running;

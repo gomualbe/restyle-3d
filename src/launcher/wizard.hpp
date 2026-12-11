@@ -36,6 +36,9 @@ struct Progress {
     long long total = -1;
 };
 
+// Progress screen title for the command that is running.
+std::string progress_title(CommandKind kind);
+
 // Parses one JSON object line. Returns false when the line is not an object with a "phase" string.
 bool parse_progress_line(const std::string& line, Progress& out);
 
@@ -59,6 +62,8 @@ public:
     void set_config(const Config& c) { cfg_ = c; }
     // True while a child process started by a command is still expected to exit.
     bool busy() const { return active_ != CommandKind::None; }
+    // The command whose exit is awaited (None when idle).
+    CommandKind active_command() const { return active_; }
 
     Command on_dump_chosen(const std::filesystem::path& rom);
     Command on_patch_choice(const PatchChoice& choice);
@@ -88,6 +93,7 @@ private:
     LauncherState state_ = LauncherState::NeedDump;
     CommandKind active_ = CommandKind::None;  // child whose exit is awaited
     bool relaunch_ = false;                   // relaunch once the rebuild finishes
+    std::string verified_variant_;            // variant whose cache build.py checked this session
     std::string error_;
     std::filesystem::path log_;
     Progress progress_;

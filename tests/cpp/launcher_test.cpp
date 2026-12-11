@@ -18,6 +18,7 @@
 #endif
 
 #include "launcher/commands.hpp"
+#include "launcher/game_log.hpp"
 #include "launcher/process.hpp"
 #include "platform/utf8path.hpp"
 #include "launcher/wizard.hpp"
@@ -224,22 +225,25 @@ TEST_CASE("wizard_first_run_full_path") {
 }
 
 TEST_CASE("wizard_skips_steps_when_assets_and_cache_valid") {
-    SUBCASE("assets + patch + cache -> ready, nothing to do") {
+    SUBCASE("assets + patch + cache -> build once to verify the cache, then ready") {
         DataDirs d = fresh_dirs("skip_en");
         make_assets(d);
         make_patch(d);
         make_cache(d, "en");
         Wizard w(config_with(GameVariant::En), d);
-        CHECK(w.start().kind == CommandKind::None);
+        CHECK(w.start().kind == CommandKind::Build);
+        CHECK(w.state() == LauncherState::Building);
+        CHECK(w.on_process_exited(0).kind == CommandKind::None);
         CHECK(w.state() == LauncherState::Ready);
     }
 
-    SUBCASE("jp needs no patch -> ready") {
+    SUBCASE("jp needs no patch -> build once to verify, then ready") {
         DataDirs d2 = fresh_dirs("skip_jp");
         make_assets(d2);
         make_cache(d2, "jp");
         Wizard w2(config_with(GameVariant::Jp), d2);
-        CHECK(w2.start().kind == CommandKind::None);
+        CHECK(w2.start().kind == CommandKind::Build);
+        CHECK(w2.on_process_exited(0).kind == CommandKind::None);
         CHECK(w2.state() == LauncherState::Ready);
     }
 
@@ -305,7 +309,8 @@ TEST_CASE("wizard_restart_code_triggers_rebuild_on_variant_change") {
     make_assets(d); make_patch(d); make_cache(d, "en"); make_cache(d, "jp");
 
     Wizard w(config_with(GameVariant::En), d);
-    CHECK(w.start().kind == CommandKind::None);
+    CHECK(w.start().kind == CommandKind::Build);
+    CHECK(w.on_process_exited(0).kind == CommandKind::None);
     CHECK(w.state() == LauncherState::Ready);
 
     Command c = w.on_play();
@@ -318,8 +323,12 @@ TEST_CASE("wizard_restart_code_triggers_rebuild_on_variant_change") {
     CHECK(c.path == w.game_exe());
     CHECK(w.state() == LauncherState::Running);
 
-    // Case 2: exit code 3, variant changed to jp (jp cache exists) -> relaunch.
+    // Case 2: exit code 3, variant changed to jp (jp cache exists but is not verified yet) ->
+    // build.py checks the jp cache first, then the game relaunches.
     c = w.on_game_exited(3, config_with(GameVariant::Jp));
+    CHECK(c.kind == CommandKind::Build);
+    CHECK(c.variant == "jp");
+    c = w.on_process_exited(0);
     CHECK(c.kind == CommandKind::Launch);
     CHECK(c.path.string().find("jp") != std::string::npos);
     CHECK(w.state() == LauncherState::Running);
@@ -328,7 +337,7 @@ TEST_CASE("wizard_restart_code_triggers_rebuild_on_variant_change") {
     DataDirs d2 = fresh_dirs("restart_nojp");
     make_assets(d2); make_patch(d2); make_cache(d2, "en");
     Wizard w2(config_with(GameVariant::En), d2);
-    w2.start(); w2.on_play();
+    w2.start(); w2.on_process_exited(0); w2.on_play();
     c = w2.on_game_exited(3, config_with(GameVariant::Jp));
     CHECK(c.kind == CommandKind::Build);
     CHECK(c.variant == "jp");
@@ -473,7 +482,8 @@ TEST_CASE("wizard_cancel_download_returns_to_choose_patch") {
 TEST_CASE("wizard_restart_en_without_patch_goes_to_patch_then_relaunches") {
     DataDirs d = fresh_dirs("restart_nopatch"); make_assets(d); make_patch(d); make_cache(d, "en");
     Wizard w(config_with(GameVariant::En), d);
-    CHECK(w.start().kind == CommandKind::None); CHECK(w.on_play().kind == CommandKind::Launch);
+    CHECK(w.start().kind == CommandKind::Build); CHECK(w.on_process_exited(0).kind == CommandKind::None);
+    CHECK(w.on_play().kind == CommandKind::Launch);
     Config next = config_with(GameVariant::En);
     std::filesystem::remove(d.mods / "0004000000071D00" / "exefs" / "code.ips");
     CHECK(w.on_game_exited(3, next).kind == CommandKind::None);
@@ -635,4 +645,63 @@ int main(int argc, char** argv) {
     g_self_exe = std::filesystem::absolute(argv[0]).string();
     doctest::Context ctx(argc, argv);
     return ctx.run();
+}
+
+TEST_CASE("wizard_verifies_cache_once_per_session") {
+    DataDirs d = fresh_dirs("verify_once");
+    make_assets(d); make_patch(d); make_cache(d, "en");
+    Wizard w(config_with(GameVariant::En), d);
+    CHECK(w.start().kind == CommandKind::Build);
+    CHECK(w.on_process_exited(0).kind == CommandKind::None);
+    CHECK(w.state() == LauncherState::Ready);
+    // Same session: a later start() does not rebuild again.
+    CHECK(w.start().kind == CommandKind::None);
+    CHECK(w.state() == LauncherState::Ready);
+    // A new session verifies the cache again.
+    Wizard w2(config_with(GameVariant::En), d);
+    CHECK(w2.start().kind == CommandKind::Build);
+}
+
+TEST_CASE("progress_title_names_the_running_command") {
+    CHECK(progress_title(CommandKind::Import) == "Importing game files");
+    CHECK(progress_title(CommandKind::PatchDownload) == "Installing English patch");
+    CHECK(progress_title(CommandKind::PatchFrom) == "Installing English patch");
+    CHECK(progress_title(CommandKind::Build) == "Building game");
+}
+
+
+TEST_CASE("game_log_captures_process_output") {
+    const std::filesystem::path dir = make_temp_root("game_log");
+    const std::filesystem::path file = dir / "logs" / "game.log";
+
+    fab::ProcessRunner r;
+    REQUIRE(r.start({g_self_exe, "--launcher-helper-lines"}));
+
+    fab::GameLog log;
+    REQUIRE(log.open(file, "=== launch ==="));
+
+    int code = -1;
+    bool exited = false;
+    const auto deadline = std::chrono::steady_clock::now() + std::chrono::seconds(15);
+    while (std::chrono::steady_clock::now() < deadline) {
+        for (const std::string& line : r.read_lines()) {
+            log.append(line);
+        }
+        exited = r.try_wait(code);
+        if (exited) break;
+        std::this_thread::sleep_for(std::chrono::milliseconds(20));
+    }
+    REQUIRE(exited);
+
+    for (const std::string& line : r.read_lines()) {
+        log.append(line);
+    }
+    log.close();
+
+    std::ifstream in(file, std::ios::binary);
+    const std::string text((std::istreambuf_iterator<char>(in)),
+                           std::istreambuf_iterator<char>());
+
+    CHECK_EQ(code, 0);
+    CHECK(text == "=== launch ===\none\ntwo\nthree\n");
 }
