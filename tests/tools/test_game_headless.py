@@ -37,3 +37,29 @@ def test_headless_nonascii_data_dir(tmp_path):
     assert result.returncode == 0, stderr
     assert "SVC 0x21 at 0x00104B30 r0=0FFFFFE8 r1=00000000 r2=00000000 r3=00000000" in stdout
     assert "cannot read" not in stderr
+
+
+import re  # noqa: E402
+
+
+@pytest.mark.xfail(reason="M2 needs the boot to pass ndm:u and the later services (Task 9)", strict=False)
+def test_headless_frames_reports_m2_line():
+    exe = REPO / "build" / "win-mingw" / "FabStyleGame_en.exe"
+    src = REPO / "original_assets"
+    if not exe.exists():
+        pytest.skip(f"missing game executable: {exe}")
+    if not (src / "exheader.json").exists():
+        pytest.skip(f"missing original asset exheader.json under: {src}")
+    if not (src / "exefs" / "code.bin").exists():
+        pytest.skip(f"missing original asset exefs/code.bin under: {src}")
+
+    result = subprocess.run(
+        [str(exe), "--headless", "--assets", str(src), "--frames", "120"],
+        capture_output=True,
+        timeout=300,
+    )
+    stdout = result.stdout.decode("utf-8", errors="replace")
+
+    assert result.returncode == 0, f"game exited with {result.returncode}\n{stdout}"
+    pattern = r"^M2: frame loop reached \(120 vblank waits\) thread=\d+ pc=0x[0-9A-F]{8}$"
+    assert re.search(pattern, stdout, re.M), f"no M2 line in output:\n{stdout}"
