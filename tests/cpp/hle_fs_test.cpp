@@ -188,3 +188,27 @@ TEST_CASE("savedata lifecycle and read at offset") {
   CHECK(!ec);
   CHECK(!std::filesystem::exists(save / "b.bin"));
 }
+
+TEST_CASE("safe_join accepts non-ascii guest names") {
+  const auto root = std::filesystem::path("fs_root_test");
+
+  SUBCASE("valid non-ascii name is joined as utf8 path components") {
+    const auto r = safe_join(root, u"Citt\u00e0/\U0001F600.bin");
+    REQUIRE(r.has_value());
+    CHECK(r->u8string() == (root / fab::path_from_utf8("Citt\xC3\xA0") / fab::path_from_utf8("\xF0\x9F\x98\x80.bin")).u8string());
+  }
+
+  SUBCASE("unpaired high surrogate is rejected") {
+    const auto bad = std::u16string_view(u"a\xD800" u"b", 3);
+    CHECK_FALSE(safe_join(root, bad).has_value());
+  }
+
+  SUBCASE("embedded NUL is rejected") {
+    const auto with_nul = std::u16string_view(u"a\0b", 3);
+    CHECK_FALSE(safe_join(root, with_nul).has_value());
+  }
+
+  SUBCASE("colon is rejected") {
+    CHECK_FALSE(safe_join(root, u"C:\u00e0").has_value());
+  }
+}

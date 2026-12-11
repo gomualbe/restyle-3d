@@ -1,4 +1,5 @@
 #include "hle/fs_archive.hpp"
+#include "platform/utf8path.hpp"
 
 #include <cstdint>
 #include <exception>
@@ -6,6 +7,7 @@
 #include <cstddef>
 #include <system_error>
 #include <cstdio>
+#include <cstdint>
 #include <system_error>
 #include <filesystem>
 #include <optional>
@@ -13,56 +15,96 @@
 #include <string_view>
 
 namespace fab::hle {
-
-std::optional<std::filesystem::path> safe_join(const std::filesystem::path& root, std::u16string_view guest_path)
+std::optional<std::string> utf16_to_utf8(std::u16string_view in)
 {
-    if (guest_path.empty())
-        return root;
+    std::string out;
+    out.reserve(in.size());
 
-    for (const char16_t c : guest_path)
-    {
-        const auto u = static_cast<unsigned>(static_cast<uint8_t>(c));
-        if (u < 0x20u || u > 0x7Eu)
+    for (std::size_t i = 0; i < in.size(); ++i) {
+        const uint32_t u = static_cast<uint32_t>(in[i]);
+
+        if (u >= 0xD800u && u <= 0xDBFFu) {          // high surrogate
+            if (i + 1 >= in.size()) return std::nullopt;
+            const uint32_t lo = static_cast<uint32_t>(in[i + 1]);
+            if (lo < 0xDC00u || lo > 0xDFFFu) return std::nullopt;
+            ++i;
+            const uint32_t cp = 0x10000u + ((u - 0xD800u) << 10) + (lo - 0xDC00u);
+
+            out.push_back(static_cast<char>(0xF0u | (cp >> 18)));
+            out.push_back(static_cast<char>(0x80u | ((cp >> 12) & 0x3Fu)));
+            out.push_back(static_cast<char>(0x80u | ((cp >> 6) & 0x3Fu)));
+            out.push_back(static_cast<char>(0x80u | (cp & 0x3Fu)));
+        } else if (u >= 0xDC00u && u <= 0xDFFFu) {   // unpaired low surrogate
             return std::nullopt;
+        } else if (u < 0x80u) {
+            out.push_back(static_cast<char>(u));
+        } else if (u < 0x800u) {
+            out.push_back(static_cast<char>(0xC0u | (u >> 6)));
+            out.push_back(static_cast<char>(0x80u | (u & 0x3Fu)));
+        } else {
+            out.push_back(static_cast<char>(0xE0u | (u >> 12)));
+            out.push_back(static_cast<char>(0x80u | ((u >> 6) & 0x3Fu)));
+            out.push_back(static_cast<char>(0x80u | (u & 0x3Fu)));
+        }
     }
 
-    if (guest_path.front() == u'/' || guest_path.front() == u'\\')
+    return out;
+}
+
+
+std::optional<std::filesystem::path> safe_join(const std::filesystem::path& root,
+                                               const std::u16string_view guest_path)
+{
+    if (guest_path.empty()) {
+        return root;
+    }
+
+    const std::optional<std::string> utf8 = utf16_to_utf8(guest_path);
+    if (!utf8.has_value()) {
         return std::nullopt;
+    }
 
-    std::filesystem::path result = root;
-    std::size_t start = 0;
+    const std::string_view s = *utf8;
 
-    while (start <= guest_path.size())
-    {
-        std::size_t end = start;
-        while (end < guest_path.size() && guest_path[end] != u'/' && guest_path[end] != u'\\')
-            ++end;
+    if (s.empty()) {
+        return root;
+    }
 
-        const std::u16string_view component(guest_path.substr(start, end - start));
+    if (s.front() == '/' || s.front() == '\\') {
+        return std::nullopt;
+    }
 
-        if (component.empty())
+    std::filesystem::path result;
+    constexpr std::string_view separators{"/\\"};
+
+    std::size_t pos = 0;
+    while (true) {
+        const std::size_t next = s.find_first_of(separators, pos);
+        const std::string_view component =
+            s.substr(pos, next == std::string_view::npos ? std::string_view::npos : next - pos);
+
+        if (component.empty()) {
             return std::nullopt;
-
-        for (const char16_t c : component)
-        {
-            if (c == u':')
-                return std::nullopt;
+        }
+        if (component == "." || component == "..") {
+            return std::nullopt;
+        }
+        if (component.find(':') != std::string_view::npos) {
+            return std::nullopt;
+        }
+        if (component.find('\0') != std::string_view::npos) {
+            return std::nullopt;
         }
 
-        if (component == u"." || component == u"..")
-            return std::nullopt;
+        result /= fab::path_from_utf8(std::string(component));
 
-        std::string ascii;
-        ascii.reserve(component.size());
-        for (const char16_t c : component)
-            ascii.push_back(static_cast<char>(static_cast<uint8_t>(c)));
-
-        result /= std::filesystem::path(ascii);
-
-        start = end + 1;
+        if (next == std::string_view::npos) {
+            break;
+        }
+        pos = next + 1;
     }
 
-    return result;
+    return root / result;
 }
 
 

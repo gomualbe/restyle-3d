@@ -18,6 +18,8 @@ struct FsRoots {
 };
 
 // Returns nullopt for "..", ".", empty components, ':', absolute paths, non-ASCII-printable.
+std::optional<std::string> utf16_to_utf8(std::u16string_view in);
+
 std::optional<std::filesystem::path> safe_join(const std::filesystem::path& root,
                                                std::u16string_view guest_path);
 
