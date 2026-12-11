@@ -36,7 +36,7 @@ private:
     uint32_t next_ = 1;
 };
 
-// Process-wide handle table (takes the kernel lock internally).
+// Process-wide handle table. Uses its own leaf lock (mu_), not the kernel lock.
 HandleTable& process_handle_table();
 
 // Clears process_handle_table and stops/joins the shared timer thread.

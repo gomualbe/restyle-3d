@@ -288,8 +288,6 @@ void reset_objects_for_tests() {
 // At process exit the timer thread is detached, never joined: joining from a static destructor could deadlock against the kernel lock.
 struct TimerThreadGuard {
     ~TimerThreadGuard() {
-        g_timer_running.store(false);
-        notify_timer_thread();
         if (g_timer_thread.joinable()) g_timer_thread.detach();
     }
 };
