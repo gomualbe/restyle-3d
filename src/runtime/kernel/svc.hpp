@@ -33,6 +33,9 @@ using IpcRequestHook = uint32_t (*)(uint32_t session_handle);
 // Installs the IPC hooks; nullptr for either argument unsets that hook.
 void set_ipc_hooks(IpcConnectHook connect, IpcRequestHook request);
 
+// Current 3DS system tick (268111856 Hz) from a process-wide epoch; shared by GetSystemTick and the shared page.
+uint64_t system_tick_now();
+
 // Clears all hooks, the resolver, the log sink and the thread counter.
 void reset_svc_for_tests();
 

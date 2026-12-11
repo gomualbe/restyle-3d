@@ -324,23 +324,6 @@ TEST_CASE("system config memory and shared page carry the 3DS values") {
     CHECK(MEM_READ32(0x1FF80040u) == 0x04000000u);
 }
 
-TEST_CASE("shared page date time record is refreshed and selector flips") {
-    setup_guest();
-    fab::kern::SysConfig cfg{};
-    fab::kern::init_system_memory(cfg);
-
-    const uint32_t before = MEM_READ32(0x1FF81000u) & 1u;
-    update_shared_page_time();
-    const uint32_t after = MEM_READ32(0x1FF81000u) & 1u;
-    CHECK(after != before);
-
-    const uint32_t rec = after ? 0x1FF81040u : 0x1FF81020u;
-    const uint64_t tick = (uint64_t(MEM_READ32(rec + 4u)) << 32) | MEM_READ32(rec + 0u);
-    const uint64_t ms   = (uint64_t(MEM_READ32(rec + 12u)) << 32) | MEM_READ32(rec + 8u);
-
-    CHECK(tick != 0u);
-    CHECK(ms > 2208988800000ull);
-}
 
 static void thread_body_r1(CPUContext* c) { MEM_WRITE32(0x0FFE0200u, c->r[0]); }
 
@@ -738,4 +721,27 @@ TEST_CASE("kernel-side shared block helper starts unmapped") {
     CHECK(hle->guest_addr() == 0u);
     CHECK(hle->size() == 0x1000u);
     CHECK(!create_shared_memory(0x1001u, 3u, 3u));
+}
+
+TEST_CASE("shared page record date time and update tick match GetSystemTick") {
+    setup_guest();
+    fab::kern::SysConfig cfg{};
+    fab::kern::init_system_memory(cfg);
+
+    CHECK(fab::mem_is_mapped(0x1FF81000u));
+
+    // Take the selector BEFORE the update: the refresh writes the inactive record.
+    const uint32_t before = MEM_READ32(0x1FF81000u) & 1u;
+    fab::kern::update_shared_page_time();
+
+    const uint32_t rec = (before ^ 1u) ? 0x1FF81040u : 0x1FF81020u;
+    const uint64_t date = (uint64_t(MEM_READ32(rec + 4u)) << 32) | MEM_READ32(rec + 0u);
+    const uint64_t upd  = (uint64_t(MEM_READ32(rec + 12u)) << 32) | MEM_READ32(rec + 8u);
+
+    // ms since 1900-01-01 must be past ~2000-01-01.
+    CHECK(date > 2208988800000ull);
+
+    const uint64_t now = fab::kern::system_tick_now();
+    CHECK(now >= upd);
+    CHECK(now - upd < 268111856ull);
 }

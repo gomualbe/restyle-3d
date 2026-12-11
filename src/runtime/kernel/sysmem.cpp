@@ -6,33 +6,31 @@
 
 #include "fabstyle/mem.h"
 #include "runtime/kernel/memory_mgr.hpp"
+#include "runtime/kernel/svc.hpp"
 #include "runtime/memory.hpp"
 
 namespace fab::kern {
 
-static constexpr uint64_t kTickRate = 268111856ull;
+
 
 void update_shared_page_time() {
-    static const auto epoch = std::chrono::steady_clock::now();
-    const uint64_t ns =
-        (uint64_t)std::chrono::duration_cast<std::chrono::nanoseconds>(
-                      std::chrono::steady_clock::now() - epoch).count();
-    const uint64_t tick = (ns / 1000000000ull) * kTickRate +
-                          (ns % 1000000000ull) * kTickRate / 1000000000ull;
-
-    const uint64_t time_ms =
-        (uint64_t)std::chrono::duration_cast<std::chrono::milliseconds>(
-                      std::chrono::system_clock::now().time_since_epoch())
-                      .count() +
-        2208988800000ull;
+    using namespace std::chrono;
+    const uint64_t time_ms = static_cast<uint64_t>(
+        duration_cast<milliseconds>(system_clock::now().time_since_epoch()).count()) + 2208988800000ull;
+    const uint64_t tick = system_tick_now();
 
     const uint32_t sel = MEM_READ32(0x1FF81000u) & 1u;
     const uint32_t rec = (sel ^ 1u) ? 0x1FF81040u : 0x1FF81020u;
 
-    MEM_WRITE32(rec + 0u, (uint32_t)(tick & 0xFFFFFFFFull));
-    MEM_WRITE32(rec + 4u, (uint32_t)(tick >> 32));
-    MEM_WRITE32(rec + 8u, (uint32_t)(time_ms & 0xFFFFFFFFull));
-    MEM_WRITE32(rec + 12u, (uint32_t)(time_ms >> 32));
+    const uint32_t dt_lo = static_cast<uint32_t>(time_ms & 0xFFFFFFFFull);
+    const uint32_t dt_hi = static_cast<uint32_t>(time_ms >> 32);
+    MEM_WRITE32(rec + 0, dt_lo);
+    MEM_WRITE32(rec + 4, dt_hi);
+
+    const uint32_t tk_lo = static_cast<uint32_t>(tick & 0xFFFFFFFFull);
+    const uint32_t tk_hi = static_cast<uint32_t>(tick >> 32);
+    MEM_WRITE32(rec + 8, tk_lo);
+    MEM_WRITE32(rec + 12, tk_hi);
 
     MEM_WRITE32(0x1FF81000u, sel ^ 1u);
 }

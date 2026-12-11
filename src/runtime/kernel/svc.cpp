@@ -298,19 +298,6 @@ void svc_close_handle(CPUContext* c) {
 
 
 
-// SVC 0x28 GetSystemTick: no inputs; result u64 in r0 (low) and r1 (high)
-void svc_get_system_tick(CPUContext* c) {
-    static const std::chrono::steady_clock::time_point epoch =
-        std::chrono::steady_clock::now();
-    const uint64_t ns =
-        (uint64_t)std::chrono::duration_cast<std::chrono::nanoseconds>(
-            std::chrono::steady_clock::now() - epoch).count();
-    const uint64_t rate = 268111856ull;
-    const uint64_t ticks = (ns / 1000000000ull) * rate +
-                           (ns % 1000000000ull) * rate / 1000000000ull;
-    c->r[0] = static_cast<uint32_t>(ticks & 0xFFFFFFFFu);
-    c->r[1] = static_cast<uint32_t>(ticks >> 32);
-}
 
 
 // SVC 0x32 SendSyncRequest: r0 = session handle. Dispatcher guarantees g_request is set.
@@ -669,6 +656,31 @@ void svc_unmap_memory_block(CPUContext* c) {
     if (fab::mem_is_mapped(guest)) fab::mem_unmap(guest, shm->size());
     shm->set_guest_addr(0u);
     c->r[0] = 0u;
+}
+
+}  // namespace
+
+uint64_t system_tick_now() {
+    static const std::chrono::steady_clock::time_point epoch =
+        std::chrono::steady_clock::now();
+
+    const uint64_t ns = static_cast<uint64_t>(
+        std::chrono::duration_cast<std::chrono::nanoseconds>(
+            std::chrono::steady_clock::now() - epoch).count());
+
+    constexpr uint64_t kHz = 268111856ull;
+    constexpr uint64_t kNsPerSec = 1000000000ull;
+
+    return (ns / kNsPerSec) * kHz + (ns % kNsPerSec) * kHz / kNsPerSec;
+}
+
+namespace {
+
+// SVC 0x28 GetSystemTick: no inputs; result u64 in r0 (low) and r1 (high).
+void svc_get_system_tick(CPUContext* c) {
+    const uint64_t ticks = system_tick_now();
+    c->r[0] = static_cast<uint32_t>(ticks & 0xFFFFFFFFu);
+    c->r[1] = static_cast<uint32_t>(ticks >> 32);
 }
 
 }  // namespace
