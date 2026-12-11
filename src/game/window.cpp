@@ -41,27 +41,6 @@ void apply_video_config(SDL_Window* win, SDL_Renderer* ren, const fab::VideoConf
     SDL_SetRenderVSync(ren, v.vsync ? 1 : 0);
 }
 
-// Folds one SDL event into the overlay input. The caller clears the *_pressed flags each frame.
-void track_overlay_event(const SDL_Event& e, fab::OverlayInput& oi) {
-    if (e.type == SDL_EVENT_KEY_DOWN && !e.key.repeat && e.key.scancode == SDL_SCANCODE_ESCAPE) {
-        oi.esc_pressed = true;
-    }
-    if (e.type == SDL_EVENT_KEY_DOWN && !e.key.repeat && e.key.scancode == SDL_SCANCODE_F1) {
-        oi.f1_pressed = true;
-    }
-    if (e.type == SDL_EVENT_GAMEPAD_BUTTON_DOWN && e.gbutton.button == SDL_GAMEPAD_BUTTON_GUIDE) {
-        oi.guide_pressed = true;
-    }
-    if ((e.type == SDL_EVENT_GAMEPAD_BUTTON_DOWN || e.type == SDL_EVENT_GAMEPAD_BUTTON_UP) &&
-        e.gbutton.button == SDL_GAMEPAD_BUTTON_BACK) {
-        oi.select_held = e.gbutton.down;
-    }
-    if ((e.type == SDL_EVENT_GAMEPAD_BUTTON_DOWN || e.type == SDL_EVENT_GAMEPAD_BUTTON_UP) &&
-        e.gbutton.button == SDL_GAMEPAD_BUTTON_START) {
-        oi.start_held = e.gbutton.down;
-    }
-}
-
 std::string status_text(const fab::GuestStatus& st) {
     switch (st.state) {
     case fab::GuestState::Halted:
@@ -179,14 +158,16 @@ int run_window(fab::Config& cfg, fab::GuestRunner& runner, const std::filesystem
             if (e.type == SDL_EVENT_QUIT) quit = true;
             if (e.type == SDL_EVENT_GAMEPAD_ADDED) open_pad(pads, e.gdevice.which);
             if (e.type == SDL_EVENT_GAMEPAD_REMOVED) close_pad(pads, e.gdevice.which);
-            track_overlay_event(e, overlay_in);
-            mapper.on_event(e);
+            fab::overlay_track_event(e, overlay_in, mapper.capturing(), ImGui::GetIO().WantTextInput);
+            fab::feed_mapper_event(mapper, e);
         }
 
         if (fab::overlay_toggle_requested(chord, overlay_in, dt)) {
             overlay_open = !overlay_open;
             fab::set_overlay_guest_paused(runner, overlay_open);
         }
+        // Guest input is neutral while the overlay is open; the mapper is still fed for rebinding.
+        mapper.set_suppressed(overlay_open);
         // Gamepad and keyboard navigation only while the overlay is open.
         ImGuiIO& io = ImGui::GetIO();
         const int nav = ImGuiConfigFlags_NavEnableGamepad | ImGuiConfigFlags_NavEnableKeyboard;
@@ -203,7 +184,7 @@ int run_window(fab::Config& cfg, fab::GuestRunner& runner, const std::filesystem
             if (r == fab::SettingsResult::Closed) {
                 overlay_open = false;
                 fab::set_overlay_guest_paused(runner, false);
-            } else if (r == fab::SettingsResult::Applied) {
+            } else if (r == fab::SettingsResult::Applied && settings.tab == fab::SettingsTab::Video) {
                 apply_video_config(win, ren, cfg.video);
             } else if (r == fab::SettingsResult::RestartRequired) {
                 exit_code = 3;  // the launcher rebuilds and restarts

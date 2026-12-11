@@ -86,43 +86,101 @@ void set_overlay_guest_paused(GuestRunner& runner, bool open) {
     }
 }
 
+SettingsResult set_video_size(SettingsContext& ctx, int width, int height) {
+    if (!ctx.cfg) return SettingsResult::None;
+    ctx.cfg->video.width  = std::clamp(width, 320, 7680);
+    ctx.cfg->video.height = std::clamp(height, 240, 4320);
+    return persist(ctx);
+}
+
+std::string binding_label(const InputConfig& eff, const std::string& action, Btn b, Device d, ButtonLayout layout) {
+    bool use_keyboard = (d == Device::Keyboard) || (eff.gamepad.find(action) == eff.gamepad.end());
+    if (use_keyboard) {
+        auto it = eff.keyboard.find(action);
+        if (it != eff.keyboard.end()) return it->second;
+    }
+    return std::string(glyph_for(b, d, layout));
+}
+
+void overlay_track_event(const SDL_Event& e, OverlayInput& oi, bool capturing, bool text_input) {
+    const bool toggles_allowed = !capturing && !text_input;
+
+    switch (e.type) {
+        case SDL_EVENT_KEY_DOWN:
+            if (!e.key.repeat && toggles_allowed) {
+                if (e.key.scancode == SDL_SCANCODE_ESCAPE) oi.esc_pressed = true;
+                else if (e.key.scancode == SDL_SCANCODE_F1) oi.f1_pressed = true;
+            }
+            break;
+
+        case SDL_EVENT_GAMEPAD_BUTTON_DOWN:
+        case SDL_EVENT_GAMEPAD_BUTTON_UP: {
+            const bool down = e.gbutton.down != 0;
+            switch (e.gbutton.button) {
+                case SDL_GAMEPAD_BUTTON_GUIDE:
+                    if (down && toggles_allowed) oi.guide_pressed = true;
+                    break;
+                case SDL_GAMEPAD_BUTTON_BACK:
+                    oi.select_held = down;
+                    break;
+                case SDL_GAMEPAD_BUTTON_START:
+                    oi.start_held = down;
+                    break;
+                default:
+                    break;
+            }
+            break;
+        }
+
+        default:
+            break;
+    }
+}
+
+bool feed_mapper_event(InputMapper& mapper, const SDL_Event& e) {
+    if (mapper.capturing() &&
+        e.type == SDL_EVENT_KEY_DOWN &&
+        !e.key.repeat &&
+        e.key.scancode == SDL_SCANCODE_ESCAPE) {
+        mapper.cancel_capture();
+        return false;
+    }
+    mapper.on_event(e);
+    return true;
+}
+
 namespace {
 
-bool video_window_items(SettingsContext& ctx) {
-    bool changed = false;
+SettingsResult video_window_items(SettingsContext& ctx) {
     VideoConfig& v = ctx.cfg->video;
+    SettingsResult result = SettingsResult::None;
 
     int mode = static_cast<int>(v.window_mode);
     if (ImGui::Combo("Window mode", &mode, "Windowed\0Borderless\0Fullscreen\0")) {
         v.window_mode = static_cast<WindowMode>(mode);
-        changed = true;
+        result = persist(ctx);
     }
 
-    if (ImGui::InputInt("Width", &v.width, 40, 160)) {
-        const int clamped = std::clamp(v.width, 320, 7680);
-        changed |= (clamped != v.width);
-        v.width = clamped;
-    }
+    int w = v.width;
+    if (ImGui::InputInt("Width", &w, 40, 160, ImGuiInputTextFlags_EnterReturnsTrue))
+        result = set_video_size(ctx, w, v.height);
 
-    if (ImGui::InputInt("Height", &v.height, 30, 120)) {
-        const int clamped = std::clamp(v.height, 240, 4320);
-        changed |= (clamped != v.height);
-        v.height = clamped;
-    }
+    int h = v.height;
+    if (ImGui::InputInt("Height", &h, 30, 120, ImGuiInputTextFlags_EnterReturnsTrue))
+        result = set_video_size(ctx, v.width, h);
 
-    if (ImGui::Checkbox("VSync", &v.vsync)) {
-        changed = true;
-    }
+    if (ImGui::Checkbox("VSync", &v.vsync))
+        result = persist(ctx);
 
     ImGui::Separator();
 
     int layout = static_cast<int>(v.layout);
     if (ImGui::Combo("Screen layout", &layout, "Vertical\0Side\0Large + small\0Top only\0")) {
         v.layout = static_cast<ScreenLayout>(layout);
-        changed = true;
+        result = persist(ctx);
     }
 
-    return changed;
+    return result;
 }
 
 bool video_render_items(SettingsContext& ctx) {
@@ -170,11 +228,11 @@ bool audio_items(SettingsContext& ctx) {
 
 void draw_bind_row(SettingsContext& ctx, Btn b, const char* name) {
     ImGui::PushID(static_cast<int>(b));
-
     ImGui::TextUnformatted(name);
     ImGui::SameLine(120.0f);
 
-    ImGui::Text("%s", glyph_for(b, ctx.input->active_device(), ctx.cfg->input.button_layout));
+    const std::string label = binding_label(ctx.input->bindings(), name, b, ctx.input->active_device(), ctx.cfg->input.button_layout);
+    ImGui::TextUnformatted(label.c_str());
     ImGui::SameLine(220.0f);
 
     const bool disabled = ctx.input->capturing();
@@ -224,7 +282,7 @@ SettingsResult draw_controls_tab(SettingsContext& ctx) {
         changed = true;
 
     ImGui::Separator();
-    const InputState st = ctx.input->state();
+    const InputState st = ctx.input->raw_state();
     ImGui::Text("Live input: buttons 0x%04X  circle %d, %d", st.buttons, st.circle_x, st.circle_y);
 
     if (ImGui::Button("Reset controls")) {
@@ -283,9 +341,10 @@ SettingsResult draw_settings(SettingsContext& ctx) {
 
         switch (ctx.tab) {
             case SettingsTab::Video: {
-                bool a = video_window_items(ctx);
-                bool b = video_render_items(ctx);
-                if (a || b) result = persist(ctx);
+                SettingsResult r = video_window_items(ctx);
+                const bool b = video_render_items(ctx);
+                if (b && r == SettingsResult::None) r = persist(ctx);
+                if (r != SettingsResult::None) result = r;
                 break;
             }
             case SettingsTab::Controls: {

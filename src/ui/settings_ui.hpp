@@ -4,6 +4,8 @@
 #include <string>
 #include <vector>
 
+#include <SDL3/SDL.h>
+
 #include "game/guest.hpp"
 #include "game/input.hpp"
 #include "platform/config.hpp"
@@ -63,5 +65,21 @@ bool overlay_toggle_requested(OverlayChord& chord, const OverlayInput& in, doubl
 
 // Pauses or resumes the guest to match the overlay state.
 void set_overlay_guest_paused(GuestRunner& runner, bool open);
+
+// Clamps the size to 320..7680 x 240..4320, stores it in cfg->video and saves. Applied on success.
+SettingsResult set_video_size(SettingsContext& ctx, int width, int height);
+
+// Label for an action on the Controls tab: the keyboard key when it is bound and the device is
+// keyboard (or the pad has no binding for the action), otherwise the face glyph from glyph_for.
+std::string binding_label(const InputConfig& eff, const std::string& action, Btn b, Device d,
+                          ButtonLayout layout);
+
+// Folds one SDL event into the overlay triggers. Esc, F1 and Guide are ignored while a rebind
+// capture is active or while ImGui wants text input (a Width/Height field has focus).
+void overlay_track_event(const SDL_Event& e, OverlayInput& oi, bool capturing, bool text_input);
+
+// Feeds one event to the mapper. During a capture, Esc cancels the capture and is not bound.
+// Returns false when the event was consumed by that cancel.
+bool feed_mapper_event(InputMapper& mapper, const SDL_Event& e);
 
 }  // namespace fab

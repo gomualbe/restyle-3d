@@ -432,7 +432,7 @@ void InputMapper::tick(double dt_seconds)
     cursor_y_ = std::clamp(cursor_y_ + y * speed, 0.0, 239.0);
 }
 
-InputState InputMapper::state() const
+InputState InputMapper::raw_state() const
 {
     InputState s{};
 
@@ -529,6 +529,23 @@ std::optional<Btn> InputMapper::pad_button_to_btn(SDL_JoystickID id, SDL_Gamepad
         default: break;
     }
     return std::nullopt;
+}
+
+void InputMapper::set_suppressed(bool on)
+{
+    if (on == suppressed_) return;
+    suppressed_ = on;
+    kb_down_.fill(false);
+    for (auto& kv : pads_) kv.second = PadState{};
+    mouse_down_ = false;
+}
+
+InputState InputMapper::state() const
+{
+    if (suppressed_) {
+        return InputState{};
+    }
+    return raw_state();
 }
 
 void InputMapper::begin_capture(Btn b)

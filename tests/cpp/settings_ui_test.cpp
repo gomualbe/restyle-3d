@@ -15,6 +15,20 @@
 #include "ui/glyphs.hpp"
 #include "ui/settings_ui.hpp"
 
+using namespace fab;
+
+namespace {
+SDL_Event settings_key_event(SDL_Scancode sc, bool down) {
+    SDL_Event e{};
+    e.type = down ? SDL_EVENT_KEY_DOWN : SDL_EVENT_KEY_UP;
+    e.key.scancode = sc;
+    e.key.down = down;
+    e.key.repeat = false;
+    e.key.which = 1;
+    return e;
+}
+}  // namespace
+
 TEST_CASE("glyph_face_names") {
     CHECK(std::string(fab::glyph_for(fab::Btn::A, fab::Device::Xbox, fab::ButtonLayout::Positional)) == "B");
     CHECK(std::string(fab::glyph_for(fab::Btn::Y, fab::Device::Xbox, fab::ButtonLayout::Positional)) == "X");
@@ -210,4 +224,122 @@ TEST_CASE("settings_draw_headless_no_asserts") {
     }
 
     ImGui::DestroyContext();
+}
+
+TEST_CASE("video_size_edit_is_stored_and_saved") {
+    std::error_code ec;
+    std::filesystem::path p = std::filesystem::temp_directory_path() / "fab_video_size_saved.ini";
+    std::filesystem::remove(p, ec);
+
+    fab::Config cfg;
+    fab::SettingsContext ctx;
+    ctx.cfg = &cfg;
+    ctx.config_file = p;
+
+    CHECK(fab::set_video_size(ctx, 1280, 720) == fab::SettingsResult::Applied);
+    CHECK(cfg.video.width == 1280);
+    CHECK(cfg.video.height == 720);
+
+    fab::Config loaded;
+    CHECK(fab::load_config(p, loaded));
+    CHECK(loaded.video.width == 1280);
+    CHECK(loaded.video.height == 720);
+
+    CHECK(fab::set_video_size(ctx, 10, 10) == fab::SettingsResult::Applied);
+    CHECK(cfg.video.width == 320);
+    CHECK(cfg.video.height == 240);
+
+    std::filesystem::remove(p, ec);
+}
+
+TEST_CASE("binding_label_shows_rebound_key") {
+    InputMapper m;  // defaults: action "A" bound to key "L"
+
+    CHECK(binding_label(m.bindings(), "A", Btn::A, Device::Keyboard, ButtonLayout::Positional) == std::string("L"));
+
+    m.begin_capture(Btn::A);
+    CHECK(m.capturing());
+
+    SDL_Event e = settings_key_event(SDL_SCANCODE_J, true);
+    feed_mapper_event(m, e);
+    CHECK_FALSE(m.capturing());
+
+    CHECK(binding_label(m.bindings(), "A", Btn::A, Device::Keyboard, ButtonLayout::Positional) == std::string("J"));
+}
+
+TEST_CASE("guest_input_neutral_while_overlay_open") {
+    fab::InputMapper m;
+    const uint32_t a_bit = 1u << fab::hid_bit(fab::Btn::A);
+
+    // Baseline: the default binding for "A" is SDL_SCANCODE_L.
+    m.on_event(settings_key_event(SDL_SCANCODE_L, true));
+    CHECK((m.state().buttons & a_bit) != 0);
+
+    // Opening the overlay suppresses guest input and clears held keys.
+    m.set_suppressed(true);
+    CHECK(m.suppressed());
+    CHECK(m.state().buttons == 0u);
+    CHECK((m.raw_state().buttons & a_bit) == 0u);
+
+    // While suppressed, raw still tracks the key but guest state stays neutral.
+    m.on_event(settings_key_event(SDL_SCANCODE_L, true));
+    CHECK(m.state().buttons == 0u);
+    CHECK((m.raw_state().buttons & a_bit) != 0u);
+
+    // Releasing before closing leaves no stale press behind.
+    m.on_event(settings_key_event(SDL_SCANCODE_L, false));
+    m.set_suppressed(false);
+    CHECK(m.state().buttons == 0u);
+
+    // Input works again once the overlay is closed.
+    m.on_event(settings_key_event(SDL_SCANCODE_L, true));
+    CHECK((m.state().buttons & a_bit) != 0u);
+}
+
+TEST_CASE("overlay_toggle_keys_ignored_while_capturing_or_typing") {
+    SDL_Event esc = settings_key_event(SDL_SCANCODE_ESCAPE, true);
+
+    SUBCASE("esc ignored while capturing") {
+        fab::OverlayInput oi;
+        fab::overlay_track_event(esc, oi, true, false);
+        CHECK_FALSE(oi.esc_pressed);
+    }
+
+    SUBCASE("esc ignored while text input active") {
+        fab::OverlayInput oi2;
+        fab::overlay_track_event(esc, oi2, false, true);
+        CHECK_FALSE(oi2.esc_pressed);
+    }
+
+    SUBCASE("f1 ignored while capturing") {
+        fab::OverlayInput oi3;
+        fab::overlay_track_event(settings_key_event(SDL_SCANCODE_F1, true), oi3, true, false);
+        CHECK_FALSE(oi3.f1_pressed);
+    }
+
+    SUBCASE("esc tracked when idle") {
+        fab::OverlayInput oi4;
+        fab::overlay_track_event(esc, oi4, false, false);
+        CHECK(oi4.esc_pressed);
+    }
+
+    SUBCASE("f1 tracked when idle") {
+        fab::OverlayInput oi5;
+        fab::overlay_track_event(settings_key_event(SDL_SCANCODE_F1, true), oi5, false, false);
+        CHECK(oi5.f1_pressed);
+    }
+}
+
+TEST_CASE("escape_cancels_capture_instead_of_binding") {
+    fab::InputMapper m;
+    const std::string before =
+        m.bindings().keyboard.count("A") ? m.bindings().keyboard.at("A") : std::string();
+
+    m.begin_capture(fab::Btn::A);
+    CHECK(m.capturing());
+
+    CHECK_FALSE(fab::feed_mapper_event(m, settings_key_event(SDL_SCANCODE_ESCAPE, true)));
+
+    CHECK_FALSE(m.capturing());
+    CHECK(m.bindings().keyboard.at("A") == before);
 }

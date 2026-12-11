@@ -57,6 +57,14 @@ public:
     // The next key press or pad button press becomes the binding for b.
     void begin_capture(Btn b);
     bool capturing() const { return capture_.has_value(); }
+    void cancel_capture() { capture_.reset(); }
+
+    // While suppressed, state() is neutral. Events are still tracked, so capture keeps working.
+    // Turning suppression on or off clears all held input (keys, pads, mouse).
+    void set_suppressed(bool on);
+    bool suppressed() const { return suppressed_; }
+    // Unmasked state, for diagnostics such as the Controls tab live test.
+    InputState raw_state() const;
 
 private:
     struct PadState {
@@ -94,6 +102,7 @@ private:
     bool mouse_down_ = false;
     double cursor_x_ = 160, cursor_y_ = 120;
     std::optional<Btn> capture_;
+    bool suppressed_ = false;
 };
 
 }  // namespace fab
