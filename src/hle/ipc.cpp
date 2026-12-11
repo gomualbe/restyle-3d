@@ -176,7 +176,9 @@ bool client_static_buffer(uint32_t id, uint32_t* addr, uint32_t* size) {
     if (ctx == nullptr) return false;
 
     const uint32_t base = ctx->tls + 0x180u + 8u * id;
-    *size = MEM_READ32(base);
+    const uint32_t descriptor = MEM_READ32(base);
+
+    *size = descriptor >> 14;
     *addr = MEM_READ32(base + 4u);
     return true;
 }

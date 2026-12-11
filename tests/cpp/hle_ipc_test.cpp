@@ -502,7 +502,7 @@ TEST_CASE("client static buffer descriptor is read from TLS+0x180") {
 
     const bool finished = run_as_driver(
         [&](fab::kern::KThread*) {
-            write_guest_word(kTls + 0x180u + 8u * 3u, 0x40u);
+            write_guest_word(kTls + 0x180u + 8u * 3u, (0x40u << 14) | (3u << 10) | 0x2u);
             write_guest_word(kTls + 0x180u + 8u * 3u + 4u, 0x00300000u);
 
             found = fab::hle::client_static_buffer(3u, &addr, &size);
