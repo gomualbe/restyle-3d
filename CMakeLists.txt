@@ -45,9 +45,9 @@ target_include_directories(fab_imgui PUBLIC third_party/imgui third_party/imgui/
 target_link_libraries(fab_imgui PUBLIC fab_sdl3)
 
 # Shell logic without SDL: guest thread, screen layout, SVC trap.
-add_library(fabstyle_game STATIC src/game/guest.cpp src/game/screens.cpp src/game/svc_trap.cpp)
+add_library(fabstyle_game STATIC src/game/guest.cpp src/game/screens.cpp src/game/svc_trap.cpp src/game/input.cpp)
 target_include_directories(fabstyle_game PUBLIC include src)
-target_link_libraries(fabstyle_game PUBLIC fabstyle_runtime fabstyle_platform)
+target_link_libraries(fabstyle_game PUBLIC fabstyle_runtime fabstyle_platform fab_sdl3)
 
 file(GLOB FABSTYLE_RUNTIME_SOURCES CONFIGURE_DEPENDS src/runtime/*.cpp)
 add_library(fabstyle_runtime STATIC ${FABSTYLE_RUNTIME_SOURCES})
@@ -68,7 +68,8 @@ add_test(NAME fabstyle_tests COMMAND fabstyle_tests)
 
 add_executable(game_shell_tests
   tests/cpp/test_main.cpp
-  tests/cpp/game_shell_test.cpp)
+  tests/cpp/game_shell_test.cpp
+  tests/cpp/input_test.cpp)
 target_include_directories(game_shell_tests PRIVATE include src ${doctest_SOURCE_DIR})
 target_link_libraries(game_shell_tests PRIVATE fabstyle_game)
 add_test(NAME game_shell_tests COMMAND game_shell_tests)

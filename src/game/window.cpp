@@ -9,6 +9,7 @@
 #include "backends/imgui_impl_sdlrenderer3.h"
 
 #include "game/guest.hpp"
+#include "game/input.hpp"
 #include "game/screens.hpp"
 #include "game/window.hpp"
 #include "platform/config.hpp"
@@ -43,6 +44,17 @@ void fill_screen(SDL_Renderer* ren, const fab::ScreenRect& r) {
     SDL_RenderFillRect(ren, &fr);
 }
 
+// Controller type and button labels for the mapper; the pad must be open (SDL_OpenGamepad on ADDED).
+fab::PadInfo pad_info_for(SDL_JoystickID id) {
+    fab::PadInfo info;
+    SDL_Gamepad* g = SDL_GetGamepadFromID(id);
+    if (!g) return info;
+
+    info.type = SDL_GetGamepadType(g);
+    info.label = [g](SDL_GamepadButton b) { return SDL_GetGamepadButtonLabel(g, b); };
+    return info;
+}
+
 }  // namespace
 
 int run_window(const fab::Config& cfg, fab::GuestRunner& runner) {
@@ -68,12 +80,18 @@ int run_window(const fab::Config& cfg, fab::GuestRunner& runner) {
     ImGui_ImplSDL3_InitForSDLRenderer(win, ren);
     ImGui_ImplSDLRenderer3_Init(ren);
 
+    fab::InputMapper mapper(cfg.input);
+    mapper.set_pad_info(pad_info_for);
+
     bool quit = false;
+    Uint64 last_ns = SDL_GetTicksNS();
     while (!quit) {
         SDL_Event e;
         while (SDL_PollEvent(&e)) {
             ImGui_ImplSDL3_ProcessEvent(&e);
             if (e.type == SDL_EVENT_QUIT) quit = true;
+            if (e.type == SDL_EVENT_GAMEPAD_ADDED) SDL_OpenGamepad(e.gdevice.which);
+            mapper.on_event(e);
         }
         ImGui_ImplSDLRenderer3_NewFrame();
         ImGui_ImplSDL3_NewFrame();
@@ -84,6 +102,10 @@ int run_window(const fab::Config& cfg, fab::GuestRunner& runner) {
 
         int w = 0, h = 0;
         SDL_GetWindowSize(win, &w, &h);
+        mapper.set_window(cfg.video.layout, w, h);
+        const Uint64 now_ns = SDL_GetTicksNS();
+        mapper.tick((double)(now_ns - last_ns) / 1e9);
+        last_ns = now_ns;
         const fab::ScreenRects rc = fab::layout_screens(cfg.video.layout, w, h);
         SDL_SetRenderDrawColor(ren, 0x30, 0x30, 0x30, 0xFF);
         SDL_RenderClear(ren);
