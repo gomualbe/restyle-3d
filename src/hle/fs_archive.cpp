@@ -9,8 +9,6 @@
 #include <cstddef>
 #include <system_error>
 #include <cstdio>
-#include <cstdint>
-#include <system_error>
 #include <filesystem>
 #include <optional>
 #include <string>
@@ -54,59 +52,12 @@ std::optional<std::string> utf16_to_utf8(std::u16string_view in)
 }
 
 
-std::optional<std::filesystem::path> safe_join(const std::filesystem::path& root,
-                                               const std::u16string_view guest_path)
+std::optional<std::filesystem::path> safe_join(const std::filesystem::path& root, std::u16string_view guest_path)
 {
-    if (guest_path.empty()) {
-        return root;
-    }
-
-    const std::optional<std::string> utf8 = utf16_to_utf8(guest_path);
-    if (!utf8.has_value()) {
-        return std::nullopt;
-    }
-
-    const std::string_view s = *utf8;
-
-    if (s.empty()) {
-        return root;
-    }
-
-    if (s.front() == '/' || s.front() == '\\') {
-        return std::nullopt;
-    }
-
-    std::filesystem::path result;
-    constexpr std::string_view separators{"/\\"};
-
-    std::size_t pos = 0;
-    while (true) {
-        const std::size_t next = s.find_first_of(separators, pos);
-        const std::string_view component =
-            s.substr(pos, next == std::string_view::npos ? std::string_view::npos : next - pos);
-
-        if (component.empty()) {
-            return std::nullopt;
-        }
-        if (component == "." || component == "..") {
-            return std::nullopt;
-        }
-        if (component.find(':') != std::string_view::npos) {
-            return std::nullopt;
-        }
-        if (component.find('\0') != std::string_view::npos) {
-            return std::nullopt;
-        }
-
-        result /= fab::path_from_utf8(std::string(component));
-
-        if (next == std::string_view::npos) {
-            break;
-        }
-        pos = next + 1;
-    }
-
-    return root / result;
+    if (guest_path.empty()) return root;
+    const auto utf8 = utf16_to_utf8(guest_path);
+    if (!utf8.has_value()) return std::nullopt;
+    return safe_join_utf8(root, *utf8);
 }
 
 
@@ -264,6 +215,81 @@ bool host_write_file(const std::filesystem::path& file, uint64_t offset, const u
     } catch (...) {
         return false;
     }
+}
+
+std::optional<std::filesystem::path> safe_join_utf8(const std::filesystem::path& root,
+                                                    std::string_view guest) {
+    if (guest.empty()) {
+        return root;
+    }
+
+    std::string_view rest = guest;
+    if (!rest.empty() && rest.front() == '/') {
+        rest.remove_prefix(1);  // strip exactly one leading '/'
+    }
+
+    if (rest.empty()) {
+        return root;
+    }
+
+    // A backslash immediately after the optional stripped '/' is rejected.
+    if (rest.front() == '\\') {
+        return std::nullopt;
+    }
+
+    std::filesystem::path result = root;
+
+    std::size_t pos = 0;
+    while (pos <= rest.size()) {
+        const std::size_t end = rest.find_first_of("/\\", pos);
+        const std::string_view component =
+            rest.substr(pos, end == std::string_view::npos ? std::string_view::npos : end - pos);
+
+        if (component.empty() || component == "." || component == "..") {
+            return std::nullopt;
+        }
+
+        for (const char c : component) {
+            if (c == ':' || c == '\0') {
+                return std::nullopt;
+            }
+        }
+
+        result /= fab::path_from_utf8(std::string(component));
+
+        if (end == std::string_view::npos) {
+            break;
+        }
+        pos = end + 1;
+    }
+
+    return result;
+}
+
+std::optional<std::filesystem::path> resolve_romfs_utf8(const FsRoots& roots,
+                                                        std::string_view guest) {
+    const std::optional<std::filesystem::path> base_opt = safe_join_utf8(roots.romfs, guest);
+    if (!base_opt.has_value()) {
+        return std::nullopt;
+    }
+
+    if (!roots.romfs_overlay.empty()) {
+        const std::optional<std::filesystem::path> overlay_opt =
+            safe_join_utf8(roots.romfs_overlay, guest);
+        if (overlay_opt.has_value()) {
+            std::error_code ec;
+            if (std::filesystem::is_regular_file(*overlay_opt, ec) && !ec) {
+                return overlay_opt;
+            }
+        }
+    }
+
+    std::error_code ec;
+    if (std::filesystem::is_regular_file(*base_opt, ec) && !ec) {
+        return base_opt;
+    }
+
+    return std::nullopt;
 }
 
 } // namespace fab::hle

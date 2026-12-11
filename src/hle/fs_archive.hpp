@@ -17,8 +17,11 @@ struct FsRoots {
     std::filesystem::path extdata;
 };
 
-// Returns nullopt for "..", ".", empty components, ':', absolute paths, non-ASCII-printable.
+// Returns nullopt for "..", ".", empty components, ":", embedded NUL, or a backslash after the optional leading "/". One leading "/" is stripped.
 std::optional<std::string> utf16_to_utf8(std::u16string_view in);
+
+std::optional<std::filesystem::path> safe_join_utf8(const std::filesystem::path& root, std::string_view guest);
+std::optional<std::filesystem::path> resolve_romfs_utf8(const FsRoots& roots, std::string_view guest);
 
 std::optional<std::filesystem::path> safe_join(const std::filesystem::path& root,
                                                std::u16string_view guest_path);
