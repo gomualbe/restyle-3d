@@ -31,6 +31,8 @@ LogSink g_sink;
 
 GuestFunc (*g_resolver)(uint32_t) = nullptr;
 
+WaitWakeHook g_wait_hook = nullptr;
+
 IpcConnectHook g_connect = nullptr;
 IpcRequestHook g_request = nullptr;
 
@@ -152,20 +154,10 @@ void thread_stop_hook(int kind, int exit_code, const char* msg, void* user) {
         return;
     }
 
-    // Any other stop is terminal: drop the pending hook so no further guest
-    // code can re-enter it while we unwind the process.
-    fab_stop_disarm();
-
-    if (kind == FAB_STOP_HALTED) {
-        if (msg != nullptr) {
-            std::printf("%s", msg);
-        }
-        std::printf("\n");
-        std::fflush(stdout);
-    }
-
-    // FAB_STOP_FAULTED diagnostics were already emitted by fab_guest_stop().
-    std::exit(exit_code);
+    // With a process-stop sink (installed by the game runner) this returns and
+    // fab_guest_stop longjmps back to thread_main's setjmp; without one the
+    // process ends here, as before.
+    fab::kern::report_process_stop(kind, exit_code, msg);
 }
 
 
@@ -514,6 +506,13 @@ void svc_arbitrate_address(CPUContext* c) {
     c->r[0] = arbitrate(*arb, c->r[1], c->r[2], static_cast<int32_t>(c->r[3]), timeout);
 }
 
+void notify_wait_wake(const uint32_t* handles, int32_t count, uint32_t result, int32_t index) {
+    if (g_wait_hook == nullptr || result != 0u || index < 0 || index >= count) return;
+    KThread* cur = Scheduler::get().current();
+    const uint32_t tid = cur ? cur->id : 0u;
+    g_wait_hook(tid, g_svc_pc, handles, count, index);
+}
+
 // SVC 0x24 WaitSynchronization1: r0 = handle, r2 = timeout low, r3 = timeout high.
 void svc_wait_sync1(CPUContext* c) {
     uint32_t h = c->r[0];
@@ -521,6 +520,7 @@ void svc_wait_sync1(CPUContext* c) {
         (static_cast<uint64_t>(c->r[3]) << 32) | static_cast<uint64_t>(c->r[2]));
     int32_t idx = -1;
     c->r[0] = wait_sync_n(&h, 1, false, timeout, &idx);
+    notify_wait_wake(&h, 1, c->r[0], idx);
 }
 
 // SVC 0x25 WaitSynchronizationN: r0 = timeout low, r1 = handles ptr, r2 = count, r3 = wait_all, r4 = timeout high. Out: r1 = index.
@@ -540,6 +540,7 @@ void svc_wait_sync_n(CPUContext* c) {
                                    c->r[3] != 0u, timeout, &idx);
     c->r[0] = r;
     c->r[1] = static_cast<uint32_t>(idx);
+    notify_wait_wake(hs.data(), static_cast<int32_t>(count), r, idx);
 }
 
 // SVC 0x27 DuplicateHandle: r1 = original handle. Out: r1 = new handle.
@@ -699,6 +700,8 @@ void reset_svc_for_tests() {
     g_next_tls_index = 1;
     g_trace_svc = false;
 }
+
+void set_wait_wake_hook(WaitWakeHook hook) { g_wait_hook = hook; }
 
 }  // namespace fab::kern
 

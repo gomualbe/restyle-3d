@@ -44,6 +44,7 @@ private:
     void set_status(GuestState state, int exit_code, const char* msg);
     void wait_while_paused();
     static void on_stop(int kind, int exit_code, const char* msg, void* user);
+    static void on_process_stop(int kind, int exit_code, const char* msg);
     static void on_safe_point();
 
     std::thread thread_;

@@ -24,6 +24,21 @@ void set_log_sink(LogSink sink);
 // Maps a guest address to its entry point; a null resolver unsets the mapping.
 void set_entry_resolver(GuestFunc (*resolver)(uint32_t addr));
 
+// Installs the sink invoked when a process is stopped (kind, exit_code, msg).
+using ProcessStopSink = void (*)(int kind, int exit_code, const char* msg);
+
+// Sets or clears the process-stop sink; pass nullptr to remove it.
+void set_process_stop_sink(ProcessStopSink sink);
+
+// Reports a process stop through the installed sink; prints and exits when none is set.
+void report_process_stop(int kind, int exit_code, const char* msg);
+
+// Hook called on wait/wake transitions with the thread id, pc and handle list.
+using WaitWakeHook = void (*)(uint32_t thread_id, uint32_t pc, const uint32_t* handles, int32_t count, int32_t index);
+
+// Sets or clears the wait/wake hook; pass nullptr to remove it.
+void set_wait_wake_hook(WaitWakeHook hook);
+
 // Connects to a named IPC port and stores the session handle in *out_handle.
 using IpcConnectHook = uint32_t (*)(const std::string& port_name, uint32_t* out_handle);
 

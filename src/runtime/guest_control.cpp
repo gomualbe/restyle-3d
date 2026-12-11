@@ -4,6 +4,7 @@
 #include "fabstyle/guest_control.h"
 #include "runtime/guest_control.hpp"
 #include "runtime/kernel/scheduler.hpp"
+#include "runtime/kernel/svc.hpp"
 
 namespace {
 
@@ -80,3 +81,35 @@ void stop_from_exception(int exit_code, const char* msg) {
 }
 
 }  // namespace fab
+
+namespace fab::kern {
+
+namespace {
+ProcessStopSink g_stop_sink = nullptr;
+}  // namespace
+
+void report_process_stop(int kind, int exit_code, const char* msg) {
+    if (g_stop_sink != nullptr) {
+        g_stop_sink(kind, exit_code, msg);
+        return;
+    }
+
+    if (kind == FAB_STOP_HALTED) {
+        if (msg != nullptr) {
+            std::printf("%s\n", msg);
+        }
+        std::fflush(stdout);
+    } else {
+        if (msg != nullptr) {
+            std::fputs(msg, stderr);
+            std::fputc('\n', stderr);
+        }
+        std::fflush(stderr);
+    }
+
+    std::exit(exit_code);
+}
+
+void set_process_stop_sink(ProcessStopSink sink) { g_stop_sink = sink; }
+
+}  // namespace fab::kern

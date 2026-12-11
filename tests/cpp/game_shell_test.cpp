@@ -168,3 +168,91 @@ TEST_CASE("thumb_target_exits_4") {
     CHECK(st.exit_code == 4);
     CHECK(st.message == "unimplemented: thumb at 0x00001000");
 }
+
+#include "runtime/kernel/kthread.hpp"
+#include "runtime/kernel/memory_mgr.hpp"
+#include "runtime/kernel/objects.hpp"
+#include "runtime/kernel/scheduler.hpp"
+#include "runtime/kernel/svc.hpp"
+#include "runtime/kernel/handles.hpp"
+
+namespace {
+
+const uint32_t kSecondaryEntry = 0x00104100u;
+const uint32_t kMainPc         = 0x00104200u;
+
+void secondary_exit_guest(CPUContext* c) {
+    svc_dispatch(c, 0x7F, kSecondaryEntry);
+}
+
+GuestFunc resolve_entry(uint32_t addr) {
+    return addr == kSecondaryEntry ? &secondary_exit_guest : nullptr;
+}
+
+void main_guest(CPUContext* c) {
+    static fab::kern::KThread main_thread{};
+    main_thread.id        = 1;
+    main_thread.priority  = 0x30;
+    main_thread.processor = 0;
+    main_thread.ctx       = *c;
+    if (main_thread.ctx.tls == 0u) {
+        main_thread.ctx.tls = 0x1FF82000u;
+    }
+
+    fab::kern::Scheduler::get().adopt_current(&main_thread);
+
+    // SVC 0x08 CreateThread: r0 priority, r1 entry, r2 arg, r3 stack top, r4 processor.
+    c->r[0] = 0x30u;
+    c->r[1] = kSecondaryEntry;
+    c->r[2] = 0u;
+    c->r[3] = 0x00106000u;
+    c->r[4] = 0u;
+    svc_dispatch(c, 0x08, kMainPc);
+
+    // SVC 0x17 CreateEvent: r1 reset type (0 == OneShot), out r1 = handle.
+    c->r[1] = 0u;
+    svc_dispatch(c, 0x17, kMainPc);
+    const uint32_t event_handle = c->r[1];
+
+    // SVC 0x24 WaitSynchronization1 with an infinite timeout: nothing ever signals it.
+    c->r[0] = event_handle;
+    c->r[2] = 0xFFFFFFFFu;
+    c->r[3] = 0xFFFFFFFFu;
+    svc_dispatch(c, 0x24, kMainPc);
+
+    // Unreachable: the run must already have ended when the secondary thread exited.
+    c->r[1] = 0u;
+}
+
+} // namespace
+
+TEST_CASE("secondary thread fault ends the run with its exit code and does not hang") {
+    fab::mem_init();
+
+    if (!fab::mem_is_mapped(0x1FF82000u)) {
+        fab::mem_map(0x1FF82000u, 0x1000u, true); // TLS page.
+    }
+    if (!fab::mem_is_mapped(0x00106000u - 0x1000u)) {
+        fab::mem_map(0x00106000u - 0x1000u, 0x1000u, true); // secondary stack page.
+    }
+
+    fab::kern::reset_objects_for_tests();
+    fab::kern::reset_memory_for_tests();
+    fab::kern::reset_svc_for_tests();
+    fab::kern::set_entry_resolver(&resolve_entry);
+
+    CPUContext ctx{};
+    ctx.tls = 0x1FF82000u;
+
+    fab::GuestRunner runner;
+    runner.start(ctx, &main_guest);
+
+    const auto deadline = std::chrono::steady_clock::now() + std::chrono::seconds(10);
+    while (runner.status().state == fab::GuestState::Running &&
+           std::chrono::steady_clock::now() < deadline) {
+        std::this_thread::sleep_for(std::chrono::milliseconds(5));
+    }
+
+    CHECK(runner.status().state == fab::GuestState::Faulted);
+    CHECK(runner.status().exit_code == 4);
+}
