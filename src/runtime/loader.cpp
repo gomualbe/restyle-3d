@@ -86,7 +86,8 @@ bool load_code(const std::vector<uint8_t>& code, const ExHeaderInfo& eh, CPUCont
     if (!mem_map(data_end, eh.bss_size, true)) return false;
     std::memset(MEM_PTR(data_end), 0, eh.bss_size);
 
-    if (!mem_map(0x10000000u - 0x4000u, 0x4000u, true)) return false;
+    const uint32_t stack_size = eh.stack_size == 0u ? 0x4000u : (eh.stack_size + 0xFFFu) & ~0xFFFu;
+    if (!mem_map(0x10000000u - stack_size, stack_size, true)) return false;
     if (!mem_map(0x1FF82000u, 0x1000u, true)) return false;
 
     std::memset(&ctx, 0, sizeof ctx);

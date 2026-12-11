@@ -304,3 +304,28 @@ TEST_CASE("frame loop reports M2 after N consecutive vblank waits of the gsp eve
 
     fab::kern::set_process_stop_sink(nullptr);
 }
+
+#include "runtime/loader.hpp"
+#include <vector>
+
+TEST_CASE("loader maps the stack size from the exheader below the initial stack pointer") {
+    fab::mem_init();
+
+    fab::ExHeaderInfo eh{};
+    eh.text_addr   = 0x00100000u;
+    eh.text_size   = 0x1000u;
+    eh.rodata_addr = 0x00101000u;
+    eh.rodata_size = 0x1000u;
+    eh.data_addr   = 0x00102000u;
+    eh.data_size   = 0x1000u;
+    eh.bss_size    = 0x1000u;
+    eh.stack_size  = 0x8000u;
+
+    std::vector<uint8_t> code(0x3000u, 0u);
+    CPUContext ctx{};
+
+    CHECK(fab::load_code(code, eh, ctx));
+    CHECK(ctx.r[13] == 0x10000000u);
+    CHECK(fab::mem_is_mapped(0x10000000u - 0x8000u));
+    CHECK(fab::mem_is_mapped(0x10000000u - 0x1000u));
+}
