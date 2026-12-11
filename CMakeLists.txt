@@ -47,7 +47,20 @@ target_link_libraries(fab_imgui PUBLIC fab_sdl3)
 # Shell logic: guest thread, screen layout, SVC trap, input mapping (SDL event types only).
 add_library(fabstyle_game STATIC src/game/guest.cpp src/game/screens.cpp src/game/input.cpp)
 target_include_directories(fabstyle_game PUBLIC include src)
-target_link_libraries(fabstyle_game PUBLIC fabstyle_runtime fabstyle_platform fab_sdl3)
+target_link_libraries(fabstyle_game PUBLIC fabstyle_runtime fabstyle_platform fab_sdl3 fabstyle_hle)
+
+# HLE services (IPC core, service registry, srv:). Linked by the game and shipped in the SDK.
+file(GLOB FABSTYLE_HLE_SOURCES CONFIGURE_DEPENDS src/hle/*.cpp)
+add_library(fabstyle_hle STATIC ${FABSTYLE_HLE_SOURCES})
+target_include_directories(fabstyle_hle PUBLIC include src)
+target_link_libraries(fabstyle_hle PUBLIC fabstyle_runtime fabstyle_platform)
+
+add_executable(hle_tests
+  tests/cpp/test_main.cpp
+  tests/cpp/hle_ipc_test.cpp)
+target_include_directories(hle_tests PRIVATE include src ${doctest_SOURCE_DIR})
+target_link_libraries(hle_tests PRIVATE fabstyle_hle fabstyle_runtime fabstyle_platform)
+add_test(NAME hle_tests COMMAND hle_tests)
 
 file(GLOB FABSTYLE_RUNTIME_SOURCES CONFIGURE_DEPENDS src/runtime/*.cpp src/runtime/kernel/*.cpp)
 add_library(fabstyle_runtime STATIC ${FABSTYLE_RUNTIME_SOURCES})
@@ -207,7 +220,7 @@ target_link_libraries(fabstyle_game_main PUBLIC fabstyle_ui fabstyle_game fabsty
 # SDK tree at <build>/sdk (include/fabstyle, lib, build.json) for every preset. build.json is the
 # contract read by fabstyle_tools.build (game command) and installed in Plan 2 Task 9.
 set(FAB_SDK "${CMAKE_BINARY_DIR}/sdk")
-set(FAB_SDK_LIBS fabstyle_game_main fabstyle_ui fabstyle_game fabstyle_runtime
+set(FAB_SDK_LIBS fabstyle_game_main fabstyle_ui fabstyle_game fabstyle_hle fabstyle_runtime
                  fabstyle_platform fab_imgui SDL3-static)
 set(FAB_SDK_COPY)
 set(FAB_LIB_ARGS "--lib=-Wl,--start-group")

@@ -36,6 +36,12 @@ void set_ipc_hooks(IpcConnectHook connect, IpcRequestHook request);
 // Current 3DS system tick (268111856 Hz) from a process-wide epoch; shared by GetSystemTick and the shared page.
 uint64_t system_tick_now();
 
+// PC of the supervisor call being dispatched on the calling host thread.
+uint32_t current_svc_pc();
+
+// Writes one line through the active log sink (stderr when none is set).
+void log_svc_line(const std::string& line);
+
 // Clears all hooks, the resolver, the log sink and the thread counter.
 void reset_svc_for_tests();
 

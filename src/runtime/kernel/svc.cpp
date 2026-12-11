@@ -134,6 +134,12 @@ void set_ipc_hooks(IpcConnectHook connect, IpcRequestHook request) {
     g_request = std::move(request);
 }
 
+thread_local uint32_t g_svc_pc = 0;
+
+uint32_t current_svc_pc() { return g_svc_pc; }
+
+void log_svc_line(const std::string& line) { log_line(line); }
+
 namespace {
 
 void thread_stop_hook(int kind, int exit_code, const char* msg, void* user) {
@@ -697,6 +703,7 @@ void reset_svc_for_tests() {
 }  // namespace fab::kern
 
 extern "C" void svc_dispatch(CPUContext* c, uint32_t imm, uint32_t pc) {
+    fab::kern::g_svc_pc = pc;
     fab_safe_point();
     const uint32_t fp = fab::kern::kthread_capture_fp_env();
     switch (imm) {
