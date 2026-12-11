@@ -34,11 +34,16 @@ class Scheduler {
   // floating-point behaviour survives context switches.
   void adopt_current(KThread* t);
 
-  // Releases the kernel lock, sleeps until wake()/wake_locked() targets this
-  // thread, then re-acquires the lock before returning. Returns the reason
-  // value passed to the wake that resumed it. If a wake already arrived before
-  // this call, returns immediately with that pending wake's reason and does
-  // not sleep. Calling from a non-guest thread is a bug (asserted).
+  // Blocks the calling guest thread until it is woken.
+  // The caller must NOT hold the kernel lock when invoking this function.
+  // Record the wait inside with_kernel_lock() first, then call block_current()
+  // outside it: block_current takes the scheduler mutex itself, so calling it
+  // from within with_kernel_lock() deadlocks.
+  // It releases the lock and sleeps until wake() or wake_locked() targets this
+  // thread, returning the reason passed to that wake.
+  // If a wake already arrived before this call, it returns immediately with that
+  // pending wake's reason and does not sleep.
+  // Calling from a non-guest host thread is a bug (asserted).
   uint32_t block_current();
 
   // Wakes `t`, handing it `reason` for its next block_current() return. Takes
