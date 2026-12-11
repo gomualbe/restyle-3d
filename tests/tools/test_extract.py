@@ -103,3 +103,12 @@ def test_extract_rejects_wrong_code_hash(rom_path, tmp_path, monkeypatch):
         ex.extract(rom_path, out)
     assert "0" * 64 in str(e.value) or "expected" in str(e.value)
     assert not out.exists()
+
+
+def test_extract_writes_title_id_to_exheader_json(rom, rom_path, tmp_path):
+    from fabstyle_tools.extract import extract
+
+    extract(rom_path, tmp_path / "out")
+
+    data = json.loads((tmp_path / "out" / "exheader.json").read_text(encoding="utf-8"))
+    assert data["title_id"] == "0004000000071D00"

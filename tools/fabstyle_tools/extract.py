@@ -20,6 +20,7 @@ def extract(rom: Path, out: Path) -> None:
             raise ValueError(
                 f"unexpected product code {ncch.product_code!r}, expected {PRODUCT_CODE}")
         exh = ncsd.parse_exheader(ncch.exheader)
+        exh["title_id"] = format(ncch.title_id, "016X")
         exefs = ncsd.read_exefs(f, ncch)
         code = exefs[".code"]
         if exh["code_compressed"]:
