@@ -121,6 +121,7 @@ _RUNNING: set = set()
 _RUNNING_LOCK = threading.Lock()
 _LOG_LOCK = threading.Lock()
 _CANCEL = threading.Event()
+_OUT_LOCK = threading.Lock()
 
 
 def emit(phase: str, progress: float, message: str, log: str | None = None, **extra) -> None:
@@ -130,16 +131,18 @@ def emit(phase: str, progress: float, message: str, log: str | None = None, **ex
     if log is not None:
         obj["log"] = log
     obj.update(extra)
-    sys.stdout.write(json.dumps(obj, ensure_ascii=True) + "\n")
-    sys.stdout.flush()
+    with _OUT_LOCK:
+        sys.stdout.write(json.dumps(obj, ensure_ascii=True) + "\n")
+        sys.stdout.flush()
 
 
 def emit_error(failed_phase: str, message: str, log: str | None = None) -> None:
     obj = {"phase": "error", "failed_phase": failed_phase, "progress": 1.0, "message": message}
     if log is not None:
         obj["log"] = log
-    sys.stdout.write(json.dumps(obj) + "\n")
-    sys.stdout.flush()
+    with _OUT_LOCK:
+        sys.stdout.write(json.dumps(obj) + "\n")
+        sys.stdout.flush()
 
 
 def run_logged(argv: list[str], log: Path) -> int:
@@ -357,6 +360,29 @@ def _raise_interrupt(signum, frame) -> None:
     raise KeyboardInterrupt
 
 
+def watch_stdin_eof(stream, on_eof) -> None:
+    """Calls on_eof once the launcher closes our stdin (its cancel signal)."""
+    while True:
+        chunk = stream.read(4096)
+        if not chunk:
+            break
+    on_eof()
+
+
+def _on_stdin_eof() -> None:
+    """Cancel from the launcher: kill children, report the error line, exit without a manifest."""
+    _CANCEL.set()
+    cancel_all()
+    emit_error(_phase, "cancelled: launcher closed stdin")
+    os._exit(130)
+
+
+def start_stdin_watch(args) -> None:
+    if getattr(args, "cancel_on_stdin_eof", False):
+        threading.Thread(target=watch_stdin_eof, args=(sys.stdin.buffer, _on_stdin_eof),
+                         daemon=True).start()
+
+
 def cancel_signals() -> list[int]:
     """Signals that cancel a running build; Windows CTRL_BREAK arrives as SIGBREAK."""
     signals = [signal.SIGTERM]
@@ -372,12 +398,14 @@ def main(argv: list[str] | None = None) -> int:
     p_imp = sub.add_parser("import")
     p_imp.add_argument("--rom", required=True, type=Path)
     p_imp.add_argument("--data", required=True, type=Path)
+    p_imp.add_argument("--cancel-on-stdin-eof", action="store_true")
 
     p_patch = sub.add_parser("patch")
     p_patch.add_argument("--data", required=True, type=Path)
     src_group = p_patch.add_mutually_exclusive_group(required=True)
     src_group.add_argument("--download", action="store_true")
     src_group.add_argument("--from", dest="src", type=Path)
+    p_patch.add_argument("--cancel-on-stdin-eof", action="store_true")
 
     p_game = sub.add_parser("game")
     p_game.add_argument("--variant", required=True, choices=["jp", "en"])
@@ -385,8 +413,10 @@ def main(argv: list[str] | None = None) -> int:
     p_game.add_argument("--sdk", required=True, type=Path)
     p_game.add_argument("--toolchain", required=True, type=Path)
     p_game.add_argument("--jobs", type=int, default=os.cpu_count() or 1)
+    p_game.add_argument("--cancel-on-stdin-eof", action="store_true")
 
     args = ap.parse_args(argv)
+    start_stdin_watch(args)
 
     prev = {sig: signal.signal(sig, _raise_interrupt) for sig in cancel_signals()}
     try:

@@ -38,77 +38,100 @@ std::wstring quote_arg(const std::wstring& arg) {
     return out;
 }
 
-void kill_tree(std::uint32_t pid) {
-    std::wstring cmd = L"taskkill /T /F /PID " + std::to_wstring(pid);
-    std::vector<wchar_t> buf(cmd.begin(), cmd.end());
-    buf.push_back(L'\0');
-    STARTUPINFOW si{}; si.cb = sizeof(si); PROCESS_INFORMATION pi{};
-    if (CreateProcessW(nullptr, buf.data(), nullptr, nullptr, FALSE, CREATE_NO_WINDOW,
-                       nullptr, nullptr, &si, &pi)) {
-        WaitForSingleObject(pi.hProcess, 5000);
-        CloseHandle(pi.hProcess); CloseHandle(pi.hThread);
-    }
-}
-
 }  // namespace
 
 ProcessRunner::~ProcessRunner() {
+    kill_now(3000);
     close_handles();
 }
 
 void ProcessRunner::close_handles() {
-    if (pipe_)    { ::CloseHandle(pipe_);    pipe_ = nullptr; }
-    if (thread_)  { ::CloseHandle(thread_);  thread_ = nullptr; }
-    if (process_) { ::CloseHandle(process_); process_ = nullptr; }
+    if (pipe_)      { CloseHandle(pipe_);      pipe_ = nullptr; }
+    if (thread_)    { CloseHandle(thread_);    thread_ = nullptr; }
+    if (process_)   { CloseHandle(process_);   process_ = nullptr; }
+    if (stdin_wr_)  { CloseHandle(stdin_wr_);  stdin_wr_ = nullptr; }
+    if (job_)       { CloseHandle(job_);       job_ = nullptr; }  // KILL_ON_JOB_CLOSE ends leftovers
 }
 
 bool ProcessRunner::start(const std::vector<std::string>& argv, const std::filesystem::path& cwd) {
     if (argv.empty()) return false;
     close_handles();
     buffer_.clear();
-    eof_ = false;
-    exited_ = false;
-    stop_requested_ = false;
-    exit_code_ = -1;
+    eof_ = exited_ = stop_requested_ = false; exit_code_ = -1; started_ = false;
 
-    HANDLE rd = nullptr, wr = nullptr;
     SECURITY_ATTRIBUTES sa{sizeof(sa), nullptr, TRUE};
-    if (!CreatePipe(&rd, &wr, &sa, 0)) return false;
-    SetHandleInformation(rd, HANDLE_FLAG_INHERIT, 0);
+    HANDLE out_rd = nullptr, out_wr = nullptr, in_rd = nullptr, in_wr = nullptr;
+    if (!CreatePipe(&out_rd, &out_wr, &sa, 0)) { CloseHandle(out_rd); return false; }
+    if (!CreatePipe(&in_rd, &in_wr, &sa, 0)) { CloseHandle(out_rd); CloseHandle(out_wr); return false; }
+    SetHandleInformation(out_rd, HANDLE_FLAG_INHERIT, 0);
+    SetHandleInformation(in_wr, HANDLE_FLAG_INHERIT, 0);
 
     std::wstring cmd;
-    for (const auto& a : argv) {
-        if (!cmd.empty()) cmd += L' ';
-        cmd += quote_arg(utf8_to_wide(a));
-    }
-
+    for (const auto& a : argv) { if (!cmd.empty()) cmd += L' '; cmd += quote_arg(utf8_to_wide(a)); }
     STARTUPINFOW si{};
-    si.cb = sizeof(si);
-    si.dwFlags = STARTF_USESTDHANDLES;
-    si.hStdOutput = wr;
-    si.hStdError = wr;
-    si.hStdInput = nullptr;
+    si.cb = sizeof(si); si.dwFlags = STARTF_USESTDHANDLES;
+    si.hStdOutput = out_wr; si.hStdError = out_wr; si.hStdInput = in_rd;
     PROCESS_INFORMATION pi{};
+    const std::wstring dir = cwd.empty() ? L"" : cwd.wstring();
+    std::vector<wchar_t> buf(cmd.begin(), cmd.end()); buf.push_back(L'\0');
 
-    std::wstring dir = cwd.empty() ? L"" : cwd.wstring();
-    std::vector<wchar_t> buf(cmd.begin(), cmd.end());
-    buf.push_back(L'\0');
+    if (!CreateProcessW(nullptr, buf.data(), nullptr, nullptr, TRUE, CREATE_SUSPENDED | CREATE_NO_WINDOW,
+                        nullptr, dir.empty() ? nullptr : dir.c_str(), &si, &pi)) {
+        CloseHandle(out_wr); CloseHandle(in_rd);
+        CloseHandle(out_rd); CloseHandle(in_wr); return false;
+    }
+    CloseHandle(out_wr); CloseHandle(in_rd);
 
-    const BOOL ok = CreateProcessW(nullptr, buf.data(), nullptr, nullptr, TRUE,
-                                   CREATE_NEW_PROCESS_GROUP | CREATE_NO_WINDOW,
-                                   nullptr, dir.empty() ? nullptr : dir.c_str(), &si, &pi);
-    CloseHandle(wr);
-
-    if (!ok) {
-        CloseHandle(rd);
-        return false;
+    HANDLE job = CreateJobObjectW(nullptr, nullptr);
+    JOBOBJECT_EXTENDED_LIMIT_INFORMATION info{};
+    info.BasicLimitInformation.LimitFlags = JOB_OBJECT_LIMIT_KILL_ON_JOB_CLOSE;
+    if (!job || !SetInformationJobObject(job, JobObjectExtendedLimitInformation, &info, sizeof(info)) ||
+        !AssignProcessToJobObject(job, pi.hProcess)) {
+        TerminateProcess(pi.hProcess, 1); CloseHandle(pi.hProcess); CloseHandle(pi.hThread);
+        CloseHandle(out_rd); CloseHandle(in_wr); if (job) CloseHandle(job); return false;
     }
 
-    process_ = pi.hProcess;
-    thread_ = pi.hThread;
-    pipe_ = rd;
-    pid_ = static_cast<std::uint32_t>(pi.dwProcessId);
-    started_ = true;
+    ResumeThread(pi.hThread);
+    process_ = pi.hProcess; thread_ = pi.hThread; pipe_ = out_rd; stdin_wr_ = in_wr; job_ = job;
+    pid_ = pi.dwProcessId; started_ = true;
+    return true;
+}
+
+void ProcessRunner::close_stdin() {
+    if (stdin_wr_) { CloseHandle(stdin_wr_); stdin_wr_ = nullptr; }
+}
+
+bool ProcessRunner::running() {
+    if (!started_ || exited_) return false;
+    if (WaitForSingleObject(process_, 0) == WAIT_OBJECT_0) return false;
+    return true;
+}
+
+void ProcessRunner::stop(std::uint32_t grace_ms) {
+    if (!running()) return;
+    stop_requested_ = true;
+    close_stdin();
+    stop_deadline_ms_ = GetTickCount64() + grace_ms;
+}
+
+void ProcessRunner::kill_now(std::uint32_t wait_ms) {
+    if (!started_ || exited_) return;
+    if (job_) TerminateJobObject(job_, 1);
+    else      TerminateProcess(process_, 1);
+    WaitForSingleObject(process_, wait_ms);
+}
+
+bool ProcessRunner::try_wait(int& code) {
+    if (exited_) { code = exit_code_; return true; }
+    if (!started_) return false;
+    if (stop_requested_ && GetTickCount64() >= stop_deadline_ms_) kill_now(2000);
+    if (WaitForSingleObject(process_, 0) != WAIT_OBJECT_0) return false;
+    DWORD c = 0;
+    GetExitCodeProcess(process_, &c);
+    exit_code_ = static_cast<int>(c);
+    exited_ = true;
+    pump_output();
+    code = exit_code_;
     return true;
 }
 
@@ -145,34 +168,6 @@ std::vector<std::string> ProcessRunner::read_lines() {
     return out;
 }
 
-void ProcessRunner::stop(std::uint32_t grace_ms) {
-    if (!running()) return;
-    stop_requested_ = true;
-    GenerateConsoleCtrlEvent(CTRL_BREAK_EVENT, pid_);  // result ignored
-    stop_deadline_ms_ = GetTickCount64() + grace_ms;
-}
-
-bool ProcessRunner::try_wait(int& code) {
-    if (exited_) { code = exit_code_; return true; }
-    if (!started_) return false;
-    if (stop_requested_ && GetTickCount64() >= stop_deadline_ms_ &&
-        WaitForSingleObject(process_, 0) == WAIT_TIMEOUT) {
-        kill_tree(pid_);
-        TerminateProcess(process_, 1);
-        WaitForSingleObject(process_, 2000);
-    }
-    if (WaitForSingleObject(process_, 0) == WAIT_OBJECT_0) {
-        DWORD c = 0;
-        GetExitCodeProcess(process_, &c);
-        exit_code_ = static_cast<int>(c);
-        exited_ = true;
-        pump_output();
-        code = exit_code_;
-        return true;
-    }
-    return false;
-}
-
 }  // namespace fab
 
 #else  // POSIX: TODO. The launcher is Windows-only for now; these stubs keep the target building.
@@ -181,12 +176,15 @@ namespace fab {
 
 ProcessRunner::~ProcessRunner() = default;
 void ProcessRunner::close_handles() {}
+void ProcessRunner::close_stdin() {}
 bool ProcessRunner::start(const std::vector<std::string>&, const std::filesystem::path&) {
-    return false;  // TODO(posix): posix_spawn with a pipe for stdout
+    return false;  // TODO(posix): posix_spawn with pipes and a process group
 }
 void ProcessRunner::pump_output() {}
 std::vector<std::string> ProcessRunner::read_lines() { return {}; }
+bool ProcessRunner::running() { return false; }
 void ProcessRunner::stop(std::uint32_t) {}
+void ProcessRunner::kill_now(std::uint32_t) {}
 bool ProcessRunner::try_wait(int&) { return false; }
 
 }  // namespace fab

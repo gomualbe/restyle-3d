@@ -6,6 +6,7 @@
 #include <cstring>
 #include <chrono>
 #include <filesystem>
+#include <iterator>
 #include <fstream>
 #include <string>
 #include <thread>
@@ -16,7 +17,9 @@
 #include <shellapi.h>
 #endif
 
+#include "launcher/commands.hpp"
 #include "launcher/process.hpp"
+#include "launcher/utf8path.hpp"
 #include "launcher/wizard.hpp"
 #include "platform/paths.hpp"
 #include "platform/config.hpp"
@@ -416,9 +419,200 @@ TEST_CASE("launcher_e2e_import_then_build_reaches_ready") {
     CHECK(std::filesystem::exists(w.game_exe()));
 }
 
+TEST_CASE("utf8_paths_round_trip_non_ascii") {
+    const std::string name = "Niccol\xC3\xB2";
+    const std::string cjk  = "\xE6\x97\xA5\xE6\x9C\xAC";
+    std::string u = std::string("C:\\Users\\") + name + "\\Desktop\\" + cjk + ".3ds";
+    std::filesystem::path p = path_from_utf8(u);
+    CHECK(path_to_utf8(p) == u);
+    CHECK(path_to_utf8(path_from_utf8(cjk)) == cjk);
+}
+
+TEST_CASE("command_argv_keeps_utf8_bytes_for_import_and_patch") {
+    const std::string name = "Niccol\xC3\xB2";
+    const std::string cjk  = "\xE6\x97\xA5\xE6\x9C\xAC";
+    LauncherPaths lp{path_from_utf8("C:/py/python.exe"), path_from_utf8("C:/tc"), path_from_utf8("C:/sdk"),
+                     path_from_utf8(std::string("C:/data/") + name)};
+
+    Command imp{CommandKind::Import,
+                path_from_utf8(std::string("C:/roms/") + cjk + ".3ds"), ""};
+    auto a = command_argv(imp, lp);
+    REQUIRE(a.size() == 9);
+    CHECK(a[4] == "import");
+    CHECK(a[6] == std::string("C:/roms/") + cjk + ".3ds");
+    CHECK(a[8] == std::string("C:/data/") + name);
+
+    Command pf{CommandKind::PatchFrom, std::filesystem::path("C:/zips/patch.zip"), ""};
+    auto b = command_argv(pf, lp);
+    CHECK(b.back() == "--cancel-on-stdin-eof");
+
+    Command bld{CommandKind::Build, {}, "jp"};
+    auto c = command_argv(bld, lp);
+    CHECK(c[c.size() - 1] == "--cancel-on-stdin-eof");
+    CHECK(c[6] == "jp");
+
+    CHECK(command_argv(Command{}, lp).empty());
+}
+
+TEST_CASE("wizard_cancel_download_returns_to_choose_patch") {
+    DataDirs d = fresh_dirs("cancel_dl"); make_assets(d);
+    Wizard w(config_with(GameVariant::En), d); w.start();
+    Command c = w.on_patch_choice({PatchKind::Download, {}});
+    CHECK(c.kind == CommandKind::PatchDownload); CHECK(w.busy());
+    Progress p; p.phase = "patch"; p.progress = 0.25; p.message = "downloading";
+    p.bytes = 100; p.total = 400; w.on_progress(p);
+    CHECK(w.progress().bytes == 100); CHECK(w.progress().total == 400);
+    w.on_cancel();
+    CHECK(w.state() == LauncherState::ChoosePatch); CHECK(!w.busy());
+    CHECK(w.error().empty());
+    Command again = w.on_patch_choice({PatchKind::From, "patch.zip"});
+    CHECK(again.kind == CommandKind::PatchFrom);
+}
+
+TEST_CASE("wizard_restart_en_without_patch_goes_to_patch_then_relaunches") {
+    DataDirs d = fresh_dirs("restart_nopatch"); make_assets(d); make_patch(d); make_cache(d, "en");
+    Wizard w(config_with(GameVariant::En), d);
+    CHECK(w.start().kind == CommandKind::None); CHECK(w.on_play().kind == CommandKind::Launch);
+    Config next = config_with(GameVariant::En);
+    std::filesystem::remove(d.mods / "0004000000071D00" / "exefs" / "code.ips");
+    CHECK(w.on_game_exited(3, next).kind == CommandKind::None);
+    CHECK(w.state() == LauncherState::ChoosePatch);
+    make_patch(d);
+    Command c = w.on_patch_choice({PatchKind::Japanese, {}});
+    CHECK(c.kind == CommandKind::Build); CHECK(c.variant == "jp");
+    CHECK(w.state() == LauncherState::Building);
+}
+
+TEST_CASE("wizard_config_is_single_instance_saved_variant_survives") {
+    DataDirs d = fresh_dirs("single_cfg");
+    make_assets(d);
+    Wizard w(config_with(GameVariant::En), d);
+    w.start();
+
+    w.on_patch_choice({PatchKind::Japanese, {}});
+    CHECK(w.config().game.variant == GameVariant::Jp);
+
+    w.config().audio.master = 33;
+    CHECK(save_config(d.config_file, w.config()));
+
+    Config loaded;
+    REQUIRE(load_config(d.config_file, loaded));
+    CHECK(loaded.game.variant == GameVariant::Jp);
+    CHECK(loaded.audio.master == 33);
+}
+
+TEST_CASE("parse_progress_line_reads_download_bytes") {
+    Progress p;
+    REQUIRE(parse_progress_line(R"({"phase":"patch","progress":0.5,"message":"downloading","bytes":169000000,"total":354000000})", p));
+    CHECK(p.phase == "patch");
+    CHECK(p.bytes == 169000000LL);
+    CHECK(p.total == 354000000LL);
+
+    Progress q;
+    REQUIRE(parse_progress_line(R"({"phase":"compile","progress":0.1,"message":"x"})", q));
+    CHECK(q.bytes == -1);
+    CHECK(q.total == -1);
+}
+
+#ifdef _WIN32
+int helper_sleep() {
+    std::fputs("ready\n", stdout); std::fflush(stdout);
+    ::Sleep(60000);
+    return 0;
+}
+
+int helper_spawn() {
+    wchar_t path[MAX_PATH * 4];
+    GetModuleFileNameW(nullptr, path, static_cast<DWORD>(std::size(path)));
+    const std::wstring cmd = L"\"" + std::wstring(path) + L"\" --launcher-helper-sleep";
+    std::vector<wchar_t> buf(cmd.begin(), cmd.end());
+    buf.push_back(L'\0');
+
+    STARTUPINFOW si{}; si.cb = sizeof(si);
+    PROCESS_INFORMATION pi{};
+    if (!CreateProcessW(nullptr, buf.data(), nullptr, nullptr, FALSE, 0, nullptr, nullptr, &si, &pi))
+        return 1;
+
+    std::printf("grandchild=%lu\n", static_cast<unsigned long>(pi.dwProcessId));
+    std::fflush(stdout);
+    std::fputs("ready\n", stdout); std::fflush(stdout);
+    ::Sleep(60000);
+    CloseHandle(pi.hThread); CloseHandle(pi.hProcess);
+    return 0;
+}
+#endif
+
+TEST_CASE("process_runner_destructor_kills_child") {
+#ifdef _WIN32
+    HANDLE h = nullptr;
+    {
+        ProcessRunner r; REQUIRE(r.start({g_self_exe, "--launcher-helper-sleep"}));
+        bool ready = false; auto dl = std::chrono::steady_clock::now() + std::chrono::seconds(15);
+        while (!ready && std::chrono::steady_clock::now() < dl) {
+            for (auto& ln : r.read_lines()) if (ln == "ready") ready = true;
+            if (!ready) std::this_thread::sleep_for(std::chrono::milliseconds(20));
+        }
+        REQUIRE(ready);
+        h = OpenProcess(SYNCHRONIZE, FALSE, static_cast<DWORD>(r.pid())); REQUIRE(h != nullptr);
+    }
+    CHECK(WaitForSingleObject(h, 5000) == WAIT_OBJECT_0); CloseHandle(h);
+#endif
+}
+
+TEST_CASE("process_runner_stop_kills_after_grace") {
+#ifdef _WIN32
+    ProcessRunner r; REQUIRE(r.start({g_self_exe, "--launcher-helper-sleep"}));
+    bool ready = false; auto dl = std::chrono::steady_clock::now() + std::chrono::seconds(15);
+    while (!ready && std::chrono::steady_clock::now() < dl) {
+        for (auto& ln : r.read_lines()) if (ln == "ready") ready = true;
+        if (!ready) std::this_thread::sleep_for(std::chrono::milliseconds(20));
+    }
+    REQUIRE(ready);
+    auto t0 = std::chrono::steady_clock::now(); r.stop(300);
+    int code = 0; bool done = false; dl = std::chrono::steady_clock::now() + std::chrono::seconds(10);
+    while (!done && std::chrono::steady_clock::now() < dl) { done = r.try_wait(code); if (!done) std::this_thread::sleep_for(std::chrono::milliseconds(20)); }
+    REQUIRE(done); CHECK(std::chrono::steady_clock::now() - t0 < std::chrono::seconds(10)); CHECK(!r.running());
+#endif
+}
+
+TEST_CASE("process_runner_kill_takes_grandchild_too") {
+#ifdef _WIN32
+    ProcessRunner r; REQUIRE(r.start({g_self_exe, "--launcher-helper-spawn"}));
+    unsigned long gpid = 0; bool ready = false; std::vector<std::string> lines;
+    auto dl = std::chrono::steady_clock::now() + std::chrono::seconds(15);
+    while ((!ready || !gpid) && std::chrono::steady_clock::now() < dl) {
+        for (auto& ln : r.read_lines()) { lines.push_back(ln); if (ln == "ready") ready = true; else if (ln.rfind("grandchild=", 0) == 0) gpid = std::stoul(ln.substr(11)); }
+        if (!gpid || !ready) std::this_thread::sleep_for(std::chrono::milliseconds(20));
+    }
+    REQUIRE(ready); REQUIRE(gpid != 0);
+    HANDLE gh = OpenProcess(SYNCHRONIZE, FALSE, static_cast<DWORD>(gpid)); REQUIRE(gh != nullptr);
+    r.kill_now(3000); CHECK(WaitForSingleObject(gh, 5000) == WAIT_OBJECT_0); CloseHandle(gh);
+#endif
+}
+
+TEST_CASE("wizard_child_start_failure_reports_error_for_build") {
+    DataDirs d = fresh_dirs("start_fail");
+    make_assets(d);
+    Wizard w(config_with(GameVariant::Jp), d);
+
+    Command c = w.start();
+    CHECK(c.kind == CommandKind::Build);
+    CHECK(w.state() == LauncherState::Building);
+
+    Command next = w.on_process_exited(127);
+    CHECK(next.kind == CommandKind::None);
+    CHECK(w.state() == LauncherState::Error);
+    CHECK(w.error().find("127") != std::string::npos);
+    CHECK(!w.busy());
+}
+
 int main(int argc, char** argv) {
     if (argc >= 2 && std::strcmp(argv[1], "--launcher-helper-lines") == 0) return helper_lines();
     if (argc >= 2 && std::strcmp(argv[1], "--launcher-helper-args") == 0) return helper_args();
+#ifdef _WIN32
+    if (argc >= 2 && std::strcmp(argv[1], "--launcher-helper-sleep") == 0) return helper_sleep();
+    if (argc >= 2 && std::strcmp(argv[1], "--launcher-helper-spawn") == 0) return helper_spawn();
+#endif
     g_self_exe = std::filesystem::absolute(argv[0]).string();
     doctest::Context ctx(argc, argv);
     return ctx.run();

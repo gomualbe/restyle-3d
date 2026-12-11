@@ -115,6 +115,23 @@ bool json_field_pos(const std::string& s, const std::string& key, std::size_t& v
     return false;
 }
 
+bool json_int_field(const std::string& line, const std::string& key, long long& out) {
+    std::size_t pos = 0;
+    if (!json_field_pos(line, key, pos)) return false;
+    const char c = line[pos];
+    if (!(c == '-' || (c >= '0' && c <= '9'))) return false;
+    char* end = nullptr;
+    const long long v = std::strtoll(line.c_str() + pos, &end, 10);
+    if (end != line.c_str() + pos) { out = v; return true; }
+    return false;
+}
+
+void apply_progress_counts(const std::string& line, Progress& out) {
+    long long v = 0;
+    if (json_int_field(line, "bytes", v)) out.bytes = v;
+    if (json_int_field(line, "total", v)) out.total = v;
+}
+
 }  // namespace
 
 bool parse_progress_line(const std::string& line, Progress& out) {
@@ -128,6 +145,7 @@ bool parse_progress_line(const std::string& line, Progress& out) {
     if (json_field_pos(line, "message", pos)) read_json_string(line, pos, out.message);
     if (json_field_pos(line, "log", pos)) read_json_string(line, pos, out.log);
     if (json_field_pos(line, "failed_phase", pos)) read_json_string(line, pos, out.failed_phase);
+    apply_progress_counts(line, out);
 
     if (json_field_pos(line, "progress", pos)) {
         const char c = line[pos];
@@ -234,10 +252,12 @@ void Wizard::on_progress(const Progress& p) {
     }
 }
 
-Command Wizard::fail_to_error(const std::string& message) {
+Command Wizard::fail_to_error(const std::string& message, const std::filesystem::path& log) {
     state_ = LauncherState::Error;
     error_ = message;
-    if (log_.empty()) log_ = dirs_.logs / "build.log";
+    relaunch_ = false;
+    if (!log.empty()) log_ = log;
+    else if (log_.empty()) log_ = dirs_.logs / "build.log";
     active_ = CommandKind::None;
     return Command{};
 }
@@ -302,14 +322,28 @@ Command Wizard::on_game_exited(int code, const Config& reloaded) {
     if (code == 0) { state_ = LauncherState::Ready; return Command{}; }
     if (code == 3) { cfg_ = reloaded; relaunch_ = true; return advance(); }
     relaunch_ = false;
-    return fail_to_error("game exited with code " + std::to_string(code));
+    return fail_to_error("game exited with code " + std::to_string(code),
+                         dirs_.logs / "game.log");
 }
 
 void Wizard::on_cancel() {
     if (!busy()) return;
+    const CommandKind kind = active_;
     active_ = CommandKind::None;
     relaunch_ = false;
-    fail_to_error("Build cancelled");
+    error_.clear();
+    switch (kind) {
+        case CommandKind::Import:
+            state_ = LauncherState::NeedDump;
+            return;
+        case CommandKind::PatchDownload:
+        case CommandKind::PatchFrom:
+            state_ = LauncherState::ChoosePatch;
+            return;
+        default:
+            fail_to_error("Build cancelled");
+            return;
+    }
 }
 
 }  // namespace fab

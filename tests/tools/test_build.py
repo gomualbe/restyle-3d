@@ -568,3 +568,64 @@ def test_cancel_signals_includes_sigbreak_when_present(monkeypatch):
 
     monkeypatch.delattr(build.signal, "SIGBREAK", raising=False)
     assert 21 not in build.cancel_signals()
+
+
+def test_watch_stdin_eof_calls_handler_once_at_eof(tmp_path):
+    import io
+    calls = []
+    stream = io.BytesIO(b"abc\ndef")
+    build.watch_stdin_eof(stream, lambda: calls.append(1))
+    assert calls == [1]
+    assert stream.read() == b""
+
+
+def test_stdin_eof_cancels_build_with_error_and_no_manifest(tmp_path, monkeypatch):
+    import os
+
+    data_dir = tmp_path / "data"
+    data_dir.mkdir(parents=True, exist_ok=True)
+    fake_path = str(FAKE)
+    child = f'''
+import sys
+from pathlib import Path
+from fabstyle_tools import build
+def slow_game(variant, data, sdk, toolchain, jobs):
+    build.emit("compile", 0.0, "compiling")
+    srcs = [Path(data) / f"u{{i}}.c" for i in range(2)]
+    for s in srcs:
+        s.write_bytes(b"int a;")
+    build.compile_all(srcs, [sys.executable, "-I", {fake_path!r}], [], Path(data) / "obj", 2, Path(data) / "build.log")
+    return 0
+build.run_game = slow_game
+sys.exit(build.main(["game", "--variant", "jp", "--data", {str(data_dir)!r}, "--sdk", "x", "--toolchain", "y", "--cancel-on-stdin-eof"]))
+'''
+    env = dict(os.environ)
+    env["FAKE_SLEEP"] = "30"
+    proc = subprocess.Popen(
+        [sys.executable, "-I", "-c", child], stdin=subprocess.PIPE,
+        stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True,
+        env=env, cwd=str(tmp_path),
+    )
+    prior, deadline = [], time.time() + 30
+    try:
+        while True:
+            if time.time() > deadline:
+                pytest.fail("timed out waiting for compile phase")
+            line = proc.stdout.readline()
+            if not line:
+                pytest.fail(f"child exited before emitting compile: {proc.stderr.read()}")
+            prior.append(line)
+            if json.loads(line).get("phase") == "compile":
+                break
+        proc.stdin.close()
+        rc = proc.wait(timeout=30)
+    finally:
+        if proc.poll() is None:
+            proc.kill()
+            proc.wait(timeout=10)
+    lines = [json.loads(l) for l in ("".join(prior) + proc.stdout.read()).splitlines() if l.strip()]
+    assert rc == 130
+    last = lines[-1]
+    assert last["phase"] == "error"
+    assert "closed stdin" in last["message"]
+    assert not (data_dir / "cache" / "jp" / "manifest.json").exists()

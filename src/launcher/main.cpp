@@ -2,6 +2,7 @@
 // Dev runs pass --python, --toolchain, --sdk and --data; a packaged build finds python/, toolchain/
 // and sdk/ next to the exe.
 #include <SDL3/SDL.h>
+#include <SDL3/SDL_main.h>  // WIN32 build: SDL supplies WinMain and passes UTF-8 argv
 
 #include <cstdint>
 #include <cstdio>
@@ -19,7 +20,9 @@
 #include "backends/imgui_impl_sdlrenderer3.h"
 
 #include "game/input.hpp"
+#include "launcher/commands.hpp"
 #include "launcher/process.hpp"
+#include "launcher/utf8path.hpp"
 #include "launcher/wizard.hpp"
 #include "platform/config.hpp"
 #include "platform/paths.hpp"
@@ -62,59 +65,22 @@ void on_dialog_result(void* userdata, const char* const* filelist, int filter) {
 
 void* dialog_userdata(UiAction a) { return reinterpret_cast<void*>(static_cast<std::uintptr_t>(a)); }
 
-struct LauncherPaths {
-    std::filesystem::path python;
-    std::filesystem::path toolchain;
-    std::filesystem::path sdk;
-    std::filesystem::path data;
-};
-
 struct App {
     LauncherPaths paths;
     std::filesystem::path config_file;
     std::filesystem::path notices_dir;
-    Config cfg;
     InputMapper mapper;
     SettingsContext settings;
     bool settings_open = false;
     SettingsTab settings_tab = SettingsTab::Video;
     bool quit = false;
     SDL_Window* win = nullptr;
-    std::unique_ptr<Wizard> wiz;
+    std::unique_ptr<Wizard> wiz;      // owns the one Config (wiz->config())
     std::unique_ptr<ProcessRunner> proc;
     bool proc_is_game = false;
+    bool proc_cancelled = false;      // cancel requested; its exit must not reach the wizard
+    Command queued;                   // started once the previous child is gone
 };
-
-std::vector<std::string> command_argv(const Command& c, const LauncherPaths& p) {
-    std::vector<std::string> argv;
-    const std::string python = p.python.u8string();
-    const std::string data = p.data.u8string();
-    switch (c.kind) {
-        case CommandKind::None:
-            return argv;
-        case CommandKind::Import:
-            argv = {python, "-I", "-m", "fabstyle_tools.build", "import",
-                    "--rom", c.path.u8string(), "--data", data};
-            break;
-        case CommandKind::PatchDownload:
-            argv = {python, "-I", "-m", "fabstyle_tools.build", "patch",
-                    "--data", data, "--download"};
-            break;
-        case CommandKind::PatchFrom:
-            argv = {python, "-I", "-m", "fabstyle_tools.build", "patch",
-                    "--data", data, "--from", c.path.u8string()};
-            break;
-        case CommandKind::Build:
-            argv = {python, "-I", "-m", "fabstyle_tools.build", "game",
-                    "--variant", c.variant, "--data", data,
-                    "--sdk", p.sdk.u8string(), "--toolchain", p.toolchain.u8string()};
-            break;
-        case CommandKind::Launch:
-            argv = {c.path.u8string(), "--data", data};
-            break;
-    }
-    return argv;
-}
 
 std::optional<std::string> arg_value(int argc, char** argv, const char* name) {
     for (int i = 1; i < argc; ++i) {
@@ -127,45 +93,60 @@ std::optional<std::string> arg_value(int argc, char** argv, const char* name) {
 }
 
 void start_command(App& app, const Command& c) {
-    Command cmd = c;
-    while (cmd.kind != CommandKind::None) {
-        std::vector<std::string> argv = command_argv(cmd, app.paths);
+    if (c.kind == CommandKind::None) return;
+    if (app.proc && app.proc->running()) { app.queued = c; return; }
+    for (Command cmd = c; cmd.kind != CommandKind::None;) {
+        const std::vector<std::string> argv = command_argv(cmd, app.paths);
         app.proc = std::make_unique<ProcessRunner>();
         app.proc_is_game = (cmd.kind == CommandKind::Launch);
+        app.proc_cancelled = false;
         if (app.proc->start(argv)) {
             if (app.proc_is_game && app.win) SDL_MinimizeWindow(app.win);
             return;
         }
         app.proc.reset();
         app.proc_is_game = false;
-        cmd = (cmd.kind == CommandKind::Launch) ? app.wiz->on_game_exited(127, app.cfg)
-                                                : app.wiz->on_process_exited(127);
+        cmd = (cmd.kind == CommandKind::Launch)
+                  ? app.wiz->on_game_exited(127, app.wiz->config())
+                  : app.wiz->on_process_exited(127);
     }
 }
 
+void start_queued(App& app) {
+    if (app.proc || app.queued.kind == CommandKind::None) return;
+    const Command q = app.queued;
+    app.queued = Command{};
+    start_command(app, q);
+}
+
 void pump_process(App& app) {
-    if (!app.proc) return;
+    if (!app.proc) { start_queued(app); return; }
     int code = 0;
     const bool exited = app.proc->try_wait(code);
     for (const std::string& line : app.proc->read_lines()) {
+        if (app.proc_cancelled) break;  // output of a cancelled child is discarded
         Progress p;
         if (parse_progress_line(line, p)) app.wiz->on_progress(p);
     }
     if (!exited) return;
     const bool was_game = app.proc_is_game;
+    const bool cancelled = app.proc_cancelled;
     app.proc.reset();
     app.proc_is_game = false;
+    app.proc_cancelled = false;
+    if (cancelled) { start_queued(app); return; }  // the wizard already moved on
+
     Command next{};
     if (was_game) {
         if (app.win) SDL_RestoreWindow(app.win);
         Config fresh;
-        load_config(app.config_file, fresh);
-        app.cfg = fresh;
-        next = app.wiz->on_game_exited(code, fresh);
+        if (load_config(app.config_file, fresh)) app.wiz->set_config(fresh);
+        next = app.wiz->on_game_exited(code, app.wiz->config());
     } else {
         next = app.wiz->on_process_exited(code);
     }
     start_command(app, next);
+    start_queued(app);
 }
 
 void handle_action(App& app, UiAction a) {
@@ -190,7 +171,10 @@ void handle_action(App& app, UiAction a) {
             start_command(app, app.wiz->on_patch_choice(PatchChoice{PatchKind::Japanese, {}}));
             break;
         case UiAction::Cancel:
-            if (app.proc) app.proc->stop();
+            if (app.proc && app.proc->running()) {
+                app.proc_cancelled = true;
+                app.proc->stop();  // closes the child's stdin; the job is killed after the grace period
+            }
             app.wiz->on_cancel();
             break;
         case UiAction::Play: start_command(app, app.wiz->on_play()); break;
@@ -211,9 +195,9 @@ void dispatch_dialog_results(App& app) {
     }
     for (const DialogResult& r : results) {
         if (r.action == UiAction::PickDump) {
-            start_command(app, app.wiz->on_dump_chosen(r.path));
+            start_command(app, app.wiz->on_dump_chosen(path_from_utf8(r.path)));
         } else if (r.action == UiAction::PickPatchFile || r.action == UiAction::PickPatchFolder) {
-            start_command(app, app.wiz->on_patch_choice(PatchChoice{PatchKind::From, r.path}));
+            start_command(app, app.wiz->on_patch_choice(PatchChoice{PatchKind::From, path_from_utf8(r.path)}));
         }
     }
 }
@@ -266,14 +250,27 @@ UiAction draw_choose_patch(const Wizard& w) {
     return act;
 }
 
-UiAction draw_building(const Wizard& w) {
-    UiAction act = UiAction::None;
+UiAction draw_progress(const Wizard& w) {
     const Progress& p = w.progress();
-    ImGui::TextUnformatted(("Building: " + p.phase).c_str());
-    ImGui::TextWrapped("%s", p.message.c_str());
-    ImGui::ProgressBar(static_cast<float>(p.progress), ImVec2(-1.0f, 0.0f), nullptr);
-    const std::string log = w.log_path().string();
+    UiAction act = UiAction::None;
+
+    const std::string title = (p.phase == "patch") ? "Downloading / installing English patch" : "Building game";
+    ImGui::TextUnformatted(title.c_str());
+    if (!p.message.empty()) ImGui::TextWrapped("%s", p.message.c_str());
+
+    float frac = static_cast<float>(p.progress);
+    if (frac < 0.0f) frac = 0.0f;
+    if (frac > 1.0f) frac = 1.0f;
+    ImGui::ProgressBar(frac, ImVec2(-1.0f, 0.0f), nullptr);
+
+    if (p.total > 0 && p.bytes >= 0) {
+        ImGui::Text("%.1f MB of %.1f MB", static_cast<double>(p.bytes) / 1048576.0,
+                    static_cast<double>(p.total) / 1048576.0);
+    }
+
+    const std::string log = path_to_utf8(w.log_path());
     ImGui::TextDisabled("Log: %s", log.c_str());
+
     if (ImGui::Button("Cancel")) act = UiAction::Cancel;
     return act;
 }
@@ -298,7 +295,7 @@ UiAction draw_error(const Wizard& w) {
     ImGui::Spacing();
     const std::string log = w.log_path().string();
     ImGui::TextDisabled("Log: %s", log.c_str());
-    if (ImGui::Button("Back")) act = UiAction::Back;
+    if (ImGui::Button("Retry")) act = UiAction::Back;
     ImGui::SameLine();
     if (ImGui::Button("Quit")) act = UiAction::Quit;
     return act;
@@ -306,10 +303,11 @@ UiAction draw_error(const Wizard& w) {
 
 UiAction draw_screen(App& app) {
     if (!app.wiz) return UiAction::None;
+    if (app.wiz->busy() && app.wiz->state() != LauncherState::Running) return draw_progress(*app.wiz);
     switch (app.wiz->state()) {
         case LauncherState::NeedDump:    return draw_need_dump(*app.wiz);
         case LauncherState::ChoosePatch: return draw_choose_patch(*app.wiz);
-        case LauncherState::Building:    return draw_building(*app.wiz);
+        case LauncherState::Building:    return draw_progress(*app.wiz);
         case LauncherState::Ready:       return draw_home();
         case LauncherState::Running:     return UiAction::None;
         case LauncherState::Error:       return draw_error(*app.wiz);
@@ -321,30 +319,33 @@ UiAction draw_screen(App& app) {
 }  // namespace fab
 
 int main(int argc, char** argv) {
-    using fab::App;
     namespace fs = std::filesystem;
 
+    // SDL passes UTF-8 argv here (SDL_main), so u8path-style conversion is correct for flags.
     const char* base = SDL_GetBasePath();
-    const fs::path exe_dir = base ? fs::u8path(base) : fs::current_path();
+    const fs::path exe_dir = base ? fab::path_from_utf8(base) : fs::current_path();
     auto path_arg = [&](const char* flag, const fs::path& fallback) {
         const auto v = fab::arg_value(argc, argv, flag);
-        return v ? fs::u8path(*v) : fallback;
+        return v ? fab::path_from_utf8(*v) : fallback;
     };
 
-    auto app = std::make_unique<App>();
-    app->paths.python = path_arg("--python", exe_dir / "python" / "python.exe");
-    app->paths.toolchain = path_arg("--toolchain", exe_dir / "toolchain");
-    app->paths.sdk = path_arg("--sdk", exe_dir / "sdk");
     const auto data_arg = fab::arg_value(argc, argv, "--data");
-    const fab::DataDirs dirs = data_arg ? fab::data_dirs_for_root(fs::u8path(*data_arg))
+    const fab::DataDirs dirs = data_arg ? fab::data_dirs_for_root(fab::path_from_utf8(*data_arg))
                                         : fab::resolve_data_dirs(exe_dir);
-    app->paths.data = dirs.root;
-    app->config_file = dirs.config_file;
-    app->notices_dir = exe_dir;
-    if (!fab::load_config(dirs.config_file, app->cfg)) {
+    fab::Config cfg;
+    if (!fab::load_config(dirs.config_file, cfg)) {
         std::fprintf(stderr, "error: cannot read %s\n", dirs.config_file.u8string().c_str());
         return 1;
     }
+
+    auto app = std::make_unique<fab::App>();
+    app->paths.python = path_arg("--python", exe_dir / "python" / "python.exe");
+    app->paths.toolchain = path_arg("--toolchain", exe_dir / "toolchain");
+    app->paths.sdk = path_arg("--sdk", exe_dir / "sdk");
+    app->paths.data = dirs.root;
+    app->config_file = dirs.config_file;
+    app->notices_dir = exe_dir;
+    app->wiz = std::make_unique<fab::Wizard>(cfg, dirs);
 
     if (!SDL_Init(SDL_INIT_VIDEO | SDL_INIT_GAMEPAD)) {
         std::fprintf(stderr, "error: SDL_Init failed: %s\n", SDL_GetError());
@@ -366,15 +367,15 @@ int main(int argc, char** argv) {
     ImGui_ImplSDL3_InitForSDLRenderer(win, ren);
     ImGui_ImplSDLRenderer3_Init(ren);
 
-    app->mapper.set_bindings(app->cfg.input);
-    app->settings.cfg = &app->cfg;
+    // Settings edits the wizard's Config in place, so a save can never write a stale copy.
+    app->mapper.set_bindings(app->wiz->config().input);
+    app->settings.cfg = &app->wiz->config();
     app->settings.input = &app->mapper;
     app->settings.in_game = false;
     app->settings.caps.rendering = true;
     app->settings.config_file = app->config_file;
     app->settings.notices_dir = app->notices_dir;
 
-    app->wiz = std::make_unique<fab::Wizard>(app->cfg, dirs);
     fab::start_command(*app, app->wiz->start());
 
     while (!app->quit) {
@@ -407,12 +408,9 @@ int main(int argc, char** argv) {
             app->settings_tab = app->settings.tab;
             if (r == fab::SettingsResult::Closed || r == fab::SettingsResult::RestartRequired) {
                 app->settings_open = false;
-                // The language may have changed: re-check the patch and cache for the new variant.
-                if (r == fab::SettingsResult::RestartRequired && !app->wiz->busy() &&
-                    app->wiz->state() == fab::LauncherState::Ready) {
-                    app->wiz->set_config(app->cfg);
+                // The language may have changed: re-check the patch and cache for the variant now set.
+                if (app->wiz->state() == fab::LauncherState::Ready && !app->wiz->busy())
                     fab::start_command(*app, app->wiz->start());
-                }
             }
         }
 
@@ -425,7 +423,9 @@ int main(int argc, char** argv) {
         SDL_RenderPresent(ren);
     }
 
-    if (app->proc) app->proc->stop();
+    // Quit: the runner's destructor terminates the job (build, download, or game) before we exit.
+    app->queued = fab::Command{};
+    app->proc.reset();
     ImGui_ImplSDLRenderer3_Shutdown();
     ImGui_ImplSDL3_Shutdown();
     ImGui::DestroyContext();

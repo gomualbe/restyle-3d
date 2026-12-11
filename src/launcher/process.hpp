@@ -1,5 +1,8 @@
 // Child process with stdout read as UTF-8 lines, without blocking the UI loop.
-// Windows: CreateProcessW with CREATE_NEW_PROCESS_GROUP | CREATE_NO_WINDOW. Other platforms: TODO stub.
+// Windows: CREATE_SUSPENDED + CREATE_NO_WINDOW, child assigned to a Job Object with
+// KILL_ON_JOB_CLOSE so the child and its grandchildren never outlive the runner.
+// Cancel = close the child's stdin (build.py --cancel-on-stdin-eof), then TerminateJobObject
+// after a grace period. Other platforms: TODO stub.
 #pragma once
 
 #include <cstdint>
@@ -16,6 +19,7 @@ namespace fab {
 class ProcessRunner {
 public:
     ProcessRunner() = default;
+    // Kills the job (child and grandchildren) if still running, then closes all handles.
     ~ProcessRunner();
     ProcessRunner(const ProcessRunner&) = delete;
     ProcessRunner& operator=(const ProcessRunner&) = delete;
@@ -28,17 +32,23 @@ public:
     std::vector<std::string> read_lines();
 
     // True once the process has exited and code holds its exit code. After a stop() grace period
-    // has run out it kills the process tree and reports the exit code then.
+    // has run out it kills the job and reports the exit code then.
     bool try_wait(int& code);
 
-    bool running() const { return started_ && !exited_; }
+    // True while the child (or the job) is alive. Checks the process handle.
+    bool running();
     std::uint32_t pid() const { return pid_; }
 
-    // Ctrl-Break to the process group, then taskkill /T /F and TerminateProcess after grace_ms.
+    // Cancel: closes the child's stdin now; if it has not exited within grace_ms, try_wait()
+    // terminates the job. Non-blocking.
     void stop(std::uint32_t grace_ms = 5000);
+
+    // Terminates the job now and waits up to wait_ms for the child to be gone.
+    void kill_now(std::uint32_t wait_ms = 3000);
 
 private:
     void close_handles();
+    void close_stdin();
     void pump_output();
 
     bool started_ = false;
@@ -52,7 +62,9 @@ private:
 #ifdef _WIN32
     HANDLE process_ = nullptr;
     HANDLE thread_ = nullptr;
-    HANDLE pipe_ = nullptr;
+    HANDLE pipe_ = nullptr;      // child stdout (read end)
+    HANDLE stdin_wr_ = nullptr;  // child stdin (write end); closing it is the cancel signal
+    HANDLE job_ = nullptr;
 #endif
 };
 

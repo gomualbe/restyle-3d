@@ -87,12 +87,14 @@ target_link_libraries(settings_ui_tests PRIVATE fabstyle_ui)
 add_test(NAME settings_ui_tests COMMAND settings_ui_tests)
 
 # Launcher core: first-run wizard state machine and child process runner (no UI).
-add_library(fab_launcher_core STATIC src/launcher/wizard.cpp src/launcher/process.cpp)
+add_library(fab_launcher_core STATIC src/launcher/wizard.cpp src/launcher/process.cpp
+  src/launcher/commands.cpp)
 target_include_directories(fab_launcher_core PUBLIC src)
 target_link_libraries(fab_launcher_core PUBLIC fabstyle_platform)
 
 # Launcher window (FabStyle.exe): first-run wizard, build progress, game start.
-add_executable(FabStyle src/launcher/main.cpp)
+# WIN32: no console window next to the launcher (SDL_main.h provides WinMain).
+add_executable(FabStyle WIN32 src/launcher/main.cpp)
 target_include_directories(FabStyle PRIVATE src)
 target_link_libraries(FabStyle PRIVATE fab_launcher_core fabstyle_ui fabstyle_platform fab_imgui fab_sdl3)
 
@@ -172,6 +174,8 @@ if(EXISTS "${FAB_ASSETS}/exefs/code.bin" AND EXISTS "${FAB_ASSETS}/exheader.json
     set_source_files_properties(${FAB_GEN_SRCS} PROPERTIES OBJECT_DEPENDS "${G}/manifest.json")
     add_custom_target(fab_gen_${v} DEPENDS "${G}/manifest.json")
     add_executable(FabStyleGame_${v} src/game/main.cpp src/game/window.cpp ${FAB_GEN_SRCS})
+    # GUI subsystem: no console window next to the game (--headless still writes to redirected stdout).
+    set_target_properties(FabStyleGame_${v} PROPERTIES WIN32_EXECUTABLE TRUE)
     add_dependencies(FabStyleGame_${v} fab_gen_${v})
     target_include_directories(FabStyleGame_${v} PRIVATE include src ${G})
     target_link_libraries(FabStyleGame_${v} PRIVATE fabstyle_ui fabstyle_game fab_imgui fab_sdl3
@@ -213,6 +217,9 @@ set(FAB_LINK_ARGS)
 foreach(f IN LISTS FAB_LINK_FLAGS_LIST)
   list(APPEND FAB_LINK_ARGS "--link-flag=${f}")
 endforeach()
+if(CMAKE_C_FLAGS MATCHES "windows-gnu")
+  list(APPEND FAB_LINK_ARGS "--link-flag=-mwindows")  # GUI subsystem for the SDK-linked game
+endif()
 if(CMAKE_C_FLAGS MATCHES "windows-gnu")
   # llvm-mingw: C++ runtime and the Windows system libraries SDL3 needs when linked statically
   list(APPEND FAB_LIB_ARGS "--lib=-lc++" "--lib=-lunwind" "--lib=-lsetupapi" "--lib=-lversion"

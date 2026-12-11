@@ -32,6 +32,8 @@ struct Progress {
     std::string message;
     std::string log;           // empty when the line has no "log" key
     std::string failed_phase;  // phase == "error" only
+    long long bytes = -1;      // download progress, -1 when absent
+    long long total = -1;
 };
 
 // Parses one JSON object line. Returns false when the line is not an object with a "phase" string.
@@ -49,7 +51,8 @@ public:
     const std::string& error() const { return error_; }
     const std::filesystem::path& log_path() const { return log_; }
     const Progress& progress() const { return progress_; }
-    const Config& config() const { return cfg_; }
+    // The one Config instance: Settings edits it in place and Wizard saves it.
+    Config& config() { return cfg_; }
     // Replaces the config after the Settings overlay changed it; call start() to re-evaluate.
     void set_config(const Config& c) { cfg_ = c; }
     // True while a child process started by a command is still expected to exit.
@@ -75,7 +78,8 @@ private:
     bool cache_valid() const;
     bool save();
     Command advance();
-    Command fail_to_error(const std::string& message);
+    Command fail_to_error(const std::string& message,
+                          const std::filesystem::path& log = {});
 
     Config cfg_;
     DataDirs dirs_;
