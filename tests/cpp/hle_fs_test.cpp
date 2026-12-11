@@ -1,10 +1,20 @@
 #include "doctest/doctest.h"
 
 #include <filesystem>
+#include <algorithm>
+#include <chrono>
 #include <fstream>
+#include <thread>
+#include <iterator>
+#include <optional>
 #include <cstdint>
 #include <cstring>
+#include <algorithm>
+#include <chrono>
 #include <fstream>
+#include <thread>
+#include <iterator>
+#include <optional>
 #include <system_error>
 #include <optional>
 #include <string>
@@ -26,6 +36,7 @@
 #include "hle/ipc.hpp"
 #include "hle/service.hpp"
 #include "hle/fs_user.hpp"
+#include "hle/romfs_builder.hpp"
 #include "runtime/kernel/handles.hpp"
 #include "runtime/kernel/memory_mgr.hpp"
 #include "runtime/kernel/scheduler.hpp"
@@ -835,6 +846,196 @@ TEST_CASE("fs:USER real ABI: OpenFileDirectly creates a SaveData file") {
         CHECK(resp_word(1) == 0u);
 
         CHECK(std::filesystem::is_regular_file(root / "savedata" / "c.bin"));
+    }, std::chrono::milliseconds(2000));
+
+    REQUIRE(finished);
+}
+
+TEST_CASE("romfs image: overlay wins, nested and non-ASCII names read back") {
+    const auto root = make_fs_test_root("romfs_image");
+    write_fs_test_file(root / "base" / "data" / "a.bin", "BASE-A");
+    write_fs_test_file(root / "base" / "data" / "sub" / "b.bin", "BB");
+    write_fs_test_file(root / "base" / "data" / fab::path_from_utf8("Citt\xC3\xA0.bin"), "CC");   // UTF-8 name
+    write_fs_test_file(root / "overlay" / "data" / "a.bin", "OVER-A");
+
+    const auto out = root / "romfs.bin";
+    CHECK(fab::hle::build_romfs_image(root / "base", root / "overlay", out));
+
+    std::vector<uint8_t> img;
+    {
+        std::ifstream in(out, std::ios::binary);
+        REQUIRE(in.good());
+        img.assign(std::istreambuf_iterator<char>(in), std::istreambuf_iterator<char>());
+    }
+    REQUIRE(img.size() >= 0x28);
+
+    const auto rd32 = [&](size_t o) -> uint32_t {
+        if (o + 4 > img.size()) return 0xFFFFFFFFu;
+        return static_cast<uint32_t>(img[o])
+             | (static_cast<uint32_t>(img[o + 1]) << 8)
+             | (static_cast<uint32_t>(img[o + 2]) << 16)
+             | (static_cast<uint32_t>(img[o + 3]) << 24);
+    };
+
+    const auto rd64 = [&](size_t o) -> uint64_t {
+        if (o + 8 > img.size()) return 0xFFFFFFFFFFFFFFFFull;
+        uint64_t v = 0;
+        for (size_t i = 0; i < 8; ++i)
+            v |= static_cast<uint64_t>(img[o + i]) << (8 * i);
+        return v;
+    };
+
+    const size_t dir_meta  = rd32(0x0C);
+    const size_t file_meta = rd32(0x1C);
+    const size_t file_data = rd32(0x24);
+
+    const auto name_of = [&](size_t entry, bool dir) -> std::u16string {
+        const size_t len   = rd32(entry + (dir ? 0x14 : 0x1C));
+        const size_t start = entry + (dir ? 0x18 : 0x20);
+        std::u16string s;
+        for (size_t u = 0; u * 2 < len; ++u) {
+            const size_t p = start + u * 2;
+            if (p + 1 >= img.size()) break;
+            s.push_back(static_cast<char16_t>(static_cast<uint32_t>(img[p]) | (static_cast<uint32_t>(img[p + 1]) << 8)));
+        }
+        return s;
+    };
+
+    const auto find_child = [&](uint32_t dir_off, const std::u16string& want, bool want_dir) -> std::optional<uint32_t> {
+        if (want_dir) {
+            uint32_t cur = rd32(dir_meta + static_cast<size_t>(dir_off) + 0x08);
+            while (cur != 0xFFFFFFFFu) {
+                const size_t e = dir_meta + cur;
+                if (name_of(e, true) == want) return cur;
+                cur = rd32(e + 0x04);
+            }
+        } else {
+            uint32_t cur = rd32(dir_meta + static_cast<size_t>(dir_off) + 0x0C);
+            while (cur != 0xFFFFFFFFu) {
+                const size_t e = file_meta + cur;
+                if (name_of(e, false) == want) return cur;
+                cur = rd32(e + 0x04);
+            }
+        }
+        return std::nullopt;
+    };
+
+    const auto read_file = [&](const std::vector<std::u16string>& path) -> std::string {
+        uint32_t dir = 0;   // root directory entry, offset 0 in the directory table
+        for (size_t i = 0; i < path.size(); ++i) {
+            const bool last = (i + 1 == path.size());
+            if (!last) {
+                const auto child = find_child(dir, path[i], true);
+                if (!child) return {};
+                dir = *child;
+            } else {
+                const auto f = find_child(dir, path[i], false);
+                if (!f) return {};
+                const size_t   fe  = file_meta + *f;
+                const uint64_t off = rd64(fe + 0x08);
+                const uint64_t sz  = rd64(fe + 0x10);
+                std::string s;
+                for (uint64_t k = 0; k < sz; ++k) {
+                    const size_t p = file_data + static_cast<size_t>(off) + static_cast<size_t>(k);
+                    if (p >= img.size()) break;
+                    s.push_back(static_cast<char>(img[p]));
+                }
+                return s;
+            }
+        }
+        return {};
+    };
+
+    CHECK(rd32(0x00) == 0x28u);
+    CHECK(read_file({u"data", u"a.bin"}) == "OVER-A");
+    CHECK(read_file({u"data", u"sub", u"b.bin"}) == "BB");
+    CHECK(read_file({u"data", u"Citt\u00e0.bin"}) == "CC");
+    CHECK(read_file({u"data", u"missing.bin"}).empty());
+}
+
+TEST_CASE("romfs cache reused when unchanged and rebuilt when a source changes") {
+    const auto root = make_fs_test_root("romfs_cache");
+    write_fs_test_file(root/"base"/"data"/"a.bin", "AAAA");
+
+    fab::hle::FsRoots roots{root/"base", {}, root/"savedata", root/"extdata", root/"cache"/"romfs_en.bin"};
+
+    CHECK(fab::hle::ensure_romfs_image(roots));
+    CHECK(std::filesystem::is_regular_file(roots.romfs_image));
+    const auto t1 = std::filesystem::last_write_time(roots.romfs_image);
+
+    // Sleep long enough that a rebuild would produce a different timestamp.
+    std::this_thread::sleep_for(std::chrono::milliseconds(1100));
+
+    CHECK(fab::hle::ensure_romfs_image(roots));
+    CHECK(std::filesystem::last_write_time(roots.romfs_image) == t1);
+
+    // Mutate a source file so the cached image must be rebuilt.
+    write_fs_test_file(root/"base"/"data"/"a.bin", "CHANGED-CONTENT");
+    CHECK(fab::hle::ensure_romfs_image(roots));
+
+    std::vector<uint8_t> bytes;
+    {
+        std::ifstream in(roots.romfs_image, std::ios::binary);
+        bytes.assign(std::istreambuf_iterator<char>(in), std::istreambuf_iterator<char>());
+    }
+
+    const std::string needle = "CHANGED-CONTENT";
+    const bool found = std::search(
+        bytes.begin(), bytes.end(),
+        reinterpret_cast<const uint8_t*>(needle.data()),
+        reinterpret_cast<const uint8_t*>(needle.data()) + needle.size()) != bytes.end();
+    CHECK(found);
+
+    fab::hle::FsRoots bad{root/"base", {}, root/"savedata", root/"extdata", {}};
+    CHECK_FALSE(fab::hle::ensure_romfs_image(bad));
+}
+
+TEST_CASE("fs:USER real ABI: OpenFileDirectly on RomFS reads the level-3 image header") {
+    hle_setup();
+    fab::hle::set_strict(false);
+
+    const auto root = make_fs_test_root("abi_romfs_image");
+    write_fs_test_file(root / "romfs" / "data" / "a.bin", "RAW");
+    fab::hle::install_fs(fab::hle::FsRoots{root / "romfs", {}, root / "savedata", root / "extdata", root / "cache" / "romfs_en.bin"});
+
+    bool finished = run_as_driver([&](fab::kern::KThread*) {
+        // 1. Connect to the fs:USER server port.
+        uint32_t port = 0u;
+        fab::hle::ipc_connect("fs:USER", &port);
+        CHECK(port != 0u);
+        if (port == 0u) return;
+
+        // 2. Archive low path: BINARY, 12 bytes, all zero.
+        for (uint32_t i = 0u; i < 12u; ++i) {
+            MEM_WRITE8(kGuestStr + i, 0u);
+        }
+
+        // 3. OpenFileDirectly: RomFS archive id 3, BINARY lowpath, EMPTY file path, read flags.
+        std::vector<uint32_t> normal = {0u, 3u, 2u, 12u, 1u, 0u, 1u, 0u};
+        std::vector<uint32_t> trans;
+        put_static_desc(trans, 2u, kGuestStr, 12u);
+        put_static_desc(trans, 0u, kGuestStr + 0x100u, 0u);
+
+        send_ipc(port, 0x0803u, normal, trans);
+        CHECK(resp_word(1) == 0u);
+        CHECK(resp_word(2) == 0x10u);
+        const uint32_t fh = resp_word(3);
+        if (resp_word(1) != 0u || fh == 0u) return;
+
+        // 4. ReadFile on the returned handle: 4 bytes at offset 0 into a mapped buffer.
+        std::vector<uint32_t> read_trans;
+        put_mapped_desc(read_trans, 2u, kGuestStr + 0x200u, 4u);
+        send_ipc(fh, 0x0802u, {0u, 0u, 4u}, read_trans);
+        CHECK(resp_word(1) == 0u);
+        CHECK(resp_word(2) == 4u);
+
+        // 5. Level-3 image header: length field low byte is 0x28.
+        CHECK(MEM_READ8(kGuestStr + 0x200u) == 0x28u);
+        CHECK(MEM_READ8(kGuestStr + 0x201u) == 0u);
+
+        // 6. CloseFile on the handle.
+        send_ipc(fh, 0x0808u, {}, {});
+        CHECK(resp_word(1) == 0u);
     }, std::chrono::milliseconds(2000));
 
     REQUIRE(finished);

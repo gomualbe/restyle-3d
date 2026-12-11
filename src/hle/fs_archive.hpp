@@ -15,10 +15,13 @@ struct FsRoots {
     std::filesystem::path romfs_overlay;  // empty means no overlay
     std::filesystem::path savedata;
     std::filesystem::path extdata;
+    std::filesystem::path romfs_image;  // cached level-3 RomFS image (empty = none)
 };
 
 // Returns nullopt for "..", ".", empty components, ":", embedded NUL, or a backslash after the optional leading "/". One leading "/" is stripped.
 std::optional<std::string> utf16_to_utf8(std::u16string_view in);
+
+std::u16string utf8_to_utf16(const std::string& in);
 
 std::optional<std::filesystem::path> safe_join_utf8(const std::filesystem::path& root, std::string_view guest);
 std::optional<std::filesystem::path> resolve_romfs_utf8(const FsRoots& roots, std::string_view guest);

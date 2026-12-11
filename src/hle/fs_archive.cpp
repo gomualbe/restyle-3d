@@ -292,4 +292,87 @@ std::optional<std::filesystem::path> resolve_romfs_utf8(const FsRoots& roots,
     return std::nullopt;
 }
 
+
+std::u16string utf8_to_utf16(const std::string& in)
+{
+    static const char16_t kReplacement = u'\xFFFD';
+    std::u16string out;
+    out.reserve(in.size());
+
+    const unsigned char* p = reinterpret_cast<const unsigned char*>(in.data());
+    const std::size_t n = in.size();
+    std::size_t i = 0;
+
+    auto append_cp = [&](std::uint32_t cp) {
+        if (cp <= 0xFFFFu) {
+            out.push_back(static_cast<char16_t>(cp));
+        } else {
+            const std::uint32_t v = cp - 0x10000u;
+            out.push_back(static_cast<char16_t>(0xD800u + (v >> 10)));
+            out.push_back(static_cast<char16_t>(0xDC00u + (v & 0x3FFu)));
+        }
+    };
+
+    while (i < n) {
+        const std::uint32_t b0 = p[i];
+
+        if (b0 <= 0x7Fu) {                       // ASCII
+            append_cp(b0);
+            ++i;
+            continue;
+        }
+
+        std::size_t len = 0;
+        std::uint32_t cp = 0;
+        bool valid = true;
+
+        if (b0 >= 0xC2u && b0 <= 0xDFu) {        // 2 bytes
+            len = 2;
+            cp = b0 & 0x1Fu;
+        } else if (b0 >= 0xE0u && b0 <= 0xEFu) { // 3 bytes
+            len = 3;
+            cp = b0 & 0x0Fu;
+        } else if (b0 >= 0xF0u && b0 <= 0xF4u) { // 4 bytes
+            len = 4;
+            cp = b0 & 0x07u;
+        } else {                                 // continuation or 0xC0/0xC1/0xF5+
+            out.push_back(kReplacement);
+            ++i;
+            continue;
+        }
+
+        if (i + len > n) {                       // truncated at end of input
+            out.push_back(kReplacement);
+            break;
+        }
+
+        for (std::size_t k = 1; k < len; ++k) {
+            const std::uint32_t b = p[i + k];
+            if ((b & 0xC0u) != 0x80u) { valid = false; break; }
+            cp = (cp << 6) | (b & 0x3Fu);
+        }
+
+        if (!valid) {                            // bad continuation byte(s)
+            out.push_back(kReplacement);
+            ++i;
+            continue;
+        }
+
+        // Reject overlong forms, surrogates and out-of-range code points.
+        const bool ok =
+            (len == 2 && cp >= 0x80u) ||
+            (len == 3 && !(cp < 0x800u || (cp >= 0xD800u && cp <= 0xDFFFu))) ||
+            (len == 4 && cp >= 0x10000u && cp <= 0x10FFFFu);
+
+        if (!ok) {
+            out.push_back(kReplacement);
+        } else {
+            append_cp(cp);
+        }
+        i += len;
+    }
+
+    return out;
+}
+
 } // namespace fab::hle
