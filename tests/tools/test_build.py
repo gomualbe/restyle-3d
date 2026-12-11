@@ -330,6 +330,51 @@ def test_game_build_jp_real(tmp_path, capsys):
     assert "GUEST FAULT" not in combined
 
 
+def test_game_build_en_real(tmp_path, capsys):
+    rom = REPO / "FabStyle (Japan).3ds"
+    toolchain = REPO / "third_party" / "llvm-mingw"
+    sdk_dir = REPO / "build" / "win-mingw" / "sdk"
+    release = REPO / "patch" / "FabStyle-English-v0.9.5-beta"
+
+    if not rom.exists():
+        pytest.skip(f"missing ROM: {rom}")
+    if not (toolchain / "bin" / "clang.exe").exists():
+        pytest.skip(f"missing toolchain clang: {toolchain / 'bin' / 'clang.exe'}")
+    if not (sdk_dir / "build.json").exists():
+        pytest.skip(f"missing SDK build.json: {sdk_dir / 'build.json'}")
+    if not release.is_dir():
+        pytest.skip(f"missing release folder: {release}")
+
+    data = tmp_path / "data"
+    build.import_rom(rom, data)
+    rc = build.main(["patch", "--data", str(data), "--from", str(release)])
+    assert rc == 0
+
+    rc = build.main([
+        "game",
+        "--variant", "en",
+        "--data", str(data),
+        "--sdk", str(sdk_dir),
+        "--toolchain", str(toolchain),
+    ])
+    assert rc == 0, capsys.readouterr().out[-2000:]
+
+    exe = data / "cache" / "en" / "FabStyleGame.exe"
+    assert exe.exists()
+
+    proc = subprocess.run(
+        [str(exe), "--headless", "--assets", str(data / "assets")],
+        capture_output=True,
+        text=True,
+        timeout=300,
+        cwd=str(REPO),
+    )
+    combined = proc.stdout + proc.stderr
+    assert proc.returncode == 0, combined[-2000:]
+    assert M1_LINE.search(proc.stdout), proc.stdout[-2000:]
+    assert "GUEST FAULT" not in combined
+
+
 def test_import_missing_rom_error_line(tmp_path, capsys):
     rc, lines = _run(
         capsys,

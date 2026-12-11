@@ -1,6 +1,7 @@
 """Build orchestrator.
 
     python -I -m fabstyle_tools.build import --rom <file> --data <dir>
+    python -I -m fabstyle_tools.build patch --data <dir> (--download | --from <zip-or-folder>)
     python -I -m fabstyle_tools.build game --variant {jp,en} --data <dir> --sdk <dir> --toolchain <dir> [--jobs N]
 
 stdout is one JSON object per line: {"phase", "progress", "message", "log"?}.
@@ -20,7 +21,7 @@ import threading
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
-from . import extract
+from . import extract, patch
 from .recomp.__main__ import main as recomp_main
 from .variants import IPS_REL, build_variant, write_atomic
 
@@ -122,13 +123,14 @@ _LOG_LOCK = threading.Lock()
 _CANCEL = threading.Event()
 
 
-def emit(phase: str, progress: float, message: str, log: str | None = None) -> None:
+def emit(phase: str, progress: float, message: str, log: str | None = None, **extra) -> None:
     global _phase
     _phase = phase
     obj = {"phase": phase, "progress": float(progress), "message": message}
     if log is not None:
         obj["log"] = log
-    sys.stdout.write(json.dumps(obj) + "\n")
+    obj.update(extra)
+    sys.stdout.write(json.dumps(obj, ensure_ascii=True) + "\n")
     sys.stdout.flush()
 
 
@@ -317,6 +319,19 @@ def run_game(variant: str, data: Path, sdk_dir: Path, toolchain: Path, jobs: int
     return 0
 
 
+def run_patch_cmd(data: Path, download: bool, src: Path | None) -> int:
+    def relay(fraction, message, done, total):
+        emit("patch", fraction, message, bytes=done, total=total)
+
+    try:
+        patch.run_patch(data, download=download, src=src, emit=relay)
+    except patch.PatchError as e:
+        raise BuildError("patch", str(e)) from e
+
+    emit("done", 1.0, "english patch installed")
+    return 0
+
+
 def _dispatch(args) -> int:
     global _phase
     _CANCEL.clear()
@@ -325,6 +340,9 @@ def _dispatch(args) -> int:
         import_rom(args.rom, args.data)
         emit("done", 1.0, "imported")
         return 0
+    if args.cmd == "patch":
+        _phase = "patch"
+        return run_patch_cmd(args.data, args.download, args.src)
     _phase = "sdk"
     return run_game(
         args.variant,
@@ -346,6 +364,12 @@ def main(argv: list[str] | None = None) -> int:
     p_imp = sub.add_parser("import")
     p_imp.add_argument("--rom", required=True, type=Path)
     p_imp.add_argument("--data", required=True, type=Path)
+
+    p_patch = sub.add_parser("patch")
+    p_patch.add_argument("--data", required=True, type=Path)
+    src_group = p_patch.add_mutually_exclusive_group(required=True)
+    src_group.add_argument("--download", action="store_true")
+    src_group.add_argument("--from", dest="src", type=Path)
 
     p_game = sub.add_parser("game")
     p_game.add_argument("--variant", required=True, choices=["jp", "en"])
