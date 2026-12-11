@@ -29,8 +29,8 @@ public:
     // Dispatch one request. Implementations fill resp and set its result code.
     virtual void handle(const IpcRequest& req, IpcResponse& resp) = 0;
 
-    // False when the command is not implemented; the dispatcher then applies the unknown-command policy.
-    virtual bool has_command(uint32_t cmd_id) const { (void)cmd_id; return true; }
+    // Commands are unknown unless a service lists them here; unknown commands follow the unknown-command policy.
+    virtual bool has_command(uint32_t cmd_id) const { (void)cmd_id; return false; }
 
     const std::string& name() const;
 

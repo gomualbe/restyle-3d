@@ -1,4 +1,8 @@
 #include "hle/ipc.hpp"
+#include <cstdint>
+#include "fabstyle/cpu_context.h"
+#include "fabstyle/mem.h"
+#include "runtime/kernel/scheduler.hpp"
 
 namespace fab::hle {
 
@@ -20,36 +24,40 @@ void split_header(uint32_t header, uint32_t* cmd_id, uint32_t* normal_words,
 }
 
 uint32_t write_response(const IpcResponse& resp, uint32_t* words, uint32_t count) {
-    const std::vector<uint32_t>& values = resp.values();
-    const std::vector<uint32_t>& copy_handles = resp.copy_handles();
-    const std::vector<uint32_t>& move_handles = resp.move_handles();
+    const auto& values = resp.values();
+    const auto& copy_handles = resp.copy_handles();
+    const auto& move_handles = resp.move_handles();
+    const auto& static_buffers = resp.static_buffers();
 
-    const uint32_t normal_words = 1u + static_cast<uint32_t>(values.size());
-    const uint32_t translate_words =
-        2u * (static_cast<uint32_t>(copy_handles.size()) +
-              static_cast<uint32_t>(move_handles.size()));
+    const uint32_t normal = 1u + static_cast<uint32_t>(values.size());
+    const uint32_t translate =
+        2u * static_cast<uint32_t>(copy_handles.size()) +
+        2u * static_cast<uint32_t>(move_handles.size()) +
+        2u * static_cast<uint32_t>(static_buffers.size());
 
-    const uint32_t total = 1u + normal_words + translate_words;
-
+    const uint32_t total = 1u + normal + translate;
     if (count < total) {
         return 0u;
     }
 
-    words[0] = make_header(resp.cmd_id(), normal_words, translate_words);
+    words[0] = make_header(resp.cmd_id(), normal, translate);
 
-    uint32_t index = 1u;
-    words[index++] = resp.result();
-    for (uint32_t value : values) {
-        words[index++] = value;
+    uint32_t i = 1u;
+    words[i++] = resp.result();
+    for (const uint32_t v : values) {
+        words[i++] = v;
     }
-
-    for (uint32_t handle : copy_handles) {
-        words[index++] = 0x00000000u;
-        words[index++] = handle;
+    for (const uint32_t h : copy_handles) {
+        words[i++] = 0x00000000u;
+        words[i++] = h;
     }
-    for (uint32_t handle : move_handles) {
-        words[index++] = 0x00000010u;
-        words[index++] = handle;
+    for (const uint32_t h : move_handles) {
+        words[i++] = 0x00000010u;
+        words[i++] = h;
+    }
+    for (const auto& b : static_buffers) {
+        words[i++] = (b.size << 14) | (b.id << 10) | 0x2u;
+        words[i++] = b.addr;
     }
 
     return total;
@@ -148,6 +156,29 @@ const std::vector<uint32_t>& IpcResponse::copy_handles() const {
 
 const std::vector<uint32_t>& IpcResponse::move_handles() const {
   return move_handles_;
+}
+
+void IpcResponse::add_static_buffer(uint32_t id, uint32_t addr, uint32_t size)
+{
+    static_buffers_.push_back(StaticBuf{id, addr, size});
+}
+
+const std::vector<IpcResponse::StaticBuf>& IpcResponse::static_buffers() const
+{
+    return static_buffers_;
+}
+
+bool client_static_buffer(uint32_t id, uint32_t* addr, uint32_t* size) {
+    if (addr == nullptr || size == nullptr) return false;
+    if (id >= 16u) return false;
+
+    CPUContext* ctx = fab_current_ctx();
+    if (ctx == nullptr) return false;
+
+    const uint32_t base = ctx->tls + 0x180u + 8u * id;
+    *size = MEM_READ32(base);
+    *addr = MEM_READ32(base + 4u);
+    return true;
 }
 
 }  // namespace fab::hle

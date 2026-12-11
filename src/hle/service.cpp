@@ -69,14 +69,17 @@ uint32_t ipc_connect(const std::string& port, uint32_t* out_handle) {
 
 namespace {
 
-void report_unknown_command(const std::string& service_name, uint32_t cmd_id, uint32_t pc) {
+void report_unknown_command(const std::string& service_name, uint32_t header, uint32_t pc)
+{
     char buf[192];
     snprintf(buf, sizeof buf, "UNIMPL IPC %s cmd 0x%08X at 0x%08X",
-             service_name.c_str(), cmd_id, pc);
+             service_name.c_str(), header, pc);
+
     if (strict()) {
         fab_guest_stop(FAB_STOP_FAULTED, 4, buf);
+    } else {
+        fab::kern::log_svc_line(buf);
     }
-    fab::kern::log_svc_line(buf);
 }
 
 void write_response_to_guest(const IpcResponse& resp, uint32_t base) {
@@ -114,7 +117,7 @@ uint32_t ipc_request(uint32_t session_handle) {
     IpcResponse resp(req.cmd_id);
 
     if (!svc->has_command(req.cmd_id)) {
-        report_unknown_command(svc->name(), req.cmd_id, pc);
+        report_unknown_command(svc->name(), req.header, pc);
         resp.set_result(0xD900182Fu);
     } else {
         svc->handle(req, resp);

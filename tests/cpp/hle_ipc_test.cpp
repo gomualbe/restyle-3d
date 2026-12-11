@@ -235,13 +235,16 @@ class EchoService : public fab::hle::Service {
 public:
     EchoService() : Service("test:") {}
 
+    bool has_command(uint32_t cmd_id) const override {
+        return cmd_id == 0x0001u;
+    }
+
     void handle(const fab::hle::IpcRequest& req, fab::hle::IpcResponse& resp) override {
         (void)req;
         resp.set_result(0u);
         resp.add_value(0x1234u);
     }
 };
-
 } // namespace
 
 TEST_CASE("srv connect, GetServiceHandle and SendSyncRequest reach the service") {
@@ -305,36 +308,41 @@ TEST_CASE("unknown service name is rejected") {
     hle_setup();
     fab::hle::install();
 
-    uint32_t connect_r0 = 0;
+    uint32_t connect_r0 = 0xFFFFFFFFu;
+    uint32_t bad_connect_r0 = 0xFFFFFFFFu;
+    uint32_t get_r0 = 0xFFFFFFFFu;
     uint32_t get_result = 0xFFFFFFFFu;
-    uint32_t get_handle = 0xFFFFFFFFu;
-    uint32_t session = 0;
-    uint32_t bad_connect_r0 = 0;
-    uint32_t get_r0 = 0;
+    uint32_t resp_header = 0;
+    uint32_t resp_extra = 0;
 
     const bool finished = run_as_driver([&](fab::kern::KThread* t) {
         CPUContext& c = t->ctx;
         constexpr uint32_t pc = 0x00104B30u;
 
+        // (1) Connect to the service by name.
         write_guest_cstr(kGuestStr, "srv:");
         c.r[1] = kGuestStr;
         svc_dispatch(&c, 0x2D, pc);
         connect_r0 = c.r[0];
-        session = c.r[1];
+        const uint32_t session = c.r[1];
 
-        write_guest_cstr(kGuestStr + 0x40, "nope:");
+        // (2) Build the request buffer in TLS memory.
         write_guest_word(kTls + 0x80, make_header(0x0005u, 4u, 0u));
-        write_guest_word(kTls + 0x84, 0x6E6F7065u);
+        write_guest_word(kTls + 0x84, 0x65706F6Eu);
         write_guest_word(kTls + 0x88, 0x0000003Au);
         write_guest_word(kTls + 0x8C, 5u);
         write_guest_word(kTls + 0x90, 0u);
 
+        // (3) Send the request and read back the response.
         c.r[0] = session;
-        get_handle = 0xFFFFFFFFu;
         svc_dispatch(&c, 0x32, pc);
         get_r0 = c.r[0];
+        resp_header = read_guest_word(kTls + 0x80);
         get_result = read_guest_word(kTls + 0x84);
+        resp_extra = read_guest_word(kTls + 0x88);
 
+        // (4) Connecting to an unknown service name must fail.
+        write_guest_cstr(kGuestStr + 0x40, "nope:");
         c.r[1] = kGuestStr + 0x40;
         svc_dispatch(&c, 0x2D, pc);
         bad_connect_r0 = c.r[0];
@@ -343,21 +351,38 @@ TEST_CASE("unknown service name is rejected") {
     CHECK(finished);
     CHECK(connect_r0 == 0u);
     CHECK(get_r0 == 0u);
+    CHECK(resp_header == make_header(0x0005u, 1u, 0u));
     CHECK(get_result == 0xD8E06406u);
-    CHECK(get_handle == 0xFFFFFFFFu);
+    CHECK(resp_extra == 0x0000003Au);
     CHECK(bad_connect_r0 == 0xD8E06406u);
 }
 
 TEST_CASE("unknown IPC command in strict mode stops with exit 4") {
-    hle_setup(); fab::hle::install(); fab::hle::set_strict(true);
+    hle_setup();
+    fab::hle::install();
+    fab::hle::set_strict(true);
     StopRecord st{};
-    const bool finished = run_as_driver([&](fab::kern::KThread* t) { CPUContext& c = t->ctx; constexpr uint32_t pc = 0x00104B30u;
-      write_guest_cstr(kGuestStr, "srv:"); c.r[1] = kGuestStr; svc_dispatch(&c, 0x2D, pc); const uint32_t session = c.r[1];
-      write_guest_word(kTls + 0x80, make_header(0x0077u, 0u, 0u));
-      c.r[0] = session;
-      st = run_guarded([&] { svc_dispatch(&c, 0x32, pc); });
+
+    const bool finished = run_as_driver([&](fab::kern::KThread* t) {
+        CPUContext& c = t->ctx;
+        constexpr uint32_t pc = 0x00104B30u;
+
+        write_guest_cstr(kGuestStr, "srv:");
+        c.r[1] = kGuestStr;
+        svc_dispatch(&c, 0x2D, pc);
+        const uint32_t session = c.r[1];
+
+        write_guest_word(kTls + 0x80, make_header(0x0077u, 0u, 0u));
+        c.r[0] = session;
+
+        st = run_guarded([&] { svc_dispatch(&c, 0x32, pc); });
     }, std::chrono::milliseconds(2000));
-    CHECK(finished); CHECK(st.stopped); CHECK(st.kind == 1); CHECK(st.exit_code == 4); CHECK(st.msg == "UNIMPL IPC srv: cmd 0x00000077 at 0x00104B30");
+
+    CHECK(finished);
+    CHECK(st.stopped);
+    CHECK(st.kind == 1);
+    CHECK(st.exit_code == 4);
+    CHECK(st.msg == "UNIMPL IPC srv: cmd 0x00770000 at 0x00104B30");
 }
 
 TEST_CASE("unknown IPC command in tolerant mode logs and answers 0xD900182F") {
@@ -368,7 +393,7 @@ TEST_CASE("unknown IPC command in tolerant mode logs and answers 0xD900182F") {
     std::vector<std::string> lines;
     fab::kern::set_log_sink([&lines](const std::string& s) { lines.push_back(s); });
 
-    uint32_t resp_header = 0, resp_result = 0, svc_r0 = 0xFFFFFFFFu;
+    uint32_t svc_r0 = 0xFFFFFFFFu, resp_header = 0, resp_result = 0;
 
     const bool finished = run_as_driver(
         [&](fab::kern::KThread* t) {
@@ -381,10 +406,9 @@ TEST_CASE("unknown IPC command in tolerant mode logs and answers 0xD900182F") {
             const uint32_t session = c.r[1];
 
             write_guest_word(kTls + 0x80, make_header(0x0077u, 0u, 0u));
-
             c.r[0] = session;
-            svc_dispatch(&c, 0x32, pc);
 
+            svc_dispatch(&c, 0x32, pc);
             svc_r0      = c.r[0];
             resp_header = read_guest_word(kTls + 0x80);
             resp_result = read_guest_word(kTls + 0x84);
@@ -398,7 +422,136 @@ TEST_CASE("unknown IPC command in tolerant mode logs and answers 0xD900182F") {
 
     CHECK(lines.size() == 1u);
     if (!lines.empty()) {
-        CHECK(lines[0] == "UNIMPL IPC srv: cmd 0x00000077 at 0x00104B30");
+        CHECK(lines[0] == "UNIMPL IPC srv: cmd 0x00770000 at 0x00104B30");
+    }
+
+    fab::kern::set_log_sink(nullptr);
+    fab::hle::set_strict(true);
+}
+
+namespace {
+
+class BareService : public fab::hle::Service {
+public:
+    BareService() : Service("bare:") {}
+
+    void handle(const fab::hle::IpcRequest& req, fab::hle::IpcResponse& resp) override {
+        (void)req;
+        resp.set_result(0u);
+    }
+};
+
+} // namespace
+
+TEST_CASE("service without has_command treats every command as unknown (strict)") {
+    hle_setup();
+    fab::hle::install();
+    fab::hle::register_service(std::make_shared<BareService>());
+    fab::hle::set_strict(true);
+
+    constexpr uint32_t pc = 0x00104B30u;
+    StopRecord st{};
+    uint32_t session = 0u;
+
+    const bool finished = run_as_driver([&](fab::kern::KThread* t) {
+        CPUContext& c = t->ctx;
+
+        write_guest_cstr(kGuestStr, "bare:");
+        c.r[1] = kGuestStr;
+        svc_dispatch(&c, 0x2D, pc);
+        session = c.r[1];
+
+        write_guest_word(kTls + 0x80, make_header(0x0001u, 0u, 0u));
+        c.r[0] = session;
+        st = run_guarded([&] { svc_dispatch(&c, 0x32, pc); });
+    }, std::chrono::milliseconds(2000));
+
+    CHECK(finished);
+    CHECK(st.stopped);
+    CHECK(st.kind == 1);
+    CHECK(st.exit_code == 4);
+    CHECK(st.msg == "UNIMPL IPC bare: cmd 0x00010000 at 0x00104B30");
+}
+
+TEST_CASE("ipc response carries a static buffer descriptor") {
+    using namespace fab::hle;
+
+    IpcResponse r(0x0003u);
+    r.set_result(0u);
+    r.add_static_buffer(2u, 0x00200000u, 0x40u);
+
+    uint32_t words[8] = {};
+    const uint32_t n = write_response(r, words, 8);
+
+    CHECK(n == 4u);
+    CHECK(words[0] == make_header(0x0003u, 1u, 2u));
+    CHECK(words[1] == 0u);
+    CHECK(words[2] == ((0x40u << 14) | (2u << 10) | 0x2u));
+    CHECK(words[3] == 0x00200000u);
+
+    uint32_t small[2] = {};
+    CHECK(write_response(r, small, 2) == 0u);
+}
+
+TEST_CASE("client static buffer descriptor is read from TLS+0x180") {
+    hle_setup();
+
+    bool found = false;
+    bool bad_id_ok = true;
+    uint32_t addr = 0, size = 0;
+
+    const bool finished = run_as_driver(
+        [&](fab::kern::KThread*) {
+            write_guest_word(kTls + 0x180u + 8u * 3u, 0x40u);
+            write_guest_word(kTls + 0x180u + 8u * 3u + 4u, 0x00300000u);
+
+            found = fab::hle::client_static_buffer(3u, &addr, &size);
+            bad_id_ok = fab::hle::client_static_buffer(16u, &addr, &size);
+        },
+        std::chrono::milliseconds(2000));
+
+    CHECK(finished);
+    CHECK(found);
+    CHECK(addr == 0x00300000u);
+    CHECK(size == 0x40u);
+    CHECK(!bad_id_ok);
+}
+
+TEST_CASE("service without has_command answers 0xD900182F in tolerant mode") {
+    hle_setup();
+    fab::hle::install();
+    fab::hle::register_service(std::make_shared<BareService>());
+    fab::hle::set_strict(false);
+
+    std::vector<std::string> lines;
+    fab::kern::set_log_sink([&lines](const std::string& s) { lines.push_back(s); });
+
+    constexpr uint32_t pc = 0x00104B30u;
+    uint32_t svc_r0 = 0xFFFFFFFFu, resp_header = 0, resp_result = 0;
+
+    const bool finished = run_as_driver([&](fab::kern::KThread* t) {
+        CPUContext& c = t->ctx;
+        write_guest_cstr(kGuestStr, "bare:");
+        c.r[1] = kGuestStr;
+        svc_dispatch(&c, 0x2D, pc);
+
+        const uint32_t session = c.r[1];
+        write_guest_word(kTls + 0x80, make_header(0x0001u, 0u, 0u));
+        c.r[0] = session;
+        svc_dispatch(&c, 0x32, pc);
+
+        svc_r0 = c.r[0];
+        resp_header = read_guest_word(kTls + 0x80);
+        resp_result = read_guest_word(kTls + 0x84);
+    }, std::chrono::milliseconds(2000));
+
+    CHECK(finished);
+    CHECK(svc_r0 == 0u);
+    CHECK(resp_header == make_header(0x0001u, 1u, 0u));
+    CHECK(resp_result == 0xD900182Fu);
+    CHECK(lines.size() == 1u);
+    if (!lines.empty()) {
+        CHECK(lines[0] == "UNIMPL IPC bare: cmd 0x00010000 at 0x00104B30");
     }
 
     fab::kern::set_log_sink(nullptr);
