@@ -41,7 +41,8 @@ FIRST RUN
 
 3. English patch (optional): either download it from the patch author's release (338 MB; the
    wizard asks your consent first), or choose a local .zip or folder you already have, or skip
-   it. Expected time with download: a few seconds from a local copy; the download time depends on your connection.
+   it. Installing from a local copy takes just a few seconds; downloading the 338 MB patch first
+   takes as long as your connection needs.
 
 4. The wizard builds the game on your PC with the bundled toolchain. Progress is shown in the
    window. Expected time: under a minute on the development PC; slower PCs take longer. The build log is in the data folder at logs\build.log.
@@ -72,7 +73,7 @@ DEFAULT CONTROLS
 
 3DS button                     Keyboard                 Controller
 -----------------------------  -----------------------  ---------------------------------------
-Circle Pad                     WASD                     left stick and D-pad
+Circle Pad                     WASD                     left stick
 D-pad                          arrow keys               D-pad
 A / B / X / Y                  L / K / I / J            face buttons by position
 (3DS positions right, bottom,                           (east / south / north / west = A / B /

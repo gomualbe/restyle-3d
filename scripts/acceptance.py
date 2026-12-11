@@ -128,7 +128,7 @@ def main(argv: list[str] | None = None) -> int:
                 return 1
             print(f"M1 OK: {M1_LINE}")
             return 0
-        except RuntimeError as e:
+        except (RuntimeError, OSError, subprocess.SubprocessError) as e:
             print(f"error: {e}", file=sys.stderr)
             return 1
     finally:

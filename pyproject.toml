@@ -10,7 +10,7 @@ dependencies = ["capstone>=5"]
 
 [project.optional-dependencies]
 # unicorn: test-only oracle, GPLv2, never shipped
-dev = ["pytest", "unicorn>=2"]
+dev = ["pytest", "pyyaml", "unicorn>=2"]
 
 [tool.setuptools]
 package-dir = {"" = "tools"}

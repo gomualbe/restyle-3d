@@ -9,7 +9,8 @@ See `docs/superpowers/specs/` for the design and `AGENT.md` for contributor rule
 
 Releases are published on GitHub: https://github.com/gomualbe/restyle-3d/releases
 
-The current release is **v0.1.0-preview**, a pre-release *technical preview* (Windows x64 zip,
+**v0.1.0-preview** is the first preview release. It is not published yet: once the maintainer
+tags it, it appears on the Releases page as a pre-release *technical preview* (Windows x64 zip,
 about 104 MB). It boots to the first system call and then stops with "Not playable yet".
 The zip contains no game data. You need your own decrypted Japanese dump of `CTR-P-AFVJ`.
 

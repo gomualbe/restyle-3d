@@ -7,6 +7,7 @@ import sys
 from pathlib import Path
 
 import pytest
+import yaml
 
 REPO = Path(__file__).resolve().parents[2]
 
@@ -31,6 +32,25 @@ def test_packaging_readme_has_credits_and_requirements():
         assert s in text, f"missing: {s!r}"
 
 
+def test_controls_circle_pad_is_left_stick_only():
+    lines = (REPO / "packaging" / "README.txt").read_text(encoding="utf-8").splitlines()
+
+    row = next((line for line in lines if line.strip().startswith("Circle Pad")), None)
+    assert row is not None, "Circle Pad row missing"
+
+    # The table row may wrap onto following indented continuation lines.
+    wrapped = [row]
+    for line in lines[lines.index(row) + 1:]:
+        if line.strip() and line[:1].isspace():
+            wrapped.append(line)
+        else:
+            break
+    full_row = " ".join(part.strip() for part in wrapped)
+
+    assert "left stick" in row.lower(), "Circle Pad must be mapped to the left stick"
+    assert "d-pad" not in full_row.lower(), "D-pad must not drive the Circle Pad"
+
+
 def test_readme_releases_players_developers_and_linker_note():
     text = (REPO / "README.md").read_text(encoding="utf-8")
 
@@ -46,36 +66,62 @@ def test_readme_releases_players_developers_and_linker_note():
     ), "README should not list libgcc/libstdc++ as supported runtimes"
 
 
-def test_workflow_jobs_and_release_steps():
-    text = (REPO / ".github" / "workflows" / "release.yml").read_text(encoding="utf-8")
-    jobs = {}
-    for block in re.split(r"(?m)^  (?=[A-Za-z_][\w-]*:\s*$)", text.split("jobs:", 1)[1]):
-        m = re.match(r"([\w-]+):", block)
-        if m:
-            jobs[m.group(1)] = block
+def test_readme_does_not_claim_v0_1_0_preview_is_released():
+    text = (REPO / "README.md").read_text(encoding="utf-8")
 
-    assert {"windows", "linux", "macos"} <= set(jobs), f"missing jobs: {sorted({'windows', 'linux', 'macos'} - set(jobs))}"
+    assert "The current release is" not in text, (
+        "README claims a current release, but v0.1.0-preview has not been published yet"
+    )
+    assert "first preview release" in text, (
+        "Releases section should name v0.1.0-preview as the first preview release"
+    )
+    assert "v0.1.0-preview" in text, (
+        "README does not mention the v0.1.0-preview version tag"
+    )
 
-    win = jobs["windows"]
-    assert "runs-on: windows-latest" in win, "windows job must run on windows-latest"
-    assert "if: false" not in win, "windows job must not be disabled with 'if: false'"
+
+def test_workflow_yaml_valid():
+    wf = yaml.safe_load((REPO / ".github" / "workflows" / "release.yml").read_text(encoding="utf-8"))
+    triggers = wf.get(True, wf.get("on"))
+
+    assert "workflow_dispatch" in triggers, "missing workflow_dispatch trigger"
+    assert triggers["push"]["tags"] == ["v*"], "push trigger must fire on v* tags only"
+
+    jobs = wf["jobs"]
+    for name in ("windows", "linux", "macos"):
+        assert name in jobs, f"missing job: {name}"
+
+    windows = jobs["windows"]
+    assert windows["runs-on"] == "windows-latest", "windows job must run on windows-latest"
+    assert windows["permissions"]["contents"] == "write", "windows job needs contents: write"
+    assert windows["defaults"]["run"]["shell"] == "bash", "windows job should default to bash shell"
 
     for name in ("linux", "macos"):
-        assert "if: false" in jobs[name], f"{name} job should be disabled with 'if: false'"
+        assert jobs[name]["if"] is False, f"{name} job must be disabled (if: false)"
 
-    for needle in (
-        "contents: write",
-        "fetch_deps.py",
-        "cmake --preset win-mingw",
-        "ctest --preset win-mingw",
-        "pytest",
-        "scripts/package.py",
-        "check_package.py",
-        "--prerelease",
-    ):
-        assert needle in win, f"windows job is missing {needle!r}"
+    runs = [s.get("run", "") for s in windows["steps"]]
 
-    assert "GITHUB_REF_NAME" in win, "windows job must derive version from GITHUB_REF_NAME"
+    venv_idx = [i for i, r in enumerate(runs) if "-m venv .venv" in r][0]
+    configure_idx = [i for i, r in enumerate(runs) if "cmake --preset win-mingw" in r][0]
+    assert venv_idx < configure_idx, "virtualenv must be created before cmake configure"
+
+    assert any("fetch_deps.py" in r for r in runs), "missing fetch_deps.py step"
+    assert any("ctest --preset win-mingw" in r for r in runs), "missing ctest run step"
+    assert any("-m pytest" in r for r in runs), "missing pytest run step"
+    assert any("scripts/package.py" in r for r in runs), "missing scripts/package.py step"
+    assert sum(r.count("check_package.py") for r in runs) == 2, (
+        "check_package.py must run twice (directory and zip)"
+    )
+
+    release_steps = [s for s in windows["steps"] if "gh release create" in s.get("run", "")]
+    assert len(release_steps) == 1, "expected exactly one gh release create step"
+    release_step = release_steps[0]
+    assert "--prerelease" in release_step["run"], "release step must pass --prerelease"
+    assert release_step["if"] == "startsWith(github.ref, 'refs/tags/v')", (
+        "release step must be gated on refs/tags/v"
+    )
+
+    assert any("GITHUB_REF_NAME" in r for r in runs), "missing GITHUB_REF_NAME usage"
 
 
 def test_acceptance_dry_run_lists_steps(tmp_path):
@@ -104,6 +150,29 @@ def test_acceptance_dry_run_lists_steps(tmp_path):
     )
 
     assert not (tmp_path / "pkg.zip").exists(), "dry run must not create pkg.zip"
+
+
+def test_acceptance_missing_zip_is_clean_error(tmp_path, capsys):
+    import importlib.util
+
+    path = REPO / "scripts" / "acceptance.py"
+    spec = importlib.util.spec_from_file_location("_fab_scripts_acceptance", path)
+    mod = importlib.util.module_from_spec(spec)
+    sys.modules["_fab_scripts_acceptance"] = mod
+    try:
+        spec.loader.exec_module(mod)
+
+        rc = mod.main(
+            ["--zip", str(tmp_path / "missing.zip"), "--rom", str(tmp_path / "game.3ds")]
+        )
+    finally:
+        sys.modules.pop("_fab_scripts_acceptance", None)
+
+    assert rc == 1
+
+    captured = capsys.readouterr()
+    assert "error:" in captured.err, f"expected 'error:' in stderr, got: {captured.err!r}"
+    assert "Traceback" not in captured.err, f"unexpected traceback in stderr: {captured.err!r}"
 
 
 def test_placeholder_presets_are_hidden_and_windows_presets_list():

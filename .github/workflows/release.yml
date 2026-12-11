@@ -1,4 +1,6 @@
-# Release workflow. Runs on pushed tags v* (for example v0.1.0-preview).
+# Release workflow. Runs on pushed tags v* (for example v0.1.0-preview) and on manual
+# workflow_dispatch. The release upload only runs for a tag ref, so a manual run builds,
+# tests and packages without publishing.
 # Only the Windows job is enabled. The Linux and macOS jobs are placeholders until their
 # platform sources exist (POSIX ProcessRunner, fault handler and memory per-platform sources,
 # the linux-x64 / macos-arm64 / macos-x64 presets, and a tar.gz or dmg packaging step).
@@ -8,12 +10,16 @@ on:
   push:
     tags:
       - "v*"
+  workflow_dispatch:
 
 jobs:
   windows:
     runs-on: windows-latest
     permissions:
       contents: write
+    defaults:
+      run:
+        shell: bash
     steps:
       - uses: actions/checkout@v4
 
@@ -24,19 +30,25 @@ jobs:
       - name: Fetch pinned toolchain and libraries
         run: python scripts/fetch_deps.py
 
+      # The recompiler fixture step (CMakeLists.txt FABSTYLE_PYTHON) runs .venv/Scripts/python,
+      # so the venv with fabstyle_tools and the dev extras must exist before configure.
+      - name: Create .venv with fabstyle_tools and dev extras
+        run: |
+          python -m venv .venv
+          .venv/Scripts/python -m pip install -e ".[dev]"
+
       - name: Configure, build and test (win-mingw)
         run: |
+          ninja --version
           cmake --preset win-mingw
           cmake --build --preset win-mingw
           ctest --preset win-mingw
 
-      - name: Python tool tests that do not need the game
-        run: |
-          python -m pip install -e . pytest
-          python -m pytest -q tests/tools/test_release_files.py
+      # Only the release-file tests run here for now. The rest of tests/tools is not run in CI yet.
+      - name: Release-file tests
+        run: .venv/Scripts/python -I -m pytest -q tests/tools/test_release_files.py
 
       - name: Assemble and check the package
-        shell: bash
         run: |
           VERSION="${GITHUB_REF_NAME#v}"
           python -I scripts/package.py --build build/win-mingw --out dist --version "$VERSION"
@@ -44,7 +56,7 @@ jobs:
           python -I scripts/check_package.py "dist/FabStyle-${VERSION}-windows-x64.zip"
 
       - name: Publish pre-release
-        shell: bash
+        if: startsWith(github.ref, 'refs/tags/v')
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
