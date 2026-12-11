@@ -279,6 +279,54 @@ TEST_CASE("hid update writes the touch header and ring entry for a touching pad"
     CHECK(finished);
 }
 
+TEST_CASE("hid touch ring entries persist across updates") {
+    hid_test_setup();
+    bool finished = run_as_driver([&](fab::kern::KThread*) {
+        uint32_t port = 0u;
+        fab::hle::ipc_connect("hid:USER", &port);
+        CHECK(port != 0u);
+        if (port == 0u) return;
+
+        send_ipc(port, 0x000Au, {}, {});
+        uint32_t h_shm = resp_word(3);
+        auto shm = std::dynamic_pointer_cast<fab::kern::KSharedMemory>(
+            fab::kern::process_handle_table().get(h_shm));
+        CHECK(static_cast<bool>(shm));
+        if (shm == nullptr) return;
+        shm->set_guest_addr(0x00101000u);
+
+        auto touching = std::make_shared<bool>(true);
+        fab::hle::set_pad_source([touching]() {
+            fab::hle::PadSnapshot p;
+            p.touching = *touching;
+            p.touch_x = 100u;
+            p.touch_y = 50u;
+            return p;
+        });
+
+        constexpr uint32_t B = 0x00101000u;
+
+        *touching = true;
+        fab::hle::hid_update(100u);
+
+        *touching = false;
+        fab::hle::hid_update(200u);
+
+        CHECK(MEM_READ32(B + 0xB8) == 2u);
+        CHECK(MEM_READ32(B + 0xA8) == 200u);
+        CHECK(MEM_READ32(B + 0xB0) == 100u);
+
+        const uint32_t e1 = B + 0xC8 + 1 * 8;
+        CHECK(MEM_READ16(e1 + 0) == 100u);
+        CHECK(MEM_READ16(e1 + 2) == 50u);
+        CHECK(MEM_READ32(e1 + 4) == 1u);
+
+        const uint32_t e2 = B + 0xC8 + 2 * 8;
+        CHECK(MEM_READ32(e2 + 4) == 0u);
+    }, std::chrono::milliseconds(2000));
+    CHECK(finished);
+}
+
 TEST_CASE("hid sensor enable and disable commands return success and hid:SPVR is registered") {
     hid_test_setup();
 

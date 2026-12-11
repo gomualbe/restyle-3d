@@ -41,6 +41,7 @@ struct HidState {
     uint32_t index = 0;
     uint32_t prev_buttons = 0;
     uint64_t last_tick = 0;
+    bool touch_zeroed = false;
 };
 
 HidState& hid_state() {
@@ -90,29 +91,19 @@ void hid_update(uint64_t tick) {
 
     const uint32_t guest = s.shm->guest_addr();
     if (guest != 0u) {
-        fab::hle::write_pad_entry((uint32_t)(guest + fab::hle::kPadRingOff + next * fab::hle::kPadEntrySize),
-                                  cur, pressed, released, snap.circle_x, snap.circle_y);
+        fab::hle::write_pad_entry((uint32_t)(guest + fab::hle::kPadRingOff + next * fab::hle::kPadEntrySize), cur, pressed, released, snap.circle_x, snap.circle_y);
         fab::hle::write_tick((uint32_t)(guest + fab::hle::kPadPrevTickOff), s.last_tick);
         fab::hle::write_tick((uint32_t)(guest + fab::hle::kPadTickOff), tick);
-
         MEM_WRITE16((uint32_t)(guest + fab::hle::kPadRawCircleOff), (uint16_t)snap.circle_x);
         MEM_WRITE16((uint32_t)(guest + fab::hle::kPadRawCircleOff + 2u), (uint16_t)snap.circle_y);
-
-        fab::hle::write_touch_zero(guest);
-
+        if (!s.touch_zeroed) { fab::hle::write_touch_zero(guest); s.touch_zeroed = true; }
         fab::hle::write_tick((uint32_t)(guest + fab::hle::kTouchPrevTickOff), s.last_tick);
         fab::hle::write_tick((uint32_t)(guest + fab::hle::kTouchTickOff), tick);
-
         const uint16_t tx = snap.touching ? snap.touch_x : 0;
         const uint16_t ty = snap.touching ? snap.touch_y : 0;
-
         MEM_WRITE16((uint32_t)(guest + fab::hle::kTouchRawOff), tx);
         MEM_WRITE16((uint32_t)(guest + fab::hle::kTouchRawOff + 2u), ty);
-
-        fab::hle::write_touch_entry(
-            (uint32_t)(guest + fab::hle::kTouchRingOff + next * fab::hle::kTouchEntrySize),
-            tx, ty, snap.touching ? 1u : 0u);
-
+        fab::hle::write_touch_entry((uint32_t)(guest + fab::hle::kTouchRingOff + next * fab::hle::kTouchEntrySize), tx, ty, snap.touching ? 1u : 0u);
         MEM_WRITE32((uint32_t)(guest + fab::hle::kTouchIndexOff), next);
         MEM_WRITE32((uint32_t)(guest + fab::hle::kPadIndexOff), next);
     }
@@ -232,6 +223,7 @@ void hid_reset_for_tests()
     s.index = 0;
     s.prev_buttons = 0;
     s.last_tick = 0;
+    s.touch_zeroed = false;
 }
 
 void install_hid_service()
