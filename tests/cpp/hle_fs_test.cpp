@@ -11,6 +11,28 @@
 #include "hle/fs_archive.hpp"
 #include "platform/utf8path.hpp"
 
+#include <chrono>
+#include <csetjmp>
+#include <functional>
+#include <future>
+#include <memory>
+#include <thread>
+
+#include "fabstyle/cpu_context.h"
+#include "fabstyle/guest_control.h"
+#include "fabstyle/mem.h"
+#include "hle/ipc.hpp"
+#include "hle/service.hpp"
+#include "hle/fs_user.hpp"
+#include "runtime/kernel/handles.hpp"
+#include "runtime/kernel/memory_mgr.hpp"
+#include "runtime/kernel/scheduler.hpp"
+#include "runtime/kernel/svc.hpp"
+#include "runtime/memory.hpp"
+
+using fab::kern::reset_memory_for_tests;
+using fab::kern::reset_objects_for_tests;
+
 using fab::hle::safe_join;
 using fab::hle::resolve_romfs_file;
 using fab::hle::FsRoots;
@@ -211,4 +233,346 @@ TEST_CASE("safe_join accepts non-ascii guest names") {
   SUBCASE("colon is rejected") {
     CHECK_FALSE(safe_join(root, u"C:\u00e0").has_value());
   }
+}
+
+// ---- guest memory harness (copied from hle_ipc_test.cpp) ----
+namespace {
+
+const uint32_t kGuestStr = 0x00100000u;
+const uint32_t kTls      = 0x1FF82000u;
+
+void hle_setup() {
+    fab::mem_init();
+    if (!fab::mem_is_mapped(kGuestStr)) {
+        fab::mem_map(kGuestStr, 0x1000u, true);
+    }
+    if (!fab::mem_is_mapped(kTls)) {
+        fab::mem_map(kTls, 0x1000u, true);
+    }
+
+    reset_objects_for_tests();
+    reset_memory_for_tests();
+    fab::kern::reset_svc_for_tests();
+    fab::hle::reset_for_tests();
+    fab::kern::set_log_sink(nullptr);
+    fab::kern::g_trace_svc = false;
+}
+
+void write_guest_cstr(uint32_t addr, const char* s) {
+    for (const char* p = s;; ++p) {
+        MEM_WRITE8(addr, static_cast<uint8_t>(*p));
+        if (*p == '\0') break;
+        ++addr;
+    }
+}
+
+void write_guest_word(uint32_t addr, uint32_t v) {
+    MEM_WRITE32(addr, v);
+}
+
+uint32_t read_guest_word(uint32_t addr) {
+    return static_cast<uint32_t>(MEM_READ32(addr));
+}
+
+bool run_as_driver(std::function<void(fab::kern::KThread*)> body,
+                   std::chrono::milliseconds limit) {
+    fab::kern::Scheduler::get().reset_for_tests();
+
+    auto done = std::make_shared<std::promise<void>>();
+    std::future<void> fut = done->get_future();
+
+    std::thread driver([body, done]() {
+        auto d = std::make_shared<fab::kern::KThread>();
+        d->id = 0u;
+        d->priority = 0x3F;
+        d->processor = 0;
+        d->ctx = CPUContext{};
+        d->ctx.tls = kTls;
+        d->mxcsr = 0x1F80u;
+
+        fab::kern::Scheduler::get().adopt_current(d.get());
+        body(d.get());
+        fab::kern::Scheduler::get().exit_current();
+
+        done->set_value();
+    });
+
+    driver.detach();
+
+    return fut.wait_for(limit) == std::future_status::ready;
+}
+
+}  // namespace
+
+static void set_static_buf(uint32_t id, uint32_t addr, uint32_t size) {
+  const uint32_t base = kTls + 0x180u + 8u * id;
+  write_guest_word(base, (size << 14) | (id << 10) | 0x2u);
+  write_guest_word(base + 4u, addr);
+}
+
+static void put_u16_ascii(uint32_t addr, const std::string& s) {
+  for (std::size_t i = 0; i < s.size(); ++i) {
+    MEM_WRITE16(addr + 2u * static_cast<uint32_t>(i),
+                static_cast<uint16_t>(static_cast<unsigned char>(s[i])));
+  }
+  MEM_WRITE16(addr + 2u * static_cast<uint32_t>(s.size()), 0);
+}
+
+TEST_CASE("fs:USER archive and file round trip over IPC") {
+    hle_setup();
+    const auto root = make_fs_test_root("ipc_roundtrip");
+    fab::hle::install_fs(fab::hle::FsRoots{root / "romfs", {}, root / "savedata", root / "extdata"});
+    bool finished = run_as_driver(
+        [&](fab::kern::KThread* /*thread*/) {
+            auto fs = fab::hle::find_service("fs:USER");
+            CHECK(fs != nullptr);
+            if (!fs) return;
+            {
+                fab::hle::IpcRequest req{};
+                req.cmd_id = 0x084C0242u;
+                req.normal = {0u, 0u, 0u};
+                fab::hle::IpcResponse r(req.cmd_id);
+                fs->handle(req, r);
+                CHECK(r.result() == 0u);
+            }
+            uint32_t arch = 0u;
+            {
+                fab::hle::IpcRequest req{};
+                req.cmd_id = 0x080C00C2u;
+                req.normal = {4u, 0u, 0u};
+                fab::hle::IpcResponse r(req.cmd_id);
+                fs->handle(req, r);
+                CHECK(r.result() == 0u);
+                CHECK(r.copy_handles().size() == 1u);
+                if (r.copy_handles().size() != 1u) return;
+                arch = r.copy_handles()[0];
+            }
+            std::shared_ptr<fab::hle::Service> file;
+            uint32_t fh = 0u;
+            {
+                put_u16_ascii(kGuestStr, "a.bin");
+                set_static_buf(0, kGuestStr, 10);
+                fab::hle::IpcRequest req{};
+                req.cmd_id = 0x080201C2u;
+                req.normal = {0u, 5u, 0x6u, 0u};
+                req.handles = {arch};
+                fab::hle::IpcResponse r(req.cmd_id);
+                fs->handle(req, r);
+                CHECK(r.result() == 0u);
+                CHECK(r.copy_handles().size() == 1u);
+                if (r.copy_handles().size() != 1u) return;
+                fh = r.copy_handles()[0];
+            }
+            {
+                file = std::dynamic_pointer_cast<fab::hle::Service>(fab::kern::process_handle_table().get(fh));
+                CHECK(file != nullptr);
+                if (!file) return;
+                const char data[4] = {'A', 'B', 'C', 'D'};
+                for (uint32_t i = 0; i < 4u; ++i) MEM_WRITE8(kGuestStr + 0x100u + i, static_cast<uint8_t>(data[i]));
+                set_static_buf(0, kGuestStr + 0x100u, 4);
+                fab::hle::IpcRequest req{};
+                req.cmd_id = 0x08030102u;
+                req.normal = {0u, 0u, 4u, 0u};
+                fab::hle::IpcResponse r(req.cmd_id);
+                file->handle(req, r);
+                CHECK(r.result() == 0u);
+                CHECK(!r.values().empty());
+                if (r.values().empty()) return;
+                CHECK(r.values()[0] == 4u);
+            }
+            {
+                set_static_buf(0, kGuestStr + 0x200u, 8);
+                fab::hle::IpcRequest req{};
+                req.cmd_id = 0x080200C2u;
+                req.normal = {2u, 0u, 2u};
+                fab::hle::IpcResponse r(req.cmd_id);
+                file->handle(req, r);
+                CHECK(r.result() == 0u);
+                CHECK(!r.values().empty());
+                if (r.values().empty()) return;
+                CHECK(r.values()[0] == 2u);
+                CHECK(MEM_READ8(kGuestStr + 0x200u) == static_cast<uint8_t>('C'));
+                CHECK(MEM_READ8(kGuestStr + 0x201u) == static_cast<uint8_t>('D'));
+            }
+            {
+                fab::hle::IpcRequest req{};
+                req.cmd_id = 0x08080000u;
+                fab::hle::IpcResponse r(req.cmd_id);
+                file->handle(req, r);
+                CHECK(r.result() == 0u);
+            }
+            {
+                fab::hle::IpcRequest req{};
+                req.cmd_id = 0x080E0080u;
+                req.handles = {arch};
+                fab::hle::IpcResponse r(req.cmd_id);
+                fs->handle(req, r);
+                CHECK(r.result() == 0u);
+            }
+            CHECK(std::filesystem::file_size(root / "savedata" / "a.bin") == 4u);
+        },
+        std::chrono::milliseconds(2000));
+    REQUIRE(finished);
+}
+
+TEST_CASE("fs:USER directory read returns entry name")
+{
+    hle_setup();
+    const auto root = make_fs_test_root("ipc_dirread");
+    fab::hle::install_fs(fab::hle::FsRoots{root / "romfs", {}, root / "savedata", root / "extdata"});
+
+    bool finished = run_as_driver([&](fab::kern::KThread*) {
+        auto fs = fab::hle::find_service("fs:USER");
+        CHECK(fs != nullptr);
+        if (fs == nullptr) return;
+
+        write_fs_test_file(root / "savedata" / "x.bin", "12345");
+        write_fs_test_file(root / "savedata" / "sub" / "y.bin", "ab");
+
+        // FormatSaveData
+        {
+            fab::hle::IpcRequest req{};
+            req.cmd_id = 0x084C0242u;
+            req.normal = {0u, 0u, 0u};
+            fab::hle::IpcResponse r(req.cmd_id);
+            fs->handle(req, r);
+            CHECK(r.result() == 0u);
+        }
+
+        // OpenArchive
+        uint32_t arch = 0;
+        {
+            fab::hle::IpcRequest req{};
+            req.cmd_id = 0x080C00C2u;
+            req.normal = {4u, 0u, 0u};
+            fab::hle::IpcResponse r(req.cmd_id);
+            fs->handle(req, r);
+            CHECK(r.result() == 0u);
+            if (r.copy_handles().size() != 1) return;
+            arch = r.copy_handles()[0];
+        }
+
+        // OpenDirectory("sub")
+        uint32_t dh = 0;
+        {
+            put_u16_ascii(kGuestStr, "sub");
+            set_static_buf(0, kGuestStr, 6);
+            fab::hle::IpcRequest req{};
+            req.cmd_id = 0x080B0102u;
+            req.normal = {0u, 0u, 0u, 0u};
+            req.handles = {arch};
+            fab::hle::IpcResponse r(req.cmd_id);
+            fs->handle(req, r);
+            CHECK(r.result() == 0u);
+            if (r.copy_handles().size() != 1) return;
+            dh = r.copy_handles()[0];
+        }
+
+        auto dir = std::dynamic_pointer_cast<fab::hle::Service>(fab::kern::process_handle_table().get(dh));
+        CHECK(dir != nullptr);
+        if (dir == nullptr) return;
+
+        // ReadDirectoryEntry
+        {
+            set_static_buf(0, kGuestStr + 0x300u, 0x228u * 4u);
+            fab::hle::IpcRequest req{};
+            req.cmd_id = 0x08010042u;
+            req.normal = {4u};
+            fab::hle::IpcResponse r(req.cmd_id);
+            dir->handle(req, r);
+            CHECK(r.result() == 0u);
+            if (r.values().empty()) return;
+            CHECK(r.values()[0] == 1u);
+
+            std::string name;
+            for (uint32_t i = 0; i < 5u; ++i) {
+                const uint16_t u = static_cast<uint16_t>(MEM_READ16(kGuestStr + 0x300u + i * 2u));
+                name.push_back(static_cast<char>(static_cast<uint8_t>(u & 0xFFu)));
+            }
+            CHECK(name == "y.bin");
+            CHECK(MEM_READ8(kGuestStr + 0x300u + 0x21Au) == 0u);
+        }
+
+        // CloseDirectory
+        {
+            fab::hle::IpcRequest req{};
+            req.cmd_id = 0x08020000u;
+            fab::hle::IpcResponse r(req.cmd_id);
+            dir->handle(req, r);
+            CHECK(r.result() == 0u);
+        }
+
+        // CloseArchive
+        {
+            fab::hle::IpcRequest req{};
+            req.cmd_id = 0x080E0080u;
+            req.handles = {arch};
+            fab::hle::IpcResponse r(req.cmd_id);
+            fs->handle(req, r);
+            CHECK(r.result() == 0u);
+        }
+    }, std::chrono::milliseconds(2000));
+
+    REQUIRE(finished);
+}
+
+TEST_CASE("fs:USER ExtSaveData create then open") {
+    hle_setup();
+    const auto root = make_fs_test_root("ipc_ext");
+    fab::hle::install_fs(fab::hle::FsRoots{root / "romfs", {}, root / "savedata", root / "extdata"});
+
+    bool finished = run_as_driver([&](fab::kern::KThread*) {
+        auto fs = fab::hle::find_service("fs:USER");
+        CHECK(fs != nullptr);
+        if (fs == nullptr) return;
+
+        // OpenArchive ExtSaveData before creation -> not found
+        {
+            fab::hle::IpcRequest req{};
+            req.cmd_id = 0x080C00C2u;
+            req.normal = {6u, 0u, 0u, 0x1234u, 0u};
+            fab::hle::IpcResponse r(req.cmd_id);
+            fs->handle(req, r);
+            CHECK(r.result() == 0xC8A04478u);
+        }
+
+        // CreateExtSaveData
+        {
+            fab::hle::IpcRequest req{};
+            req.cmd_id = 0x08510242u;
+            req.normal = {0x1234u, 0u};
+            fab::hle::IpcResponse r(req.cmd_id);
+            fs->handle(req, r);
+            CHECK(r.result() == 0u);
+        }
+
+        // Host folder created
+        CHECK(std::filesystem::is_directory(root / "extdata" / "0000000000001234"));
+
+        // OpenArchive again -> archive handle
+        uint32_t ext = 0u;
+        {
+            fab::hle::IpcRequest req{};
+            req.cmd_id = 0x080C00C2u;
+            req.normal = {6u, 0u, 0u, 0x1234u, 0u};
+            fab::hle::IpcResponse r(req.cmd_id);
+            fs->handle(req, r);
+            CHECK(r.result() == 0u);
+            CHECK(r.copy_handles().size() == 1u);
+            if (r.copy_handles().size() != 1u) return;
+            ext = r.copy_handles()[0];
+        }
+
+        // CloseArchive
+        {
+            fab::hle::IpcRequest req{};
+            req.cmd_id = 0x080E0080u;
+            req.handles = {ext};
+            fab::hle::IpcResponse r(req.cmd_id);
+            fs->handle(req, r);
+            CHECK(r.result() == 0u);
+        }
+    }, std::chrono::milliseconds(2000));
+
+    REQUIRE(finished);
 }

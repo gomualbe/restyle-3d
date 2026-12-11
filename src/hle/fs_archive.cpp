@@ -1,5 +1,7 @@
 #include "hle/fs_archive.hpp"
 #include "platform/utf8path.hpp"
+#include "hle/fs_user.hpp"
+#include "hle/service.hpp"
 
 #include <cstdint>
 #include <exception>
@@ -114,6 +116,7 @@ FsRoots g_fs_roots;
 
 void install_fs(const FsRoots& roots) {
     g_fs_roots = roots;
+    register_service(make_fs_user_service());
 }
 
 const FsRoots& fs_roots() {
