@@ -11,6 +11,7 @@
 #include <utility>
 
 #include "game/screens.hpp"
+#include "hle/hid.hpp"
 #include "platform/config.hpp"
 
 namespace fab {
@@ -104,5 +105,13 @@ private:
     std::optional<Btn> capture_;
     bool suppressed_ = false;
 };
+
+using PadSnapshot = hle::PadSnapshot;
+
+// Called by the UI thread with the current mapped pad state; thread-safe.
+void input_publish(const InputState& s);
+
+// Thread-safe read of the latest published state; neutral before the first publish.
+PadSnapshot input_snapshot();
 
 }  // namespace fab

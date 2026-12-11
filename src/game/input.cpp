@@ -6,6 +6,7 @@
 #include <cstdint>
 #include <cstdio>
 #include <map>
+#include <mutex>
 #include <optional>
 #include <string>
 
@@ -551,6 +552,25 @@ InputState InputMapper::state() const
 void InputMapper::begin_capture(Btn b)
 {
     capture_ = b;
+}
+
+namespace {
+
+std::mutex g_pad_mu;
+hle::PadSnapshot g_pad_snap;
+
+}  // namespace
+
+void input_publish(const InputState& s) {
+    std::lock_guard<std::mutex> lk(g_pad_mu);
+    g_pad_snap.buttons  = s.buttons;
+    g_pad_snap.circle_x = s.circle_x;
+    g_pad_snap.circle_y = s.circle_y;
+}
+
+PadSnapshot input_snapshot() {
+    std::lock_guard<std::mutex> lk(g_pad_mu);
+    return g_pad_snap;
 }
 
 }  // namespace fab

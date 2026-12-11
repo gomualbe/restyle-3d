@@ -3,6 +3,7 @@
 #include <string>
 #include <utility>
 
+#include "hle/hid.hpp"
 #include "hle/ipc.hpp"
 #include "hle/misc_services.hpp"
 #include "hle/service.hpp"
@@ -141,6 +142,7 @@ void install_misc_services() {
     fab::hle::register_service(make_y2r_service());
     fab::hle::register_service(make_gsp_lcd_service());
     fab::hle::register_service(make_err_service());
+    fab::hle::install_hid_service();
 }
 
 }  // namespace hle
