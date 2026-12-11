@@ -1,5 +1,6 @@
 import hashlib
 import json
+import os
 import socket
 import threading
 import zipfile
@@ -184,22 +185,25 @@ def test_rejects_zip_slip(tmp_path, monkeypatch):
     ips = b"FAKE-IPS"
     monkeypatch.setattr(patch, "IPS_SHA256", hashlib.sha256(ips).hexdigest())
 
-    evil_names = [
+    names = [
         "FabStyle-English-v0.9.5-beta/Citra/0004000000071D00/../../../escape.txt",
         "FabStyle-English-v0.9.5-beta/Citra/0004000000071D00/../../escape.txt",
         "/abs/escape.txt",
+        "FabStyle-English-v0.9.5-beta/Citra/0004000000071D00/C:evil",
+        "FabStyle-English-v0.9.5-beta/Citra/0004000000071D00/exefs/C:evil.bin",
     ]
 
-    for i, name in enumerate(evil_names):
+    for i, name in enumerate(names):
         src = make_release_zip(tmp_path / f"evil{i}.zip", ips, extra={name: b"x"})
         data = tmp_path / f"data{i}"
         with pytest.raises(patch.PatchError):
             patch.run_patch(data, download=False, src=src)
 
     assert not (tmp_path / "escape.txt").exists()
-    for i in range(len(evil_names)):
-        data = tmp_path / f"data{i}"
-        assert not (data / "mods" / patch.TITLE_ID).exists()
+    for i in range(len(names)):
+        assert not (tmp_path / f"data{i}" / "mods" / patch.TITLE_ID).exists()
+    assert not (tmp_path / "C:evil").exists()
+    assert not any(tmp_path.glob("data*/mods/.staging"))
 
 
 def test_existing_install_kept_on_failure(tmp_path, monkeypatch):
@@ -294,3 +298,171 @@ def test_patch_cli_download_progress_in_bytes(tmp_path, monkeypatch, capsys, rel
     assert all(0.0 <= l["progress"] <= 1.0 for l in progress)
 
     assert lines[-1]["phase"] == "done"
+
+
+def test_second_attempt_after_interrupted_succeeds(tmp_path, monkeypatch, release_server):
+    state, url = release_server
+
+    ips = b"FAKE-IPS"
+    zip_path = make_release_zip(tmp_path / "release.zip", ips)
+    state["body"] = zip_path.read_bytes()
+
+    monkeypatch.setattr(patch, "RELEASE_URL", url)
+    monkeypatch.setattr(patch, "EXPECTED_ZIP_SIZE", len(state["body"]))
+    monkeypatch.setattr(patch, "IPS_SHA256", hashlib.sha256(ips).hexdigest())
+
+    data = tmp_path / "data"
+
+    state["mode"] = "truncate"
+    with pytest.raises(patch.PatchError):
+        patch.run_patch(data, download=True)
+
+    state["mode"] = "ok"
+    installed = patch.run_patch(data, download=True)
+
+    assert installed == data / "mods" / patch.TITLE_ID
+    assert (installed / "exefs" / "code.ips").read_bytes() == ips
+    assert not (data / "mods" / ".download.part").exists()
+
+
+def test_data_path_with_spaces_and_unicode(tmp_path, monkeypatch, release_server):
+    state, url = release_server
+
+    ips = b"FAKE-IPS"
+    zip_path = make_release_zip(tmp_path / "release.zip", ips)
+    state["body"] = zip_path.read_bytes()
+
+    monkeypatch.setattr(patch, "RELEASE_URL", url)
+    monkeypatch.setattr(patch, "EXPECTED_ZIP_SIZE", len(state["body"]))
+    monkeypatch.setattr(patch, "IPS_SHA256", hashlib.sha256(ips).hexdigest())
+
+    data = tmp_path / "dätä dir" / "my data (ü)"
+    patch.run_patch(data, download=True)
+    assert (data / "mods" / patch.TITLE_ID / "exefs" / "code.ips").read_bytes() == ips
+
+    data2 = tmp_path / "sp ace ß" / "ünï data"
+    src = make_release_zip(tmp_path / "local.zip", ips)
+    patch.run_patch(data2, download=False, src=src)
+    assert (data2 / "mods" / patch.TITLE_ID / "exefs" / "code.ips").read_bytes() == ips
+
+
+def test_replace_existing_valid_install(tmp_path, monkeypatch):
+    old = b"OLD-IPS"
+    new = b"NEW-IPS"
+    monkeypatch.setattr(patch, "IPS_SHA256", hashlib.sha256(new).hexdigest())
+
+    data = tmp_path / "data"
+    (data / "mods" / patch.TITLE_ID / "exefs").mkdir(parents=True)
+    (data / "mods" / patch.TITLE_ID / "exefs" / "code.ips").write_bytes(old)
+    (data / "mods" / patch.TITLE_ID / "stale.txt").write_bytes(b"stale")
+
+    src = make_release_zip(tmp_path / "new.zip", new)
+
+    patch.run_patch(data, download=False, src=src)
+
+    assert (data / "mods" / patch.TITLE_ID / "exefs" / "code.ips").read_bytes() == new
+    assert not (data / "mods" / patch.TITLE_ID / "stale.txt").exists()
+    assert not (data / "mods" / (".old-" + patch.TITLE_ID)).exists()
+    assert not (data / "mods" / ".staging").exists()
+
+
+def test_recover_old_install_on_start(tmp_path, monkeypatch):
+    good = b"GOOD-IPS"
+    monkeypatch.setattr(patch, "IPS_SHA256", hashlib.sha256(good).hexdigest())
+
+    # Part A: leftover .old-* directory, no current install yet.
+    data = tmp_path / "dataA"
+    mods = data / "mods"
+    old = mods / (".old-" + patch.TITLE_ID)
+    (old / "exefs").mkdir(parents=True)
+    (old / "exefs" / "code.ips").write_bytes(good)
+
+    src = make_release_zip(tmp_path / "bad.zip", b"tampered")
+
+    with pytest.raises(patch.PatchError):
+        patch.run_patch(data, download=False, src=src)
+
+    assert (mods / patch.TITLE_ID / "exefs" / "code.ips").read_bytes() == good
+    assert not old.exists()
+
+    # Part B: leftover .old-* directory AND an existing current install.
+    data = tmp_path / "dataB"
+    mods = data / "mods"
+    install = mods / patch.TITLE_ID
+    (install / "exefs").mkdir(parents=True)
+    (install / "exefs" / "code.ips").write_bytes(good)
+
+    old = mods / (".old-" + patch.TITLE_ID)
+    (old / "exefs").mkdir(parents=True)
+    (old / "exefs" / "code.ips").write_bytes(b"ANCIENT")
+
+    with pytest.raises(patch.PatchError):
+        patch.run_patch(data, download=False, src=src)
+
+    assert (install / "exefs" / "code.ips").read_bytes() == good
+    assert not old.exists()
+
+
+def test_download_over_expected_size_aborts(tmp_path, monkeypatch, release_server):
+    state, url = release_server
+
+    ips = b"FAKE-IPS"
+    zip_path = make_release_zip(tmp_path / "release.zip", ips)
+    state["body"] = zip_path.read_bytes()
+
+    monkeypatch.setattr(patch, "RELEASE_URL", url)
+    monkeypatch.setattr(patch, "EXPECTED_ZIP_SIZE", len(state["body"]) - 1)
+    monkeypatch.setattr(patch, "IPS_SHA256", hashlib.sha256(ips).hexdigest())
+
+    data = tmp_path / "data"
+
+    with pytest.raises(patch.PatchError):
+        patch.run_patch(data, download=True)
+
+    assert not (data / "mods" / ".download.part").exists()
+    assert not (data / "mods" / patch.TITLE_ID).exists()
+
+
+def test_rejects_raw_backslash_member(tmp_path, monkeypatch):
+    ips = b"FAKE-IPS"
+    monkeypatch.setattr(patch, "IPS_SHA256", hashlib.sha256(ips).hexdigest())
+
+    src = tmp_path / "raw.zip"
+    with zipfile.ZipFile(src, "w") as zf:
+        zi = zipfile.ZipInfo("placeholder")
+        zi.filename = "FabStyle-English-v0.9.5-beta/Citra/0004000000071D00/exefs\\evil.bin"
+        zf.writestr(zi, b"x")
+        zf.writestr(
+            "FabStyle-English-v0.9.5-beta/Citra/0004000000071D00/exefs/code.ips", ips
+        )
+
+    data = tmp_path / "data"
+    with pytest.raises(patch.PatchError):
+        patch.run_patch(data, download=False, src=src)
+
+    assert not (data / "mods" / patch.TITLE_ID).exists()
+
+
+def test_rejects_symlink_in_title_folder(tmp_path, monkeypatch):
+    ips = b"FAKE-IPS"
+    monkeypatch.setattr(patch, "IPS_SHA256", hashlib.sha256(ips).hexdigest())
+
+    src = tmp_path / "src" / patch.TITLE_ID
+    (src / "exefs").mkdir(parents=True)
+    (src / "exefs" / "code.ips").write_bytes(ips)
+
+    target = tmp_path / "outside.txt"
+    target.write_bytes(b"secret")
+    link = src / "exefs" / "link.txt"
+    try:
+        os.symlink(target, link)
+    except (OSError, NotImplementedError):
+        pytest.skip("symlinks not available")
+
+    data = tmp_path / "data"
+
+    with pytest.raises(patch.PatchError):
+        patch.run_patch(data, download=False, src=src)
+
+    assert not (data / "mods" / patch.TITLE_ID).exists()
+    assert not (data / "mods" / ".staging").exists()

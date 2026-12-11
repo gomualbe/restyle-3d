@@ -26,22 +26,25 @@ class PatchError(Exception):
 
 
 def safe_member(name: str) -> PurePosixPath:
+    body = name[:-1] if name.endswith("/") else name
     if (
-        not name
-        or "\\" in name
-        or name.startswith("/")
-        or len(name) > 1 and name[1] == ":"
-        or any(part == ".." for part in name.split("/"))
+        not body
+        or "\\" in body
+        or body.startswith("/")
+        or any(
+            part == "" or part == "." or part == ".." or ":" in part
+            for part in body.split("/")
+        )
     ):
         raise PatchError(f"unsafe zip member: {name!r}")
-    return PurePosixPath(name)
+    return PurePosixPath(body)
 
 
 def extract_title_subtree(zip_path: Path, staging: Path) -> None:
     with zipfile.ZipFile(zip_path) as zf:
         infos = zf.infolist()
         for info in infos:
-            safe_member(info.filename)
+            safe_member(info.orig_filename)
 
         for info in infos:
             name = info.filename
@@ -59,8 +62,14 @@ def extract_title_subtree(zip_path: Path, staging: Path) -> None:
             if not rel:
                 continue
             target = staging / Path(*rel)
+            try:
+                target.resolve().relative_to(staging.resolve())
+            except ValueError:
+                raise PatchError(f"unsafe target: {name!r}")
+
             target.parent.mkdir(parents=True, exist_ok=True)
-            target.write_bytes(zf.read(info))
+            with zf.open(info) as src, open(target, "wb") as dst:
+                shutil.copyfileobj(src, dst)
 
     if not (staging / "exefs" / "code.ips").is_file():
         raise PatchError("release has no exefs/code.ips")
@@ -75,8 +84,10 @@ def download_zip(url: str, dest: Path, expected_size: int, on_progress=None) -> 
                 chunk = resp.read(CHUNK)
                 if not chunk:
                     break
-                fh.write(chunk)
                 done += len(chunk)
+                if done > expected_size:
+                    raise PatchError(f"download exceeds expected size {expected_size}")
+                fh.write(chunk)
                 if on_progress is not None:
                     on_progress(done, expected_size)
     except (OSError, http.client.HTTPException) as e:
@@ -125,14 +136,38 @@ def stage_source(src: Path, staging: Path) -> None:
     if src.is_dir():
         title_root = src / "Citra" / TITLE_ID
         if title_root.is_dir():
+            reject_symlinks(title_root)
             shutil.copytree(title_root, staging, dirs_exist_ok=True)
             return
 
         if (src / "exefs" / "code.ips").is_file():
+            reject_symlinks(src)
             shutil.copytree(src, staging, dirs_exist_ok=True)
             return
 
     raise PatchError(f"not a release zip, release folder or {TITLE_ID} folder: {src}")
+
+
+def recover_old_install(mods: Path) -> None:
+    """Restore a previous install left behind by an interrupted update."""
+    target = mods / TITLE_ID
+    old = mods / (".old-" + TITLE_ID)
+
+    if not old.exists():
+        return
+
+    if target.exists():
+        shutil.rmtree(old, ignore_errors=True)
+        return
+
+    os.rename(old, target)
+
+
+def reject_symlinks(root: Path) -> None:
+    for path in root.rglob("*"):
+        if path.is_symlink():
+            raise PatchError(f"symlink not allowed in release folder: {path}")
+    return None
 
 
 def run_patch(data: Path, *, download: bool, src: Path | None = None, emit=None) -> Path:
@@ -144,6 +179,7 @@ def run_patch(data: Path, *, download: bool, src: Path | None = None, emit=None)
     part = mods / ".download.part"
     staging = mods / ".staging"
 
+    recover_old_install(mods)
     shutil.rmtree(staging, ignore_errors=True)
     part.unlink(missing_ok=True)
 
