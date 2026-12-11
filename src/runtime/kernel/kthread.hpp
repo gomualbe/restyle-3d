@@ -1,4 +1,3 @@
-// src/runtime/kernel/kthread.hpp
 #ifndef FABSTYLE_RUNTIME_KERNEL_KTHREAD_HPP
 #define FABSTYLE_RUNTIME_KERNEL_KTHREAD_HPP
 
@@ -9,25 +8,26 @@
 namespace fab {
 namespace kern {
 
-/// A kernel thread control block.
-///
-/// This structure holds only the state that the kernel itself manipulates:
-/// identity, scheduling weight, affinity and the saved CPU context used when
-/// the thread is swapped in or out.  The host (OS) thread backing a KThread
-/// and its wait/blocking state are owned by the Scheduler and are deliberately
-/// not represented here.
+/// Kernel thread control block: everything the kernel needs to suspend,
+/// resume and schedule a single thread of execution.
 struct KThread {
-    uint32_t id;        ///< Unique kernel thread identifier.
-    int32_t priority;   ///< Scheduling priority (higher value = more urgent).
-    int processor;      ///< Processor this thread is currently bound to.
-    CPUContext ctx;     ///< Saved architectural CPU context.
-    uint32_t mxcsr;     ///< Saved MXCSR control/status register state.
+  uint32_t id = 0;                 ///< unique kernel thread identifier
+  int32_t priority = 0x3F;         ///< scheduling priority: LOWER numeric value = HIGHER priority (3DS app range 0x18-0x3F)
+  int processor = 0;               ///< processor the thread is bound to
+  CPUContext ctx{};                ///< saved architectural CPU context (zero-initialised)
+  uint32_t mxcsr = 0x1F80;         ///< saved MXCSR (power-on default: all FP exceptions masked)
 };
 
-/// Saves the current floating-point environment and returns its MXCSR value.
+/// Captures the current floating-point environment into a KThread.
+/// Reads the live MXCSR register and returns its value so it can be stored in
+/// `KThread::mxcsr` before the thread is descheduled.
+/// \return The MXCSR control/status word captured from the running processor.
 uint32_t kthread_capture_fp_env();
 
-/// Restores a previously captured floating-point environment from @p mxcsr.
+/// Restores a previously captured floating-point environment onto the current
+/// processor by loading the given value into the MXCSR register.
+/// Typically called on thread resume with `KThread::mxcsr`.
+/// \param mxcsr The MXCSR control/status word to load (e.g. 0x1F80).
 void kthread_restore_fp_env(uint32_t mxcsr);
 
 }  // namespace kern

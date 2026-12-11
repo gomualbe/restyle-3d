@@ -1,4 +1,5 @@
 #include <algorithm>
+#include <cassert>
 #include <chrono>
 #include <condition_variable>
 #include <cstddef>
@@ -13,8 +14,7 @@
 #include "runtime/kernel/scheduler.hpp"
 #include "runtime/kernel/kthread.hpp"
 
-namespace fab {
-namespace kern {
+namespace fab::kern {
 namespace {
 
 struct Rec {
@@ -25,6 +25,9 @@ struct Rec {
   bool blocked = false;
   bool finished = false;
   uint64_t seq = 0;
+  bool pending = false;
+  uint32_t pending_reason = 0;
+  uint32_t wake_reason = 0;
 };
 
 std::mutex g_mu;
@@ -43,11 +46,7 @@ std::size_t pick_best_locked();
 void grant_next_locked();
 void hand_off_locked(Rec& r, bool save_fp);
 void resume_locked(std::unique_lock<std::mutex>& lk, Rec& r);
-
-}}}  // namespace fab::kern::<anonymous>
-
-namespace fab::kern {
-namespace {
+void rotate_if_eligible_locked(std::unique_lock<std::mutex>& lk, KThread* t);
 
 Rec& ensure_rec_locked(KThread* t) {
     auto it = g_recs.find(t);
@@ -153,10 +152,54 @@ void resume_locked(std::unique_lock<std::mutex>& lk, Rec& r)
     tl_slice_start  = std::chrono::steady_clock::now();
 }
 
-}  // namespace
-}  // namespace fab::kern
+void rotate_if_eligible_locked(std::unique_lock<std::mutex>& lk, KThread* t) {
+  if (g_ready.empty()) {
+    return;
+  }
 
-namespace fab::kern {
+  int best = g_ready.front()->priority;
+  for (const KThread* cand : g_ready) {
+    if (cand->priority < best) {
+      best = cand->priority;
+    }
+  }
+
+  // Lower value == higher priority: only preempt when some ready thread is
+  // strictly more important than the current one.
+  if (best > t->priority) {
+    return;
+  }
+
+  auto it = g_recs.find(t);
+  assert(it != g_recs.end() && "thread has no record");
+  if (it == g_recs.end()) {
+    return;
+  }
+  Rec& rec = *it->second;
+
+  enqueue_ready_locked(t);
+  hand_off_locked(rec, true);
+  resume_locked(lk, rec);
+}
+
+void wake_locked_impl(KThread* t, uint32_t reason) {
+    auto it = g_recs.find(t);
+    if (it == g_recs.end()) return;
+
+    Rec& rec = *it->second;
+
+    if (rec.blocked) {
+        rec.blocked = false;
+        rec.wake_reason = reason;
+        enqueue_ready_locked(t);
+        grant_next_locked();
+    } else {
+        rec.pending = true;
+        rec.pending_reason = reason;
+    }
+}
+
+}  // namespace
 
 Scheduler& Scheduler::get()
 {
@@ -180,8 +223,28 @@ void Scheduler::reset_for_tests()
     tl_current = nullptr;
 }
 
+void Scheduler::wake_locked(KThread* t, uint32_t reason)
+{
+    wake_locked_impl(t, reason);
+}
+
+void Scheduler::wake(KThread* t, uint32_t reason)
+{
+    std::lock_guard<std::mutex> lk(g_mu);
+    wake_locked_impl(t, reason);
+}
+
+void Scheduler::with_kernel_lock(const std::function<void()>& fn)
+{
+    std::lock_guard<std::mutex> lk(g_mu);
+    fn();
+}
+
 void Scheduler::adopt_current(KThread* t)
 {
+    assert(t != nullptr);
+    t->mxcsr = kthread_capture_fp_env();
+
     std::unique_lock<std::mutex> lk(g_mu);
     Rec& r = ensure_rec_locked(t);
     enqueue_ready_locked(t);
@@ -189,71 +252,55 @@ void Scheduler::adopt_current(KThread* t)
     resume_locked(lk, r);
 }
 
-void Scheduler::block_current()
+uint32_t Scheduler::block_current()
 {
     KThread* t = tl_current;
+    if (t == nullptr) {
+        assert(false && "block_current called from non-guest context");
+        return 0;
+    }
+
     std::unique_lock<std::mutex> lk(g_mu);
-    Rec& r = *g_recs[t];
-    r.blocked = true;
-    hand_off_locked(r, true);
-    resume_locked(lk, r);
-}
 
-void Scheduler::wake(KThread* t)
-{
-    std::lock_guard<std::mutex> lk(g_mu);
     auto it = g_recs.find(t);
-    if (it == g_recs.end() || !it->second->blocked) return;
-    it->second->blocked = false;
-    enqueue_ready_locked(t);
-    grant_next_locked();
+    assert(it != g_recs.end() && "no Rec for current thread");
+    if (it == g_recs.end()) {
+        return 0;
+    }
+
+    Rec& rec = *it->second;
+
+    if (rec.pending) {
+        rec.pending = false;
+        return rec.pending_reason;
+    }
+
+    rec.blocked = true;
+    hand_off_locked(rec, true);
+    resume_locked(lk, rec);
+    return rec.wake_reason;
 }
 
-void Scheduler::yield() {
+void Scheduler::yield()
+{
     KThread* t = tl_current;
     if (t == nullptr) return;
 
     std::unique_lock<std::mutex> lk(g_mu);
-
-    if (g_ready.empty()) return;
-
-    auto best = std::min_element(
-        g_ready.begin(), g_ready.end(),
-        [](KThread* a, KThread* b) { return a->priority < b->priority; });
-
-    if (best == g_ready.end()) return;                 // defensive: nothing ready
-    if ((*best)->priority > t->priority) return;       // only lower-priority threads are ready
-
-    Rec& r = *g_recs[t];
-    enqueue_ready_locked(t);
-    hand_off_locked(r, true);
-    resume_locked(lk, r);
+    rotate_if_eligible_locked(lk, t);
 }
 
-void Scheduler::safe_point() {
+void Scheduler::safe_point()
+{
     KThread* t = tl_current;
-    if (t == nullptr) return;                          // no guest thread registered: no-op
+    if (t == nullptr) return;  // no guest thread registered: no-op
 
-    const auto now = std::chrono::steady_clock::now();
-    if (now - tl_slice_start < std::chrono::milliseconds(2)) return;
+    if (std::chrono::steady_clock::now() - tl_slice_start < std::chrono::milliseconds(2))
+        return;
 
     std::unique_lock<std::mutex> lk(g_mu);
-
     tl_slice_start = std::chrono::steady_clock::now();
-
-    if (g_ready.empty()) return;
-
-    auto best = std::min_element(
-        g_ready.begin(), g_ready.end(),
-        [](KThread* a, KThread* b) { return a->priority < b->priority; });
-
-    if (best == g_ready.end()) return;                 // defensive: nothing ready
-    if ((*best)->priority > t->priority) return;       // only lower-priority threads are ready
-
-    Rec& r = *g_recs[t];
-    enqueue_ready_locked(t);
-    hand_off_locked(r, true);
-    resume_locked(lk, r);
+    rotate_if_eligible_locked(lk, t);
 }
 
 void Scheduler::exit_current()
@@ -262,10 +309,15 @@ void Scheduler::exit_current()
     if (t == nullptr) return;
 
     std::unique_lock<std::mutex> lk(g_mu);
-    Rec& r = *g_recs[t];
-    r.finished = true;
+
+    auto it = g_recs.find(t);
+    assert(it != g_recs.end());
+    if (it == g_recs.end()) return;
+
+    Rec& rec = *it->second;
+    rec.finished = true;
     tl_current = nullptr;
-    hand_off_locked(r, false);
+    hand_off_locked(rec, false);
 }
 
 KThread* Scheduler::spawn(int32_t prio, int processor, std::function<void(KThread*)> body)

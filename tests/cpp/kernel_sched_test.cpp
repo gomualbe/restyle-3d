@@ -31,7 +31,7 @@ bool finishes_within(std::function<void()> scenario, std::chrono::milliseconds l
     return fut.wait_for(limit) == std::future_status::ready;
 }
 
-// Adopts a synthetic driver thread (id 0, highest priority) on the scheduler and runs `driver` as it.
+// Adopts a synthetic driver thread (id 0, lowest priority 0x3F) on the scheduler and runs `driver` as it.
 bool run_driver(std::function<void(KThread*)> driver, std::chrono::milliseconds limit) {
     Scheduler::get().reset_for_tests();
 
@@ -298,4 +298,82 @@ TEST_CASE("excl_valid cleared on switch") {
     bool ok = run_driver(driver, std::chrono::milliseconds(10000));
     CHECK(ok);
     CHECK(result->load() == 0);
+}
+
+TEST_CASE("wake before block is not lost") {
+    auto result = std::make_shared<std::atomic<uint32_t>>(0);
+    auto wakerDone = std::make_shared<std::atomic<bool>>(false);
+    auto finished = std::make_shared<std::atomic<bool>>(false);
+    auto guest = std::make_shared<KThread*>(nullptr);
+
+    auto driver = [result, wakerDone, finished, guest](KThread* self) {
+        (void)self;
+        KThread* g = Scheduler::get().spawn(0x20, 0, [result, finished](KThread*) {
+            uint32_t reason = Scheduler::get().block_current();
+            *result = reason;
+            *finished = true;
+        });
+        *guest = g;
+
+        std::thread([guest, wakerDone]() {
+            Scheduler::get().wake(*guest, 0x77);
+            *wakerDone = true;
+        }).detach();
+
+        while (!*wakerDone) {
+            std::this_thread::sleep_for(std::chrono::milliseconds(1));
+        }
+
+        while (!*finished) {
+            Scheduler::get().yield();
+        }
+    };
+
+    bool ok = run_driver(driver, std::chrono::milliseconds(10000));
+    CHECK(ok);
+    CHECK(*result == 0x77u);
+    CHECK(*finished);
+}
+
+TEST_CASE("with_kernel_lock from non-guest thread while guests run") {
+    auto counter      = std::make_shared<std::atomic<int>>(0);
+    auto finished     = std::make_shared<std::atomic<int>>(0);
+    auto nonGuestDone = std::make_shared<std::atomic<bool>>(false);
+    auto drv          = std::make_shared<KThread*>(nullptr);
+    auto sharedTouched = std::make_shared<std::atomic<int>>(0);
+
+    auto driver = [counter, finished, nonGuestDone, drv, sharedTouched](KThread* self) {
+        *drv = self;
+
+        for (int i = 0; i < 2; ++i) {
+            Scheduler::get().spawn(0x20, 0, [counter, finished, drv](KThread*) {
+                for (int n = 0; n < 1000; ++n) {
+                    Scheduler::get().yield();
+                    counter->fetch_add(1);
+                }
+                if (finished->fetch_add(1) + 1 == 2) {
+                    Scheduler::get().wake(*drv);
+                }
+            });
+        }
+
+        std::thread([sharedTouched, nonGuestDone] {
+            for (int i = 0; i < 100; ++i) {
+                Scheduler::get().with_kernel_lock([sharedTouched] { sharedTouched->fetch_add(1); });
+            }
+            nonGuestDone->store(true);
+        }).detach();
+
+        (void)Scheduler::get().block_current();
+    };
+
+    bool ok = run_driver(driver, std::chrono::milliseconds(20000));
+    CHECK(ok);
+
+    for (int i = 0; i < 5000 && !nonGuestDone->load(); ++i) {
+        std::this_thread::sleep_for(std::chrono::milliseconds(1));
+    }
+    CHECK(nonGuestDone->load());
+
+    CHECK(sharedTouched->load() == 100);
 }
