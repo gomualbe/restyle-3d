@@ -3,6 +3,7 @@
 #include <cstdlib>
 #include "fabstyle/guest_control.h"
 #include "runtime/guest_control.hpp"
+#include "runtime/kernel/scheduler.hpp"
 
 namespace {
 
@@ -59,6 +60,7 @@ extern "C" void fab_guest_stop(int kind, int exit_code, const char* msg) {
 
 extern "C" void fab_safe_point(void) {
     if (g_safe_point_hook) g_safe_point_hook();
+    fab::kern::Scheduler::get().safe_point();
 }
 
 extern "C" void fab_set_safe_point_hook(void (*hook)(void)) {

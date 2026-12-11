@@ -49,7 +49,7 @@ add_library(fabstyle_game STATIC src/game/guest.cpp src/game/screens.cpp src/gam
 target_include_directories(fabstyle_game PUBLIC include src)
 target_link_libraries(fabstyle_game PUBLIC fabstyle_runtime fabstyle_platform fab_sdl3)
 
-file(GLOB FABSTYLE_RUNTIME_SOURCES CONFIGURE_DEPENDS src/runtime/*.cpp)
+file(GLOB FABSTYLE_RUNTIME_SOURCES CONFIGURE_DEPENDS src/runtime/*.cpp src/runtime/kernel/*.cpp)
 add_library(fabstyle_runtime STATIC ${FABSTYLE_RUNTIME_SOURCES})
 target_include_directories(fabstyle_runtime PUBLIC include src)
 
@@ -61,6 +61,7 @@ add_executable(fabstyle_tests
   tests/cpp/arm_v6_vfp_test.cpp
   tests/cpp/interpreter_test.cpp
   tests/cpp/platform_test.cpp
+  tests/cpp/kernel_sched_test.cpp
   tests/cpp/arm_exec_c_check.c)
 target_include_directories(fabstyle_tests PRIVATE include src ${doctest_SOURCE_DIR})
 target_link_libraries(fabstyle_tests PRIVATE fabstyle_runtime fabstyle_platform)
