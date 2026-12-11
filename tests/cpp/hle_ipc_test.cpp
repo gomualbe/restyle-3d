@@ -557,3 +557,22 @@ TEST_CASE("service without has_command answers 0xD900182F in tolerant mode") {
     fab::kern::set_log_sink(nullptr);
     fab::hle::set_strict(true);
 }
+
+TEST_CASE("ipc response groups copy handles into one descriptor") {
+    using namespace fab::hle;
+
+    IpcResponse r(0x0001u);
+    r.set_result(0u);
+    r.add_copy_handle(0x11u);
+    r.add_copy_handle(0x12u);
+
+    uint32_t words[16] = {};
+    const uint32_t n = write_response(r, words, 16);
+
+    CHECK(n == 5u);
+    CHECK(words[0] == make_header(0x0001u, 1u, 3u)); // one normal word (result), translate = 1 descriptor + 2 handles
+    CHECK(words[1] == 0u);                           // result
+    CHECK(words[2] == 0x04000000u);                  // one copy descriptor covering 2 handles: (2-1) << 26
+    CHECK(words[3] == 0x11u);
+    CHECK(words[4] == 0x12u);
+}

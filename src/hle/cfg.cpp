@@ -111,17 +111,20 @@ void get_config_info_blk2_cmd(const fab::hle::IpcRequest& req, fab::hle::IpcResp
     const uint32_t size = req.normal[0];
     const uint32_t block = req.normal[1];
 
-    uint32_t addr = 0;
-    uint32_t buf_size = 0;
-    if (!req.buffers.empty()) {
-        addr = req.buffers[0].addr;
-        buf_size = req.buffers[0].size;
-    } else if (!fab::hle::client_static_buffer(0u, &addr, &buf_size)) {
+    const fab::hle::IpcRequest::Buf* mapped = nullptr;
+    for (const auto& buf : req.buffers) {
+        if (buf.kind >= 0x100) {
+            mapped = &buf;
+            break;
+        }
+    }
+    if (mapped == nullptr) {
         resp.set_result(0xD900182Fu);
         return;
     }
 
-    if (buf_size < size) {
+    const uint32_t addr = mapped->addr;
+    if (mapped->size < size) {
         resp.set_result(0xD900182Fu);
         return;
     }

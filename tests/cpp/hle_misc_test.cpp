@@ -107,6 +107,12 @@ static void put_static_desc(std::vector<uint32_t>& trans, uint32_t id, uint32_t 
     trans.push_back(addr);
 }
 
+static void put_mapped_desc(std::vector<uint32_t>& trans, uint32_t perm, uint32_t addr, uint32_t size)
+{
+    trans.push_back((size << 4) | 0x8u | (perm << 1));
+    trans.push_back(addr);
+}
+
 TEST_CASE("apt GetLockHandle returns a copy handle to a mutex") {
     hle_setup();
 
@@ -117,9 +123,11 @@ TEST_CASE("apt GetLockHandle returns a copy handle to a mutex") {
         if (port == 0u) return;
 
         send_ipc(port, 0x0001u, {0u}, {});
-        CHECK(resp_word(1) == 0u);          // result
-        CHECK(resp_word(3) == 0x00000000u); // copy handle descriptor
-        const uint32_t h = resp_word(4);    // copy handle
+        CHECK(resp_word(1) == 0u);            // result
+        CHECK(resp_word(2) == 0u);            // applet attributes
+        CHECK(resp_word(3) == 0u);            // APT state flags
+        CHECK(resp_word(4) == 0x00000000u);   // copy handle descriptor
+        const uint32_t h = resp_word(5);      // lock handle
         CHECK(h != 0u);
 
         auto obj = fab::kern::process_handle_table().get(h);
@@ -140,10 +148,9 @@ TEST_CASE("apt Initialize returns notify and resume events and signals resume") 
 
         send_ipc(port, 0x0002u, {0u, 0u}, {});
         CHECK(resp_word(1) == 0u);            // result
-        CHECK(resp_word(2) == 0x00000000u);   // copy handle descriptor (notify event)
+        CHECK(resp_word(2) == 0x04000000u);   // one copy descriptor covering two handles
         const uint32_t notify = resp_word(3);
-        CHECK(resp_word(4) == 0x00000000u);   // copy handle descriptor (resume event)
-        const uint32_t resume = resp_word(5);
+        const uint32_t resume = resp_word(4);
 
         auto notify_obj = std::dynamic_pointer_cast<fab::kern::KEvent>(fab::kern::process_handle_table().get(notify));
         auto resume_obj = std::dynamic_pointer_cast<fab::kern::KEvent>(fab::kern::process_handle_table().get(resume));
@@ -183,10 +190,19 @@ TEST_CASE("apt ReceiveParameter returns the wakeup once then no parameter") {
         CHECK(port != 0u);
         if (port == 0u) return;
 
-        send_ipc(port, 0x000Du, {0x101u, 0x20u}, {});   // first call
-        CHECK(resp_word(1) == 0u);                       // result success
-        CHECK(resp_word(2) == 0x101u);                   // sender: home menu applet id
-        CHECK(resp_word(3) == 1u);                       // command: Wakeup
+        MEM_WRITE32(kTls + 0x180u, 0x20u << 14);
+        MEM_WRITE32(kTls + 0x184u, kGuestBuf);
+
+        send_ipc(port, 0x000Du, {0x101u, 0x20u}, {});   // first call: ReceiveParameter
+
+        CHECK(resp_word(1) == 0u);                      // result: success
+        CHECK(resp_word(2) == 0x101u);                  // sender: home menu applet id
+        CHECK(resp_word(3) == 1u);                      // command: Wakeup
+        CHECK(resp_word(4) == 0u);                      // actual parameter size
+        CHECK(resp_word(5) == 0x00000000u);             // copy handle descriptor
+        CHECK(resp_word(6) == 0u);                      // parameter handle (none)
+        CHECK(resp_word(7) == 0x00000002u);             // static buffer descriptor: size 0, id 0
+        CHECK(resp_word(8) == kGuestBuf);               // static buffer address
 
         send_ipc(port, 0x000Du, {0x101u, 0x20u}, {});   // second call
         CHECK(resp_word(1) != 0u);                       // no parameter left
@@ -275,12 +291,12 @@ TEST_CASE("apt AppletUtility succeeds and CPU time limit round-trips") {
         send_ipc(port, 0x004Bu, {0u, 0u, 0u}, trans);   // AppletUtility
         CHECK(resp_word(1) == 0u);
 
-        send_ipc(port, 0x004Fu, {0x1Eu, 0u}, {});       // SetAppCpuTimeLimit to 30
+        send_ipc(port, 0x004Fu, {1u, 0x1Eu}, {});   // SetAppCpuTimeLimit to 30
         CHECK(resp_word(1) == 0u);
 
-        send_ipc(port, 0x0050u, {0u}, {});              // GetAppCpuTimeLimit
+        send_ipc(port, 0x0050u, {1u}, {});          // GetAppCpuTimeLimit
         CHECK(resp_word(1) == 0u);
-        CHECK(resp_word(2) == 0x1Eu);                   // returns the value set
+        CHECK(resp_word(2) == 0x1Eu);               // returns the percent set
     }, std::chrono::milliseconds(2000));
 
     CHECK(finished);
@@ -297,7 +313,7 @@ TEST_CASE("cfg GetConfigInfoBlk2 language block is Japanese") {
 
         MEM_WRITE8(kGuestBuf, 0xAAu);
         std::vector<uint32_t> trans;
-        put_static_desc(trans, 0u, kGuestBuf, 4u);
+        put_mapped_desc(trans, 2u, kGuestBuf, 4u);
         send_ipc(port, 0x0001u, {4u, 0x000A0002u}, trans);   // GetConfigInfoBlk2, size 4, block language
         CHECK(resp_word(1) == 0u);
         CHECK(MEM_READ8(kGuestBuf) == 0u);                  // 0 = Japanese
@@ -324,7 +340,7 @@ TEST_CASE("cfg username block is UTF-16 from config.ini") {
         if (port == 0u) return;
 
         std::vector<uint32_t> trans;
-        put_static_desc(trans, 0u, kGuestBuf, 0x20u);
+        put_mapped_desc(trans, 2u, kGuestBuf, 0x20u);
         send_ipc(port, 0x0001u, {0x20u, 0x000A0000u}, trans);   // GetConfigInfoBlk2, username block
 
         CHECK(resp_word(1) == 0u);
@@ -364,7 +380,7 @@ TEST_CASE("cfg GetConfigInfoBlk2 zero-fills blocks without a value") {
         if (port == 0u) return;
 
         std::vector<uint32_t> trans;
-        put_static_desc(trans, 0u, kGuestBuf, 8u);
+        put_mapped_desc(trans, 2u, kGuestBuf, 8u);
         send_ipc(port, 0x0001u, {8u, 0x00070001u}, trans);   // GetConfigInfoBlk2, sound mode block, size 8
 
         CHECK(resp_word(1) == 0u);
@@ -509,7 +525,7 @@ TEST_CASE("dsp RecvData returns no data and RecvDataIsReady reports ready") {
 
         send_ipc(port, 0x0001u, {0u}, {});   // RecvData
         CHECK(resp_word(1) == 0u);
-        CHECK(resp_word(2) == 0u);           // no data value
+        CHECK(resp_word(2) == 1u);           // data started (matches LoadComponent loaded)
 
         send_ipc(port, 0x0002u, {0u}, {});   // RecvDataIsReady
         CHECK(resp_word(1) == 0u);
@@ -528,4 +544,26 @@ TEST_CASE("misc services register under their 3DS port names") {
         CHECK(fab::hle::ipc_connect(name, &port) == 0u);
         CHECK(port != 0u);
     }
+}
+
+TEST_CASE("cfg GetConfigInfoBlk2 rejects a static buffer descriptor") {
+    hle_setup();
+
+    MEM_WRITE8(kGuestBuf, 0xAAu);
+
+    bool finished = run_as_driver([&](fab::kern::KThread*) {
+        uint32_t port = 0;
+        fab::hle::ipc_connect("cfg:u", &port);
+        CHECK(port != 0u);
+        if (port == 0u) return;
+
+        std::vector<uint32_t> trans;
+        put_static_desc(trans, 0u, kGuestBuf, 4u);
+
+        send_ipc(port, 0x0001u, {4u, 0x000A0002u}, trans);   // GetConfigInfoBlk2 with a static buffer: not the real ABI
+        CHECK(resp_word(1) != 0u);                           // rejected
+        CHECK(MEM_READ8(kGuestBuf) == 0xAAu);                // buffer untouched
+    }, std::chrono::milliseconds(2000));
+
+    CHECK(finished);
 }

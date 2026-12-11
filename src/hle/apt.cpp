@@ -17,8 +17,9 @@ void get_lock_handle_cmd(fab::hle::IpcResponse& resp)
     auto mutex = std::make_shared<fab::kern::KMutex>();
     const uint32_t h = fab::kern::process_handle_table().add(mutex);
     resp.set_result(0u);
-    resp.add_value(0u);
-    resp.add_copy_handle(h);
+    resp.add_value(0u);      // applet attributes
+    resp.add_value(0u);      // APT state flags
+    resp.add_copy_handle(h); // lock handle
 }
 
 void initialize_cmd(fab::hle::IpcResponse& resp) {
@@ -44,8 +45,16 @@ void receive_parameter_cmd(fab::hle::IpcResponse& resp, bool& wakeup_pending, bo
     }
 
     resp.set_result(0u);
-    resp.add_value(0x101u);  // sender: home menu applet id
-    resp.add_value(1u);      // command: Wakeup
+    resp.add_value(0x101u);   // sender: home menu applet id
+    resp.add_value(1u);       // command: Wakeup
+    resp.add_value(0u);       // actual parameter size
+    resp.add_copy_handle(0u); // parameter handle: none
+
+    uint32_t buf_addr = 0u;
+    uint32_t buf_size = 0u;
+    (void)fab::hle::client_static_buffer(0u, &buf_addr, &buf_size); // the SDK's static buffer 0 address from TLS
+
+    resp.add_static_buffer(0u, buf_addr, 0u); // static buffer descriptor, size 0, id 0
 
     if (consume) {
         wakeup_pending = false;
@@ -109,7 +118,7 @@ public:
                 resp.set_result(0u);
                 break;
             case 0x004Fu:
-                cpu_limit_ = req.normal.empty() ? 0u : req.normal[0];
+                cpu_limit_ = (req.normal.size() < 2) ? 0u : req.normal[1];
                 resp.set_result(0u);
                 break;
             case 0x0050u:

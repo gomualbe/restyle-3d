@@ -48,9 +48,9 @@ public:
 
     void handle(const fab::hle::IpcRequest& req, fab::hle::IpcResponse& resp) override {
         switch (req.cmd_id) {
-            case 0x0001u: // RecvData: no data
+            case 0x0001u:
                 resp.set_result(0u);
-                resp.add_value(0u);
+                resp.add_value(1u); // data started, matches LoadComponent loaded
                 break;
 
             case 0x0002u: // RecvDataIsReady: ready

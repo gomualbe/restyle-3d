@@ -30,10 +30,15 @@ uint32_t write_response(const IpcResponse& resp, uint32_t* words, uint32_t count
     const auto& static_buffers = resp.static_buffers();
 
     const uint32_t normal = 1u + static_cast<uint32_t>(values.size());
-    const uint32_t translate =
-        2u * static_cast<uint32_t>(copy_handles.size()) +
-        2u * static_cast<uint32_t>(move_handles.size()) +
-        2u * static_cast<uint32_t>(static_buffers.size());
+
+    uint32_t translate = 0u;
+    if (!copy_handles.empty()) {
+        translate += 1u + static_cast<uint32_t>(copy_handles.size());
+    }
+    if (!move_handles.empty()) {
+        translate += 1u + static_cast<uint32_t>(move_handles.size());
+    }
+    translate += 2u * static_cast<uint32_t>(static_buffers.size());
 
     const uint32_t total = 1u + normal + translate;
     if (count < total) {
@@ -47,13 +52,17 @@ uint32_t write_response(const IpcResponse& resp, uint32_t* words, uint32_t count
     for (const uint32_t v : values) {
         words[i++] = v;
     }
-    for (const uint32_t h : copy_handles) {
-        words[i++] = 0x00000000u;
-        words[i++] = h;
+    if (!copy_handles.empty()) {
+        words[i++] = (static_cast<uint32_t>(copy_handles.size()) - 1u) << 26;
+        for (const uint32_t h : copy_handles) {
+            words[i++] = h;
+        }
     }
-    for (const uint32_t h : move_handles) {
-        words[i++] = 0x00000010u;
-        words[i++] = h;
+    if (!move_handles.empty()) {
+        words[i++] = 0x00000010u | ((static_cast<uint32_t>(move_handles.size()) - 1u) << 26);
+        for (const uint32_t h : move_handles) {
+            words[i++] = h;
+        }
     }
     for (const auto& b : static_buffers) {
         words[i++] = (b.size << 14) | (b.id << 10) | 0x2u;
