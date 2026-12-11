@@ -187,8 +187,14 @@ void adopted_entry(CPUContext* c) {
     main_thread.id = 1;
     main_thread.priority = 0x30;
     main_thread.processor = 0;
+
+    // The guest must run on the KThread's own CPUContext, so adopt a copy of
+    // the incoming context into it before switching to that thread.
+    main_thread.ctx = *c;
+
     fab::kern::Scheduler::get().adopt_current(&main_thread);
-    g_real_entry(c);
+
+    g_real_entry(&main_thread.ctx);
 }
 
 void log_line(const std::string& line, fab::FrameLoop* loop) {
