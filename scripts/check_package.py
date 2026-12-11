@@ -12,6 +12,7 @@ import argparse
 import hashlib
 import os
 import stat
+import sys
 import zipfile
 from pathlib import Path
 
@@ -124,11 +125,31 @@ def scan(target: Path, hashes: set[str]) -> dict[str, list[str]]:
     return result
 
 
+def target_error(target: Path) -> str | None:
+    """Return None if target is an existing directory or .zip file, else an error message."""
+    try:
+        if target.is_dir():
+            return None
+        if target.is_file() and target.suffix.lower() == ".zip":
+            return None
+    except OSError:
+        pass
+    return f"error: {target} is not an existing directory or .zip file"
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("target", type=Path)
     parser.add_argument("--repo-root", type=Path, default=REPO)
     args = parser.parse_args(argv)
+
+    err = target_error(args.target)
+    if err:
+        print(err, file=sys.stderr)
+        return 2
+    if next(iter(iter_files(args.target)), None) is None:
+        print(f"error: nothing to scan in {args.target}", file=sys.stderr)
+        return 2
 
     hashes = local_hashes([args.repo_root / "original_assets", args.repo_root / "mods"])
     offenders = scan(args.target, hashes)

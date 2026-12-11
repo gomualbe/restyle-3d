@@ -13,6 +13,7 @@ import json
 import os
 import re
 import shutil
+import subprocess
 import sys
 import zipfile
 from dataclasses import dataclass
@@ -208,6 +209,16 @@ def assemble(build: Path, out: Path, version: str, src: Sources) -> Path:
     return pkg
 
 
+def run_guard(pkg: Path) -> int:
+    return subprocess.run(
+        [sys.executable, "-I", str(Path(__file__).with_name("check_package.py")), str(pkg)]
+    ).returncode
+
+
+def zip_within_limit(zip_path: Path, limit: int = 500 * 1024 * 1024) -> bool:
+    return zip_path.stat().st_size <= limit
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Build and package fabstyle.")
     parser.add_argument("--build", type=Path, required=True, help="Build directory")
@@ -224,6 +235,13 @@ def main(argv: list[str] | None = None) -> int:
 
     pkg = assemble(args.build, args.out, version, default_sources(REPO))
     zip_file = args.out / f"{pkg.name}.zip"
+
+    if run_guard(pkg) != 0 or run_guard(zip_file) != 0:
+        print("error: leak guard rejected the package", file=sys.stderr)
+        return 1
+    if not zip_within_limit(zip_file):
+        print("error: zip is over 500 MiB", file=sys.stderr)
+        return 1
 
     print(f"package: {pkg}")
     print(f"zip: {zip_file} {zip_file.stat().st_size} bytes")

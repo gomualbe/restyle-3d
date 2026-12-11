@@ -19,7 +19,7 @@
 
 #include "launcher/commands.hpp"
 #include "launcher/process.hpp"
-#include "launcher/utf8path.hpp"
+#include "platform/utf8path.hpp"
 #include "launcher/wizard.hpp"
 #include "platform/paths.hpp"
 #include "platform/config.hpp"

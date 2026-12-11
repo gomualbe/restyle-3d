@@ -24,6 +24,7 @@
 #include "game/window.hpp"
 #include "platform/config.hpp"
 #include "platform/paths.hpp"
+#include "platform/utf8path.hpp"
 #include "runtime/loader.hpp"
 #include "runtime/memory.hpp"
 
@@ -44,12 +45,13 @@ struct Options {
     bool trace = false;
 };
 
+// argv is UTF-8: SDL_main.h's WinMain wrapper converts the wide command line (see SDL_RunApp).
 bool parse_args(int argc, char** argv, Options& o) {
     for (int i = 1; i < argc; ++i) {
         const std::string a = argv[i];
-        if (a == "--data" && i + 1 < argc) o.data = argv[++i];
-        else if (a == "--assets" && i + 1 < argc) o.assets = argv[++i];
-        else if (a == "--code" && i + 1 < argc) o.code = argv[++i];
+        if (a == "--data" && i + 1 < argc) o.data = fab::path_from_utf8(argv[++i]);
+        else if (a == "--assets" && i + 1 < argc) o.assets = fab::path_from_utf8(argv[++i]);
+        else if (a == "--code" && i + 1 < argc) o.code = fab::path_from_utf8(argv[++i]);
         else if (a == "--headless") o.headless = true;
         else if (a == "--trace-calls") o.trace = true;
         else return false;
@@ -73,8 +75,8 @@ bool read_file(const fs::path& path, std::vector<uint8_t>& out) {
 // Loads the guest image into g_ctx and returns the entry function, or nullptr after printing why.
 GuestFunc boot_guest(const fs::path& assets, const std::optional<fs::path>& code_override) {
     fab::ExHeaderInfo eh{};
-    if (!fab::load_exheader((assets / "exheader.json").string(), eh)) {
-        std::fprintf(stderr, "error: cannot read %s\n", (assets / "exheader.json").string().c_str());
+    if (!fab::load_exheader(assets / "exheader.json", eh)) {
+        std::fprintf(stderr, "error: cannot read %s\n", fab::path_to_utf8(assets / "exheader.json").c_str());
         return nullptr;
     }
 #ifdef FAB_CODE_FILE
@@ -85,7 +87,7 @@ GuestFunc boot_guest(const fs::path& assets, const std::optional<fs::path>& code
     const fs::path code_path = fab::resolve_code_path(exe_dir(), code_override, fallback);
     std::vector<uint8_t> code;
     if (!read_file(code_path, code)) {
-        std::fprintf(stderr, "error: cannot read %s\n", code_path.string().c_str());
+        std::fprintf(stderr, "error: cannot read %s\n", fab::path_to_utf8(code_path).c_str());
         return nullptr;
     }
     if (!fab::mem_init()) return nullptr;
@@ -125,7 +127,7 @@ int main(int argc, char** argv) {
 
     fab::Config cfg;
     if (!fab::load_config(dirs.config_file, cfg))
-        std::fprintf(stderr, "warning: cannot read %s, using defaults\n", dirs.config_file.string().c_str());
+        std::fprintf(stderr, "warning: cannot read %s, using defaults\n", fab::path_to_utf8(dirs.config_file).c_str());
 
     fab_trace_calls = opt.trace ? 1 : 0;
     GuestFunc entry = boot_guest(assets, opt.code);

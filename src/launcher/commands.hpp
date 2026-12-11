@@ -1,4 +1,4 @@
-// Maps wizard Commands to child process argv (UTF-8 strings, see utf8path.hpp).
+// Maps wizard Commands to child process argv (UTF-8 strings, see platform/utf8path.hpp).
 #pragma once
 
 #include <filesystem>

@@ -1,6 +1,7 @@
 #include "runtime/loader.hpp"
 #include <cstdint>
 #include <cstring>
+#include <filesystem>
 #include <fstream>
 #include <iterator>
 #include "fabstyle/mem.h"
@@ -43,7 +44,7 @@ bool json_num_after(const std::string& s, size_t from, const char* key, uint32_t
 
 namespace fab {
 
-bool load_exheader(const std::string& path, ExHeaderInfo& out)
+bool load_exheader(const std::filesystem::path& path, ExHeaderInfo& out)
 {
     std::ifstream in(path, std::ios::binary);
     if (!in) return false;

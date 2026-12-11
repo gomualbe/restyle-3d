@@ -1,5 +1,6 @@
 #pragma once
 #include <cstdint>
+#include <filesystem>
 #include <string>
 #include <vector>
 #include "fabstyle/cpu_context.h"
@@ -15,7 +16,7 @@ struct ExHeaderInfo {
 };
 
 // Reads the fields above from the exheader JSON file at `path`.
-bool load_exheader(const std::string& path, ExHeaderInfo& out);
+bool load_exheader(const std::filesystem::path& path, ExHeaderInfo& out);
 
 // Maps and copies text, rodata and data (file offset = VA - text_addr), zeroes BSS right after
 // .data, maps the stack and the TLS page, and sets ctx.r[13], ctx.tls and ctx.r[15].

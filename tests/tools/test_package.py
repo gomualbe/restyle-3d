@@ -11,9 +11,10 @@ REPO = Path(__file__).resolve().parents[2]
 
 
 def load_script(name: str):
-    spec = importlib.util.spec_from_file_location(name, REPO / "scripts" / f"{name}.py")
+    modname = f"_fab_scripts_{name}"
+    spec = importlib.util.spec_from_file_location(modname, REPO / "scripts" / f"{name}.py")
     mod = importlib.util.module_from_spec(spec)
-    sys.modules[name] = mod
+    sys.modules[modname] = mod
     spec.loader.exec_module(mod)
     return mod
 
@@ -269,6 +270,8 @@ def test_package_layout_and_notices(tmp_path):
         "MINGW LICENSE",
         "BSD3 LICENSE TEXT",
         "LLVM LICENSE TEXT",
+        "ZLIB LICENSE",
+        "MIT LICENSE",
     ):
         assert text in notices, f"missing license text: {text}"
 
@@ -333,3 +336,35 @@ def test_python_embed_can_import_tools(tmp_path):
     )
     assert result.returncode == 0, result.stderr
     assert "ok" in result.stdout
+
+
+def test_check_missing_path_exits_2(tmp_path, capsys):
+    rc = load_check().main([str(tmp_path / "does-not-exist"), "--repo-root", str(tmp_path / "empty")])
+
+    captured = capsys.readouterr()
+
+    assert rc == 2
+    assert "does-not-exist" in captured.err
+    assert captured.out == ""
+
+
+def test_check_unsupported_file_exits_2(tmp_path, capsys):
+    target = tmp_path / "FabStyle.7z"
+    target.write_bytes(b"7z\xbc\xaf\x27\x1c")
+
+    rc = load_check().main([str(target), "--repo-root", str(tmp_path / "empty")])
+
+    captured = capsys.readouterr()
+    assert rc == 2
+    assert "FabStyle.7z" in captured.err
+
+
+def test_check_empty_dir_exits_2(tmp_path, capsys):
+    empty = tmp_path / "empty_pkg"
+    empty.mkdir()
+
+    rc = load_check().main([str(empty), "--repo-root", str(tmp_path / "empty")])
+
+    captured = capsys.readouterr()
+    assert rc == 2
+    assert "nothing to scan" in captured.err
