@@ -275,25 +275,6 @@ void svc_clear_timer(CPUContext* c) {
 
 
 
-// SVC 0x20 UnmapMemoryBlock: r0 = handle, r1 = address
-void svc_unmap_memory_block(CPUContext* c) {
-    const uint32_t handle = c->r[0];
-    const uint32_t addr   = c->r[1];
-    auto obj = process_handle_table().get(handle);
-    auto* shm = dynamic_cast<KSharedMemory*>(obj.get());
-    if (shm == nullptr) {
-        c->r[0] = kErrInvalidHandle;
-        return;
-    }
-    if (addr != shm->addr()) {
-        c->r[0] = kErrOutOfRange;
-        return;
-    }
-    if (fab::mem_is_mapped(addr)) {
-        fab::mem_unmap(addr, shm->size());
-    }
-    c->r[0] = 0;
-}
 
 // SVC 0x21 CreateAddressArbiter: no inputs
 void svc_create_address_arbiter(CPUContext* c) {
@@ -525,19 +506,6 @@ void svc_set_timer(CPUContext* c) {
     c->r[0] = 0;
 }
 
-// SVC 0x1E CreateMemoryBlock: r0 = other permission, r1 = address, r2 = size, r3 = my permission. Out: r1 = handle.
-void svc_create_memory_block(CPUContext* c) {
-    const uint32_t addr = c->r[1];
-    const uint32_t size = c->r[2];
-    if (size == 0u || (size & 0xFFFu) != 0u || (addr & 0xFFFu) != 0u) {
-        c->r[0] = kErrOutOfRange;
-        return;
-    }
-    auto shm = std::make_shared<KSharedMemory>(addr, size, c->r[3], c->r[0]);
-    const uint32_t h = process_handle_table().add(shm);
-    c->r[0] = 0u;
-    c->r[1] = h;
-}
 
 // SVC 0x22 ArbitrateAddress: r0 = handle, r1 = address, r2 = type, r3 = value, r4 = timeout low, r5 = timeout high.
 void svc_arbitrate_address(CPUContext* c) {
@@ -628,23 +596,79 @@ void svc_query_memory(CPUContext* c) {
 
 namespace {
 
+
+}  // namespace
+
+namespace {
+
+// Maps a shared block at addr (or confirms it is already mapped there). Returns a result code; never stops.
+// Blocks created without an address have no guest mapping until the first successful map.
+uint32_t map_shared_memory(KSharedMemory& shm, uint32_t addr) {
+  const uint32_t guest = shm.guest_addr();
+  if (guest != 0u) {
+    return (addr == 0u || addr == guest) ? 0u : kErrOutOfRange;
+  }
+
+  if (addr == 0u || (addr & 0xFFFu) != 0u) {
+    return kErrOutOfRange;
+  }
+
+  if (!fab::mem_is_mapped(addr)) {
+    fab::mem_map(addr, shm.size(), true);
+  }
+
+  shm.set_guest_addr(addr);
+  return 0u;
+}
+
+// SVC 0x1E CreateMemoryBlock: r0 = other permission, r1 = address (0 = unmapped block), r2 = size, r3 = my permission. Out: r1 = handle.
+void svc_create_memory_block(CPUContext* c) {
+    const uint32_t addr = c->r[1];
+    const uint32_t size = c->r[2];
+    if (size == 0u || (size & 0xFFFu) != 0u || (addr & 0xFFFu) != 0u) {
+        c->r[0] = kErrOutOfRange;
+        return;
+    }
+
+    auto shm = std::make_shared<KSharedMemory>(addr, size, c->r[3], c->r[0]);
+    if (addr != 0u) {
+        const uint32_t r = map_shared_memory(*shm, addr);
+        if (r != 0u) {
+            c->r[0] = r;
+            return;
+        }
+    }
+
+    const uint32_t h = process_handle_table().add(shm);
+    c->r[0] = 0u;
+    c->r[1] = h;
+}
+
 // SVC 0x1F MapMemoryBlock: r0 = handle, r1 = address (0 = the block's own address), r2 = my perm, r3 = other perm.
-// TODO(Task 4): mapping a block at a second guest address needs host-side aliasing of the same backing
-// memory; only the block's own address is supported for now.
 void svc_map_memory_block(CPUContext* c) {
-    auto entry = process_handle_table().get(c->r[0]);
-    auto shm = std::dynamic_pointer_cast<KSharedMemory>(entry);
+    auto shm = dynamic_pointer_cast<KSharedMemory>(process_handle_table().get(c->r[0]));
     if (!shm) {
         c->r[0] = kErrInvalidHandle;
         return;
     }
-    const uint32_t addr = (c->r[1] == 0u) ? shm->addr() : c->r[1];
-    if (addr != shm->addr()) {
+    c->r[0] = map_shared_memory(*shm, c->r[1]);
+}
+
+// SVC 0x20 UnmapMemoryBlock: r0 = handle, r1 = address.
+void svc_unmap_memory_block(CPUContext* c) {
+    auto shm = std::dynamic_pointer_cast<KSharedMemory>(process_handle_table().get(c->r[0]));
+    if (!shm) {
+        c->r[0] = kErrInvalidHandle;
+        return;
+    }
+    const uint32_t guest = shm->guest_addr();
+    if (guest == 0u || c->r[1] != guest) {
         c->r[0] = kErrOutOfRange;
         return;
     }
-    if (!fab::mem_is_mapped(addr)) fab::mem_map(addr, shm->size(), true);
-    c->r[0] = 0;
+    if (fab::mem_is_mapped(guest)) fab::mem_unmap(guest, shm->size());
+    shm->set_guest_addr(0u);
+    c->r[0] = 0u;
 }
 
 }  // namespace

@@ -684,3 +684,58 @@ TEST_CASE("map memory block with address zero maps the block at its own address"
         CHECK(fab::mem_is_mapped(0x08200000u));
     }));
 }
+
+TEST_CASE("shared block created without address maps at caller address and rejects a second address") {
+    setup_guest();
+
+    CPUContext b{};
+    b.r[0] = 3u;      // other perms
+    b.r[1] = 0u;      // no guest mapping
+    b.r[2] = 0x1000u; // size
+    b.r[3] = 3u;      // my perms
+    svc(b, 0x1E);     // CreateMemoryBlock
+    CHECK(b.r[0] == 0);
+
+    const uint32_t h = b.r[1];
+    auto shm = std::dynamic_pointer_cast<KSharedMemory>(process_handle_table().get(h));
+    const bool have_shm = shm != nullptr;
+    REQUIRE(have_shm);
+    CHECK(shm->guest_addr() == 0u); // created without an address map
+
+    CPUContext m{};
+    m.r[0] = h;
+    m.r[1] = 0x10002000u;
+    m.r[2] = 3u;
+    m.r[3] = 3u;
+    svc(m, 0x1F);     // MapMemoryBlock
+    CHECK(m.r[0] == 0);
+    CHECK(shm->guest_addr() == 0x10002000u);
+    CHECK(fab::mem_is_mapped(0x10002000u));
+
+    MEM_WRITE32(0x10002000u, 0xCAFEBABEu);
+    CHECK(MEM_READ32(shm->guest_addr()) == 0xCAFEBABEu);
+
+    CPUContext m2{};
+    m2.r[0] = h;
+    m2.r[1] = 0x10003000u; // second address must be rejected
+    m2.r[2] = 3u;
+    m2.r[3] = 3u;
+    svc(m2, 0x1F);
+    CHECK(m2.r[0] == 0xD8E007FDu);
+    CHECK(shm->guest_addr() == 0x10002000u);
+
+    CPUContext m3{}; // remapping the same address succeeds
+    m3.r[0] = h;
+    m3.r[1] = 0x10002000u;
+    svc(m3, 0x1F);
+    CHECK(m3.r[0] == 0);
+}
+
+TEST_CASE("kernel-side shared block helper starts unmapped") {
+    auto hle = create_shared_memory(0x1000u, 3u, 3u);
+    const bool have_hle = hle != nullptr;
+    REQUIRE(have_hle);
+    CHECK(hle->guest_addr() == 0u);
+    CHECK(hle->size() == 0x1000u);
+    CHECK(!create_shared_memory(0x1001u, 3u, 3u));
+}

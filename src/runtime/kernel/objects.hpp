@@ -126,12 +126,16 @@ public:
     constexpr uint32_t size() const { return size_; }
     constexpr uint32_t owner_perms() const { return owner_perms_; }
     constexpr uint32_t other_perms() const { return other_perms_; }
+    // Guest address the block is mapped at; 0 while unmapped (creator address 0).
+    uint32_t guest_addr() const { return guest_addr_; }
+    void set_guest_addr(uint32_t a) { guest_addr_ = a; }
 
 private:
     uint32_t addr_;
     uint32_t size_;
     uint32_t owner_perms_;
     uint32_t other_perms_;
+    uint32_t guest_addr_ = 0;
 };
 
 class KThreadObject : public KObject {

@@ -65,6 +65,14 @@ void signal_and_yield(const std::function<void()>& fn);
 // Disarms `timer`; caller must already hold the kernel lock.
 void timer_cancel_locked(KTimer& timer);
 
+/// Creates a shared-memory block with no guest creator mapping (creator address 0).
+/// HLE services create blocks with no guest address; MapMemoryBlock later maps them.
+/// Returns nullptr if size is zero or not page-aligned.
+inline std::shared_ptr<KSharedMemory> create_shared_memory(uint32_t size, uint32_t owner_perms, uint32_t other_perms) {
+    if (size == 0u || (size & 0xFFFu) != 0u) return nullptr;
+    return std::make_shared<KSharedMemory>(0u, size, owner_perms, other_perms);
+}
+
 }  // namespace fab::kern
 
 #endif  // FABSTYLE_RUNTIME_KERNEL_HANDLES_HPP
