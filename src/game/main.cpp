@@ -132,5 +132,5 @@ int main(int argc, char** argv) {
     fab::GuestRunner runner;
     runner.start(g_ctx, entry);
     if (opt.headless) return run_headless(runner);
-    return run_window(cfg, runner);
+    return run_window(cfg, runner, dirs.config_file, exe_dir());
 }

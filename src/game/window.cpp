@@ -14,8 +14,53 @@
 #include "game/screens.hpp"
 #include "game/window.hpp"
 #include "platform/config.hpp"
+#include "ui/settings_ui.hpp"
 
 namespace {
+
+// Applies window mode, size and vsync from the config; called after a Video change.
+void apply_video_config(SDL_Window* win, SDL_Renderer* ren, const fab::VideoConfig& v) {
+    if (!win || !ren) return;
+
+    switch (v.window_mode) {
+        case fab::WindowMode::Fullscreen:
+            SDL_SetWindowFullscreen(win, true);
+            break;
+        case fab::WindowMode::Borderless:
+            SDL_SetWindowFullscreen(win, false);
+            SDL_SetWindowBordered(win, false);
+            SDL_SetWindowSize(win, v.width, v.height);
+            break;
+        case fab::WindowMode::Windowed:
+            SDL_SetWindowFullscreen(win, false);
+            SDL_SetWindowBordered(win, true);
+            SDL_SetWindowSize(win, v.width, v.height);
+            break;
+    }
+
+    SDL_SetRenderVSync(ren, v.vsync ? 1 : 0);
+}
+
+// Folds one SDL event into the overlay input. The caller clears the *_pressed flags each frame.
+void track_overlay_event(const SDL_Event& e, fab::OverlayInput& oi) {
+    if (e.type == SDL_EVENT_KEY_DOWN && !e.key.repeat && e.key.scancode == SDL_SCANCODE_ESCAPE) {
+        oi.esc_pressed = true;
+    }
+    if (e.type == SDL_EVENT_KEY_DOWN && !e.key.repeat && e.key.scancode == SDL_SCANCODE_F1) {
+        oi.f1_pressed = true;
+    }
+    if (e.type == SDL_EVENT_GAMEPAD_BUTTON_DOWN && e.gbutton.button == SDL_GAMEPAD_BUTTON_GUIDE) {
+        oi.guide_pressed = true;
+    }
+    if ((e.type == SDL_EVENT_GAMEPAD_BUTTON_DOWN || e.type == SDL_EVENT_GAMEPAD_BUTTON_UP) &&
+        e.gbutton.button == SDL_GAMEPAD_BUTTON_BACK) {
+        oi.select_held = e.gbutton.down;
+    }
+    if ((e.type == SDL_EVENT_GAMEPAD_BUTTON_DOWN || e.type == SDL_EVENT_GAMEPAD_BUTTON_UP) &&
+        e.gbutton.button == SDL_GAMEPAD_BUTTON_START) {
+        oi.start_held = e.gbutton.down;
+    }
+}
 
 std::string status_text(const fab::GuestStatus& st) {
     switch (st.state) {
@@ -79,7 +124,8 @@ fab::PadInfo pad_info_for(const PadMap& pads, SDL_JoystickID id) {
 
 }  // namespace
 
-int run_window(const fab::Config& cfg, fab::GuestRunner& runner) {
+int run_window(fab::Config& cfg, fab::GuestRunner& runner, const std::filesystem::path& config_file,
+               const std::filesystem::path& notices_dir) {
     if (!SDL_Init(SDL_INIT_VIDEO | SDL_INIT_GAMEPAD)) {
         std::fprintf(stderr, "error: SDL_Init failed: %s\n", SDL_GetError());
         return 1;
@@ -106,30 +152,70 @@ int run_window(const fab::Config& cfg, fab::GuestRunner& runner) {
     PadMap pads;
     mapper.set_pad_info([&pads](SDL_JoystickID id) { return pad_info_for(pads, id); });
 
+    fab::SettingsContext settings;
+    settings.cfg = &cfg;
+    settings.input = &mapper;
+    settings.in_game = true;
+    settings.config_file = config_file;
+    settings.notices_dir = notices_dir;
+    fab::OverlayChord chord;
+    fab::OverlayInput overlay_in;
+    bool overlay_open = false;
+    int exit_code = 0;
+
     bool quit = false;
     Uint64 last_ns = SDL_GetTicksNS();
     while (!quit) {
+        const Uint64 now_ns = SDL_GetTicksNS();
+        const double dt = (double)(now_ns - last_ns) / 1e9;
+        last_ns = now_ns;
+
+        overlay_in.esc_pressed = false;
+        overlay_in.f1_pressed = false;
+        overlay_in.guide_pressed = false;
         SDL_Event e;
         while (SDL_PollEvent(&e)) {
             ImGui_ImplSDL3_ProcessEvent(&e);
             if (e.type == SDL_EVENT_QUIT) quit = true;
             if (e.type == SDL_EVENT_GAMEPAD_ADDED) open_pad(pads, e.gdevice.which);
             if (e.type == SDL_EVENT_GAMEPAD_REMOVED) close_pad(pads, e.gdevice.which);
+            track_overlay_event(e, overlay_in);
             mapper.on_event(e);
         }
+
+        if (fab::overlay_toggle_requested(chord, overlay_in, dt)) {
+            overlay_open = !overlay_open;
+            fab::set_overlay_guest_paused(runner, overlay_open);
+        }
+        // Gamepad and keyboard navigation only while the overlay is open.
+        ImGuiIO& io = ImGui::GetIO();
+        const int nav = ImGuiConfigFlags_NavEnableGamepad | ImGuiConfigFlags_NavEnableKeyboard;
+        if (overlay_open) io.ConfigFlags = static_cast<ImGuiConfigFlags>(io.ConfigFlags | nav);
+        else io.ConfigFlags = static_cast<ImGuiConfigFlags>(io.ConfigFlags & ~nav);
+
         ImGui_ImplSDLRenderer3_NewFrame();
         ImGui_ImplSDL3_NewFrame();
         ImGui::NewFrame();
         const fab::GuestStatus st = runner.status();
         draw_status(st);
+        if (overlay_open) {
+            const fab::SettingsResult r = fab::draw_settings(settings);
+            if (r == fab::SettingsResult::Closed) {
+                overlay_open = false;
+                fab::set_overlay_guest_paused(runner, false);
+            } else if (r == fab::SettingsResult::Applied) {
+                apply_video_config(win, ren, cfg.video);
+            } else if (r == fab::SettingsResult::RestartRequired) {
+                exit_code = 3;  // the launcher rebuilds and restarts
+                quit = true;
+            }
+        }
         ImGui::Render();
 
         int w = 0, h = 0;
         SDL_GetWindowSize(win, &w, &h);
         mapper.set_window(cfg.video.layout, w, h);
-        const Uint64 now_ns = SDL_GetTicksNS();
-        mapper.tick((double)(now_ns - last_ns) / 1e9);
-        last_ns = now_ns;
+        mapper.tick(dt);
         const fab::ScreenRects rc = fab::layout_screens(cfg.video.layout, w, h);
         SDL_SetRenderDrawColor(ren, 0x30, 0x30, 0x30, 0xFF);
         SDL_RenderClear(ren);
@@ -149,5 +235,5 @@ int run_window(const fab::Config& cfg, fab::GuestRunner& runner) {
     for (auto& kv : pads) SDL_CloseGamepad(kv.second);
     pads.clear();
     SDL_Quit();
-    return 0;
+    return exit_code;
 }

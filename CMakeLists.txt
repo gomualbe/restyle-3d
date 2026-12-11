@@ -74,6 +74,18 @@ target_include_directories(game_shell_tests PRIVATE include src ${doctest_SOURCE
 target_link_libraries(game_shell_tests PRIVATE fabstyle_game)
 add_test(NAME game_shell_tests COMMAND game_shell_tests)
 
+# Shared UI (settings overlay, button glyphs): used by the game now and by the launcher later.
+add_library(fabstyle_ui STATIC src/ui/glyphs.cpp src/ui/settings_ui.cpp)
+target_include_directories(fabstyle_ui PUBLIC src)
+target_link_libraries(fabstyle_ui PUBLIC fabstyle_game fabstyle_platform fab_imgui)
+
+add_executable(settings_ui_tests
+  tests/cpp/test_main.cpp
+  tests/cpp/settings_ui_test.cpp)
+target_include_directories(settings_ui_tests PRIVATE include src ${doctest_SOURCE_DIR})
+target_link_libraries(settings_ui_tests PRIVATE fabstyle_ui)
+add_test(NAME settings_ui_tests COMMAND settings_ui_tests)
+
 # Test-only DLL for the unicorn differential oracle (tests/tools/test_arm_oracle.py).
 add_library(fabstyle_armtest SHARED tests/cpp/armtest_dll.cpp)
 target_include_directories(fabstyle_armtest PRIVATE include src)
@@ -147,7 +159,7 @@ if(EXISTS "${FAB_ASSETS}/exefs/code.bin" AND EXISTS "${FAB_ASSETS}/exheader.json
     add_executable(FabStyleGame_${v} src/game/main.cpp src/game/window.cpp ${FAB_GEN_SRCS})
     add_dependencies(FabStyleGame_${v} fab_gen_${v})
     target_include_directories(FabStyleGame_${v} PRIVATE include src ${G})
-    target_link_libraries(FabStyleGame_${v} PRIVATE fabstyle_game fab_imgui fab_sdl3
+    target_link_libraries(FabStyleGame_${v} PRIVATE fabstyle_ui fabstyle_game fab_imgui fab_sdl3
                           fabstyle_runtime fabstyle_platform)
     if(v STREQUAL "en")
       target_compile_definitions(FabStyleGame_${v} PRIVATE FAB_CODE_FILE="${FAB_VAR_DIR}/code_en.bin")
