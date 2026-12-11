@@ -58,7 +58,8 @@ target_link_libraries(fabstyle_hle PUBLIC fabstyle_runtime fabstyle_platform)
 add_executable(hle_tests
   tests/cpp/test_main.cpp
   tests/cpp/hle_ipc_test.cpp
-  tests/cpp/hle_fs_test.cpp)
+  tests/cpp/hle_fs_test.cpp
+  tests/cpp/hle_misc_test.cpp)
 target_include_directories(hle_tests PRIVATE include src ${doctest_SOURCE_DIR})
 target_link_libraries(hle_tests PRIVATE fabstyle_hle fabstyle_runtime fabstyle_platform)
 add_test(NAME hle_tests COMMAND hle_tests)
