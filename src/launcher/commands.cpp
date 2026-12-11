@@ -13,7 +13,7 @@ std::vector<std::string> command_argv(const Command& c, const LauncherPaths& p) 
             return argv;
         case CommandKind::Import:
             argv = {python, "-I", "-m", "fabstyle_tools.build", "import",
-                    "--rom", path_to_utf8(c.path), "--data", data};
+                    "--rom", path_to_utf8(c.path), "--data", data, "--cancel-on-stdin-eof"};
             break;
         case CommandKind::PatchDownload:
             argv = {python, "-I", "-m", "fabstyle_tools.build", "patch",

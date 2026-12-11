@@ -1,5 +1,7 @@
 #include "launcher/wizard.hpp"
 
+#include "launcher/utf8path.hpp"
+
 #include <cstdint>
 #include <cstdlib>
 #include <filesystem>
@@ -245,7 +247,7 @@ Command Wizard::on_patch_choice(const PatchChoice& choice) {
 
 void Wizard::on_progress(const Progress& p) {
     progress_ = p;
-    if (!p.log.empty()) log_ = std::filesystem::path{p.log};
+    if (!p.log.empty()) log_ = path_from_utf8(p.log);
     if (p.phase == "error") {
         pending_error_ = p.message;
         pending_failed_phase_ = p.failed_phase;

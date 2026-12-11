@@ -92,11 +92,18 @@ std::optional<std::string> arg_value(int argc, char** argv, const char* name) {
     return std::nullopt;
 }
 
+// The exe is a GUI app: startup errors must be visible, not only on stderr.
+void show_startup_error(const std::string& message) {
+    std::fprintf(stderr, "error: %s\n", message.c_str());
+    SDL_ShowSimpleMessageBox(SDL_MESSAGEBOX_ERROR, "FabStyle", message.c_str(), nullptr);
+}
+
 void start_command(App& app, const Command& c) {
     if (c.kind == CommandKind::None) return;
     if (app.proc && app.proc->running()) { app.queued = c; return; }
     for (Command cmd = c; cmd.kind != CommandKind::None;) {
         const std::vector<std::string> argv = command_argv(cmd, app.paths);
+        app.wiz->reset_progress();  // no stale title/bytes from the previous step
         app.proc = std::make_unique<ProcessRunner>();
         app.proc_is_game = (cmd.kind == CommandKind::Launch);
         app.proc_cancelled = false;
@@ -140,7 +147,10 @@ void pump_process(App& app) {
     if (was_game) {
         if (app.win) SDL_RestoreWindow(app.win);
         Config fresh;
-        if (load_config(app.config_file, fresh)) app.wiz->set_config(fresh);
+        if (load_config(app.config_file, fresh)) {
+            app.wiz->set_config(fresh);
+            app.mapper.set_bindings(app.wiz->config().input);  // keep bindings in step with the file
+        }
         next = app.wiz->on_game_exited(code, app.wiz->config());
     } else {
         next = app.wiz->on_process_exited(code);
@@ -293,7 +303,7 @@ UiAction draw_error(const Wizard& w) {
     UiAction act = UiAction::None;
     ImGui::TextColored(ImVec4(1.0f, 0.4f, 0.4f, 1.0f), "%s", w.error().c_str());
     ImGui::Spacing();
-    const std::string log = w.log_path().string();
+    const std::string log = path_to_utf8(w.log_path());
     ImGui::TextDisabled("Log: %s", log.c_str());
     if (ImGui::Button("Retry")) act = UiAction::Back;
     ImGui::SameLine();
@@ -334,7 +344,7 @@ int main(int argc, char** argv) {
                                         : fab::resolve_data_dirs(exe_dir);
     fab::Config cfg;
     if (!fab::load_config(dirs.config_file, cfg)) {
-        std::fprintf(stderr, "error: cannot read %s\n", dirs.config_file.u8string().c_str());
+        fab::show_startup_error("cannot read " + fab::path_to_utf8(dirs.config_file));
         return 1;
     }
 
@@ -348,13 +358,13 @@ int main(int argc, char** argv) {
     app->wiz = std::make_unique<fab::Wizard>(cfg, dirs);
 
     if (!SDL_Init(SDL_INIT_VIDEO | SDL_INIT_GAMEPAD)) {
-        std::fprintf(stderr, "error: SDL_Init failed: %s\n", SDL_GetError());
+        fab::show_startup_error(std::string("SDL_Init failed: ") + SDL_GetError());
         return 1;
     }
     SDL_Window* win = SDL_CreateWindow("FabStyle", 640, 480, SDL_WINDOW_RESIZABLE);
     SDL_Renderer* ren = win ? SDL_CreateRenderer(win, nullptr) : nullptr;
     if (!ren) {
-        std::fprintf(stderr, "error: window/renderer: %s\n", SDL_GetError());
+        fab::show_startup_error(std::string("window/renderer: ") + SDL_GetError());
         SDL_Quit();
         return 1;
     }

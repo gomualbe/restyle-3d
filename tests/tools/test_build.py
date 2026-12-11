@@ -1,3 +1,4 @@
+import os
 import json
 import re
 import struct
@@ -571,12 +572,46 @@ def test_cancel_signals_includes_sigbreak_when_present(monkeypatch):
 
 
 def test_watch_stdin_eof_calls_handler_once_at_eof(tmp_path):
-    import io
     calls = []
-    stream = io.BytesIO(b"abc\ndef")
-    build.watch_stdin_eof(stream, lambda: calls.append(1))
+    rfd, wfd = os.pipe()
+    os.write(wfd, b"abc\ndef")
+    os.close(wfd)
+    build.watch_stdin_eof(rfd, lambda: calls.append(1))
     assert calls == [1]
-    assert stream.read() == b""
+    os.close(rfd)
+
+
+def test_successful_build_with_stdin_kept_open_exits_zero(tmp_path):
+    for i in range(5):
+        data = tmp_path / f"d{i}"
+        child = f"""import os, sys
+from fabstyle_tools import build
+def ok_game(variant, data, sdk, toolchain, jobs):
+    build.emit("done", 1.0, "done for test")
+    return 0
+build.run_game = ok_game
+rc = build.main(["game", "--variant", "jp", "--data", {str(data)!r}, "--sdk", "x", "--toolchain", "y", "--cancel-on-stdin-eof"])
+sys.stdout.flush()
+os._exit(rc) if build._HARD_EXIT else sys.exit(rc)
+"""
+        proc = subprocess.Popen(
+            [sys.executable, "-I", "-c", child], stdin=subprocess.PIPE,
+            stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, cwd=str(tmp_path))
+        try:
+            rc = proc.wait(timeout=60)
+            out = proc.stdout.read()
+            err = proc.stderr.read()
+            assert rc == 0, f"child exited {rc}:\n{err}"
+            lines = [json.loads(l) for l in out.splitlines() if l.strip()]
+            assert lines[-1]["phase"] == "done", f"no done phase:\n{err}"
+        finally:
+            if proc.poll() is None:
+                proc.kill()
+                proc.wait(timeout=10)
+            try:
+                proc.stdin.close()
+            except Exception:
+                pass
 
 
 def test_stdin_eof_cancels_build_with_error_and_no_manifest(tmp_path, monkeypatch):

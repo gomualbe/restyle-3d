@@ -122,6 +122,7 @@ _RUNNING_LOCK = threading.Lock()
 _LOG_LOCK = threading.Lock()
 _CANCEL = threading.Event()
 _OUT_LOCK = threading.Lock()
+_HARD_EXIT = False  # set with --cancel-on-stdin-eof: skip interpreter shutdown (daemon reader)
 
 
 def emit(phase: str, progress: float, message: str, log: str | None = None, **extra) -> None:
@@ -360,10 +361,10 @@ def _raise_interrupt(signum, frame) -> None:
     raise KeyboardInterrupt
 
 
-def watch_stdin_eof(stream, on_eof) -> None:
+def watch_stdin_eof(fd, on_eof) -> None:
     """Calls on_eof once the launcher closes our stdin (its cancel signal)."""
     while True:
-        chunk = stream.read(4096)
+        chunk = os.read(fd, 4096)
         if not chunk:
             break
     on_eof()
@@ -378,8 +379,10 @@ def _on_stdin_eof() -> None:
 
 
 def start_stdin_watch(args) -> None:
+    global _HARD_EXIT
     if getattr(args, "cancel_on_stdin_eof", False):
-        threading.Thread(target=watch_stdin_eof, args=(sys.stdin.buffer, _on_stdin_eof),
+        _HARD_EXIT = True
+        threading.Thread(target=watch_stdin_eof, args=(sys.stdin.fileno(), _on_stdin_eof),
                          daemon=True).start()
 
 
@@ -440,4 +443,9 @@ def main(argv: list[str] | None = None) -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    _rc = main()
+    sys.stdout.flush()
+    sys.stderr.flush()
+    if _HARD_EXIT:
+        os._exit(_rc)  # a daemon thread may still block on stdin; do not finalize the interpreter
+    sys.exit(_rc)

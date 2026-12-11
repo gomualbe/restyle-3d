@@ -437,7 +437,8 @@ TEST_CASE("command_argv_keeps_utf8_bytes_for_import_and_patch") {
     Command imp{CommandKind::Import,
                 path_from_utf8(std::string("C:/roms/") + cjk + ".3ds"), ""};
     auto a = command_argv(imp, lp);
-    REQUIRE(a.size() == 9);
+    REQUIRE(a.size() == 10);
+    CHECK(a[9] == "--cancel-on-stdin-eof");
     CHECK(a[4] == "import");
     CHECK(a[6] == std::string("C:/roms/") + cjk + ".3ds");
     CHECK(a[8] == std::string("C:/data/") + name);
@@ -604,6 +605,24 @@ TEST_CASE("wizard_child_start_failure_reports_error_for_build") {
     CHECK(w.state() == LauncherState::Error);
     CHECK(w.error().find("127") != std::string::npos);
     CHECK(!w.busy());
+}
+
+TEST_CASE("progress_log_path_round_trips_utf8_for_display") {
+    const std::string name = "Niccol\xC3\xB2";
+    const std::string cjk  = "\xE6\x97\xA5\xE6\x9C\xAC";
+    const std::string log  = std::string("C:/data/") + name + "/logs/" + cjk + "/build.log";
+
+    DataDirs d = fresh_dirs("log_utf8");
+    Wizard w(config_with(GameVariant::Jp), d);
+
+    Progress p;
+    p.phase   = "error";
+    p.message = "x";
+    p.log     = log;
+    w.on_progress(p);
+
+    CHECK(path_to_utf8(w.log_path()) == log);
+    CHECK(path_to_utf8(path_from_utf8(log)) == log);
 }
 
 int main(int argc, char** argv) {

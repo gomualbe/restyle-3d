@@ -53,6 +53,8 @@ public:
     const Progress& progress() const { return progress_; }
     // The one Config instance: Settings edits it in place and Wizard saves it.
     Config& config() { return cfg_; }
+    // Forget the previous step's progress (called when a new child starts).
+    void reset_progress() { progress_ = Progress{}; }
     // Replaces the config after the Settings overlay changed it; call start() to re-evaluate.
     void set_config(const Config& c) { cfg_ = c; }
     // True while a child process started by a command is still expected to exit.
