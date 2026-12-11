@@ -566,6 +566,9 @@ void input_publish(const InputState& s) {
     g_pad_snap.buttons  = s.buttons;
     g_pad_snap.circle_x = s.circle_x;
     g_pad_snap.circle_y = s.circle_y;
+    g_pad_snap.touching = s.touch;
+    g_pad_snap.touch_x  = s.touch_x;
+    g_pad_snap.touch_y  = s.touch_y;
 }
 
 PadSnapshot input_snapshot() {

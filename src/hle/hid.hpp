@@ -7,15 +7,15 @@
 
 namespace fab::hle {
 
-// A single HID PAD report sample. `buttons` uses the fab::Btn bit layout
-// (bit index == enum value in src/game/input.hpp):
-//   bit 0  A,      bit 1  B,     bit 2  SELECT, bit 3  START
-//   bit 4  RIGHT,  bit 5  LEFT,  bit 6  UP,     bit 7  DOWN
-//   bit 8  R,      bit 9  L,     bit 10 X,      bit 11 Y
+// Pad snapshot: `buttons` uses the fab::Btn bit layout; the touch fields are in
+// bottom-screen 320x240 coordinates.
 struct PadSnapshot {
     uint32_t buttons = 0;
     int16_t circle_x = 0;
     int16_t circle_y = 0;
+    bool touching = false;   // true while the bottom screen is touched
+    uint16_t touch_x = 0;    // bottom-screen touch x, 0..319
+    uint16_t touch_y = 0;    // bottom-screen touch y, 0..239
 };
 
 // Installs the source of pad state polled by hid_update(). `fn` may be empty;

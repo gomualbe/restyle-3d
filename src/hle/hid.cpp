@@ -16,16 +16,22 @@ namespace fab::hle {
 
 namespace {
 
-constexpr uint32_t kHidShmSize = 0x1000u;
-
-// Shared-memory layout offsets.
-constexpr uint32_t kPadIndexOff = 0x000u;   // u32 ring index
-constexpr uint32_t kPadRingOff = 0x008u;    // first ring entry
-constexpr uint32_t kPadEntrySize = 0x14u;   // entry: u32 tick_lo, u32 tick_hi, u32 current buttons,
-                                            //        u32 pressed buttons, s16 circle_x, s16 circle_y
-constexpr uint32_t kPadRingCount = 8u;
-constexpr uint32_t kTouchOff = 0x0C0u;      // touch section, written as zeros
-constexpr uint32_t kTouchSize = 0x0A0u;
+constexpr uint32_t kHidShmSize = 0x1000u;              // total shared-memory region size
+constexpr uint32_t kPadTickOff = 0x00u;                // s64 tick of the latest update
+constexpr uint32_t kPadPrevTickOff = 0x08u;            // s64 tick of the previous update
+constexpr uint32_t kPadIndexOff = 0x10u;               // u32 index of the latest entry (0..7)
+constexpr uint32_t kPadRawCircleOff = 0x1Cu;           // s16 circle x, s16 circle y
+constexpr uint32_t kPadRingOff = 0x28u;                // first of 8 pad entries
+constexpr uint32_t kPadEntrySize = 0x10u;              // u32 current, u32 pressed, u32 released, s16 cx, s16 cy
+constexpr uint32_t kPadRingCount = 8u;                 // number of pad ring slots
+constexpr uint32_t kTouchTickOff = 0xA8u;              // s64 touch tick
+constexpr uint32_t kTouchPrevTickOff = 0xB0u;          // s64 previous touch tick
+constexpr uint32_t kTouchIndexOff = 0xB8u;             // u32 touch index
+constexpr uint32_t kTouchRawOff = 0xBCu;               // u16 raw x, u16 raw y
+constexpr uint32_t kTouchRingOff = 0xC8u;              // first of 8 touch entries
+constexpr uint32_t kTouchEntrySize = 0x08u;            // u16 x, u16 y, u32 pressed
+constexpr uint32_t kTouchRingCount = 8u;               // number of touch ring slots
+constexpr uint32_t kTouchSectionEnd = 0x108u;          // accelerometer section starts here
 
 struct HidState {
     std::mutex mu;
@@ -42,49 +48,84 @@ HidState& hid_state() {
     return s;
 }
 
-void write_pad_entry(uint32_t addr, uint64_t tick, uint32_t current, uint32_t pressed, int16_t circle_x, int16_t circle_y) {
-    MEM_WRITE32(addr + 0, (uint32_t)(tick & 0xFFFFFFFFu));
-    MEM_WRITE32((uint32_t)(addr + 4), (uint32_t)(tick >> 32));
-    MEM_WRITE32((uint32_t)(addr + 8), current);
-    MEM_WRITE32((uint32_t)(addr + 12), pressed);
-    MEM_WRITE16((uint32_t)(addr + 16), (uint16_t)circle_x);
-    MEM_WRITE16((uint32_t)(addr + 18), (uint16_t)circle_y);
+void write_pad_entry(uint32_t addr, uint32_t current, uint32_t pressed, uint32_t released, int16_t circle_x, int16_t circle_y) {
+    MEM_WRITE32((uint32_t)(addr + 0),  (uint32_t)current);
+    MEM_WRITE32((uint32_t)(addr + 4),  (uint32_t)pressed);
+    MEM_WRITE32((uint32_t)(addr + 8),  (uint32_t)released);
+    MEM_WRITE16((uint32_t)(addr + 12), (uint16_t)circle_x);
+    MEM_WRITE16((uint32_t)(addr + 14), (uint16_t)circle_y);
 }
 
-void write_touch_zero(uint32_t guest_base) {
-    const uint32_t addr = (uint32_t)(guest_base + kTouchOff);
-    for (uint32_t off = 0; off < kTouchSize; off += 4u) {
-        MEM_WRITE32((uint32_t)(addr + off), 0u);
+void write_tick(uint32_t addr, uint64_t tick) {
+    MEM_WRITE32((uint32_t)(addr + 0), (uint32_t)(tick & 0xFFFFFFFFu));
+    MEM_WRITE32((uint32_t)(addr + 4), (uint32_t)(tick >> 32));
+}
+
+void write_touch_zero(uint32_t guest_base)
+{
+    for (uint32_t off = kTouchTickOff; off < kTouchSectionEnd; off += 4u) {
+        MEM_WRITE32((uint32_t)(guest_base + off), 0u);
     }
+}
+
+void write_touch_entry(uint32_t addr, uint16_t x, uint16_t y, uint32_t pressed)
+{
+    MEM_WRITE16((uint32_t)(addr + 0), x);
+    MEM_WRITE16((uint32_t)(addr + 2), y);
+    MEM_WRITE32((uint32_t)(addr + 4), pressed);
 }
 
 } // namespace
 
 void hid_update(uint64_t tick) {
     fab::hle::HidState& s = fab::hle::hid_state();
-
     std::unique_lock<std::mutex> lk(s.mu);
     if (!s.shm) return;
 
-    PadSnapshot snap = s.source ? s.source() : PadSnapshot{};
-
-    s.index = (s.index + 1u) % kPadRingCount;
-    s.prev_buttons = snap.buttons;
-    s.last_tick = tick;
+    const fab::hle::PadSnapshot snap = s.source ? s.source() : fab::hle::PadSnapshot{};
+    const uint32_t cur      = snap.buttons;
+    const uint32_t pressed  = cur & ~s.prev_buttons;
+    const uint32_t released = s.prev_buttons & ~cur;
+    const uint32_t next     = (s.index + 1u) % fab::hle::kPadRingCount;
 
     const uint32_t guest = s.shm->guest_addr();
     if (guest != 0u) {
-        write_pad_entry((uint32_t)(guest + kPadRingOff + s.index * kPadEntrySize),
-                        tick, snap.buttons, snap.buttons,
-                        snap.circle_x, snap.circle_y);
-        MEM_WRITE32((uint32_t)(guest + kPadIndexOff), (uint32_t)s.index);
-        write_touch_zero(guest);
+        fab::hle::write_pad_entry((uint32_t)(guest + fab::hle::kPadRingOff + next * fab::hle::kPadEntrySize),
+                                  cur, pressed, released, snap.circle_x, snap.circle_y);
+        fab::hle::write_tick((uint32_t)(guest + fab::hle::kPadPrevTickOff), s.last_tick);
+        fab::hle::write_tick((uint32_t)(guest + fab::hle::kPadTickOff), tick);
+
+        MEM_WRITE16((uint32_t)(guest + fab::hle::kPadRawCircleOff), (uint16_t)snap.circle_x);
+        MEM_WRITE16((uint32_t)(guest + fab::hle::kPadRawCircleOff + 2u), (uint16_t)snap.circle_y);
+
+        fab::hle::write_touch_zero(guest);
+
+        fab::hle::write_tick((uint32_t)(guest + fab::hle::kTouchPrevTickOff), s.last_tick);
+        fab::hle::write_tick((uint32_t)(guest + fab::hle::kTouchTickOff), tick);
+
+        const uint16_t tx = snap.touching ? snap.touch_x : 0;
+        const uint16_t ty = snap.touching ? snap.touch_y : 0;
+
+        MEM_WRITE16((uint32_t)(guest + fab::hle::kTouchRawOff), tx);
+        MEM_WRITE16((uint32_t)(guest + fab::hle::kTouchRawOff + 2u), ty);
+
+        fab::hle::write_touch_entry(
+            (uint32_t)(guest + fab::hle::kTouchRingOff + next * fab::hle::kTouchEntrySize),
+            tx, ty, snap.touching ? 1u : 0u);
+
+        MEM_WRITE32((uint32_t)(guest + fab::hle::kTouchIndexOff), next);
+        MEM_WRITE32((uint32_t)(guest + fab::hle::kPadIndexOff), next);
     }
+
+    s.index        = next;
+    s.prev_buttons = cur;
+    s.last_tick    = tick;
 
     const auto pad0 = s.pad0;
     lk.unlock();
-
-    if (pad0) fab::kern::signal_and_yield([pad0]() { pad0->set(); });
+    if (pad0) {
+        fab::kern::signal_and_yield([pad0]() { pad0->set(); });
+    }
 }
 
 namespace {
