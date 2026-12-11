@@ -329,3 +329,115 @@ TEST_CASE("loader maps the stack size from the exheader below the initial stack 
     CHECK(fab::mem_is_mapped(0x10000000u - 0x8000u));
     CHECK(fab::mem_is_mapped(0x10000000u - 0x1000u));
 }
+
+#include <atomic>
+#include "runtime/kernel/kthread.hpp"
+#include "runtime/kernel/scheduler.hpp"
+
+namespace {
+
+const uint32_t kPingPongEntry = 0x00104300u;
+const uint32_t kPingPongMainPc = 0x00104400u;
+constexpr int kRounds = 200;
+
+std::atomic<int> g_pings{0};
+std::atomic<int> g_pongs{0};
+
+void pong_guest(CPUContext* c) {
+    const uint32_t ha = c->r[0] >> 16;
+    const uint32_t hb = c->r[0] & 0xFFFFu;
+    for (int i = 0; i < kRounds; ++i) {
+        c->r[0] = ha;
+        c->r[2] = 0xFFFFFFFFu;
+        c->r[3] = 0xFFFFFFFFu;
+        svc_dispatch(c, 0x24, kPingPongEntry);
+        c->r[0] = hb;
+        svc_dispatch(c, 0x18, kPingPongEntry);
+        g_pongs.fetch_add(1);
+    }
+}
+
+void pingpong_main_guest(CPUContext* c) {
+    static fab::kern::KThread pp_main{};
+    pp_main.id = 1;
+    pp_main.priority = 0x30;
+    pp_main.processor = 0;
+    pp_main.ctx = *c;
+    fab::kern::Scheduler::get().adopt_current(&pp_main);
+
+    c->r[1] = 0u;
+    svc_dispatch(c, 0x17, kPingPongMainPc);
+    const uint32_t ha = c->r[1];
+
+    c->r[1] = 0u;
+    svc_dispatch(c, 0x17, kPingPongMainPc);
+    const uint32_t hb = c->r[1];
+
+    c->r[0] = 0x30u;
+    c->r[1] = kPingPongEntry;
+    c->r[2] = (ha << 16) | hb;
+    c->r[3] = 0x00106000u;
+    c->r[4] = 0u;
+    svc_dispatch(c, 0x08, kPingPongMainPc);
+
+    for (int i = 0; i < kRounds; ++i) {
+        c->r[0] = ha;
+        svc_dispatch(c, 0x18, kPingPongMainPc);
+        g_pings.fetch_add(1);
+        c->r[0] = hb;
+        c->r[2] = 0xFFFFFFFFu;
+        c->r[3] = 0xFFFFFFFFu;
+        svc_dispatch(c, 0x24, kPingPongMainPc);
+    }
+}
+
+GuestFunc resolve_pingpong(uint32_t addr) {
+    return (addr == kPingPongEntry) ? &pong_guest : nullptr;
+}
+
+} // namespace
+
+TEST_CASE("pause with secondary threads ping-ponging events does not deadlock and the count continues") {
+    fab::mem_init();
+    if (!fab::mem_is_mapped(0x1FF82000u)) {
+        fab::mem_map(0x1FF82000u, 0x1000u, true);
+    }
+    if (!fab::mem_is_mapped(0x00106000u - 0x1000u)) {
+        fab::mem_map(0x00106000u - 0x1000u, 0x1000u, true);
+    }
+
+    fab::kern::reset_objects_for_tests();
+    fab::kern::reset_memory_for_tests();
+    fab::kern::reset_svc_for_tests();
+    fab::kern::set_entry_resolver(&resolve_pingpong);
+
+    g_pings = 0;
+    g_pongs = 0;
+
+    CPUContext ctx{};
+    ctx.tls = 0x1FF82000u;
+
+    fab::GuestRunner runner;
+    runner.start(ctx, &pingpong_main_guest);
+
+    std::this_thread::sleep_for(std::chrono::milliseconds(20));
+    runner.pause();
+    CHECK(runner.paused());
+
+    std::this_thread::sleep_for(std::chrono::milliseconds(50));
+    const int frozen = g_pings.load();
+    std::this_thread::sleep_for(std::chrono::milliseconds(50));
+    CHECK(g_pings.load() - frozen <= 1);
+
+    runner.resume();
+
+    const auto deadline = std::chrono::steady_clock::now() + std::chrono::seconds(10);
+    while (runner.status().state == fab::GuestState::Running &&
+           std::chrono::steady_clock::now() < deadline) {
+        std::this_thread::sleep_for(std::chrono::milliseconds(5));
+    }
+
+    CHECK(runner.status().state == fab::GuestState::Halted);
+    CHECK(g_pings.load() == kRounds);
+    CHECK(g_pongs.load() == kRounds);
+}
