@@ -39,6 +39,12 @@ private:
 // Process-wide handle table. Uses its own leaf lock (mu_), not the kernel lock.
 HandleTable& process_handle_table();
 
+// Shared waitable object of a guest thread: created on first use and kept for the thread lifetime.
+std::shared_ptr<KThreadObject> thread_object_for(KThread* t);
+
+// Forgets all thread objects (test isolation).
+void clear_thread_objects();
+
 // Clears process_handle_table and stops/joins the shared timer thread.
 void reset_objects_for_tests();
 

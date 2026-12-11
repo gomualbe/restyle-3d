@@ -1,0 +1,703 @@
+#include "runtime/kernel/svc.hpp"
+
+#include <chrono>
+#include <csetjmp>
+#include <cstdint>
+#include <cstdio>
+#include <cstdlib>
+#include <cstring>
+#include <map>
+#include <memory>
+#include <mutex>
+#include <string>
+#include <vector>
+
+#include "fabstyle/guest_control.h"
+#include "fabstyle/mem.h"
+#include "runtime/kernel/handles.hpp"
+#include "runtime/kernel/kthread.hpp"
+#include "runtime/kernel/memory_mgr.hpp"
+#include "runtime/kernel/objects.hpp"
+#include "runtime/kernel/scheduler.hpp"
+#include "runtime/memory.hpp"
+
+namespace fab::kern {
+
+bool g_trace_svc = false;
+
+namespace {
+
+LogSink g_sink;
+
+GuestFunc (*g_resolver)(uint32_t) = nullptr;
+
+IpcConnectHook g_connect = nullptr;
+IpcRequestHook g_request = nullptr;
+
+// TLS slot allocator: index 0 is reserved for the main thread.
+uint32_t g_next_tls_index = 1;
+
+constexpr uint32_t kTlsBase   = 0x1FF82000u;
+constexpr uint32_t kTlsStride = 0x200u;
+constexpr uint32_t kTlsSlots  = 8u;
+
+// Stop exit code marking a normal thread exit.
+constexpr uint32_t kThreadExitCode = 0x7Eu;
+
+// Return address for interpreted thread bodies.
+constexpr uint32_t kSentinelPc = 0xFFFF0000u;
+
+constexpr uint32_t kProcessId = 1u;
+
+constexpr uint32_t kErrInvalidHandle = 0xD8E007F7u;
+constexpr uint32_t kErrOutOfRange    = 0xD8E007FDu;
+constexpr uint32_t kErrInvalidEnum   = 0xD8E007EDu;
+
+void log_line(const std::string& line) {
+    if (g_sink) {
+        g_sink(line);
+        return;
+    }
+    std::fputs(line.c_str(), stderr);
+    std::fputc('\n', stderr);
+}
+
+[[noreturn]] void unimpl_svc(uint32_t imm, uint32_t pc) {
+    char buf[80];
+    std::snprintf(buf, sizeof(buf), "UNIMPL SVC 0x%02X at 0x%08X", imm, pc);
+    fab_guest_stop(FAB_STOP_FAULTED, 4, buf);
+    std::abort();  // unreachable fallback
+}
+
+const char* svc_name(uint32_t imm) {
+    switch (imm) {
+        case 0x01: return "ControlMemory";
+        case 0x02: return "QueryMemory";
+        case 0x03: return "ExitProcess";
+        case 0x08: return "CreateThread";
+        case 0x09: return "ExitThread";
+        case 0x0A: return "SleepThread";
+        case 0x13: return "CreateMutex";
+        case 0x14: return "ReleaseMutex";
+        case 0x15: return "CreateSemaphore";
+        case 0x16: return "ReleaseSemaphore";
+        case 0x17: return "CreateEvent";
+        case 0x18: return "SignalEvent";
+        case 0x19: return "ClearEvent";
+        case 0x1A: return "CreateTimer";
+        case 0x1B: return "SetTimer";
+        case 0x1C: return "CancelTimer";
+        case 0x1D: return "ClearTimer";
+        case 0x1E: return "CreateMemoryBlock";
+        case 0x1F: return "MapMemoryBlock";
+        case 0x20: return "UnmapMemoryBlock";
+        case 0x21: return "CreateAddressArbiter";
+        case 0x22: return "ArbitrateAddress";
+        case 0x23: return "CloseHandle";
+        case 0x24: return "WaitSynchronization1";
+        case 0x25: return "WaitSynchronizationN";
+        case 0x27: return "DuplicateHandle";
+        case 0x28: return "GetSystemTick";
+        case 0x2D: return "ConnectToPort";
+        case 0x32: return "SendSyncRequest";
+        case 0x35: return "GetProcessId";
+        case 0x38: return "GetResourceLimit";
+        case 0x3A: return "GetResourceLimitCurrentValues";
+        case 0x3C: return "Break";
+        case 0x3D: return "OutputDebugString";
+        default:   return "Unknown";
+    }
+}
+
+std::string read_guest_string(uint32_t addr, uint32_t max_len) {
+    std::string out;
+    if (max_len == 0u) return out;
+    out.reserve(max_len);
+    for (uint32_t i = 0; i < max_len; ++i) {
+        const unsigned char c = static_cast<unsigned char>(MEM_READ8(addr + i));
+        if (c == '\0') break;
+        out.push_back(static_cast<char>(c));
+    }
+    return out;
+}
+
+}  // namespace
+
+void set_log_sink(LogSink sink) { g_sink = std::move(sink); }
+
+void set_entry_resolver(GuestFunc (*resolver)(uint32_t addr)) {
+    g_resolver = resolver;
+}
+
+void set_ipc_hooks(IpcConnectHook connect, IpcRequestHook request) {
+    g_connect = std::move(connect);
+    g_request = std::move(request);
+}
+
+namespace {
+
+void thread_stop_hook(int kind, int exit_code, const char* msg, void* user) {
+    (void)user;
+
+    // Normal thread termination: kThreadExitCode halts are expected and must
+    // not tear down the runtime -- the setjmp frame installed in thread_main
+    // resumes execution there.
+    if (kind == FAB_STOP_HALTED && exit_code == static_cast<int>(kThreadExitCode)) {
+        return;
+    }
+
+    // Any other stop is terminal: drop the pending hook so no further guest
+    // code can re-enter it while we unwind the process.
+    fab_stop_disarm();
+
+    if (kind == FAB_STOP_HALTED) {
+        if (msg != nullptr) {
+            std::printf("%s", msg);
+        }
+        std::printf("\n");
+        std::fflush(stdout);
+    }
+
+    // FAB_STOP_FAULTED diagnostics were already emitted by fab_guest_stop().
+    std::exit(exit_code);
+}
+
+void thread_main(KThread* kt, uint32_t entry, uint32_t arg, uint32_t stack_top, uint32_t tls) {
+  kt->ctx = CPUContext{};
+  kt->ctx.r[0] = arg;
+  kt->ctx.r[13] = stack_top;
+  kt->ctx.r[14] = kSentinelPc;
+  kt->ctx.r[15] = entry;
+  kt->ctx.fpscr = 0x03C00000u;
+  kt->ctx.tls = tls;
+
+  std::jmp_buf jb;
+  if (setjmp(jb) == 0) {
+    fab_stop_arm(&jb, thread_stop_hook, nullptr);
+    GuestFunc fn = g_resolver ? g_resolver(entry) : nullptr;
+    if (fn) {
+      fn(&kt->ctx);
+    } else {
+      dispatch_jump(&kt->ctx, entry, kSentinelPc, stack_top);
+    }
+    fab_stop_disarm();
+  } else {
+    fab_stop_disarm();
+  }
+
+  Scheduler::get().with_kernel_lock([kt] {
+    thread_object_for(kt)->mark_exited_locked();
+  });
+}
+
+}  // namespace
+
+namespace {
+
+// SVC 0x01 ControlMemory: r0=op, r1=addr0, r2=addr1, r3=size, [sp]=perm
+void svc_control_memory(CPUContext* c) {
+    uint32_t perm = MEM_READ32(c->r[13]);  // stack arg at sp
+    uint32_t out = 0;
+
+    uint32_t r = control_memory(
+        c->r[0],   // op
+        c->r[1],   // addr0
+        c->r[2],   // addr1
+        c->r[3],   // size
+        perm,      // permission bitmask
+        &out);     // out address
+
+    c->r[0] = r;    // result code
+    c->r[1] = out;  // output address (0 on failure)
+}
+
+void svc_query_memory(CPUContext* c) {
+    MemRegion mr{};
+    uint32_t r = query_memory(c->r[2], &mr);
+
+    if (r == 0) {
+        MEM_WRITE32(c->r[0] + 0, mr.base);
+        MEM_WRITE32(c->r[0] + 4, mr.size);
+        MEM_WRITE32(c->r[0] + 8, mr.perm);
+        MEM_WRITE32(c->r[0] + 12, mr.state);
+
+        if (c->r[1] != 0) {
+            MEM_WRITE32(c->r[1], 0);
+        }
+        c->r[1] = 0;
+    }
+
+    c->r[0] = r;
+}
+
+void svc_create_thread(CPUContext* c) {
+    const uint32_t entry = c->r[0];
+    const uint32_t arg   = c->r[1];
+    const uint32_t stack = c->r[2];
+    const uint32_t prio  = c->r[3];
+    if (prio > 0x3Fu) { c->r[0] = kErrOutOfRange; return; }
+    const uint32_t processor = MEM_READ32(c->r[13]);
+
+    const uint32_t index = g_next_tls_index;
+    if (index >= kTlsSlots) { c->r[0] = kErrOutOfRange; return; }
+    ++g_next_tls_index;
+    const uint32_t tls = kTlsBase + kTlsStride * index;
+
+    if (!fab::mem_is_mapped(kTlsBase)) fab::mem_map(kTlsBase, 0x1000u, true);
+
+    KThread* kt = Scheduler::get().spawn(
+        static_cast<int32_t>(prio), static_cast<int>(processor),
+        [entry, arg, stack, tls](KThread* k) { thread_main(k, entry, arg, stack, tls); });
+    const uint32_t h = process_handle_table().add(thread_object_for(kt));
+
+    c->r[0] = 0;
+    c->r[1] = h;
+}
+
+void svc_sleep_thread(CPUContext* c) {
+    uint64_t ns = (static_cast<uint64_t>(c->r[1]) << 32) | c->r[0];
+
+    if (ns == 0) {
+        Scheduler::get().yield();
+        c->r[0] = 0;
+        return;
+    }
+
+    auto ev = std::make_shared<KEvent>(ResetType::OneShot);
+    uint32_t h = process_handle_table().add(ev);
+
+    int32_t idx = -1;
+    // The wait is expected to time out; the result is intentionally ignored.
+    (void)wait_sync_n(&h, 1, false, static_cast<int64_t>(ns), &idx);
+
+    process_handle_table().close(h);
+    c->r[0] = 0;
+}
+
+}  // namespace
+
+namespace {
+
+void svc_exit_thread(CPUContext* c) {
+    (void)c;  // No register or memory side effects: the guest is simply halted here.
+    fab_guest_stop(FAB_STOP_HALTED, static_cast<int>(kThreadExitCode), "thread exit");
+}
+
+void svc_exit_process(CPUContext* c) {
+    (void)c;
+    fab_guest_stop(FAB_STOP_HALTED, 0, "ExitProcess");
+}
+
+void svc_create_mutex(CPUContext* c) {
+    auto m = std::make_shared<KMutex>();
+    if (c->r[0] != 0) {
+        KThread* cur = Scheduler::get().current();
+        if (cur != nullptr) {
+            Scheduler::get().with_kernel_lock([&m, cur] { m->acquire(cur); });
+        }
+    }
+    uint32_t h = process_handle_table().add(m);
+    c->r[0] = 0;
+    c->r[1] = h;
+}
+
+void svc_release_mutex(CPUContext* c) {
+    auto obj = process_handle_table().get(c->r[0]);
+    KMutex* m = dynamic_cast<KMutex*>(obj.get());
+    if (m == nullptr) {
+        c->r[0] = kErrInvalidHandle;
+        return;
+    }
+    KThread* cur = Scheduler::get().current();
+    uint32_t result = 0;
+    Scheduler::get().with_kernel_lock([&] { result = m->release(cur); });
+    c->r[0] = result;
+}
+
+void svc_create_semaphore(CPUContext* c) {
+    const int32_t init = static_cast<int32_t>(c->r[0]);
+    const int32_t max  = static_cast<int32_t>(c->r[1]);
+
+    if (max <= 0 || init < 0 || init > max) {
+        c->r[0] = kErrOutOfRange;
+        return;
+    }
+
+    auto s = std::make_shared<KSemaphore>(init, max);
+    const uint32_t h = process_handle_table().add(s);
+
+    c->r[0] = 0;
+    c->r[1] = h;
+}
+
+void svc_release_semaphore(CPUContext* c) {
+    auto obj = process_handle_table().get(c->r[0]);
+    KSemaphore* s = dynamic_cast<KSemaphore*>(obj.get());
+    if (s == nullptr) {
+        c->r[0] = kErrInvalidHandle;
+        return;
+    }
+
+    int32_t prev = 0;
+    uint32_t result = 0;
+    Scheduler::get().with_kernel_lock([&]() {
+        result = s->release(static_cast<int32_t>(c->r[1]), &prev);
+    });
+
+    c->r[0] = result;
+    c->r[1] = static_cast<uint32_t>(prev);
+}
+
+void svc_create_event(CPUContext* c) {
+    if (c->r[0] > 2u) {
+        c->r[0] = kErrInvalidEnum;
+        return;
+    }
+    auto ev = std::make_shared<KEvent>(static_cast<ResetType>(c->r[0]));
+    uint32_t h = process_handle_table().add(ev);
+    c->r[0] = 0;
+    c->r[1] = h;
+}
+
+}  // namespace
+
+namespace {
+
+// SVC 0x18 SignalEvent: r0 = handle
+void svc_signal_event(CPUContext* c) {
+    auto obj = process_handle_table().get(c->r[0]);
+    KEvent* ev = dynamic_cast<KEvent*>(obj.get());
+    if (ev == nullptr) {
+        c->r[0] = kErrInvalidHandle;
+        return;
+    }
+    signal_and_yield([ev] { ev->set(); });
+    c->r[0] = 0;
+}
+
+// SVC 0x19 ClearEvent: r0 = handle
+void svc_clear_event(CPUContext* c) {
+    auto obj = process_handle_table().get(c->r[0]);
+    KEvent* ev = dynamic_cast<KEvent*>(obj.get());
+    if (ev == nullptr) {
+        c->r[0] = kErrInvalidHandle;
+        return;
+    }
+    Scheduler::get().with_kernel_lock([ev] { ev->clear(); });
+    c->r[0] = 0;
+}
+
+// SVC 0x1A CreateTimer: r0 = reset type
+void svc_create_timer(CPUContext* c) {
+    if (c->r[0] > 2u) {
+        c->r[0] = kErrInvalidEnum;
+        return;
+    }
+    auto timer = std::make_shared<KTimer>(static_cast<ResetType>(c->r[0]));
+    uint32_t handle = process_handle_table().add(timer);
+    c->r[0] = 0u;
+    c->r[1] = handle;
+}
+
+// SVC 0x1B SetTimer: r0 = handle, r1:r2 = initial (low, high), r3 = interval low, [sp] = interval high
+void svc_set_timer(CPUContext* c) {
+    const int64_t initial = static_cast<int64_t>((uint64_t(c->r[2]) << 32) | uint64_t(c->r[1]));
+    const int64_t interval = static_cast<int64_t>((uint64_t(MEM_READ32(c->r[13])) << 32) | uint64_t(c->r[3]));
+
+    auto obj = process_handle_table().get(c->r[0]);
+    KTimer* raw = dynamic_cast<KTimer*>(obj.get());
+    if (raw == nullptr) {
+        c->r[0] = kErrInvalidHandle;
+        return;
+    }
+
+    std::shared_ptr<KTimer> timer = std::static_pointer_cast<KTimer>(obj);
+    timer_arm(timer, initial, interval);
+    c->r[0] = 0u;
+}
+
+// SVC 0x1C: cancel a timer (marks it inactive without firing).
+void svc_cancel_timer(CPUContext* c) {
+    auto t = std::dynamic_pointer_cast<KTimer>(process_handle_table().get(c->r[0]));
+    if (!t) {
+        c->r[0] = kErrInvalidHandle;
+        return;
+    }
+    Scheduler::get().with_kernel_lock([t] { timer_cancel_locked(*t); });
+    c->r[0] = 0;
+}
+
+// SVC 0x1D: clear a timer (cancel + drop pending fire state).
+void svc_clear_timer(CPUContext* c) {
+    auto t = std::dynamic_pointer_cast<KTimer>(process_handle_table().get(c->r[0]));
+    if (!t) {
+        c->r[0] = kErrInvalidHandle;
+        return;
+    }
+    Scheduler::get().with_kernel_lock([t] { t->cancel(); });
+    c->r[0] = 0;
+}
+
+// SVC 0x1E CreateMemoryBlock: r0 = address, r1 = size, r2 = my perm, r3 = other perm
+void svc_create_memory_block(CPUContext* c) {
+    const uint32_t addr = c->r[0];
+    const uint32_t size = c->r[1];
+    if (size == 0u || (addr & 0xFFFu) != 0u || (size & 0xFFFu) != 0u) {
+        c->r[0] = kErrOutOfRange;
+        return;
+    }
+    auto shm = std::make_shared<KSharedMemory>(addr, size, c->r[2], c->r[3]);
+    const uint32_t handle = process_handle_table().add(shm);
+    c->r[0] = 0u;
+    c->r[1] = handle;
+}
+
+// SVC 0x1F MapMemoryBlock: r0 = handle, r1 = address, r2 = my perm, r3 = other perm
+void svc_map_memory_block(CPUContext* c) {
+    auto entry = process_handle_table().get(c->r[0]);
+    auto shm = std::dynamic_pointer_cast<KSharedMemory>(entry);
+    if (!shm) {
+        c->r[0] = kErrInvalidHandle;
+        return;
+    }
+    const uint32_t addr = c->r[1];
+    if (addr != shm->addr()) {
+        c->r[0] = kErrOutOfRange;
+        return;
+    }
+    if (!fab::mem_is_mapped(addr)) fab::mem_map(addr, shm->size(), true);
+    c->r[0] = 0u;
+}
+
+// SVC 0x20 UnmapMemoryBlock: r0 = handle, r1 = address
+void svc_unmap_memory_block(CPUContext* c) {
+    const uint32_t handle = c->r[0];
+    const uint32_t addr   = c->r[1];
+    auto obj = process_handle_table().get(handle);
+    auto* shm = dynamic_cast<KSharedMemory*>(obj.get());
+    if (shm == nullptr) {
+        c->r[0] = kErrInvalidHandle;
+        return;
+    }
+    if (addr != shm->addr()) {
+        c->r[0] = kErrOutOfRange;
+        return;
+    }
+    if (fab::mem_is_mapped(addr)) {
+        fab::mem_unmap(addr, shm->size());
+    }
+    c->r[0] = 0;
+}
+
+// SVC 0x21 CreateAddressArbiter: no inputs
+void svc_create_address_arbiter(CPUContext* c) {
+    auto arb = std::make_shared<KAddressArbiter>();
+    const uint32_t h = process_handle_table().add(arb);
+    c->r[0] = 0;
+    c->r[1] = h;
+}
+
+// SVC 0x22 ArbitrateAddress: r0 = handle, r1 = address, r2 = type, r3 = value, [sp] = timeout low, [sp+4] = timeout high
+void svc_arbitrate_address(CPUContext* c) {
+    auto obj = process_handle_table().get(c->r[0]);
+    KAddressArbiter* arb = dynamic_cast<KAddressArbiter*>(obj.get());
+    if (arb == nullptr) {
+        c->r[0] = kErrInvalidHandle;
+        return;
+    }
+
+    const uint32_t sp = c->r[13];
+    const int64_t timeout_ns = static_cast<int64_t>(
+        (static_cast<uint64_t>(MEM_READ32(sp + 4)) << 32) | MEM_READ32(sp));
+
+    // arbiter blocks: obj must stay alive and no kernel lock may be held here.
+    c->r[0] = arbitrate(*arb, c->r[1], c->r[2], static_cast<int32_t>(c->r[3]), timeout_ns);
+}
+
+}  // namespace
+
+namespace {
+
+// SVC 0x23 CloseHandle: r0 = handle
+void svc_close_handle(CPUContext* c) {
+    const uint32_t h = c->r[0];
+    c->r[0] = process_handle_table().close(h) ? 0u : kErrInvalidHandle;
+}
+
+// SVC 0x24 WaitSynchronization1: r0 = handle, r1 = timeout low, r2 = timeout high
+void svc_wait_sync1(CPUContext* c) {
+    const uint32_t h = c->r[0];
+    const int64_t timeout = static_cast<int64_t>((uint64_t(c->r[2]) << 32) | uint64_t(c->r[1]));
+    int32_t idx = -1;
+    c->r[0] = wait_sync_n(&h, 1, false, timeout, &idx);
+    c->r[1] = static_cast<uint32_t>(idx);
+}
+
+// SVC 0x25 WaitSynchronizationN: r0 = handles ptr, r1 = count, r2 = wait_all, r3 = timeout low, [sp] = timeout high
+void svc_wait_sync_n(CPUContext* c) {
+    const uint32_t count = c->r[1];
+    if (count == 0u || count > 64u) {
+        c->r[0] = kErrOutOfRange;
+        return;
+    }
+
+    std::vector<uint32_t> hs(count);
+    for (uint32_t i = 0; i < count; ++i) {
+        hs[i] = MEM_READ32(c->r[0] + 4u * i);
+    }
+
+    const int64_t timeout = static_cast<int64_t>(
+        (static_cast<uint64_t>(MEM_READ32(c->r[13])) << 32) |
+        static_cast<uint64_t>(c->r[3]));
+
+    int32_t idx = -1;
+    const uint32_t r = wait_sync_n(hs.data(), static_cast<int32_t>(count),
+                                   c->r[2] != 0u, timeout, &idx);
+    c->r[0] = r;
+    c->r[1] = static_cast<uint32_t>(idx);
+}
+
+// SVC 0x27 DuplicateHandle: r0 = original handle
+void svc_duplicate_handle(CPUContext* c) {
+    auto obj = process_handle_table().get(c->r[0]);
+    if (!obj) {
+        c->r[0] = kErrInvalidHandle;
+        return;
+    }
+    const uint32_t h = process_handle_table().add(obj);
+    c->r[0] = 0;
+    c->r[1] = h;
+}
+
+// SVC 0x28 GetSystemTick: no inputs; result u64 in r0 (low) and r1 (high)
+void svc_get_system_tick(CPUContext* c) {
+    static const std::chrono::steady_clock::time_point epoch =
+        std::chrono::steady_clock::now();
+    const uint64_t ns =
+        (uint64_t)std::chrono::duration_cast<std::chrono::nanoseconds>(
+            std::chrono::steady_clock::now() - epoch).count();
+    const uint64_t rate = 268111856ull;
+    const uint64_t ticks = (ns / 1000000000ull) * rate +
+                           (ns % 1000000000ull) * rate / 1000000000ull;
+    c->r[0] = static_cast<uint32_t>(ticks & 0xFFFFFFFFu);
+    c->r[1] = static_cast<uint32_t>(ticks >> 32);
+}
+
+// SVC 0x2D ConnectToPort: r0 = guest pointer to port name. Dispatcher guarantees g_connect is set.
+void svc_connect_to_port(CPUContext* c) {
+    std::string name = read_guest_string(c->r[0], 8u);
+    uint32_t out = 0;
+    const uint32_t r = g_connect(name, &out);
+    c->r[0] = r;
+    c->r[1] = out;
+}
+
+// SVC 0x32 SendSyncRequest: r0 = session handle. Dispatcher guarantees g_request is set.
+void svc_send_sync_request(CPUContext* c) {
+    c->r[0] = g_request(c->r[0]);
+}
+
+// SVC 0x35 GetProcessId: r0 = process handle
+void svc_get_process_id(CPUContext* c) {
+    if (c->r[0] != kPseudoCurrentProcess) {
+        c->r[0] = kErrInvalidHandle;
+        return;
+    }
+    c->r[0] = 0;
+    c->r[1] = kProcessId;
+}
+
+// SVC 0x38 GetResourceLimit: r0 = process handle; placeholder limit object
+void svc_get_resource_limit(CPUContext* c) {
+    auto obj = std::make_shared<KEvent>(ResetType::Sticky);
+    uint32_t handle = process_handle_table().add(obj);
+    c->r[0] = 0;
+    c->r[1] = handle;
+}
+
+// SVC 0x3A GetResourceLimitCurrentValues: r0 = s64 values ptr, r3 = count; reports zeros
+void svc_get_resource_limit_values(CPUContext* c) {
+    const uint32_t addr = c->r[0];
+    const uint32_t count = c->r[3];
+    for (uint32_t i = 0; i < count; ++i) {
+        MEM_WRITE32(addr + 8 * i, 0);
+        MEM_WRITE32(addr + 8 * i + 4, 0);
+    }
+    c->r[0] = 0;
+}
+
+// SVC 0x3C Break: r0 = reason
+void svc_break(CPUContext* c) {
+    char buf[64];
+    std::snprintf(buf, sizeof(buf), "GUEST BREAK reason=%u", c->r[0]);
+    fab_guest_stop(FAB_STOP_FAULTED, 4, buf);
+}
+
+// SVC 0x3D OutputDebugString: r0 = text ptr, r1 = length
+void svc_output_debug_string(CPUContext* c) {
+    uint32_t len = c->r[1] > 4096u ? 4096u : c->r[1];
+    std::string text = read_guest_string(c->r[0], len);
+    log_line(text);
+    c->r[0] = 0;
+}
+
+}  // namespace
+
+void reset_svc_for_tests() {
+    g_sink = nullptr;
+    g_resolver = nullptr;
+    g_connect = nullptr;
+    g_request = nullptr;
+    g_next_tls_index = 1;
+    g_trace_svc = false;
+}
+
+}  // namespace fab::kern
+
+extern "C" void svc_dispatch(CPUContext* c, uint32_t imm, uint32_t pc) {
+    fab_safe_point();
+    const uint32_t fp = fab::kern::kthread_capture_fp_env();
+    switch (imm) {
+        case 0x01: fab::kern::svc_control_memory(c); break;
+        case 0x02: fab::kern::svc_query_memory(c); break;
+        case 0x03: fab::kern::svc_exit_process(c); break;
+        case 0x08: fab::kern::svc_create_thread(c); break;
+        case 0x09: fab::kern::svc_exit_thread(c); break;
+        case 0x0A: fab::kern::svc_sleep_thread(c); break;
+        case 0x13: fab::kern::svc_create_mutex(c); break;
+        case 0x14: fab::kern::svc_release_mutex(c); break;
+        case 0x15: fab::kern::svc_create_semaphore(c); break;
+        case 0x16: fab::kern::svc_release_semaphore(c); break;
+        case 0x17: fab::kern::svc_create_event(c); break;
+        case 0x18: fab::kern::svc_signal_event(c); break;
+        case 0x19: fab::kern::svc_clear_event(c); break;
+        case 0x1A: fab::kern::svc_create_timer(c); break;
+        case 0x1B: fab::kern::svc_set_timer(c); break;
+        case 0x1C: fab::kern::svc_cancel_timer(c); break;
+        case 0x1D: fab::kern::svc_clear_timer(c); break;
+        case 0x1E: fab::kern::svc_create_memory_block(c); break;
+        case 0x1F: fab::kern::svc_map_memory_block(c); break;
+        case 0x20: fab::kern::svc_unmap_memory_block(c); break;
+        case 0x21: fab::kern::svc_create_address_arbiter(c); break;
+        case 0x22: fab::kern::svc_arbitrate_address(c); break;
+        case 0x23: fab::kern::svc_close_handle(c); break;
+        case 0x24: fab::kern::svc_wait_sync1(c); break;
+        case 0x25: fab::kern::svc_wait_sync_n(c); break;
+        case 0x27: fab::kern::svc_duplicate_handle(c); break;
+        case 0x28: fab::kern::svc_get_system_tick(c); break;
+        case 0x2D: if (fab::kern::g_connect == nullptr) fab::kern::unimpl_svc(imm, pc); fab::kern::svc_connect_to_port(c); break;
+        case 0x32: if (fab::kern::g_request == nullptr) fab::kern::unimpl_svc(imm, pc); fab::kern::svc_send_sync_request(c); break;
+        case 0x35: fab::kern::svc_get_process_id(c); break;
+        case 0x38: fab::kern::svc_get_resource_limit(c); break;
+        case 0x3A: fab::kern::svc_get_resource_limit_values(c); break;
+        case 0x3C: fab::kern::svc_break(c); break;
+        case 0x3D: fab::kern::svc_output_debug_string(c); break;
+        default: fab::kern::unimpl_svc(imm, pc); break;
+    }
+    if (fab::kern::g_trace_svc) {
+        char buf[160];
+        std::snprintf(buf, sizeof(buf), "SVC 0x%02X %s -> 0x%08X", imm, fab::kern::svc_name(imm), c->r[0]);
+        fab::kern::log_line(buf);
+    }
+    fab::kern::kthread_restore_fp_env(fp);
+}

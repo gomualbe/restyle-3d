@@ -25,7 +25,7 @@ void dispatch_indirect(CPUContext* ctx, uint32_t target);
 void dispatch_jump(CPUContext* ctx, uint32_t target, uint32_t lr0, uint32_t sp0);
 /* Interpreter entry for thunked functions: runs from pc until pc == stop_pc. */
 void interp_run_c(CPUContext* ctx, uint32_t pc, uint32_t stop_pc);
-/* Provided by the kernel layer (exe-only), a stub in tests. pc = address of the SVC insn. */
+/* Provided by the kernel layer (src/runtime/kernel/svc.cpp); tests may provide a stub. pc = address of the SVC insn. */
 void svc_dispatch(CPUContext* ctx, uint32_t imm, uint32_t pc);
 /* Thumb target reached: prints "unimplemented: thumb at 0x%08X", exit code 4. */
 void fab_fatal_thumb(uint32_t addr);

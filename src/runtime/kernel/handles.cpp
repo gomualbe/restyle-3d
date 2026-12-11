@@ -44,6 +44,25 @@ int32_t* g_woken_best = nullptr;
 
 }  // namespace
 
+namespace {
+std::mutex g_thread_obj_mu;
+std::map<KThread*, std::shared_ptr<KThreadObject>> g_thread_objs;
+}  // namespace
+
+std::shared_ptr<KThreadObject> thread_object_for(KThread* t) {
+    std::lock_guard<std::mutex> lock(g_thread_obj_mu);
+    auto it = g_thread_objs.find(t);
+    if (it != g_thread_objs.end()) return it->second;
+    auto obj = std::make_shared<KThreadObject>(t);
+    g_thread_objs.emplace(t, obj);
+    return obj;
+}
+
+void clear_thread_objects() {
+    std::lock_guard<std::mutex> lock(g_thread_obj_mu);
+    g_thread_objs.clear();
+}
+
 uint32_t HandleTable::add(std::shared_ptr<KObject> obj) {
     std::lock_guard<std::mutex> g(mu_);
     uint32_t h = next_++;
@@ -57,7 +76,7 @@ uint32_t HandleTable::add(std::shared_ptr<KObject> obj) {
 std::shared_ptr<KObject> HandleTable::get(uint32_t handle) const {
     if (handle == kPseudoCurrentThread) {
         KThread* cur = Scheduler::get().current();
-        return cur ? std::make_shared<KThreadObject>(cur) : nullptr;
+        return cur ? thread_object_for(cur) : nullptr;
     }
     if (handle == kPseudoCurrentProcess) return nullptr;
 
@@ -281,6 +300,7 @@ void reset_objects_for_tests() {
     Scheduler::get().with_kernel_lock([] {
         g_timers.clear();
         g_current_wait.clear();
+        clear_thread_objects();
         g_table.clear();  // takes the table's own leaf lock, allowed under the kernel lock
     });
 }

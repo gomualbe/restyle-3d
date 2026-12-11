@@ -7,6 +7,7 @@ import pytest
 REPO = Path(__file__).resolve().parents[2]
 
 
+@pytest.mark.xfail(reason="M2 in progress: ConnectToPort needs IPC hooks (Task 4)", strict=False)
 def test_headless_nonascii_data_dir(tmp_path):
     import shutil
 

@@ -45,7 +45,7 @@ target_include_directories(fab_imgui PUBLIC third_party/imgui third_party/imgui/
 target_link_libraries(fab_imgui PUBLIC fab_sdl3)
 
 # Shell logic: guest thread, screen layout, SVC trap, input mapping (SDL event types only).
-add_library(fabstyle_game STATIC src/game/guest.cpp src/game/screens.cpp src/game/svc_trap.cpp src/game/input.cpp)
+add_library(fabstyle_game STATIC src/game/guest.cpp src/game/screens.cpp src/game/input.cpp)
 target_include_directories(fabstyle_game PUBLIC include src)
 target_link_libraries(fabstyle_game PUBLIC fabstyle_runtime fabstyle_platform fab_sdl3)
 
@@ -63,10 +63,20 @@ add_executable(fabstyle_tests
   tests/cpp/platform_test.cpp
   tests/cpp/kernel_sched_test.cpp
   tests/cpp/kernel_objects_test.cpp
+
   tests/cpp/arm_exec_c_check.c)
 target_include_directories(fabstyle_tests PRIVATE include src ${doctest_SOURCE_DIR})
 target_link_libraries(fabstyle_tests PRIVATE fabstyle_runtime fabstyle_platform)
 add_test(NAME fabstyle_tests COMMAND fabstyle_tests)
+
+# Kernel SVC table tests: separate executable, because interpreter_test.cpp and recomp_diff_test.cpp
+# define their own svc_dispatch stubs that would clash with the real one in the runtime library.
+add_executable(kernel_svc_tests
+  tests/cpp/test_main.cpp
+  tests/cpp/kernel_svc_test.cpp)
+target_include_directories(kernel_svc_tests PRIVATE include src ${doctest_SOURCE_DIR})
+target_link_libraries(kernel_svc_tests PRIVATE fabstyle_runtime fabstyle_platform)
+add_test(NAME kernel_svc_tests COMMAND kernel_svc_tests)
 
 add_executable(game_shell_tests
   tests/cpp/test_main.cpp

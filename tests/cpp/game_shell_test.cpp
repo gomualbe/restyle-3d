@@ -20,13 +20,16 @@ using fab::GuestState;
 using fab::ScreenLayout;
 using fab::ScreenRect;
 
+const FuncEntry g_func_table[] = {{0u, nullptr}};
+const size_t g_func_count = 0;
+
 namespace {
 
 std::atomic<int> g_loops{0};
 
 void svc_halt_guest(CPUContext* c) {
     c->r[0] = 0x0FFFFFE8u;
-    svc_dispatch(c, 0x21, 0x00104B30u);
+    svc_dispatch(c, 0x03, 0x00104B30u);
 }
 
 void looping_guest(CPUContext* c) {
@@ -109,7 +112,7 @@ TEST_CASE("guest_runner_reports_halt_message") {
     auto st = runner.status();
     CHECK(st.state == GuestState::Halted);
     CHECK(st.exit_code == 0);
-    CHECK(st.message == "SVC 0x21 at 0x00104B30 r0=0FFFFFE8 r1=00000000 r2=00000000 r3=00000000");
+    CHECK(st.message == "ExitProcess");
 }
 
 TEST_CASE("pause_then_resume_lets_guest_continue") {

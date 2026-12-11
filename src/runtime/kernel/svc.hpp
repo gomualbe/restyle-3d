@@ -1,0 +1,45 @@
+// FABSTYLE_RUNTIME_KERNEL_SVC_HPP -- supervisor-call dispatch interface for the runtime kernel.
+#ifndef FABSTYLE_RUNTIME_KERNEL_SVC_HPP
+#define FABSTYLE_RUNTIME_KERNEL_SVC_HPP
+
+#include <cstdint>
+#include <functional>
+#include <string>
+
+#include "fabstyle/cpu_context.h"
+#include "fabstyle/dispatch.h"
+
+namespace fab {
+namespace kern {
+
+// When true, every supervisor call is traced to the active log sink.
+extern bool g_trace_svc;
+
+// Receives one formatted line per service event.
+using LogSink = std::function<void(const std::string&)>;
+
+// Installs a log sink; an empty sink restores writing lines to stderr.
+void set_log_sink(LogSink sink);
+
+// Maps a guest address to its entry point; a null resolver unsets the mapping.
+void set_entry_resolver(GuestFunc (*resolver)(uint32_t addr));
+
+// Connects to a named IPC port and stores the session handle in *out_handle.
+using IpcConnectHook = uint32_t (*)(const std::string& port_name, uint32_t* out_handle);
+
+// Services one pending request on an IPC session.
+using IpcRequestHook = uint32_t (*)(uint32_t session_handle);
+
+// Installs the IPC hooks; nullptr for either argument unsets that hook.
+void set_ipc_hooks(IpcConnectHook connect, IpcRequestHook request);
+
+// Clears all hooks, the resolver, the log sink and the thread counter.
+void reset_svc_for_tests();
+
+}  // namespace kern
+}  // namespace fab
+
+// Dispatches one supervisor call: ctx is the guest state, imm the encoded service id, pc the faulting address.
+extern "C" void svc_dispatch(CPUContext* ctx, uint32_t imm, uint32_t pc);
+
+#endif  // FABSTYLE_RUNTIME_KERNEL_SVC_HPP
