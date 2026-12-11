@@ -13,6 +13,7 @@
 # --- Build output and code generated from the ROM ---
 /build/
 /out/
+/dist/
 
 # --- Tooling / editors ---
 __pycache__/

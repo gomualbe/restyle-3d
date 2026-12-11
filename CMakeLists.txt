@@ -241,3 +241,8 @@ add_custom_target(fab_sdk ALL
   COMMENT "Writing SDK tree to ${FAB_SDK}"
   VERBATIM)
 add_dependencies(fab_sdk ${FAB_SDK_LIBS})
+
+# Release package install tree (scripts/package.py reads the build tree directly; these rules let
+# `cmake --install` produce the same FabStyle.exe + sdk/ layout for ad-hoc installs).
+install(TARGETS FabStyle RUNTIME DESTINATION .)
+install(DIRECTORY "${FAB_SDK}/" DESTINATION sdk)
