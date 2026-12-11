@@ -4,6 +4,7 @@
 #include <array>
 #include <cmath>
 #include <cstdint>
+#include <cstdio>
 #include <map>
 #include <optional>
 #include <string>
@@ -116,12 +117,17 @@ std::map<std::string, std::string> merge_maps(const std::map<std::string, std::s
     std::map<std::string, std::string> result = defaults;
 
     for (const auto& entry : overrides) {
-        if (!is_known_action(entry.first) || entry.second.empty()) {
+        const std::string& key = entry.first;
+        const std::string& value = entry.second;
+
+        if (!is_known_action(key)) continue;
+
+        if (value.empty() || valid == nullptr || !valid(value)) {
+            std::fprintf(stderr, "warning: ignoring config binding %s = %s\n", key.c_str(), value.c_str());
             continue;
         }
-        if (valid && valid(entry.second)) {
-            result[entry.first] = entry.second;
-        }
+
+        result[key] = value;
     }
 
     return result;
@@ -171,6 +177,30 @@ Device device_for(const PadInfo& info)
 
         default:
             return Device::Generic;
+    }
+}
+
+void assign_capture(std::map<std::string, std::string>& m, Btn b, const std::string& value)
+{
+    const std::string name = btn_name(b);
+
+    for (auto it = m.begin(); it != m.end();) {
+        if (it->first != name && it->second == value) {
+            it = m.erase(it);
+        } else {
+            ++it;
+        }
+    }
+
+    m[name] = value;
+}
+
+void clamp_unit_circle(double& x, double& y)
+{
+    double mag = std::hypot(x, y);
+    if (mag > 1.0) {
+        x /= mag;
+        y /= mag;
     }
 }
 
@@ -251,9 +281,11 @@ void InputMapper::on_pad_button(const SDL_GamepadButtonEvent& b)
 
     if (capture_.has_value() && b.down) {
         const char* s = SDL_GetGamepadStringForButton(static_cast<SDL_GamepadButton>(b.button));
-        if (s != nullptr) cfg_.gamepad[btn_name(*capture_)] = s;
-        rebuild_tables();
-        capture_.reset();
+        if (s != nullptr && *s != '\0') {
+            assign_capture(cfg_.gamepad, *capture_, s);
+            rebuild_tables();
+            capture_.reset();
+        }
         return;
     }
 
@@ -263,15 +295,34 @@ void InputMapper::on_pad_button(const SDL_GamepadButtonEvent& b)
 
 void InputMapper::on_pad_axis(const SDL_GamepadAxisEvent& a)
 {
-    use_pad(a.which);
+    const double v = std::clamp(a.value / 32767.0, -1.0, 1.0);
     PadState& p = pads_[a.which];
-    double v = std::clamp(a.value / 32767.0, -1.0, 1.0);
+
+    double magnitude = 0.0;
+
     switch (static_cast<SDL_GamepadAxis>(a.axis)) {
-        case SDL_GAMEPAD_AXIS_LEFTX:  p.lx = v; break;
-        case SDL_GAMEPAD_AXIS_LEFTY:  p.ly = v; break;
-        case SDL_GAMEPAD_AXIS_RIGHTX: p.rx = v; break;
-        case SDL_GAMEPAD_AXIS_RIGHTY: p.ry = v; break;
-        default: break;
+        case SDL_GAMEPAD_AXIS_LEFTX:
+            p.lx = v;
+            magnitude = std::hypot(p.lx, p.ly);
+            break;
+        case SDL_GAMEPAD_AXIS_LEFTY:
+            p.ly = v;
+            magnitude = std::hypot(p.lx, p.ly);
+            break;
+        case SDL_GAMEPAD_AXIS_RIGHTX:
+            p.rx = v;
+            magnitude = std::hypot(p.rx, p.ry);
+            break;
+        case SDL_GAMEPAD_AXIS_RIGHTY:
+            p.ry = v;
+            magnitude = std::hypot(p.rx, p.ry);
+            break;
+        default:
+            return;  // triggers and others never make a pad active
+    }
+
+    if (magnitude > cfg_.deadzone) {
+        use_pad(a.which);
     }
 }
 
@@ -309,9 +360,11 @@ void InputMapper::on_key(const SDL_KeyboardEvent& k)
 
     if (capture_.has_value() && k.down) {
         const char* s = SDL_GetScancodeName(k.scancode);
-        if (s) cfg_.keyboard[btn_name(*capture_)] = s;
-        rebuild_tables();
-        capture_.reset();
+        if (s != nullptr && *s != '\0') {
+            assign_capture(cfg_.keyboard, *capture_, s);
+            rebuild_tables();
+            capture_.reset();
+        }
         return;
     }
 
@@ -396,7 +449,7 @@ InputState InputMapper::state() const
     }
     if (pad) {
         for (int i = 0; i < SDL_GAMEPAD_BUTTON_COUNT; ++i) {
-            if (!pad->down[i]) continue;
+            if (!pad->down[i] || i == touch_btn_) continue;
             auto b = pad_button_to_btn(active_pad_, static_cast<SDL_GamepadButton>(i));
             if (b.has_value()) s.buttons |= 1u << hid_bit(*b);
         }
@@ -416,6 +469,7 @@ InputState InputMapper::state() const
         cx = static_cast<double>(held(circle_key_[3]) - held(circle_key_[2]));
         cy = static_cast<double>(held(circle_key_[0]) - held(circle_key_[1]));
     }
+    clamp_unit_circle(cx, cy);
     s.circle_x = static_cast<int16_t>(std::lround(std::clamp(cx, -1.0, 1.0) * 156));
     s.circle_y = static_cast<int16_t>(std::lround(std::clamp(cy, -1.0, 1.0) * 156));
 

@@ -2,6 +2,7 @@
 #include <SDL3/SDL.h>
 
 #include <cstdio>
+#include <map>
 #include <string>
 
 #include "imgui.h"
@@ -45,20 +46,41 @@ void fill_screen(SDL_Renderer* ren, const fab::ScreenRect& r) {
 }
 
 // Controller type and button labels for the mapper; the pad must be open (SDL_OpenGamepad on ADDED).
-fab::PadInfo pad_info_for(SDL_JoystickID id) {
-    fab::PadInfo info;
-    SDL_Gamepad* g = SDL_GetGamepadFromID(id);
-    if (!g) return info;
+// Open gamepad handles by instance id. Opened on SDL_EVENT_GAMEPAD_ADDED, closed on REMOVED.
+using PadMap = std::map<SDL_JoystickID, SDL_Gamepad*>;
 
-    info.type = SDL_GetGamepadType(g);
-    info.label = [g](SDL_GamepadButton b) { return SDL_GetGamepadButtonLabel(g, b); };
+void open_pad(PadMap& pads, SDL_JoystickID id) {
+    if (pads.find(id) != pads.end()) return;
+    SDL_Gamepad* g = SDL_OpenGamepad(id);
+    if (g != nullptr) pads[id] = g;
+}
+
+void close_pad(PadMap& pads, SDL_JoystickID id) {
+    auto it = pads.find(id);
+    if (it == pads.end()) return;
+    SDL_CloseGamepad(it->second);
+    pads.erase(it);
+}
+
+// Controller type and button labels for the mapper. Looked up by id on every call, so a
+// pad removed since the last call yields no label instead of a dangling handle.
+fab::PadInfo pad_info_for(const PadMap& pads, SDL_JoystickID id) {
+    fab::PadInfo info;
+    auto it = pads.find(id);
+    if (it == pads.end()) return info;
+    info.type = SDL_GetGamepadType(it->second);
+    info.label = [&pads, id](SDL_GamepadButton b) -> SDL_GamepadButtonLabel {
+        auto found = pads.find(id);
+        if (found == pads.end()) return SDL_GAMEPAD_BUTTON_LABEL_UNKNOWN;
+        return SDL_GetGamepadButtonLabel(found->second, b);
+    };
     return info;
 }
 
 }  // namespace
 
 int run_window(const fab::Config& cfg, fab::GuestRunner& runner) {
-    if (!SDL_Init(SDL_INIT_VIDEO)) {
+    if (!SDL_Init(SDL_INIT_VIDEO | SDL_INIT_GAMEPAD)) {
         std::fprintf(stderr, "error: SDL_Init failed: %s\n", SDL_GetError());
         return 1;
     }
@@ -81,7 +103,8 @@ int run_window(const fab::Config& cfg, fab::GuestRunner& runner) {
     ImGui_ImplSDLRenderer3_Init(ren);
 
     fab::InputMapper mapper(cfg.input);
-    mapper.set_pad_info(pad_info_for);
+    PadMap pads;
+    mapper.set_pad_info([&pads](SDL_JoystickID id) { return pad_info_for(pads, id); });
 
     bool quit = false;
     Uint64 last_ns = SDL_GetTicksNS();
@@ -90,7 +113,8 @@ int run_window(const fab::Config& cfg, fab::GuestRunner& runner) {
         while (SDL_PollEvent(&e)) {
             ImGui_ImplSDL3_ProcessEvent(&e);
             if (e.type == SDL_EVENT_QUIT) quit = true;
-            if (e.type == SDL_EVENT_GAMEPAD_ADDED) SDL_OpenGamepad(e.gdevice.which);
+            if (e.type == SDL_EVENT_GAMEPAD_ADDED) open_pad(pads, e.gdevice.which);
+            if (e.type == SDL_EVENT_GAMEPAD_REMOVED) close_pad(pads, e.gdevice.which);
             mapper.on_event(e);
         }
         ImGui_ImplSDLRenderer3_NewFrame();
@@ -122,6 +146,8 @@ int run_window(const fab::Config& cfg, fab::GuestRunner& runner) {
     ImGui::DestroyContext();
     SDL_DestroyRenderer(ren);
     SDL_DestroyWindow(win);
+    for (auto& kv : pads) SDL_CloseGamepad(kv.second);
+    pads.clear();
     SDL_Quit();
     return 0;
 }

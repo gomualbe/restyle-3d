@@ -44,7 +44,7 @@ add_library(fab_imgui STATIC
 target_include_directories(fab_imgui PUBLIC third_party/imgui third_party/imgui/backends)
 target_link_libraries(fab_imgui PUBLIC fab_sdl3)
 
-# Shell logic without SDL: guest thread, screen layout, SVC trap.
+# Shell logic: guest thread, screen layout, SVC trap, input mapping (SDL event types only).
 add_library(fabstyle_game STATIC src/game/guest.cpp src/game/screens.cpp src/game/svc_trap.cpp src/game/input.cpp)
 target_include_directories(fabstyle_game PUBLIC include src)
 target_link_libraries(fabstyle_game PUBLIC fabstyle_runtime fabstyle_platform fab_sdl3)

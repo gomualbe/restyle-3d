@@ -1,5 +1,6 @@
 #include "doctest/doctest.h"
 
+#include <cmath>
 #include <filesystem>
 #include <system_error>
 
@@ -415,4 +416,168 @@ TEST_CASE("rebind_capture_replaces_binding_and_persists") {
 
     std::error_code ec;
     std::filesystem::remove(path, ec);
+}
+
+TEST_CASE("capture_reassigns_key_from_other_action") {
+    InputMapper m;
+
+    m.begin_capture(Btn::A);
+    CHECK(m.capturing());
+
+    // Q previously mapped to Btn::L; capturing A must steal it.
+    m.on_event(key_event(SDL_SCANCODE_Q, true));
+    m.on_event(key_event(SDL_SCANCODE_Q, false));
+    CHECK(!m.capturing());
+
+    m.on_event(key_event(SDL_SCANCODE_Q, true));
+    CHECK(m.state().buttons == (1u << hid_bit(Btn::A)));  // exactly A; L must no longer fire
+    m.on_event(key_event(SDL_SCANCODE_Q, false));
+    CHECK(m.state().buttons == 0u);
+}
+
+TEST_CASE("capture_y_onto_q_unbinds_previous_owner") {
+    InputMapper m;
+    m.begin_capture(Btn::Y);
+
+    // Capture: press and release Q -> Y is now bound to Q (L released from Q).
+    m.on_event(key_event(SDL_SCANCODE_Q, true));
+    m.on_event(key_event(SDL_SCANCODE_Q, false));
+
+    // Q now yields exactly Y; the previous owner of Q (L) was unbound.
+    m.on_event(key_event(SDL_SCANCODE_Q, true));
+    CHECK(m.state().buttons == (1u << hid_bit(Btn::Y)));
+    m.on_event(key_event(SDL_SCANCODE_Q, false));
+    CHECK(m.state().buttons == 0u);
+
+    // L still owns A.
+    m.on_event(key_event(SDL_SCANCODE_L, true));
+    CHECK(m.state().buttons == (1u << hid_bit(Btn::A)));
+    m.on_event(key_event(SDL_SCANCODE_L, false));
+}
+
+TEST_CASE("capture_onto_circle_key_moves_it") {
+    InputMapper m;
+    m.begin_capture(Btn::A);
+
+    // Capture the key that normally drives the circle pad (W = CircleUp).
+    m.on_event(key_event(SDL_SCANCODE_W, true));
+    m.on_event(key_event(SDL_SCANCODE_W, false));
+
+    // W is now bound to A: it presses the button and no longer moves the stick.
+    m.on_event(key_event(SDL_SCANCODE_W, true));
+    CHECK(m.state().buttons == (1u << hid_bit(Btn::A)));
+    CHECK(m.state().circle_y == 0);
+    m.on_event(key_event(SDL_SCANCODE_W, false));
+}
+
+TEST_CASE("capture_pad_button_moves_other_owner") {
+    InputMapper m;
+    m.set_pad_info([](SDL_JoystickID) { return make_pad(SDL_GAMEPAD_TYPE_XBOX360); });
+    m.begin_capture(Btn::A);
+
+    // 1) The capture press: consumed, nothing reaches the game.
+    m.on_event(pad_button_event(1, SDL_GAMEPAD_BUTTON_DPAD_UP, true));
+    m.on_event(pad_button_event(1, SDL_GAMEPAD_BUTTON_DPAD_UP, false));
+
+    // 2) D-pad up now drives the captured button A instead of Btn::Up.
+    m.on_event(pad_button_event(1, SDL_GAMEPAD_BUTTON_DPAD_UP, true));
+    CHECK(m.state().buttons == (1u << hid_bit(Btn::A)));
+    m.on_event(pad_button_event(1, SDL_GAMEPAD_BUTTON_DPAD_UP, false));
+}
+
+TEST_CASE("pad_noise_does_not_steal_active_pad") {
+    InputMapper m;
+    m.set_pad_info([](SDL_JoystickID) { return make_pad(SDL_GAMEPAD_TYPE_XBOX360); });
+
+    // 1) Pad 1 presses and holds B.
+    m.on_event(pad_button_event(1, SDL_GAMEPAD_BUTTON_SOUTH, true));
+    CHECK(m.state().buttons == (1u << hid_bit(Btn::B)));
+
+    // 2) Pad 2 sends a tiny stick nudge inside the deadzone: pad 1 stays active.
+    m.on_event(pad_axis_event(2, SDL_GAMEPAD_AXIS_LEFTX, 1000));
+    CHECK(m.state().buttons == (1u << hid_bit(Btn::B)));
+
+    // 3) Pad 2 sends a trigger axis event: still no handover.
+    m.on_event(pad_axis_event(2, SDL_GAMEPAD_AXIS_LEFT_TRIGGER, 32767));
+    CHECK(m.state().buttons == (1u << hid_bit(Btn::B)));
+
+    // 4) Pad 2 pushes the stick past the deadzone: it takes over and holds nothing.
+    m.on_event(pad_axis_event(2, SDL_GAMEPAD_AXIS_LEFTX, 32767));
+    CHECK(m.state().buttons == 0u);
+}
+
+TEST_CASE("input_replug_new_id_and_inactive_removal") {
+    InputMapper m;
+    m.set_pad_info([](SDL_JoystickID) { return make_pad(SDL_GAMEPAD_TYPE_XBOX360); });
+
+    // 1) Pad 1 presses SOUTH (== B on positional default layout) and holds it.
+    m.on_event(pad_button_event(1, SDL_GAMEPAD_BUTTON_SOUTH, true));
+    CHECK(m.state().buttons == (1u << hid_bit(Btn::B)));
+
+    // 2) Pad 2 presses EAST (== A) and becomes the active device.
+    m.on_event(pad_button_event(2, SDL_GAMEPAD_BUTTON_EAST, true));
+    CHECK(m.state().buttons == (1u << hid_bit(Btn::A)));
+
+    // 3) Removing the inactive pad must not disturb the active one.
+    m.on_event(pad_removed_event(1));
+    CHECK(m.state().buttons == (1u << hid_bit(Btn::A)));
+    CHECK(m.active_device() == Device::Xbox);
+
+    // 4) Removing the active pad clears input and falls back to keyboard.
+    m.on_event(pad_removed_event(2));
+    CHECK(m.state().buttons == 0u);
+    CHECK(m.active_device() == Device::Keyboard);
+
+    // 5) Replug with a brand new instance id: it is accepted as the active pad.
+    SDL_Event added{};
+    added.type = SDL_EVENT_GAMEPAD_ADDED;
+    added.gdevice.which = 4;
+    m.on_event(added);
+
+    m.on_event(pad_button_event(4, SDL_GAMEPAD_BUTTON_SOUTH, true));
+    CHECK(m.state().buttons == (1u << hid_bit(Btn::B)));
+    CHECK(m.active_device() == Device::Xbox);
+}
+
+TEST_CASE("touch_button_is_not_a_hid_button") {
+    InputConfig cfg;
+    cfg.touch_button = "leftshoulder";
+    InputMapper m(cfg);
+    m.set_pad_info([](SDL_JoystickID) { return make_pad(SDL_GAMEPAD_TYPE_STANDARD); });
+
+    SUBCASE("press taps without setting the L bit") {
+        m.on_event(pad_button_event(1, SDL_GAMEPAD_BUTTON_LEFT_SHOULDER, true));
+        CHECK(m.state().touch == true);
+        CHECK(m.state().buttons == 0u);
+    }
+
+    SUBCASE("release clears the tap") {
+        m.on_event(pad_button_event(1, SDL_GAMEPAD_BUTTON_LEFT_SHOULDER, true));
+        m.on_event(pad_button_event(1, SDL_GAMEPAD_BUTTON_LEFT_SHOULDER, false));
+        CHECK(m.state().touch == false);
+    }
+}
+
+TEST_CASE("keyboard_diagonal_is_unit_length") {
+    InputMapper m;
+
+    m.on_event(key_event(SDL_SCANCODE_W, true));
+    m.on_event(key_event(SDL_SCANCODE_D, true));
+
+    const int x = m.state().circle_x;
+    const int y = m.state().circle_y;
+
+    // 156 / sqrt(2) is about 110.3 on each axis.
+    CHECK(x >= 109);
+    CHECK(x <= 111);
+    CHECK(y >= 109);
+    CHECK(y <= 111);
+
+    const double length = std::sqrt(static_cast<double>(x) * x + static_cast<double>(y) * y);
+    CHECK(length <= 157.0);
+
+    m.on_event(key_event(SDL_SCANCODE_W, false));
+    m.on_event(key_event(SDL_SCANCODE_D, false));
+    CHECK(m.state().circle_x == 0);
+    CHECK(m.state().circle_y == 0);
 }
