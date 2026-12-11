@@ -10,6 +10,7 @@
 #include <cstdint>
 #include <cstddef>
 #include <filesystem>
+#include <fstream>
 #include <string>
 #include <vector>
 
@@ -31,8 +32,12 @@ struct RomfsSource {
 std::vector<RomfsSource> gather_romfs_sources(const std::filesystem::path& base,
                                               const std::filesystem::path& overlay);
 
-// Serialise a level-3 RomFS image in memory.
-std::vector<uint8_t> build_romfs_bytes(const std::vector<RomfsSource>& files);
+// Metadata prefix of a level-3 RomFS image (header, tables, metadata, padding).
+// Data offsets (relative to data_base) are returned through the out-parameters.
+std::vector<uint8_t> build_romfs_prefix(const std::vector<RomfsSource>& files, std::vector<uint64_t>* data_offsets_out, uint64_t* data_base_out);
+
+// Streams file data for the sources into out at data_base + offset, in 1 MiB chunks.
+bool write_romfs_data_stream(std::ofstream& out, const std::vector<RomfsSource>& sources, const std::vector<uint64_t>& data_offsets, uint64_t data_base);
 
 // Write the merged image to `out_path`; creates parent directories as needed.
 bool build_romfs_image(const std::filesystem::path& base,

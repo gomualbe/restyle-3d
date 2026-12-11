@@ -303,13 +303,13 @@ void open_directory_cmd(const IpcRequest& req, IpcResponse& resp) {
         return;
     }
 
-    auto archive = archive_from_words(req.normal[1], req.normal[2]);
+    auto archive = archive_from_words(req.normal[0], req.normal[1]);
     if (!archive) {
         resp.set_result(0xD8E007F7u);
         return;
     }
 
-    auto guest = decode_lowpath(req, 0, req.normal[3]);
+    auto guest = decode_lowpath(req, 0, req.normal[2]);
     if (!guest) {
         resp.set_result(0xD900182Fu);
         return;

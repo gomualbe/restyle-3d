@@ -527,7 +527,7 @@ TEST_CASE("fs:USER real ABI: create directory, open it, list entries with attrib
             MEM_WRITE8(kGuestStr + 3, 0);
             std::vector<uint32_t> trans6;
             put_static_desc(trans6, 0u, kGuestStr, 4u);
-            send_ipc(port, 0x080Bu, {0u, arch, 0u, 3u}, trans6);
+            send_ipc(port, 0x080Bu, {arch, 0u, 3u, 4u}, trans6);
             CHECK(resp_word(1) == 0u);
             CHECK(resp_word(2) == 0x10u);
             const uint32_t dh = resp_word(3);
@@ -1039,4 +1039,28 @@ TEST_CASE("fs:USER real ABI: OpenFileDirectly on RomFS reads the level-3 image h
     }, std::chrono::milliseconds(2000));
 
     REQUIRE(finished);
+}
+
+TEST_CASE("romfs cache sidecar works in a non-ASCII cache folder") {
+    const auto root = make_fs_test_root("romfs_cache_utf8");
+    write_fs_test_file(root / "base" / "data" / "a.bin", "AAAA");
+
+    const auto cache_dir = root / fab::path_from_utf8("Citt\xC3\xA0"); // "Città"
+    CHECK(std::filesystem::create_directories(cache_dir));
+
+    fab::hle::FsRoots roots{root / "base", {}, root / "savedata", root / "extdata", cache_dir / "romfs_en.bin"};
+
+    CHECK(fab::hle::ensure_romfs_image(roots));
+    CHECK(std::filesystem::is_regular_file(roots.romfs_image));
+
+    std::filesystem::path sidecar = roots.romfs_image;
+    sidecar += ".hash";
+    CHECK(std::filesystem::is_regular_file(sidecar));
+
+    // Second call must succeed and reuse the cached image + sidecar.
+    const auto first_size = std::filesystem::file_size(roots.romfs_image);
+    CHECK(fab::hle::ensure_romfs_image(roots));
+    CHECK(std::filesystem::is_regular_file(roots.romfs_image));
+    CHECK(std::filesystem::is_regular_file(sidecar));
+    CHECK(std::filesystem::file_size(roots.romfs_image) == first_size);
 }

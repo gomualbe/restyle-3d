@@ -273,33 +273,27 @@ std::vector<RomfsSource> gather_romfs_sources(const std::filesystem::path& base,
 }
 
 
-std::vector<uint8_t> build_romfs_bytes(const std::vector<RomfsSource>& files) {
+std::vector<uint8_t> build_romfs_prefix(const std::vector<RomfsSource>& files, std::vector<uint64_t>* data_offsets_out, uint64_t* data_base_out) {
     const auto align4 = [](uint32_t x) -> uint32_t { return (x + 3u) & ~3u; };
     const auto align16 = [](size_t x) -> size_t { return (x + 0xFu) & ~static_cast<size_t>(0xFu); };
-
     const RomfsTree tree = build_romfs_tree(files);
     const std::vector<uint32_t> doff = romfs_entry_offsets(tree, true);
     const std::vector<uint32_t> foff = romfs_entry_offsets(tree, false);
-
     uint32_t dir_meta_len = 0;
     if (!doff.empty() && !tree.dirs.empty()) {
         const size_t n = tree.dirs.back().name.size();
         dir_meta_len = doff.back() + (0x18u + align4(static_cast<uint32_t>(2u * n)));
     }
-
     uint32_t file_meta_len = 0;
     if (!foff.empty() && !tree.files.empty()) {
         const size_t n = tree.files.back().name.size();
         file_meta_len = foff.back() + (0x20u + align4(static_cast<uint32_t>(2u * n)));
     }
-
     const uint32_t dir_buckets = tree.dirs.empty() ? 1u : static_cast<uint32_t>(tree.dirs.size());
     const uint32_t file_buckets = tree.files.empty() ? 1u : static_cast<uint32_t>(tree.files.size());
-
     std::vector<uint32_t> dheads, dnext, fheads, fnext;
     romfs_hash_chains(tree, true, doff, dir_buckets, dheads, dnext);
     romfs_hash_chains(tree, false, foff, file_buckets, fheads, fnext);
-
     const uint32_t header_length = 0x28u;
     const uint32_t dir_hash_off = 0x28u;
     const uint32_t dir_hash_len = 4u * dir_buckets;
@@ -308,7 +302,6 @@ std::vector<uint8_t> build_romfs_bytes(const std::vector<RomfsSource>& files) {
     const uint32_t file_hash_len = 4u * file_buckets;
     const uint32_t file_meta_off = file_hash_off + file_hash_len;
     const size_t file_data_off = align16(static_cast<size_t>(file_meta_off) + file_meta_len);
-
     std::vector<uint64_t> data_offsets(tree.files.size(), 0);
     uint64_t current = 0;
     for (size_t j = 0; j < tree.files.size(); ++j) {
@@ -317,10 +310,9 @@ std::vector<uint8_t> build_romfs_bytes(const std::vector<RomfsSource>& files) {
         current += sz;
         current = (current + 0xFull) & ~0xFull;
     }
-    const uint64_t total_data = current;
-
-    std::vector<uint8_t> out(static_cast<size_t>(file_data_off) + static_cast<size_t>(total_data), 0);
-
+    if (data_offsets_out != nullptr) *data_offsets_out = data_offsets;
+    if (data_base_out != nullptr) *data_base_out = file_data_off;
+    std::vector<uint8_t> out(file_data_off, 0);
     auto put_u32 = [&out](size_t off, uint32_t v) {
         if (off + 4u > out.size()) return;
         out[off + 0] = static_cast<uint8_t>(v & 0xFFu);
@@ -328,7 +320,6 @@ std::vector<uint8_t> build_romfs_bytes(const std::vector<RomfsSource>& files) {
         out[off + 2] = static_cast<uint8_t>((v >> 16) & 0xFFu);
         out[off + 3] = static_cast<uint8_t>((v >> 24) & 0xFFu);
     };
-
     put_u32(0x00, header_length);
     put_u32(0x04, dir_hash_off);
     put_u32(0x08, dir_hash_len);
@@ -339,33 +330,10 @@ std::vector<uint8_t> build_romfs_bytes(const std::vector<RomfsSource>& files) {
     put_u32(0x1C, file_meta_off);
     put_u32(0x20, file_meta_len);
     put_u32(0x24, static_cast<uint32_t>(file_data_off));
-
-    for (size_t i = 0; i < dheads.size(); ++i) {
-        put_u32(static_cast<size_t>(dir_hash_off) + 4u * i, dheads[i]);
-    }
-    for (size_t i = 0; i < fheads.size(); ++i) {
-        put_u32(static_cast<size_t>(file_hash_off) + 4u * i, fheads[i]);
-    }
-
+    for (size_t i = 0; i < dheads.size(); ++i) put_u32(static_cast<size_t>(dir_hash_off) + 4u * i, dheads[i]);
+    for (size_t i = 0; i < fheads.size(); ++i) put_u32(static_cast<size_t>(file_hash_off) + 4u * i, fheads[i]);
     write_romfs_dir_entries(out, static_cast<size_t>(dir_meta_off), tree, doff, foff, dnext);
     write_romfs_file_entries(out, static_cast<size_t>(file_meta_off), tree, doff, foff, data_offsets, fnext);
-
-    for (size_t j = 0; j < tree.files.size(); ++j) {
-        const RomfsSource* src = tree.files[j].src;
-        if (src == nullptr) continue;
-        std::ifstream in(src->src, std::ios::binary);
-        if (!in.is_open()) continue;
-        const size_t dst_off = static_cast<size_t>(file_data_off) + static_cast<size_t>(data_offsets[j]);
-        const uint64_t sz = src->size;
-        for (uint64_t k = 0; k < sz; ++k) {
-            int c = in.get();
-            if (c == std::ifstream::traits_type::eof()) break;
-            const size_t pos = dst_off + static_cast<size_t>(k);
-            if (pos >= out.size()) break;
-            out[pos] = static_cast<uint8_t>(c);
-        }
-    }
-
     return out;
 }
 
@@ -373,7 +341,10 @@ std::vector<uint8_t> build_romfs_bytes(const std::vector<RomfsSource>& files) {
 bool build_romfs_image(const std::filesystem::path& base, const std::filesystem::path& overlay, const std::filesystem::path& out_path) {
     try {
         const auto files = gather_romfs_sources(base, overlay);
-        const auto bytes = build_romfs_bytes(files);
+
+        std::vector<uint64_t> offsets;
+        uint64_t data_base = 0;
+        const auto prefix = build_romfs_prefix(files, &offsets, &data_base);
 
         std::error_code ec;
         std::filesystem::create_directories(out_path.parent_path(), ec);
@@ -383,10 +354,17 @@ bool build_romfs_image(const std::filesystem::path& base, const std::filesystem:
             return false;
         }
 
-        out.write(reinterpret_cast<const char*>(bytes.data()), static_cast<std::streamsize>(bytes.size()));
-        const bool ok = !out.fail();
+        out.write(reinterpret_cast<const char*>(prefix.data()), static_cast<std::streamsize>(prefix.size()));
+        if (out.fail()) {
+            return false;
+        }
+
+        if (!write_romfs_data_stream(out, files, offsets, data_base)) {
+            return false;
+        }
+
         out.close();
-        return ok;
+        return !out.fail();
     } catch (...) {
         return false;
     }
@@ -443,7 +421,8 @@ bool ensure_romfs_image(const FsRoots& roots)
         const auto files = gather_romfs_sources(roots.romfs, roots.romfs_overlay);
         const std::string fp = romfs_fingerprint(files);
 
-        const std::filesystem::path sidecar(roots.romfs_image.u8string() + ".hash");
+        std::filesystem::path sidecar = roots.romfs_image;
+        sidecar += ".hash";
 
         std::error_code ec;
         const bool image_exists = std::filesystem::is_regular_file(roots.romfs_image, ec) && !ec;
@@ -477,6 +456,34 @@ bool ensure_romfs_image(const FsRoots& roots)
     } catch (...) {
         return false;
     }
+}
+
+
+bool write_romfs_data_stream(std::ofstream& out, const std::vector<RomfsSource>& sources,
+                             const std::vector<uint64_t>& data_offsets, uint64_t data_base) {
+    const std::size_t count = (sources.size() < data_offsets.size()) ? sources.size() : data_offsets.size();
+
+    std::vector<char> buf(static_cast<std::size_t>(1u) << 20);
+
+    for (std::size_t j = 0; j < count; ++j) {
+        out.seekp(static_cast<std::streamoff>(data_base + data_offsets[j]), std::ios::beg);
+        if (out.fail()) return false;
+
+        std::ifstream in(sources[j].src, std::ios::binary);
+        if (!in.is_open()) continue;
+
+        for (;;) {
+            in.read(buf.data(), static_cast<std::streamsize>(buf.size()));
+            const std::streamsize n = in.gcount();
+            if (n > 0) {
+                out.write(buf.data(), n);
+                if (out.fail()) return false;
+            }
+            if (n == 0) break;
+        }
+    }
+
+    return !out.fail();
 }
 
 }  // namespace fab::hle
