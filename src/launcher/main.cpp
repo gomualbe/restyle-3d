@@ -4,6 +4,7 @@
 #include <SDL3/SDL.h>
 #include <SDL3/SDL_main.h>  // WIN32 build: SDL supplies WinMain and passes UTF-8 argv
 
+#include <cfloat>
 #include <cstdint>
 #include <cstdio>
 #include <cstring>
@@ -23,6 +24,7 @@
 #include "launcher/commands.hpp"
 #include "launcher/game_log.hpp"
 #include "launcher/process.hpp"
+#include "launcher/theme.hpp"
 #include "platform/utf8path.hpp"
 #include "launcher/wizard.hpp"
 #include "platform/config.hpp"
@@ -82,6 +84,7 @@ struct App {
     bool proc_cancelled = false;      // cancel requested; its exit must not reach the wizard
     Command queued;                   // started once the previous child is gone
     GameLog game_log;                 // <data>/logs/game.log while the game runs
+    Fonts fonts;
 };
 
 std::optional<std::string> arg_value(int argc, char** argv, const char* name) {
@@ -235,115 +238,182 @@ void dispatch_dialog_results(App& app) {
     }
 }
 
-UiAction draw_need_dump(const Wizard& w) {
+// Screens (written by qwen4-35b-a3b; card end and centered title fixed by hand).
+constexpr float kCardWidth = 560.0f;
+
+void header(const Fonts& f, int step) {
+    ImGui::Dummy(ImVec2(0.0f, 8.0f));
+    ImGui::PushFont(f.title, 30.0f);
+    const float title_w = ImGui::CalcTextSize("FabStyle").x;
+    ImGui::PopFont();
+    ImGui::SetCursorPosX(ImGui::GetCursorPosX() + (ImGui::GetContentRegionAvail().x - title_w) * 0.5f);
+    draw_title(f, "FabStyle");
+    draw_steps(step);
+    ImGui::Spacing();
+}
+
+void error_text(const std::string& e) {
+    if (e.empty()) return;
+    ImGui::PushStyleColor(ImGuiCol_Text, col_error());
+    ImGui::TextWrapped("%s", e.c_str());
+    ImGui::PopStyleColor();
+}
+
+void dim_wrapped(const char* t) {
+    ImGui::PushStyleColor(ImGuiCol_Text, col_dim());
+    ImGui::TextWrapped("%s", t);
+    ImGui::PopStyleColor();
+}
+
+UiAction draw_need_dump(const Wizard& w, const Fonts& f) {
+    header(f, 1);
+
     UiAction act = UiAction::None;
-    if (w.busy()) {
-        ImGui::TextUnformatted(w.progress().message.c_str());
-        ImGui::ProgressBar(static_cast<float>(w.progress().progress));
-        return UiAction::None;
+    if (begin_card("dump", kCardWidth)) {
+        draw_title(f, "Welcome");
+        ImGui::TextWrapped(
+            "Choose your own decrypted FabStyle dump (Japan, CTR-P-AFVJ) as a .3ds or .cci file. "
+            "It stays where it is: nothing is copied.");
+
+        if (big_button("Choose dump...", -FLT_MIN)) act = UiAction::PickDump;
+
+        error_text(w.error());
     }
-    ImGui::TextWrapped(
-        "Choose your decrypted FabStyle dump (Japan, .3ds or .cci). It stays where it is.");
-    if (ImGui::Button("Choose dump...")) act = UiAction::PickDump;
-    const std::string& err = w.error();
-    if (!err.empty()) ImGui::TextColored(ImVec4(1.0f, 0.4f, 0.4f, 1.0f), "%s", err.c_str());
+    end_card();
     return act;
 }
 
-UiAction draw_choose_patch(const Wizard& w) {
+UiAction draw_choose_patch(const Wizard& w, const Fonts& f) {
+    header(f, 2);
+
     UiAction act = UiAction::None;
-    if (w.busy()) {
-        ImGui::TextUnformatted("Working...");
-        return UiAction::None;
-    }
-    ImGui::TextWrapped("The game needs an English patch to show English text. Choose how to get it:");
+    if (begin_card("lang", kCardWidth)) {
+        draw_title(f, "Language");
 
-    // Option 1: download the official English patch. Source and size are shown before the button.
-    ImGui::TextWrapped("Source: English translation by No-Check9467, GitHub release "
-                       "\xE2\x80\x94 https://github.com/No-Check9467/FabStyle-English");
-    ImGui::TextWrapped("Size: 338 MB.");
-    if (ImGui::Button("Download English patch")) act = UiAction::ChooseDownload;
+        if (!w.rom().empty()) dim_wrapped(("Dump: " + path_to_utf8(w.rom())).c_str());
 
-    // Option 2: a patch the user already has.
-    ImGui::Spacing();
-    if (ImGui::Button("Use a local zip...")) act = UiAction::ChooseFrom;
-    ImGui::SameLine();
-    if (ImGui::Button("Use an extracted folder...")) act = UiAction::PickPatchFolder;
-    ImGui::TextWrapped("Pick a patch .zip you already have, or an extracted folder.");
+        ImGui::TextUnformatted("English translation");
+        dim_wrapped(
+            "By No-Check9467 (FabStyle-English v0.9.5-beta). 338 MB download from GitHub.");
 
-    // Option 3: skip patching entirely.
-    ImGui::Spacing();
-    if (ImGui::Button("Play in Japanese")) act = UiAction::ChooseJapanese;
-    ImGui::TextWrapped("No patch needed.");
+        if (big_button("Download English patch", -FLT_MIN)) act = UiAction::ChooseDownload;
+        if (soft_button("Use a patch zip I already have...", -FLT_MIN))
+            act = UiAction::ChooseFrom;
+        if (soft_button("Use an extracted patch folder...", -FLT_MIN))
+            act = UiAction::PickPatchFolder;
 
-    if (!w.error().empty()) {
         ImGui::Separator();
-        ImGui::TextColored(ImVec4(1.0f, 0.4f, 0.4f, 1.0f), "%s", w.error().c_str());
+
+        ImGui::TextUnformatted("Japanese");
+        dim_wrapped("Play the original game, no download.");
+        if (soft_button("Play in Japanese", -FLT_MIN)) act = UiAction::ChooseJapanese;
+
+        error_text(w.error());
     }
+    end_card();
     return act;
 }
 
-UiAction draw_progress(const Wizard& w) {
-    const Progress& p = w.progress();
+UiAction draw_progress(const Wizard& w, const Fonts& f) {
+    header(f, 2);
+
     UiAction act = UiAction::None;
+    if (begin_card("prog", kCardWidth)) {
+        draw_title(f, progress_title(w.active_command()).c_str());
 
-    const std::string title = progress_title(w.active_command());
-    ImGui::TextUnformatted(title.c_str());
-    if (!p.message.empty()) ImGui::TextWrapped("%s", p.message.c_str());
+        const Progress p = w.progress();
+        if (!p.message.empty()) ImGui::TextWrapped("%s", p.message.c_str());
 
-    float frac = static_cast<float>(p.progress);
-    if (frac < 0.0f) frac = 0.0f;
-    if (frac > 1.0f) frac = 1.0f;
-    ImGui::ProgressBar(frac, ImVec2(-1.0f, 0.0f), nullptr);
+        float frac = static_cast<float>(p.progress);
+        if (frac < 0.0f) frac = 0.0f;
+        if (frac > 1.0f) frac = 1.0f;
 
-    if (p.total > 0 && p.bytes >= 0) {
-        ImGui::Text("%.1f MB of %.1f MB", static_cast<double>(p.bytes) / 1048576.0,
-                    static_cast<double>(p.total) / 1048576.0);
+        char overlay[96];
+        if (p.total > 0 && p.bytes >= 0) {
+            std::snprintf(overlay, sizeof(overlay), "%.1f MB of %.1f MB (%d%%)",
+                          static_cast<double>(p.bytes) / 1048576.0,
+                          static_cast<double>(p.total) / 1048576.0,
+                          static_cast<int>(frac * 100.0 + 0.5));
+        } else {
+            std::snprintf(overlay, sizeof(overlay), "%d%%",
+                          static_cast<int>(frac * 100.0 + 0.5));
+        }
+
+        progress_bar(frac, overlay);
+
+        if (!w.log_path().empty()) dim_wrapped(("Log: " + path_to_utf8(w.log_path())).c_str());
+
+        if (soft_button("Cancel", -FLT_MIN)) act = UiAction::Cancel;
     }
-
-    const std::string log = path_to_utf8(w.log_path());
-    ImGui::TextDisabled("Log: %s", log.c_str());
-
-    if (ImGui::Button("Cancel")) act = UiAction::Cancel;
+    end_card();
     return act;
 }
 
-UiAction draw_home() {
+UiAction draw_home(const Wizard& w, const Fonts& f) {
+    header(f, 3);
+
     UiAction act = UiAction::None;
-    ImGui::TextUnformatted("FabStyle");
-    ImGui::Spacing();
-    if (ImGui::Button("Play", ImVec2(200.0f, 0.0f))) act = UiAction::Play;
-    ImGui::Spacing();
-    if (ImGui::Button("Settings", ImVec2(200.0f, 0.0f))) act = UiAction::OpenSettings;
-    ImGui::Spacing();
-    if (ImGui::Button("About", ImVec2(200.0f, 0.0f))) act = UiAction::OpenAbout;
-    ImGui::Spacing();
-    if (ImGui::Button("Quit", ImVec2(200.0f, 0.0f))) act = UiAction::Quit;
+    if (begin_card("home", kCardWidth)) {
+        draw_title(f, "Ready to play");
+
+        dim_wrapped(const_cast<Wizard&>(w).config().game.variant == GameVariant::En
+                        ? "English translation installed. Runs with the Zakuro emulator."
+                        : "Japanese original. Runs with the Zakuro emulator.");
+
+        if (big_button("Play", -FLT_MIN)) act = UiAction::Play;
+
+        const float spacing = ImGui::GetStyle().ItemSpacing.x;
+        const float row_w = (ImGui::GetContentRegionAvail().x - 2.0f * spacing) / 3.0f;
+
+        if (soft_button("Settings", row_w)) act = UiAction::OpenSettings;
+        ImGui::SameLine();
+        if (soft_button("About", row_w)) act = UiAction::OpenAbout;
+        ImGui::SameLine();
+        if (soft_button("Quit", row_w)) act = UiAction::Quit;
+    }
+    end_card();
     return act;
 }
 
-UiAction draw_error(const Wizard& w) {
+UiAction draw_running(const Fonts& f) {
+    header(f, 3);
+
+    if (begin_card("run", kCardWidth)) {
+        draw_title(f, "Playing");
+        dim_wrapped("FabStyle is running in Zakuro. Close the game window to come back here.");
+    }
+    end_card();
+    return UiAction::None;
+}
+
+UiAction draw_error(const Wizard& w, const Fonts& f) {
+    header(f, 3);
+
     UiAction act = UiAction::None;
-    ImGui::TextColored(ImVec4(1.0f, 0.4f, 0.4f, 1.0f), "%s", w.error().c_str());
-    ImGui::Spacing();
-    const std::string log = path_to_utf8(w.log_path());
-    ImGui::TextDisabled("Log: %s", log.c_str());
-    if (ImGui::Button("Retry")) act = UiAction::Back;
-    ImGui::SameLine();
-    if (ImGui::Button("Quit")) act = UiAction::Quit;
+    if (begin_card("err", kCardWidth)) {
+        draw_title(f, "Something went wrong");
+
+        error_text(w.error());
+        if (!w.log_path().empty()) dim_wrapped(("Log: " + path_to_utf8(w.log_path())).c_str());
+
+        if (big_button("Back", -FLT_MIN)) act = UiAction::Back;
+        if (soft_button("Quit", -FLT_MIN)) act = UiAction::Quit;
+    }
+    end_card();
     return act;
 }
 
 UiAction draw_screen(App& app) {
     if (!app.wiz) return UiAction::None;
-    if (app.wiz->busy() && app.wiz->state() != LauncherState::Running) return draw_progress(*app.wiz);
+    if (app.wiz->busy() && app.wiz->state() != LauncherState::Running)
+        return draw_progress(*app.wiz, app.fonts);
     switch (app.wiz->state()) {
-        case LauncherState::NeedDump:    return draw_need_dump(*app.wiz);
-        case LauncherState::ChoosePatch: return draw_choose_patch(*app.wiz);
-        case LauncherState::Preparing:   return draw_progress(*app.wiz);
-        case LauncherState::Ready:       return draw_home();
-        case LauncherState::Running:     return UiAction::None;
-        case LauncherState::Error:       return draw_error(*app.wiz);
+        case LauncherState::NeedDump:    return draw_need_dump(*app.wiz, app.fonts);
+        case LauncherState::ChoosePatch: return draw_choose_patch(*app.wiz, app.fonts);
+        case LauncherState::Preparing:   return draw_progress(*app.wiz, app.fonts);
+        case LauncherState::Ready:       return draw_home(*app.wiz, app.fonts);
+        case LauncherState::Running:     return draw_running(app.fonts);
+        case LauncherState::Error:       return draw_error(*app.wiz, app.fonts);
     }
     return UiAction::None;
 }
@@ -383,7 +453,7 @@ int main(int argc, char** argv) {
         fab::show_startup_error(std::string("SDL_Init failed: ") + SDL_GetError());
         return 1;
     }
-    SDL_Window* win = SDL_CreateWindow("FabStyle", 640, 480, SDL_WINDOW_RESIZABLE);
+    SDL_Window* win = SDL_CreateWindow("FabStyle", 760, 680, SDL_WINDOW_RESIZABLE);
     SDL_Renderer* ren = win ? SDL_CreateRenderer(win, nullptr) : nullptr;
     if (!ren) {
         fab::show_startup_error(std::string("window/renderer: ") + SDL_GetError());
@@ -396,6 +466,8 @@ int main(int argc, char** argv) {
     IMGUI_CHECKVERSION();
     ImGui::CreateContext();
     ImGui::GetIO().IniFilename = nullptr;
+    fab::apply_theme(ImGui::GetStyle());
+    app->fonts = fab::load_fonts(ImGui::GetIO(), exe_dir / "fonts" / "MPLUSRounded1c-Medium.ttf");
     ImGui_ImplSDL3_InitForSDLRenderer(win, ren);
     ImGui_ImplSDLRenderer3_Init(ren);
 
@@ -449,7 +521,7 @@ int main(int argc, char** argv) {
         fab::handle_action(*app, action);
 
         ImGui::Render();
-        SDL_SetRenderDrawColor(ren, 0x20, 0x20, 0x20, 0xFF);
+        SDL_SetRenderDrawColor(ren, 0x1E, 0x14, 0x24, 0xFF);
         SDL_RenderClear(ren);
         ImGui_ImplSDLRenderer3_RenderDrawData(ImGui::GetDrawData(), ren);
         SDL_RenderPresent(ren);

@@ -125,7 +125,7 @@ target_link_libraries(fab_launcher_core PUBLIC fabstyle_platform)
 
 # Launcher window (FabStyle.exe): first-run wizard, build progress, game start.
 # WIN32: no console window next to the launcher (SDL_main.h provides WinMain).
-add_executable(FabStyle WIN32 src/launcher/main.cpp)
+add_executable(FabStyle WIN32 src/launcher/main.cpp src/launcher/theme.cpp)
 target_include_directories(FabStyle PRIVATE src)
 target_link_libraries(FabStyle PRIVATE fab_launcher_core fabstyle_ui fabstyle_platform fab_imgui fab_sdl3)
 
