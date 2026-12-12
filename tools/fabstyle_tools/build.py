@@ -268,11 +268,11 @@ def run_game(variant: str, data: Path, sdk_dir: Path, toolchain: Path, jobs: int
         raise BuildError("patch", f"English patch is missing: {mods / IPS_REL}")
     # Movies installed before the movie fix existed are fixed here; already-fixed movies are left alone.
     if variant == "en":
-        emit("patch", 0.0, "checking movies")
+        emit("movies", 0.0, "checking movies")
         try:
-            patch.fix_staged_movies((mods / IPS_REL).parents[1], lambda f, m: emit("patch", f, m))
+            patch.fix_staged_movies((mods / IPS_REL).parents[1], lambda f, m: emit("movies", f, m))
         except patch.PatchError as e:
-            raise BuildError("patch", str(e)) from e
+            raise BuildError("movies", f"{e}; re-run the English patch step") from e
 
     emit("variant", 0.0, f"building {variant}")
     try:

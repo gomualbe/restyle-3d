@@ -183,7 +183,7 @@ def enc_packet(p, idx):
 SUB = 4096
 
 
-STREAM_DESC_TYPES = (1, 2, 3, 4)  # descriptors whose payload[0] is a stream index
+STREAM_DESC_TYPES = (1, 2, 3, 4)  # video (1, 3), audio (2), data (4): payload[0] is the stream index
 
 
 def enc_varint(v: int) -> bytes:
