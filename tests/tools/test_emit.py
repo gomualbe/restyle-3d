@@ -6,7 +6,7 @@ from capstone import Cs, CS_ARCH_ARM, CS_MODE_ARM
 
 from fabstyle_tools.recomp.classify import classify
 from fabstyle_tools.recomp.discover import Function
-from fabstyle_tools.recomp.emit import emit_all, helper_for, split_chunks
+from fabstyle_tools.recomp.emit import body_lines, emit_all, helper_for, split_chunks
 
 REPO = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO / "tests" / "recomp_fixtures"))
@@ -171,3 +171,17 @@ def test_jp_thunk_count_is_18(assets_path, tmp_path):
     import json
     manifest = json.loads((tmp_path / "manifest.json").read_text(encoding="utf-8"))
     assert len(manifest["thunks"]) == 18
+
+
+def test_entry_not_lowest_address_jumps_to_entry(tmp_path):
+    f = Function(start=0x200000)
+    f.insns[0x200000] = classify(0x200000, BX_LR)
+    f.insns[0x100000] = classify(0x100000, 0xEF000022)
+
+    lines = body_lines(f, {0x200000}, lambda a, kind: False)
+    assert lines[0] == "goto L_00200000;"
+    assert any("L_00200000: ;" in line for line in lines)
+
+    g = fake_function(0x100000)
+    other_lines = body_lines(g, {0x100000}, lambda a, kind: False)
+    assert not other_lines[0].startswith("goto")

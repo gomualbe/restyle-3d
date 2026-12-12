@@ -160,7 +160,12 @@ def body_lines(f: Function, known: set, call_at) -> list:
     labels = {i.target for a, i in insns.items()
               if i.kind == "b" and a not in f.tail_calls and i.target in insns}
     labels |= {t for tbl in f.jump_tables.values() for t in tbl if t in insns}
+    entry_first = f.start in insns and f.start != min(insns)
+    if entry_first:
+        labels.add(f.start)
     out = []
+    if entry_first:
+        out.append(f"goto L_{f.start:08X};")
     for a in sorted(insns):
         i = insns[a]
         if a in labels:
