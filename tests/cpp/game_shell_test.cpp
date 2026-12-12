@@ -447,6 +447,109 @@ TEST_CASE("pause with secondary threads ping-ponging events does not deadlock an
     CHECK(g_pongs.load() == kRounds);
 }
 
+namespace {
+
+constexpr uint32_t kPauseEntry  = 0x00104500u;
+constexpr uint32_t kPauseMainPc = 0x00104600u;
+
+std::atomic<int>  g_pause_n[2]{};
+std::atomic<bool> g_pause_stop{false};
+
+void pause_spin_guest(CPUContext* c) {
+    int idx = static_cast<int>(c->r[0]);
+    if (idx < 0 || idx > 1) { idx = 0; }   // defensive: only two counters exist
+    while (!g_pause_stop.load()) {
+        fab_safe_point();
+        g_pause_n[idx].fetch_add(1);
+        std::this_thread::sleep_for(std::chrono::milliseconds(1));
+    }
+    if (idx == 0) { svc_halt_guest(c); }   // the last guest standing halts the process
+}
+
+void pause_main_guest(CPUContext* c) {
+    static fab::kern::KThread sp_main{};
+    sp_main.id        = 1;
+    sp_main.priority  = 0x30;
+    sp_main.processor = 0;
+    sp_main.ctx       = *c;
+    fab::kern::Scheduler::get().adopt_current(&sp_main);
+
+    // secondary guest thread #0 -> arg 0, stack top 0x00106000
+    c->r[0] = 0x30u;          // priority
+    c->r[1] = kPauseEntry;     // entry
+    c->r[2] = 0u;             // arg
+    c->r[3] = 0x00106000u;    // stack top
+    c->r[4] = 0u;             // processor
+    svc_dispatch(c, 0x08, kPauseMainPc);
+
+    // secondary guest thread #1 -> arg 1, stack top 0x00105800
+    c->r[0] = 0x30u;
+    c->r[1] = kPauseEntry;
+    c->r[2] = 1u;
+    c->r[3] = 0x00105800u;
+    c->r[4] = 0u;
+    svc_dispatch(c, 0x08, kPauseMainPc);
+
+    // main guest: one-shot event that is never signalled -> block forever,
+    // so only the two secondary threads make progress.
+    c->r[1] = 0u;
+    svc_dispatch(c, 0x17, kPauseMainPc);
+    const uint32_t he = c->r[1];
+    while (true) {
+        c->r[0] = he;
+        c->r[2] = 0xFFFFFFFFu;   // low timeout word
+        c->r[3] = 0xFFFFFFFFu;   // high timeout word -> infinite wait
+        svc_dispatch(c, 0x24, kPauseMainPc);
+    }
+}
+
+GuestFunc resolve_pause_spin(uint32_t addr) {
+    return (addr == kPauseEntry) ? &pause_spin_guest : nullptr;
+}
+
+} // namespace
+
+TEST_CASE("pause stops every guest thread, including secondary threads that run independently of the main thread") {
+    fab::mem_init();
+    if (!fab::mem_is_mapped(0x1FF82000u)) { fab::mem_map(0x1FF82000u, 0x1000u, true); }
+    if (!fab::mem_is_mapped(0x00106000u - 0x1000u)) { fab::mem_map(0x00106000u - 0x1000u, 0x1000u, true); }
+    fab::kern::reset_objects_for_tests();
+    fab::kern::reset_memory_for_tests();
+    fab::kern::reset_svc_for_tests();
+    fab::kern::Scheduler::get().reset_for_tests();
+    fab::kern::set_entry_resolver(&resolve_pause_spin);
+
+    g_pause_n[0].store(0);
+    g_pause_n[1].store(0);
+    g_pause_stop.store(false);
+
+    CPUContext ctx{};
+    ctx.tls = 0x1FF82000u;
+    fab::GuestRunner runner;
+    runner.start(ctx, &pause_main_guest);
+
+    // both secondary threads share a single CPU slot: only the combined count matters
+    std::this_thread::sleep_for(std::chrono::milliseconds(50));
+    CHECK(g_pause_n[0].load() + g_pause_n[1].load() > 0);
+
+    runner.pause();
+    std::this_thread::sleep_for(std::chrono::milliseconds(50));   // let any thread reach its safe point
+    const int frozen = g_pause_n[0].load() + g_pause_n[1].load();
+    std::this_thread::sleep_for(std::chrono::milliseconds(100));
+    CHECK(g_pause_n[0].load() + g_pause_n[1].load() - frozen <= 1);
+
+    runner.resume();
+    std::this_thread::sleep_for(std::chrono::milliseconds(50));
+    CHECK(g_pause_n[0].load() + g_pause_n[1].load() > frozen + 1);
+
+    // thread #0 halts the whole process once it observes the stop flag
+    g_pause_stop.store(true);
+    for (int i = 0; i < 2000 && runner.status().state == fab::GuestState::Running; ++i) {
+        std::this_thread::sleep_for(std::chrono::milliseconds(5));
+    }
+    CHECK(runner.status().state == fab::GuestState::Halted);
+}
+
 #include "game/guest.hpp"
 
 TEST_CASE("current guest context is the adopted kernel thread's CPU context, otherwise the fallback") {

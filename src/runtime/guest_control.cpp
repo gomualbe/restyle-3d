@@ -32,7 +32,7 @@ bool armed_here() {
 }  // namespace
 
 namespace {
-thread_local void (*g_safe_point_hook)(void) = nullptr;
+std::atomic<void (*)(void)> g_safe_point_hook{nullptr};
 }  // namespace
 
 extern "C" void fab_stop_arm(void* jmp, FabStopHook hook, void* user) {
@@ -63,14 +63,14 @@ extern "C" void fab_guest_stop(int kind, int exit_code, const char* msg) {
 }
 
 extern "C" void fab_safe_point(void) {
-    if (g_safe_point_hook) g_safe_point_hook();
+    if (auto hook = g_safe_point_hook.load(std::memory_order_acquire)) hook();
     fab::kern::Scheduler::get().safe_point();
 
     if (fab::kern::stop_requested()) fab::kern::park_forever();
 }
 
 extern "C" void fab_set_safe_point_hook(void (*hook)(void)) {
-    g_safe_point_hook = hook;
+    g_safe_point_hook.store(hook, std::memory_order_release);
 }
 
 namespace fab {

@@ -30,7 +30,8 @@ void fab_stop_disarm(void);
 void fab_guest_stop(int kind, int exit_code, const char* msg);
 
 /* Safe point: the guest calls this at svc and indirect-dispatch entry. The hook (installed by
- * the host) may block while the guest is paused. Defaults to no-op when no hook is set. */
+ * the host) may block while the guest is paused. It is process-wide: every guest thread runs it.
+ * Defaults to no-op when no hook is set. */
 void fab_safe_point(void);
 void fab_set_safe_point_hook(void (*hook)(void));
 
