@@ -581,3 +581,27 @@ TEST_CASE("keyboard_diagonal_is_unit_length") {
     CHECK(m.state().circle_x == 0);
     CHECK(m.state().circle_y == 0);
 }
+
+TEST_CASE("input_frame_publishes_mapper_state_and_neutral_while_suppressed")
+{
+    fab::InputMapper m;
+    fab::input_publish(fab::InputState{}); // reset published state first
+
+    m.on_event(key_event(SDL_SCANCODE_L, true)); // L is button A
+    fab::input_frame(m, 0.016);
+    CHECK(fab::input_snapshot().buttons == (1u << fab::hid_bit(fab::Btn::A)));
+
+    m.on_event(key_event(SDL_SCANCODE_W, true)); // circle pad up
+    fab::input_frame(m, 0.016);
+    CHECK(fab::input_snapshot().circle_y == 156);
+
+    m.set_suppressed(true);
+    fab::input_frame(m, 0.016);
+    CHECK(fab::input_snapshot().buttons == 0u);
+    CHECK(fab::input_snapshot().circle_y == 0);
+
+    m.set_suppressed(false);
+    m.on_event(key_event(SDL_SCANCODE_K, true)); // button B
+    fab::input_frame(m, 0.016);
+    CHECK(fab::input_snapshot().buttons == (1u << fab::hid_bit(fab::Btn::B)));
+}

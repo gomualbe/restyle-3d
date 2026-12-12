@@ -576,4 +576,10 @@ PadSnapshot input_snapshot() {
     return g_pad_snap;
 }
 
+void input_frame(InputMapper& mapper, double dt_seconds)
+{
+    mapper.tick(dt_seconds);
+    input_publish(mapper.state()); // state() is already neutral while suppressed
+}
+
 }  // namespace fab

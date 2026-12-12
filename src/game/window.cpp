@@ -196,7 +196,7 @@ int run_window(fab::Config& cfg, fab::GuestRunner& runner, const std::filesystem
         int w = 0, h = 0;
         SDL_GetWindowSize(win, &w, &h);
         mapper.set_window(cfg.video.layout, w, h);
-        mapper.tick(dt);
+        fab::input_frame(mapper, dt);  // tick + publish to the HID pad source
         const fab::ScreenRects rc = fab::layout_screens(cfg.video.layout, w, h);
         SDL_SetRenderDrawColor(ren, 0x30, 0x30, 0x30, 0xFF);
         SDL_RenderClear(ren);

@@ -114,4 +114,7 @@ void input_publish(const InputState& s);
 // Thread-safe read of the latest published state; neutral before the first publish.
 PadSnapshot input_snapshot();
 
+// Once per UI frame: ticks the mapper and publishes its state (neutral while suppressed) for HID.
+void input_frame(InputMapper& mapper, double dt_seconds);
+
 }  // namespace fab
