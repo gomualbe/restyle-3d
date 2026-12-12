@@ -573,58 +573,84 @@ namespace {
 
 const uint32_t kBlockEntry = 0x00104800u;
 
+std::atomic<uint32_t> g_block_handle{0};
+
 void block_main_guest(CPUContext* c) {
-    static fab::kern::KThread kt{};
-    kt.id = 1;
-    kt.priority = 0x30;
-    kt.processor = 0;
-    kt.ctx = *c;
-    fab::kern::Scheduler::get().adopt_current(&kt);
+    fab::kern::KThread* kt = new fab::kern::KThread{};
+    kt->id = 1;
+    kt->priority = 0x30;
+    kt->processor = 0;
+    kt->ctx = *c;
 
+    fab::kern::Scheduler::get().adopt_current(kt);
+
+    // CreateEvent (svc 0x17): r1 = 0, handle returned in c->r[1]
     c->r[1] = 0u;
-    svc_dispatch(c, 0x17, kBlockEntry);
-    const uint32_t h = c->r[1];
+    svc_dispatch(c, 0x17u, kBlockEntry);
+    g_block_handle.store(c->r[1]);
 
-    c->r[0] = h;
-    c->r[2] = 50000000u;
-    c->r[3] = 0u;
-    svc_dispatch(c, 0x24, kBlockEntry);
+    // WaitSynchronization1 (svc 0x24): r0 = handle, r2/r3 = infinite timeout
+    c->r[0] = g_block_handle.load();
+    c->r[2] = 0xFFFFFFFFu;
+    c->r[3] = 0xFFFFFFFFu;
+    svc_dispatch(c, 0x24u, kBlockEntry);
 }
 
-GuestFunc resolve_block(uint32_t addr) { (void)addr; return nullptr; }
+GuestFunc resolve_block(uint32_t addr) {
+    (void)addr;
+    return nullptr;
+}
 
 } // namespace
 
 TEST_CASE("window close stop reports exit 0 and the runner ends without hanging") {
     fab::mem_init();
-    (void)fab::mem_map(0x1FF82000u, 0x1000u, true);
+    if (!fab::mem_is_mapped(0x1FF82000u)) {
+        (void)fab::mem_map(0x1FF82000u, 0x1000u, true);
+    }
 
     fab::kern::reset_objects_for_tests();
     fab::kern::reset_memory_for_tests();
     fab::kern::reset_svc_for_tests();
     fab::kern::Scheduler::get().reset_for_tests();
+
     fab::kern::set_entry_resolver(&resolve_block);
 
     CPUContext ctx{};
     ctx.tls = 0x1FF82000u;
 
+    g_block_handle.store(0u);
+
     {
         fab::GuestRunner runner;
         runner.start(ctx, &block_main_guest);
 
-        std::this_thread::sleep_for(std::chrono::milliseconds(20));
+        auto deadline = std::chrono::steady_clock::now() + std::chrono::seconds(10);
+        while (g_block_handle.load() == 0u && std::chrono::steady_clock::now() < deadline) {
+            std::this_thread::sleep_for(std::chrono::milliseconds(1));
+        }
+
+        CHECK(g_block_handle.load() != 0u);
+
         fab::kern::report_process_stop(FAB_STOP_HALTED, 0, "window closed");
 
-        const auto deadline = std::chrono::steady_clock::now() + std::chrono::seconds(10);
+        deadline = std::chrono::steady_clock::now() + std::chrono::seconds(10);
         while (runner.status().state == fab::GuestState::Running &&
                std::chrono::steady_clock::now() < deadline) {
-            std::this_thread::sleep_for(std::chrono::milliseconds(5));
+            std::this_thread::sleep_for(std::chrono::milliseconds(1));
         }
 
         CHECK(runner.status().state == fab::GuestState::Halted);
         CHECK(runner.status().exit_code == 0);
         CHECK(runner.status().message == "window closed");
+
+        auto ev = std::dynamic_pointer_cast<fab::kern::KEvent>(
+            fab::kern::process_handle_table().get(g_block_handle.load()));
+        CHECK(ev != nullptr);
+        if (ev) {
+            fab::kern::Scheduler::get().with_kernel_lock([ev] { ev->set(); });
+        }
+
+        std::this_thread::sleep_for(std::chrono::milliseconds(300));
     }
-    // Let the blocked guest threads time out and exit before the next test.
-    std::this_thread::sleep_for(std::chrono::milliseconds(300));
 }
