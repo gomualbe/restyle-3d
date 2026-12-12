@@ -42,6 +42,7 @@
 #include "runtime/kernel/kthread.hpp"
 #include "runtime/kernel/scheduler.hpp"
 #include "runtime/kernel/svc.hpp"
+#include "runtime/kernel/memory_mgr.hpp"
 #include "runtime/loader.hpp"
 #include "runtime/memory.hpp"
 
@@ -124,6 +125,7 @@ GuestFunc boot_guest(const fs::path& assets, const std::optional<fs::path>& code
         return nullptr;
     }
     if (!fab::mem_init()) return nullptr;
+    fab::kern::init_system_memory(fab::kern::SysConfig{});
     fab::fault_install([]() -> CPUContext* { return fab::current_guest_ctx(&g_ctx); });
     fab::fault_set_func_table(g_func_table, g_func_count);
     if (!fab::load_code(code, eh, g_ctx)) {
