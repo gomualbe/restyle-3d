@@ -64,3 +64,36 @@ Each row is a first stop point of the headless exe, the cause and the change (3d
 | `UNIMPL IPC dsp::DSP cmd 0x00070040` | dsp SetSemaphore | success: the DSP firmware is not run, so nothing is signalled |
 
 The frame loop line is then printed by the game exe: `M2: frame loop reached (120 vblank waits) thread=3 pc=0x001DC150`.
+
+## Main-thread liveness during the 120 frames (final review I6)
+
+Captured with `--headless --strict --frames 120 --trace-svc` (SVC trace lines now start with `[t<id>]`, the kernel
+thread id; the IPC line of a request is printed just before the `SendSyncRequest` line of the same thread).
+jp and en give the same counts.
+
+| Thread | SVC trace lines | Notes |
+|--------|-----------------|-------|
+| 1 (main) | 243 | all during boot; none after the last DSP init request |
+| 2 | 8 | boot only |
+| 3 | 241 | `WaitSynchronizationN` / `ClearEvent` pairs on the GSP interrupt event: the 120 counted frames |
+
+Last calls of thread 1 (everything after them, ~230 trace lines, is thread 3):
+
+```
+IPC dsp::DSP 0x001100C2      LoadComponent
+[t1] SVC 0x17 CreateEvent    -> handle 0x27
+IPC dsp::DSP 0x00150082      RegisterInterruptEvents (the event above)
+IPC dsp::DSP 0x00160000      GetSemaphoreEventHandle
+IPC dsp::DSP 0x00170040      SetSemaphoreMask
+IPC dsp::DSP 0x000D0082      WriteProcessPipe
+IPC dsp::DSP 0x00070040      SetSemaphore
+[t1] SVC 0x25 WaitSynchronizationN  handles=[0x27 (KEvent)] timeout=infinite   (entered, never returns)
+```
+
+Result: **thread 1 is not active during the counted frames.** It is blocked forever in `WaitSynchronizationN` on the
+event it registered with `dsp::DSP` RegisterInterruptEvents; the DSP HLE never signals it (the DSP firmware is not
+run). The counted `thread=3` waits are the SDK's GSP interrupt-relay thread, which wakes on every VBlank whatever
+thread 1 does. The M2 criterion is met literally (thread=3 for 120 consecutive waits) but does not show that the
+main loop runs. (The `[tN] ... SVC` line is printed when the SVC returns, so a blocked wait leaves no line; the
+blocked wait above was seen with a temporary local `ENTER` print that is not part of the tree.) Next step belongs to
+M3/M4: signal the DSP interrupt events so thread 1 proceeds.

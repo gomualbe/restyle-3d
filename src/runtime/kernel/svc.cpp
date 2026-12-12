@@ -752,8 +752,11 @@ extern "C" void svc_dispatch(CPUContext* c, uint32_t imm, uint32_t pc) {
         default: fab::kern::unimpl_svc(imm, pc); break;
     }
     if (fab::kern::g_trace_svc) {
-        char buf[160];
-        std::snprintf(buf, sizeof(buf), "SVC 0x%02X %s -> 0x%08X", imm, fab::kern::svc_name(imm), c->r[0]);
+        char buf[176];
+        const fab::kern::KThread* cur = fab::kern::Scheduler::get().current();
+        const uint32_t tid = cur ? cur->id : 0u;
+        std::snprintf(buf, sizeof(buf), "[t%u] SVC 0x%02X %s -> 0x%08X",
+                      tid, imm, fab::kern::svc_name(imm), c->r[0]);
         fab::kern::log_line(buf);
     }
     fab::kern::kthread_restore_fp_env(fp);

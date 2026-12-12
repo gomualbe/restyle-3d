@@ -816,3 +816,48 @@ TEST_CASE("first time-slice rotation of each thread is logged exactly once") {
     CHECK(std::find(rotations.begin(), rotations.end(), expectA) != rotations.end());
     CHECK(std::find(rotations.begin(), rotations.end(), expectB) != rotations.end());
 }
+
+TEST_CASE("svc trace lines carry the id of the guest thread that made the call") {
+    setup_guest();
+
+    auto lines = std::make_shared<std::vector<std::string>>();
+    auto mtx   = std::make_shared<std::mutex>();
+
+    set_log_sink([lines, mtx](const std::string& line) {
+        std::lock_guard<std::mutex> lk(*mtx);
+        lines->push_back(line);
+    });
+    g_trace_svc = true;
+
+    auto child   = std::make_shared<KThread*>(nullptr);
+    int32_t child_id = -1;
+
+    bool ok = run_as_driver([&] {
+        KThread* drv = Scheduler::get().current();
+        *child = Scheduler::get().spawn(0x20, 0, [drv](KThread*) {
+            CPUContext c{};
+            svc(c, 0x28);
+            Scheduler::get().wake(drv);
+        });
+        child_id = (*child)->id;
+        Scheduler::get().block_current();
+    });
+
+    g_trace_svc = false;
+    set_log_sink(nullptr);
+
+    REQUIRE(ok);
+    REQUIRE(child_id != 0);
+
+    const std::string prefix = "[t" + std::to_string(child_id) + "] SVC 0x28 ";
+
+    size_t matches = 0;
+    {
+        std::lock_guard<std::mutex> lk(*mtx);
+        for (const auto& l : *lines) {
+            if (l.rfind(prefix, 0) == 0) ++matches;
+        }
+    }
+
+    REQUIRE(matches == 1u);
+}
