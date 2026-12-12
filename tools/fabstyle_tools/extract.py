@@ -1,6 +1,7 @@
 """ROM extractor CLI: python -I -m fabstyle_tools.extract <rom.3ds|cia> <out_dir>"""
 import hashlib
 import json
+import struct
 import sys
 from pathlib import Path
 
@@ -54,6 +55,43 @@ def extract(rom: Path, out: Path) -> None:
                         raise ValueError(f"truncated RomFS file {path}")
                     o.write(buf)
                     left -= len(buf)
+
+
+DUMP_EXTENSIONS = (".3ds", ".cci")
+
+
+def _as_dump_error(exc: Exception) -> ValueError:
+    """Turn an ncsd failure into a user-facing dump error."""
+    if "encrypted NCCH" in str(exc):
+        return ValueError("encrypted dump: decrypt it and try again")
+    return ValueError(str(exc))
+
+
+def _exefs_code(f, ncch) -> bytes:
+    """Return the ExeFS code of a dump, decompressed when needed."""
+    header = ncsd.parse_exheader(ncch.exheader)
+    code = ncsd.read_exefs(f, ncch)[".code"]  # hand fix: qwen wrote "code"
+    if header.get("code_compressed"):
+        return blz.decompress(bytes(code))
+    return bytes(code)
+
+
+def check_dump(rom: Path) -> None:
+    """Raise ValueError unless rom is a decrypted, unmodified FabStyle dump."""
+    rom = Path(rom)
+    suffix = rom.suffix.lower()
+    if suffix not in DUMP_EXTENSIONS:
+        raise ValueError(f"unsupported file type {suffix!r}: use a .3ds or .cci dump")
+    try:
+        with rom.open("rb") as f:
+            ncch = ncsd.open_ncch(f)
+            code = _exefs_code(f, ncch)
+    except (ValueError, struct.error, OSError) as e:
+        raise _as_dump_error(e) from e
+    if ncch.product_code != PRODUCT_CODE:
+        raise ValueError(f"unexpected product code {ncch.product_code!r}, expected {PRODUCT_CODE}")
+    if len(code) != CODE_LENGTH or hashlib.sha256(code).hexdigest() != CODE_SHA256:
+        raise ValueError("code.bin mismatch (modified or patched ROM?)")
 
 
 def main(argv=None) -> int:

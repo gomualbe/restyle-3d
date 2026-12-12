@@ -362,12 +362,55 @@ def run_patch_cmd(data: Path, download: bool, src: Path | None) -> int:
     return 0
 
 
+PREPARED = "prepared-0.3.0"
+TITLE = "0004000000071D00"
+
+
+class WrongInput(Exception):
+    """The player's dump cannot be used."""
+
+
+def run_prepare(rom: Path, data: Path, english: bool, patch_from: Path | None) -> int:
+    """Validate a dump and prepare the Zakuro data folder for it (English patch or Japanese)."""
+
+    def relay(fraction, message, done=None, total=None):
+        """Forward a patch progress event to the phase emitter."""
+        if done is None:
+            emit("patch", fraction, message)
+        else:
+            emit("patch", fraction, message, bytes=done, total=total)
+
+    data.mkdir(parents=True, exist_ok=True)
+    marker = data / PREPARED
+    marker.unlink(missing_ok=True)
+    emit("check", 0.0, "checking your dump")
+    try:
+        extract.check_dump(rom)
+    except ValueError as e:
+        raise WrongInput(str(e)) from e
+    if english or patch_from is not None:
+        try:
+            patch.run_patch(data, download=patch_from is None, src=patch_from, emit=relay)
+        except patch.PatchError as e:
+            raise BuildError("patch", str(e)) from e
+        variant = "en"
+    else:
+        shutil.rmtree(data / "mods" / TITLE, ignore_errors=True)
+        variant = "jp"
+    marker.write_text(variant + "\n", encoding="utf-8")
+    emit("done", 1.0, f"ready ({variant})")
+    return 0
+
+
 def _dispatch(args) -> int:
     global _phase, _DATA
     _CANCEL.clear()
     _DATA = args.data
     # A download cancelled earlier (process killed) leaves partial files; drop them on every start.
     patch.cleanup_partial(args.data / "mods")
+    if args.cmd == "prepare":
+        _phase = "check"
+        return run_prepare(args.rom, args.data, args.english, args.patch_from)
     if args.cmd == "import":
         _phase = "import"
         import_rom(args.rom, args.data)
@@ -445,6 +488,14 @@ def main(argv: list[str] | None = None) -> int:
     src_group.add_argument("--from", dest="src", type=Path)
     p_patch.add_argument("--cancel-on-stdin-eof", action="store_true")
 
+    p_prep = sub.add_parser("prepare")
+    p_prep.add_argument("--rom", required=True, type=Path)
+    p_prep.add_argument("--data", required=True, type=Path)
+    lang = p_prep.add_mutually_exclusive_group()
+    lang.add_argument("--english", action="store_true")
+    lang.add_argument("--patch-from", dest="patch_from", type=Path)
+    p_prep.add_argument("--cancel-on-stdin-eof", action="store_true")
+
     p_game = sub.add_parser("game")
     p_game.add_argument("--variant", required=True, choices=["jp", "en"])
     p_game.add_argument("--data", required=True, type=Path)
@@ -465,6 +516,10 @@ def main(argv: list[str] | None = None) -> int:
     except ImportRejected as e:
         emit_error("import", str(e))
         return 1
+    except WrongInput as e:
+        emit_error("check", str(e))
+        print(f"wrong-input game {e}", flush=True)
+        return 2
     except KeyboardInterrupt:
         cancel_all()
         emit_error(_phase, "cancelled: interrupted before completion")
