@@ -861,3 +861,19 @@ TEST_CASE("svc trace lines carry the id of the guest thread that made the call")
 
     REQUIRE(matches == 1u);
 }
+
+TEST_CASE("system memory init maps the whole VRAM aperture") {
+    setup_guest();
+
+    fab::kern::SysConfig cfg{};
+    fab::kern::init_system_memory(cfg);
+
+    CHECK(fab::mem_is_mapped(fab::kern::kVramBase));
+    CHECK(fab::mem_is_mapped(fab::kern::kVramBase + fab::kern::kVramSize - 4u));
+
+    MEM_WRITE32(fab::kern::kVramBase, 0xA5A5A5A5u);
+    MEM_WRITE32(fab::kern::kVramBase + fab::kern::kVramSize - 4u, 0xA5A5A5A5u);
+
+    CHECK(MEM_READ32(fab::kern::kVramBase) == 0xA5A5A5A5u);
+    CHECK(MEM_READ32(fab::kern::kVramBase + fab::kern::kVramSize - 4u) == 0xA5A5A5A5u);
+}

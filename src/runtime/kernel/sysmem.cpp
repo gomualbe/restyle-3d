@@ -38,6 +38,9 @@ void update_shared_page_time() {
 void init_system_memory(const SysConfig& cfg) {
     if (!fab::mem_is_mapped(0x1FF80000u)) fab::mem_map(0x1FF80000u, 0x1000, true);
     if (!fab::mem_is_mapped(0x1FF81000u)) fab::mem_map(0x1FF81000u, 0x1000, true);
+    if (!fab::mem_is_mapped(fab::kern::kVramBase)) {
+        fab::mem_map(fab::kern::kVramBase, fab::kern::kVramSize, true);
+    }
 
     MEM_WRITE32(0x1FF80000u, cfg.kernel_version);
     MEM_WRITE32(0x1FF80030u, cfg.app_mem_type);
