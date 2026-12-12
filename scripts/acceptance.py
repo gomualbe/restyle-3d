@@ -110,7 +110,7 @@ def main(argv: list[str] | None = None) -> int:
             return 0
 
         try:
-            zipfile.ZipFile(args.zip).extractall(root)
+            zipfile.ZipFile(args.zip).extractall(pkg)
             env = reduced_env()
             out = ""
             for label, cmd in plan:

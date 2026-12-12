@@ -217,6 +217,9 @@ Command Wizard::on_dump_chosen(const fs::path& r) {
 
     cfg_.game.rom = path_to_utf8(r);
     save();
+    // A new dump is unchecked until prepare runs again: drop the old done marker.
+    std::error_code ec;
+    fs::remove(dirs_.root / kPrepared, ec);
     error_.clear();
     state_ = LauncherState::ChoosePatch;
     return {};

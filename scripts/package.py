@@ -118,7 +118,7 @@ def zip_tree(src_dir: Path, zip_path: Path) -> None:
                 file_path = Path(root) / name
                 if not file_path.is_file():
                     continue
-                arcname = file_path.relative_to(src_dir.parent).as_posix()
+                arcname = file_path.relative_to(src_dir).as_posix()  # files at the zip top level
                 zf.write(file_path, arcname=arcname)
 
 

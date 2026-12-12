@@ -581,3 +581,31 @@ TEST_CASE("game_log_captures_process_output") {
     CHECK_EQ(code, 0);
     CHECK(text == "=== launch ===\none\ntwo\nthree\n");
 }
+
+
+TEST_CASE("wizard_new_dump_drops_old_marker") {
+    DataDirs d = fresh_dirs("wizard_new_dump_drops_old_marker");
+
+    std::filesystem::path rom;
+    Config cfg = ready_jp(d, rom);
+
+    Wizard w(cfg, d);
+    w.start();
+    CHECK(w.state() == LauncherState::Ready);
+
+    REQUIRE(std::filesystem::remove(rom));
+
+    w.on_play();
+    CHECK(w.state() == LauncherState::NeedDump);
+
+    std::filesystem::path other = d.root / "other.3ds";
+    touch(other);
+
+    w.on_dump_chosen(other);
+    CHECK(w.state() == LauncherState::ChoosePatch);
+    CHECK_FALSE(std::filesystem::exists(d.root / "prepared-0.3.0"));
+
+    Wizard w2(w.config(), d);
+    w2.start();
+    CHECK(w2.state() == LauncherState::ChoosePatch);
+}

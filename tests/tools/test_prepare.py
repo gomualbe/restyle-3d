@@ -105,3 +105,17 @@ def test_check_dump_real_rom():
     if not rom.exists():
         pytest.skip("real ROM not available")
     extract.check_dump(rom)
+
+
+def test_prepare_wrong_input_with_non_ascii_path_exits_2(tmp_path, monkeypatch, capsys):
+    rom = tmp_path / "ファブ.3ds"
+
+    def fake_check_dump(dump_path):
+        raise ValueError(f"cannot read dump: {dump_path}")
+
+    monkeypatch.setattr(extract, "check_dump", fake_check_dump)
+
+    rc, lines = run(capsys, "prepare", "--rom", str(rom), "--data", str(tmp_path / "d"))
+
+    assert rc == 2
+    assert any(l.startswith("wrong-input game ") and "ファブ" in l for l in lines)

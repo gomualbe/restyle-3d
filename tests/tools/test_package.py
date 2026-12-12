@@ -230,7 +230,7 @@ def test_package_zakuro_layout(tmp_path):
 
     with zipfile.ZipFile(tmp_path / "out" / "FabStyle-v0.3.0-Windows-x64.zip") as zf:
         names = set(zf.namelist())
-    assert "FabStyle-v0.3.0-Windows-x64/recomplauncher.json" in names
+    assert "recomplauncher.json" in names  # the spec puts the manifest at the zip top level
 
 
 def test_python_embed_can_import_tools(tmp_path):
@@ -283,3 +283,17 @@ def test_check_empty_dir_exits_2(tmp_path, capsys):
     captured = capsys.readouterr()
     assert rc == 2
     assert "nothing to scan" in captured.err
+
+
+def test_zip_has_files_at_top_level(tmp_path):
+    import zipfile
+
+    src = tmp_path / "FabStyle-v1-Windows-x64"
+    (src / "zakuro").mkdir(parents=True)
+    (src / "FabStyle.exe").write_bytes(b"MZ")
+    (src / "zakuro" / "zakuro.exe").write_bytes(b"MZ")
+
+    load_package().zip_tree(src, tmp_path / "p.zip")
+
+    with zipfile.ZipFile(tmp_path / "p.zip") as zf:
+        assert sorted(zf.namelist()) == ["FabStyle.exe", "zakuro/zakuro.exe"]

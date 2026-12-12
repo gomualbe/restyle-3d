@@ -331,7 +331,7 @@ SettingsResult draw_controls_tab(SettingsContext& ctx) {
 }
 
 SettingsResult draw_language_tab(SettingsContext& ctx) {
-    ImGui::TextWrapped("Language is set by the game variant. English uses the English patch; Japanese is the original game. Changing it restarts the game through the launcher.");
+    ImGui::TextWrapped("English uses the English patch; Japanese is the original game. Changing it sets the game up again from the launcher.");
 
     int sel = static_cast<int>(ctx.cfg->game.variant);
     if (ImGui::Combo("Game language", &sel, "English (patch)\0Japanese (original)\0"))
@@ -347,7 +347,7 @@ void draw_system_tab(const SettingsContext& ctx) {
 }
 
 void draw_about_tab(const SettingsContext& ctx) {
-    ImGui::TextWrapped("FabStyle native port — MIT License. Not affiliated with the rights holders. No game data included.");
+    ImGui::TextWrapped("FabStyle port — MIT License. Runs with the Zakuro emulator by fearkov (MIT). Not affiliated with the rights holders. No game data included.");
     ImGui::TextWrapped("English translation by No-Check9467 — https://github.com/No-Check9467/FabStyle-English");
     ImGui::Separator();
     ImGui::TextUnformatted("Third-party notices");
@@ -381,11 +381,19 @@ SettingsResult draw_settings(SettingsContext& ctx) {
                 break;
             }
             case SettingsTab::Controls: {
+                if (!ctx.in_game) {  // the game runs in Zakuro, which has its own bindings
+                    ImGui::TextWrapped("Keys and controllers are set in Zakuro's menu: press Esc while you play.");
+                    break;
+                }
                 SettingsResult r = draw_controls_tab(ctx);
                 if (r != SettingsResult::None) result = r;
                 break;
             }
             case SettingsTab::Audio: {
+                if (!ctx.in_game) {
+                    ImGui::TextWrapped("Sound is set in Zakuro's menu: press Esc while you play.");
+                    break;
+                }
                 if (audio_items(ctx)) result = persist(ctx);
                 break;
             }

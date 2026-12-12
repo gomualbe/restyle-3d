@@ -518,6 +518,8 @@ def main(argv: list[str] | None = None) -> int:
         return 1
     except WrongInput as e:
         emit_error("check", str(e))
+        # The reason may hold a non-ASCII path; the console code page cannot always encode it.
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
         print(f"wrong-input game {e}", flush=True)
         return 2
     except KeyboardInterrupt:
