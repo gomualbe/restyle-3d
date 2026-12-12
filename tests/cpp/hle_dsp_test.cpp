@@ -291,3 +291,37 @@ TEST_CASE("dsp periodic audio tick signals the pipe event until stopped") {
     }, std::chrono::milliseconds(4000));
     CHECK(finished);
 }
+
+TEST_CASE("dsp ConvertProcessAddressFromDspDram returns addresses backed by DSP RAM") {
+    hle_setup();
+    bool finished = run_as_driver([&](fab::kern::KThread*) {
+        uint32_t port = 0;
+        fab::hle::ipc_connect("dsp::DSP", &port);
+        CHECK(port != 0u);
+        if (port == 0u) return;
+
+        const std::vector<uint32_t> dsp_addrs{
+            0x0000u,
+            0x8000u,
+            0x8000u + 14u * 0x400u,
+            0x3FFFFu,
+        };
+
+        for (const uint32_t dsp_addr : dsp_addrs) {
+            CAPTURE(dsp_addr);
+
+            send_ipc(port, 0x000Cu, {dsp_addr}, {});
+            CHECK(resp_word(1) == 0u);
+
+            const uint32_t addr = resp_word(2);
+            CHECK(addr == 0x1FF00000u + 2u * dsp_addr);
+            CHECK(fab::mem_is_mapped(addr));
+
+            MEM_WRITE16(addr, 0xBEEFu);
+            CHECK(MEM_READ16(addr) == 0xBEEFu);
+
+            MEM_WRITE16(addr, 0u);
+        }
+    }, std::chrono::milliseconds(2000));
+    CHECK(finished);
+}

@@ -16,6 +16,7 @@
 #include "runtime/kernel/handles.hpp"
 #include "runtime/kernel/objects.hpp"
 #include "runtime/kernel/scheduler.hpp"
+#include "runtime/memory.hpp"
 
 namespace fab::hle {
 namespace {
@@ -316,6 +317,21 @@ void cmd_read_pipe(const IpcRequest& req, IpcResponse& resp) {
 
 namespace {
 
+constexpr uint32_t kDspRamBase = 0x1FF00000u;
+constexpr uint32_t kDspRamSize = 0x80000u;
+
+void ensure_dsp_ram_mapped() {
+    for (uint32_t page = kDspRamBase; page < kDspRamBase + kDspRamSize; page += 0x1000u) {
+        if (!fab::mem_is_mapped(page)) {
+            fab::mem_map(page, 0x1000u, true);
+        }
+    }
+}
+
+}  // namespace
+
+namespace {
+
 class DspService final : public Service {
 public:
     DspService() : Service("dsp::DSP") {}
@@ -358,6 +374,7 @@ public:
                 resp.set_result(0u);
                 break;
             case 0x000Cu:
+                ensure_dsp_ram_mapped();
                 resp.set_result(0u);
                 resp.add_value(0x1FF00000u + 2u * (req.normal.empty() ? 0u : req.normal[0]));
                 break;
@@ -374,6 +391,7 @@ public:
                 cmd_read_pipe(req, resp);
                 break;
             case 0x0011u:
+                ensure_dsp_ram_mapped();
                 resp.set_result(0u);
                 resp.add_value(1u);
                 break;
