@@ -1203,3 +1203,26 @@ TEST_CASE("fs:USER real ABI: file write and read of 0x3000 bytes") {
     }, std::chrono::milliseconds(4000));
     CHECK(finished);
 }
+
+TEST_CASE("fs:USER real ABI: ControlArchive commit succeeds on an open archive and rejects a bad handle") {
+    hle_setup();
+    fab::hle::set_strict(false);
+    const auto root = make_fs_test_root("abi_control");
+    fab::hle::install_fs(fab::hle::FsRoots{root / "romfs", {}, root / "savedata", root / "extdata"});
+    bool finished = run_as_driver([&](fab::kern::KThread*) {
+        uint32_t port = 0;
+        fab::hle::ipc_connect("fs:USER", &port);
+        CHECK(port != 0u);
+        if (port == 0u) return;
+        // FormatSaveData
+        { const uint32_t r = send_ipc(port, 0x084Cu, {4u, 1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u}, {}); (void)r; CHECK(resp_word(1) == 0u); }
+        // OpenArchive SaveData
+        uint32_t arch = 0;
+        { std::vector<uint32_t> trans; put_static_desc(trans, 0u, kGuestStr, 0u); send_ipc(port, 0x080Cu, {4u, 1u, 0u}, trans); CHECK(resp_word(1) == 0u); if (resp_word(1) != 0u) return; arch = resp_word(2); CHECK(resp_word(3) == 0u); }
+        // ControlArchive: commit on the open archive handle
+        { send_ipc(port, 0x080Du, {arch, 0u, 0u, 0u, 0u}, {}); CHECK(resp_word(1) == 0u); }
+        // ControlArchive: bogus handle must be rejected
+        { send_ipc(port, 0x080Du, {0x7FFFFFF0u, 0u, 0u, 0u, 0u}, {}); CHECK(resp_word(1) != 0u); }
+    }, std::chrono::milliseconds(2000));
+    CHECK(finished);
+}

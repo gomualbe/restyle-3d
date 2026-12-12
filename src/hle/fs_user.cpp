@@ -826,6 +826,7 @@ bool FsUserService::has_command(uint32_t cmd_id) const
         case 0x0801u: // Initialize
         case 0x0861u: // InitializeWithSdkVersion
         case 0x080Cu: // OpenArchive
+        case 0x080Du: // ControlArchive
         case 0x080Eu: // CloseArchive
         case 0x0802u: // OpenFile
         case 0x0803u: // OpenFileDirectly
@@ -845,6 +846,24 @@ bool FsUserService::has_command(uint32_t cmd_id) const
 
 
 
+
+void control_archive_cmd(const IpcRequest& req, IpcResponse& resp) {
+    if (req.normal.size() < 5) {
+        resp.set_result(0xD900182Fu);
+        return;
+    }
+
+    const std::shared_ptr<ArchiveObject> archive =
+        archive_from_words(req.normal[0], req.normal[1]);
+    if (!archive) {
+        resp.set_result(0xD8E007F7u);
+        return;
+    }
+
+    // All host file writes are already durable, so commit and the other
+    // actions succeed as no-ops.
+    resp.set_result(0u);
+}
 
 void close_archive_cmd(const IpcRequest& req, IpcResponse& resp) {
     if (req.normal.size() < 2) {
@@ -979,6 +998,9 @@ void FsUserService::handle(const IpcRequest& req, IpcResponse& resp)
             break;
         case 0x080Cu:
             open_archive_cmd(req, resp);
+            break;
+        case 0x080Du:
+            control_archive_cmd(req, resp);
             break;
         case 0x080Eu:
             close_archive_cmd(req, resp);
