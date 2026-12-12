@@ -11,6 +11,7 @@ import urllib.request
 import zipfile
 from pathlib import Path, PurePosixPath
 
+from . import moflex
 from .variants import IPS_SHA256
 
 RELEASE_URL = ("https://github.com/No-Check9467/FabStyle-English/releases/download/"
@@ -122,6 +123,16 @@ def verify_ips(title_dir: Path) -> None:
         raise PatchError(f"code.ips sha256 mismatch: found {found}, expected {IPS_SHA256}")
 
 
+def fix_staged_movies(staging: Path, emit=None) -> int:
+    """Rewrite the patch's movies into the layout the game's player can finish (see moflex.py)."""
+    if emit is not None:
+        emit(1.0, "fixing movies", 0, 0)
+    try:
+        return moflex.fix_movies(staging / "romfs")
+    except (moflex.ParseError, IndexError, ValueError) as e:
+        raise PatchError(f"movie fix failed: {e}") from e
+
+
 def install_title(staged: Path, mods: Path) -> Path:
     target = mods / TITLE_ID
     old = mods / (".old-" + TITLE_ID)
@@ -220,6 +231,7 @@ def run_patch(data: Path, *, download: bool, src: Path | None = None, emit=None)
 
         stage_source(source, staging)
         verify_ips(staging)
+        fix_staged_movies(staging)
         return install_title(staging, mods)
     finally:
         cleanup_partial(mods)

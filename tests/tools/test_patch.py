@@ -466,3 +466,45 @@ def test_rejects_symlink_in_title_folder(tmp_path, monkeypatch):
 
     assert not (data / "mods" / patch.TITLE_ID).exists()
     assert not (data / "mods" / ".staging").exists()
+
+
+def test_run_patch_fixes_movies(tmp_path, monkeypatch):
+    from fabstyle_tools import moflex
+    from test_moflex import make_fixed
+
+    ips = b"PATCHEOF"
+    monkeypatch.setattr(patch, "IPS_SHA256", hashlib.sha256(ips).hexdigest())
+
+    fixed = make_fixed()
+    z = make_release_zip(
+        tmp_path / "rel.zip",
+        ips,
+        {"FabStyle-English-v0.9.5-beta/Citra/0004000000071D00/romfs/Movie/OP.moflex": fixed},
+    )
+
+    target = patch.run_patch(tmp_path / "data", download=False, src=z)
+
+    out = (target / "romfs" / "Movie" / "OP.moflex").read_bytes()
+    assert out == moflex.fix_bytes(fixed) and not moflex.needs_fix(out)
+
+
+def test_run_patch_bad_movie_keeps_old_install(tmp_path, monkeypatch):
+    ips = b"PATCHEOF"
+    monkeypatch.setattr(patch, "IPS_SHA256", hashlib.sha256(ips).hexdigest())
+
+    good_zip = make_release_zip(tmp_path / "good.zip", ips)
+    first = patch.run_patch(tmp_path / "data", download=False, src=good_zip)
+    keep = first / "exefs" / "code.ips"
+    assert keep.exists()
+
+    bad_movie = b"\x4c\x32" + b"\xff" * 20
+    bad_zip = make_release_zip(
+        tmp_path / "bad.zip",
+        ips,
+        {"FabStyle-English-v0.9.5-beta/Citra/0004000000071D00/romfs/Movie/OP.moflex": bad_movie},
+    )
+
+    with pytest.raises(patch.PatchError):
+        patch.run_patch(tmp_path / "data", download=False, src=bad_zip)
+
+    assert keep.exists()
