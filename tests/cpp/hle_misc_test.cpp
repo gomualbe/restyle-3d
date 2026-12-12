@@ -620,3 +620,20 @@ TEST_CASE("err:f describe_fatal_error formats FatalErrInfo and registers ThrowFa
     CHECK(svc->has_command(0x0001u));
     CHECK_FALSE(svc->has_command(0x0002u));
 }
+
+TEST_CASE("dsp SetSemaphore succeeds through dispatch") {
+    hle_setup();
+    auto svc = fab::hle::find_service("dsp::DSP");
+    REQUIRE(svc);
+    CHECK(svc->has_command(0x0007u));
+
+    bool finished = run_as_driver([&](fab::kern::KThread*) {
+        uint32_t port = 0;
+        fab::hle::ipc_connect("dsp::DSP", &port);
+        CHECK(port != 0u);
+        if (port == 0u) return;
+        send_ipc(port, 0x0007u, {1u}, {});
+        CHECK(resp_word(1) == 0u);
+    }, std::chrono::milliseconds(2000));
+    CHECK(finished);
+}

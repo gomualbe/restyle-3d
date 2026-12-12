@@ -51,6 +51,7 @@ public:
         switch (cmd_id) {
             case 0x0001u:
             case 0x0002u:
+            case 0x0007u: // SetSemaphore
             case 0x000Cu:
             case 0x000Du:
             case 0x0010u:
@@ -78,6 +79,10 @@ public:
             case 0x0002u: // RecvDataIsReady: ready
                 resp.set_result(0u);
                 resp.add_value(1u);
+                break;
+
+            case 0x0007u: // SetSemaphore: no DSP firmware running, nothing to signal
+                resp.set_result(0u);
                 break;
 
             case 0x000Cu: // ConvertProcessAddressFromDspDram
