@@ -5,6 +5,7 @@
 #include <filesystem>
 #include <memory>
 #include <string>
+#include <vector>
 
 #include "hle/service.hpp"
 
@@ -31,6 +32,9 @@ std::shared_ptr<Service> make_gsp_lcd_service();
 
 // Creates the err (error/fatal UI) service instance.
 std::shared_ptr<Service> make_err_service();
+
+// Formats the FatalErrInfo words of an err:f ThrowFatalError request for the stop message.
+std::string describe_fatal_error(const std::vector<uint32_t>& words);
 
 // Registers all seven misc services with register_service.
 void install_misc_services();

@@ -606,3 +606,17 @@ TEST_CASE("ndm SuspendDaemons and ResumeDaemons succeed through dispatch") {
     }, std::chrono::milliseconds(2000));
     CHECK(finished);
 }
+
+TEST_CASE("err:f describe_fatal_error formats FatalErrInfo and registers ThrowFatalError") {
+    hle_setup();
+
+    CHECK(fab::hle::describe_fatal_error({0x00000502u, 0xC8804464u, 0x00117F34u, 0x1Fu}) ==
+          "GUEST FATAL ERROR type=2 rev=5 result=0xC8804464 pc=0x00117F34 pid=0x1F");
+
+    CHECK(fab::hle::describe_fatal_error({1u, 2u}) == "GUEST FATAL ERROR (truncated)");
+
+    auto svc = fab::hle::find_service("err:f");
+    REQUIRE(svc);
+    CHECK(svc->has_command(0x0001u));
+    CHECK_FALSE(svc->has_command(0x0002u));
+}
