@@ -191,7 +191,7 @@ TEST_CASE("gsp vblank writes IDs 2 and 3 into the client queue and signals its e
     CHECK(finished);
 }
 
-TEST_CASE("gsp TriggerCmdReqQueue MemoryFill fills memory and queues PSC0") {
+TEST_CASE("gsp TriggerCmdReqQueue MemoryFill uses the libctru GX ring layout and queues PSC0") {
     gsp_test_setup();
     bool finished = run_as_driver([&](fab::kern::KThread*) {
         uint32_t port = 0; fab::hle::ipc_connect("gsp::Gpu", &port); CHECK(port != 0u); if (port == 0u) return;
@@ -201,17 +201,43 @@ TEST_CASE("gsp TriggerCmdReqQueue MemoryFill fills memory and queues PSC0") {
         auto shm = std::dynamic_pointer_cast<fab::kern::KSharedMemory>(fab::kern::process_handle_table().get(resp_word(4)));
         REQUIRE(static_cast<bool>(shm));
         shm->set_guest_addr(kGspShmAddr);
-        // GX queue for client 0 at kGspShmAddr + 0x800: u32 at +0x04 = command count; command 0 at +0x10: word0 = 2 (MemoryFill id), +0x04 buf0 start, +0x08 buf0 end (exclusive), +0x0C value0.
-        MEM_WRITE32(kGspShmAddr + 0x804u, 1u);
-        MEM_WRITE32(kGspShmAddr + 0x810u, 2u);
-        MEM_WRITE32(kGspShmAddr + 0x814u, kScratchAddr);
-        MEM_WRITE32(kGspShmAddr + 0x818u, kScratchAddr + 0x40u);
-        MEM_WRITE32(kGspShmAddr + 0x81Cu, 0xAABBCCDDu);
+        // GX queue of client 0 at kGspShmAddr + 0x800. Queue header u32: byte0 = current index, byte1 = total commands.
+        // Command slot i at +0x20 + 0x20*i (ring of 15). Slot words: w0 = command id, w1 = buf0 start, w2 = buf0 value,
+        // w3 = buf0 end, w4 = buf1 start, w5 = buf1 value, w6 = buf1 end, w7 = control.
+        MEM_WRITE32(kGspShmAddr + 0x800u, 0x00000100u);            // index 0, count 1
+        MEM_WRITE32(kGspShmAddr + 0x820u, 2u);                     // slot 0: MemoryFill
+        MEM_WRITE32(kGspShmAddr + 0x824u, kScratchAddr);           // buf0 start
+        MEM_WRITE32(kGspShmAddr + 0x828u, 0xAABBCCDDu);            // buf0 value
+        MEM_WRITE32(kGspShmAddr + 0x82Cu, kScratchAddr + 0x40u);   // buf0 end (exclusive)
+        MEM_WRITE32(kGspShmAddr + 0x830u, 0u);
+        MEM_WRITE32(kGspShmAddr + 0x834u, 0u);
+        MEM_WRITE32(kGspShmAddr + 0x838u, 0u);
+        MEM_WRITE32(kGspShmAddr + 0x83Cu, 0u);
         send_ipc(port, 0x000C0000u, {}, {});
         CHECK(MEM_READ32(kScratchAddr) == 0xAABBCCDDu);
         CHECK(MEM_READ32(kScratchAddr + 0x3Cu) == 0xAABBCCDDu);
-        CHECK(MEM_READ8(kGspShmAddr + 0x01u) == 1u);    // one interrupt queued
-        CHECK(MEM_READ8(kGspShmAddr + 0x0Cu) == 0u);    // PSC0 id
+        CHECK(MEM_READ8(kGspShmAddr + 0x800u) == 1u);              // index advanced to (0 + 1) % 15
+        CHECK(MEM_READ8(kGspShmAddr + 0x801u) == 0u);              // count drained
+        CHECK(MEM_READ8(kGspShmAddr + 0x01u) == 1u);               // one interrupt queued
+        CHECK(MEM_READ8(kGspShmAddr + 0x0Cu) == 0u);               // PSC0 id
+    }, std::chrono::milliseconds(2000));
+    CHECK(finished);
+}
+
+TEST_CASE("gsp ReadHWRegs writes the stored values into client static buffer 0") {
+    gsp_test_setup();
+    bool finished = run_as_driver([&](fab::kern::KThread*) {
+        uint32_t port = 0; fab::hle::ipc_connect("gsp::Gpu", &port); CHECK(port != 0u); if (port == 0u) return;
+        // Client static buffer 0 descriptor at TLS+0x180: size in bits 14 and up, address at TLS+0x184.
+        MEM_WRITE32(kTlsAddr + 0x180u, 8u << 14);
+        MEM_WRITE32(kTlsAddr + 0x184u, kScratchAddr);
+        MEM_WRITE32(kScratchAddr, 0xFFFFFFFFu);
+        MEM_WRITE32(kScratchAddr + 4u, 0xFFFFFFFFu);
+        // Header 0x00040080: 2 normal words (reg offset 0x10, size 8), no translate words.
+        send_ipc(port, 0x00040080u, {0x10u, 8u}, {});
+        CHECK(resp_word(1) == 0u);
+        CHECK(MEM_READ32(kScratchAddr) == 0u);
+        CHECK(MEM_READ32(kScratchAddr + 4u) == 0u);
     }, std::chrono::milliseconds(2000));
     CHECK(finished);
 }

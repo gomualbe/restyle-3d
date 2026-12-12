@@ -78,41 +78,51 @@ void fill_memory(uint32_t start, uint32_t end, uint32_t value) {
 }
 
 void run_gx_queue(uint32_t gx_addr, uint32_t irq_addr) {
-  const uint32_t count = MEM_READ32(gx_addr + 4);
-  for (uint32_t i = 0; i < count; ++i) {
-    const uint32_t cmd = gx_addr + kGxCmdOffset + i * kGxCmdSize;
-    const uint8_t id = static_cast<uint8_t>(MEM_READ32(cmd) & 0xFF);
-    switch (id) {
-      case 2: {
-        const uint32_t b0s = MEM_READ32(cmd + 0x4);
-        const uint32_t b0e = MEM_READ32(cmd + 0x8);
-        if (b0s != b0e) {
-          fill_memory(b0s, b0e, MEM_READ32(cmd + 0xC));
-          push_interrupt(irq_addr, kIrqPsc0);
+    const uint32_t index = MEM_READ8(gx_addr);
+    const uint32_t count = MEM_READ8(gx_addr + 1);
+
+    for (uint32_t i = 0; i < count; ++i) {
+        const uint32_t slot = (index + i) % 15u;
+        const uint32_t cmd = gx_addr + 0x20u + 0x20u * slot;
+
+        const uint32_t id = MEM_READ32(cmd) & 0xFFu;
+
+        switch (id) {
+            case 2: { // MemoryFill
+                const uint32_t b0_start = MEM_READ32(cmd + 0x4);
+                const uint32_t b0_value = MEM_READ32(cmd + 0x8);
+                const uint32_t b0_end   = MEM_READ32(cmd + 0xC);
+                if (b0_start != b0_end) {
+                    fill_memory(b0_start, b0_end, b0_value);
+                    push_interrupt(irq_addr, kIrqPsc0);
+                }
+
+                const uint32_t b1_start = MEM_READ32(cmd + 0x10);
+                const uint32_t b1_value = MEM_READ32(cmd + 0x14);
+                const uint32_t b1_end   = MEM_READ32(cmd + 0x18);
+                if (b1_start != b1_end) {
+                    fill_memory(b1_start, b1_end, b1_value);
+                    push_interrupt(irq_addr, kIrqPsc1);
+                }
+                break;
+            }
+            case 0: // DMA
+                push_interrupt(irq_addr, kIrqDma);
+                break;
+            case 1: // P3D
+                push_interrupt(irq_addr, kIrqP3d);
+                break;
+            case 3: // PP2D
+            case 4: // PPF
+                push_interrupt(irq_addr, kIrqPpf);
+                break;
+            default: // 5 and unknown ids do nothing
+                break;
         }
-        const uint32_t b1s = MEM_READ32(cmd + 0x10);
-        const uint32_t b1e = MEM_READ32(cmd + 0x14);
-        if (b1s != b1e) {
-          fill_memory(b1s, b1e, MEM_READ32(cmd + 0x18));
-          push_interrupt(irq_addr, kIrqPsc1);
-        }
-        break;
-      }
-      case 0:
-        push_interrupt(irq_addr, kIrqDma);
-        break;
-      case 1:
-        push_interrupt(irq_addr, kIrqP3d);
-        break;
-      case 3:
-      case 4:
-        push_interrupt(irq_addr, kIrqPpf);
-        break;
-      default:
-        break;
     }
-  }
-  MEM_WRITE32(gx_addr + 4, 0);
+
+    MEM_WRITE8(gx_addr, static_cast<uint8_t>((index + count) % 15u));
+    MEM_WRITE8(gx_addr + 1, static_cast<uint8_t>(0));
 }
 
 }  // namespace
@@ -221,29 +231,33 @@ void write_hw_regs_with_mask(const IpcRequest& req, IpcResponse& resp) {
 }
 
 void read_hw_regs(const IpcRequest& req, IpcResponse& resp) {
-    if (req.normal.size() < 2 || req.buffers.empty()) {
+    if (req.normal.size() < 2) {
         resp.set_result(0xD900182Fu);
         return;
     }
 
     const uint32_t reg = req.normal[0];
     const uint32_t size = req.normal[1];
-    const uint32_t out = req.buffers[0].addr;
 
-    if (size > req.buffers[0].size || (size % 4) != 0u) {
+    uint32_t out = 0, out_size = 0;
+    if (!client_static_buffer(0, &out, &out_size) || size > out_size || (size % 4) != 0) {
         resp.set_result(0xD900182Fu);
         return;
     }
 
-    GspState& st = gsp_state();
-    std::lock_guard<std::mutex> lock(st.mu);
+    GspState& state = gsp_state();
+    std::lock_guard<std::mutex> lock(state.mu);
 
-    for (uint32_t off = 0; off < size; off += 4u) {
-        const auto it = st.hw_regs.find(reg + off);
-        const uint32_t value = (it == st.hw_regs.end()) ? 0u : it->second;
+    for (uint32_t off = 0; off < size; off += 4) {
+        uint32_t value = 0;
+        auto it = state.hw_regs.find(reg + off);
+        if (it != state.hw_regs.end()) {
+            value = it->second;
+        }
         MEM_WRITE32(out + off, value);
     }
 
+    resp.add_static_buffer(0, out, size);
     resp.set_result(0u);
 }
 
