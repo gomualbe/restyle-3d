@@ -1,6 +1,6 @@
-// FabStyle launcher: first-run wizard (dump import, patch choice, build progress) and game start.
-// Dev runs pass --python, --toolchain, --sdk and --data; a packaged build finds python/, toolchain/
-// and sdk/ next to the exe.
+// FabStyle launcher: first-run wizard (dump, language, setup progress) and game start with Zakuro.
+// Dev runs pass --python, --zakuro and --data; a packaged build finds python/ and zakuro/ next to
+// the exe.
 #include <SDL3/SDL.h>
 #include <SDL3/SDL_main.h>  // WIN32 build: SDL supplies WinMain and passes UTF-8 argv
 
@@ -127,7 +127,7 @@ void start_command(App& app, const Command& c) {
         if (app.proc->start(argv)) {
             if (app.proc_is_game) {
                 app.game_log.open(app.paths.data / "logs" / "game.log",
-                                  "=== FabStyle game launch: " + path_to_utf8(cmd.path) + " ===");
+                                  "=== Zakuro launch: " + path_to_utf8(cmd.path) + " ===");
                 if (app.win) SDL_MinimizeWindow(app.win);
             }
             return;
@@ -135,7 +135,7 @@ void start_command(App& app, const Command& c) {
         app.proc.reset();
         app.proc_is_game = false;
         cmd = (cmd.kind == CommandKind::Launch)
-                  ? app.wiz->on_game_exited(127, app.wiz->config())
+                  ? app.wiz->on_game_exited(127)
                   : app.wiz->on_process_exited(127);
     }
 }
@@ -173,12 +173,7 @@ void pump_process(App& app) {
         app.game_log.append("=== game exited with code " + std::to_string(code) + " ===");
         app.game_log.close();
         if (app.win) SDL_RestoreWindow(app.win);
-        Config fresh;
-        if (load_config(app.config_file, fresh)) {
-            app.wiz->set_config(fresh);
-            app.mapper.set_bindings(app.wiz->config().input);  // keep bindings in step with the file
-        }
-        next = app.wiz->on_game_exited(code, app.wiz->config());
+        next = app.wiz->on_game_exited(code);
     } else {
         next = app.wiz->on_process_exited(code);
     }
@@ -189,7 +184,7 @@ void pump_process(App& app) {
 void handle_action(App& app, UiAction a) {
     switch (a) {
         case UiAction::PickDump: {
-            static const SDL_DialogFileFilter f[] = {{"Game dumps", "3ds;cci;cia"}};
+            static const SDL_DialogFileFilter f[] = {{"Game dumps", "3ds;cci"}};
             SDL_ShowOpenFileDialog(on_dialog_result, dialog_userdata(a), app.win, f, 1, nullptr, false);
         } break;
         case UiAction::ChooseFrom:
@@ -248,7 +243,7 @@ UiAction draw_need_dump(const Wizard& w) {
         return UiAction::None;
     }
     ImGui::TextWrapped(
-        "Choose your game dump (.3ds, .cci or .cia). Import copies the game assets into your data folder.");
+        "Choose your decrypted FabStyle dump (Japan, .3ds or .cci). It stays where it is.");
     if (ImGui::Button("Choose dump...")) act = UiAction::PickDump;
     const std::string& err = w.error();
     if (!err.empty()) ImGui::TextColored(ImVec4(1.0f, 0.4f, 0.4f, 1.0f), "%s", err.c_str());
@@ -345,7 +340,7 @@ UiAction draw_screen(App& app) {
     switch (app.wiz->state()) {
         case LauncherState::NeedDump:    return draw_need_dump(*app.wiz);
         case LauncherState::ChoosePatch: return draw_choose_patch(*app.wiz);
-        case LauncherState::Building:    return draw_progress(*app.wiz);
+        case LauncherState::Preparing:   return draw_progress(*app.wiz);
         case LauncherState::Ready:       return draw_home();
         case LauncherState::Running:     return UiAction::None;
         case LauncherState::Error:       return draw_error(*app.wiz);
@@ -378,8 +373,7 @@ int main(int argc, char** argv) {
 
     auto app = std::make_unique<fab::App>();
     app->paths.python = path_arg("--python", exe_dir / "python" / "python.exe");
-    app->paths.toolchain = path_arg("--toolchain", exe_dir / "toolchain");
-    app->paths.sdk = path_arg("--sdk", exe_dir / "sdk");
+    app->paths.zakuro = path_arg("--zakuro", exe_dir / "zakuro" / "zakuro.exe");
     app->paths.data = dirs.root;
     app->config_file = dirs.config_file;
     app->notices_dir = exe_dir;

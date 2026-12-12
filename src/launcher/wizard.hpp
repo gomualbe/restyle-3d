@@ -4,13 +4,14 @@
 
 #include <filesystem>
 #include <string>
+#include <vector>
 
 #include "platform/config.hpp"
 #include "platform/paths.hpp"
 
 namespace fab {
 
-enum class LauncherState { NeedDump, ChoosePatch, Building, Ready, Running, Error };
+enum class LauncherState { NeedDump, ChoosePatch, Preparing, Ready, Running, Error };
 
 enum class PatchKind { Download, From, Japanese };
 struct PatchChoice {
@@ -18,11 +19,13 @@ struct PatchChoice {
     std::filesystem::path from;  // PatchKind::From only
 };
 
-enum class CommandKind { None, Import, PatchDownload, PatchFrom, Build, Launch };
+enum class CommandKind { None, Prepare, Launch };
 struct Command {
     CommandKind kind = CommandKind::None;
-    std::filesystem::path path;  // ROM, patch zip/folder, or game exe (Launch)
-    std::string variant;         // Build: "jp" or "en"
+    std::filesystem::path path;      // the ROM (Prepare and Launch)
+    std::string variant;             // Prepare: "jp" or "en"
+    std::filesystem::path from;      // Prepare: local patch zip or folder, empty to download
+    std::vector<std::string> extra;  // Launch: extra Zakuro flags
 };
 
 // One stdout line of fabstyle_tools.build, already decoded from JSON to UTF-8 strings.
@@ -46,7 +49,7 @@ class Wizard {
 public:
     Wizard(Config cfg, DataDirs dirs);
 
-    // Computes the first state from disk and returns the command to run (None or Build).
+    // Computes the first state from the config and disk (dump present, prepared marker).
     // Also used by the Error screen's Back button.
     Command start();
 
@@ -71,34 +74,29 @@ public:
     // Exit code of the child started by the last command. Null-safe when nothing is active.
     Command on_process_exited(int code);
     Command on_play();
-    // Exit code of the game. 0 -> Ready, 3 -> reload config and rebuild/relaunch, other -> Error.
-    Command on_game_exited(int code, const Config& reloaded);
-    // Build cancelled by the user: goes to Error with "Build cancelled".
+    // Exit code of Zakuro. 0 -> Ready, other -> Error (log: <data>/zakuro.log).
+    Command on_game_exited(int code);
+    // Prepare cancelled by the user: back to the language choice.
     void on_cancel();
 
-    // Path of cache/<variant>/FabStyleGame.exe.
-    std::filesystem::path game_exe() const;
+    // The dump chosen by the player (empty when none).
+    std::filesystem::path rom() const;
 
 private:
-    bool assets_valid() const;
-    bool patch_installed() const;
-    bool cache_valid() const;
+    bool rom_present() const;
+    bool prepared() const;  // <data>/prepared-0.3.0 names the configured variant
     bool save();
     Command advance();
-    Command fail_to_error(const std::string& message,
-                          const std::filesystem::path& log = {});
+    Command launch_command() const;
 
     Config cfg_;
     DataDirs dirs_;
     LauncherState state_ = LauncherState::NeedDump;
     CommandKind active_ = CommandKind::None;  // child whose exit is awaited
-    bool relaunch_ = false;                   // relaunch once the rebuild finishes
-    std::string verified_variant_;            // variant whose cache build.py checked this session
     std::string error_;
     std::filesystem::path log_;
     Progress progress_;
     std::string pending_error_;               // message from an "error" progress line
-    std::string pending_failed_phase_;
 };
 
 }  // namespace fab

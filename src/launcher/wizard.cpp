@@ -5,14 +5,16 @@
 #include <cstdint>
 #include <cstdlib>
 #include <filesystem>
+#include <fstream>
 #include <string>
 #include <system_error>
 #include <utility>
 
 namespace fab {
+namespace fs = std::filesystem;
 namespace {
 
-const char* const kPatchRel = "0004000000071D00/exefs/code.ips";
+const char* const kPrepared = "prepared-0.3.0";  // written by fabstyle_tools.build prepare
 
 std::string variant_name(GameVariant v) { return v == GameVariant::Jp ? "jp" : "en"; }
 
@@ -160,209 +162,156 @@ bool parse_progress_line(const std::string& line, Progress& out) {
     return true;
 }
 
-std::string progress_title(CommandKind kind) {
-    switch (kind) {
-        case CommandKind::Import:
-            return "Importing game files";
-        case CommandKind::PatchDownload:
-        case CommandKind::PatchFrom:
-            return "Installing English patch";
-        case CommandKind::Build:
-            return "Building game";
-        default:
-            return "Working...";
-    }
+std::string progress_title(CommandKind k) {
+    return k == CommandKind::Prepare ? "Setting up the game" : "Working...";
 }
 
 Wizard::Wizard(Config cfg, DataDirs dirs)
     : cfg_(std::move(cfg)), dirs_(std::move(dirs)) {}
 
-bool Wizard::assets_valid() const {
+fs::path Wizard::rom() const {
+    if (cfg_.game.rom.empty()) return {};
+    return path_from_utf8(cfg_.game.rom);
+}
+
+bool Wizard::rom_present() const {
+    if (cfg_.game.rom.empty()) return false;
     std::error_code ec;
-    return std::filesystem::is_regular_file(dirs_.assets / "exefs" / "code.bin", ec);
+    return fs::is_regular_file(rom(), ec);
 }
 
-bool Wizard::patch_installed() const {
-    std::error_code ec;
-    return std::filesystem::is_regular_file(dirs_.mods / kPatchRel, ec);
+bool Wizard::prepared() const {
+    std::ifstream in(dirs_.root / kPrepared);
+    if (!in) return false;
+    std::string word;
+    if (!(in >> word)) return false;
+    return word == variant_name(cfg_.game.variant);
 }
 
-bool Wizard::cache_valid() const {
-    std::error_code ec;
-    return std::filesystem::is_regular_file(
-        dirs_.cache / variant_name(cfg_.game.variant) / "manifest.json", ec);
+bool Wizard::save() {
+    return save_config(dirs_.config_file, cfg_);
 }
 
-std::filesystem::path Wizard::game_exe() const {
-    return dirs_.cache / variant_name(cfg_.game.variant) / "FabStyleGame.exe";
+Command Wizard::start() {
+    return advance();
 }
-
-bool Wizard::save() { return save_config(dirs_.config_file, cfg_); }
-
-Command Wizard::start() { return advance(); }
 
 Command Wizard::advance() {
     active_ = CommandKind::None;
     error_.clear();
 
-    if (!assets_valid()) {
+    if (!rom_present()) {
         state_ = LauncherState::NeedDump;
-        return Command{};
+        return {};
     }
-
-    if (cfg_.game.variant == GameVariant::En && !patch_installed()) {
+    if (!prepared()) {
         state_ = LauncherState::ChoosePatch;
-        return Command{};
+        return {};
     }
-
-    // A cache from an earlier release may hold a stale exe: trust it only after build.py has
-    // checked its key once in this session (a Build exit 0 sets verified_variant_).
-    if (cache_valid() && verified_variant_ == variant_name(cfg_.game.variant)) {
-        if (relaunch_) {
-            relaunch_ = false;
-            state_ = LauncherState::Running;
-            return Command{CommandKind::Launch, game_exe(), std::string{}};
-        }
-        state_ = LauncherState::Ready;
-        return Command{};
-    }
-
-    state_ = LauncherState::Building;
-    active_ = CommandKind::Build;
-    return Command{CommandKind::Build, std::filesystem::path{}, variant_name(cfg_.game.variant)};
+    state_ = LauncherState::Ready;
+    return {};
 }
 
-Command Wizard::on_dump_chosen(const std::filesystem::path& rom) {
-    if (state_ != LauncherState::NeedDump || busy()) return Command{};
-    active_ = CommandKind::Import;
-    return Command{CommandKind::Import, rom, std::string{}};
+Command Wizard::on_dump_chosen(const fs::path& r) {
+    if (state_ != LauncherState::NeedDump || busy()) return {};
+
+    cfg_.game.rom = path_to_utf8(r);
+    save();
+    error_.clear();
+    state_ = LauncherState::ChoosePatch;
+    return {};
 }
 
-Command Wizard::on_patch_choice(const PatchChoice& choice) {
-    if (state_ != LauncherState::ChoosePatch || busy()) return Command{};
-    switch (choice.kind) {
-        case PatchKind::Japanese:
-            cfg_.game.variant = GameVariant::Jp;
-            save();
-            return advance();
-        case PatchKind::Download:
-            cfg_.game.variant = GameVariant::En;
-            save();
-            error_.clear();
-            active_ = CommandKind::PatchDownload;
-            return Command{CommandKind::PatchDownload, std::filesystem::path{}, std::string{}};
-        case PatchKind::From:
-            cfg_.game.variant = GameVariant::En;
-            save();
-            error_.clear();
-            active_ = CommandKind::PatchFrom;
-            return Command{CommandKind::PatchFrom, choice.from, std::string{}};
-    }
-    return Command{};
+Command Wizard::on_patch_choice(const PatchChoice& c) {
+    if (state_ != LauncherState::ChoosePatch || busy()) return {};
+
+    cfg_.game.variant = (c.kind == PatchKind::Japanese) ? GameVariant::Jp : GameVariant::En;
+    save();
+    error_.clear();
+    pending_error_.clear();
+
+    state_ = LauncherState::Preparing;
+    active_ = CommandKind::Prepare;
+
+    return Command{CommandKind::Prepare,
+                   rom(),
+                   variant_name(cfg_.game.variant),
+                   c.kind == PatchKind::From ? c.from : fs::path{},
+                   {}};
 }
 
 void Wizard::on_progress(const Progress& p) {
     progress_ = p;
     if (!p.log.empty()) log_ = path_from_utf8(p.log);
-    if (p.phase == "error") {
-        pending_error_ = p.message;
-        pending_failed_phase_ = p.failed_phase;
-    }
-}
-
-Command Wizard::fail_to_error(const std::string& message, const std::filesystem::path& log) {
-    state_ = LauncherState::Error;
-    error_ = message;
-    relaunch_ = false;
-    if (!log.empty()) log_ = log;
-    else if (log_.empty()) log_ = dirs_.logs / "build.log";
-    active_ = CommandKind::None;
-    return Command{};
+    if (p.phase == "error") pending_error_ = p.message;
 }
 
 Command Wizard::on_process_exited(int code) {
-    if (!busy()) return Command{};
+    if (!busy()) return {};
 
-    const CommandKind kind = active_;
     active_ = CommandKind::None;
 
-    if (code == 0) {
-        switch (kind) {
-            case CommandKind::Import:
-            case CommandKind::PatchDownload:
-            case CommandKind::PatchFrom:
-                pending_error_.clear();
-                pending_failed_phase_.clear();
-                return advance();
-            case CommandKind::Build:
-                pending_error_.clear();
-                verified_variant_ = variant_name(cfg_.game.variant);
-                if (relaunch_) {
-                    relaunch_ = false;
-                    state_ = LauncherState::Running;
-                    return Command{CommandKind::Launch, game_exe(), std::string{}};
-                }
-                state_ = LauncherState::Ready;
-                return Command{};
-            default:
-                break;
-        }
-    }
-
-    std::string message = pending_error_.empty()
-                              ? "process exited with code " + std::to_string(code)
-                              : pending_error_;
+    std::string msg = pending_error_.empty()
+                          ? "process exited with code " + std::to_string(code)
+                          : pending_error_;
     pending_error_.clear();
-    pending_failed_phase_.clear();
 
-    switch (kind) {
-        case CommandKind::Import:
-            state_ = LauncherState::NeedDump;
-            error_ = message;
-            return Command{};
-        case CommandKind::PatchDownload:
-        case CommandKind::PatchFrom:
-            state_ = LauncherState::ChoosePatch;
-            error_ = message;
-            return Command{};
-        default:
-            return fail_to_error(message);
+    if (code == 0) return advance();
+
+    if (code == 2) {
+        cfg_.game.rom.clear();
+        save();
+        state_ = LauncherState::NeedDump;
+        error_ = msg;
+        return {};
     }
+
+    state_ = LauncherState::ChoosePatch;
+    error_ = msg;
+    return {};
+}
+
+Command Wizard::launch_command() const {
+    std::vector<std::string> extra;
+    if (cfg_.video.window_mode != WindowMode::Windowed) extra.push_back("--fullscreen");
+    extra.push_back("--scale");
+    extra.push_back(std::to_string(cfg_.video.scale));
+    return Command{CommandKind::Launch, rom(), {}, {}, std::move(extra)};
 }
 
 Command Wizard::on_play() {
-    if (state_ != LauncherState::Ready) return Command{};
+    if (state_ != LauncherState::Ready) return {};
+
+    if (!rom_present()) {
+        state_ = LauncherState::NeedDump;
+        error_ = "Your game dump was moved or deleted. Choose it again.";
+        return {};
+    }
+
     state_ = LauncherState::Running;
-    return Command{CommandKind::Launch, game_exe(), std::string{}};
+    return launch_command();
 }
 
-Command Wizard::on_game_exited(int code, const Config& reloaded) {
-    if (state_ != LauncherState::Running) return Command{};
-    if (code == 0) { state_ = LauncherState::Ready; return Command{}; }
-    if (code == 3) { cfg_ = reloaded; relaunch_ = true; return advance(); }
-    relaunch_ = false;
-    return fail_to_error("game exited with code " + std::to_string(code),
-                         dirs_.logs / "game.log");
+Command Wizard::on_game_exited(int code) {
+    if (state_ != LauncherState::Running) return {};
+
+    if (code == 0) {
+        state_ = LauncherState::Ready;
+        return {};
+    }
+
+    state_ = LauncherState::Error;
+    error_ = "Zakuro exited with code " + std::to_string(code);
+    log_ = dirs_.root / "zakuro.log";
+    return {};
 }
 
 void Wizard::on_cancel() {
     if (!busy()) return;
-    const CommandKind kind = active_;
     active_ = CommandKind::None;
-    relaunch_ = false;
     error_.clear();
-    switch (kind) {
-        case CommandKind::Import:
-            state_ = LauncherState::NeedDump;
-            return;
-        case CommandKind::PatchDownload:
-        case CommandKind::PatchFrom:
-            state_ = LauncherState::ChoosePatch;
-            return;
-        default:
-            fail_to_error("Build cancelled");
-            return;
-    }
+    pending_error_.clear();
+    state_ = LauncherState::ChoosePatch;
 }
 
 }  // namespace fab

@@ -11,9 +11,8 @@ namespace fab {
 
 struct LauncherPaths {
     std::filesystem::path python;
-    std::filesystem::path toolchain;
-    std::filesystem::path sdk;
-    std::filesystem::path data;
+    std::filesystem::path zakuro;  // zakuro/zakuro.exe
+    std::filesystem::path data;    // the Zakuro data folder (mods/, user/, prepared-0.3.0)
 };
 
 // argv for a command; empty for CommandKind::None.

@@ -48,6 +48,7 @@ struct AudioConfig {
 
 struct GameConfig {
     GameVariant variant = GameVariant::En;
+    std::string rom;  // UTF-8 path of the player's dump; empty until chosen
 };
 
 struct Config {

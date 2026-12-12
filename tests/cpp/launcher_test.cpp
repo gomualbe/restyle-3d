@@ -4,6 +4,7 @@
 #include <cstdio>
 #include <cstdlib>
 #include <cstring>
+#include <algorithm>
 #include <chrono>
 #include <filesystem>
 #include <iterator>
@@ -156,19 +157,6 @@ DataDirs fresh_dirs(const std::string& name) {
     return data_dirs_for_root(make_temp_root(name));
 }
 
-void make_assets(const DataDirs& d) {
-    touch(d.assets / "exefs" / "code.bin");
-    touch(d.assets / "exheader.json");
-}
-
-void make_patch(const DataDirs& d) {
-    touch(d.mods / "0004000000071D00" / "exefs" / "code.ips");
-}
-
-void make_cache(const DataDirs& d, const std::string& variant) {
-    touch(d.cache / variant / "manifest.json");
-}
-
 Config config_with(GameVariant v) {
     Config c;
     c.game.variant = v;
@@ -177,257 +165,6 @@ Config config_with(GameVariant v) {
 
 }  // namespace
 
-TEST_CASE("wizard_first_run_full_path") {
-    DataDirs d = fresh_dirs("first_run");
-    Wizard w(config_with(GameVariant::En), d);
-
-    CHECK(w.start().kind == CommandKind::None);
-    CHECK(w.state() == LauncherState::NeedDump);
-
-    Command c = w.on_dump_chosen("game.3ds");
-    CHECK(c.kind == CommandKind::Import);
-    CHECK(c.path == "game.3ds");
-    CHECK(w.busy());
-
-    make_assets(d);
-    w.on_process_exited(0);
-    CHECK(w.state() == LauncherState::ChoosePatch);
-
-    c = w.on_patch_choice({PatchKind::From, "patch.zip"});
-    CHECK(c.kind == CommandKind::PatchFrom);
-    CHECK(c.path == "patch.zip");
-
-    make_patch(d);
-    c = w.on_process_exited(0);
-    CHECK(c.kind == CommandKind::Build);
-    CHECK(c.variant == "en");
-    CHECK(w.state() == LauncherState::Building);
-
-    Progress p;
-    p.phase = "compile";
-    p.progress = 0.5;
-    p.message = "1/2 units";
-    w.on_progress(p);
-    CHECK(w.progress().phase == "compile");
-
-    make_cache(d, "en");
-    w.on_process_exited(0);
-    CHECK(w.state() == LauncherState::Ready);
-    CHECK(!w.busy());
-
-    c = w.on_play();
-    CHECK(c.kind == CommandKind::Launch);
-    CHECK(c.path == w.game_exe());
-    CHECK(w.state() == LauncherState::Running);
-
-    w.on_game_exited(0, config_with(GameVariant::En));
-    CHECK(w.state() == LauncherState::Ready);
-}
-
-TEST_CASE("wizard_skips_steps_when_assets_and_cache_valid") {
-    SUBCASE("assets + patch + cache -> build once to verify the cache, then ready") {
-        DataDirs d = fresh_dirs("skip_en");
-        make_assets(d);
-        make_patch(d);
-        make_cache(d, "en");
-        Wizard w(config_with(GameVariant::En), d);
-        CHECK(w.start().kind == CommandKind::Build);
-        CHECK(w.state() == LauncherState::Building);
-        CHECK(w.on_process_exited(0).kind == CommandKind::None);
-        CHECK(w.state() == LauncherState::Ready);
-    }
-
-    SUBCASE("jp needs no patch -> build once to verify, then ready") {
-        DataDirs d2 = fresh_dirs("skip_jp");
-        make_assets(d2);
-        make_cache(d2, "jp");
-        Wizard w2(config_with(GameVariant::Jp), d2);
-        CHECK(w2.start().kind == CommandKind::Build);
-        CHECK(w2.on_process_exited(0).kind == CommandKind::None);
-        CHECK(w2.state() == LauncherState::Ready);
-    }
-
-    SUBCASE("assets + patch but no cache -> build") {
-        DataDirs d3 = fresh_dirs("skip_nocache");
-        make_assets(d3);
-        make_patch(d3);
-        Wizard w3(config_with(GameVariant::En), d3);
-        Command c = w3.start();
-        CHECK(c.kind == CommandKind::Build);
-        CHECK(c.variant == "en");
-        CHECK(w3.state() == LauncherState::Building);
-    }
-
-    SUBCASE("patch missing -> choose patch") {
-        DataDirs d4 = fresh_dirs("skip_nopatch");
-        make_assets(d4);
-        Wizard w4(config_with(GameVariant::En), d4);
-        CHECK(w4.start().kind == CommandKind::None);
-        CHECK(w4.state() == LauncherState::ChoosePatch);
-    }
-
-    SUBCASE("no assets -> need dump") {
-        DataDirs d5 = fresh_dirs("skip_noassets");
-        Wizard w5(config_with(GameVariant::Jp), d5);
-        CHECK(w5.start().kind == CommandKind::None);
-        CHECK(w5.state() == LauncherState::NeedDump);
-    }
-}
-
-TEST_CASE("wizard_patch_download_failure_offers_other_choices") {
-    DataDirs d = fresh_dirs("patch_fail");
-    make_assets(d);
-    Wizard w(config_with(GameVariant::En), d);
-
-    CHECK(w.start().kind == CommandKind::None);
-    CHECK(w.state() == LauncherState::ChoosePatch);
-
-    Command c = w.on_patch_choice({PatchKind::Download, {}});
-    CHECK(c.kind == CommandKind::PatchDownload);
-    CHECK(w.busy());
-
-    Progress p;
-    p.phase = "error";
-    p.failed_phase = "patch";
-    p.message = "download failed: offline";
-    w.on_progress(p);
-
-    c = w.on_process_exited(1);
-    CHECK(c.kind == CommandKind::None);
-    CHECK(w.state() == LauncherState::ChoosePatch);
-    CHECK(!w.busy());
-    CHECK(w.error().find("download failed") != std::string::npos);
-
-    c = w.on_patch_choice({PatchKind::Japanese, {}});
-    CHECK(c.kind == CommandKind::Build);
-    CHECK(c.variant == "jp");
-    CHECK(w.state() == LauncherState::Building);
-}
-
-TEST_CASE("wizard_restart_code_triggers_rebuild_on_variant_change") {
-    DataDirs d = fresh_dirs("restart");
-    make_assets(d); make_patch(d); make_cache(d, "en"); make_cache(d, "jp");
-
-    Wizard w(config_with(GameVariant::En), d);
-    CHECK(w.start().kind == CommandKind::Build);
-    CHECK(w.on_process_exited(0).kind == CommandKind::None);
-    CHECK(w.state() == LauncherState::Ready);
-
-    Command c = w.on_play();
-    CHECK(c.kind == CommandKind::Launch);
-    CHECK(w.state() == LauncherState::Running);
-
-    // Case 1: exit code 3, same variant -> relaunch existing exe.
-    c = w.on_game_exited(3, config_with(GameVariant::En));
-    CHECK(c.kind == CommandKind::Launch);
-    CHECK(c.path == w.game_exe());
-    CHECK(w.state() == LauncherState::Running);
-
-    // Case 2: exit code 3, variant changed to jp (jp cache exists but is not verified yet) ->
-    // build.py checks the jp cache first, then the game relaunches.
-    c = w.on_game_exited(3, config_with(GameVariant::Jp));
-    CHECK(c.kind == CommandKind::Build);
-    CHECK(c.variant == "jp");
-    c = w.on_process_exited(0);
-    CHECK(c.kind == CommandKind::Launch);
-    CHECK(c.path.string().find("jp") != std::string::npos);
-    CHECK(w.state() == LauncherState::Running);
-
-    // Case 3: variant changed with no jp cache -> rebuild.
-    DataDirs d2 = fresh_dirs("restart_nojp");
-    make_assets(d2); make_patch(d2); make_cache(d2, "en");
-    Wizard w2(config_with(GameVariant::En), d2);
-    w2.start(); w2.on_process_exited(0); w2.on_play();
-    c = w2.on_game_exited(3, config_with(GameVariant::Jp));
-    CHECK(c.kind == CommandKind::Build);
-    CHECK(c.variant == "jp");
-    CHECK(w2.state() == LauncherState::Building);
-}
-
-namespace {
-
-std::string env_or_empty(const char* name) {
-    const char* v = std::getenv(name);
-    return v ? std::string(v) : std::string();
-}
-
-std::vector<std::string> e2e_argv(const Command& c, const std::string& data) {
-    const std::string python = env_or_empty("FABSTYLE_E2E_PYTHON");
-    std::vector<std::string> a{python, "-I", "-m", "fabstyle_tools.build"};
-    switch (c.kind) {
-        case CommandKind::Import:
-            a.insert(a.end(), {"import", "--rom", c.path.u8string(), "--data", data});
-            break;
-        case CommandKind::PatchDownload:
-            a.insert(a.end(), {"patch", "--data", data, "--download"});
-            break;
-        case CommandKind::PatchFrom:
-            a.insert(a.end(), {"patch", "--data", data, "--from", c.path.u8string()});
-            break;
-        case CommandKind::Build:
-            a.insert(a.end(), {"game", "--variant", c.variant, "--data", data,
-                               "--sdk", env_or_empty("FABSTYLE_E2E_SDK"),
-                               "--toolchain", env_or_empty("FABSTYLE_E2E_TOOLCHAIN")});
-            break;
-        default:
-            return {};
-    }
-    return a;
-}
-
-int run_command(const Command& c, Wizard& w, const std::string& data) {
-    ProcessRunner r;
-    REQUIRE(r.start(e2e_argv(c, data)));
-    auto drain = [&] {
-        for (const std::string& l : r.read_lines()) {
-            Progress p;
-            if (parse_progress_line(l, p)) w.on_progress(p);
-        }
-    };
-    const auto end = std::chrono::steady_clock::now() + std::chrono::seconds(600);
-    while (std::chrono::steady_clock::now() < end) {
-        drain();
-        int code = 0;
-        if (r.try_wait(code)) {
-            drain();
-            return code;
-        }
-        std::this_thread::sleep_for(std::chrono::milliseconds(50));
-    }
-    r.stop();
-    return 124;
-}
-
-}  // namespace
-
-TEST_CASE("launcher_e2e_import_then_build_reaches_ready") {
-    if (env_or_empty("FABSTYLE_E2E").empty()) {
-        MESSAGE("set FABSTYLE_E2E=1 with FABSTYLE_E2E_PYTHON, FABSTYLE_E2E_SDK, "
-                "FABSTYLE_E2E_TOOLCHAIN and FABSTYLE_E2E_ROM to run");
-        return;
-    }
-
-    const std::string rom = env_or_empty("FABSTYLE_E2E_ROM");
-    REQUIRE(std::filesystem::exists(rom));
-
-    DataDirs d = fresh_dirs("e2e");
-    Wizard w(config_with(GameVariant::Jp), d);
-    CHECK(w.start().kind == CommandKind::None);
-    REQUIRE(w.state() == LauncherState::NeedDump);
-
-    Command c = w.on_dump_chosen(rom);
-    int iterations = 0;
-    while (c.kind != CommandKind::None) {
-        const int code = run_command(c, w, d.root.u8string());
-        CHECK_EQ(code, 0);
-        c = w.on_process_exited(code);
-        REQUIRE(++iterations < 10);
-    }
-
-    CHECK(w.state() == LauncherState::Ready);
-    CHECK(std::filesystem::exists(w.game_exe()));
-}
-
 TEST_CASE("utf8_paths_round_trip_non_ascii") {
     const std::string name = "Niccol\xC3\xB2";
     const std::string cjk  = "\xE6\x97\xA5\xE6\x9C\xAC";
@@ -435,81 +172,6 @@ TEST_CASE("utf8_paths_round_trip_non_ascii") {
     std::filesystem::path p = path_from_utf8(u);
     CHECK(path_to_utf8(p) == u);
     CHECK(path_to_utf8(path_from_utf8(cjk)) == cjk);
-}
-
-TEST_CASE("command_argv_keeps_utf8_bytes_for_import_and_patch") {
-    const std::string name = "Niccol\xC3\xB2";
-    const std::string cjk  = "\xE6\x97\xA5\xE6\x9C\xAC";
-    LauncherPaths lp{path_from_utf8("C:/py/python.exe"), path_from_utf8("C:/tc"), path_from_utf8("C:/sdk"),
-                     path_from_utf8(std::string("C:/data/") + name)};
-
-    Command imp{CommandKind::Import,
-                path_from_utf8(std::string("C:/roms/") + cjk + ".3ds"), ""};
-    auto a = command_argv(imp, lp);
-    REQUIRE(a.size() == 10);
-    CHECK(a[9] == "--cancel-on-stdin-eof");
-    CHECK(a[4] == "import");
-    CHECK(a[6] == std::string("C:/roms/") + cjk + ".3ds");
-    CHECK(a[8] == std::string("C:/data/") + name);
-
-    Command pf{CommandKind::PatchFrom, std::filesystem::path("C:/zips/patch.zip"), ""};
-    auto b = command_argv(pf, lp);
-    CHECK(b.back() == "--cancel-on-stdin-eof");
-
-    Command bld{CommandKind::Build, {}, "jp"};
-    auto c = command_argv(bld, lp);
-    CHECK(c[c.size() - 1] == "--cancel-on-stdin-eof");
-    CHECK(c[6] == "jp");
-
-    CHECK(command_argv(Command{}, lp).empty());
-}
-
-TEST_CASE("wizard_cancel_download_returns_to_choose_patch") {
-    DataDirs d = fresh_dirs("cancel_dl"); make_assets(d);
-    Wizard w(config_with(GameVariant::En), d); w.start();
-    Command c = w.on_patch_choice({PatchKind::Download, {}});
-    CHECK(c.kind == CommandKind::PatchDownload); CHECK(w.busy());
-    Progress p; p.phase = "patch"; p.progress = 0.25; p.message = "downloading";
-    p.bytes = 100; p.total = 400; w.on_progress(p);
-    CHECK(w.progress().bytes == 100); CHECK(w.progress().total == 400);
-    w.on_cancel();
-    CHECK(w.state() == LauncherState::ChoosePatch); CHECK(!w.busy());
-    CHECK(w.error().empty());
-    Command again = w.on_patch_choice({PatchKind::From, "patch.zip"});
-    CHECK(again.kind == CommandKind::PatchFrom);
-}
-
-TEST_CASE("wizard_restart_en_without_patch_goes_to_patch_then_relaunches") {
-    DataDirs d = fresh_dirs("restart_nopatch"); make_assets(d); make_patch(d); make_cache(d, "en");
-    Wizard w(config_with(GameVariant::En), d);
-    CHECK(w.start().kind == CommandKind::Build); CHECK(w.on_process_exited(0).kind == CommandKind::None);
-    CHECK(w.on_play().kind == CommandKind::Launch);
-    Config next = config_with(GameVariant::En);
-    std::filesystem::remove(d.mods / "0004000000071D00" / "exefs" / "code.ips");
-    CHECK(w.on_game_exited(3, next).kind == CommandKind::None);
-    CHECK(w.state() == LauncherState::ChoosePatch);
-    make_patch(d);
-    Command c = w.on_patch_choice({PatchKind::Japanese, {}});
-    CHECK(c.kind == CommandKind::Build); CHECK(c.variant == "jp");
-    CHECK(w.state() == LauncherState::Building);
-}
-
-TEST_CASE("wizard_config_is_single_instance_saved_variant_survives") {
-    DataDirs d = fresh_dirs("single_cfg");
-    make_assets(d);
-    Wizard w(config_with(GameVariant::En), d);
-    w.start();
-
-    w.on_patch_choice({PatchKind::Japanese, {}});
-    CHECK(w.config().game.variant == GameVariant::Jp);
-
-    w.config().audio.master = 33;
-    CHECK(save_config(d.config_file, w.config()));
-
-    Config loaded;
-    REQUIRE(load_config(d.config_file, loaded));
-    CHECK(loaded.game.variant == GameVariant::Jp);
-    CHECK(loaded.audio.master == 33);
 }
 
 TEST_CASE("parse_progress_line_reads_download_bytes") {
@@ -601,22 +263,6 @@ TEST_CASE("process_runner_kill_takes_grandchild_too") {
 #endif
 }
 
-TEST_CASE("wizard_child_start_failure_reports_error_for_build") {
-    DataDirs d = fresh_dirs("start_fail");
-    make_assets(d);
-    Wizard w(config_with(GameVariant::Jp), d);
-
-    Command c = w.start();
-    CHECK(c.kind == CommandKind::Build);
-    CHECK(w.state() == LauncherState::Building);
-
-    Command next = w.on_process_exited(127);
-    CHECK(next.kind == CommandKind::None);
-    CHECK(w.state() == LauncherState::Error);
-    CHECK(w.error().find("127") != std::string::npos);
-    CHECK(!w.busy());
-}
-
 TEST_CASE("progress_log_path_round_trips_utf8_for_display") {
     const std::string name = "Niccol\xC3\xB2";
     const std::string cjk  = "\xE6\x97\xA5\xE6\x9C\xAC";
@@ -647,28 +293,258 @@ int main(int argc, char** argv) {
     return ctx.run();
 }
 
-TEST_CASE("wizard_verifies_cache_once_per_session") {
-    DataDirs d = fresh_dirs("verify_once");
-    make_assets(d); make_patch(d); make_cache(d, "en");
+namespace {
+
+void write_marker(const DataDirs& d, const std::string& lang) {
+    std::ofstream out(d.root / "prepared-0.3.0", std::ios::binary | std::ios::trunc);
+    out << lang << "\n";
+}
+
+// Ready-to-play setup: Jp config with an existing rom and a matching marker.
+Config ready_jp(const DataDirs& d, std::filesystem::path& rom_out) {
+    Config cfg = config_with(GameVariant::Jp);
+    rom_out = d.root / "game.3ds";
+    touch(rom_out);
+    cfg.game.rom = path_to_utf8(rom_out);
+    write_marker(d, "jp");
+    return cfg;
+}
+
+} // namespace
+
+TEST_CASE("wizard_fresh_needs_dump") {
+    auto d = fresh_dirs("wizard-fresh-needs-dump");
     Wizard w(config_with(GameVariant::En), d);
-    CHECK(w.start().kind == CommandKind::Build);
+
+    CHECK(w.start().kind == CommandKind::None);
+    CHECK(w.state() == LauncherState::NeedDump);
+}
+
+TEST_CASE("wizard_dump_then_language_then_prepare_en") {
+    auto d = fresh_dirs("wizard-en-flow");
+    Wizard w(config_with(GameVariant::En), d);
+
+    std::filesystem::path rom = d.root / "game.3ds";
+    touch(rom);
+
+    CHECK(w.on_dump_chosen(rom).kind == CommandKind::None);
+    CHECK(w.state() == LauncherState::ChoosePatch);
+    CHECK(w.config().game.rom == path_to_utf8(rom));
+
+    Config loaded;
+    REQUIRE(load_config(d.config_file, loaded));
+    CHECK(loaded.game.rom == path_to_utf8(rom));
+
+    Command c = w.on_patch_choice(PatchChoice{PatchKind::Download, {}});
+    CHECK(c.kind == CommandKind::Prepare);
+    CHECK(c.path == rom);
+    CHECK(c.variant == "en");
+    CHECK(c.from.empty());
+    CHECK(w.busy());
+    CHECK(w.state() == LauncherState::Preparing);
+
+    write_marker(d, "en");
+
     CHECK(w.on_process_exited(0).kind == CommandKind::None);
     CHECK(w.state() == LauncherState::Ready);
-    // Same session: a later start() does not rebuild again.
+    CHECK_FALSE(w.busy());
+
+    Command p = w.on_play();
+    CHECK(p.kind == CommandKind::Launch);
+    CHECK(p.path == rom);
+    CHECK(w.state() == LauncherState::Running);
+
+    CHECK(w.on_game_exited(0).kind == CommandKind::None);
+    CHECK(w.state() == LauncherState::Ready);
+}
+
+TEST_CASE("wizard_japanese_choice_prepares_jp") {
+    auto d = fresh_dirs("wizard-jp-choice");
+    Wizard w(config_with(GameVariant::En), d);
+
+    std::filesystem::path rom = d.root / "game.3ds";
+    touch(rom);
+    w.on_dump_chosen(rom);
+
+    Command c = w.on_patch_choice(PatchChoice{PatchKind::Japanese, {}});
+    CHECK(c.variant == "jp");
+    CHECK(w.config().game.variant == GameVariant::Jp);
+}
+
+TEST_CASE("wizard_prepare_wrong_input_returns_to_dump") {
+    auto d = fresh_dirs("wizard-wrong-input");
+    Wizard w(config_with(GameVariant::En), d);
+
+    std::filesystem::path rom = d.root / "game.3ds";
+    touch(rom);
+    w.on_dump_chosen(rom);
+    w.on_patch_choice(PatchChoice{PatchKind::Japanese, {}});
+
+    Progress e;
+    e.phase = "error";
+    e.message = "encrypted dump: decrypt it and try again";
+    w.on_progress(e);
+    CHECK(w.on_process_exited(2).kind == CommandKind::None);
+
+    CHECK(w.state() == LauncherState::NeedDump);
+    CHECK(w.error() == "encrypted dump: decrypt it and try again");
+    CHECK(w.config().game.rom.empty());
+}
+
+TEST_CASE("wizard_prepare_failure_returns_to_language") {
+    auto d = fresh_dirs("wizard-download-failure");
+    Wizard w(config_with(GameVariant::En), d);
+
+    std::filesystem::path rom = d.root / "game.3ds";
+    touch(rom);
+    w.on_dump_chosen(rom);
+    w.on_patch_choice(PatchChoice{PatchKind::Download, {}});
+
+    Progress e;
+    e.phase = "error";
+    e.message = "download failed";
+    w.on_progress(e);
+    CHECK(w.on_process_exited(1).kind == CommandKind::None);
+
+    CHECK(w.state() == LauncherState::ChoosePatch);
+    CHECK(w.error().find("download failed") != std::string::npos);
+
+    Command c = w.on_patch_choice(PatchChoice{PatchKind::From, "patch.zip"});
+    CHECK(c.from == "patch.zip");
+}
+
+TEST_CASE("wizard_cancel_returns_to_language") {
+    auto d = fresh_dirs("wizard-cancel");
+    Wizard w(config_with(GameVariant::En), d);
+
+    std::filesystem::path rom = d.root / "game.3ds";
+    touch(rom);
+    w.on_dump_chosen(rom);
+    w.on_patch_choice(PatchChoice{PatchKind::Download, {}});
+
+    w.on_cancel();
+
+    CHECK(w.state() == LauncherState::ChoosePatch);
+    CHECK_FALSE(w.busy());
+    CHECK(w.error().empty());
+}
+
+TEST_CASE("wizard_missing_rom_after_prepare_needs_dump") {
+    auto d = fresh_dirs("wizard-missing-rom");
+
+    std::filesystem::path rom;
+    Config cfg = ready_jp(d, rom);
+
+    Wizard w(cfg, d);
     CHECK(w.start().kind == CommandKind::None);
     CHECK(w.state() == LauncherState::Ready);
-    // A new session verifies the cache again.
-    Wizard w2(config_with(GameVariant::En), d);
-    CHECK(w2.start().kind == CommandKind::Build);
+
+    REQUIRE(std::filesystem::remove(rom) != 0);
+
+    CHECK(w.on_play().kind == CommandKind::None);
+    CHECK(w.state() == LauncherState::NeedDump);
+    CHECK_FALSE(w.error().empty());
+
+    Wizard w2(cfg, d);
+    CHECK(w2.start().kind == CommandKind::None);
+    CHECK(w2.state() == LauncherState::NeedDump);
 }
 
-TEST_CASE("progress_title_names_the_running_command") {
-    CHECK(progress_title(CommandKind::Import) == "Importing game files");
-    CHECK(progress_title(CommandKind::PatchDownload) == "Installing English patch");
-    CHECK(progress_title(CommandKind::PatchFrom) == "Installing English patch");
-    CHECK(progress_title(CommandKind::Build) == "Building game");
+TEST_CASE("wizard_marker_for_other_language_asks_again") {
+    auto d = fresh_dirs("wizard-marker-other-lang");
+
+    Config cfg = config_with(GameVariant::En);
+    std::filesystem::path rom = d.root / "game.3ds";
+    touch(rom);
+    cfg.game.rom = path_to_utf8(rom);
+    write_marker(d, "jp");
+
+    Wizard w(cfg, d);
+    CHECK(w.start().kind == CommandKind::None);
+    CHECK(w.state() == LauncherState::ChoosePatch);
 }
 
+TEST_CASE("wizard_game_error_shows_log") {
+    auto d = fresh_dirs("wizard-game-error");
+
+    std::filesystem::path rom;
+    Config cfg = ready_jp(d, rom);
+
+    Wizard w(cfg, d);
+    CHECK(w.start().kind == CommandKind::None);
+    REQUIRE(w.state() == LauncherState::Ready);
+
+    CHECK(w.on_play().kind == CommandKind::Launch);
+    CHECK(w.on_game_exited(1).kind == CommandKind::None);
+
+    CHECK(w.state() == LauncherState::Error);
+    CHECK(w.error().find("1") != std::string::npos);
+}
+
+TEST_CASE("argv_prepare_and_launch") {
+    const std::string name = "Niccol\xC3\xB2 game";
+
+    LauncherPaths lp{path_from_utf8("C:/app/python/python.exe"),
+                     path_from_utf8("C:/app/zakuro/zakuro.exe"),
+                     path_from_utf8(std::string("C:/data/") + name)};
+
+    const std::filesystem::path rom = path_from_utf8(std::string("C:/my roms/") + name + ".3ds");
+    const std::string data = std::string("C:/data/") + name;
+    const std::string rom_path = std::string("C:/my roms/") + name + ".3ds";
+
+    {
+        auto a = command_argv(Command{CommandKind::Prepare, rom, "en", {}, {}}, lp);
+        std::vector<std::string> expected{"C:/app/python/python.exe", "-I", "-m",
+                                          "fabstyle_tools.build",     "prepare",
+                                          "--rom",                    rom_path,
+                                          "--data",                   data,
+                                          "--english",                "--cancel-on-stdin-eof"};
+        CHECK(a == expected);
+    }
+
+    {
+        auto b = command_argv(
+            Command{CommandKind::Prepare, rom, "en", path_from_utf8("C:/z/patch.zip"), {}}, lp);
+        auto it = std::find(b.begin(), b.end(), "--patch-from");
+        REQUIRE(it != b.end());
+        CHECK(*std::next(it) == "C:/z/patch.zip");
+        CHECK(std::find(b.begin(), b.end(), "--english") == b.end());
+    }
+
+    {
+        auto j = command_argv(Command{CommandKind::Prepare, rom, "jp", {}, {}}, lp);
+        CHECK(std::find(j.begin(), j.end(), "--english") == j.end());
+        CHECK(std::find(j.begin(), j.end(), "--patch-from") == j.end());
+        REQUIRE_FALSE(j.empty());
+        CHECK(j.back() == "--cancel-on-stdin-eof");
+    }
+
+    {
+        auto l = command_argv(Command{CommandKind::Launch, rom, {}, {}, {"--scale", "2"}}, lp);
+        std::vector<std::string> expected{"C:/app/zakuro/zakuro.exe", rom_path, "--data", data,
+                                          "--scale",                   "2"};
+        CHECK(l == expected);
+    }
+
+    CHECK(command_argv(Command{}, lp).empty());
+}
+
+TEST_CASE("wizard_launch_flags_follow_video_settings") {
+    auto d = fresh_dirs("wizard-launch-flags");
+
+    std::filesystem::path rom;
+    Config cfg = ready_jp(d, rom);
+    cfg.video.scale = 3;
+    cfg.video.window_mode = WindowMode::Fullscreen;
+
+    Wizard w(cfg, d);
+    CHECK(w.start().kind == CommandKind::None);
+    REQUIRE(w.state() == LauncherState::Ready);
+
+    Command c = w.on_play();
+    std::vector<std::string> expected{"--fullscreen", "--scale", "3"};
+    CHECK(c.extra == expected);
+}
 
 TEST_CASE("game_log_captures_process_output") {
     const std::filesystem::path dir = make_temp_root("game_log");

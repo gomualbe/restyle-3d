@@ -175,7 +175,8 @@ std::string write_ini(const Config& c) {
        << "\nmusic = " << c.audio.music
        << "\nvoice = " << c.audio.voice
        << "\nsfx = " << c.audio.sfx
-       << "\n\n[game]\nvariant = " << enum_name(kVariants, c.game.variant) << '\n';
+       << "\n\n[game]\nvariant = " << enum_name(kVariants, c.game.variant)
+       << "\nrom = " << c.game.rom << '\n';
     os << "\n[input.keyboard]";
     for (const auto& kv : c.input.keyboard) os << '\n' << kv.first << " = " << kv.second;
     os << "\n\n[input.gamepad]";
@@ -205,6 +206,7 @@ void apply_ini(const Ini& ini, Config& c) {
     c.audio.sfx    = int_value(ini, "audio", "sfx", c.audio.sfx, 0, 100);
 
     c.game.variant = enum_value(ini, "game", "variant", kVariants, c.game.variant);
+    c.game.rom     = string_value(ini, "game", "rom", c.game.rom);
 
     if (auto it = ini.find("input.keyboard"); it != ini.end()) c.input.keyboard = it->second;
     if (auto it = ini.find("input.gamepad"); it != ini.end()) c.input.gamepad = it->second;
