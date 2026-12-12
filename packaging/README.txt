@@ -1,147 +1,119 @@
-FabStyle (Windows, technical preview v0.1.0-preview)
+FabStyle (Windows) v0.3.0
 
-Status: this build is a technical preview. The game boots to the first system call and then
-stops with the message "Not playable yet". Kernel/services, graphics and audio come in later
-releases. This is an unofficial port: a static recompilation of the Nintendo 3DS game FabStyle,
-MIT licensed (the port code only).
+This release runs the game with the bundled Zakuro emulator (v0.2.33, MIT license, by fearkov,
+https://github.com/fearkov/zakuro). Our own static recompilation runtime is still in development and
+is not used yet; it will replace Zakuro in a later release. FabStyle is an unofficial port of the
+game; the port code itself is released under the MIT license.
 
 REQUIREMENTS
 
-System
-- Windows 10 or Windows 11, 64-bit (x64).
-
-Game data (required)
-- You must provide your own DECRYPTED Japanese dump of the game.
-- Product code: CTR-P-AFVJ.
-- The dump must be a .3ds, .cci or .cia file.
-- Encrypted dumps are rejected.
-- No game data is included in this package.
-
-English patch (optional)
-- FabStyle-English v0.9.5-beta.
-- Download size: 338 MB.
-- It is not included in the package.
-
-Disk space
-- The package zip is about 104 MB.
-- Unpacked, it takes about 392 MB.
-- The data folder (game assets and build cache) needs more space: about 1.5 GB after the first build (assets about 1 GB, mods about 380 MB, build cache about 70 MB).
-- Total disk space needed: about 2 GB (plus the 104 MB zip if you keep it).
-
-Storage location
-- Keep the game folder on a drive with free space.
-- The first run builds the game on your PC.
+- Windows 10 or 11, 64-bit.
+- Your own DECRYPTED Japanese dump of the game, product code CTR-P-AFVJ, as a .3ds or .cci file.
+  Encrypted dumps are rejected. No game data is included in this package.
+- English patch (optional): FabStyle-English v0.9.5-beta, a 338 MB download from the author's GitHub
+  release page. It is not included in the package.
+- Disk space: the zip is about 31 MB and unpacks to about 79 MB. The data folder can grow up to
+  about 400 MB with the English patch installed (the mods are about 380 MB), plus your save data.
 
 FIRST RUN
 
-1. Start FabStyle.exe. The first-run wizard opens.
+1. Start FabStyle.exe.
+2. Choose dump... and pick your .3ds or .cci file. The dump stays where it is: nothing is copied,
+   it is only checked.
+3. Language screen. Pick one of these:
+     - Download English patch (a 338 MB download from the author's GitHub release)
+     - Use a patch zip you already have
+     - Use an extracted patch folder
+     - Play in Japanese (no download)
+4. Setup screen with a progress bar; Cancel is available at any time. A few seconds for Japanese,
+   a few seconds for a local patch, and as long as your connection needs for the download.
+5. Ready to play screen: Play starts the game in Zakuro, plus Settings, About and Quit. The window
+   mode and scale you set in the launcher settings are passed on to Zakuro. The launcher comes back
+   when you close the game window. To change language later, open Settings and choose the other
+   language; the launcher sets it up again.
 
-2. Choose your decrypted Japanese dump (.3ds, .cci or .cia). The wizard imports the game
-   assets. Expected time: a few seconds to one minute.
+RECOMPLAUNCHER
 
-3. English patch (optional): either download it from the patch author's release (338 MB; the
-   wizard asks your consent first), or choose a local .zip or folder you already have, or skip
-   it. Installing from a local copy takes just a few seconds; downloading the 338 MB patch first
-   takes as long as your connection needs.
-
-4. The wizard builds the game on your PC with the bundled toolchain. Progress is shown in the
-   window. Expected time: under a minute on the development PC; slower PCs take longer. The build log is in the data folder at logs\build.log.
-
-5. When the build finishes, the launcher shows a Play button. Press Play to start the game. You should
-   reach the "Not playable yet" message (technical preview).
-
+The package contains recomplauncher.json, so RecompLauncher (https://recomplauncher.com) can install
+and run FabStyle for you: it asks for your dump, offers the English option (with a link to the patch
+license at https://github.com/No-Check9467/FabStyle-English), runs the setup and starts Zakuro. In
+that case RecompLauncher chooses the data folder.
 
 DATA FOLDER AND PORTABLE MODE
 
-Default data folder: %APPDATA%\FabStyle\
-Type that path into the Windows Explorer address bar to open it.
-
-Portable mode: put a file named portable.txt next to FabStyle.exe.
-With portable.txt present, the data folder becomes <folder of FabStyle.exe>\data\.
-Portable mode keeps everything in the game folder.
+The default data folder is %APPDATA%\FabStyle\ (type that path into the Explorer address bar).
+Portable mode: put a file named portable.txt next to FabStyle.exe and everything is written to
+<folder of FabStyle.exe>\data\.
 
 Layout of the data folder:
-  assets\                  imported game assets
-  mods\0004000000071D00\   the English patch files, if installed
-  cache\<variant>\         the built game per language variant (cache\jp, cache\en)
-  config.ini               settings
-  saves\                   save data
-  logs\                    logs; the build log is logs\build.log
+  config.ini                 settings and the dump path
+  prepared-0.3.0             setup done marker
+  mods\0004000000071D00\     English patch, if installed
+  user\savedata\             save data
+  zakuro.log                 emulator log
+  logs\                      launcher logs
 
-Deleting saves\ deletes your save data: back it up first.
+Deleting user\savedata\ deletes your saves: back it up first.
 
 DEFAULT CONTROLS
 
-3DS button                     Keyboard                 Controller
------------------------------  -----------------------  ---------------------------------------
-Circle Pad                     WASD                     left stick
-D-pad                          arrow keys               D-pad
-A / B / X / Y                  L / K / I / J            face buttons by position
-(3DS positions right, bottom,                           (east / south / north / west = A / B /
-top, left)                                              X / Y), or by label (see the settings)
-L / R                          Q / E                    left and right shoulder buttons
-Start                          Enter                    Start (Options on PlayStation)
-Select                         Backspace                Back (Share on PlayStation)
-Touch (bottom screen)          left mouse button        right stick moves a touch cursor,
-                                                        right stick press taps; DualSense
-                                                        touchpad maps to the bottom screen
+3DS button                  Keyboard              Controller
+--------------------------- --------------------- ------------------------
+A                           X                     right face button
+B                           Z                     bottom face button
+X                           S                     top face button
+Y                           A                     left face button
+L                           Q                     LB (L1)
+R                           W                     RB (R1)
+Start                       Enter                 Start
+Select                      Backspace             Back
+D-pad                       arrow keys            D-pad
+Circle Pad                  I / J / K / L         left stick
+Touch (bottom screen)       left mouse button
+Menu / Pause / Fullscreen   Esc / F1 / F11        Home
 
-Xbox-style and PlayStation controllers are supported and can be plugged in or removed while
-the game runs.
-
-SETTINGS AND LANGUAGE
-
-- Open the settings overlay with Esc, F1, the Guide button, or the PlayStation button on a
-  controller, or by holding Select and Start together for 1 second.
-- The game pauses while the settings overlay is open.
-- Language: choose English or Japanese in the settings. Changing it rebuilds the game through
-  the launcher, so a build progress window appears and may take a while.
-- Settings are saved in config.ini in the data folder.
+Keys and buttons can be changed in Zakuro's menu (Esc). Xbox, PlayStation, Switch Pro and most
+other controllers work.
 
 TROUBLESHOOTING
 
 The dump is rejected
-Your dump is encrypted. Use a decrypted .3ds, .cci or .cia of CTR-P-AFVJ (Japanese);
-encrypted NCCH images are not supported.
+  The file is encrypted, belongs to another game, or is a .cia. Use a decrypted .3ds or .cci of
+  CTR-P-AFVJ.
 
-Antivirus blocks or removes the build tools
-On the first run the game compiles itself with the bundled toolchain (clang, lld, libc++),
-and some antivirus programs block this. Add an exception for the game folder and the data
-folder, or run the build again after the antivirus allows it.
+"Your game dump was moved or deleted"
+  The path in config.ini no longer points at the file. Choose it again.
 
-Not enough disk space
-The build needs free space on the drive that holds the data folder. See REQUIREMENTS for
-sizes, and make sure there is enough free space before the first run.
+The English download failed
+  Check your internet connection, or point the launcher at a local zip.
 
-Something failed
-Open logs\build.log in the data folder (portable mode: data\logs\build.log) and check the last
-lines.
+The game closed with an error
+  Open zakuro.log in the data folder and read the last lines.
 
-The game says "Not playable yet"
-This is expected in this technical preview.
+Antivirus blocks the game
+  Add an exception for the game folder.
 
 CREDITS AND LEGAL
 
 English translation by No-Check9467 — https://github.com/No-Check9467/FabStyle-English
 English patch (v0.9.5-beta): https://github.com/No-Check9467/FabStyle-English/releases/tag/v0.9.5-beta
 
-The English patch is not included in this package. The launcher downloads it from the author's
-release only with your consent, or you choose a local copy.
+The patch is not included in this package; the launcher downloads it from the author's release only
+when you choose it.
 
-No game data is included in this package. You provide your own decrypted dump.
+Zakuro by fearkov, MIT license, see zakuro\LICENSE.
+Font M PLUS Rounded 1c, SIL Open Font License 1.1, see fonts\OFL.txt.
 
-This port is MIT licensed. Third-party components and their licenses are listed in
-THIRD_PARTY_NOTICES.txt in the game folder.
+No game data is included; you provide your own decrypted dump. This port is MIT licensed;
+third-party components are listed in THIRD_PARTY_NOTICES.txt.
 
 FabStyle and related names are the property of their respective owners. This project is not
 affiliated with, endorsed by, or sponsored by the rights holders.
 
 Italiano (riassunto)
 
-Questo pacchetto è una technical preview (v0.1.0-preview): il gioco si arresta con il messaggio
-"Not playable yet".
-Occorre possedere il proprio dump giapponese decrittato di CTR-P-AFVJ, in formato .3ds, .cci o .cia.
-Il pacchetto non contiene alcun dato di gioco.
-La patch inglese (v0.9.5-beta, 338 MB) viene scaricata dall'autore solo con il tuo consenso
-esplicito; in alternativa puoi indicare una copia locale già presente.
-La documentazione completa è disponibile in inglese nelle sezioni precedenti.
+La v0.3.0 usa l'emulatore Zakuro incluso nel pacchetto.
+Serve il proprio dump giapponese decrittato di CTR-P-AFVJ (.3ds o .cci).
+Il pacchetto non contiene dati di gioco.
+La patch inglese viene scaricata dall'autore solo se la scegli, oppure indichi una copia locale.
+La documentazione completa è in inglese qui sopra.

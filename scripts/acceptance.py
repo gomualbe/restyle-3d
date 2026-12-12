@@ -1,18 +1,19 @@
-"""Acceptance run for the packaged release (Plan 2 Task 10).
+"""Acceptance run for the packaged v0.3.0 release.
 
 Usage:
-    python -I scripts/acceptance.py --zip dist/FabStyle-0.1.0-preview-windows-x64.zip \
+    python -I scripts/acceptance.py --zip dist/FabStyle-v0.3.0-Windows-x64.zip \
         --rom "FabStyle (Japan).3ds" [--patch DIR] [--keep] [--dry-run]
 
-Unzips the package into a temp dir whose path has spaces and non-ASCII characters, then with
-a reduced PATH (Windows system directories only): imports the dump, installs the English patch,
-builds the en variant with the packaged python and toolchain, and runs the game headless.
-Prints the M1 line on success. Stdlib only.
+Unzips the package into a temp dir whose path has spaces and non-ASCII characters, then with a
+reduced PATH (Windows system directories only) runs the manifest's prepare command for Japanese
+and for English (from a local patch), and runs Zakuro headless on the English data. Passes when
+Zakuro reports more than MIN_DRAWS draws. Stdlib only.
 """
 from __future__ import annotations
 
 import argparse
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -22,37 +23,30 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[1]
 DEFAULT_PATCH = REPO / "mods" / "0004000000071D00"
-M1_LINE = "SVC 0x21 at 0x00104B30 r0=0FFFFFE8 r1=00000000 r2=00000000 r3=00000000"
+HEADLESS_FRAMES = 5500
+MIN_DRAWS = 20000
+DRAWS_RE = re.compile(r"(\d+) draws")
 
 
-def build_plan(pkg: Path, rom: Path, patch: Path, data: Path) -> list[tuple[str, list[str]]]:
-    """Return the four (label, argv) steps for importing, patching, building and running the game."""
+def build_plan(pkg: Path, rom: Path, patch: Path, work: Path) -> list[tuple[str, list[str]]]:
+    """Return the (label, argv) steps: prepare jp, prepare en from the local patch, and Zakuro headless on the en data."""
     py = str(pkg / "python" / "python.exe")
-    sdk = str(pkg / "sdk")
-    tc = str(pkg / "toolchain")
-    d = str(data)
-
+    zakuro = str(pkg / "zakuro" / "zakuro.exe")
+    jp = work / "Fab Niccolò jp"
+    en = work / "Fab Niccolò en"
+    build = [py, "-I", "-m", "fabstyle_tools.build", "prepare", "--rom", str(rom)]
     return [
-        (
-            "import",
-            [py, "-I", "-m", "fabstyle_tools.build", "import", "--rom", str(rom), "--data", d],
-        ),
-        (
-            "patch --from",
-            [py, "-I", "-m", "fabstyle_tools.build", "patch", "--data", d, "--from", str(patch)],
-        ),
-        (
-            "game --variant en",
-            [
-                py, "-I", "-m", "fabstyle_tools.build", "game",
-                "--variant", "en", "--data", d, "--sdk", sdk, "--toolchain", tc,
-            ],
-        ),
-        (
-            "run --headless",
-            [str(data / "cache" / "en" / "FabStyleGame.exe"), "--headless", "--data", d],
-        ),
+        ("prepare jp", build + ["--data", str(jp)]),
+        ("prepare en --patch-from", build + ["--data", str(en), "--patch-from", str(patch)]),
+        ("zakuro --headless",
+         [zakuro, str(rom), "--data", str(en), "--headless", str(HEADLESS_FRAMES), "--mute"]),
     ]
+
+
+def last_draws(text: str) -> int:
+    """Return the draw count of the last Zakuro status line in text, or 0 when there is none."""
+    matches = DRAWS_RE.findall(text)
+    return int(matches[-1]) if matches else 0
 
 
 def reduced_env() -> dict[str, str]:
@@ -80,7 +74,7 @@ def run_step(label: str, argv: list[str], env: dict[str, str], cwd: Path) -> str
         print(res.stderr, end="", file=sys.stderr, flush=True)
     if res.returncode != 0:
         raise RuntimeError(f"step {label!r} failed with exit code {res.returncode}")
-    return res.stdout
+    return res.stdout + res.stderr  # hand fix: Zakuro may print its status line to stderr
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -107,9 +101,7 @@ def main(argv: list[str] | None = None) -> int:
     try:
         root = work / "Prog Ünï"
         pkg = root / args.zip.stem
-        data = work / "Fab Niccolò test"
-
-        plan = build_plan(pkg, args.rom, args.patch, data)
+        plan = build_plan(pkg, args.rom, args.patch, work)
 
         if args.dry_run:
             print(f"step 1 extract: {args.zip} -> {root}")
@@ -123,10 +115,15 @@ def main(argv: list[str] | None = None) -> int:
             out = ""
             for label, cmd in plan:
                 out = run_step(label, cmd, env, pkg)
-            if M1_LINE not in out:
-                print(f"error: expected line not found in output: {M1_LINE!r}", file=sys.stderr)
+            en_log = work / "Fab Niccolò en" / "zakuro.log"
+            draws = last_draws(out)
+            if draws == 0 and en_log.is_file():
+                draws = last_draws(en_log.read_text(encoding="utf-8", errors="replace"))
+            if draws <= MIN_DRAWS:
+                print(f"error: Zakuro reported {draws} draws, expected more than {MIN_DRAWS}",
+                      file=sys.stderr)
                 return 1
-            print(f"M1 OK: {M1_LINE}")
+            print(f"OK: {draws} draws in {HEADLESS_FRAMES} frames")
             return 0
         except (RuntimeError, OSError, subprocess.SubprocessError) as e:
             print(f"error: {e}", file=sys.stderr)

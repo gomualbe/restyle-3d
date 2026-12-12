@@ -1,4 +1,4 @@
-# Release workflow. Runs on pushed tags v* (for example v0.1.0-preview) and on manual
+# Release workflow. Runs on pushed tags v* (for example v0.3.0) and on manual
 # workflow_dispatch. The release upload only runs for a tag ref, so a manual run builds,
 # tests and packages without publishing.
 # Only the Windows job is enabled. The Linux and macOS jobs are placeholders until their
@@ -63,7 +63,11 @@ jobs:
         run: |
           VERSION="${GITHUB_REF_NAME#v}"
           cat > release-notes.md <<'EOF'
-          FabStyle technical preview. Not playable yet: the game boots to the first system call and stops.
+          FabStyle for Windows x64. The launcher checks your dump, installs the English patch if you want it,
+          and runs the game with the bundled Zakuro emulator (https://github.com/fearkov/zakuro, MIT).
+          Our own static-recompilation runtime is still in development.
+
+          Also installable from RecompLauncher (recomplauncher.json is in the zip).
 
           English translation by No-Check9467 — https://github.com/No-Check9467/FabStyle-English
 
@@ -75,7 +79,7 @@ jobs:
           gh release create "$GITHUB_REF_NAME" \
             "dist/FabStyle-v${VERSION}-Windows-x64.zip" \
             --prerelease \
-            --title "FabStyle ${GITHUB_REF_NAME} (technical preview)" \
+            --title "FabStyle ${GITHUB_REF_NAME}" \
             --notes-file release-notes.md
 
   # Placeholder: enable when the POSIX ProcessRunner, fault handler and memory sources,

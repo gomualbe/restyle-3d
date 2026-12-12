@@ -23,8 +23,9 @@ def test_packaging_readme_has_credits_and_requirements():
         "CTR-P-AFVJ",
         "portable.txt",
         r"%APPDATA%\FabStyle",
-        "Not playable yet",
-        "technical preview",
+        "Zakuro",
+        "recomplauncher.json",
+        "M PLUS Rounded",
         "Italiano",
     )
 
@@ -66,18 +67,13 @@ def test_readme_releases_players_developers_and_linker_note():
     ), "README should not list libgcc/libstdc++ as supported runtimes"
 
 
-def test_readme_does_not_claim_v0_1_0_preview_is_released():
+def test_readme_names_v0_3_0_and_zakuro():
     text = (REPO / "README.md").read_text(encoding="utf-8")
 
-    assert "The current release is" not in text, (
-        "README claims a current release, but v0.1.0-preview has not been published yet"
-    )
-    assert "first preview release" in text, (
-        "Releases section should name v0.1.0-preview as the first preview release"
-    )
-    assert "v0.1.0-preview" in text, (
-        "README does not mention the v0.1.0-preview version tag"
-    )
+    assert "v0.3.0" in text, "README does not mention the v0.3.0 release"
+    assert "https://github.com/fearkov/zakuro" in text, "README does not credit Zakuro"
+    assert "recomplauncher.json" in text, "README does not mention the RecompLauncher manifest"
+    assert "Not playable yet" not in text, "README still calls the game not playable"
 
 
 def test_workflow_yaml_valid():
@@ -135,11 +131,11 @@ def test_acceptance_dry_run_lists_steps(tmp_path):
 
     assert proc.returncode == 0, f"dry run failed (rc={proc.returncode}):\n{proc.stderr}"
 
-    for needle in ("import", "patch --from", "game --variant en", "--headless"):
+    for needle in ("prepare jp", "prepare en --patch-from", "zakuro --headless", "--mute"):
         assert needle in proc.stdout, f"missing step {needle!r} in dry-run output:\n{proc.stdout}"
 
     patch_line = next(
-        (line for line in proc.stdout.splitlines() if "patch --from" in line), ""
+        (line for line in proc.stdout.splitlines() if "prepare en --patch-from" in line), ""
     )
     assert "0004000000071D00" in patch_line, (
         f"default patch source should be the repo mods folder, got: {patch_line!r}"
