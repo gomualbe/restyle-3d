@@ -193,6 +193,8 @@ if(EXISTS "${FAB_ASSETS}/exefs/code.bin" AND EXISTS "${FAB_ASSETS}/exheader.json
     endif()
     # chunk list is read at configure time; a changed chunk count needs a second build (README)
     file(GLOB FAB_GEN_SRCS CONFIGURE_DEPENDS "${G}/*.c")
+    list(APPEND FAB_GEN_SRCS "${G}/variant.c")
+    list(REMOVE_DUPLICATES FAB_GEN_SRCS)
     add_custom_command(
       OUTPUT "${G}/manifest.json"
       BYPRODUCTS "${G}/funcs.h" ${FAB_GEN_SRCS}

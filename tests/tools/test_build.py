@@ -761,10 +761,10 @@ def test_write_variant_c_per_variant(tmp_path):
     en_dir = tmp_path / "gen_en"
 
     build.write_variant_c(jp_dir, "jp")
-    assert (jp_dir / "variant.c").read_text(encoding="ascii") == "const int fab_game_variant_en = 0;\n"
+    assert (jp_dir / "variant.c").read_text(encoding="ascii") == "extern const int fab_game_variant_en = 0;\n"
 
     build.write_variant_c(en_dir, "en")
-    assert (en_dir / "variant.c").read_text(encoding="ascii") == "const int fab_game_variant_en = 1;\n"
+    assert (en_dir / "variant.c").read_text(encoding="ascii") == "extern const int fab_game_variant_en = 1;\n"
 
     with pytest.raises(ValueError):
         build.write_variant_c(tmp_path / "x", "xx")

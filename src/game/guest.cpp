@@ -21,6 +21,10 @@ std::atomic<GuestRunner*> g_owner{nullptr};
 GuestRunner::~GuestRunner() {
     GuestRunner* self = this;
     g_owner.compare_exchange_strong(self, nullptr, std::memory_order_acq_rel);
+
+    GuestRunner* self2 = this;
+    g_active.compare_exchange_strong(self2, nullptr, std::memory_order_acq_rel);
+
     resume();
     join();
 }
@@ -34,6 +38,8 @@ void GuestRunner::start(CPUContext& ctx, GuestFunc entry) {
     fab::kern::clear_stop();
     fab::kern::set_process_stop_sink(&GuestRunner::on_process_stop);
     g_owner.store(this, std::memory_order_release);
+    g_active.store(this, std::memory_order_release);
+    fab_set_safe_point_hook(&GuestRunner::on_safe_point);
     thread_ = std::thread([this, &ctx, entry] { run(&ctx, entry); });
 }
 
@@ -105,15 +111,13 @@ void GuestRunner::on_safe_point() {
 void GuestRunner::run(CPUContext* ctx, GuestFunc entry) {
     std::jmp_buf jb;
     if (setjmp(jb) == 0) {
-        g_active.store(this, std::memory_order_release);
-        fab_set_safe_point_hook(&GuestRunner::on_safe_point);
         fab_stop_arm(&jb, &GuestRunner::on_stop, this);
         entry(ctx);
         set_status(GuestState::Halted, 0, "guest returned to host");
     }
+    // g_active is registered in start() and cleared only by ~GuestRunner: a detached thread that
+    // exits late must not touch a registration made by a newer runner (same address reuse).
     fab_stop_disarm();
-    fab_set_safe_point_hook(nullptr);
-    g_active.store(nullptr, std::memory_order_release);
 }
 
 CPUContext* current_guest_ctx(CPUContext* fallback) {

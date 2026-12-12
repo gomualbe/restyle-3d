@@ -41,6 +41,17 @@ void looping_guest(CPUContext* c) {
     svc_dispatch(c, 0x21, 0x00104B30u);
 }
 
+std::atomic<bool> g_spin_stop{false};
+
+void spinning_guest(CPUContext* c) {
+    while (!g_spin_stop.load()) {
+        fab_safe_point();
+        g_loops.fetch_add(1);
+        std::this_thread::sleep_for(std::chrono::milliseconds(1));
+    }
+    svc_dispatch(c, 0x21, 0x00104B30u);
+}
+
 void unimpl_guest(CPUContext*) {
     fab_unimplemented(0xE7F000F0u);
 }
@@ -131,6 +142,44 @@ TEST_CASE("pause_then_resume_lets_guest_continue") {
     runner.join();
     CHECK(g_loops.load() == 200);
     CHECK(runner.status().state == GuestState::Halted);
+}
+
+GuestRunner* g_next_runner = nullptr;
+CPUContext* g_next_ctx = nullptr;
+
+void starting_guest(CPUContext*) {
+    g_next_runner->start(*g_next_ctx, spinning_guest);
+    // return only once the next runner is running, so this runner exits after that start
+    while (g_loops.load() < 1) std::this_thread::sleep_for(std::chrono::milliseconds(1));
+}
+
+TEST_CASE("runner_exiting_after_next_runner_started_keeps_pause_working") {
+    g_loops = 0;
+    g_spin_stop = false;
+
+    CPUContext ca{}, cb{};
+    GuestRunner a, b;
+
+    g_next_runner = &b;
+    g_next_ctx = &cb;
+
+    a.start(ca, starting_guest);
+    a.join();
+
+    for (int i = 0; i < 2000 && g_loops.load() < 3; ++i) {
+        std::this_thread::sleep_for(std::chrono::milliseconds(1));
+    }
+    REQUIRE(g_loops.load() >= 3);
+
+    b.pause();
+    std::this_thread::sleep_for(std::chrono::milliseconds(20));
+    const int n = g_loops.load();
+    std::this_thread::sleep_for(std::chrono::milliseconds(20));
+    CHECK(g_loops.load() == n);
+
+    g_spin_stop = true;
+    b.resume();
+    b.join();
 }
 
 TEST_CASE("guest_fault_is_reported_and_process_survives") {

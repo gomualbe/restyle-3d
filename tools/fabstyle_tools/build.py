@@ -249,7 +249,7 @@ def write_variant_c(gen_dir: Path, variant: str) -> None:
         raise ValueError(f"unknown variant: {variant}")
 
     gen_dir.mkdir(parents=True, exist_ok=True)
-    write_atomic(gen_dir / "variant.c", f"const int fab_game_variant_en = {value};\n".encode("ascii"))
+    write_atomic(gen_dir / "variant.c", f"extern const int fab_game_variant_en = {value};\n".encode("ascii"))
 
 
 def run_game(variant: str, data: Path, sdk_dir: Path, toolchain: Path, jobs: int) -> int:
