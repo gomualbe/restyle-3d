@@ -114,6 +114,31 @@ public:
     }
 };
 
+class NdmService final : public fab::hle::Service {
+public:
+    NdmService() : Service("ndm:u") {}
+
+    bool has_command(uint32_t cmd_id) const override {
+        return cmd_id == 0x0006u || cmd_id == 0x0007u || cmd_id == 0x0014u ||
+               cmd_id == 0x0015u;
+    }
+
+    void handle(const fab::hle::IpcRequest& req, fab::hle::IpcResponse& res) override {
+        switch (req.cmd_id) {
+            case 0x0006u: // SuspendDaemons(mask)
+            case 0x0007u: // ResumeDaemons(mask)
+            case 0x0014u:
+            case 0x0015u:
+                // No network daemons are emulated.
+                res.set_result(0u);
+                return;
+            default:
+                res.set_result(0xD900182Fu);
+                return;
+        }
+    }
+};
+
 class StubService final : public fab::hle::Service {
 public:
     explicit StubService(std::string name) : Service(std::move(name)) {}
@@ -129,7 +154,7 @@ public:
 }  // namespace
 
 std::shared_ptr<fab::hle::Service> make_dsp_service()     { return std::make_shared<DspService>(); }
-std::shared_ptr<fab::hle::Service> make_ndm_service()     { return std::make_shared<StubService>("ndm:u"); }
+std::shared_ptr<fab::hle::Service> make_ndm_service()     { return std::make_shared<NdmService>(); }
 std::shared_ptr<fab::hle::Service> make_y2r_service()     { return std::make_shared<StubService>("y2r:u"); }
 std::shared_ptr<fab::hle::Service> make_gsp_lcd_service() { return std::make_shared<StubService>("gsp::Lcd"); }
 std::shared_ptr<fab::hle::Service> make_err_service()     { return std::make_shared<StubService>("err:f"); }

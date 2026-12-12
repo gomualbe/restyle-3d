@@ -567,3 +567,42 @@ TEST_CASE("cfg GetConfigInfoBlk2 rejects a static buffer descriptor") {
 
     CHECK(finished);
 }
+
+TEST_CASE("ndm SuspendScheduler and ResumeScheduler succeed through dispatch") {
+    hle_setup();
+    auto svc = fab::hle::find_service("ndm:u");
+    REQUIRE(svc);
+    CHECK(svc->has_command(0x0014u));
+    CHECK(svc->has_command(0x0015u));
+    CHECK_FALSE(svc->has_command(0x0001u));
+    bool finished = run_as_driver([&](fab::kern::KThread*) {
+        uint32_t port = 0;
+        fab::hle::ipc_connect("ndm:u", &port);
+        CHECK(port != 0u);
+        if (port == 0u) return;
+        send_ipc(port, 0x0014u, {0u}, {});
+        CHECK(resp_word(1) == 0u);
+        send_ipc(port, 0x0015u, {}, {});
+        CHECK(resp_word(1) == 0u);
+    }, std::chrono::milliseconds(2000));
+    CHECK(finished);
+}
+
+TEST_CASE("ndm SuspendDaemons and ResumeDaemons succeed through dispatch") {
+    hle_setup();
+    auto svc = fab::hle::find_service("ndm:u");
+    REQUIRE(svc);
+    CHECK(svc->has_command(0x0006u));
+    CHECK(svc->has_command(0x0007u));
+    bool finished = run_as_driver([&](fab::kern::KThread*) {
+        uint32_t port = 0;
+        fab::hle::ipc_connect("ndm:u", &port);
+        CHECK(port != 0u);
+        if (port == 0u) return;
+        send_ipc(port, 0x0006u, {0xFu}, {});
+        CHECK(resp_word(1) == 0u);
+        send_ipc(port, 0x0007u, {0xFu}, {});
+        CHECK(resp_word(1) == 0u);
+    }, std::chrono::milliseconds(2000));
+    CHECK(finished);
+}
