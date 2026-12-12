@@ -84,7 +84,7 @@ std::vector<uint32_t> romfs_entry_offsets(const RomfsTree& tree, bool directorie
 }
 
 
-void romfs_hash_chains(const RomfsTree& tree, bool directories, const std::vector<uint32_t>& offsets, uint32_t bucket_count, std::vector<uint32_t>& heads, std::vector<uint32_t>& next) {
+void romfs_hash_chains(const RomfsTree& tree, bool directories, const std::vector<uint32_t>& offsets, const std::vector<uint32_t>& parent_offsets, uint32_t bucket_count, std::vector<uint32_t>& heads, std::vector<uint32_t>& next) {
     const size_t count = directories ? tree.dirs.size() : tree.files.size();
     const uint32_t buckets = (bucket_count == 0u) ? 1u : bucket_count;
 
@@ -95,11 +95,11 @@ void romfs_hash_chains(const RomfsTree& tree, bool directories, const std::vecto
         const uint32_t parent = directories ? tree.dirs[k].parent : tree.files[k].parent;
         const std::u16string& name = directories ? tree.dirs[k].name : tree.files[k].name;
 
-        if (parent >= offsets.size()) {
+        if (parent >= parent_offsets.size()) {
             continue;
         }
 
-        const uint32_t parent_off = offsets[parent];
+        const uint32_t parent_off = parent_offsets[parent];
         const uint32_t bucket = romfs_path_hash(parent_off, name) % buckets;
 
         next[k] = heads[bucket];
@@ -292,8 +292,8 @@ std::vector<uint8_t> build_romfs_prefix(const std::vector<RomfsSource>& files, s
     const uint32_t dir_buckets = tree.dirs.empty() ? 1u : static_cast<uint32_t>(tree.dirs.size());
     const uint32_t file_buckets = tree.files.empty() ? 1u : static_cast<uint32_t>(tree.files.size());
     std::vector<uint32_t> dheads, dnext, fheads, fnext;
-    romfs_hash_chains(tree, true, doff, dir_buckets, dheads, dnext);
-    romfs_hash_chains(tree, false, foff, file_buckets, fheads, fnext);
+    romfs_hash_chains(tree, true, doff, doff, dir_buckets, dheads, dnext);
+    romfs_hash_chains(tree, false, foff, doff, file_buckets, fheads, fnext);
     const uint32_t header_length = 0x28u;
     const uint32_t dir_hash_off = 0x28u;
     const uint32_t dir_hash_len = 4u * dir_buckets;
@@ -373,6 +373,7 @@ bool build_romfs_image(const std::filesystem::path& base, const std::filesystem:
 
 std::string romfs_fingerprint(const std::vector<RomfsSource>& files) {
     std::string out;
+    out += "romfs-builder-v2\n";
     try {
         for (const RomfsSource& f : files) {
             std::string line;

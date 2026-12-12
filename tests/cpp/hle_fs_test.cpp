@@ -1064,3 +1064,108 @@ TEST_CASE("romfs cache sidecar works in a non-ASCII cache folder") {
     CHECK(std::filesystem::is_regular_file(sidecar));
     CHECK(std::filesystem::file_size(roots.romfs_image) == first_size);
 }
+
+TEST_CASE("romfs image: files and dirs are reachable through the hash tables") {
+    const auto root = make_fs_test_root("romfs_hash_lookup");
+    write_fs_test_file(root / "base" / "UI" / "font.g1t", "F");
+    write_fs_test_file(root / "base" / "UI" / "other.g1t", "O");
+    write_fs_test_file(root / "base" / "shaders" / "s.shbin", "S");
+    write_fs_test_file(root / "base" / "top.bin", "T");
+
+    const auto out = root / "romfs.bin";
+    CHECK(fab::hle::build_romfs_image(root / "base", {}, out));
+
+    std::vector<uint8_t> img;
+    {
+        std::ifstream f(out, std::ios::binary);
+        REQUIRE(f.good());
+        img.assign(std::istreambuf_iterator<char>(f), std::istreambuf_iterator<char>());
+    }
+    REQUIRE(img.size() >= 0x28);
+
+    const auto rd32 = [&](size_t o) -> uint32_t {
+        if (o + 4 > img.size()) return 0xFFFFFFFFu;
+        return static_cast<uint32_t>(img[o])
+             | (static_cast<uint32_t>(img[o + 1]) << 8)
+             | (static_cast<uint32_t>(img[o + 2]) << 16)
+             | (static_cast<uint32_t>(img[o + 3]) << 24);
+    };
+
+    const uint32_t dir_table_off = rd32(0x04);
+    const uint32_t dir_table_len = rd32(0x08);
+    const uint32_t dir_meta_off  = rd32(0x0C);
+    const uint32_t file_table_off = rd32(0x14);
+    const uint32_t file_table_len = rd32(0x18);
+    const uint32_t file_meta_off  = rd32(0x1C);
+
+    REQUIRE(dir_table_len > 0u);
+    REQUIRE((dir_table_len % 4u) == 0u);
+    REQUIRE(file_table_len > 0u);
+    REQUIRE((file_table_len % 4u) == 0u);
+
+    const auto read_u16_name = [&](size_t base, size_t len_off, size_t name_off) -> std::u16string {
+        const uint32_t nlen = rd32(base + len_off);
+        if (nlen == 0xFFFFFFFFu || (nlen % 2u) != 0u) return {};
+        std::u16string s;
+        for (uint32_t i = 0; i < nlen / 2u; ++i) {
+            const uint32_t lo = rd32(base + name_off + i * 2);
+            if (lo == 0xFFFFFFFFu) return {};
+            s.push_back(static_cast<char16_t>(lo & 0xFFFFu));
+        }
+        return s;
+    };
+
+    const auto find_dir_by_hash = [&](uint32_t parent_off, std::u16string name) -> uint32_t {
+        const size_t bucket = fab::hle::romfs_path_hash(parent_off, name) % (dir_table_len / 4u);
+        uint32_t entry = rd32(static_cast<size_t>(dir_table_off) + 4u * bucket);
+        while (entry != 0xFFFFFFFFu) {
+            const size_t base = static_cast<size_t>(dir_meta_off) + entry;
+            if (rd32(base + 0x00) == parent_off) {
+                const std::u16string n = read_u16_name(base, 0x14, 0x18);
+                if (n == name) return entry;
+            }
+            entry = rd32(base + 0x10);
+        }
+        return 0xFFFFFFFFu;
+    };
+
+    const auto find_file_by_hash = [&](uint32_t parent_off, std::u16string name) -> uint32_t {
+        const size_t bucket = fab::hle::romfs_path_hash(parent_off, name) % (file_table_len / 4u);
+        uint32_t entry = rd32(static_cast<size_t>(file_table_off) + 4u * bucket);
+        while (entry != 0xFFFFFFFFu) {
+            const size_t base = static_cast<size_t>(file_meta_off) + entry;
+            if (rd32(base + 0x00) == parent_off) {
+                const std::u16string n = read_u16_name(base, 0x1C, 0x20);
+                if (n == name) return entry;
+            }
+            entry = rd32(base + 0x18);
+        }
+        return 0xFFFFFFFFu;
+    };
+
+    const uint32_t ui      = find_dir_by_hash(0, u"UI");
+    const uint32_t shaders = find_dir_by_hash(0, u"shaders");
+    CHECK(ui != 0xFFFFFFFFu);
+    CHECK(shaders != 0xFFFFFFFFu);
+
+    if (ui != 0xFFFFFFFFu) {
+        CHECK(find_file_by_hash(ui, u"font.g1t") != 0xFFFFFFFFu);
+        CHECK(find_file_by_hash(ui, u"other.g1t") != 0xFFFFFFFFu);
+    } else {
+        FAIL("UI directory not reachable through the dir hash table");
+    }
+
+    if (shaders != 0xFFFFFFFFu) {
+        CHECK(find_file_by_hash(shaders, u"s.shbin") != 0xFFFFFFFFu);
+    } else {
+        FAIL("shaders directory not reachable through the dir hash table");
+    }
+
+    CHECK(find_file_by_hash(0, u"top.bin") != 0xFFFFFFFFu);
+    CHECK(find_file_by_hash(0, u"font.g1t") == 0xFFFFFFFFu);
+}
+
+TEST_CASE("romfs fingerprint carries the builder format version") {
+    const std::string fp = fab::hle::romfs_fingerprint({});
+    CHECK(fp.rfind("romfs-builder-v2\n", 0) == 0);
+}
