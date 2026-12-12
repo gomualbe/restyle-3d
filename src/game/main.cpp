@@ -33,6 +33,7 @@
 #include "game/screens.hpp"
 #include "game/window.hpp"
 #include "hle/fs_archive.hpp"
+#include "hle/dsp.hpp"
 #include "hle/gsp.hpp"
 #include "hle/hid.hpp"
 #include "hle/misc_services.hpp"
@@ -298,6 +299,7 @@ int main(int argc, char** argv) {
 
     quit.store(true, std::memory_order_release);
     vblank.join();
+    fab::hle::dsp_stop_audio_ticker();
     fab::install_frame_loop(nullptr);
     // Single exit: skip static destructors while guest threads may still be parked.
     std::fflush(stdout);

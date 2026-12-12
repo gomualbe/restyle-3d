@@ -97,3 +97,51 @@ thread 1 does. The M2 criterion is met literally (thread=3 for 120 consecutive w
 main loop runs. (The `[tN] ... SVC` line is printed when the SVC returns, so a blocked wait leaves no line; the
 blocked wait above was seen with a temporary local `ENTER` print that is not part of the tree.) Next step belongs to
 M3/M4: signal the DSP interrupt events so thread 1 proceeds.
+
+## Fix D: DSP pipe reply and interrupt events (main thread now runs)
+
+`dsp::DSP` now behaves like the DSP firmware enough for the audio init, with no audio output (that is M4):
+
+- RegisterInterruptEvents (0x15) stores the event per (interrupt, channel); handle 0 unregisters.
+- WriteProcessPipe (0x0D) on channel 2 with the initialize command (u16 0) queues the reply in pipe 2 (u16 count
+  followed by that many u16 DSP word addresses), starts a host timer, and signals the (2,2) event. Commands 1..3
+  (shutdown, wakeup, sleep) queue nothing and signal once. ReadPipe (0x0E), GetPipeReadableSize (0x0F) and
+  ReadPipeIfPossible (0x10) serve the queued bytes.
+- The host timer signals the (2,2) event every 160 samples at 32728 Hz (4.889 ms) until the process stops
+  (`main` joins it after the VBlank thread).
+
+Assumptions (3dbrew was not reachable offline, written from the documented ABI shape, not copied from anywhere):
+
+- The reply lists 15 structures, laid out in DSP RAM region 0 at word addresses `0x8000 + i * 0x400`. The real
+  firmware's structure sizes and addresses are not pinned; the layout only has to be self-consistent until M4 mixes
+  audio. Revisit when the shared-memory structure contents are needed.
+- DSP RAM is 512 KiB at `0x1FF00000` (`ConvertProcessAddressFromDspDram` returns `0x1FF00000 + 2 * word_address`);
+  it is mapped on LoadComponent and on address conversion.
+- The audio pipe command is read as the first little-endian u16 of the written bytes (0 initialize, 1 shutdown,
+  2 wakeup, 3 sleep).
+
+Iterations after the DSP fix (each is one commit with a unit test):
+
+| Stop | Cause | Fix |
+|------|-------|-----|
+| `GUEST FAULT addr=0x1FF10000` | the game wrote into a DSP shared structure; DSP RAM was not mapped | map DSP RAM at LoadComponent / address conversion |
+| `GUEST FAULT addr=0x1F000000` | the game writes VRAM directly (framebuffers); the aperture was never mapped | `init_system_memory` maps the 6 MiB VRAM aperture (CPU memory only, no GPU execution) |
+| `GUEST FATAL ERROR result=0xD900182F` | save-file thread wrote a buffer above 4 KiB; `fs:file` Write rejected it | the guest I/O cap is 16 MiB |
+
+### Result (jp and en, `--headless --strict --frames 120 --trace-svc`)
+
+Both exes exit 0 with `M2: frame loop reached (120 vblank waits) thread=3 pc=0x001DC150`.
+
+| Thread | SVC trace lines (jp) | Notes |
+|--------|----------------------|-------|
+| 1 (main) | 1581 | alive to the end; last trace line of the run is `[t1] SVC 0x22 ArbitrateAddress` |
+| 2 | 8 | boot only |
+| 3 | 929 | GSP interrupt relay: the 120 counted waits |
+| 5 | 1117 | game worker |
+| 6 | 247 | game worker |
+| 7, 8 | 8 each | boot |
+| 9, 10 | 5 each | save thread, short-lived |
+
+In the last 600 trace lines thread 1 issues 112 SVC lines (71 SendSyncRequest, 17 ArbitrateAddress, 16 GetSystemTick,
+4 WaitSynchronizationN), including one `gsp::Gpu` TriggerCmdReqQueue (0x000C0000) per frame. en: 1580 for thread 1,
+121 in the last 600 lines. The main loop is alive and no longer blocked in the DSP wait.
