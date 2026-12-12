@@ -126,3 +126,64 @@ def test_wrong_code_image_is_rejected_with_exit_6(tmp_path):
     assert "M2:" not in stdout, (
         f"engine should not have started with a bad code image\nstdout:\n{stdout}"
     )
+
+
+def test_jp_exe_ignores_config_variant_en(tmp_path, romfs_cache_root):
+    exe = REPO / "build" / "win-mingw" / "FabStyleGame_jp.exe"
+    src = REPO / "original_assets"
+
+    if not exe.exists():
+        pytest.skip(f"missing executable: {exe}")
+    if not (src / "exheader.json").exists():
+        pytest.skip(f"missing source asset: {src / 'exheader.json'}")
+    if not (src / "exefs" / "code.bin").exists():
+        pytest.skip(f"missing source asset: {src / 'exefs' / 'code.bin'}")
+
+    data = tmp_path / "data"
+    (data / "mods" / "0004000000071D00" / "romfs").mkdir(parents=True, exist_ok=True)
+    (data / "config.ini").write_text("[game]\nvariant = en\n", encoding="utf-8")
+
+    cache = romfs_cache_root / "jp_fixed"
+
+    proc = subprocess.run(
+        [
+            str(exe),
+            "--headless",
+            "--strict",
+            "--frames",
+            "120",
+            "--assets",
+            str(src),
+            "--data",
+            str(data),
+            "--cache",
+            str(cache),
+        ],
+        capture_output=True,
+        timeout=300,
+        env={
+            "PATH": r"C:\WINDOWS\system32;C:\WINDOWS",
+            "SYSTEMROOT": r"C:\WINDOWS",
+        },
+    )
+
+    stdout = proc.stdout.decode("utf-8", errors="replace")
+    stderr = proc.stderr.decode("utf-8", errors="replace")
+
+    assert proc.returncode == 0, f"exit code {proc.returncode}\nstderr:\n{stderr}"
+
+    assert re.search(
+        r"^M2: frame loop reached \(120 vblank waits\) thread=\d+ pc=0x[0-9A-F]{8}\r?$",
+        stdout,
+        re.M,
+    ), f"frame loop line not found in stdout:\n{stdout}"
+
+    warn_lines = [line.strip() for line in stderr.splitlines()]
+    expected = "warning: config.ini variant is en, this executable is jp; using jp"
+    assert warn_lines.count(expected) == 1, (
+        f"expected exactly one {expected!r} warning line, got "
+        f"{warn_lines.count(expected)}\nstderr:\n{stderr}"
+    )
+
+    assert (cache / "romfs_jp.bin").exists(), f"missing cache file: {cache / 'romfs_jp.bin'}"
+    assert not (cache / "romfs_en.bin").exists(), f"unexpected cache file: {cache / 'romfs_en.bin'}"

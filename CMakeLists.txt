@@ -207,6 +207,11 @@ if(EXISTS "${FAB_ASSETS}/exefs/code.bin" AND EXISTS "${FAB_ASSETS}/exheader.json
     # GUI subsystem: no console window next to the game (--headless still writes to redirected stdout).
     set_target_properties(FabStyleGame_${v} PROPERTIES WIN32_EXECUTABLE TRUE)
     add_dependencies(FabStyleGame_${v} fab_gen_${v})
+    if(v STREQUAL "en")
+      target_compile_definitions(FabStyleGame_${v} PRIVATE FAB_GAME_VARIANT_EN=1)
+    else()
+      target_compile_definitions(FabStyleGame_${v} PRIVATE FAB_GAME_VARIANT_EN=0)
+    endif()
     target_include_directories(FabStyleGame_${v} PRIVATE include src ${G})
     target_link_libraries(FabStyleGame_${v} PRIVATE fabstyle_ui fabstyle_game fab_imgui fab_sdl3
                           fabstyle_runtime fabstyle_platform)
@@ -218,6 +223,8 @@ endif()
 
 # Game entry (main and window) as a library for the SDK: the user links it with the generated C.
 add_library(fabstyle_game_main STATIC src/game/main.cpp src/game/window.cpp)
+# TODO(variant): the SDK library cannot fix a variant per executable; it is built as jp (see Fix V report).
+target_compile_definitions(fabstyle_game_main PRIVATE FAB_GAME_VARIANT_EN=0)
 target_include_directories(fabstyle_game_main PUBLIC include src)
 target_link_libraries(fabstyle_game_main PUBLIC fabstyle_ui fabstyle_game fabstyle_platform
                       fab_imgui fab_sdl3 fabstyle_runtime)

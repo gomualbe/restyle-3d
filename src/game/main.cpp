@@ -162,6 +162,27 @@ int run_headless(fab::GuestRunner& runner) {
     return st.exit_code;
 }
 
+#ifndef FAB_GAME_VARIANT_EN
+#error "FAB_GAME_VARIANT_EN must be defined to 0 (jp) or 1 (en)"
+#endif
+
+constexpr fab::GameVariant kBuildVariant =
+    FAB_GAME_VARIANT_EN ? fab::GameVariant::En : fab::GameVariant::Jp;
+
+constexpr const char* variant_name(fab::GameVariant v) {
+    return v == fab::GameVariant::En ? "en" : "jp";
+}
+
+void warn_if_variant_mismatch(fab::GameVariant configured) {
+    if (configured != kBuildVariant) {
+        std::fprintf(stderr,
+                     "warning: config.ini variant is %s, this executable is %s; using %s\n",
+                     variant_name(configured),
+                     variant_name(kBuildVariant),
+                     variant_name(kBuildVariant));
+    }
+}
+
 fab::hle::FsRoots make_fs_roots(const fab::DataDirs& dirs, const fs::path& assets, fab::GameVariant variant) {
     fab::hle::FsRoots roots{};
 
@@ -251,7 +272,8 @@ int main(int argc, char** argv) {
     if (!entry) return g_boot_exit;
 
     const bool strict = opt.strict.value_or(opt.headless);
-    configure_runtime(dirs, assets, cfg.game.variant, strict);
+    warn_if_variant_mismatch(cfg.game.variant);
+    configure_runtime(dirs, assets, kBuildVariant, strict);
     g_real_entry = entry;
 
     std::optional<fab::FrameLoop> loop;
