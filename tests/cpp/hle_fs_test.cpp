@@ -1169,3 +1169,37 @@ TEST_CASE("romfs fingerprint carries the builder format version") {
     const std::string fp = fab::hle::romfs_fingerprint({});
     CHECK(fp.rfind("romfs-builder-v2\n", 0) == 0);
 }
+
+TEST_CASE("fs:USER real ABI: file write and read of 0x3000 bytes") {
+    hle_setup();
+    fab::hle::set_strict(false);
+    const auto root = make_fs_test_root("abi_bigio");
+    fab::hle::install_fs(fab::hle::FsRoots{root / "romfs", {}, root / "savedata", root / "extdata"});
+    const uint32_t kBig = 0x00200000u;
+    if (!fab::mem_is_mapped(kBig)) fab::mem_map(kBig, 0x8000u, true);
+    bool finished = run_as_driver([&](fab::kern::KThread*) {
+        uint32_t port = 0;
+        fab::hle::ipc_connect("fs:USER", &port);
+        CHECK(port != 0u);
+        if (port == 0u) return;
+        // 1. FormatSaveData
+        { const uint32_t r = send_ipc(port, 0x084Cu, {4u, 1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u}, {}); (void)r; CHECK(resp_word(1) == 0u); }
+        // 2. OpenArchive SaveData
+        uint32_t arch = 0;
+        { std::vector<uint32_t> trans; put_static_desc(trans, 0u, kGuestStr, 0u); send_ipc(port, 0x080Cu, {4u, 1u, 0u}, trans); CHECK(resp_word(1) == 0u); if (resp_word(1) != 0u) return; arch = resp_word(2); CHECK(resp_word(3) == 0u); }
+        // 3. OpenFile "a.bin" with create|write
+        uint32_t fh = 0;
+        { const char name[6] = {'a','.','b','i','n','\0'}; for (size_t i = 0; i < sizeof(name); ++i) MEM_WRITE8(kGuestStr + i, static_cast<uint8_t>(name[i])); std::vector<uint32_t> trans; put_static_desc(trans, 0u, kGuestStr, 6u); send_ipc(port, 0x0802u, {0u, arch, 0u, 3u, 6u, 0x6u, 0u}, trans); CHECK(resp_word(1) == 0u); if (resp_word(1) != 0u) return; CHECK(resp_word(2) == 0x10u); fh = resp_word(3); }
+        if (fh == 0u) return;
+        // 4. Fill scratch with a known pattern and write all 0x3000 bytes
+        for (uint32_t i = 0; i < 0x3000u; ++i) MEM_WRITE8(kBig + i, static_cast<uint8_t>((i * 7u + 1u) & 0xFFu));
+        { std::vector<uint32_t> trans; put_mapped_desc(trans, 1u, kBig, 0x3000u); send_ipc(fh, 0x0803u, {0u, 0u, 0x3000u, 0u}, trans); CHECK(resp_word(1) == 0u); if (resp_word(1) != 0u) return; CHECK(resp_word(2) == 0x3000u); }
+        // 5. Read the whole file back into a second scratch region and verify contents
+        { std::vector<uint32_t> trans; put_mapped_desc(trans, 2u, kBig + 0x4000u, 0x3000u); send_ipc(fh, 0x0802u, {0u, 0u, 0x3000u}, trans); CHECK(resp_word(1) == 0u); if (resp_word(1) != 0u) return; CHECK(resp_word(2) == 0x3000u);
+          bool same = true; for (uint32_t i = 0; i < 0x3000u; ++i) { const uint8_t want = static_cast<uint8_t>((i * 7u + 1u) & 0xFFu); if (MEM_READ8(kBig + 0x4000u + i) != want) { same = false; break; } }
+          CHECK(same); }
+        // 6. Close
+        send_ipc(fh, 0x0808u, {}, {});
+    }, std::chrono::milliseconds(4000));
+    CHECK(finished);
+}

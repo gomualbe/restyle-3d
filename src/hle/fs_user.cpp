@@ -121,8 +121,10 @@ const IpcRequest::Buf* find_mapped_buf(const IpcRequest& req, int perm)
 }
 
 
+constexpr uint32_t kMaxGuestIoBytes = 0x01000000u;  // 16 MiB
+
 std::optional<std::vector<uint8_t>> read_guest_bytes(uint32_t addr, uint32_t size) {
-    if (size > 0x1000) return std::nullopt;
+    if (size > kMaxGuestIoBytes) return std::nullopt;
     std::vector<uint8_t> out(size);
     for (uint32_t i = 0; i < size; ++i) {
         out[i] = static_cast<uint8_t>(MEM_READ8(addr + i));
