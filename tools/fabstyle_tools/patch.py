@@ -125,11 +125,13 @@ def verify_ips(title_dir: Path) -> None:
 
 def fix_staged_movies(staging: Path, emit=None) -> int:
     """Rewrite the patch's movies into the layout the game's player can finish (see moflex.py)."""
-    if emit is not None:
-        emit(1.0, "fixing movies", 0, 0)
+    def on_progress(i, n, name):
+        if emit is not None:
+            emit(i / n if n else 1.0, f"fixing movies {i}/{n}")
+
     try:
-        return moflex.fix_movies(staging / "romfs")
-    except (moflex.ParseError, IndexError, ValueError) as e:
+        return moflex.fix_movies(staging / "romfs", on_progress)
+    except (moflex.ParseError, IndexError, ValueError, OSError) as e:
         raise PatchError(f"movie fix failed: {e}") from e
 
 
@@ -231,7 +233,7 @@ def run_patch(data: Path, *, download: bool, src: Path | None = None, emit=None)
 
         stage_source(source, staging)
         verify_ips(staging)
-        fix_staged_movies(staging)
+        fix_staged_movies(staging, emit)
         return install_title(staging, mods)
     finally:
         cleanup_partial(mods)

@@ -266,6 +266,13 @@ def run_game(variant: str, data: Path, sdk_dir: Path, toolchain: Path, jobs: int
         raise BuildError("import", "no imported ROM; run import first")
     if variant == "en" and not (mods / IPS_REL).exists():
         raise BuildError("patch", f"English patch is missing: {mods / IPS_REL}")
+    # Movies installed before the movie fix existed are fixed here; already-fixed movies are left alone.
+    if variant == "en":
+        emit("patch", 0.0, "checking movies")
+        try:
+            patch.fix_staged_movies((mods / IPS_REL).parents[1], lambda f, m: emit("patch", f, m))
+        except patch.PatchError as e:
+            raise BuildError("patch", str(e)) from e
 
     emit("variant", 0.0, f"building {variant}")
     try:
@@ -340,8 +347,11 @@ def run_game(variant: str, data: Path, sdk_dir: Path, toolchain: Path, jobs: int
 
 
 def run_patch_cmd(data: Path, download: bool, src: Path | None) -> int:
-    def relay(fraction, message, done, total):
-        emit("patch", fraction, message, bytes=done, total=total)
+    def relay(fraction, message, done=None, total=None):
+        if done is None:
+            emit("patch", fraction, message)
+        else:
+            emit("patch", fraction, message, bytes=done, total=total)
 
     try:
         patch.run_patch(data, download=download, src=src, emit=relay)

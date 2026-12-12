@@ -46,11 +46,16 @@ class BitReader:
         return self.byte + (1 if self.nbit else 0)
 
 def read_varint(data, p):
+    """Read a variable-length integer from data at offset p."""
     value = 0
     for i in range(4):
-        b = data[p]; p += 1
+        if p >= len(data):
+            raise ParseError(f"truncated varint at {p:#x}")
+        b = data[p]
+        p += 1
         if i == 3:
-            value = (value << 8) | b; break
+            value = (value << 8) | b
+            break
         value = (value << 7) | (b & 0x7F)
         if not b & 0x80:
             break
@@ -73,42 +78,71 @@ class Block:
     packets: list = field(default_factory=list)
 
 def parse(data):
-    blocks = []; pos = 0; size = 0; descs = []; head = b""
-    while True:
-        if not any(data[pos:]): break
+    """Parse a movie file into its blocks and packets."""
+    limit = len(data.rstrip(b"\0"))
+    blocks = []
+    pos = 0
+    size = 0
+    descs = []
+    head = b""
+    while pos < limit:
         start = pos
         if data[pos:pos + 2] == SYNC:
             head = data[pos:pos + 14]
             size = int.from_bytes(head[12:14], "big") + 1
-            p = pos + 14; descs = []
+            p = pos + 14
+            descs = []
             while True:
                 t, p = read_varint(data, p)
                 s, p = read_varint(data, p)
                 if t == 0:
-                    p += s; break
-                descs.append((t, data[p:p + s])); p += s
+                    p += s
+                    break
+                if p + s > len(data):
+                    raise ParseError(f"truncated descriptor at {p:#x}")
+                descs.append((t, data[p:p + s]))
+                p += s
             hdr = data[start:p]
         else:
-            p = pos; hdr = b""
+            if size == 0:
+                raise ParseError(f"no movie header at {pos:#x}")
+            p = pos
+            hdr = b""
         end = start + size
         flags = data[p:p + 1]
-        if flags and (flags[0] & 2):
+        if not flags:
+            raise ParseError(f"missing block flags at {p:#x}")
+        if flags[0] & 2:
             flags = data[p:p + 3]
         p += len(flags)
         packets = []
         while p < end and data[p] != 0:
             br = BitReader(data, p)
-            L1 = br.pop_length(); idx = br.bits(L1); eof = br.bits(1); extra = None
+            L1 = br.pop_length()
+            idx = br.bits(L1)
+            eof = br.bits(1)
+            extra = None
             if eof:
-                La = br.pop_length(); a = br.bits(La); one = br.bits(1)
-                Lb = br.pop_length(); b = br.bits(Lb * 2 + 26)
+                La = br.pop_length()
+                a = br.bits(La)
+                one = br.bits(1)
+                Lb = br.pop_length()
+                b = br.bits(Lb * 2 + 26)
                 extra = (La, a, one, Lb, b)
-            n = br.bits(13) + 1; q = br.aligned()
-            packets.append(Packet(idx, eof, extra, data[q:q + n])); p = q + n
-        if p < end: p += 1  # the zero byte ending the packet list
+            n = br.bits(13) + 1
+            q = br.aligned()
+            if q + n > end or q + n > len(data):
+                raise ParseError(f"packet at {p:#x} runs past its block")
+            packets.append(Packet(idx, eof, extra, data[q:q + n]))
+            p = q + n
+        if p < end:
+            p += 1
         nxt = p if (flags[0] & 1) else end
+        if nxt <= pos:
+            raise ParseError(f"block at {pos:#x} does not advance")
         blk = Block(start, hdr, descs if hdr else [], flags, nxt - start, packets)
-        blocks.append(blk); pos = nxt
+        blocks.append(blk)
+        pos = nxt
     return blocks
 
 
@@ -148,125 +182,204 @@ def enc_packet(p, idx):
 
 SUB = 4096
 
-def repack(data, drop=None):
-    if drop is None:
-        drop = 1 << 30  # no stream dropped
+
+STREAM_DESC_TYPES = (1, 2, 3, 4)  # descriptors whose payload[0] is a stream index
+
+
+def enc_varint(v: int) -> bytes:
+    """Encode a non-negative integer as the varint read_varint decodes."""
+    if v < 0 or v >= 1 << 29:
+        raise ValueError("varint out of range")
+    if v < 1 << 21:
+        groups = [v & 0x7F]  # hand fix: qwen's loop dropped the low bits
+        v >>= 7
+        while v:
+            groups.insert(0, v & 0x7F)
+            v >>= 7
+        return bytes([g | 0x80 for g in groups[:-1]] + [groups[-1]])
+    n = v >> 8
+    return bytes([0x80 | (n >> 14) & 0x7F, 0x80 | (n >> 7) & 0x7F, 0x80 | n & 0x7F, v & 0xFF])
+
+
+def renumber(idx: int, drop) -> int:
+    """Shift a stream index down by one when it follows the dropped stream."""
+    return idx - 1 if drop is not None and idx > drop else idx
+
+
+def kept_descs(descs, drop):
+    """Return descriptors with dropped-stream entries removed and indices renumbered."""
+    out = []
+    for t, pl in descs:
+        if t in STREAM_DESC_TYPES and pl:
+            if drop is not None and pl[0] == drop:
+                continue
+            out.append((t, bytes([renumber(pl[0], drop)]) + pl[1:]))
+        else:
+            out.append((t, pl))
+    return out
+
+
+def repack_blocks(blocks, drop) -> bytes:
+    """Repack blocks into sequential sub-blocks of at most SUB bytes, dropping one stream."""
     items = []
-    for blk in parse(data):
+    for blk in blocks:
         if blk.head:
             items.append(("H", blk))
         for p in blk.packets:
-            if p.idx == drop: continue
-            idx = p.idx - 1 if p.idx > drop else p.idx
-            items.append(("P", blk.flags, Packet(idx, p.eof, p.extra, p.payload)))
-    out = bytearray(); start = None; pending_header = b""; pending_flag = b""
+            if drop is not None and p.idx == drop:
+                continue
+            items.append(("P", blk.flags, Packet(renumber(p.idx, drop), p.eof, p.extra, p.payload)))
+
     def header_bytes(blk):
-        h = blk.head[:12] + (SUB - 1).to_bytes(2, "big")
-        for t, pl in blk.descs:
-            if pl[0] == drop: continue
-            if pl[0] > drop: pl = bytes([pl[0] - 1]) + pl[1:]
-            h += bytes([t, len(pl)]) + pl
-        return h + b"\x00\x00"
-    def open_sub(flags, header=b""):  # hand fix: keep the 2 extra bytes when flags bit1 is set
+        descs = b"".join(enc_varint(t) + enc_varint(len(pl)) + pl for t, pl in kept_descs(blk.descs, drop))
+        return blk.head[:12] + (SUB - 1).to_bytes(2, "big") + descs + b"\x00\x00"
+
+    out = bytearray()
+    start = None
+    pending_header = b""
+    pending_flag = b""
+
+    def open_sub(flags, header=b""):
         nonlocal start
-        start = len(out); out.extend(header); out.append(flags[0] | 1); out.extend(flags[1:])
+        start = len(out)
+        out.extend(header)  # hand fix: `out +=` would rebind out inside the closure
+        out.append(flags[0] | 1)
+        out.extend(flags[1:])
+
     def close_sub():
         nonlocal start
-        if len(out) < start + SUB: out.append(0)
-        start = None
+        if len(out) < start + SUB:
+            out.append(0)
+        start = None  # hand fix: qwen indented this under the if
+
     for it in items:
         if it[0] == "H":
-            if start is not None: close_sub()
-            if pending_header:  # hand fix: a header block with no kept packets still gets its own sub-block
-                open_sub(pending_flag, pending_header); close_sub()
-            pending_header = header_bytes(it[1]); pending_flag = it[1].flags; continue
+            if start is not None:
+                close_sub()
+            if pending_header:
+                open_sub(pending_flag, pending_header)
+                close_sub()
+            pending_header = header_bytes(it[1])
+            pending_flag = it[1].flags
+            continue
         _, f, q = it
         rest = q.payload
         while True:
             if start is None:
-                open_sub(f, pending_header or b""); pending_header = b""
+                open_sub(f, pending_header)
+                pending_header = b""
             room = start + SUB - len(out)
             full = enc_packet(Packet(q.idx, q.eof, q.extra, rest), q.idx)
             if len(full) <= room:
-                out.extend(full)
-                if len(out) == start + SUB: start = None
+                out += full
+                if len(out) == start + SUB:
+                    start = None
                 break
             hdr_len = len(enc_packet(Packet(q.idx, 0, None, b"x"), q.idx)) - 1
-            n = min(room - hdr_len, len(rest) - 1)  # hand fix: keep >=1 byte for the eof fragment
+            n = min(room - hdr_len, len(rest) - 1)
             if n < 1:
-                close_sub(); continue
-            out.extend(enc_packet(Packet(q.idx, 0, None, rest[:n]), q.idx))
-            rest = rest[n:]; close_sub()  # hand fix: terminate a short sub-block with its zero byte
-    if start is not None: close_sub()
-    out.extend(bytes(64))
+                close_sub()
+                continue
+            out += enc_packet(Packet(q.idx, 0, None, rest[:n]), q.idx)
+            rest = rest[n:]
+            close_sub()
+
+    if start is not None:
+        close_sub()
+    if pending_header:
+        open_sub(pending_flag, pending_header)
+        close_sub()
+    out += bytes(64)
     return bytes(out)
 
-def frames(data):
-    streams = {}
-    for blk in parse(data):
-        for p in blk.packets:
-            st = streams.setdefault(p.idx, {"frames": [], "buf": bytearray()})
-            st["buf"].extend(p.payload)
+
+def frames(blocks):
+    """Reassemble per-stream frame lists of (extra, payload) tuples."""
+    out = {}
+    buf = {}
+    for b in blocks:
+        for p in b.packets:
+            if p.idx not in buf:
+                buf[p.idx] = bytearray()
+            buf[p.idx] += p.payload
             if p.eof:
-                st["frames"].append((p.extra, bytes(st["buf"]))); st["buf"] = bytearray()
-    return {k: v["frames"] for k, v in streams.items()}
+                out.setdefault(p.idx, []).append((p.extra, bytes(buf[p.idx])))
+                buf[p.idx] = bytearray()
+    return out
 
 
-def data_stream(blocks) -> int | None:
-    """Return payload[0] of the first type 4 descriptor found, else None."""
-    for blk in blocks:
-        for dtype, payload in blk.descs:
-            if dtype == 4 and payload:
-                return payload[0]
+def data_stream(blocks):
+    """Return the stream index of the first type-4 (data) descriptor, else None."""
+    for b in blocks:
+        for t, pl in b.descs:
+            if t == 4 and pl:
+                return pl[0]
     return None
 
 
+def _needs_fix(blocks) -> bool:
+    """True when a block is not sequential or a data stream is present."""
+    return any(not b.flags[0] & 1 for b in blocks) or data_stream(blocks) is not None
+
+
+def repack(data: bytes, drop=None) -> bytes:
+    """Repack raw movie data, optionally dropping one stream."""
+    return repack_blocks(parse(data), drop)
+
+
 def needs_fix(data: bytes) -> bool:
-    """True if any block lacks the stream flag or a data-stream descriptor exists."""
-    blocks = parse(data)
-    for blk in blocks:
-        if not (blk.flags[:1] and blk.flags[0] & 1):
-            return True
-    return data_stream(blocks) is not None
+    """Return True if the raw movie data requires a fix."""
+    return _needs_fix(parse(data))
 
 
 def fix_bytes(data: bytes) -> bytes:
-    """Drop the embedded stream descriptor and verify frames still match."""
-    if not needs_fix(data):
+    """Repack and verify raw movie data, returning it unchanged if no fix is needed."""
+    blocks = parse(data)
+    if not _needs_fix(blocks):
         return data
-
-    drop = data_stream(parse(data))
-    new = repack(data, drop)
-
-    fin = frames(data)
-    expected = {
-        (s - 1 if drop is not None and s > drop else s): f
-        for s, f in fin.items()
-        if s != drop
-    }
-
-    if frames(new) != expected or needs_fix(new):
+    drop = data_stream(blocks)
+    new = repack_blocks(blocks, drop)
+    out = parse(new)
+    expected = {renumber(s, drop): f for s, f in frames(blocks).items() if s != drop}
+    if frames(out) != expected:
         raise ParseError("repacked movie does not match the original frames")
+    if _needs_fix(out):
+        raise ParseError("repacked movie still needs a fix")
+    if any(b.size > SUB for b in out):
+        raise ParseError("repacked sub-block larger than 4096 bytes")
+    if [b.descs for b in out if b.head] != [kept_descs(b.descs, drop) for b in blocks if b.head]:
+        raise ParseError("repacked movie headers differ")
     return new
 
 
 def fix_file(path: Path) -> bool:
-    """Rewrite path with fixed bytes; True if it changed."""
+    """Fix a single .moflex file in place and report whether it changed."""
     data = path.read_bytes()
     new = fix_bytes(data)
     if new == data:
         return False
-
     tmp = path.with_name(path.name + ".tmp")
-    tmp.write_bytes(new)
-    os.replace(tmp, path)
+    try:
+        tmp.write_bytes(new)
+        os.replace(tmp, path)
+    except BaseException:
+        tmp.unlink(missing_ok=True)
+        raise
     return True
 
 
-def fix_movies(romfs: Path) -> int:
-    """Fix every *.moflex under romfs/Movie; return the number changed."""
+def fix_movies(romfs: Path, on_progress=None) -> int:
+    """Fix every .moflex file under romfs/Movie and return the number changed."""
     movie = romfs / "Movie"
     if not movie.is_dir():
         return 0
-
-    return sum(1 for p in sorted(movie.glob("*.moflex")) if fix_file(p))
+    paths = sorted(movie.glob("*.moflex"))
+    changed = 0
+    for i, p in enumerate(paths):
+        if on_progress is not None:
+            on_progress(i, len(paths), p.name)
+        if fix_file(p):
+            changed += 1
+    if on_progress is not None and paths:
+        on_progress(len(paths), len(paths), "")
+    return changed
