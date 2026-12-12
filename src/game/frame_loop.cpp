@@ -14,7 +14,7 @@
 namespace fab {
 
 FrameLoop::FrameLoop(uint32_t frames, IsGspEvent is_gsp_event)
-    : target_(frames), is_gsp_event_(std::move(is_gsp_event)) {}
+    : counter_(frames), is_gsp_event_(std::move(is_gsp_event)) {}
 
 void FrameLoop::on_wait_wake(uint32_t thread_id, uint32_t pc, const uint32_t* handles, int32_t count, int32_t index) {
     std::lock_guard<std::mutex> lk(mu_);
@@ -22,22 +22,17 @@ void FrameLoop::on_wait_wake(uint32_t thread_id, uint32_t pc, const uint32_t* ha
 
     if (index < 0 || index >= count || !is_gsp_event_ || !is_gsp_event_(handles[index])) return;
 
-    if (count_ != 0 && thread_ != thread_id) count_ = 0;
-
-    thread_ = thread_id;
-    ++count_;
-
-    if (count_ < target_) return;
+    if (!counter_.on_gsp_wait_wake(thread_id, pc)) return;
 
     reached_ = true;
     char buf[128];
-    std::snprintf(buf, sizeof buf, "M2: frame loop reached (%u vblank waits) thread=%u pc=0x%08X", target_, thread_id, pc);
+    std::snprintf(buf, sizeof buf, "M2: frame loop reached (%u vblank waits) thread=%u pc=0x%08X", counter_.target(), thread_id, pc);
     fab::kern::report_process_stop(FAB_STOP_HALTED, 0, buf);
 }
 
 void FrameLoop::on_unimpl() {
     std::lock_guard<std::mutex> lk(mu_);
-    count_ = 0;
+    counter_.on_unimpl();
 }
 
 bool FrameLoop::reached() const {
@@ -47,7 +42,7 @@ bool FrameLoop::reached() const {
 
 uint32_t FrameLoop::count() const {
     std::lock_guard<std::mutex> lk(mu_);
-    return count_;
+    return counter_.count();
 }
 
 namespace {

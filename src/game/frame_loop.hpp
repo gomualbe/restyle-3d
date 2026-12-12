@@ -7,6 +7,8 @@
 #include <functional>
 #include <mutex>
 
+#include "hle/frame_counter.hpp"
+
 namespace fab {
 
 // Detects a frame loop: consecutive waits on a GSP interrupt event by the same
@@ -30,10 +32,8 @@ public:
     uint32_t count() const;
 
 private:
-    uint32_t target_;
+    hle::FrameCounter counter_;
     IsGspEvent is_gsp_event_;
-    uint32_t count_ = 0;
-    uint32_t thread_ = 0;
     bool reached_ = false;
     mutable std::mutex mu_;
 };
