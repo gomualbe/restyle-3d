@@ -112,10 +112,15 @@ M3/M4: signal the DSP interrupt events so thread 1 proceeds.
 
 Assumptions (3dbrew was not reachable offline, written from the documented ABI shape, not copied from anywhere):
 
-- The reply lists 15 structures, laid out in DSP RAM region 0 at word addresses `0x8000 + i * 0x400`. The real
-  firmware's structure sizes and addresses are not pinned; the layout only has to be self-consistent until M4 mixes
-  audio. Revisit when the shared-memory structure contents are needed.
-- DSP RAM is 512 KiB at `0x1FF00000` (`ConvertProcessAddressFromDspDram` returns `0x1FF00000 + 2 * word_address`);
+- The reply lists 15 structures laid out back to back from DSP word address 0x8000 (region 0), in this order with
+  these sizes in 16-bit words: 2, 0x900, 0x90, 0x180, 0x60, 0x10, 0x140, 0x5A0, 0x40, 0x98, 0x20 x5 (total 0x1700
+  words, end 0x9700; `dsp_struct_sizes_words()`, a test asserts no overlap and that all fit in region 0). **Source and
+  confidence: the sizes are NOT taken from 3dbrew** (3dbrew returned HTTP 403 to the fetch tool in this session, and
+  no Citra/Azahar code was consulted). They are estimates from the structure contents (frame counter, 24-voice source
+  configuration, 24 source statuses, ADPCM coefficients, DSP config, DSP status, final mix samples, intermediate mix
+  samples, compressor, debug, small trailing structures) and are unverified. M4 must replace the table with the
+  3dbrew "DSP Memory Region" sizes and addresses.
+- DSP RAM is 512 KiB at `0x1FF00000` (`ConvertProcessAddressFromDspDram` returns `0x1FF00000 + 2 * word_address`; **open M4 question**: the reviewer believes 3dbrew documents `0x1FF40000 + (addr << 1)`, i.e. region 0 at 0x1FF50000; harmless now because the whole range is mapped and both sides use one formula, no code change);
   it is mapped on LoadComponent and on address conversion.
 - The audio pipe command is read as the first little-endian u16 of the written bytes (0 initialize, 1 shutdown,
   2 wakeup, 3 sleep).
@@ -127,6 +132,7 @@ Iterations after the DSP fix (each is one commit with a unit test):
 | `GUEST FAULT addr=0x1FF10000` | the game wrote into a DSP shared structure; DSP RAM was not mapped | map DSP RAM at LoadComponent / address conversion |
 | `GUEST FAULT addr=0x1F000000` | the game writes VRAM directly (framebuffers); the aperture was never mapped | `init_system_memory` maps the 6 MiB VRAM aperture (CPU memory only, no GPU execution) |
 | `GUEST FATAL ERROR result=0xD900182F` | save-file thread wrote a buffer above 4 KiB; `fs:file` Write rejected it | the guest I/O cap is 16 MiB |
+| `UNIMPL IPC fs:USER cmd 0x080D0144` (fresh save dir) | ControlArchive (save commit) | success on an open archive (host writes are already durable), bad handle -> 0xD8E007F7 |
 
 ### Result (jp and en, `--headless --strict --frames 120 --trace-svc`)
 
@@ -143,5 +149,5 @@ Both exes exit 0 with `M2: frame loop reached (120 vblank waits) thread=3 pc=0x0
 | 9, 10 | 5 each | save thread, short-lived |
 
 In the last 600 trace lines thread 1 issues 112 SVC lines (71 SendSyncRequest, 17 ArbitrateAddress, 16 GetSystemTick,
-4 WaitSynchronizationN), including one `gsp::Gpu` TriggerCmdReqQueue (0x000C0000) per frame. en: 1580 for thread 1,
+4 WaitSynchronizationN), including `gsp::Gpu` TriggerCmdReqQueue (0x000C0000): thread 1 sends 5 of them every 2 vblanks (the game loop runs at 30 Hz), not one per frame. en: 1580 for thread 1,
 121 in the last 600 lines. The main loop is alive and no longer blocked in the DSP wait.

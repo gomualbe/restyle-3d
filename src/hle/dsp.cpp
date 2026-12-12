@@ -23,7 +23,9 @@ namespace {
 
 constexpr uint32_t kDspStructCount = 15u;
 constexpr uint32_t kDspRegion0Base = 0x8000u;
-constexpr uint32_t kDspStructStride = 0x400u;
+constexpr uint32_t kDspStructSizesWords[kDspStructCount] = {
+    2u,   0x900u, 0x90u,  0x180u, 0x60u,  0x10u,  0x140u, 0x5A0u,
+    0x40u, 0x98u, 0x20u,  0x20u,  0x20u,  0x20u,  0x20u};
 constexpr uint32_t kAudioPipe = 2u;
 constexpr uint32_t kAudioInterrupt = 2u;
 
@@ -42,20 +44,29 @@ DspState& dsp_state(); // function-local static, defined after the struct
 
 } // anonymous namespace
 
-std::vector<uint8_t> dsp_init_reply_bytes() {
-    auto put_u16 = [](std::vector<uint8_t>& out, uint32_t value) {
-        const auto v = static_cast<uint16_t>(value & 0xFFFFu);
-        out.push_back(static_cast<uint8_t>(v & 0xFFu));
-        out.push_back(static_cast<uint8_t>((v >> 8) & 0xFFu));
-    };
+std::vector<uint32_t> dsp_struct_sizes_words() {
+  return std::vector<uint32_t>(kDspStructSizesWords,
+                               kDspStructSizesWords + kDspStructCount);
+}
 
-    std::vector<uint8_t> out;
-    out.reserve(2u + kDspStructCount * 2u);
-    put_u16(out, kDspStructCount);
-    for (uint32_t i = 0u; i < kDspStructCount; ++i) {
-        put_u16(out, kDspRegion0Base + i * kDspStructStride);
-    }
-    return out;
+std::vector<uint8_t> dsp_init_reply_bytes() {
+  auto put_u16 = [](std::vector<uint8_t>& out, uint32_t value) {
+    const auto v = static_cast<uint16_t>(value & 0xFFFFu);
+    out.push_back(static_cast<uint8_t>(v & 0xFFu));
+    out.push_back(static_cast<uint8_t>((v >> 8) & 0xFFu));
+  };
+
+  std::vector<uint8_t> out;
+  out.reserve(2u + kDspStructCount * 2u);
+  put_u16(out, kDspStructCount);
+
+  uint32_t address = kDspRegion0Base;
+  for (uint32_t i = 0u; i < kDspStructCount; ++i) {
+    put_u16(out, address);
+    address += kDspStructSizesWords[i];
+  }
+
+  return out;
 }
 
 namespace {

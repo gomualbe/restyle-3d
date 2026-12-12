@@ -325,3 +325,34 @@ TEST_CASE("dsp ConvertProcessAddressFromDspDram returns addresses backed by DSP 
     }, std::chrono::milliseconds(2000));
     CHECK(finished);
 }
+
+TEST_CASE("dsp init reply lays the shared structures out back to back without overlap") {
+    const std::vector<uint8_t> bytes = fab::hle::dsp_init_reply_bytes();
+    const std::vector<uint32_t> sizes = fab::hle::dsp_struct_sizes_words();
+
+    REQUIRE(bytes.size() >= 2u);
+    const uint32_t count = static_cast<uint32_t>(bytes[0]) | (static_cast<uint32_t>(bytes[1]) << 8);
+    CHECK(count == 15u);
+    CHECK(sizes.size() == count);
+
+    REQUIRE(bytes.size() >= 2u + 2u * count);
+    std::vector<uint32_t> addrs;
+    addrs.reserve(count);
+    for (uint32_t i = 0; i < count; ++i) {
+        const size_t off = 2u + 2u * static_cast<size_t>(i);
+        addrs.push_back(static_cast<uint32_t>(bytes[off]) | (static_cast<uint32_t>(bytes[off + 1u]) << 8));
+    }
+
+    for (uint32_t i = 0; i < count; ++i) {
+        CHECK(sizes[i] > 0u);
+    }
+
+    CHECK(addrs[0] == 0x8000u);
+
+    for (uint32_t i = 0; i + 1u < count; ++i) {
+        CHECK(addrs[i] + sizes[i] <= addrs[i + 1]);   // ascending order, no overlap
+        CHECK(addrs[i] + sizes[i] == addrs[i + 1]);   // back to back
+    }
+
+    CHECK(addrs[count - 1u] + sizes[count - 1u] <= 0x10000u); // fits region 0
+}
