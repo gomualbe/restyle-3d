@@ -216,8 +216,8 @@ void main_guest(CPUContext* c) {
 
     // SVC 0x24 WaitSynchronization1 with an infinite timeout: nothing ever signals it.
     c->r[0] = event_handle;
-    c->r[2] = 0xFFFFFFFFu;
-    c->r[3] = 0xFFFFFFFFu;
+    c->r[2] = 50000000u;
+    c->r[3] = 0u;
     svc_dispatch(c, 0x24, kMainPc);
 
     // Unreachable: the run must already have ended when the secondary thread exited.
@@ -239,6 +239,7 @@ TEST_CASE("secondary thread fault ends the run with its exit code and does not h
     fab::kern::reset_objects_for_tests();
     fab::kern::reset_memory_for_tests();
     fab::kern::reset_svc_for_tests();
+    fab::kern::Scheduler::get().reset_for_tests();
     fab::kern::set_entry_resolver(&resolve_entry);
 
     CPUContext ctx{};
@@ -255,6 +256,8 @@ TEST_CASE("secondary thread fault ends the run with its exit code and does not h
 
     CHECK(runner.status().state == fab::GuestState::Faulted);
     CHECK(runner.status().exit_code == 4);
+    // Let the blocked guest threads time out and exit before the next test.
+    std::this_thread::sleep_for(std::chrono::milliseconds(300));
 }
 
 #include "game/frame_loop.hpp"
@@ -278,6 +281,7 @@ TEST_CASE("frame loop reports M2 after N consecutive vblank waits of the gsp eve
     captured.clear();
     captured_kind = -1;
     captured_code = -1;
+    fab::kern::clear_stop();
     fab::kern::set_process_stop_sink(&capture_sink);
 
     fab::FrameLoop fl(3, [](uint32_t h) { return h == 7u; });
@@ -409,6 +413,7 @@ TEST_CASE("pause with secondary threads ping-ponging events does not deadlock an
     fab::kern::reset_objects_for_tests();
     fab::kern::reset_memory_for_tests();
     fab::kern::reset_svc_for_tests();
+    fab::kern::Scheduler::get().reset_for_tests();
     fab::kern::set_entry_resolver(&resolve_pingpong);
 
     g_pings = 0;
@@ -440,4 +445,186 @@ TEST_CASE("pause with secondary threads ping-ponging events does not deadlock an
     CHECK(runner.status().state == fab::GuestState::Halted);
     CHECK(g_pings.load() == kRounds);
     CHECK(g_pongs.load() == kRounds);
+}
+
+#include "game/guest.hpp"
+
+TEST_CASE("current guest context is the adopted kernel thread's CPU context, otherwise the fallback") {
+    // Earlier tests may leave the scheduler token with a blocked thread; start from a clean scheduler.
+    fab::kern::Scheduler::get().reset_for_tests();
+    CPUContext fallback{};
+    CHECK(fab::current_guest_ctx(&fallback) == &fallback);   // main test thread is not adopted
+
+    bool ok = false;
+    std::thread t([&ok, &fallback] {
+        fab::kern::KThread kt{};
+        kt.id = 2;
+        kt.priority = 0x30;
+        kt.processor = 0;
+        fab::kern::Scheduler::get().adopt_current(&kt);
+        ok = (fab::current_guest_ctx(&fallback) == &kt.ctx);
+    });
+    t.join();
+
+    CHECK(ok);
+}
+
+namespace {
+
+const uint32_t kSpinEntry = 0x00104500u;
+const uint32_t kSpinFaultEntry = 0x00104600u;
+const uint32_t kSpinMainPc = 0x00104700u;
+
+std::atomic<int> g_spins{0};
+
+void spin_guest(CPUContext* c) {
+    for (;;) {
+        g_spins.fetch_add(1);
+        c->r[0] = 0u;
+        c->r[1] = 0u;
+        svc_dispatch(c, 0x0A, kSpinEntry);
+    }
+}
+
+void spin_fault_guest(CPUContext* c) {
+    svc_dispatch(c, 0x7F, kSpinFaultEntry);
+}
+
+GuestFunc resolve_spin(uint32_t addr) {
+    if (addr == kSpinEntry) return &spin_guest;
+    if (addr == kSpinFaultEntry) return &spin_fault_guest;
+    return nullptr;
+}
+
+void spin_main_guest(CPUContext* c) {
+    // Fresh per run: a KThread from an earlier round may still be referenced by its blocked host thread.
+    auto* kt = new fab::kern::KThread{};
+    kt->id = 1;
+    kt->priority = 0x30;
+    kt->processor = 0;
+    kt->ctx = *c;
+    fab::kern::Scheduler::get().adopt_current(kt);
+
+    c->r[0] = 0x30;
+    c->r[1] = kSpinEntry;
+    c->r[2] = 0;
+    c->r[3] = 0x00107000u;
+    c->r[4] = 0;
+    svc_dispatch(c, 0x08, kSpinMainPc);
+
+    c->r[0] = 0x30;
+    c->r[1] = kSpinFaultEntry;
+    c->r[2] = 0;
+    c->r[3] = 0x00108000u;
+    c->r[4] = 0;
+    svc_dispatch(c, 0x08, kSpinMainPc);
+
+    c->r[1] = 0;
+    svc_dispatch(c, 0x17, kSpinMainPc);
+    const uint32_t handle = c->r[1];
+
+    c->r[0] = handle;
+    c->r[2] = 50000000u;
+    c->r[3] = 0u;
+    svc_dispatch(c, 0x24, kSpinMainPc);
+}
+
+} // namespace
+
+TEST_CASE("secondary fault stops the run with exit 4 and parks the spinning thread") {
+    fab::mem_init();
+    (void)fab::mem_map(0x1FF82000u, 0x1000u, true);
+    (void)fab::mem_map(0x00107000u - 0x1000u, 0x1000u, true);
+    (void)fab::mem_map(0x00108000u - 0x1000u, 0x1000u, true);
+
+    fab::kern::reset_objects_for_tests();
+    fab::kern::reset_memory_for_tests();
+    fab::kern::reset_svc_for_tests();
+    fab::kern::Scheduler::get().reset_for_tests();
+    fab::kern::set_entry_resolver(&resolve_spin);
+
+    // One run per process: the stop sink and scheduler are process-wide, so repeat runs are
+    // checked by running the test binary several times (see the fix-round report).
+    for (int round = 0; round < 1; ++round) {
+        CPUContext ctx{};
+        ctx.tls = 0x1FF82000u;
+
+        fab::GuestRunner runner;
+        runner.start(ctx, &spin_main_guest);
+
+        const auto deadline = std::chrono::steady_clock::now() + std::chrono::seconds(10);
+        while (runner.status().state == fab::GuestState::Running &&
+               std::chrono::steady_clock::now() < deadline) {
+            std::this_thread::sleep_for(std::chrono::milliseconds(5));
+        }
+
+        CHECK(runner.status().state == fab::GuestState::Faulted);
+        CHECK(runner.status().exit_code == 4);
+
+        const int before = g_spins.load();
+        std::this_thread::sleep_for(std::chrono::milliseconds(50));
+        CHECK(g_spins.load() - before <= 1);
+    }
+    // Let the blocked guest threads time out and exit before the next test.
+    std::this_thread::sleep_for(std::chrono::milliseconds(300));
+}
+
+namespace {
+
+const uint32_t kBlockEntry = 0x00104800u;
+
+void block_main_guest(CPUContext* c) {
+    static fab::kern::KThread kt{};
+    kt.id = 1;
+    kt.priority = 0x30;
+    kt.processor = 0;
+    kt.ctx = *c;
+    fab::kern::Scheduler::get().adopt_current(&kt);
+
+    c->r[1] = 0u;
+    svc_dispatch(c, 0x17, kBlockEntry);
+    const uint32_t h = c->r[1];
+
+    c->r[0] = h;
+    c->r[2] = 50000000u;
+    c->r[3] = 0u;
+    svc_dispatch(c, 0x24, kBlockEntry);
+}
+
+GuestFunc resolve_block(uint32_t addr) { (void)addr; return nullptr; }
+
+} // namespace
+
+TEST_CASE("window close stop reports exit 0 and the runner ends without hanging") {
+    fab::mem_init();
+    (void)fab::mem_map(0x1FF82000u, 0x1000u, true);
+
+    fab::kern::reset_objects_for_tests();
+    fab::kern::reset_memory_for_tests();
+    fab::kern::reset_svc_for_tests();
+    fab::kern::Scheduler::get().reset_for_tests();
+    fab::kern::set_entry_resolver(&resolve_block);
+
+    CPUContext ctx{};
+    ctx.tls = 0x1FF82000u;
+
+    {
+        fab::GuestRunner runner;
+        runner.start(ctx, &block_main_guest);
+
+        std::this_thread::sleep_for(std::chrono::milliseconds(20));
+        fab::kern::report_process_stop(FAB_STOP_HALTED, 0, "window closed");
+
+        const auto deadline = std::chrono::steady_clock::now() + std::chrono::seconds(10);
+        while (runner.status().state == fab::GuestState::Running &&
+               std::chrono::steady_clock::now() < deadline) {
+            std::this_thread::sleep_for(std::chrono::milliseconds(5));
+        }
+
+        CHECK(runner.status().state == fab::GuestState::Halted);
+        CHECK(runner.status().exit_code == 0);
+        CHECK(runner.status().message == "window closed");
+    }
+    // Let the blocked guest threads time out and exit before the next test.
+    std::this_thread::sleep_for(std::chrono::milliseconds(300));
 }

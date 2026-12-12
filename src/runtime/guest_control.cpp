@@ -1,6 +1,9 @@
 #include <csetjmp>
 #include <cstdio>
+#include <atomic>
+#include <chrono>
 #include <cstdlib>
+#include <thread>
 #include "fabstyle/guest_control.h"
 #include "runtime/guest_control.hpp"
 #include "runtime/kernel/scheduler.hpp"
@@ -62,6 +65,8 @@ extern "C" void fab_guest_stop(int kind, int exit_code, const char* msg) {
 extern "C" void fab_safe_point(void) {
     if (g_safe_point_hook) g_safe_point_hook();
     fab::kern::Scheduler::get().safe_point();
+
+    if (fab::kern::stop_requested()) fab::kern::park_forever();
 }
 
 extern "C" void fab_set_safe_point_hook(void (*hook)(void)) {
@@ -88,25 +93,40 @@ namespace {
 ProcessStopSink g_stop_sink = nullptr;
 }  // namespace
 
+namespace {
+std::atomic<bool> g_stop_requested{false};
+}  // namespace
+
+bool stop_requested() { return g_stop_requested.load(std::memory_order_acquire); }
+
+void clear_stop() { g_stop_requested.store(false, std::memory_order_release); }
+
+[[noreturn]] void park_forever() {
+    // Release the scheduler's CPU slot first, otherwise no other guest thread can run.
+    Scheduler::get().exit_current();
+    for (;;) {
+        std::this_thread::sleep_for(std::chrono::hours(24));
+    }
+}
+
+// The first stop of a run wins; later stops are ignored. The sink records the status.
 void report_process_stop(int kind, int exit_code, const char* msg) {
+    if (g_stop_requested.exchange(true, std::memory_order_acq_rel)) {
+        return;
+    }
+
     if (g_stop_sink != nullptr) {
         g_stop_sink(kind, exit_code, msg);
         return;
     }
 
     if (kind == FAB_STOP_HALTED) {
-        if (msg != nullptr) {
-            std::printf("%s\n", msg);
-        }
-        std::fflush(stdout);
+        std::printf("%s\n", msg ? msg : "");
     } else {
-        if (msg != nullptr) {
-            std::fputs(msg, stderr);
-            std::fputc('\n', stderr);
-        }
-        std::fflush(stderr);
+        std::fprintf(stderr, "%s\n", msg ? msg : "");
     }
-
+    std::fflush(stdout);
+    std::fflush(stderr);
     std::exit(exit_code);
 }
 

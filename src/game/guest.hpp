@@ -54,4 +54,7 @@ private:
     GuestStatus status_;  // guarded by mu_
 };
 
+// Returns the calling host thread's kernel-thread CPU context, or fallback when it is not a guest thread.
+CPUContext* current_guest_ctx(CPUContext* fallback);
+
 }  // namespace fab

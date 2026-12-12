@@ -33,6 +33,15 @@ void set_process_stop_sink(ProcessStopSink sink);
 // Reports a process stop through the installed sink; prints and exits when none is set.
 void report_process_stop(int kind, int exit_code, const char* msg);
 
+// True once a process stop has been reported; guest threads park at their next safe point.
+bool stop_requested();
+
+// Forgets a previous stop (called when a new run starts).
+void clear_stop();
+
+// Blocks the calling host thread forever (used by a guest thread after a stop).
+[[noreturn]] void park_forever();
+
 // Hook called on wait/wake transitions with the thread id, pc and handle list.
 using WaitWakeHook = void (*)(uint32_t thread_id, uint32_t pc, const uint32_t* handles, int32_t count, int32_t index);
 

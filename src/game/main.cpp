@@ -25,6 +25,7 @@
 #include "fabstyle/arm_exec_vfp.h"
 #include "fabstyle/cpu_context.h"
 #include "fabstyle/dispatch.h"
+#include "fabstyle/guest_control.h"
 #include "game/frame_loop.hpp"
 #include "game/guest.hpp"
 #include "game/input.hpp"
@@ -51,7 +52,6 @@ namespace fs = std::filesystem;
 namespace {
 
 CPUContext g_ctx;
-CPUContext* current_ctx() { return &g_ctx; }
 
 struct Options {
     std::optional<fs::path> data;
@@ -124,7 +124,7 @@ GuestFunc boot_guest(const fs::path& assets, const std::optional<fs::path>& code
         return nullptr;
     }
     if (!fab::mem_init()) return nullptr;
-    fab::fault_install(current_ctx);
+    fab::fault_install([]() -> CPUContext* { return fab::current_guest_ctx(&g_ctx); });
     fab::fault_set_func_table(g_func_table, g_func_count);
     if (!fab::load_code(code, eh, g_ctx)) {
         std::fprintf(stderr, "error: load_code failed\n");
@@ -143,7 +143,7 @@ int run_headless(fab::GuestRunner& runner) {
     if (st.state == fab::GuestState::Faulted) return st.exit_code;  // line already on stderr
     std::printf("%s\n", st.message.c_str());
     std::fflush(stdout);
-    return 0;
+    return st.exit_code;
 }
 
 fab::hle::FsRoots make_fs_roots(const fab::DataDirs& dirs, const fs::path& assets, fab::GameVariant variant) {
@@ -247,11 +247,19 @@ int main(int argc, char** argv) {
 
     fab::GuestRunner runner;
     runner.start(g_ctx, &adopted_entry);
-    const int rc = opt.headless ? run_headless(runner)
-                                : run_window(cfg, runner, dirs.config_file, exe_dir());
+    int rc = 0;
+    if (opt.headless) {
+        rc = run_headless(runner);
+    } else {
+        rc = run_window(cfg, runner, dirs.config_file, exe_dir());
+        fab::kern::report_process_stop(FAB_STOP_HALTED, 0, "window closed");
+    }
 
     quit.store(true, std::memory_order_release);
     vblank.join();
     fab::install_frame_loop(nullptr);
-    return rc;
+    // Single exit: skip static destructors while guest threads may still be parked.
+    std::fflush(stdout);
+    std::fflush(stderr);
+    std::_Exit(rc);
 }

@@ -8,6 +8,7 @@
 #include <mutex>
 
 #include "fabstyle/guest_control.h"
+#include "runtime/kernel/scheduler.hpp"
 #include "runtime/kernel/svc.hpp"
 
 namespace fab {
@@ -30,6 +31,7 @@ void GuestRunner::start(CPUContext& ctx, GuestFunc entry) {
         std::lock_guard<std::mutex> lk(mu_);
         status_ = GuestStatus{};
     }
+    fab::kern::clear_stop();
     fab::kern::set_process_stop_sink(&GuestRunner::on_process_stop);
     g_owner.store(this, std::memory_order_release);
     thread_ = std::thread([this, &ctx, entry] { run(&ctx, entry); });
@@ -91,9 +93,8 @@ void GuestRunner::wait_while_paused() {
 }
 
 void GuestRunner::on_stop(int kind, int exit_code, const char* msg, void* user) {
-    auto* self = static_cast<GuestRunner*>(user);
-    self->set_status(kind == FAB_STOP_HALTED ? GuestState::Halted : GuestState::Faulted,
-                     exit_code, msg);
+    (void)user;
+    fab::kern::report_process_stop(kind, exit_code, msg);
 }
 
 void GuestRunner::on_safe_point() {
@@ -113,6 +114,11 @@ void GuestRunner::run(CPUContext* ctx, GuestFunc entry) {
     fab_stop_disarm();
     fab_set_safe_point_hook(nullptr);
     g_active.store(nullptr, std::memory_order_release);
+}
+
+CPUContext* current_guest_ctx(CPUContext* fallback) {
+    CPUContext* c = fab_current_ctx();
+    return c != nullptr ? c : fallback;
 }
 
 }  // namespace fab
