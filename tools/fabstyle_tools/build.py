@@ -239,6 +239,19 @@ def compile_all(sources: list[Path], cc_argv: list[str], flags: list[str], out_d
     return objs
 
 
+def write_variant_c(gen_dir: Path, variant: str) -> None:
+    """Write gen_dir/variant.c declaring which game variant the generated C belongs to."""
+    if variant == "en":
+        value = 1
+    elif variant == "jp":
+        value = 0
+    else:
+        raise ValueError(f"unknown variant: {variant}")
+
+    gen_dir.mkdir(parents=True, exist_ok=True)
+    write_atomic(gen_dir / "variant.c", f"const int fab_game_variant_en = {value};\n".encode("ascii"))
+
+
 def run_game(variant: str, data: Path, sdk_dir: Path, toolchain: Path, jobs: int) -> int:
     assets = data / "assets"
     mods = data / "mods"
@@ -287,6 +300,7 @@ def run_game(variant: str, data: Path, sdk_dir: Path, toolchain: Path, jobs: int
     rc = generate_c(code_path, gen, log)
     if rc != 0:
         raise BuildError("recomp", f"recomp failed: exit {rc}", log)
+    write_variant_c(gen, variant)
 
     cc = tool_argv(toolchain, sdk["cc"])
     flags = (

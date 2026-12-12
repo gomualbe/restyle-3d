@@ -752,3 +752,19 @@ def test_dispatch_removes_stale_partial_download(tmp_path, monkeypatch, capsys):
     assert rc == 0
     assert not (mods / ".download.part").exists()
     assert not (mods / ".staging").exists()
+
+
+def test_write_variant_c_per_variant(tmp_path):
+    from fabstyle_tools import build
+
+    jp_dir = tmp_path / "gen_jp"
+    en_dir = tmp_path / "gen_en"
+
+    build.write_variant_c(jp_dir, "jp")
+    assert (jp_dir / "variant.c").read_text(encoding="ascii") == "const int fab_game_variant_en = 0;\n"
+
+    build.write_variant_c(en_dir, "en")
+    assert (en_dir / "variant.c").read_text(encoding="ascii") == "const int fab_game_variant_en = 1;\n"
+
+    with pytest.raises(ValueError):
+        build.write_variant_c(tmp_path / "x", "xx")

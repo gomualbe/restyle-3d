@@ -51,6 +51,8 @@ extern "C" int fab_trace_calls;  // set by dispatch.cpp when --trace-calls is gi
 
 namespace fs = std::filesystem;
 
+extern "C" const int fab_game_variant_en;
+
 namespace {
 
 CPUContext g_ctx;
@@ -162,12 +164,8 @@ int run_headless(fab::GuestRunner& runner) {
     return st.exit_code;
 }
 
-#ifndef FAB_GAME_VARIANT_EN
-#error "FAB_GAME_VARIANT_EN must be defined to 0 (jp) or 1 (en)"
-#endif
-
-constexpr fab::GameVariant kBuildVariant =
-    FAB_GAME_VARIANT_EN ? fab::GameVariant::En : fab::GameVariant::Jp;
+const fab::GameVariant kBuildVariant =
+    fab_game_variant_en ? fab::GameVariant::En : fab::GameVariant::Jp;
 
 constexpr const char* variant_name(fab::GameVariant v) {
     return v == fab::GameVariant::En ? "en" : "jp";
