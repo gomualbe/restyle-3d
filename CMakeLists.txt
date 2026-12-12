@@ -60,6 +60,7 @@ add_executable(hle_tests
   tests/cpp/hle_ipc_test.cpp
   tests/cpp/hle_fs_test.cpp
   tests/cpp/hle_misc_test.cpp
+  tests/cpp/hle_dsp_test.cpp
   tests/cpp/hle_hid_test.cpp
   tests/cpp/hle_gsp_test.cpp)
 target_include_directories(hle_tests PRIVATE include src ${doctest_SOURCE_DIR})
