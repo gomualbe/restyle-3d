@@ -2,8 +2,9 @@
 
 Usage: python -I scripts/package.py --build build/win-mingw --out dist [--version X.Y.Z]
 
-Writes dist/FabStyle-<ver>-windows-x64/ (FabStyle.exe, README.txt, LICENSE.txt,
-THIRD_PARTY_NOTICES.txt, sdk/, toolchain/, python/) and the matching .zip next to it.
+Writes dist/FabStyle-v<ver>-Windows-x64/ (FabStyle.exe, README.txt, LICENSE.txt,
+THIRD_PARTY_NOTICES.txt, recomplauncher.json, zakuro/, fonts/, python/) and the matching
+.zip next to it.
 Stdlib only. Run scripts/check_package.py on the result before shipping it.
 """
 from __future__ import annotations
@@ -20,14 +21,6 @@ from dataclasses import dataclass
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[1]
-
-BIN_KEEP = [
-    r"clang(-\d+)?(\+\+)?\.exe",
-    r"ld\.lld\.exe",
-    r"lib(LLVM-\d+|clang-cpp|c\+\+|unwind|winpthread-1)\.dll",
-    r"(x86_64-w64-windows-gnu|x86_64-pc-windows-gnu|mingw32-common)\.cfg",
-]
-_KEEP_RE = [re.compile(p) for p in BIN_KEEP]
 
 # Licenses for code llvm-mingw links into our executables (mingw-w64 CRT, winpthreads).
 LLVM_EXTRAS = [
@@ -46,6 +39,7 @@ class Sources:
     versions: Path
     license: Path
     readme: Path
+    manifest: Path | None = None
 
 
 def default_sources(repo: Path) -> Sources:
@@ -55,6 +49,7 @@ def default_sources(repo: Path) -> Sources:
         versions=repo / "deps" / "versions.json",
         license=repo / "LICENSE",
         readme=repo / "packaging" / "README.txt",
+        manifest=repo / "recomplauncher.json",
     )
 
 
@@ -67,50 +62,6 @@ def project_version(cmake_text: str) -> str:
     if not match:
         raise ValueError("no project version in CMakeLists.txt")
     return match.group(1)
-
-
-def prune_bin(src_bin: Path, dst_bin: Path) -> None:
-    """Copy only the files from src_bin whose names match BIN_KEEP into dst_bin."""
-    dst_bin.mkdir(parents=True, exist_ok=True)
-    for entry in sorted(src_bin.iterdir()):
-        if not entry.is_file():
-            continue
-        name = entry.name
-        if any(rx.fullmatch(name) for rx in _KEEP_RE):
-            shutil.copy2(entry, dst_bin / name)
-
-
-def prune_toolchain(src: Path, dst: Path) -> None:
-    # 1. Binaries (only the needed ones).
-    prune_bin(src / "bin", dst / "bin")
-
-    # 2. C headers.
-    shutil.copytree(src / "include", dst / "include", dirs_exist_ok=True)
-
-    # 3. MinGW runtime libraries.
-    shutil.copytree(
-        src / "x86_64-w64-mingw32" / "lib",
-        dst / "x86_64-w64-mingw32" / "lib",
-        dirs_exist_ok=True,
-    )
-
-    # 4. Clang resource directories: include tree + the builtins archive only.
-    clang_res = src / "lib" / "clang"
-    for res in sorted(clang_res.iterdir()):
-        if not res.is_dir():
-            continue
-
-        dst_res = dst / "lib" / "clang" / res.name
-
-        res_include = res / "include"
-        if res_include.is_dir():
-            shutil.copytree(res_include, dst_res / "include", dirs_exist_ok=True)
-
-        builtins = res / "lib" / "windows" / "libclang_rt.builtins-x86_64.a"
-        if builtins.is_file():
-            target = dst_res / "lib" / "windows" / builtins.name
-            target.parent.mkdir(parents=True, exist_ok=True)
-            shutil.copy2(builtins, target)
 
 
 def assemble_python(src_embed: Path, tools: Path, capstone_pkg: Path, dst: Path) -> None:
@@ -177,8 +128,7 @@ def dir_size(path: Path) -> int:
 
 
 def assemble(build: Path, out: Path, version: str, src: Sources) -> Path:
-    pkg = out / f"FabStyle-{version}-windows-x64"
-
+    pkg = out / f"FabStyle-v{version}-Windows-x64"
     if pkg.exists():
         shutil.rmtree(pkg)
     pkg.mkdir(parents=True)
@@ -189,14 +139,24 @@ def assemble(build: Path, out: Path, version: str, src: Sources) -> Path:
     shutil.copy2(src.readme, pkg / "README.txt")
     shutil.copy2(src.license, pkg / "LICENSE.txt")
 
-    shutil.copytree(build / "sdk", pkg / "sdk")
+    if src.manifest is not None:
+        shutil.copy2(src.manifest, pkg / "recomplauncher.json")
 
-    prune_toolchain(tp / "llvm-mingw", pkg / "toolchain")
+    zakuro = pkg / "zakuro"
+    zakuro.mkdir()
+    shutil.copy2(tp / "zakuro" / "zakuro.exe", zakuro / "zakuro.exe")
+    shutil.copy2(tp / "zakuro" / "LICENSE", zakuro / "LICENSE")
+
+    fonts = pkg / "fonts"
+    fonts.mkdir()
+    shutil.copy2(
+        tp / "mplus-rounded" / "MPLUSRounded1c-Medium.ttf",
+        fonts / "MPLUSRounded1c-Medium.ttf",
+    )
+    shutil.copy2(tp / "mplus-rounded" / "OFL.txt", fonts / "OFL.txt")
+
     assemble_python(
-        tp / "cpython-embed",
-        src.tools,
-        tp / "capstone" / "capstone",
-        pkg / "python",
+        tp / "cpython-embed", src.tools, tp / "capstone" / "capstone", pkg / "python"
     )
 
     entries = json.loads(src.versions.read_text(encoding="utf-8"))["artifacts"]
@@ -205,7 +165,6 @@ def assemble(build: Path, out: Path, version: str, src: Sources) -> Path:
     )
 
     zip_tree(pkg, out / f"{pkg.name}.zip")
-
     return pkg
 
 
@@ -229,7 +188,7 @@ def main(argv: list[str] | None = None) -> int:
 
     if args.version is None:
         cmake_text = (REPO / "CMakeLists.txt").read_text(encoding="utf-8")
-        version = f"{project_version(cmake_text)}-preview"
+        version = project_version(cmake_text)
     else:
         version = args.version
 

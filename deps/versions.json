@@ -39,6 +39,24 @@
       "sha256": "732cedbbb56d42e723f14d7af6387f1454194a820b4b96b56d1e53f865ef85d0",
       "license": "BSD-3-Clause",
       "license_file": "capstone-5.0.9.dist-info/LICENSE.TXT"
+    },
+    {
+      "name": "zakuro",
+      "version": "0.2.33",
+      "url": "https://github.com/fearkov/zakuro/releases/download/v0.2.33/zakuro-windows-x86_64.zip",
+      "sha256": "70d62d7ec9d0e2c666c340cb4bf732fac0a1ebc589c258d0fa0ece04c1be9d68",
+      "license": "MIT",
+      "license_file": "LICENSE"
+    },
+    {
+      "name": "mplus-rounded",
+      "version": "M PLUS Rounded 1c Medium (google/fonts bc0a790)",
+      "kind": "file",
+      "url": "https://raw.githubusercontent.com/google/fonts/bc0a790ea62a542b47a4ba2478249c0625057ae4/ofl/mplusrounded1c/MPLUSRounded1c-Medium.ttf",
+      "sha256": "8c4bf1b2b3ec7eb1956b0603197a95dafa5981e4b17053f7948d149ecc37972d",
+      "license": "OFL-1.1",
+      "license_file": "OFL.txt",
+      "license_src": "packaging/fonts/OFL.txt"
     }
   ]
 }

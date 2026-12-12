@@ -133,189 +133,104 @@ def test_check_flags_hash_match_and_zip_members(tmp_path, capsys):
     assert "copy.dat" in out
 
 
-def test_package_layout_and_notices(tmp_path):
+def test_package_zakuro_layout(tmp_path):
     import zipfile
 
-    build = make_tree(
-        tmp_path / "build",
-        {
-            "FabStyle.exe": b"MZ",
-            "sdk/build.json": b"{}",
-            "sdk/include/fabstyle/core.h": b"//h",
-            "sdk/lib/libfab.a": b"!<arch>\n",
-        },
-    )
-
+    pk = load_package()
+    build = make_tree(tmp_path / "build", {"FabStyle.exe": b"MZ"})
     tp = make_tree(
         tmp_path / "tp",
         {
-            "llvm-mingw/LICENSE.TXT": b"LLVM LICENSE TEXT",
-            "llvm-mingw/bin/clang.exe": b"MZ",
-            "llvm-mingw/bin/ld.lld.exe": b"MZ",
-            "llvm-mingw/bin/lldb.exe": b"MZ",
-            "llvm-mingw/include/stdio.h": b"//s",
-            "llvm-mingw/lib/clang/23/include/x.h": b"//x",
-            "llvm-mingw/lib/clang/23/lib/windows/libclang_rt.builtins-x86_64.a": b"ar",
-            "llvm-mingw/lib/clang/23/lib/windows/libclang_rt.asan-x86_64.a": b"ar",
-            "llvm-mingw/x86_64-w64-mingw32/lib/libc++.a": b"ar",
-            "llvm-mingw/x86_64-w64-mingw32/share/mingw32/COPYING.MinGW-w64-runtime.txt": b"RUNTIME LICENSE",
-            "llvm-mingw/x86_64-w64-mingw32/share/mingw32/COPYING.winpthreads.txt": b"PTHREADS LICENSE",
-            "llvm-mingw/x86_64-w64-mingw32/share/mingw32/COPYING.MinGW-w64.txt": b"MINGW LICENSE",
+            "zakuro/zakuro.exe": b"MZ",
+            "zakuro/LICENSE": b"ZAKURO MIT",
+            "zakuro/README.md": b"r",
+            "mplus-rounded/MPLUSRounded1c-Medium.ttf": b"TTF",
+            "mplus-rounded/OFL.txt": b"OFL TEXT",
             "cpython-embed/python.exe": b"MZ",
-            "cpython-embed/python313.zip": b"zip",
-            "cpython-embed/python313._pth": b"python313.zip\n.\n#import site\n",
-            "cpython-embed/LICENSE.txt": b"PSF LICENSE",
-            "capstone/capstone/__init__.py": b"x = 1\n",
-            "capstone/capstone-5.0.9.dist-info/LICENSE.TXT": b"BSD3 LICENSE TEXT",
-            "sdl3/LICENSE.txt": b"ZLIB LICENSE",
-            "imgui/LICENSE.txt": b"MIT LICENSE",
+            "cpython-embed/LICENSE.txt": b"PSF",
+            "capstone/capstone/__init__.py": b"",
+            "capstone/LICENSE.TXT": b"BSD3",
+            "llvm-mingw/x86_64-w64-mingw32/share/mingw32/COPYING.MinGW-w64-runtime.txt": b"X",
+            "llvm-mingw/x86_64-w64-mingw32/share/mingw32/COPYING.winpthreads.txt": b"X",
+            "llvm-mingw/x86_64-w64-mingw32/share/mingw32/COPYING.MinGW-w64.txt": b"X",
         },
     )
-
-    tools = make_tree(
-        tmp_path / "tools",
-        {
-            "fabstyle_tools/__init__.py": b"",
-            "fabstyle_tools/build.py": b"x=1\n",
-            "fabstyle_tools/__pycache__/build.cpython-313.pyc": b"x",
-        },
-    )
-
-    def artifact(name, version, license_id, license_file):
-        return {
-            "name": name,
-            "version": version,
-            "url": f"https://example.invalid/{name}-{version}.zip",
-            "sha256": "0" * 64,
-            "license": license_id,
-            "license_file": license_file,
-        }
+    tools = make_tree(tmp_path / "tools", {"fabstyle_tools/__init__.py": b""})
 
     versions = tmp_path / "versions.json"
     versions.write_text(
         json.dumps(
             {
                 "artifacts": [
-                    artifact("llvm-mingw", "20261202", "Apache-2.0 WITH LLVM-exception", "LICENSE.TXT"),
-                    artifact("cpython-embed", "3.13.17", "PSF-2.0", "LICENSE.txt"),
-                    artifact("capstone", "5.0.9", "BSD-3-Clause", "capstone-5.0.9.dist-info/LICENSE.TXT"),
-                    artifact("sdl3", "3.4.22", "Zlib", "LICENSE.txt"),
-                    artifact("imgui", "1.93.1", "MIT", "LICENSE.txt"),
+                    {
+                        "name": name,
+                        "version": "1",
+                        "url": "https://example.invalid/x.zip",
+                        "sha256": "0" * 64,
+                        "license": lic,
+                        "license_file": lic_file,
+                    }
+                    for name, lic, lic_file in (
+                        ("zakuro", "MIT", "LICENSE"),
+                        ("mplus-rounded", "OFL-1.1", "OFL.txt"),
+                        ("cpython-embed", "PSF-2.0", "LICENSE.txt"),
+                        ("capstone", "BSD-3-Clause", "LICENSE.TXT"),
+                    )
                 ]
-            },
-            indent=2,
+            }
         ),
         encoding="utf-8",
     )
 
-    license = tmp_path / "LICENSE"
-    license.write_text("FabStyle proprietary license text\n", encoding="utf-8")
-    readme = tmp_path / "README.txt"
-    readme.write_text("FabStyle 1.2.3 for Windows x64.\n", encoding="utf-8")
+    license_file = tmp_path / "LICENSE"
+    license_file.write_text("FabStyle license\n", encoding="utf-8")
+    readme = tmp_path / "README.md"
+    readme.write_text("# FabStyle\n", encoding="utf-8")
+    manifest = tmp_path / "manifest.json"
+    manifest.write_text(json.dumps({"version": "0.3.0"}), encoding="utf-8")
 
-    src = load_package().Sources(
-        third_party=tp,
-        tools=tools / "fabstyle_tools",
-        versions=versions,
-        license=license,
-        readme=readme,
+    pkg = pk.assemble(
+        build,
+        tmp_path / "out",
+        "0.3.0",
+        pk.Sources(
+            third_party=tp,
+            tools=tools / "fabstyle_tools",
+            versions=versions,
+            license=license_file,
+            readme=readme,
+            manifest=manifest,
+        ),
     )
 
-    pkg = load_package().assemble(build, tmp_path / "out", "1.2.3", src)
-
-    assert pkg == tmp_path / "out" / "FabStyle-1.2.3-windows-x64"
+    assert pkg.name == "FabStyle-v0.3.0-Windows-x64"
 
     for rel in (
         "FabStyle.exe",
+        "recomplauncher.json",
+        "zakuro/zakuro.exe",
+        "zakuro/LICENSE",
+        "fonts/MPLUSRounded1c-Medium.ttf",
+        "fonts/OFL.txt",
+        "python/python.exe",
+        "python/fabstyle_tools/__init__.py",
         "README.txt",
         "LICENSE.txt",
         "THIRD_PARTY_NOTICES.txt",
-        "sdk/build.json",
-        "sdk/include/fabstyle/core.h",
-        "sdk/lib/libfab.a",
-        "toolchain/bin/clang.exe",
-        "toolchain/lib/clang/23/lib/windows/libclang_rt.builtins-x86_64.a",
-        "python/python.exe",
-        "python/python313._pth",
-        "python/fabstyle_tools/build.py",
-        "python/capstone/__init__.py",
     ):
-        assert (pkg / rel).is_file(), f"missing {rel}"
+        assert (pkg / rel).exists(), rel
 
-    for rel in ("toolchain/bin/lldb.exe", "toolchain/lib/clang/23/lib/windows/libclang_rt.asan-x86_64.a"):
-        assert not (pkg / rel).exists(), f"unexpected {rel}"
-
-    assert not (pkg / "python" / "fabstyle_tools" / "__pycache__").exists(), "__pycache__ leaked into package"
-
-    zip_path = tmp_path / "out" / "FabStyle-1.2.3-windows-x64.zip"
-    assert zip_path.is_file()
-    with zipfile.ZipFile(zip_path) as zf:
-        names = set(zf.namelist())
-    assert any(n.endswith("FabStyle.exe") for n in names), names
+    for rel in ("toolchain", "sdk", "zakuro/README.md"):
+        assert not (pkg / rel).exists(), rel
 
     notices = (pkg / "THIRD_PARTY_NOTICES.txt").read_text(encoding="utf-8")
-    for name, ident in (
-        ("llvm-mingw", "Apache-2.0 WITH LLVM-exception"),
-        ("cpython-embed", "PSF-2.0"),
-        ("capstone", "BSD-3-Clause"),
-        ("sdl3", "Zlib"),
-        ("imgui", "MIT"),
-    ):
-        assert name in notices, f"missing component {name}"
-        assert ident in notices, f"missing license identifier for {name}: {ident}"
+    assert "ZAKURO MIT" in notices
+    assert "OFL TEXT" in notices
+    assert "OFL-1.1" in notices
 
-    for text in (
-        "RUNTIME LICENSE",
-        "PTHREADS LICENSE",
-        "MINGW LICENSE",
-        "BSD3 LICENSE TEXT",
-        "LLVM LICENSE TEXT",
-        "ZLIB LICENSE",
-        "MIT LICENSE",
-    ):
-        assert text in notices, f"missing license text: {text}"
-
-
-def test_prune_toolchain_keeps_only_needed(tmp_path):
-    src = make_tree(tmp_path / "llvm", {"bin/clang.exe": b"MZ", "bin/clang-23.exe": b"MZ", "bin/clang++.exe": b"MZ", "bin/ld.lld.exe": b"MZ", "bin/libLLVM-23.dll": b"MZ", "bin/libclang-cpp.dll": b"MZ", "bin/libc++.dll": b"MZ", "bin/libunwind.dll": b"MZ", "bin/libwinpthread-1.dll": b"MZ", "bin/x86_64-w64-windows-gnu.cfg": b"-target x86_64-w64-mingw32", "bin/mingw32-common.cfg": b"-rtlib=compiler-rt", "bin/lldb.exe": b"MZ", "bin/clangd.exe": b"MZ", "bin/aarch64-w64-mingw32-clang.exe": b"MZ", "include/stdio.h": b"//", "include/c++/v1/vector": b"//", "lib/clang/23/include/x.h": b"//", "lib/clang/23/lib/windows/libclang_rt.builtins-x86_64.a": b"ar", "lib/clang/23/lib/windows/libclang_rt.asan-x86_64.a": b"ar", "lib/libear/x.py": b"x", "x86_64-w64-mingw32/lib/libc++.a": b"ar", "x86_64-w64-mingw32/share/mingw32/COPYING": b"c", "aarch64-w64-mingw32/lib/libc++.a": b"ar", "python/lib/x.py": b"x", "busybox/busybox.exe": b"MZ"})
-    dst = tmp_path / "toolchain"
-
-    load_package().prune_toolchain(src, dst)
-
-    kept = [
-        "bin/clang.exe",
-        "bin/clang-23.exe",
-        "bin/clang++.exe",
-        "bin/ld.lld.exe",
-        "bin/libLLVM-23.dll",
-        "bin/libclang-cpp.dll",
-        "bin/libc++.dll",
-        "bin/libunwind.dll",
-        "bin/libwinpthread-1.dll",
-        "bin/x86_64-w64-windows-gnu.cfg",
-        "bin/mingw32-common.cfg",
-        "include/stdio.h",
-        "include/c++/v1/vector",
-        "lib/clang/23/include/x.h",
-        "lib/clang/23/lib/windows/libclang_rt.builtins-x86_64.a",
-        "x86_64-w64-mingw32/lib/libc++.a",
-    ]
-    for rel in kept:
-        path = dst / rel
-        assert path.is_file(), f"expected pruned toolchain to keep {rel}"
-
-    dropped = [
-        "bin/lldb.exe",
-        "bin/clangd.exe",
-        "bin/aarch64-w64-mingw32-clang.exe",
-        "lib/clang/23/lib/windows/libclang_rt.asan-x86_64.a",
-    ]
-    for rel in dropped:
-        assert not (dst / rel).exists(), f"expected pruned toolchain to drop {rel}"
-
-    dropped_dirs = ["lib/libear", "aarch64-w64-mingw32", "python", "busybox", "x86_64-w64-mingw32/share"]
-    for rel in dropped_dirs:
-        assert not (dst / rel).exists(), f"expected pruned toolchain to drop {rel}"
+    with zipfile.ZipFile(tmp_path / "out" / "FabStyle-v0.3.0-Windows-x64.zip") as zf:
+        names = set(zf.namelist())
+    assert "FabStyle-v0.3.0-Windows-x64/recomplauncher.json" in names
 
 
 def test_python_embed_can_import_tools(tmp_path):

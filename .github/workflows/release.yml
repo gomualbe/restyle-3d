@@ -53,8 +53,8 @@ jobs:
         run: |
           VERSION="${GITHUB_REF_NAME#v}"
           python -I scripts/package.py --build build/win-mingw --out dist --version "$VERSION"
-          python -I scripts/check_package.py "dist/FabStyle-${VERSION}-windows-x64"
-          python -I scripts/check_package.py "dist/FabStyle-${VERSION}-windows-x64.zip"
+          python -I scripts/check_package.py "dist/FabStyle-v${VERSION}-Windows-x64"
+          python -I scripts/check_package.py "dist/FabStyle-v${VERSION}-Windows-x64.zip"
 
       - name: Publish pre-release
         if: startsWith(github.ref, 'refs/tags/v')
@@ -73,7 +73,7 @@ jobs:
           No game data included. You need your own decrypted Japanese dump (CTR-P-AFVJ).
           EOF
           gh release create "$GITHUB_REF_NAME" \
-            "dist/FabStyle-${VERSION}-windows-x64.zip" \
+            "dist/FabStyle-v${VERSION}-Windows-x64.zip" \
             --prerelease \
             --title "FabStyle ${GITHUB_REF_NAME} (technical preview)" \
             --notes-file release-notes.md

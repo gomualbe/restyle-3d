@@ -97,7 +97,8 @@ def fetch(entry: dict, dest: Path) -> Path:
         return dest
 
     url = entry["url"]
-    if not (url.endswith(".zip") or url.endswith(".whl")):
+    kind = entry.get("kind", "archive")
+    if kind != "file" and not (url.endswith(".zip") or url.endswith(".whl")):
         raise FetchError(f"{entry['name']}: unsupported archive type: {url}")
 
     part = parent / (dest.name + ".download.part")
@@ -113,7 +114,13 @@ def fetch(entry: dict, dest: Path) -> Path:
             raise FetchError(f"{entry['name']}: sha256 mismatch: got {got}, pinned {want}")
         if staging.exists():
             shutil.rmtree(staging)
-        extract_zip(part, staging)
+        if kind == "file":
+            staging.mkdir(parents=True)
+            shutil.copy2(part, staging / url.rsplit("/", 1)[-1])
+        else:
+            extract_zip(part, staging)
+        if "license_src" in entry:
+            shutil.copy2(REPO / entry["license_src"], staging / entry["license_file"])
         (staging / MARKER).write_text(want + "\n", encoding="ascii")
         if dest.exists():
             shutil.rmtree(dest)

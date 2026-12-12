@@ -13,7 +13,7 @@ import pytest
 
 REPO = Path(__file__).resolve().parents[2]
 ALLOWED = {"MIT", "BSD-2-Clause", "BSD-3-Clause", "Zlib", "BSL-1.0", "Apache-2.0",
-           "Apache-2.0 WITH LLVM-exception", "PSF-2.0", "ZPL-2.1", "LicenseRef-public-domain"}
+           "Apache-2.0 WITH LLVM-exception", "PSF-2.0", "ZPL-2.1", "OFL-1.1", "LicenseRef-public-domain"}
 REQUIRED = {"name", "version", "url", "sha256", "license", "license_file"}
 
 
@@ -86,9 +86,33 @@ def test_versions_json_complete():
     data = json.loads((REPO / "deps" / "versions.json").read_text(encoding="utf-8"))
     entries = data["artifacts"] if isinstance(data, dict) else data
     names = {e["name"] for e in entries}
-    assert {"llvm-mingw", "sdl3", "imgui", "cpython-embed", "capstone"} <= names
+    assert {"llvm-mingw", "sdl3", "imgui", "cpython-embed", "capstone", "zakuro", "mplus-rounded"} <= names
     for e in entries:
         assert REQUIRED <= set(e), e["name"]
         assert re.fullmatch(r"[0-9a-f]{64}", e["sha256"]), e["name"]
         assert e["license"] in ALLOWED, e["name"]
         assert e["url"].startswith("https://"), e["name"]
+
+
+def test_fetch_plain_file_with_repo_license(served, tmp_path, monkeypatch):
+    base_url, www_dir = served
+    fd = load_fetch_module()
+
+    (www_dir / "font.ttf").write_bytes(b"TTF")
+    sha = hashlib.sha256(b"TTF").hexdigest()
+
+    repo = tmp_path / "repo"
+    (repo / "lic").mkdir(parents=True)
+    (repo / "lic" / "OFL.txt").write_text("OFL\n")
+    monkeypatch.setattr(fd, "REPO", repo)
+
+    entry = entry_for(base_url, "font", sha, "font.ttf")
+    entry["kind"] = "file"
+    entry["license_file"] = "OFL.txt"
+    entry["license_src"] = "lic/OFL.txt"
+
+    dest = tmp_path / "tp" / "font"
+    fd.fetch(entry, dest)
+
+    assert (dest / "font.ttf").read_bytes() == b"TTF"
+    assert (dest / "OFL.txt").read_text() == "OFL\n"

@@ -1,0 +1,45 @@
+{
+  "$schema": "https://recomplauncher.com/schema/recomplauncher.json",
+  "format": 1,
+  "name": "FabStyle",
+  "repo": "gomualbe/restyle-3d",
+  "inputs": [
+    {
+      "id": "game",
+      "label": "Your FabStyle dump (Japan, CTR-P-AFVJ)",
+      "help": "A decrypted .3ds or .cci dump of your own Japanese cartridge.",
+      "role": "game",
+      "formats": [
+        {
+          "type": "file",
+          "extensions": ["3ds", "cci"]
+        }
+      ]
+    }
+  ],
+  "prepare": {
+    "program": ["python/python.exe"],
+    "args": ["-I", "-m", "fabstyle_tools.build", "prepare", "--rom", "{input:game}", "--data", "{data}"],
+    "label": "Checking your copy and setting up the game",
+    "done": ["{data}/prepared-0.3.0"],
+    "options": [
+      {
+        "id": "english",
+        "label": "English translation (FabStyle-English v0.9.5-beta, 338 MB download)",
+        "args": ["--english"],
+        "license": {
+          "name": "FabStyle-English",
+          "url": "https://github.com/No-Check9467/FabStyle-English"
+        }
+      }
+    ]
+  },
+  "start": {
+    "program": ["zakuro/zakuro.exe"],
+    "args": ["{input:game}", "--data", "{data}"]
+  },
+  "saves": ["{data}/user/savedata"],
+  "exit_codes": {
+    "0": "ok"
+  }
+}
