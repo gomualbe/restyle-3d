@@ -153,8 +153,8 @@ public:
         switch (req.cmd_id) {
             case 0x0006u: // SuspendDaemons(mask)
             case 0x0007u: // ResumeDaemons(mask)
-            case 0x0014u:
-            case 0x0015u:
+            case 0x0014u: // OverrideDefaultDaemons(mask)
+            case 0x0015u: // ResetDefaultDaemons
                 // No network daemons are emulated.
                 res.set_result(0u);
                 return;

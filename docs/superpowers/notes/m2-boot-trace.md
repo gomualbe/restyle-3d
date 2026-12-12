@@ -55,7 +55,7 @@ Each row is a first stop point of the headless exe, the cause and the change (3d
 
 | Stop before | Cause | Change |
 |-------------|-------|--------|
-| `UNIMPL IPC ndm:u cmd 0x00140040` | ndm SuspendScheduler | ndm:u 0x0014/0x0015 (SuspendScheduler/ResumeScheduler) and 0x0006/0x0007 (SuspendDaemons/ResumeDaemons): success; no network daemons are emulated, so there is nothing to suspend or resume. |
+| `UNIMPL IPC ndm:u cmd 0x00140040` | ndm OverrideDefaultDaemons | ndm:u 0x0014/0x0015 (OverrideDefaultDaemons/ResetDefaultDaemons) and 0x0006/0x0007 (SuspendDaemons/ResumeDaemons): success; no network daemons are emulated, so there is nothing to suspend or resume. |
 | `UNIMPL IPC ndm:u cmd 0x00060040` | ndm SuspendDaemons | as above |
 | hang in a `svc 0x22` with garbage registers | recompiler emitted a merged shared tail (lower address) before the function entry, so the function started in the tail | `tools/fabstyle_tools/recomp/emit.py`: when the entry is not the lowest address, start with `goto L_<entry>` |
 | `GUEST FAULT addr=0x1FF81084` | config memory and shared page never mapped in the game | `init_system_memory` is called at boot |

@@ -211,6 +211,7 @@ TEST_CASE("timeout vs signal race") {
             int64_t timeout_ns = 1000000;
             uint32_t r = fab::kern::wait_sync_n(hs, 1, false, timeout_ns, &idx);
             t.join();
+            CHECK_FALSE(fab::kern::Scheduler::get().has_pending_wake_for_tests());
             if (r == 0u && idx == 0) { ++signalled; }
             else if (r == fab::kern::kErrTimeout) { ++timed_out; }
             else { ++other; }

@@ -568,7 +568,7 @@ TEST_CASE("cfg GetConfigInfoBlk2 rejects a static buffer descriptor") {
     CHECK(finished);
 }
 
-TEST_CASE("ndm SuspendScheduler and ResumeScheduler succeed through dispatch") {
+TEST_CASE("ndm OverrideDefaultDaemons and ResetDefaultDaemons succeed through dispatch") {
     hle_setup();
     auto svc = fab::hle::find_service("ndm:u");
     REQUIRE(svc);
