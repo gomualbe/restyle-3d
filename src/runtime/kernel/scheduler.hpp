@@ -3,12 +3,18 @@
 
 #include <cstdint>
 #include <functional>
+#include <string>
 
 #include "fabstyle/cpu_context.h"
 #include "runtime/kernel/kthread.hpp"
 
 namespace fab {
 namespace kern {
+
+// Receives scheduler event lines (the first time-slice rotation of each thread). Installed by the
+// SVC layer; without it the lines are dropped.
+using SchedulerLogFn = void (*)(const std::string& line);
+void set_scheduler_log(SchedulerLogFn fn);
 
 // Cooperative, single-lock kernel scheduler.
 //

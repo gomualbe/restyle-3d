@@ -1,4 +1,5 @@
 ﻿#include "doctest/doctest.h"
+#include <algorithm>
 #include <atomic>
 #include <chrono>
 #include <csetjmp>
@@ -6,6 +7,7 @@
 #include <functional>
 #include <future>
 #include <memory>
+#include <mutex>
 #include <string>
 #include <thread>
 #include <vector>
@@ -744,4 +746,73 @@ TEST_CASE("shared page record date time and update tick match GetSystemTick") {
     const uint64_t now = fab::kern::system_tick_now();
     CHECK(now >= upd);
     CHECK(now - upd < 268111856ull);
+}
+
+TEST_CASE("first time-slice rotation of each thread is logged exactly once") {
+    struct Shared {
+        std::mutex mtx;
+        std::vector<std::string> lines;
+        std::shared_ptr<std::atomic<int>> finished = std::make_shared<std::atomic<int>>(0);
+        KThread* drv = nullptr;
+        KThread* a   = nullptr;
+        KThread* b   = nullptr;
+    };
+    auto shared = std::make_shared<Shared>();
+
+    fab::kern::set_log_sink([shared](const std::string& line) {
+        std::lock_guard<std::mutex> lk(shared->mtx);
+        shared->lines.push_back(line);
+    });
+
+    auto body = [shared](KThread*) {
+        const auto start = std::chrono::steady_clock::now();
+        while (std::chrono::steady_clock::now() - start < std::chrono::milliseconds(40)) {
+            const auto spin_start = std::chrono::steady_clock::now();
+            while (std::chrono::steady_clock::now() - spin_start < std::chrono::milliseconds(3)) {
+            }
+            fab::kern::Scheduler::get().safe_point();
+        }
+        if (shared->finished->fetch_add(1) + 1 == 2 && shared->drv != nullptr) {
+            fab::kern::Scheduler::get().wake(shared->drv);
+        }
+    };
+
+    auto driver = [shared, body]() {
+        shared->drv = fab::kern::Scheduler::get().current();
+        shared->a   = fab::kern::Scheduler::get().spawn(0x20, 0, body);
+        shared->b   = fab::kern::Scheduler::get().spawn(0x20, 0, body);
+        fab::kern::Scheduler::get().block_current();
+    };
+
+    const bool ok = run_as_driver(driver, std::chrono::milliseconds(1000));
+
+    fab::kern::set_log_sink({});
+
+    REQUIRE(ok);
+    REQUIRE(shared->a != nullptr);
+    REQUIRE(shared->b != nullptr);
+
+    const int idA = shared->a->id;
+    const int idB = shared->b->id;
+    CHECK(idA != 0);
+    CHECK(idB != 0);
+    CHECK(idA != idB);
+
+    std::vector<std::string> rotations;
+    {
+        std::lock_guard<std::mutex> lk(shared->mtx);
+        for (const auto& line : shared->lines) {
+            if (line.find("first time-slice rotation") != std::string::npos) {
+                rotations.push_back(line);
+            }
+        }
+    }
+
+    CHECK(rotations.size() == 2);
+
+    const std::string expectA = "SCHED thread " + std::to_string(idA) + " first time-slice rotation (priority 0x20)";
+    const std::string expectB = "SCHED thread " + std::to_string(idB) + " first time-slice rotation (priority 0x20)";
+
+    CHECK(std::find(rotations.begin(), rotations.end(), expectA) != rotations.end());
+    CHECK(std::find(rotations.begin(), rotations.end(), expectB) != rotations.end());
 }

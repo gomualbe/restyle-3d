@@ -143,6 +143,11 @@ uint32_t current_svc_pc() { return g_svc_pc; }
 void log_svc_line(const std::string& line) { log_line(line); }
 
 namespace {
+// Routes the scheduler's event lines to the SVC log sink once this unit is linked.
+const bool g_sched_log_installed = (set_scheduler_log(&log_svc_line), true);
+}  // namespace
+
+namespace {
 
 void thread_stop_hook(int kind, int exit_code, const char* msg, void* user) {
     (void)user;

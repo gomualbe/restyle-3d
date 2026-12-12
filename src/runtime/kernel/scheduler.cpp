@@ -3,9 +3,11 @@
 #include <chrono>
 #include <condition_variable>
 #include <cstddef>
+#include <cstdio>
 #include <cstdint>
 #include <functional>
 #include <memory>
+#include <string>
 #include <mutex>
 #include <thread>
 #include <unordered_map>
@@ -28,7 +30,10 @@ struct Rec {
   bool pending = false;
   uint32_t pending_reason = 0;
   uint32_t wake_reason = 0;
+  bool rotation_logged = false;
 };
+
+SchedulerLogFn g_sched_log = nullptr;
 
 std::mutex g_mu;
 std::unordered_map<KThread*, std::unique_ptr<Rec>> g_recs;
@@ -46,7 +51,7 @@ std::size_t pick_best_locked();
 void grant_next_locked();
 void hand_off_locked(Rec& r, bool save_fp);
 void resume_locked(std::unique_lock<std::mutex>& lk, Rec& r);
-void rotate_if_eligible_locked(std::unique_lock<std::mutex>& lk, KThread* t);
+void rotate_if_eligible_locked(std::unique_lock<std::mutex>& lk, KThread* t, bool timed);
 
 Rec& ensure_rec_locked(KThread* t) {
     auto it = g_recs.find(t);
@@ -152,7 +157,7 @@ void resume_locked(std::unique_lock<std::mutex>& lk, Rec& r)
     tl_slice_start  = std::chrono::steady_clock::now();
 }
 
-void rotate_if_eligible_locked(std::unique_lock<std::mutex>& lk, KThread* t) {
+void rotate_if_eligible_locked(std::unique_lock<std::mutex>& lk, KThread* t, bool timed) {
   if (g_ready.empty()) {
     return;
   }
@@ -164,8 +169,8 @@ void rotate_if_eligible_locked(std::unique_lock<std::mutex>& lk, KThread* t) {
     }
   }
 
-  // Lower value == higher priority: only preempt when some ready thread is
-  // strictly more important than the current one.
+  // Lower value == higher priority: rotate when some ready thread has equal or higher
+  // priority (a lower or equal value); never hand the slot to a less important thread.
   if (best > t->priority) {
     return;
   }
@@ -176,6 +181,16 @@ void rotate_if_eligible_locked(std::unique_lock<std::mutex>& lk, KThread* t) {
     return;
   }
   Rec& rec = *it->second;
+
+  if (timed && !rec.rotation_logged) {
+    rec.rotation_logged = true;
+    char buf[96];
+    std::snprintf(buf, sizeof(buf),
+                  "SCHED thread %u first time-slice rotation (priority 0x%02X)",
+                  static_cast<unsigned>(t->id),
+                  static_cast<unsigned>(t->priority));
+    if (g_sched_log != nullptr) g_sched_log(std::string(buf));
+  }
 
   enqueue_ready_locked(t);
   hand_off_locked(rec, true);
@@ -200,6 +215,8 @@ void wake_locked_impl(KThread* t, uint32_t reason) {
 }
 
 }  // namespace
+
+void set_scheduler_log(SchedulerLogFn fn) { g_sched_log = fn; }
 
 Scheduler& Scheduler::get()
 {
@@ -309,7 +326,7 @@ void Scheduler::yield()
     if (t == nullptr) return;
 
     std::unique_lock<std::mutex> lk(g_mu);
-    rotate_if_eligible_locked(lk, t);
+    rotate_if_eligible_locked(lk, t, false);
 }
 
 void Scheduler::safe_point()
@@ -322,7 +339,7 @@ void Scheduler::safe_point()
 
     std::unique_lock<std::mutex> lk(g_mu);
     tl_slice_start = std::chrono::steady_clock::now();
-    rotate_if_eligible_locked(lk, t);
+    rotate_if_eligible_locked(lk, t, true);
 }
 
 void Scheduler::exit_current()
