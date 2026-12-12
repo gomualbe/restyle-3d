@@ -15,6 +15,9 @@ typedef struct { uint32_t addr; GuestFunc fn; } FuncEntry;
 /* Sorted by addr; provided by generated code (tests provide their own). */
 extern const FuncEntry g_func_table[];
 extern const size_t g_func_count;
+/* SHA-256 (lowercase hex) of the code image the tables were generated from; provided by generated code,
+ * checked against the loaded code at boot. Only the game executable references it. */
+extern const char g_code_sha256[];
 
 GuestFunc lookup_func(uint32_t addr);                      /* binary search, NULL if absent */
 /* Call semantics: runs target until it returns to ctx->r[14]. */

@@ -80,6 +80,7 @@ add_executable(fabstyle_tests
   tests/cpp/platform_test.cpp
   tests/cpp/kernel_sched_test.cpp
   tests/cpp/kernel_objects_test.cpp
+  tests/cpp/sha256_test.cpp
 
   tests/cpp/arm_exec_c_check.c)
 target_include_directories(fabstyle_tests PRIVATE include src ${doctest_SOURCE_DIR})

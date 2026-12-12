@@ -2,7 +2,8 @@
 //   FabStyleGame_<v> [--data <dir>] [--assets <dir>] [--code <code.bin>] [--headless] [--trace-calls]
 //                    [--trace-svc] [--frames N] [--strict | --tolerant]
 // --headless runs only the guest, prints the halt message on stdout and exits 0 (exit 5 on a fault,
-// 4 for an unimplemented instruction). Otherwise a window is opened; the guest keeps its status.
+// 4 for an unimplemented instruction). Exit 6: the code image does not match the recompiled code
+// (SHA-256 check at boot). Otherwise a window is opened; the guest keeps its status.
 // --frames N (headless) stops with exit 0 after N consecutive GSP vblank waits by one thread.
 #include <atomic>
 #include <cstdio>
@@ -106,6 +107,9 @@ bool read_file(const fs::path& path, std::vector<uint8_t>& out) {
     return !out.empty();
 }
 
+// exit code main() returns when boot_guest() fails: 1 generic, 6 code image mismatch
+int g_boot_exit = 1;
+
 // Loads the guest image into g_ctx and returns the entry function, or nullptr after printing why.
 GuestFunc boot_guest(const fs::path& assets, const std::optional<fs::path>& code_override) {
     fab::ExHeaderInfo eh{};
@@ -122,6 +126,14 @@ GuestFunc boot_guest(const fs::path& assets, const std::optional<fs::path>& code
     std::vector<uint8_t> code;
     if (!read_file(code_path, code)) {
         std::fprintf(stderr, "error: cannot read %s\n", fab::path_to_utf8(code_path).c_str());
+        return nullptr;
+    }
+    std::string actual_sha;
+    if (!fab::code_matches_sha256(code, g_code_sha256, &actual_sha)) {
+        std::fprintf(stderr,
+                     "error: the code image %s does not match the recompiled code: sha256 is %s, the generated tables expect %s\n",
+                     fab::path_to_utf8(code_path).c_str(), actual_sha.c_str(), g_code_sha256);
+        g_boot_exit = 6;
         return nullptr;
     }
     if (!fab::mem_init()) return nullptr;
@@ -229,7 +241,7 @@ int main(int argc, char** argv) {
     fab_trace_calls = opt.trace ? 1 : 0;
     fab::kern::g_trace_svc = opt.trace_svc;
     GuestFunc entry = boot_guest(assets, opt.code);
-    if (!entry) return 1;
+    if (!entry) return g_boot_exit;
 
     const bool strict = opt.strict.value_or(opt.headless);
     configure_runtime(dirs, assets, cfg.game.variant, strict);

@@ -185,3 +185,20 @@ def test_entry_not_lowest_address_jumps_to_entry(tmp_path):
     g = fake_function(0x100000)
     other_lines = body_lines(g, {0x100000}, lambda a, kind: False)
     assert not other_lines[0].startswith("goto")
+
+
+def test_func_table_carries_the_code_sha256(tmp_path):
+    import hashlib
+
+    code = bytes(range(16)) * 4
+    funcs = {0x100000: fake_function(0x100000)}
+
+    emit_all(code, funcs, tmp_path)
+
+    text = (tmp_path / "func_table.c").read_text(encoding="utf-8")
+    expected_line = 'const char g_code_sha256[] = "%s";' % hashlib.sha256(code).hexdigest()
+
+    lines = text.splitlines()
+    assert lines.count(expected_line) == 1, (
+        "expected exactly one line %r in func_table.c, got:\n%s" % (expected_line, text)
+    )

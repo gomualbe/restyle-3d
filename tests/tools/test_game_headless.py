@@ -72,3 +72,53 @@ def test_headless_frames_reports_m2_line():
     assert result.returncode == 0, f"game exited with {result.returncode}\n{stdout}"
     pattern = r"^M2: frame loop reached \(120 vblank waits\) thread=\d+ pc=0x[0-9A-F]{8}\r?$"
     assert re.search(pattern, stdout, re.M), f"no M2 line in output:\n{stdout}"
+
+
+def test_wrong_code_image_is_rejected_with_exit_6(tmp_path):
+    """A tampered code.bin must be rejected by the sha256 check (exit 6)."""
+    exe = REPO / "build" / "win-mingw" / "FabStyleGame_jp.exe"
+    src = REPO / "original_assets"
+
+    if not exe.exists():
+        pytest.skip(f"missing executable: {exe}")
+    if not (src / "exheader.json").exists():
+        pytest.skip(f"missing exheader.json in {src}")
+    code_src = src / "exefs" / "code.bin"
+    if not code_src.exists():
+        pytest.skip(f"missing code.bin in {src / 'exefs'}")
+
+    data = bytearray(code_src.read_bytes())
+    assert len(data) > 0x1000, f"code.bin too small to patch: {len(data)} bytes"
+    data[0x1000] ^= 1
+    bad = tmp_path / "code_bad.bin"
+    bad.write_bytes(bytes(data))
+
+    proc = subprocess.run(
+        [
+            str(exe),
+            "--headless",
+            "--assets", str(src),
+            "--data", str(tmp_path / "data"),
+            "--code", str(bad),
+        ],
+        capture_output=True,
+        timeout=60,
+        env={
+            "PATH": r"C:\WINDOWS\system32;C:\WINDOWS",
+            "SYSTEMROOT": r"C:\WINDOWS",
+        },
+    )
+
+    stderr = proc.stderr.decode("utf-8", errors="replace")
+    stdout = proc.stdout.decode("utf-8", errors="replace")
+
+    assert proc.returncode == 6, (
+        f"expected exit code 6 for bad code image, got {proc.returncode}\n"
+        f"stdout:\n{stdout}\nstderr:\n{stderr}"
+    )
+    low = stderr.lower()
+    assert "does not match" in low, f"'does not match' missing from stderr:\n{stderr}"
+    assert "sha256" in low, f"'sha256' missing from stderr:\n{stderr}"
+    assert "M2:" not in stdout, (
+        f"engine should not have started with a bad code image\nstdout:\n{stdout}"
+    )

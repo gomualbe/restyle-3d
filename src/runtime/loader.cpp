@@ -1,4 +1,9 @@
 #include "runtime/loader.hpp"
+#include <algorithm>
+#include <cctype>
+#include <string>
+#include <vector>
+#include "runtime/sha256.hpp"
 #include <cstdint>
 #include <cstring>
 #include <filesystem>
@@ -95,6 +100,22 @@ bool load_code(const std::vector<uint8_t>& code, const ExHeaderInfo& eh, CPUCont
     ctx.tls = 0x1FF82000u;
     ctx.r[15] = 0x00100000u;
     return true;
+}
+
+bool code_matches_sha256(const std::vector<uint8_t>& code, const std::string& expected_hex, std::string* actual_hex) {
+    const std::string digest = sha256_hex(code.data(), code.size());
+
+    if (actual_hex != nullptr) {
+        *actual_hex = digest;
+    }
+
+    std::string expected;
+    expected.reserve(expected_hex.size());
+    for (unsigned char c : expected_hex) {
+        expected.push_back(static_cast<char>(std::tolower(c)));
+    }
+
+    return !expected.empty() && digest == expected;
 }
 
 }  // namespace fab

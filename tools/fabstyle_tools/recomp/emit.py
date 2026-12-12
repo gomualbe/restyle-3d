@@ -266,7 +266,8 @@ def emit_all(code: bytes, funcs: dict, out_dir) -> dict:
     rows = ",\n".join(f"    {{0x{s:08X}u, func_{s:08X}}}" for s in starts)
     table = ('#include "funcs.h"\n#include "fabstyle/dispatch.h"\n\n'
              f"const FuncEntry g_func_table[] = {{\n{rows}\n}};\n"
-             f"const size_t g_func_count = {len(starts)};\n")
+             f"const size_t g_func_count = {len(starts)};\n"
+             f'const char g_code_sha256[] = "{hashlib.sha256(code).hexdigest()}";\n')
     (out_dir / "func_table.c").write_text(table, encoding="utf-8")
     manifest = {
         "code_sha256": hashlib.sha256(code).hexdigest(),
