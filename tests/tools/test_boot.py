@@ -1,4 +1,5 @@
 import re
+import shutil
 import subprocess
 from pathlib import Path
 
@@ -7,22 +8,70 @@ import pytest
 REPO = Path(__file__).resolve().parents[2]
 BUILD = REPO / "build" / "win-clang"
 ASSETS = REPO / "original_assets"
-# Byte-identical M1 halt line (the M1 trap, src/game/svc_trap.cpp, was removed in M2).
-M1_LINE = re.compile(
-    r"^SVC 0x21 at 0x00104B30 r0=0FFFFFE8 r1=00000000 r2=00000000 r3=00000000$", re.MULTILINE)
+M2_LINE = re.compile(
+    r"^M2: frame loop reached \(120 vblank waits\) thread=\d+ pc=0x[0-9A-F]{8}$",
+    re.MULTILINE,
+)
 
 
-@pytest.mark.xfail(reason="M2 in progress, replaced in Task 9", strict=False)
-def test_boot_headless_prints_first_svc():
+def _run(exe, extra_args, tmp_cwd=REPO):
+    return subprocess.run(
+        [
+            str(exe),
+            "--headless",
+            "--strict",
+            "--frames",
+            "120",
+            "--assets",
+            "original_assets",
+            *extra_args,
+        ],
+        capture_output=True,
+        text=True,
+        timeout=300,
+        cwd=str(REPO),
+    )
+
+
+def _assert_frame_loop(proc):
+    combined = (proc.stdout or "") + (proc.stderr or "")
+    assert proc.returncode == 0, combined[-2000:]
+    assert M2_LINE.search(proc.stdout), combined[-2000:]
+    assert "GUEST FAULT" not in combined, combined[-2000:]
+
+
+def test_boot_jp_reaches_frame_loop():
     exe = BUILD / "FabStyleGame_jp.exe"
     if not exe.exists():
-        pytest.skip(f"{exe} not built")
+        pytest.skip(f"missing build artifact: {exe}")
     if not (ASSETS / "exheader.json").exists():
-        pytest.skip(f"{ASSETS} not extracted")
-    proc = subprocess.run([str(exe), "--headless", "--assets", "original_assets"],
-                          capture_output=True, text=True, timeout=120, cwd=str(REPO))
-    combined = proc.stdout + proc.stderr
-    assert proc.returncode == 0, combined[-2000:]
-    assert M1_LINE.search(proc.stdout), proc.stdout[-2000:]
-    assert "GUEST FAULT" not in combined
-    assert "unimplemented" not in combined
+        pytest.skip(f"missing assets: {ASSETS / 'exheader.json'}")
+
+    proc = _run(exe, [])
+    _assert_frame_loop(proc)
+
+
+def test_boot_en_reaches_frame_loop(tmp_path):
+    exe = BUILD / "FabStyleGame_en.exe"
+    if not exe.exists():
+        pytest.skip(f"missing build artifact: {exe}")
+    if not (ASSETS / "exheader.json").exists():
+        pytest.skip(f"missing assets: {ASSETS / 'exheader.json'}")
+
+    patch = REPO / "mods" / "0004000000071D00" / "romfs"
+    if not patch.is_dir():
+        pytest.skip(f"missing mod patch dir: {patch}")
+
+    data = tmp_path / "data"
+    (data / "mods" / "0004000000071D00").mkdir(parents=True, exist_ok=True)
+    link = data / "mods" / "0004000000071D00" / "romfs"
+
+    mklink = subprocess.run(
+        ["cmd", "/c", "mklink", "/J", str(link), str(patch)],
+        capture_output=True,
+    )
+    if mklink.returncode != 0:
+        shutil.copytree(patch, link)
+
+    proc = _run(exe, ["--data", str(data)])
+    _assert_frame_loop(proc)

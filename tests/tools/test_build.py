@@ -14,8 +14,8 @@ import pytest
 from fabstyle_tools import build, sdk
 
 REPO = Path(__file__).resolve().parents[2]
-M1_LINE = re.compile(
-    r"^SVC 0x21 at 0x00104B30 r0=0FFFFFE8 r1=00000000 r2=00000000 r3=00000000$", re.MULTILINE)
+M2_LINE = re.compile(
+    r"^M2: frame loop reached \(120 vblank waits\) thread=\d+ pc=0x[0-9A-F]{8}$", re.MULTILINE)
 
 
 def _ncch(product=b"CTR-P-AFVJ", nocrypto=True):
@@ -305,7 +305,6 @@ def test_cli_writes_build_json(tmp_path):
     assert data["link_flags"] == ["-static"]
 
 
-@pytest.mark.xfail(reason="M2 in progress: ConnectToPort needs IPC hooks (Task 4)", strict=False)
 def test_game_build_jp_real(tmp_path, capsys):
     rom = REPO / "FabStyle (Japan).3ds"
     toolchain = REPO / "third_party" / "llvm-mingw"
@@ -325,15 +324,14 @@ def test_game_build_jp_real(tmp_path, capsys):
 
     exe = data / "cache" / "jp" / "FabStyleGame.exe"
     assert exe.exists()
-    proc = subprocess.run([str(exe), "--headless", "--assets", str(data / "assets")],
+    proc = subprocess.run([str(exe), "--headless", "--assets", str(data / "assets"), "--strict", "--frames", "120"],
                           capture_output=True, text=True, timeout=300, cwd=str(REPO))
     combined = proc.stdout + proc.stderr
     assert proc.returncode == 0, combined[-2000:]
-    assert M1_LINE.search(proc.stdout), proc.stdout[-2000:]
+    assert M2_LINE.search(proc.stdout), proc.stdout[-2000:]
     assert "GUEST FAULT" not in combined
 
 
-@pytest.mark.xfail(reason="M2 in progress: ConnectToPort needs IPC hooks (Task 4)", strict=False)
 def test_game_build_en_real(tmp_path, capsys):
     rom = REPO / "FabStyle (Japan).3ds"
     toolchain = REPO / "third_party" / "llvm-mingw"
@@ -367,7 +365,7 @@ def test_game_build_en_real(tmp_path, capsys):
     assert exe.exists()
 
     proc = subprocess.run(
-        [str(exe), "--headless", "--assets", str(data / "assets")],
+        [str(exe), "--headless", "--assets", str(data / "assets"), "--strict", "--frames", "120"],
         capture_output=True,
         text=True,
         timeout=300,
@@ -375,7 +373,7 @@ def test_game_build_en_real(tmp_path, capsys):
     )
     combined = proc.stdout + proc.stderr
     assert proc.returncode == 0, combined[-2000:]
-    assert M1_LINE.search(proc.stdout), proc.stdout[-2000:]
+    assert M2_LINE.search(proc.stdout), proc.stdout[-2000:]
     assert "GUEST FAULT" not in combined
 
 
