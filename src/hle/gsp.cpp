@@ -342,6 +342,10 @@ void gsp_vblank() {
         }
     }
 
+    // The host wrote guest memory that the guest reads with LDREX/STREX: invalidate every guest
+    // thread's exclusive monitor so a STREX that began before this write fails (hardware semantics).
+    fab::kern::Scheduler::get().clear_exclusive_monitors();
+
     if (events.empty()) return;
 
     fab::kern::Scheduler::get().with_kernel_lock([events] {

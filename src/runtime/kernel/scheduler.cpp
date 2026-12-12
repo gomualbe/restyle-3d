@@ -240,6 +240,28 @@ void Scheduler::with_kernel_lock(const std::function<void()>& fn)
     fn();
 }
 
+void Scheduler::clear_exclusive_monitors() {
+    std::lock_guard<std::mutex> lk(g_mu);
+    for (auto& kv : g_recs) {
+        const auto& up = kv.second;
+        if (!up) continue;
+        Rec* rec = up.get();
+        if (!rec || !rec->kt) continue;
+        rec->kt->ctx.excl_valid = 0;
+    }
+}
+
+bool Scheduler::has_pending_wake_for_tests() {
+    std::lock_guard<std::mutex> lk(g_mu);
+    KThread* kt = tl_current;
+    if (!kt) return false;
+    auto it = g_recs.find(kt);
+    if (it == g_recs.end()) return false;
+    const Rec* rec = it->second.get();
+    if (!rec) return false;
+    return rec->pending;
+}
+
 void Scheduler::adopt_current(KThread* t)
 {
     assert(t != nullptr);

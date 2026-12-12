@@ -63,6 +63,16 @@ class Scheduler {
   // wake_locked() rather than wake().
   void with_kernel_lock(const std::function<void()>& fn);
 
+  // Invalidates the exclusive monitor (LDREX/STREX) of every guest thread. Call it after a host
+  // thread wrote guest memory that guest code accesses with LDREX/STREX (global monitor
+  // invalidation by another agent). Takes the kernel lock; do not call it from inside
+  // with_kernel_lock() or while holding a service mutex.
+  void clear_exclusive_monitors();
+
+  // Test hook: true when the calling guest thread has a wake recorded that no block_current()
+  // has consumed yet.
+  bool has_pending_wake_for_tests();
+
   // Voluntarily gives up the remainder of this time slice (svcSleepThread(0)),
   // letting an equal- or higher-priority runnable thread run.
   void yield();

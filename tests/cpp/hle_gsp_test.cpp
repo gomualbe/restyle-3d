@@ -7,6 +7,7 @@
 #include <thread>
 #include <vector>
 #include "fabstyle/cpu_context.h"
+#include "fabstyle/arm_exec.h"
 #include "fabstyle/mem.h"
 #include "hle/frame_counter.hpp"
 #include "hle/gsp.hpp"
@@ -187,6 +188,50 @@ TEST_CASE("gsp vblank writes IDs 2 and 3 into the client queue and signals its e
         CHECK(MEM_READ8(kGspShmAddr + 0x0Cu) == 2u); // first ID at offset 0xC
         CHECK(MEM_READ8(kGspShmAddr + 0x0Du) == 3u); // second ID
         CHECK(ev->signaled());
+    }, std::chrono::milliseconds(2000));
+    CHECK(finished);
+}
+
+TEST_CASE("gsp vblank host write invalidates the guest exclusive monitor so STREX on the queue header fails") {
+    gsp_test_setup();
+    bool finished = run_as_driver([&](fab::kern::KThread*) {
+        uint32_t port = 0;
+        fab::hle::ipc_connect("gsp::Gpu", &port);
+        CHECK(port != 0u);
+        if (port == 0u) return;
+
+        auto ev = std::make_shared<fab::kern::KEvent>(fab::kern::ResetType::Sticky);
+        uint32_t h_ev = fab::kern::process_handle_table().add(ev);
+        send_ipc(port, 0x00130042u, {0u}, {0u, h_ev});
+
+        auto shm = std::dynamic_pointer_cast<fab::kern::KSharedMemory>(
+            fab::kern::process_handle_table().get(resp_word(4)));
+        REQUIRE(static_cast<bool>(shm));
+        shm->set_guest_addr(kGspShmAddr);
+
+        CPUContext* c = fab_current_ctx();
+        REQUIRE(c != nullptr);
+        if (c == nullptr) return;
+
+        // Guest takes an exclusive load on the queue header.
+        c->r[1] = kGspShmAddr;
+        arm_exec_excl(c, 0xE1910F9Fu, 8); // LDREX r0,[r1]
+
+        // Host (GSP) writes the queue behind the guest's back.
+        fab::hle::gsp_vblank();
+
+        // The exclusive store must now fail and leave memory untouched.
+        c->r[2] = 0x55u;
+        arm_exec_excl(c, 0xE1813F92u, 8); // STREX r3,r2,[r1]
+        CHECK(c->r[3] == 1u);
+        CHECK(MEM_READ32(kGspShmAddr) == 0x00000200u);
+
+        // With no intervening host write, a fresh LDREX/STREX pair succeeds.
+        c->r[2] = 0x66u;
+        arm_exec_excl(c, 0xE1910F9Fu, 8); // LDREX r0,[r1]
+        arm_exec_excl(c, 0xE1813F92u, 8); // STREX r3,r2,[r1]
+        CHECK(c->r[3] == 0u);
+        CHECK(MEM_READ32(kGspShmAddr) == 0x66u);
     }, std::chrono::milliseconds(2000));
     CHECK(finished);
 }
