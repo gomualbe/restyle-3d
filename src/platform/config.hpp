@@ -1,5 +1,6 @@
 #pragma once
 
+#include <cstdint>
 #include <filesystem>
 #include <map>
 #include <string>
@@ -11,6 +12,13 @@ enum class ScreenLayout { Vertical, Side, LargeSmall, TopOnly };
 enum class Filter { Nearest, Linear };
 enum class ButtonLayout { Positional, ByName };
 enum class GameVariant { En, Jp };
+
+// Both variants report Japanese (0): this is a Japanese-only release and the English patch swaps in translated text.
+inline uint8_t system_language_for(GameVariant variant)
+{
+    (void)variant;
+    return 0; // CONFIG_LANGUAGE_JPN
+}
 
 struct VideoConfig {
     int scale = 2;                                 // 1..8

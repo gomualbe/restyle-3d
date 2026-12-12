@@ -174,7 +174,7 @@ void configure_runtime(const fab::DataDirs& dirs, const fs::path& assets, fab::G
 
     fab::hle::install_fs(make_fs_roots(dirs, assets, variant));
 
-    fab::hle::set_system_language(variant == fab::GameVariant::En ? 1 : 0);
+    fab::hle::set_system_language(fab::system_language_for(variant));
 
     fab::hle::set_cfg_username(fab::hle::read_ini_username(dirs.config_file));
 

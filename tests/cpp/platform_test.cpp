@@ -252,3 +252,9 @@ TEST_CASE("code_path_falls_back_when_no_exe_dir_code") {
     CHECK(fab::resolve_code_path(dir, std::nullopt, fs::path("fb/code.bin")) ==
           fs::path("fb/code.bin"));
 }
+
+TEST_CASE("system_language_is_japanese_for_both_variants")
+{
+    CHECK(fab::system_language_for(fab::GameVariant::Jp) == 0);
+    CHECK(fab::system_language_for(fab::GameVariant::En) == 0);
+}
