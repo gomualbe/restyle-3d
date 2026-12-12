@@ -305,7 +305,7 @@ def test_cli_writes_build_json(tmp_path):
     assert data["link_flags"] == ["-static"]
 
 
-def test_game_build_jp_real(tmp_path, capsys):
+def test_game_build_jp_real(tmp_path, capsys, romfs_cache_root):
     rom = REPO / "FabStyle (Japan).3ds"
     toolchain = REPO / "third_party" / "llvm-mingw"
     sdk_dir = REPO / "build" / "win-mingw" / "sdk"
@@ -324,7 +324,8 @@ def test_game_build_jp_real(tmp_path, capsys):
 
     exe = data / "cache" / "jp" / "FabStyleGame.exe"
     assert exe.exists()
-    proc = subprocess.run([str(exe), "--headless", "--assets", str(data / "assets"), "--strict", "--frames", "120"],
+    proc = subprocess.run([str(exe), "--headless", "--assets", str(data / "assets"), "--strict", "--frames", "120",
+                           "--cache", str(romfs_cache_root / "import_jp")],
                           capture_output=True, text=True, timeout=300, cwd=str(REPO))
     combined = proc.stdout + proc.stderr
     assert proc.returncode == 0, combined[-2000:]
@@ -332,7 +333,7 @@ def test_game_build_jp_real(tmp_path, capsys):
     assert "GUEST FAULT" not in combined
 
 
-def test_game_build_en_real(tmp_path, capsys):
+def test_game_build_en_real(tmp_path, capsys, romfs_cache_root):
     rom = REPO / "FabStyle (Japan).3ds"
     toolchain = REPO / "third_party" / "llvm-mingw"
     sdk_dir = REPO / "build" / "win-mingw" / "sdk"
@@ -365,7 +366,8 @@ def test_game_build_en_real(tmp_path, capsys):
     assert exe.exists()
 
     proc = subprocess.run(
-        [str(exe), "--headless", "--assets", str(data / "assets"), "--strict", "--frames", "120"],
+        [str(exe), "--headless", "--assets", str(data / "assets"), "--strict", "--frames", "120",
+         "--cache", str(romfs_cache_root / "import_en")],
         capture_output=True,
         text=True,
         timeout=300,

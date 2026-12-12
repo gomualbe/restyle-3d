@@ -51,7 +51,7 @@ def test_boot_jp_reaches_frame_loop():
     _assert_frame_loop(proc)
 
 
-def test_boot_en_reaches_frame_loop(tmp_path):
+def test_boot_en_reaches_frame_loop(tmp_path, romfs_cache_root):
     exe = BUILD / "FabStyleGame_en.exe"
     if not exe.exists():
         pytest.skip(f"missing build artifact: {exe}")
@@ -73,5 +73,5 @@ def test_boot_en_reaches_frame_loop(tmp_path):
     if mklink.returncode != 0:
         shutil.copytree(patch, link)
 
-    proc = _run(exe, ["--data", str(data)])
+    proc = _run(exe, ["--data", str(data), "--cache", str(romfs_cache_root / "overlay")])
     _assert_frame_loop(proc)

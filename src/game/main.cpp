@@ -1,5 +1,5 @@
 // FabStyleGame entry. Usage:
-//   FabStyleGame_<v> [--data <dir>] [--assets <dir>] [--code <code.bin>] [--headless] [--trace-calls]
+//   FabStyleGame_<v> [--data <dir>] [--assets <dir>] [--code <code.bin>] [--cache <dir>] [--headless] [--trace-calls]
 //                    [--trace-svc] [--frames N] [--strict | --tolerant]
 // --headless runs only the guest, prints the halt message on stdout and exits 0 (exit 5 on a fault,
 // 4 for an unimplemented instruction). Exit 6: the code image does not match the recompiled code
@@ -59,6 +59,7 @@ struct Options {
     std::optional<fs::path> data;
     std::optional<fs::path> assets;
     std::optional<fs::path> code;
+    std::optional<fs::path> cache;    // --cache DIR: overrides the cache directory (RomFS images)
     bool headless = false;
     bool trace = false;               // --trace-calls
     bool trace_svc = false;           // --trace-svc
@@ -70,12 +71,13 @@ struct Options {
 bool parse_args(int argc, char** argv, Options& o) {
     for (int i = 1; i < argc; ++i) {
         const std::string a = argv[i];
-        if (a == "--data" || a == "--assets" || a == "--code") {
+        if (a == "--data" || a == "--assets" || a == "--code" || a == "--cache") {
             if (i + 1 >= argc) return false;
             const fs::path p = fab::path_from_utf8(std::string(argv[++i]));
             if (a == "--data") o.data = p;
             else if (a == "--assets") o.assets = p;
-            else o.code = p;
+            else if (a == "--code") o.code = p;
+            else o.cache = p;
         } else if (a == "--headless") { o.headless = true; }
         else if (a == "--trace-calls") { o.trace = true; }
         else if (a == "--trace-svc") { o.trace_svc = true; }
@@ -225,13 +227,18 @@ int main(int argc, char** argv) {
     Options opt;
     if (!parse_args(argc, argv, opt)) {
         std::fprintf(stderr,
-                     "usage: %s [--data DIR] [--assets DIR] [--code FILE] [--headless] "
+                     "usage: %s [--data DIR] [--assets DIR] [--code FILE] [--cache DIR] [--headless] "
                      "[--trace-calls] [--trace-svc] [--frames N] [--strict|--tolerant]\n",
                      argv[0]);
         return 2;
     }
-    const fab::DataDirs dirs = opt.data ? fab::data_dirs_for_root(*opt.data)
-                                        : fab::resolve_data_dirs(exe_dir());
+    fab::DataDirs dirs = opt.data ? fab::data_dirs_for_root(*opt.data)
+                                  : fab::resolve_data_dirs(exe_dir());
+    if (opt.cache) {
+        dirs.cache = *opt.cache;
+        std::error_code ec;
+        std::filesystem::create_directories(dirs.cache, ec);
+    }
     const fs::path assets = opt.assets ? *opt.assets : dirs.assets;
 
     fab::Config cfg;

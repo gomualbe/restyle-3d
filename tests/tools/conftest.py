@@ -1,3 +1,4 @@
+import shutil
 from pathlib import Path
 
 import pytest
@@ -27,3 +28,11 @@ def mods_path():
     if not (p / "0004000000071D00" / "exefs" / "code.ips").exists():
         pytest.skip("mods/0004000000071D00/exefs/code.ips not present")
     return p
+
+
+@pytest.fixture(scope="session")
+def romfs_cache_root(tmp_path_factory):
+    """One RomFS image cache directory shared by the real-ROM exe tests (deleted at session end)."""
+    root = tmp_path_factory.mktemp("romfs_cache")
+    yield root
+    shutil.rmtree(root, ignore_errors=True)

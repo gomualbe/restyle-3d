@@ -8,7 +8,7 @@ import pytest
 REPO = Path(__file__).resolve().parents[2]
 
 
-def test_headless_nonascii_data_dir(tmp_path):
+def test_headless_nonascii_data_dir(tmp_path, romfs_cache_root):
     import shutil
 
     exe = REPO / "build" / "win-mingw" / "FabStyleGame_jp.exe"
@@ -34,7 +34,7 @@ def test_headless_nonascii_data_dir(tmp_path):
         shutil.copytree(target, link)
 
     result = subprocess.run(
-        [str(exe), "--headless", "--strict", "--frames", "120", "--data", str(data)],
+        [str(exe), "--headless", "--strict", "--frames", "120", "--data", str(data), "--cache", str(romfs_cache_root / "plain")],
         capture_output=True,
         timeout=300,
         env={"PATH": r"C:\WINDOWS\system32;C:\WINDOWS", "SYSTEMROOT": r"C:\WINDOWS"},
@@ -50,6 +50,10 @@ def test_headless_nonascii_data_dir(tmp_path):
         re.M,
     )
     assert "cannot read" not in stderr
+
+    # the exe reads the variant from config.ini (default en): whichever image it built is in the shared cache
+    assert not list((data / "cache").glob("romfs_*.bin"))
+    assert list((romfs_cache_root / "plain").glob("romfs_*.bin"))
 
 
 def test_headless_frames_reports_m2_line():
