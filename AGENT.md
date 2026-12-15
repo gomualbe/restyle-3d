@@ -2,8 +2,7 @@
 
 Goal: port the Nintendo 3DS game FabStyle to Windows (later Linux/macOS) by static
 recompilation of `original_assets/exefs/code.bin` to C, with a runtime written from scratch
-(SDL2 + OpenGL 3.3+). Design: `docs/superpowers/specs/2026-12-10-fabstyle-pc-port-design.md`.
-Current plan: `docs/superpowers/plans/2026-12-10-plan1-foundation-cpu.md`.
+(SDL2 + OpenGL 3.3+).
 
 ## Source CPU
 - ARM11 MPCore is **ARMv6K**: ARM and Thumb-1/Thumb (16-bit + BL/BLX pair). **No Thumb-2.**

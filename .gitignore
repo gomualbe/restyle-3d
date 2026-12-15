@@ -26,6 +26,11 @@ __pycache__/
 CMakeUserPresets.json
 .claude/settings.local.json
 
+# --- Agent work files: plans, specs, ledgers, local settings (kept on the developer's machine) ---
+/.claude/
+/.superpowers/
+/docs/superpowers/
+
 # --- Runtime data ---
 /saves/
 *.log

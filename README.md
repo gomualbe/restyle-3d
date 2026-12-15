@@ -3,7 +3,7 @@
 Port of the Nintendo 3DS game FabStyle (CTR-P-AFVJ) to Windows: a launcher that runs the game with
 the Zakuro emulator today, and a static-recompilation runtime in development. MIT licensed. No game data, patch content or generated code is committed.
 
-See `docs/superpowers/specs/` for the design and `AGENT.md` for contributor rules.
+See `AGENT.md` for contributor rules.
 
 ## Releases
 
