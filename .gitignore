@@ -39,3 +39,6 @@ CMakeUserPresets.json
 # --- Local tooling state ---
 .superpowers/
 /third_party/
+
+# --- Translation work output (game text) ---
+/work/
