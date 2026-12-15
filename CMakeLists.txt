@@ -1,6 +1,13 @@
 cmake_minimum_required(VERSION 3.25)
 project(fabstyle LANGUAGES C CXX VERSION 0.3.1)
 
+# Windows: exe icon (packaging/icon.rc); SDL also uses it for the window.
+set(FAB_ICON_RC "")
+if(WIN32)
+  enable_language(RC)
+  set(FAB_ICON_RC "${CMAKE_SOURCE_DIR}/packaging/icon.rc")
+endif()
+
 set(CMAKE_C_STANDARD 11)
 set(CMAKE_C_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_STANDARD 17)
@@ -125,7 +132,7 @@ target_link_libraries(fab_launcher_core PUBLIC fabstyle_platform)
 
 # Launcher window (FabStyle.exe): first-run wizard, build progress, game start.
 # WIN32: no console window next to the launcher (SDL_main.h provides WinMain).
-add_executable(FabStyle WIN32 src/launcher/main.cpp src/launcher/theme.cpp)
+add_executable(FabStyle WIN32 src/launcher/main.cpp src/launcher/theme.cpp ${FAB_ICON_RC})
 target_include_directories(FabStyle PRIVATE src)
 target_link_libraries(FabStyle PRIVATE fab_launcher_core fabstyle_ui fabstyle_platform fab_imgui fab_sdl3)
 
@@ -206,7 +213,7 @@ if(EXISTS "${FAB_ASSETS}/exefs/code.bin" AND EXISTS "${FAB_ASSETS}/exheader.json
     # every chunk compiles only after the generator has rewritten it in this same build
     set_source_files_properties(${FAB_GEN_SRCS} PROPERTIES OBJECT_DEPENDS "${G}/manifest.json")
     add_custom_target(fab_gen_${v} DEPENDS "${G}/manifest.json")
-    add_executable(FabStyleGame_${v} src/game/main.cpp src/game/window.cpp ${FAB_GEN_SRCS})
+    add_executable(FabStyleGame_${v} src/game/main.cpp src/game/window.cpp ${FAB_ICON_RC} ${FAB_GEN_SRCS})
     # GUI subsystem: no console window next to the game (--headless still writes to redirected stdout).
     set_target_properties(FabStyleGame_${v} PROPERTIES WIN32_EXECUTABLE TRUE)
     add_dependencies(FabStyleGame_${v} fab_gen_${v})
