@@ -112,7 +112,7 @@ def test_workflow_yaml_valid():
     release_steps = [s for s in windows["steps"] if "gh release create" in s.get("run", "")]
     assert len(release_steps) == 1, "expected exactly one gh release create step"
     release_step = release_steps[0]
-    assert "--prerelease" in release_step["run"], "release step must pass --prerelease"
+    assert "--prerelease" not in release_step["run"], "releases are stable from v0.3.1"
     assert release_step["if"] == "startsWith(github.ref, 'refs/tags/v')", (
         "release step must be gated on refs/tags/v"
     )

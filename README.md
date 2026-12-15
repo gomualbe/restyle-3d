@@ -16,6 +16,9 @@ development and will replace Zakuro later. Windows x64 zip, about 31 MB. The ear
 v0.1.0-preview was a technical preview that was never published. The package also ships
 `recomplauncher.json`, so it can be installed from [RecompLauncher](https://recomplauncher.com).
 
+**v0.3.1** is the first stable release: same game setup as v0.3.0 (no new setup needed), plus
+instructions for smooth cutscene movies (recompile the game once in Zakuro, see Players step 4).
+
 - Releases: https://github.com/gomualbe/restyle-3d/releases
 - Players: see the Players section below. Developers: see the Developers section below.
 
@@ -80,8 +83,8 @@ that adds or removes a chunk, run `scripts\build.cmd` a second time.
 ### Package and acceptance
 
     .venv\Scripts\python -I scripts\package.py --build build\win-mingw --out dist
-    .venv\Scripts\python -I scripts\check_package.py dist\FabStyle-v0.3.0-Windows-x64.zip
-    .venv\Scripts\python -I scripts\acceptance.py --zip dist\FabStyle-v0.3.0-Windows-x64.zip --rom "<dump.3ds>"
+    .venv\Scripts\python -I scripts\check_package.py dist\FabStyle-v0.3.1-Windows-x64.zip
+    .venv\Scripts\python -I scripts\acceptance.py --zip dist\FabStyle-v0.3.1-Windows-x64.zip --rom "<dump.3ds>"
 
 `acceptance.py` unpacks the zip into a temporary folder (with spaces and non-ASCII characters),
 runs the manifest's prepare command for Japanese and English with the packaged Python and a reduced

@@ -1,4 +1,4 @@
-FabStyle (Windows) v0.3.0
+FabStyle (Windows) v0.3.1
 
 This release runs the game with the bundled Zakuro emulator (v0.2.33, MIT license, by fearkov,
 https://github.com/fearkov/zakuro). Our own static recompilation runtime is still in development and
@@ -117,7 +117,8 @@ affiliated with, endorsed by, or sponsored by the rights holders.
 
 Italiano (riassunto)
 
-La v0.3.0 usa l'emulatore Zakuro incluso nel pacchetto.
+La v0.3.1 usa l'emulatore Zakuro incluso nel pacchetto.
+Filmati a scatti: apri zakuro\zakuro.exe senza gioco e premi Recompile su FabStyle (circa 10 minuti, una volta).
 Serve il proprio dump giapponese decrittato di CTR-P-AFVJ (.3ds o .cci).
 Il pacchetto non contiene dati di gioco.
 La patch inglese viene scaricata dall'autore solo se la scegli, oppure indichi una copia locale.
