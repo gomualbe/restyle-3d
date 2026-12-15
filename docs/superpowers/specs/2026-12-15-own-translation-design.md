@@ -131,6 +131,10 @@ run the checks, open a pull request; the launcher lists every complete language.
 
 1. Text: message codec, GameData and layout strings, translation of everything, prepare without
    the patch, launcher/manifest changes. Ships a playable English game with Japanese images.
+   Plus an optional launcher step "Smooth movies": Zakuro recompiles the game with 3dsrecomp
+   (~10 minutes, Zig downloaded by Zakuro if no C compiler). Measured 2026-12-15: opening movie,
+   1800 frames, 83 s interpreted vs 7.5 s recompiled. If Zakuro has no command line for it, the
+   launcher opens Zakuro's library with instructions, or our fork adds `--recompile`.
 2. Images: `.g1t`/texture codecs, redraw recipes for every texture with lettering.
 3. Subtitles: Zakuro fork feature, upstream PR, transcription and SRT files.
 4. Release v0.4.0, then the language guide.

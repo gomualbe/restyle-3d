@@ -30,6 +30,10 @@ v0.1.0-preview was a technical preview that was never published. The package als
    FabStyle-English v0.9.5-beta by No-Check9467, 338 MB, downloaded from the author only when you
    choose it, or a local zip or folder) or Japanese, then press Play.
 3. **Controls and troubleshooting.** See `README.txt` inside the zip.
+4. **Smooth movies.** Cutscene movies can stutter because Zakuro interprets the game's code. Fix:
+   run `zakuro\zakuro.exe` with no game, pick the folder holding your dump and press Recompile on
+   FabStyle. It takes about ten minutes once and needs a C compiler, or lets Zakuro download Zig.
+   After that Zakuro uses the recompiled code by itself and movies run about ten times faster.
 
 ## Developers
 

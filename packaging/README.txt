@@ -90,6 +90,11 @@ The English download failed
 The game closed with an error
   Open zakuro.log in the data folder and read the last lines.
 
+Cutscene movies stutter or play slowly
+  Zakuro interprets the game's code. Run zakuro\zakuro.exe with no game, pick the folder holding
+  your dump and press Recompile on FabStyle. It takes about ten minutes once and needs a C compiler,
+  or lets Zakuro download Zig. After that movies run about ten times faster.
+
 Antivirus blocks the game
   Add an exception for the game folder.
 
