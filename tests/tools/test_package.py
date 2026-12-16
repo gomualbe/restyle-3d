@@ -153,6 +153,20 @@ def test_package_zakuro_layout(tmp_path):
             "llvm-mingw/x86_64-w64-mingw32/share/mingw32/COPYING.MinGW-w64-runtime.txt": b"X",
             "llvm-mingw/x86_64-w64-mingw32/share/mingw32/COPYING.winpthreads.txt": b"X",
             "llvm-mingw/x86_64-w64-mingw32/share/mingw32/COPYING.MinGW-w64.txt": b"X",
+            "llvm-mingw/x86_64-w64-mingw32/lib/libkernel32.a": b"A",
+            "llvm-mingw/i686-w64-mingw32/lib/libkernel32.a": b"A",
+            "llvm-mingw/LICENSE.TXT": b"LLVM",
+            "llvm-mingw/include/stdint.h": b"H",
+            "llvm-mingw/include/mshtml.idl": b"IDL",
+            "llvm-mingw/include/c++/v1/vector": b"H",
+            "llvm-mingw/lib/clang/23/include/stddef.h": b"H",
+            "llvm-mingw/lib/clang/23/lib/windows/libclang_rt.builtins-x86_64.a": b"A",
+            "llvm-mingw/lib/clang/23/lib/windows/libclang_rt.builtins-i386.a": b"A",
+            "llvm-mingw/lib/clang/23/lib/linux/libclang_rt.x.a": b"A",
+            "llvm-mingw/bin/clangd.exe": b"MZ",
+            **{f"llvm-mingw/bin/{n}": b"MZ" for n in pk.RECOMP_CC_BIN},
+            "3dsrecomp/bin/3dsrecomp.exe": b"MZ",
+            "3dsrecomp/LICENSE": b"RECOMP MIT",
         },
     )
     tools = make_tree(tmp_path / "tools", {"fabstyle_tools/__init__.py": b""})
@@ -175,6 +189,7 @@ def test_package_zakuro_layout(tmp_path):
                         ("mplus-rounded", "OFL-1.1", "OFL.txt"),
                         ("cpython-embed", "PSF-2.0", "LICENSE.txt"),
                         ("capstone", "BSD-3-Clause", "LICENSE.TXT"),
+                        ("3dsrecomp", "MIT", "LICENSE"),
                     )
                 ]
             }
@@ -217,14 +232,30 @@ def test_package_zakuro_layout(tmp_path):
         "README.txt",
         "LICENSE.txt",
         "THIRD_PARTY_NOTICES.txt",
+        "recomp/3dsrecomp.exe",
+        "recomp/LICENSE-3dsrecomp.txt",
+        "recomp/llvm-mingw/LICENSE.TXT",
+        "recomp/llvm-mingw/bin/clang.exe",
+        "recomp/llvm-mingw/bin/ld.lld.exe",
+        "recomp/llvm-mingw/include/stdint.h",
+        "recomp/llvm-mingw/lib/clang/23/include/stddef.h",
+        "recomp/llvm-mingw/lib/clang/23/lib/windows/libclang_rt.builtins-x86_64.a",
+        "recomp/llvm-mingw/x86_64-w64-mingw32/lib/libkernel32.a",
     ):
         assert (pkg / rel).exists(), rel
 
-    for rel in ("toolchain", "sdk", "zakuro/README.md"):
+    for rel in ("toolchain", "sdk", "zakuro/README.md",
+                "recomp/llvm-mingw/bin/clangd.exe",
+                "recomp/llvm-mingw/i686-w64-mingw32",
+                "recomp/llvm-mingw/include/c++",
+                "recomp/llvm-mingw/include/mshtml.idl",
+                "recomp/llvm-mingw/lib/clang/23/lib/linux",
+                "recomp/llvm-mingw/lib/clang/23/lib/windows/libclang_rt.builtins-i386.a"):
         assert not (pkg / rel).exists(), rel
 
     notices = (pkg / "THIRD_PARTY_NOTICES.txt").read_text(encoding="utf-8")
     assert "ZAKURO MIT" in notices
+    assert "RECOMP MIT" in notices
     assert "OFL TEXT" in notices
     assert "OFL-1.1" in notices
 

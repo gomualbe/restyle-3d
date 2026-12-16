@@ -33,10 +33,10 @@ instructions for smooth cutscene movies (recompile the game once in Zakuro, see 
    FabStyle-English v0.9.5-beta by No-Check9467, 338 MB, downloaded from the author only when you
    choose it, or a local zip or folder) or Japanese, then press Play.
 3. **Controls and troubleshooting.** See `README.txt` inside the zip.
-4. **Smooth movies.** Cutscene movies can stutter because Zakuro interprets the game's code. Fix:
-   run `zakuro\zakuro.exe` with no game, pick the folder holding your dump and press Recompile on
-   FabStyle. It takes about ten minutes once and needs a C compiler, or lets Zakuro download Zig.
-   After that Zakuro uses the recompiled code by itself and movies run about ten times faster.
+4. **Smooth movies.** After setup FabStyle builds the game's code once with the bundled
+   [3dsrecomp](https://github.com/fearkov/3dsrecomp) (MIT) and a trimmed llvm-mingw C compiler,
+   both in the `recomp` folder. It takes about four minutes and makes cutscene movies about ten
+   times faster. You can skip it; the game still runs, and FabStyle asks again on the next start.
 
 ## Developers
 

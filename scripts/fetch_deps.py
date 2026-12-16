@@ -11,6 +11,7 @@ import hashlib
 import json
 import os
 import shutil
+import subprocess
 import sys
 import urllib.request
 import zipfile
@@ -85,9 +86,42 @@ def download(url: str, part: Path) -> None:
         raise
 
 
+def fetch_cargo(entry: dict, dest: Path) -> Path:
+    """Build a Rust tool with cargo install from a pinned git revision into dest/bin.
+
+    Needs cargo (rustup) on PATH or in %USERPROFILE%\\.cargo\\bin. The marker holds the revision.
+    """
+    want = entry["rev"]
+    marker = dest / MARKER
+    if marker.exists() and marker.read_text(encoding="ascii").strip() == want:
+        return dest
+    cargo = shutil.which("cargo") or str(Path.home() / ".cargo" / "bin" / "cargo.exe")
+    staging = dest.parent / (dest.name + ".staging")
+    shutil.rmtree(staging, ignore_errors=True)
+    try:
+        cmd = [cargo, "install", "--git", entry["url"], "--rev", want, "--locked",
+               entry["crate"], "--root", str(staging)]
+        if subprocess.run(cmd).returncode != 0:
+            raise FetchError(f"{entry['name']}: cargo install failed")
+        for extra in (".crates.toml", ".crates2.json"):
+            (staging / extra).unlink(missing_ok=True)
+        if "license_src" in entry:
+            shutil.copy2(REPO / entry["license_src"], staging / entry["license_file"])
+        (staging / MARKER).write_text(want + "\n", encoding="ascii")
+        if dest.exists():
+            shutil.rmtree(dest)
+        staging.rename(dest)
+    except BaseException:
+        shutil.rmtree(staging, ignore_errors=True)
+        raise
+    return dest
+
+
 def fetch(entry: dict, dest: Path) -> Path:
     """Download, verify and extract one artifact into dest; returns dest."""
     dest = Path(dest)
+    if entry.get("kind") == "cargo":
+        return fetch_cargo(entry, dest)
     parent = dest.parent
     parent.mkdir(parents=True, exist_ok=True)
     want = entry["sha256"].lower()

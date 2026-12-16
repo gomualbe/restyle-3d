@@ -3,7 +3,7 @@
 Usage: python -I scripts/package.py --build build/win-mingw --out dist [--version X.Y.Z]
 
 Writes dist/FabStyle-v<ver>-Windows-x64/ (FabStyle.exe, README.txt, LICENSE.txt,
-THIRD_PARTY_NOTICES.txt, recomplauncher.json, zakuro/, fonts/, python/) and the matching
+THIRD_PARTY_NOTICES.txt, recomplauncher.json, zakuro/, fonts/, python/, recomp/) and the matching
 .zip next to it.
 Stdlib only. Run scripts/check_package.py on the result before shipping it.
 """
@@ -30,6 +30,13 @@ LLVM_EXTRAS = [
 ]
 
 IGNORE = shutil.ignore_patterns("__pycache__", "*.pyc", "*.egg-info")
+
+# The part of llvm-mingw that 3dsrecomp needs to build the smooth-movies library (x86_64 C only).
+RECOMP_CC_BIN = [
+    "clang.exe", "clang-23.exe", "ld.lld.exe", "llvm-ar.exe", "libLLVM-23.dll", "libclang-cpp.dll",
+    "libc++.dll", "libunwind.dll", "x86_64-w64-windows-gnu.cfg", "x86_64-pc-windows-gnu.cfg",
+    "mingw32-common.cfg",
+]
 
 
 @dataclass(frozen=True)
@@ -72,6 +79,28 @@ def assemble_python(src_embed: Path, tools: Path, capstone_pkg: Path, dst: Path)
     shutil.copytree(src_embed, dst, dirs_exist_ok=True)
     shutil.copytree(tools, dst / "fabstyle_tools", dirs_exist_ok=True, ignore=IGNORE)
     shutil.copytree(capstone_pkg, dst / "capstone", dirs_exist_ok=True, ignore=IGNORE)
+
+
+def assemble_recomp(tp: Path, dst: Path) -> None:
+    """recomp/3dsrecomp.exe plus recomp/llvm-mingw, cut down to the x86_64 C compiler."""
+    dst.mkdir(parents=True)
+    shutil.copy2(tp / "3dsrecomp" / "bin" / "3dsrecomp.exe", dst / "3dsrecomp.exe")
+    shutil.copy2(tp / "3dsrecomp" / "LICENSE", dst / "LICENSE-3dsrecomp.txt")
+    src, cc = tp / "llvm-mingw", dst / "llvm-mingw"
+    (cc / "bin").mkdir(parents=True)
+    for name in RECOMP_CC_BIN:
+        shutil.copy2(src / "bin" / name, cc / "bin" / name)
+    shutil.copy2(src / "LICENSE.TXT", cc / "LICENSE.TXT")
+    shutil.copytree(src / "include", cc / "include", ignore=shutil.ignore_patterns("c++", "*.idl"))
+    clang = src / "lib" / "clang"
+    for ver in clang.iterdir():
+        shutil.copytree(ver / "include", cc / "lib" / "clang" / ver.name / "include")
+        rt = cc / "lib" / "clang" / ver.name / "lib" / "windows"
+        rt.mkdir(parents=True)
+        for f in (ver / "lib" / "windows").glob("*x86_64*"):
+            shutil.copy2(f, rt / f.name)
+    for sub in ("lib", "share"):
+        shutil.copytree(src / "x86_64-w64-mingw32" / sub, cc / "x86_64-w64-mingw32" / sub)
 
 
 def build_notices(entries: list[dict], third_party: Path, llvm_root: Path) -> str:
@@ -158,6 +187,8 @@ def assemble(build: Path, out: Path, version: str, src: Sources) -> Path:
     assemble_python(
         tp / "cpython-embed", src.tools, tp / "capstone" / "capstone", pkg / "python"
     )
+
+    assemble_recomp(tp, pkg / "recomp")
 
     entries = json.loads(src.versions.read_text(encoding="utf-8"))["artifacts"]
     (pkg / "THIRD_PARTY_NOTICES.txt").write_text(

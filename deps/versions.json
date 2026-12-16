@@ -57,6 +57,17 @@
       "license": "OFL-1.1",
       "license_file": "OFL.txt",
       "license_src": "packaging/fonts/OFL.txt"
+    },
+    {
+      "name": "3dsrecomp",
+      "version": "0.1.0 (d143f2c)",
+      "kind": "cargo",
+      "url": "https://github.com/fearkov/3dsrecomp",
+      "rev": "d143f2c51834bd89f32c0ac79465f1855d7d6f8e",
+      "crate": "recomp3ds",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "license_src": "packaging/licenses/3dsrecomp-LICENSE.txt"
     }
   ]
 }

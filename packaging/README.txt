@@ -91,9 +91,10 @@ The game closed with an error
   Open zakuro.log in the data folder and read the last lines.
 
 Cutscene movies stutter or play slowly
-  Zakuro interprets the game's code. Run zakuro\zakuro.exe with no game, pick the folder holding
-  your dump and press Recompile on FabStyle. It takes about ten minutes once and needs a C compiler,
-  or lets Zakuro download Zig. After that movies run about ten times faster.
+  After setup FabStyle builds the game's code once for smooth movies (about four minutes, shown as
+  "Making movies smooth"). The compiler it needs is in the recomp folder. If you pressed Skip, or
+  the build failed, movies are slower; FabStyle asks again the next time it starts. The build log
+  is logs\recompile.log in the data folder.
 
 Antivirus blocks the game
   Add an exception for the game folder.
@@ -118,7 +119,7 @@ affiliated with, endorsed by, or sponsored by the rights holders.
 Italiano (riassunto)
 
 La v0.3.1 usa l'emulatore Zakuro incluso nel pacchetto.
-Filmati a scatti: apri zakuro\zakuro.exe senza gioco e premi Recompile su FabStyle (circa 10 minuti, una volta).
+Filmati fluidi: dopo la preparazione FabStyle compila da solo il codice del gioco, una volta (circa 4 minuti).
 Serve il proprio dump giapponese decrittato di CTR-P-AFVJ (.3ds o .cci).
 Il pacchetto non contiene dati di gioco.
 La patch inglese viene scaricata dall'autore solo se la scegli, oppure indichi una copia locale.

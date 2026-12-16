@@ -86,10 +86,14 @@ def test_versions_json_complete():
     data = json.loads((REPO / "deps" / "versions.json").read_text(encoding="utf-8"))
     entries = data["artifacts"] if isinstance(data, dict) else data
     names = {e["name"] for e in entries}
-    assert {"llvm-mingw", "sdl3", "imgui", "cpython-embed", "capstone", "zakuro", "mplus-rounded"} <= names
+    assert {"llvm-mingw", "sdl3", "imgui", "cpython-embed", "capstone", "zakuro", "mplus-rounded", "3dsrecomp"} <= names
     for e in entries:
-        assert REQUIRED <= set(e), e["name"]
-        assert re.fullmatch(r"[0-9a-f]{64}", e["sha256"]), e["name"]
+        if e.get("kind") == "cargo":  # built from a pinned git commit, not downloaded
+            assert REQUIRED - {"sha256"} | {"rev", "crate"} <= set(e), e["name"]
+            assert re.fullmatch(r"[0-9a-f]{40}", e["rev"]), e["name"]
+        else:
+            assert REQUIRED <= set(e), e["name"]
+            assert re.fullmatch(r"[0-9a-f]{64}", e["sha256"]), e["name"]
         assert e["license"] in ALLOWED, e["name"]
         assert e["url"].startswith("https://"), e["name"]
 
