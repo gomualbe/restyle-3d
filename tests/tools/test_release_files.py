@@ -92,8 +92,8 @@ def test_workflow_yaml_valid():
     assert windows["permissions"]["contents"] == "write", "windows job needs contents: write"
     assert windows["defaults"]["run"]["shell"] == "bash", "windows job should default to bash shell"
 
-    for name in ("linux", "macos"):
-        assert jobs[name]["if"] is False, f"{name} job must be disabled (if: false)"
+    assert jobs["linux"]["if"] is False, "linux job must be disabled (if: false)"
+    assert jobs["macos"]["runs-on"] == "macos-latest" and "if" not in jobs["macos"]
 
     runs = [s.get("run", "") for s in windows["steps"]]
 
@@ -175,7 +175,7 @@ def test_placeholder_presets_are_hidden_and_windows_presets_list():
     data = json.loads((REPO / "CMakePresets.json").read_text(encoding="utf-8"))
     by_name = {p["name"]: p for p in data["configurePresets"]}
 
-    for name in ("linux-x64", "macos-arm64", "macos-x64"):
+    for name in ("linux-x64", "macos-x64"):
         assert name in by_name, f"missing preset {name}"
         assert by_name[name].get("hidden") is True, f"{name} should be hidden"
         desc = str(by_name[name].get("description", "")).lower()
@@ -184,6 +184,12 @@ def test_placeholder_presets_are_hidden_and_windows_presets_list():
     for name in ("win-clang", "win-mingw"):
         assert name in by_name, f"missing preset {name}"
         assert by_name[name].get("hidden", False) is False, f"{name} should be visible"
+
+    mac = by_name["macos-arm64"]  # real preset, only offered on a Mac host
+    assert mac.get("hidden", False) is False
+    assert mac["condition"]["rhs"] == "Darwin"
+    assert mac["cacheVariables"]["CMAKE_OSX_ARCHITECTURES"] == "arm64"
+    assert mac["cacheVariables"]["FAB_LAUNCHER_ONLY"] == "ON"
 
     cmake = shutil.which("cmake")
     if cmake is None:

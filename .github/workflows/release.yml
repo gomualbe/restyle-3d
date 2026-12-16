@@ -1,9 +1,8 @@
 # Release workflow. Runs on pushed tags v* (for example v0.3.0) and on manual
 # workflow_dispatch. The release upload only runs for a tag ref, so a manual run builds,
 # tests and packages without publishing.
-# Only the Windows job is enabled. The Linux and macOS jobs are placeholders until their
-# platform sources exist (POSIX ProcessRunner, fault handler and memory per-platform sources,
-# the linux-x64 / macos-arm64 / macos-x64 presets, and a tar.gz or dmg packaging step).
+# The Windows job builds and publishes. The macOS job builds the launcher for Apple Silicon
+# (not packaged yet). The Linux job is a placeholder.
 name: release
 
 on:
@@ -93,10 +92,32 @@ jobs:
     steps:
       - run: echo "linux-x64 is not yet supported"
 
-  # Placeholder: enable when the POSIX ProcessRunner, fault handler and memory sources,
-  # the macos-arm64 and macos-x64 presets and a macOS packaging step exist.
+  # macOS Apple Silicon: builds the launcher (FabStyle.app) and its tests. Packaging comes later
+  # (docs: macOS plan, task 5); process tests are skipped until the POSIX runner exists (task 3).
   macos:
-    if: false
     runs-on: macos-latest
     steps:
-      - run: echo "macos is not yet supported"
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+
+      - name: Fetch SDL3 and ImGui
+        run: python scripts/fetch_deps.py --only sdl3,imgui
+
+      - name: Install Ninja
+        run: brew install ninja
+
+      - name: Configure, build
+        run: |
+          cmake --preset macos-arm64
+          cmake --build --preset macos-arm64
+
+      - name: Launcher tests
+        run: ./build/macos-arm64/launcher_tests -tce="process_runner_*,game_log_captures_process_output,wizard_game_error_shows_log"
+
+      - name: Check the app bundle
+        run: |
+          ls -R build/macos-arm64/FabStyle.app
+          plutil -lint build/macos-arm64/FabStyle.app/Contents/Info.plist

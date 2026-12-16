@@ -79,14 +79,6 @@ SettingsResult set_game_variant(SettingsContext& ctx, GameVariant v) {
     return SettingsResult::RestartRequired;
 }
 
-void set_overlay_guest_paused(GuestRunner& runner, bool open) {
-    if (open) {
-        runner.pause();
-    } else {
-        runner.resume();
-    }
-}
-
 SettingsResult set_video_size(SettingsContext& ctx, int width, int height) {
     if (!ctx.cfg) return SettingsResult::None;
     ctx.cfg->video.width  = std::clamp(width, 320, 7680);
