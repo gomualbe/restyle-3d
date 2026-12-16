@@ -74,8 +74,9 @@ jobs:
           The English patch (v0.9.5-beta, 338 MB) is downloaded from the author's release only with your consent,
           or you choose a local zip or folder: https://github.com/No-Check9467/FabStyle-English/releases/tag/v0.9.5-beta
 
-          Cutscene movies stutter? Open zakuro\zakuro.exe with no game, pick the folder holding your dump and
-          press Recompile on FabStyle (about ten minutes, once): movies then run about ten times faster.
+          Smooth cutscene movies: after setup the launcher builds the game's code once (about four minutes)
+          with the bundled 3dsrecomp (https://github.com/fearkov/3dsrecomp, MIT) and a trimmed llvm-mingw
+          C compiler. You can skip it; the game still runs and the launcher asks again next time.
 
           No game data included. You need your own decrypted Japanese dump (CTR-P-AFVJ).
           EOF

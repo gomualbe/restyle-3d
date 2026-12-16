@@ -1,7 +1,7 @@
 """Acceptance run for the packaged release.
 
 Usage:
-    python -I scripts/acceptance.py --zip dist/FabStyle-v0.3.1-Windows-x64.zip \
+    python -I scripts/acceptance.py --zip dist/FabStyle-v0.3.2-Windows-x64.zip \
         --rom "FabStyle (Japan).3ds" [--patch DIR] [--keep] [--dry-run]
 
 Unzips the package into a temp dir whose path has spaces and non-ASCII characters, then with a

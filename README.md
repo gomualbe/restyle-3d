@@ -12,12 +12,15 @@ Releases are published on GitHub: https://github.com/gomualbe/restyle-3d/release
 **v0.3.0** is the first playable release: it runs FabStyle with the bundled
 [Zakuro](https://github.com/fearkov/zakuro) emulator (v0.2.33, MIT), with a launcher that checks
 your dump and installs the English patch. Our own static-recompilation runtime is still in
-development and will replace Zakuro later. Windows x64 zip, about 31 MB. The earlier
+development and will replace Zakuro later. Windows x64 zip, about 31 MB (106 MB from v0.3.2, which adds the movie build tools). The earlier
 v0.1.0-preview was a technical preview that was never published. The package also ships
 `recomplauncher.json`, so it can be installed from [RecompLauncher](https://recomplauncher.com).
 
 **v0.3.1** is the first stable release: same game setup as v0.3.0 (no new setup needed), plus
 instructions for smooth cutscene movies (recompile the game once in Zakuro, see Players step 4).
+
+**v0.3.2** makes movies smooth by itself: after setup the launcher builds the game's code once
+(about four minutes) with the bundled 3dsrecomp and C compiler, no Zakuro steps needed.
 
 - Releases: https://github.com/gomualbe/restyle-3d/releases
 - Players: see the Players section below. Developers: see the Developers section below.
@@ -26,7 +29,7 @@ instructions for smooth cutscene movies (recompile the game once in Zakuro, see 
 
 1. **Download and unzip.** Get `FabStyle-v<version>-Windows-x64.zip` from the
    [Releases page](https://github.com/gomualbe/restyle-3d/releases) and extract it anywhere (about
-   79 MB unpacked); spaces and non-ASCII characters in the path are fine. Or install FabStyle from
+   390 MB unpacked); spaces and non-ASCII characters in the path are fine. Or install FabStyle from
    RecompLauncher.
 2. **Start `FabStyle.exe`** and follow the three steps: choose your own decrypted Japanese dump of
    CTR-P-AFVJ (`.3ds` or `.cci`; encrypted dumps are rejected), pick English (the patch
@@ -83,8 +86,8 @@ that adds or removes a chunk, run `scripts\build.cmd` a second time.
 ### Package and acceptance
 
     .venv\Scripts\python -I scripts\package.py --build build\win-mingw --out dist
-    .venv\Scripts\python -I scripts\check_package.py dist\FabStyle-v0.3.1-Windows-x64.zip
-    .venv\Scripts\python -I scripts\acceptance.py --zip dist\FabStyle-v0.3.1-Windows-x64.zip --rom "<dump.3ds>"
+    .venv\Scripts\python -I scripts\check_package.py dist\FabStyle-v0.3.2-Windows-x64.zip
+    .venv\Scripts\python -I scripts\acceptance.py --zip dist\FabStyle-v0.3.2-Windows-x64.zip --rom "<dump.3ds>"
 
 `acceptance.py` unpacks the zip into a temporary folder (with spaces and non-ASCII characters),
 runs the manifest's prepare command for Japanese and English with the packaged Python and a reduced

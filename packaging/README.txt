@@ -1,4 +1,4 @@
-FabStyle (Windows) v0.3.1
+FabStyle (Windows) v0.3.2
 
 This release runs the game with the bundled Zakuro emulator (v0.2.33, MIT license, by fearkov,
 https://github.com/fearkov/zakuro). Our own static recompilation runtime is still in development and
@@ -12,8 +12,9 @@ REQUIREMENTS
   Encrypted dumps are rejected. No game data is included in this package.
 - English patch (optional): FabStyle-English v0.9.5-beta, a 338 MB download from the author's GitHub
   release page. It is not included in the package.
-- Disk space: the zip is about 31 MB and unpacks to about 79 MB. The data folder can grow up to
-  about 400 MB with the English patch installed (the mods are about 380 MB), plus your save data.
+- Disk space: the zip is about 106 MB and unpacks to about 390 MB. The data folder can grow up to
+  about 440 MB with the English patch installed (the mods are about 380 MB, the movie build about
+  36 MB), plus your save data.
 
 FIRST RUN
 
@@ -118,7 +119,7 @@ affiliated with, endorsed by, or sponsored by the rights holders.
 
 Italiano (riassunto)
 
-La v0.3.1 usa l'emulatore Zakuro incluso nel pacchetto.
+La v0.3.2 usa l'emulatore Zakuro incluso nel pacchetto.
 Filmati fluidi: dopo la preparazione FabStyle compila da solo il codice del gioco, una volta (circa 4 minuti).
 Serve il proprio dump giapponese decrittato di CTR-P-AFVJ (.3ds o .cci).
 Il pacchetto non contiene dati di gioco.
