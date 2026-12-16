@@ -342,9 +342,11 @@ Command Wizard::on_process_exited(int code) {
             std::vector<fs::path> junk;
             for (fs::directory_iterator it(recompiled_dir(dirs_), ec), end; !ec && it != end; it.increment(ec)) {
                 const fs::path ext = it->path().extension();
-                if (it->is_regular_file(ec) && ext != ".dll" && ext != ".hints") junk.push_back(it->path());
+                if (it->is_regular_file(ec) && ext != ".dll" && ext != ".dylib" && ext != ".hints")
+                    junk.push_back(it->path());
             }
             for (const auto& f : junk) fs::remove(f, ec);
+            skip_recompile_ = true;  // never rebuild twice in one session, even if the check disagrees
             return advance();
         }
         skip_recompile_ = true;

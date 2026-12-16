@@ -862,6 +862,28 @@ TEST_CASE("wizard_recompile_success_writes_marker_and_cleans") {
     CHECK_FALSE(std::filesystem::exists(r / "a.o"));
 }
 
+TEST_CASE("wizard_recompile_success_keeps_dylib_no_loop") {
+    auto d = fresh_dirs("wizard-recompile-dylib-keep");
+    Wizard w(config_with(GameVariant::En), d);
+    w.set_recomp_version("v1");
+    REQUIRE(prepare_jp(w, d).kind == CommandKind::Recompile);
+    const auto r = Wizard::recompiled_dir(d);
+    for (const char* n : {"a.c", "x.dylib"}) write_text(r / n, "x");
+    CHECK(w.on_process_exited(0).kind == CommandKind::None);
+    CHECK(w.state() == LauncherState::Ready);
+    CHECK(std::filesystem::exists(r / "x.dylib"));
+    CHECK(w.recompiled_current());
+}
+
+TEST_CASE("wizard_recompile_success_without_library_does_not_loop") {
+    auto d = fresh_dirs("wizard-recompile-nolib");
+    Wizard w(config_with(GameVariant::En), d);
+    w.set_recomp_version("v1");
+    REQUIRE(prepare_jp(w, d).kind == CommandKind::Recompile);
+    CHECK(w.on_process_exited(0).kind == CommandKind::None);  // no library written
+    CHECK(w.state() == LauncherState::Ready);
+}
+
 TEST_CASE("wizard_prepare_skips_recompile_when_current") {
     auto d = fresh_dirs("wizard-recompile-current");
     write_text(d.root / "recompiled.txt", "v1\n");
