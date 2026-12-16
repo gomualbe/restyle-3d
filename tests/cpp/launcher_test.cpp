@@ -804,7 +804,7 @@ TEST_CASE("zakuro_settings_write_creates_file") {
     Config cfg;
     cfg.video.layout = ScreenLayout::Side;
     REQUIRE(write_zakuro_settings(dir, cfg));
-    std::ifstream in(dir / "zakuro-appdata" / "zakuro" / "settings.toml", std::ios::binary);
+    std::ifstream in(zakuro_appdata_dir(dir) / "zakuro" / "settings.toml", std::ios::binary);
     const std::string text((std::istreambuf_iterator<char>(in)), std::istreambuf_iterator<char>());
     CHECK(text.find("layout = \"side_by_side\"\n") != std::string::npos);
     in.close();
