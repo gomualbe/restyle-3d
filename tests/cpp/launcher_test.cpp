@@ -723,6 +723,7 @@ TEST_CASE("wizard_recompile_success_writes_marker_and_cleans") {
 TEST_CASE("wizard_prepare_skips_recompile_when_current") {
     auto d = fresh_dirs("wizard-recompile-current");
     write_text(d.root / "recompiled.txt", "v1\n");
+    write_text(Wizard::recompiled_dir(d) / "x.dll", "x");
     Wizard w(config_with(GameVariant::En), d);
     w.set_recomp_version("v1");
     CHECK(prepare_jp(w, d).kind == CommandKind::None);
@@ -767,6 +768,7 @@ TEST_CASE("wizard_skip_recompile_goes_ready") {
 TEST_CASE("wizard_launch_passes_recompiled_dir") {
     auto d = fresh_dirs("wizard-recompile-launch");
     write_text(d.root / "recompiled.txt", "v1\n");
+    write_text(Wizard::recompiled_dir(d) / "x.dll", "x");
     Wizard w(config_with(GameVariant::En), d);
     w.set_recomp_version("v1");
     REQUIRE(prepare_jp(w, d).kind == CommandKind::None);
@@ -812,4 +814,12 @@ TEST_CASE("argv_recompile") {
     CHECK(argv[1] == "build");
     CHECK(argv[2] == path_to_utf8(std::filesystem::path("C:/g/game.3ds")));
     CHECK(argv[3] == path_to_utf8(std::filesystem::path("C:/d/recompiled")));
+}
+
+TEST_CASE("wizard_marker_without_dll_triggers_recompile") {
+    auto d = fresh_dirs("wizard-recompile-no-dll");
+    write_text(d.root / "recompiled.txt", "v1\n");
+    Wizard w(config_with(GameVariant::En), d);
+    w.set_recomp_version("v1");
+    CHECK(prepare_jp(w, d).kind == CommandKind::Recompile);
 }

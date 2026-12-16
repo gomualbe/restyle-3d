@@ -268,7 +268,12 @@ bool Wizard::recompiled_current() const {
     std::string first;
     if (!f || !std::getline(f, first)) return false;
     if (!first.empty() && first.back() == '\r') first.pop_back();
-    return first == recomp_version_;
+    if (first != recomp_version_) return false;
+    // A marker without the library (deleted by hand or by a cleaner) means build again.
+    std::error_code ec;
+    for (fs::directory_iterator it(recompiled_dir(dirs_), ec), end; !ec && it != end; it.increment(ec))
+        if (it->path().extension() == ".dll") return true;
+    return false;
 }
 
 void Wizard::on_skip_recompile() {
