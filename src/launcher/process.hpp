@@ -2,12 +2,14 @@
 // Windows: CREATE_SUSPENDED + CREATE_NO_WINDOW, child assigned to a Job Object with
 // KILL_ON_JOB_CLOSE so the child and its grandchildren never outlive the runner.
 // Cancel = close the child's stdin (build.py --cancel-on-stdin-eof), then TerminateJobObject
-// after a grace period. Other platforms: TODO stub.
+// after a grace period. POSIX (macOS): posix_spawn with the child leading a new process group,
+// killed with killpg so grandchildren go too; cancel also closes stdin first.
 #pragma once
 
 #include <cstdint>
 #include <filesystem>
 #include <string>
+#include <utility>
 #include <vector>
 
 #ifdef _WIN32
@@ -24,8 +26,10 @@ public:
     ProcessRunner(const ProcessRunner&) = delete;
     ProcessRunner& operator=(const ProcessRunner&) = delete;
 
-    // argv[0] is the program. All strings are UTF-8. Returns false if the process did not start.
-    bool start(const std::vector<std::string>& argv, const std::filesystem::path& cwd = {});
+    // argv[0] is the program. All strings are UTF-8. env: NAME, VALUE pairs set (or replaced) for
+    // this child only. Returns false if the process did not start.
+    bool start(const std::vector<std::string>& argv, const std::filesystem::path& cwd = {},
+               const std::vector<std::pair<std::string, std::string>>& env = {});
 
     // Complete stdout lines available now, without "\n" or "\r\n". Never blocks.
     // After the process exits, the remaining output is still returned by later calls.
@@ -65,6 +69,9 @@ private:
     HANDLE pipe_ = nullptr;      // child stdout (read end)
     HANDLE stdin_wr_ = nullptr;  // child stdin (write end); closing it is the cancel signal
     HANDLE job_ = nullptr;
+#else
+    int out_fd_ = -1;  // child stdout+stderr (read end, non-blocking)
+    int in_fd_ = -1;   // child stdin (write end); closing it is the cancel signal
 #endif
 };
 

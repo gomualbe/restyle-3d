@@ -1,6 +1,8 @@
 // Written by qwen4-35b-a3b; newline-before-insert and the zakuro-appdata folder done by hand.
 #include "launcher/zakuro_settings.hpp"
 
+#include "platform/utf8path.hpp"
+
 #include <filesystem>
 #include <fstream>
 #include <sstream>
@@ -143,7 +145,19 @@ std::string merge_zakuro_settings(const std::string& toml, const Config& cfg) {
 }
 
 std::filesystem::path zakuro_appdata_dir(const std::filesystem::path& data_dir) {
+#ifdef __APPLE__
+    return data_dir / "zakuro-home" / "Library" / "Application Support";
+#else
     return data_dir / "zakuro-appdata";
+#endif
+}
+
+std::pair<std::string, std::string> zakuro_env(const std::filesystem::path& data_dir) {
+#ifdef __APPLE__
+    return {"HOME", path_to_utf8(data_dir / "zakuro-home")};
+#else
+    return {"APPDATA", path_to_utf8(data_dir / "zakuro-appdata")};
+#endif
 }
 
 bool write_zakuro_settings(const std::filesystem::path& data_dir, const Config& cfg) {

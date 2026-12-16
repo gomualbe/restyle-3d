@@ -16,6 +16,11 @@
 #ifdef _WIN32
 #include <windows.h>
 #include <shellapi.h>
+#else
+#include <csignal>
+#include <spawn.h>
+#include <unistd.h>
+extern char** environ;
 #endif
 
 #include "launcher/commands.hpp"
@@ -57,8 +62,12 @@ int helper_lines() {
     return 0;
 }
 
-int helper_args() {
-#ifdef _WIN32
+int helper_args(int argc, char** argv) {
+#ifndef _WIN32
+    std::puts(argv[argc - 1]);
+    std::fflush(stdout);
+#else
+    (void)argc; (void)argv;
     wchar_t* raw = ::GetCommandLineW();
     int argc_w = 0;
     if (wchar_t** argv_w = ::CommandLineToArgvW(raw, &argc_w)) {
@@ -79,6 +88,48 @@ int helper_args() {
 #endif
     return 0;
 }
+
+// Prints the value of the variable named by argv[2] (empty line when unset).
+int helper_env(int argc, char** argv) {
+#ifdef _WIN32
+    // Wide read: getenv would give the ANSI code page.
+    const wchar_t* w = argc >= 3 ? _wgetenv(fab::path_from_utf8(argv[2]).wstring().c_str()) : nullptr;
+    std::puts(w ? path_to_utf8(std::filesystem::path(w)).c_str() : "");
+#else
+    const char* v = argc >= 3 ? std::getenv(argv[2]) : nullptr;
+    std::puts(v ? v : "");
+#endif
+    std::fflush(stdout);
+    return 0;
+}
+
+// Runs to exit and collects every line, or gives up after 15 s.
+bool run_collect(ProcessRunner& r, std::vector<std::string>& got, int& code) {
+    const auto deadline = std::chrono::steady_clock::now() + std::chrono::seconds(15);
+    while (std::chrono::steady_clock::now() < deadline) {
+        for (auto& line : r.read_lines()) got.push_back(std::move(line));
+        if (r.try_wait(code)) {
+            for (auto& line : r.read_lines()) got.push_back(std::move(line));
+            return true;
+        }
+        std::this_thread::sleep_for(std::chrono::milliseconds(20));
+    }
+    return false;
+}
+
+#ifndef _WIN32
+bool pid_alive(unsigned long pid) { return ::kill(static_cast<pid_t>(pid), 0) == 0; }
+
+// Waits up to 5 s for pid to be gone (a killed grandchild is reaped by launchd/init).
+bool pid_gone_soon(unsigned long pid) {
+    const auto deadline = std::chrono::steady_clock::now() + std::chrono::seconds(5);
+    while (std::chrono::steady_clock::now() < deadline) {
+        if (!pid_alive(pid)) return true;
+        std::this_thread::sleep_for(std::chrono::milliseconds(20));
+    }
+    return false;
+}
+#endif
 
 }  // namespace
 
@@ -113,7 +164,7 @@ TEST_CASE("process_runner_reads_lines_incrementally") {
 }
 
 TEST_CASE("process_runner_unicode_args") {
-#ifdef _WIN32
+    {
     const std::string arg = "A\xc3\xa7\xc3\xa3o \xe6\x97\xa5\xe6\x9c\xac \xe2\x9c\x93";  // "Ação 日本 ✓"
     fab::ProcessRunner r;
     REQUIRE(r.start({g_self_exe, "--launcher-helper-args", arg}));
@@ -132,9 +183,37 @@ TEST_CASE("process_runner_unicode_args") {
 
     REQUIRE_EQ(got.size(), 1u);
     CHECK_EQ(got[0], arg);
-#else
-    MESSAGE("unicode argv round-trip is Windows-only");
-#endif
+    }
+}
+
+TEST_CASE("process_runner_env_override") {
+    const std::string value = "caf\xc3\xa9 /x y";  // "café /x y"
+    ProcessRunner r;
+    REQUIRE(r.start({g_self_exe, "--launcher-helper-env", "FAB_TEST_VAR"}, {}, {{"FAB_TEST_VAR", value}}));
+    std::vector<std::string> got; int code = -1;
+    REQUIRE(run_collect(r, got, code));
+    CHECK_EQ(code, 0);
+    REQUIRE_EQ(got.size(), 1u);
+    CHECK_EQ(got[0], value);
+    // Our own environment is unchanged.
+    CHECK(std::getenv("FAB_TEST_VAR") == nullptr);
+}
+
+TEST_CASE("process_runner_path_with_space_and_accent") {
+    // The program itself lives in a folder like "~/Library/Application Support/caf\xc3\xa9".
+    const auto dir = make_temp_root("sp") / fab::path_from_utf8("Application Support caf\xc3\xa9");
+    std::error_code ec;
+    std::filesystem::create_directories(dir, ec);
+    const auto copy = dir / std::filesystem::path(g_self_exe).filename();
+    std::filesystem::copy_file(g_self_exe, copy, std::filesystem::copy_options::overwrite_existing, ec);
+    REQUIRE_FALSE(ec);
+    ProcessRunner r;
+    REQUIRE(r.start({path_to_utf8(copy), "--launcher-helper-args", "a b"}, dir));
+    std::vector<std::string> got; int code = -1;
+    REQUIRE(run_collect(r, got, code));
+    CHECK_EQ(code, 0);
+    REQUIRE_EQ(got.size(), 1u);
+    CHECK_EQ(got[0], "a b");
 }
 
 TEST_CASE("parse_progress_line_decodes_json_escapes") {
@@ -230,6 +309,19 @@ TEST_CASE("process_runner_destructor_kills_child") {
         h = OpenProcess(SYNCHRONIZE, FALSE, static_cast<DWORD>(r.pid())); REQUIRE(h != nullptr);
     }
     CHECK(WaitForSingleObject(h, 5000) == WAIT_OBJECT_0); CloseHandle(h);
+#else
+    unsigned long pid = 0;
+    {
+        ProcessRunner r; REQUIRE(r.start({g_self_exe, "--launcher-helper-sleep"}));
+        bool ready = false; auto dl = std::chrono::steady_clock::now() + std::chrono::seconds(15);
+        while (!ready && std::chrono::steady_clock::now() < dl) {
+            for (auto& ln : r.read_lines()) if (ln == "ready") ready = true;
+            if (!ready) std::this_thread::sleep_for(std::chrono::milliseconds(20));
+        }
+        REQUIRE(ready);
+        pid = r.pid();
+    }
+    CHECK(pid_gone_soon(pid));
 #endif
 }
 
@@ -246,6 +338,22 @@ TEST_CASE("process_runner_stop_kills_after_grace") {
     int code = 0; bool done = false; dl = std::chrono::steady_clock::now() + std::chrono::seconds(10);
     while (!done && std::chrono::steady_clock::now() < dl) { done = r.try_wait(code); if (!done) std::this_thread::sleep_for(std::chrono::milliseconds(20)); }
     REQUIRE(done); CHECK(std::chrono::steady_clock::now() - t0 < std::chrono::seconds(10)); CHECK(!r.running());
+#else
+    ProcessRunner r; REQUIRE(r.start({g_self_exe, "--launcher-helper-sleep"}));
+    {
+        bool ready = false; auto dl = std::chrono::steady_clock::now() + std::chrono::seconds(15);
+        while (!ready && std::chrono::steady_clock::now() < dl) {
+            for (auto& ln : r.read_lines()) if (ln == "ready") ready = true;
+            if (!ready) std::this_thread::sleep_for(std::chrono::milliseconds(20));
+        }
+        REQUIRE(ready);
+    }
+    const auto t0 = std::chrono::steady_clock::now(); r.stop(300);
+    std::vector<std::string> rest; int code = 0;
+    REQUIRE(run_collect(r, rest, code));
+    CHECK(std::chrono::steady_clock::now() - t0 < std::chrono::seconds(10));
+    CHECK(!r.running());
+    CHECK(code == 128 + SIGKILL);
 #endif
 }
 
@@ -261,6 +369,19 @@ TEST_CASE("process_runner_kill_takes_grandchild_too") {
     REQUIRE(ready); REQUIRE(gpid != 0);
     HANDLE gh = OpenProcess(SYNCHRONIZE, FALSE, static_cast<DWORD>(gpid)); REQUIRE(gh != nullptr);
     r.kill_now(3000); CHECK(WaitForSingleObject(gh, 5000) == WAIT_OBJECT_0); CloseHandle(gh);
+#else
+    ProcessRunner r; REQUIRE(r.start({g_self_exe, "--launcher-helper-spawn"}));
+    unsigned long gpid = 0; bool ready = false;
+    auto dl = std::chrono::steady_clock::now() + std::chrono::seconds(15);
+    while ((!ready || !gpid) && std::chrono::steady_clock::now() < dl) {
+        for (auto& ln : r.read_lines()) { if (ln == "ready") ready = true; else if (ln.rfind("grandchild=", 0) == 0) gpid = std::stoul(ln.substr(11)); }
+        if (!gpid || !ready) std::this_thread::sleep_for(std::chrono::milliseconds(20));
+    }
+    REQUIRE(ready); REQUIRE(gpid != 0);
+    CHECK(pid_alive(gpid));
+    r.kill_now(3000);
+    CHECK(!r.running());
+    CHECK(pid_gone_soon(gpid));
 #endif
 }
 
@@ -282,12 +403,33 @@ TEST_CASE("progress_log_path_round_trips_utf8_for_display") {
     CHECK(path_to_utf8(path_from_utf8(log)) == log);
 }
 
+#ifndef _WIN32
+int helper_sleep() {
+    std::fputs("ready\n", stdout); std::fflush(stdout);
+    std::this_thread::sleep_for(std::chrono::seconds(60));
+    return 0;
+}
+
+int helper_spawn(const char* self) {
+    char* args[] = {const_cast<char*>(self), const_cast<char*>("--launcher-helper-sleep"), nullptr};
+    pid_t pid = 0;
+    if (posix_spawn(&pid, self, nullptr, nullptr, args, environ) != 0) return 1;
+    std::printf("grandchild=%lu\n", static_cast<unsigned long>(pid));
+    std::fputs("ready\n", stdout); std::fflush(stdout);
+    std::this_thread::sleep_for(std::chrono::seconds(60));
+    return 0;
+}
+#endif
+
 int main(int argc, char** argv) {
     if (argc >= 2 && std::strcmp(argv[1], "--launcher-helper-lines") == 0) return helper_lines();
-    if (argc >= 2 && std::strcmp(argv[1], "--launcher-helper-args") == 0) return helper_args();
-#ifdef _WIN32
+    if (argc >= 2 && std::strcmp(argv[1], "--launcher-helper-args") == 0) return helper_args(argc, argv);
+    if (argc >= 2 && std::strcmp(argv[1], "--launcher-helper-env") == 0) return helper_env(argc, argv);
     if (argc >= 2 && std::strcmp(argv[1], "--launcher-helper-sleep") == 0) return helper_sleep();
+#ifdef _WIN32
     if (argc >= 2 && std::strcmp(argv[1], "--launcher-helper-spawn") == 0) return helper_spawn();
+#else
+    if (argc >= 2 && std::strcmp(argv[1], "--launcher-helper-spawn") == 0) return helper_spawn(argv[0]);
 #endif
     g_self_exe = std::filesystem::absolute(argv[0]).string();
     doctest::Context ctx(argc, argv);
@@ -822,4 +964,18 @@ TEST_CASE("wizard_marker_without_dll_triggers_recompile") {
     Wizard w(config_with(GameVariant::En), d);
     w.set_recomp_version("v1");
     CHECK(prepare_jp(w, d).kind == CommandKind::Recompile);
+}
+
+TEST_CASE("zakuro_env_points_at_our_folder") {
+    const std::filesystem::path data = fab::path_from_utf8("/d/Fab Style");
+    const auto env = zakuro_env(data);
+#ifdef __APPLE__
+    CHECK_EQ(env.first, "HOME");
+    CHECK_EQ(env.second, path_to_utf8(data / "zakuro-home"));
+    CHECK_EQ(zakuro_appdata_dir(data), data / "zakuro-home" / "Library" / "Application Support");
+#else
+    CHECK_EQ(env.first, "APPDATA");
+    CHECK_EQ(env.second, path_to_utf8(data / "zakuro-appdata"));
+    CHECK_EQ(zakuro_appdata_dir(data), data / "zakuro-appdata");
+#endif
 }

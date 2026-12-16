@@ -132,13 +132,12 @@ void start_command(App& app, const Command& c) {
         // A failed write only leaves Zakuro's previous settings.
         if (app.proc_is_game) write_zakuro_settings(app.paths.data, app.wiz->config());
         bool started = false;
-#ifdef _WIN32
         if (app.proc_is_game) {
-            // Zakuro reads %APPDATA%\zakuro\settings.toml: point it at our own folder for this child only.
+            std::vector<std::string> game_argv = argv;
+#ifdef _WIN32
+            // Not built here (skipped or failed): code the player recompiled in their own Zakuro.
             wchar_t old[32768];
             const DWORD n = GetEnvironmentVariableW(L"APPDATA", old, 32768);
-            std::vector<std::string> game_argv = argv;
-            // Not built here (skipped or failed): code the player recompiled in their own Zakuro.
             const bool has_recomp = std::find(argv.begin(), argv.end(), "--recompiled") != argv.end();
             if (!has_recomp && n > 0 && n < 32768) {
                 const std::filesystem::path recomp = std::filesystem::path(old) / "3dsrecomp";
@@ -148,23 +147,25 @@ void start_command(App& app, const Command& c) {
                     game_argv.push_back(path_to_utf8(recomp));
                 }
             }
-            SetEnvironmentVariableW(L"APPDATA", zakuro_appdata_dir(app.paths.data).wstring().c_str());
-            started = app.proc->start(game_argv);
-            SetEnvironmentVariableW(L"APPDATA", (n > 0 && n < 32768) ? old : nullptr);
+#endif
+            // Zakuro reads its settings.toml from the user folder: point it at our own folder for
+            // this child only, so the player's own Zakuro settings stay untouched.
+            started = app.proc->start(game_argv, {}, {zakuro_env(app.paths.data)});
         } else if (cmd.kind == CommandKind::Recompile) {
-            // 3dsrecomp finds its C compiler in PATH: put the shipped llvm-mingw first for this child.
             app.game_log.open(app.paths.data / "logs" / "recompile.log",
                               "=== 3dsrecomp build: " + path_to_utf8(cmd.path) + " ===");
-            static wchar_t old_path[32767];
-            const DWORD n = GetEnvironmentVariableW(L"PATH", old_path, 32767);
-            std::wstring path = app.paths.cc_bin.wstring();
-            if (n > 0 && n < 32767) path += L";" + std::wstring(old_path);
-            SetEnvironmentVariableW(L"PATH", path.c_str());
-            started = app.proc->start(argv);
-            SetEnvironmentVariableW(L"PATH", (n > 0 && n < 32767) ? old_path : nullptr);
-        } else
+#ifdef _WIN32
+            // 3dsrecomp finds its C compiler in PATH: put the shipped llvm-mingw first for this child.
+            const wchar_t* old_path = _wgetenv(L"PATH");
+            std::string path = path_to_utf8(app.paths.cc_bin);
+            if (old_path && *old_path) path += ";" + path_to_utf8(std::filesystem::path(old_path));
+            started = app.proc->start(argv, {}, {{"PATH", path}});
+#else
+            started = app.proc->start(argv);  // macOS: Apple's clang from the Command Line Tools
 #endif
-        started = app.proc->start(argv);
+        } else {
+            started = app.proc->start(argv);
+        }
         if (started) {
             if (app.proc_is_game) {
                 app.game_log.open(app.paths.data / "logs" / "game.log",
