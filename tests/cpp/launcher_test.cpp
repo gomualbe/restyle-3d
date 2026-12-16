@@ -133,7 +133,7 @@ TEST_CASE("process_runner_unicode_args") {
     REQUIRE_EQ(got.size(), 1u);
     CHECK_EQ(got[0], arg);
 #else
-    SUCCEED("unicode argv round-trip is Windows-only");
+    MESSAGE("unicode argv round-trip is Windows-only");
 #endif
 }
 
