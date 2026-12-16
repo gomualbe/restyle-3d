@@ -9,6 +9,7 @@
 #include <string>
 #include <system_error>
 #include <utility>
+#include <vector>
 
 namespace fab {
 namespace fs = std::filesystem;
@@ -163,7 +164,51 @@ bool parse_progress_line(const std::string& line, Progress& out) {
 }
 
 std::string progress_title(CommandKind k) {
-    return k == CommandKind::Prepare ? "Setting up the game" : "Working...";
+    switch (k) {
+        case CommandKind::Prepare:   return "Setting up the game";
+        case CommandKind::Recompile: return "Making movies smooth (a few minutes, once)";
+        default:                     return "Working...";
+    }
+}
+
+// Recompile step below written by qwen4-35b-a3b; malformed "compiled" lines falling back to plain
+// messages and collecting files before deleting them done by hand.
+namespace {
+bool parse_count(const std::string& s, std::size_t& pos, long long& v) {
+    const std::size_t start = pos;
+    while (pos < s.size() && s[pos] >= '0' && s[pos] <= '9' && pos - start < 12) ++pos;
+    if (pos == start) return false;
+    v = std::stoll(s.substr(start, pos - start));
+    return true;
+}
+}  // namespace
+
+bool parse_recompile_line(const std::string& line, Progress& out) {
+    out = Progress{};
+    if (line.find_first_not_of(" \t\r\n") == std::string::npos) return false;
+
+    const std::string compiled = "compiled ";
+    if (line.compare(0, compiled.size(), compiled) == 0) {
+        std::size_t pos = compiled.size();
+        long long n = 0, m = 0;
+        if (parse_count(line, pos, n) && line.compare(pos, 4, " of ") == 0 &&
+            (pos += 4, parse_count(line, pos, m)) && m > 0) {
+            out.phase = "compile";
+            out.progress = static_cast<double>(n) / static_cast<double>(m);
+            out.message = "Compiled " + std::to_string(n) + " of " + std::to_string(m) + " parts";
+            return true;
+        }
+    }
+    if (line.compare(0, 6, "built ") == 0) {
+        out.phase = "done";
+        out.progress = 1.0;
+        out.message = "Done";
+        return true;
+    }
+    out.phase = "recompile";
+    out.progress = -1.0;
+    out.message = line;
+    return true;
 }
 
 Wizard::Wizard(Config cfg, DataDirs dirs)
@@ -208,8 +253,29 @@ Command Wizard::advance() {
         state_ = LauncherState::ChoosePatch;
         return {};
     }
+    if (!recomp_version_.empty() && !skip_recompile_ && !recompiled_current()) {
+        state_ = LauncherState::Preparing;
+        active_ = CommandKind::Recompile;
+        return Command{CommandKind::Recompile, rom(), {}, recompiled_dir(dirs_), {}};
+    }
     state_ = LauncherState::Ready;
     return {};
+}
+
+bool Wizard::recompiled_current() const {
+    if (recomp_version_.empty()) return false;
+    std::ifstream f(dirs_.root / "recompiled.txt");
+    std::string first;
+    if (!f || !std::getline(f, first)) return false;
+    if (!first.empty() && first.back() == '\r') first.pop_back();
+    return first == recomp_version_;
+}
+
+void Wizard::on_skip_recompile() {
+    if (active_ != CommandKind::Recompile) return;
+    skip_recompile_ = true;
+    active_ = CommandKind::None;
+    state_ = LauncherState::Ready;
 }
 
 Command Wizard::on_dump_chosen(const fs::path& r) {
@@ -252,7 +318,33 @@ void Wizard::on_progress(const Progress& p) {
 Command Wizard::on_process_exited(int code) {
     if (!busy()) return {};
 
+    const CommandKind was = active_;
     active_ = CommandKind::None;
+
+    if (was == CommandKind::Recompile) {
+        pending_error_.clear();
+        if (code == 0) {
+            {
+                std::ofstream marker(dirs_.root / "recompiled.txt", std::ios::binary);
+                marker << recomp_version_ << "\n";
+            }
+            // Keep only the library and its hints; the C sources and objects are ~160 MB.
+            std::error_code ec;
+            std::vector<fs::path> junk;
+            for (fs::directory_iterator it(recompiled_dir(dirs_), ec), end; !ec && it != end; it.increment(ec)) {
+                const fs::path ext = it->path().extension();
+                if (it->is_regular_file(ec) && ext != ".dll" && ext != ".hints") junk.push_back(it->path());
+            }
+            for (const auto& f : junk) fs::remove(f, ec);
+            return advance();
+        }
+        skip_recompile_ = true;
+        state_ = LauncherState::Error;
+        error_ = "Making movies smooth failed (code " + std::to_string(code) +
+                 "). The game still runs, with slower movies.";
+        log_ = dirs_.root / "logs" / "recompile.log";
+        return {};
+    }
 
     std::string msg = pending_error_.empty()
                           ? "process exited with code " + std::to_string(code)
@@ -279,6 +371,10 @@ Command Wizard::launch_command() const {
     if (cfg_.video.window_mode != WindowMode::Windowed) extra.push_back("--fullscreen");
     extra.push_back("--scale");
     extra.push_back(std::to_string(cfg_.video.scale));
+    if (recompiled_current()) {
+        extra.push_back("--recompiled");
+        extra.push_back(path_to_utf8(recompiled_dir(dirs_)));
+    }
     return Command{CommandKind::Launch, rom(), {}, {}, std::move(extra)};
 }
 

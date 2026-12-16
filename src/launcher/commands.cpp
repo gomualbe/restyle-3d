@@ -33,6 +33,9 @@ std::vector<std::string> command_argv(const Command& c, const LauncherPaths& p) 
             return argv;
         }
 
+        case CommandKind::Recompile:
+            return {path_to_utf8(p.recomp), "build", path_to_utf8(c.path), path_to_utf8(c.from)};
+
         case CommandKind::Launch: {
             std::vector<std::string> argv{
                 path_to_utf8(p.zakuro),

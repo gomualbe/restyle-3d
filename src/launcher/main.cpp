@@ -8,6 +8,7 @@
 #include <cstdint>
 #include <cstdio>
 #include <cstring>
+#include <algorithm>
 #include <filesystem>
 #include <map>
 #include <memory>
@@ -137,8 +138,9 @@ void start_command(App& app, const Command& c) {
             wchar_t old[32768];
             const DWORD n = GetEnvironmentVariableW(L"APPDATA", old, 32768);
             std::vector<std::string> game_argv = argv;
-            // Until the launcher builds it itself (plan task 3): code recompiled in the player's Zakuro.
-            if (n > 0 && n < 32768) {
+            // Not built here (skipped or failed): code the player recompiled in their own Zakuro.
+            const bool has_recomp = std::find(argv.begin(), argv.end(), "--recompiled") != argv.end();
+            if (!has_recomp && n > 0 && n < 32768) {
                 const std::filesystem::path recomp = std::filesystem::path(old) / "3dsrecomp";
                 std::error_code ec;
                 if (std::filesystem::exists(recomp / "0004000000071D00.dll", ec)) {
@@ -149,6 +151,17 @@ void start_command(App& app, const Command& c) {
             SetEnvironmentVariableW(L"APPDATA", zakuro_appdata_dir(app.paths.data).wstring().c_str());
             started = app.proc->start(game_argv);
             SetEnvironmentVariableW(L"APPDATA", (n > 0 && n < 32768) ? old : nullptr);
+        } else if (cmd.kind == CommandKind::Recompile) {
+            // 3dsrecomp finds its C compiler in PATH: put the shipped llvm-mingw first for this child.
+            app.game_log.open(app.paths.data / "logs" / "recompile.log",
+                              "=== 3dsrecomp build: " + path_to_utf8(cmd.path) + " ===");
+            static wchar_t old_path[32767];
+            const DWORD n = GetEnvironmentVariableW(L"PATH", old_path, 32767);
+            std::wstring path = app.paths.cc_bin.wstring();
+            if (n > 0 && n < 32767) path += L";" + std::wstring(old_path);
+            SetEnvironmentVariableW(L"PATH", path.c_str());
+            started = app.proc->start(argv);
+            SetEnvironmentVariableW(L"PATH", (n > 0 && n < 32767) ? old_path : nullptr);
         } else
 #endif
         started = app.proc->start(argv);
@@ -186,6 +199,13 @@ void pump_process(App& app) {
             continue;
         }
         Progress p;
+        if (app.wiz->active_command() == CommandKind::Recompile) {
+            app.game_log.append(line);
+            if (!parse_recompile_line(line, p)) continue;
+            if (p.progress < 0.0) p.progress = app.wiz->progress().progress;  // plain message: keep the bar
+            app.wiz->on_progress(p);
+            continue;
+        }
         if (parse_progress_line(line, p)) app.wiz->on_progress(p);
     }
     if (!exited) return;
@@ -194,6 +214,10 @@ void pump_process(App& app) {
     app.proc.reset();
     app.proc_is_game = false;
     app.proc_cancelled = false;
+    if (app.game_log.is_open() && !was_game) {
+        app.game_log.append("=== 3dsrecomp exited with code " + std::to_string(code) + " ===");
+        app.game_log.close();
+    }
     if (cancelled) { start_queued(app); return; }  // the wizard already moved on
 
     Command next{};
@@ -236,7 +260,8 @@ void handle_action(App& app, UiAction a) {
                 app.proc_cancelled = true;
                 app.proc->stop();  // closes the child's stdin; the job is killed after the grace period
             }
-            app.wiz->on_cancel();
+            if (app.wiz->active_command() == CommandKind::Recompile) app.wiz->on_skip_recompile();
+            else app.wiz->on_cancel();
             break;
         case UiAction::Play: start_command(app, app.wiz->on_play()); break;
         case UiAction::OpenSettings: app.settings_open = true; app.settings_tab = SettingsTab::Video; break;
@@ -368,7 +393,10 @@ UiAction draw_progress(const Wizard& w, const Fonts& f) {
 
         if (!w.log_path().empty()) dim_wrapped(("Log: " + path_to_utf8(w.log_path())).c_str());
 
-        if (soft_button("Cancel", -FLT_MIN)) act = UiAction::Cancel;
+        const bool recompiling = w.active_command() == CommandKind::Recompile;
+        if (recompiling) dim_wrapped("You can skip this: the game runs anyway, with slower movies. "
+                                     "FabStyle asks again next time.");
+        if (soft_button(recompiling ? "Skip" : "Cancel", -FLT_MIN)) act = UiAction::Cancel;
     }
     end_card();
     return act;
@@ -470,9 +498,16 @@ int main(int argc, char** argv) {
     app->paths.python = path_arg("--python", exe_dir / "python" / "python.exe");
     app->paths.zakuro = path_arg("--zakuro", exe_dir / "zakuro" / "zakuro.exe");
     app->paths.data = dirs.root;
+    app->paths.recomp = path_arg("--recomp", exe_dir / "recomp" / "3dsrecomp.exe");
+    app->paths.cc_bin = path_arg("--cc-bin", exe_dir / "recomp" / "llvm-mingw" / "bin");
     app->config_file = dirs.config_file;
     app->notices_dir = exe_dir;
     app->wiz = std::make_unique<fab::Wizard>(cfg, dirs);
+    {
+        std::error_code ec;
+        // Bump when zakuro.exe or 3dsrecomp.exe change: players rebuild once.
+        if (fs::is_regular_file(app->paths.recomp, ec)) app->wiz->set_recomp_version("zakuro-0.2.33+3dsrecomp-d143f2c");
+    }
 
     if (!SDL_Init(SDL_INIT_VIDEO | SDL_INIT_GAMEPAD)) {
         fab::show_startup_error(std::string("SDL_Init failed: ") + SDL_GetError());

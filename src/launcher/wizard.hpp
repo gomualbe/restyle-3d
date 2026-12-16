@@ -4,6 +4,7 @@
 
 #include <filesystem>
 #include <string>
+#include <utility>
 #include <vector>
 
 #include "platform/config.hpp"
@@ -19,13 +20,14 @@ struct PatchChoice {
     std::filesystem::path from;  // PatchKind::From only
 };
 
-enum class CommandKind { None, Prepare, Launch };
+enum class CommandKind { None, Prepare, Launch, Recompile };
 struct Command {
     CommandKind kind = CommandKind::None;
     std::filesystem::path path;      // the ROM (Prepare and Launch)
     std::string variant;             // Prepare: "jp" or "en"
     std::filesystem::path from;      // Prepare: local patch zip or folder, empty to download
     std::vector<std::string> extra;  // Launch: extra Zakuro flags
+    // Recompile: path = the ROM, from = the output folder (<data>/recompiled)
 };
 
 // One stdout line of fabstyle_tools.build, already decoded from JSON to UTF-8 strings.
@@ -44,6 +46,10 @@ std::string progress_title(CommandKind kind);
 
 // Parses one JSON object line. Returns false when the line is not an object with a "phase" string.
 bool parse_progress_line(const std::string& line, Progress& out);
+
+// One stdout line of 3dsrecomp build: "compiled N of M" -> phase "compile" with progress N/M,
+// "built ..." -> phase "done", anything else -> phase "recompile" with progress -1. False when blank.
+bool parse_recompile_line(const std::string& line, Progress& out);
 
 class Wizard {
 public:
@@ -79,6 +85,14 @@ public:
     // Prepare cancelled by the user: back to the language choice.
     void on_cancel();
 
+    // Smooth movies: the version of the shipped Zakuro + 3dsrecomp; empty turns the step off.
+    void set_recomp_version(std::string v) { recomp_version_ = std::move(v); }
+    // Skip button while the recompile runs (the caller stops the child): Ready for this session.
+    void on_skip_recompile();
+    // <data>/recompiled.txt holds the current recomp version.
+    bool recompiled_current() const;
+    static std::filesystem::path recompiled_dir(const DataDirs& d) { return d.root / "recompiled"; }
+
     // The dump chosen by the player (empty when none).
     std::filesystem::path rom() const;
 
@@ -97,6 +111,8 @@ private:
     std::filesystem::path log_;
     Progress progress_;
     std::string pending_error_;               // message from an "error" progress line
+    std::string recomp_version_;              // empty: no smooth-movies step
+    bool skip_recompile_ = false;             // skipped or failed in this session
 };
 
 }  // namespace fab

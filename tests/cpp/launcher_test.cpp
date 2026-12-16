@@ -668,3 +668,148 @@ TEST_CASE("zakuro_settings_write_creates_file") {
     in.close();
     std::filesystem::remove_all(dir);
 }
+
+// Smooth-movies recompile step (drafted by qwen4-35b-a3b, rewritten by hand: helper and flow fixed).
+static std::string read_all(const std::filesystem::path& p) {
+    std::ifstream f(p, std::ios::binary);
+    return std::string((std::istreambuf_iterator<char>(f)), std::istreambuf_iterator<char>());
+}
+
+// Dump + Japanese + prepare exit 0; returns the command that follows the prepare.
+static Command prepare_jp(Wizard& w, const DataDirs& d) {
+    const auto rom = d.root / "game.3ds";
+    touch(rom);
+    w.on_dump_chosen(rom);
+    w.on_patch_choice(PatchChoice{PatchKind::Japanese, {}});
+    write_marker(d, "jp");
+    return w.on_process_exited(0);
+}
+
+static void write_text(const std::filesystem::path& p, const char* text) {
+    std::filesystem::create_directories(p.parent_path());
+    std::ofstream(p, std::ios::binary) << text;
+}
+
+TEST_CASE("wizard_prepare_then_recompile_when_missing") {
+    auto d = fresh_dirs("wizard-recompile-missing");
+    Wizard w(config_with(GameVariant::En), d);
+    w.set_recomp_version("v1");
+    const Command c = prepare_jp(w, d);
+    CHECK(c.kind == CommandKind::Recompile);
+    CHECK(c.path == d.root / "game.3ds");
+    CHECK(c.from == Wizard::recompiled_dir(d));
+    CHECK(w.state() == LauncherState::Preparing);
+    CHECK(w.active_command() == CommandKind::Recompile);
+}
+
+TEST_CASE("wizard_recompile_success_writes_marker_and_cleans") {
+    auto d = fresh_dirs("wizard-recompile-success");
+    Wizard w(config_with(GameVariant::En), d);
+    w.set_recomp_version("v1");
+    REQUIRE(prepare_jp(w, d).kind == CommandKind::Recompile);
+    const auto r = Wizard::recompiled_dir(d);
+    for (const char* n : {"a.c", "a.o", "x.dll", "x.hints"}) write_text(r / n, "x");
+
+    CHECK(w.on_process_exited(0).kind == CommandKind::None);
+    CHECK(w.state() == LauncherState::Ready);
+    CHECK(w.recompiled_current());
+    CHECK(read_all(d.root / "recompiled.txt") == "v1\n");
+    CHECK(std::filesystem::exists(r / "x.dll"));
+    CHECK(std::filesystem::exists(r / "x.hints"));
+    CHECK_FALSE(std::filesystem::exists(r / "a.c"));
+    CHECK_FALSE(std::filesystem::exists(r / "a.o"));
+}
+
+TEST_CASE("wizard_prepare_skips_recompile_when_current") {
+    auto d = fresh_dirs("wizard-recompile-current");
+    write_text(d.root / "recompiled.txt", "v1\n");
+    Wizard w(config_with(GameVariant::En), d);
+    w.set_recomp_version("v1");
+    CHECK(prepare_jp(w, d).kind == CommandKind::None);
+    CHECK(w.state() == LauncherState::Ready);
+}
+
+TEST_CASE("wizard_stale_marker_triggers_recompile") {
+    auto d = fresh_dirs("wizard-recompile-stale");
+    write_text(d.root / "recompiled.txt", "v0\n");
+    Wizard w(config_with(GameVariant::En), d);
+    w.set_recomp_version("v1");
+    CHECK(prepare_jp(w, d).kind == CommandKind::Recompile);
+}
+
+TEST_CASE("wizard_recompile_failure_sets_error_no_marker") {
+    auto d = fresh_dirs("wizard-recompile-failure");
+    Wizard w(config_with(GameVariant::En), d);
+    w.set_recomp_version("v1");
+    REQUIRE(prepare_jp(w, d).kind == CommandKind::Recompile);
+
+    CHECK(w.on_process_exited(1).kind == CommandKind::None);
+    CHECK(w.state() == LauncherState::Error);
+    CHECK(w.error().find("Making movies smooth failed") != std::string::npos);
+    CHECK(w.log_path() == d.root / "logs" / "recompile.log");
+    CHECK_FALSE(std::filesystem::exists(d.root / "recompiled.txt"));
+    CHECK(w.start().kind == CommandKind::None);  // Back: no retry in this session
+    CHECK(w.state() == LauncherState::Ready);
+}
+
+TEST_CASE("wizard_skip_recompile_goes_ready") {
+    auto d = fresh_dirs("wizard-recompile-skip");
+    Wizard w(config_with(GameVariant::En), d);
+    w.set_recomp_version("v1");
+    REQUIRE(prepare_jp(w, d).kind == CommandKind::Recompile);
+    w.on_skip_recompile();
+    CHECK(w.state() == LauncherState::Ready);
+    CHECK_FALSE(w.busy());
+    const Command play = w.on_play();
+    CHECK(std::find(play.extra.begin(), play.extra.end(), "--recompiled") == play.extra.end());
+}
+
+TEST_CASE("wizard_launch_passes_recompiled_dir") {
+    auto d = fresh_dirs("wizard-recompile-launch");
+    write_text(d.root / "recompiled.txt", "v1\n");
+    Wizard w(config_with(GameVariant::En), d);
+    w.set_recomp_version("v1");
+    REQUIRE(prepare_jp(w, d).kind == CommandKind::None);
+    const Command c = w.on_play();
+    REQUIRE(c.kind == CommandKind::Launch);
+    const auto it = std::find(c.extra.begin(), c.extra.end(), "--recompiled");
+    REQUIRE(it != c.extra.end());
+    REQUIRE(it + 1 != c.extra.end());
+    CHECK(*(it + 1) == path_to_utf8(Wizard::recompiled_dir(d)));
+}
+
+TEST_CASE("wizard_no_version_no_recompile") {
+    auto d = fresh_dirs("wizard-recompile-off");
+    Wizard w(config_with(GameVariant::En), d);
+    CHECK(prepare_jp(w, d).kind == CommandKind::None);
+    CHECK(w.state() == LauncherState::Ready);
+}
+
+TEST_CASE("parse_recompile_line_cases") {
+    Progress p;
+    REQUIRE(parse_recompile_line("compiled 12 of 77", p));
+    CHECK(p.phase == "compile");
+    CHECK(p.progress == doctest::Approx(12.0 / 77));
+    CHECK(p.message == "Compiled 12 of 77 parts");
+    REQUIRE(parse_recompile_line("built C:\\x\\a.dll in 231.9s", p));
+    CHECK(p.phase == "done");
+    CHECK(p.progress == doctest::Approx(1.0));
+    REQUIRE(parse_recompile_line("wrote 79 files", p));
+    CHECK(p.phase == "recompile");
+    CHECK(p.progress == doctest::Approx(-1.0));
+    CHECK(p.message == "wrote 79 files");
+    REQUIRE(parse_recompile_line("compiled x of 3", p));
+    CHECK(p.phase == "recompile");
+    CHECK_FALSE(parse_recompile_line("   ", p));
+}
+
+TEST_CASE("argv_recompile") {
+    LauncherPaths p;
+    p.recomp = "C:/r/3dsrecomp.exe";
+    Command c{CommandKind::Recompile, "C:/g/game.3ds", {}, "C:/d/recompiled", {}};
+    const auto argv = command_argv(c, p);
+    REQUIRE(argv.size() == 4);
+    CHECK(argv[1] == "build");
+    CHECK(argv[2] == path_to_utf8(std::filesystem::path("C:/g/game.3ds")));
+    CHECK(argv[3] == path_to_utf8(std::filesystem::path("C:/d/recompiled")));
+}
