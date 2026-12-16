@@ -23,6 +23,7 @@
 #include "launcher/process.hpp"
 #include "platform/utf8path.hpp"
 #include "launcher/wizard.hpp"
+#include "launcher/zakuro_settings.hpp"
 #include "platform/paths.hpp"
 #include "platform/config.hpp"
 
@@ -608,4 +609,62 @@ TEST_CASE("wizard_new_dump_drops_old_marker") {
     Wizard w2(w.config(), d);
     w2.start();
     CHECK(w2.state() == LauncherState::ChoosePatch);
+}
+
+// Zakuro settings merge (written by qwen4-35b-a3b).
+TEST_CASE("zakuro_settings_replaces_layout") {
+    Config cfg;
+    cfg.video.layout = ScreenLayout::Side;
+    cfg.video.filter = Filter::Linear;
+    cfg.audio.master = 80;
+    CHECK(merge_zakuro_settings("language = \"english\"\nlayout = \"stacked\"\nscale = 2\n", cfg) ==
+          "language = \"english\"\nlayout = \"side_by_side\"\nscale = 2\nfilter = \"smooth\"\nvolume = 0.8\nmute = false\n");
+}
+
+TEST_CASE("zakuro_settings_keeps_keys_section") {
+    Config cfg;
+    cfg.video.layout = ScreenLayout::TopOnly;
+    cfg.video.filter = Filter::Nearest;
+    cfg.audio.master = 0;
+    CHECK(merge_zakuro_settings("layout = \"stacked\"\n\n[keys]\na = \"KeyX\"\n", cfg) ==
+          "layout = \"top_only\"\n\nfilter = \"nearest\"\nvolume = 0\nmute = true\n[keys]\na = \"KeyX\"\n");
+}
+
+TEST_CASE("zakuro_settings_empty_file") {
+    Config cfg;
+    cfg.video.layout = ScreenLayout::Vertical;
+    cfg.video.filter = Filter::Linear;
+    cfg.audio.master = 100;
+    CHECK(merge_zakuro_settings("", cfg) == "layout = \"stacked\"\nfilter = \"smooth\"\nvolume = 1\nmute = false\n");
+}
+
+TEST_CASE("zakuro_settings_no_final_newline_and_crlf") {
+    Config cfg;
+    cfg.video.layout = ScreenLayout::Vertical;
+    cfg.video.filter = Filter::Linear;
+    cfg.audio.master = 50;
+    CHECK(merge_zakuro_settings("mute = true\r\nscale = 2", cfg) ==
+          "mute = false\r\nscale = 2\nlayout = \"stacked\"\nfilter = \"smooth\"\nvolume = 0.5\n");
+}
+
+TEST_CASE("zakuro_settings_drops_duplicates_and_ignores_similar_keys") {
+    Config cfg;
+    cfg.video.layout = ScreenLayout::LargeSmall;
+    cfg.video.filter = Filter::Linear;
+    cfg.audio.master = 80;
+    CHECK(merge_zakuro_settings("layout = \"a\"\nlayouts = 1\nlayout = \"b\"\n", cfg) ==
+          "layout = \"large_top\"\nlayouts = 1\nfilter = \"smooth\"\nvolume = 0.8\nmute = false\n");
+}
+
+TEST_CASE("zakuro_settings_write_creates_file") {
+    const auto dir = std::filesystem::temp_directory_path() / "fab_zakuro_settings_test";
+    std::filesystem::remove_all(dir);
+    Config cfg;
+    cfg.video.layout = ScreenLayout::Side;
+    REQUIRE(write_zakuro_settings(dir, cfg));
+    std::ifstream in(dir / "zakuro-appdata" / "zakuro" / "settings.toml", std::ios::binary);
+    const std::string text((std::istreambuf_iterator<char>(in)), std::istreambuf_iterator<char>());
+    CHECK(text.find("layout = \"side_by_side\"\n") != std::string::npos);
+    in.close();
+    std::filesystem::remove_all(dir);
 }

@@ -23,6 +23,7 @@
 #include "game/input.hpp"
 #include "launcher/commands.hpp"
 #include "launcher/game_log.hpp"
+#include "launcher/zakuro_settings.hpp"
 #include "launcher/process.hpp"
 #include "launcher/theme.hpp"
 #include "platform/utf8path.hpp"
@@ -127,7 +128,31 @@ void start_command(App& app, const Command& c) {
         app.proc = std::make_unique<ProcessRunner>();
         app.proc_is_game = (cmd.kind == CommandKind::Launch);
         app.proc_cancelled = false;
-        if (app.proc->start(argv)) {
+        // A failed write only leaves Zakuro's previous settings.
+        if (app.proc_is_game) write_zakuro_settings(app.paths.data, app.wiz->config());
+        bool started = false;
+#ifdef _WIN32
+        if (app.proc_is_game) {
+            // Zakuro reads %APPDATA%\zakuro\settings.toml: point it at our own folder for this child only.
+            wchar_t old[32768];
+            const DWORD n = GetEnvironmentVariableW(L"APPDATA", old, 32768);
+            std::vector<std::string> game_argv = argv;
+            // Until the launcher builds it itself (plan task 3): code recompiled in the player's Zakuro.
+            if (n > 0 && n < 32768) {
+                const std::filesystem::path recomp = std::filesystem::path(old) / "3dsrecomp";
+                std::error_code ec;
+                if (std::filesystem::exists(recomp / "0004000000071D00.dll", ec)) {
+                    game_argv.push_back("--recompiled");
+                    game_argv.push_back(path_to_utf8(recomp));
+                }
+            }
+            SetEnvironmentVariableW(L"APPDATA", zakuro_appdata_dir(app.paths.data).wstring().c_str());
+            started = app.proc->start(game_argv);
+            SetEnvironmentVariableW(L"APPDATA", (n > 0 && n < 32768) ? old : nullptr);
+        } else
+#endif
+        started = app.proc->start(argv);
+        if (started) {
             if (app.proc_is_game) {
                 app.game_log.open(app.paths.data / "logs" / "game.log",
                                   "=== Zakuro launch: " + path_to_utf8(cmd.path) + " ===");

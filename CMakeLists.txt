@@ -126,7 +126,7 @@ add_test(NAME settings_ui_tests COMMAND settings_ui_tests)
 
 # Launcher core: first-run wizard state machine and child process runner (no UI).
 add_library(fab_launcher_core STATIC src/launcher/wizard.cpp src/launcher/process.cpp
-  src/launcher/commands.cpp src/launcher/game_log.cpp)
+  src/launcher/commands.cpp src/launcher/game_log.cpp src/launcher/zakuro_settings.cpp)
 target_include_directories(fab_launcher_core PUBLIC src)
 target_link_libraries(fab_launcher_core PUBLIC fabstyle_platform)
 
