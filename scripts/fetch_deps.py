@@ -1,6 +1,9 @@
 """Fetch the pinned third-party artifacts listed in deps/versions.json into third_party/<name>/.
 
-Usage: .venv/Scripts/python -I scripts/fetch_deps.py [--only name,name,...] [--dest DIR]
+Usage: .venv/Scripts/python -I scripts/fetch_deps.py [--only name,...] [--platform P] [--dest DIR]
+
+An artifact's "platform" is "windows" (the default), "macos-arm64" or "any"; --platform (default:
+this machine) fetches that platform's artifacts plus the "any" ones.
 
 Each artifact is downloaded to a .part file, verified against its pinned SHA-256, extracted
 into a staging directory (single common archive root stripped) and renamed into place, so a
@@ -11,8 +14,10 @@ import hashlib
 import json
 import os
 import shutil
+import stat
 import subprocess
 import sys
+import tarfile
 import urllib.request
 import zipfile
 from pathlib import Path
@@ -61,12 +66,42 @@ def extract_zip(archive: Path, dest: Path) -> None:
                 raise ValueError(f"Zip slip detected: {name!r}")
 
             target.parent.mkdir(parents=True, exist_ok=True)
+            mode = info.external_attr >> 16
+            if stat.S_ISLNK(mode):  # unix symlink: the member's data is the link text
+                link = zf.read(info).decode("utf-8")
+                if os.path.isabs(link) or ".." in Path(link).parts:
+                    raise ValueError(f"Unsafe symlink: {name!r} -> {link!r}")
+                os.symlink(link, dest / stripped)
+                continue
             with zf.open(info) as src, open(target, "wb") as out:
                 while True:
                     chunk = src.read(65536)
                     if not chunk:
                         break
                     out.write(chunk)
+            if mode & 0o111:
+                os.chmod(target, os.stat(target).st_mode | 0o755)
+
+
+def extract_tar(archive: Path, dest: Path) -> None:
+    """Extract a .tar.gz, keeping symlinks and modes, with a single common root stripped."""
+    tmp = dest.parent / (dest.name + ".tar-tmp")
+    shutil.rmtree(tmp, ignore_errors=True)
+    try:
+        with tarfile.open(archive, "r:gz") as tf:
+            if hasattr(tarfile, "data_filter"):  # Python 3.12+ and security backports
+                tf.extractall(tmp, filter="data")
+            else:  # older Python: the archive's hash is already pinned; still refuse escapes
+                for m in tf.getmembers():
+                    if m.name.startswith("/") or ".." in Path(m.name).parts or (
+                            m.issym() and (m.linkname.startswith("/") or ".." in Path(m.linkname).parts)):
+                        raise ValueError(f"Unsafe tar member: {m.name!r}")
+                tf.extractall(tmp)
+        roots = list(tmp.iterdir())
+        src = roots[0] if len(roots) == 1 and roots[0].is_dir() else tmp
+        src.rename(dest)
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
 
 
 def download(url: str, part: Path) -> None:
@@ -95,7 +130,8 @@ def fetch_cargo(entry: dict, dest: Path) -> Path:
     marker = dest / MARKER
     if marker.exists() and marker.read_text(encoding="ascii").strip() == want:
         return dest
-    cargo = shutil.which("cargo") or str(Path.home() / ".cargo" / "bin" / "cargo.exe")
+    cargo = shutil.which("cargo") or str(Path.home() / ".cargo" / "bin" /
+                                         ("cargo.exe" if os.name == "nt" else "cargo"))
     staging = dest.parent / (dest.name + ".staging")
     shutil.rmtree(staging, ignore_errors=True)
     try:
@@ -132,7 +168,7 @@ def fetch(entry: dict, dest: Path) -> Path:
 
     url = entry["url"]
     kind = entry.get("kind", "archive")
-    if kind != "file" and not (url.endswith(".zip") or url.endswith(".whl")):
+    if kind != "file" and not url.endswith((".zip", ".whl", ".tar.gz")):
         raise FetchError(f"{entry['name']}: unsupported archive type: {url}")
 
     part = parent / (dest.name + ".download.part")
@@ -151,6 +187,8 @@ def fetch(entry: dict, dest: Path) -> Path:
         if kind == "file":
             staging.mkdir(parents=True)
             shutil.copy2(part, staging / url.rsplit("/", 1)[-1])
+        elif url.endswith(".tar.gz"):
+            extract_tar(part, staging)
         else:
             extract_zip(part, staging)
         if "license_src" in entry:
@@ -172,9 +210,18 @@ def load_entries() -> list:
     return data["artifacts"] if isinstance(data, dict) else data
 
 
+def host_platform() -> str:
+    return "macos-arm64" if sys.platform == "darwin" else "windows"
+
+
+def for_platform(entries: list, platform: str) -> list:
+    return [e for e in entries if e.get("platform", "windows") in (platform, "any")]
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--only", default="", help="comma-separated artifact names")
+    ap.add_argument("--platform", default=host_platform(), choices=["windows", "macos-arm64"])
     ap.add_argument("--dest", default=str(REPO / "third_party"))
     args = ap.parse_args(argv)
 
@@ -185,7 +232,7 @@ def main(argv=None) -> int:
         print(f"unknown artifact(s): {sorted(wanted - known)}", file=sys.stderr)
         return 2
     dest_root = Path(args.dest)
-    for entry in entries:
+    for entry in for_platform(entries, args.platform):
         if wanted and entry["name"] not in wanted:
             continue
         try:

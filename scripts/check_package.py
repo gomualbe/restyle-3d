@@ -74,6 +74,9 @@ def name_reasons(rel: str) -> list[str]:
     parts = rel.split("/")
 
     top = parts[0]
+    # macOS: the bundled tools live in FabStyle.app/Contents/Resources/<top>/...
+    if len(parts) > 3 and top.endswith(".app") and parts[1:3] == ["Contents", "Resources"]:
+        top = parts[3]
     last = parts[-1].lower()
 
     if top not in EXEMPT_TOP and any(

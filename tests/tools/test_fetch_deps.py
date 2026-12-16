@@ -120,3 +120,32 @@ def test_fetch_plain_file_with_repo_license(served, tmp_path, monkeypatch):
 
     assert (dest / "font.ttf").read_bytes() == b"TTF"
     assert (dest / "OFL.txt").read_text() == "OFL\n"
+
+
+def test_for_platform_picks_own_and_any():
+    fd = load_fetch_module()
+    es = [{"name": "w"}, {"name": "m", "platform": "macos-arm64"}, {"name": "a", "platform": "any"}]
+    assert [e["name"] for e in fd.for_platform(es, "windows")] == ["w", "a"]
+    assert [e["name"] for e in fd.for_platform(es, "macos-arm64")] == ["m", "a"]
+
+
+def test_fetch_extracts_tar_gz_strips_root(served, tmp_path):
+    import io
+    import tarfile
+    fd = load_fetch_module()
+    base, www = served
+    with tarfile.open(www / "py.tar.gz", "w:gz") as tf:
+        for name, data in (("python/bin/python3.13", b"exe"), ("python/LICENSE.txt", b"PSF")):
+            info = tarfile.TarInfo(name)
+            info.size, info.mode = len(data), 0o755
+            tf.addfile(info, io.BytesIO(data))
+    sha = hashlib.sha256((www / "py.tar.gz").read_bytes()).hexdigest()
+    dest = fd.fetch(entry_for(base, "py", sha, "py.tar.gz"), tmp_path / "tp" / "py")
+    assert (dest / "bin" / "python3.13").read_bytes() == b"exe"
+    assert (dest / "LICENSE.txt").exists()
+
+
+def test_mac_artifacts_are_pinned():
+    data = json.loads((REPO / "deps" / "versions.json").read_text(encoding="utf-8"))
+    mac = {e["name"] for e in data["artifacts"] if e.get("platform") == "macos-arm64"}
+    assert mac == {"zakuro-macos", "cpython-macos", "capstone-macos"}

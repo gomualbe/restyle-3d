@@ -541,10 +541,19 @@ int main(int argc, char** argv) {
     }
 
     auto app = std::make_unique<fab::App>();
+#ifdef __APPLE__
+    // exe_dir is FabStyle.app/Contents/Resources (SDL_GetBasePath inside a bundle).
+    app->paths.python = path_arg("--python", exe_dir / "python" / "bin" / "python3");
+    app->paths.zakuro = path_arg("--zakuro", exe_dir / "zakuro" / "Zakuro.app" / "Contents" / "MacOS" / "zakuro");
+    app->paths.recomp = path_arg("--recomp", exe_dir / "recomp" / "3dsrecomp");
+#else
     app->paths.python = path_arg("--python", exe_dir / "python" / "python.exe");
     app->paths.zakuro = path_arg("--zakuro", exe_dir / "zakuro" / "zakuro.exe");
+#endif
     app->paths.data = dirs.root;
+#ifndef __APPLE__
     app->paths.recomp = path_arg("--recomp", exe_dir / "recomp" / "3dsrecomp.exe");
+#endif
     app->paths.cc_bin = path_arg("--cc-bin", exe_dir / "recomp" / "llvm-mingw" / "bin");
     app->config_file = dirs.config_file;
     app->notices_dir = exe_dir;
