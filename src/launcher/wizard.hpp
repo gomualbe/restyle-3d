@@ -12,7 +12,7 @@
 
 namespace fab {
 
-enum class LauncherState { NeedDump, ChoosePatch, Preparing, Ready, Running, Error };
+enum class LauncherState { NeedDump, ChoosePatch, Preparing, Ready, Running, Error, NeedCompiler };
 
 enum class PatchKind { Download, From, Japanese };
 struct PatchChoice {
@@ -87,7 +87,11 @@ public:
 
     // Smooth movies: the version of the shipped Zakuro + 3dsrecomp; empty turns the step off.
     void set_recomp_version(std::string v) { recomp_version_ = std::move(v); }
-    // Skip button while the recompile runs (the caller stops the child): Ready for this session.
+    // macOS: false when Apple's compiler tools are missing; the recompile step then waits in
+    // NeedCompiler (install or skip) instead of starting. Call start() after a change.
+    void set_compiler_available(bool b) { compiler_available_ = b; }
+    // Skip button while the recompile runs (the caller stops the child) or in NeedCompiler:
+    // Ready for this session.
     void on_skip_recompile();
     // <data>/recompiled.txt holds the current recomp version.
     bool recompiled_current() const;
@@ -113,6 +117,7 @@ private:
     std::string pending_error_;               // message from an "error" progress line
     std::string recomp_version_;              // empty: no smooth-movies step
     bool skip_recompile_ = false;             // skipped or failed in this session
+    bool compiler_available_ = true;
 };
 
 }  // namespace fab

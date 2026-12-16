@@ -7,6 +7,7 @@
 #include <cfloat>
 #include <cstdint>
 #include <cstdio>
+#include <cstdlib>
 #include <cstring>
 #include <algorithm>
 #include <filesystem>
@@ -49,8 +50,21 @@ enum class UiAction {
     OpenSettings,
     OpenAbout,
     Quit,
-    Back
+    Back,
+    InstallCompiler,
+    CheckCompiler,
+    SkipMovies
 };
+
+// macOS: "xcode-select -p" fails until Apple's compiler tools are installed. Elsewhere the
+// shipped compiler is always there.
+bool compiler_tools_present() {
+#ifdef __APPLE__
+    return std::system("xcode-select -p >/dev/null 2>&1") == 0;
+#else
+    return true;
+#endif
+}
 
 struct DialogResult {
     UiAction action;
@@ -269,6 +283,19 @@ void handle_action(App& app, UiAction a) {
         case UiAction::OpenAbout: app.settings_open = true; app.settings_tab = SettingsTab::About; break;
         case UiAction::Quit: app.quit = true; break;
         case UiAction::Back: start_command(app, app.wiz->start()); break;
+        case UiAction::InstallCompiler:
+#ifdef __APPLE__
+            // Opens Apple's own installer window; we don't wait for it.
+            std::system("xcode-select --install >/dev/null 2>&1 &");
+#endif
+            break;
+        case UiAction::CheckCompiler:
+            app.wiz->set_compiler_available(compiler_tools_present());
+            start_command(app, app.wiz->start());
+            break;
+        case UiAction::SkipMovies:
+            app.wiz->on_skip_recompile();
+            break;
         case UiAction::None: break;
     }
 }
@@ -457,6 +484,23 @@ UiAction draw_error(const Wizard& w, const Fonts& f) {
     return act;
 }
 
+UiAction draw_need_compiler(const Fonts& f) {
+    header(f, 3);
+
+    UiAction act = UiAction::None;
+    if (begin_card("cc", kCardWidth)) {
+        draw_title(f, "Smooth movies need Apple's compiler tools");
+        dim_wrapped("FabStyle builds the smooth movies once, on your Mac. That needs Apple's "
+                    "free compiler tools. Install them, then press Check again. Or skip: the "
+                    "game runs anyway, with slower movies.");
+        if (big_button("Install compiler tools", -FLT_MIN)) act = UiAction::InstallCompiler;
+        if (soft_button("Check again", -FLT_MIN)) act = UiAction::CheckCompiler;
+        if (soft_button("Skip", -FLT_MIN)) act = UiAction::SkipMovies;
+    }
+    end_card();
+    return act;
+}
+
 UiAction draw_screen(App& app) {
     if (!app.wiz) return UiAction::None;
     if (app.wiz->busy() && app.wiz->state() != LauncherState::Running)
@@ -468,6 +512,7 @@ UiAction draw_screen(App& app) {
         case LauncherState::Ready:       return draw_home(*app.wiz, app.fonts);
         case LauncherState::Running:     return draw_running(app.fonts);
         case LauncherState::Error:       return draw_error(*app.wiz, app.fonts);
+        case LauncherState::NeedCompiler: return draw_need_compiler(app.fonts);
     }
     return UiAction::None;
 }
@@ -508,6 +553,7 @@ int main(int argc, char** argv) {
         std::error_code ec;
         // Bump when zakuro.exe or 3dsrecomp.exe change: players rebuild once.
         if (fs::is_regular_file(app->paths.recomp, ec)) app->wiz->set_recomp_version("zakuro-0.2.33+3dsrecomp-d143f2c");
+        app->wiz->set_compiler_available(fab::compiler_tools_present());
     }
 
     if (!SDL_Init(SDL_INIT_VIDEO | SDL_INIT_GAMEPAD)) {

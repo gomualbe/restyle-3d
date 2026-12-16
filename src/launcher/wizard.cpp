@@ -254,6 +254,10 @@ Command Wizard::advance() {
         return {};
     }
     if (!recomp_version_.empty() && !skip_recompile_ && !recompiled_current()) {
+        if (!compiler_available_) {
+            state_ = LauncherState::NeedCompiler;
+            return {};
+        }
         state_ = LauncherState::Preparing;
         active_ = CommandKind::Recompile;
         return Command{CommandKind::Recompile, rom(), {}, recompiled_dir(dirs_), {}};
@@ -272,12 +276,12 @@ bool Wizard::recompiled_current() const {
     // A marker without the library (deleted by hand or by a cleaner) means build again.
     std::error_code ec;
     for (fs::directory_iterator it(recompiled_dir(dirs_), ec), end; !ec && it != end; it.increment(ec))
-        if (it->path().extension() == ".dll") return true;
+        if (it->path().extension() == ".dll" || it->path().extension() == ".dylib") return true;
     return false;
 }
 
 void Wizard::on_skip_recompile() {
-    if (active_ != CommandKind::Recompile) return;
+    if (active_ != CommandKind::Recompile && state_ != LauncherState::NeedCompiler) return;
     skip_recompile_ = true;
     active_ = CommandKind::None;
     state_ = LauncherState::Ready;

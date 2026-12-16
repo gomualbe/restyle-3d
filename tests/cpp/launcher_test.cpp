@@ -907,6 +907,42 @@ TEST_CASE("wizard_skip_recompile_goes_ready") {
     CHECK(std::find(play.extra.begin(), play.extra.end(), "--recompiled") == play.extra.end());
 }
 
+TEST_CASE("wizard_no_compiler_offers_install_or_skip") {
+    auto d = fresh_dirs("wizard-recompile-nocc");
+    Wizard w(config_with(GameVariant::En), d);
+    w.set_recomp_version("v1");
+    w.set_compiler_available(false);
+    CHECK(prepare_jp(w, d).kind == CommandKind::None);
+    CHECK(w.state() == LauncherState::NeedCompiler);
+    CHECK_FALSE(w.busy());
+
+    w.set_compiler_available(true);  // installed, then "Check again"
+    CHECK(w.start().kind == CommandKind::Recompile);
+    w.on_skip_recompile();
+    w.set_compiler_available(false);
+    CHECK(w.start().kind == CommandKind::None);
+    CHECK(w.state() == LauncherState::Ready);  // skipped: not asked again this session
+}
+
+TEST_CASE("wizard_no_compiler_skip_goes_ready") {
+    auto d = fresh_dirs("wizard-recompile-nocc-skip");
+    Wizard w(config_with(GameVariant::En), d);
+    w.set_recomp_version("v1");
+    w.set_compiler_available(false);
+    prepare_jp(w, d);
+    w.on_skip_recompile();
+    CHECK(w.state() == LauncherState::Ready);
+}
+
+TEST_CASE("wizard_dylib_counts_as_recompiled") {
+    auto d = fresh_dirs("wizard-recompile-dylib");
+    write_text(d.root / "recompiled.txt", "v1\n");
+    write_text(Wizard::recompiled_dir(d) / "x.dylib", "x");
+    Wizard w(config_with(GameVariant::En), d);
+    w.set_recomp_version("v1");
+    CHECK(w.recompiled_current());
+}
+
 TEST_CASE("wizard_launch_passes_recompiled_dir") {
     auto d = fresh_dirs("wizard-recompile-launch");
     write_text(d.root / "recompiled.txt", "v1\n");
