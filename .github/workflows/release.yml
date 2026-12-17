@@ -1,8 +1,9 @@
 # Release workflow. Runs on pushed tags v* (for example v0.3.0) and on manual
 # workflow_dispatch. The release upload only runs for a tag ref, so a manual run builds,
 # tests and packages without publishing.
-# The Windows job builds and publishes. The macOS job builds the launcher for Apple Silicon
-# (not packaged yet). The Linux job is a placeholder.
+# The Windows job builds and creates the release; the macOS job (Apple Silicon) waits for it and
+# uploads its zip to the same release. The Linux job is a placeholder.
+# Package version: the tag without "v", or CMakeLists.txt's version on a manual run.
 name: release
 
 on:
@@ -50,7 +51,9 @@ jobs:
 
       - name: Assemble and check the package
         run: |
-          VERSION="${GITHUB_REF_NAME#v}"
+          VERSION="$(sed -nE 's/.*project\(fabstyle.*VERSION ([0-9.]+).*/\1/p' CMakeLists.txt | head -1)"
+          if [[ "$GITHUB_REF" == refs/tags/v* ]]; then VERSION="${GITHUB_REF_NAME#v}"; fi
+          echo "VERSION=$VERSION" >> "$GITHUB_ENV"
           python -I scripts/package.py --build build/win-mingw --out dist --version "$VERSION"
           python -I scripts/check_package.py "dist/FabStyle-v${VERSION}-Windows-x64"
           python -I scripts/check_package.py "dist/FabStyle-v${VERSION}-Windows-x64.zip"
@@ -60,7 +63,6 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          VERSION="${GITHUB_REF_NAME#v}"
           cat > release-notes.md <<'EOF'
           FabStyle for Windows x64. The launcher checks your dump, installs the English patch if you want it,
           and runs the game with the bundled Zakuro emulator (https://github.com/fearkov/zakuro, MIT).
@@ -77,6 +79,12 @@ jobs:
           with the bundled 3dsrecomp (https://github.com/fearkov/3dsrecomp, MIT) and a trimmed llvm-mingw
           C compiler. You can skip it; the game still runs and the launcher asks again next time.
 
+          macOS (Apple Silicon, macOS 12 or later): FabStyle-v<version>-macOS-arm64.zip, uploaded a few
+          minutes after the Windows zip. The app is not notarized: after unzipping, run
+          xattr -dr com.apple.quarantine FabStyle.app in Terminal (or use Open Anyway in Privacy & Security).
+          The smooth-movies build uses Apple's compiler tools; if they are missing the launcher offers to
+          install them, or you can skip.
+
           No game data included. You need your own decrypted Japanese dump (CTR-P-AFVJ).
           EOF
           gh release create "$GITHUB_REF_NAME" \
@@ -92,10 +100,13 @@ jobs:
     steps:
       - run: echo "linux-x64 is not yet supported"
 
-  # macOS Apple Silicon: builds the launcher (FabStyle.app) and its tests. Packaging comes later
-  # (docs: macOS plan, task 5).
+  # macOS Apple Silicon: builds, tests and packages FabStyle.app; on a tag it uploads the zip to
+  # the release the Windows job created.
   macos:
+    needs: windows
     runs-on: macos-latest
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
 
@@ -128,7 +139,11 @@ jobs:
           python -m pytest -q tests/tools/test_package.py tests/tools/test_fetch_deps.py
 
       - name: Package
-        run: python -I scripts/package.py --platform macos-arm64 --build build/macos-arm64 --out dist
+        run: |
+          VERSION="$(sed -nE 's/.*project\(fabstyle.*VERSION ([0-9.]+).*/\1/p' CMakeLists.txt | head -1)"
+          if [[ "$GITHUB_REF" == refs/tags/v* ]]; then VERSION="${GITHUB_REF_NAME#v}"; fi
+          echo "VERSION=$VERSION" >> "$GITHUB_ENV"
+          python -I scripts/package.py --platform macos-arm64 --build build/macos-arm64 --out dist --version "$VERSION"
 
       - name: Bundled Python imports the tools
         run: |
@@ -142,3 +157,9 @@ jobs:
           name: FabStyle-macOS-arm64
           path: dist/FabStyle-*-macOS-arm64.zip
           if-no-files-found: error
+
+      - name: Upload to the release
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "$GITHUB_REF_NAME" "dist/FabStyle-v${VERSION}-macOS-arm64.zip"

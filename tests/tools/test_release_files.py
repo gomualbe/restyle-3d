@@ -93,7 +93,13 @@ def test_workflow_yaml_valid():
     assert windows["defaults"]["run"]["shell"] == "bash", "windows job should default to bash shell"
 
     assert jobs["linux"]["if"] is False, "linux job must be disabled (if: false)"
-    assert jobs["macos"]["runs-on"] == "macos-latest" and "if" not in jobs["macos"]
+    mac = jobs["macos"]
+    assert mac["runs-on"] == "macos-latest" and "if" not in mac
+    # The Windows job creates the release; the macOS job uploads to it, only for a tag.
+    assert mac["needs"] == "windows" and mac["permissions"]["contents"] == "write"
+    upload = [s for s in mac["steps"] if "gh release upload" in s.get("run", "")]
+    assert len(upload) == 1 and "refs/tags/v" in upload[0]["if"]
+    assert "macOS-arm64.zip" in upload[0]["run"]
 
     runs = [s.get("run", "") for s in windows["steps"]]
 
