@@ -53,6 +53,7 @@ class Sources:
     license: Path
     readme: Path
     manifest: Path | None = None
+    translations: Path | None = None  # translations/en, shipped inside fabstyle_tools
 
 
 def default_sources(repo: Path) -> Sources:
@@ -63,6 +64,7 @@ def default_sources(repo: Path) -> Sources:
         license=repo / "LICENSE",
         readme=repo / "packaging" / "README.txt",
         manifest=repo / "recomplauncher.json",
+        translations=repo / "translations" / "en",
     )
 
 
@@ -85,6 +87,12 @@ def assemble_python(src_embed: Path, tools: Path, capstone_pkg: Path, dst: Path)
     shutil.copytree(src_embed, dst, dirs_exist_ok=True)
     shutil.copytree(tools, dst / "fabstyle_tools", dirs_exist_ok=True, ignore=IGNORE)
     shutil.copytree(capstone_pkg, dst / "capstone", dirs_exist_ok=True, ignore=IGNORE)
+
+
+def copy_translations(translations: Path | None, fabstyle_tools: Path) -> None:
+    """Place translations/en where english.default_translations() finds it in a package."""
+    if translations is not None:
+        shutil.copytree(translations, fabstyle_tools / "translations" / "en", ignore=IGNORE)
 
 
 def assemble_recomp(tp: Path, dst: Path) -> None:
@@ -197,6 +205,7 @@ def assemble(build: Path, out: Path, version: str, src: Sources) -> Path:
     assemble_python(
         tp / "cpython-embed", src.tools, tp / "capstone" / "capstone", pkg / "python"
     )
+    copy_translations(src.translations, pkg / "python" / "fabstyle_tools")
 
     assemble_recomp(tp, pkg / "recomp")
 
@@ -242,6 +251,7 @@ def assemble_macos(build: Path, out: Path, version: str, src: Sources) -> Path:
     # site-packages stays on sys.path under python -I (only the user site is dropped).
     site = next(py.glob("lib/python3.*/site-packages"))
     shutil.copytree(src.tools, site / "fabstyle_tools", ignore=IGNORE)
+    copy_translations(src.translations, site / "fabstyle_tools")
     shutil.copytree(tp / "capstone-macos" / "capstone", site / "capstone", ignore=IGNORE)
 
     recomp = res / "recomp"

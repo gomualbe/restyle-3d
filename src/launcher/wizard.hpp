@@ -102,7 +102,7 @@ public:
 
 private:
     bool rom_present() const;
-    bool prepared() const;  // <data>/prepared-0.3.0 names the configured variant
+    bool prepared() const;  // <data>/prepared-0.4.0 names the configured variant
     bool save();
     Command advance();
     Command launch_command() const;

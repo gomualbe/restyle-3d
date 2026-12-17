@@ -28,7 +28,7 @@ def test_manifest_shape():
     assert args[args.index("--rom") + 1] == "{input:game}"
     assert args[args.index("--data") + 1] == "{data}"
 
-    assert prepare["done"] == ["{data}/prepared-0.3.0"]
+    assert prepare["done"] == ["{data}/prepared-0.4.0"]
 
     start = manifest["start"]
     assert start["program"] == ["zakuro/zakuro.exe"]

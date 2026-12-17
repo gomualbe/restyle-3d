@@ -15,7 +15,7 @@ namespace fab {
 namespace fs = std::filesystem;
 namespace {
 
-const char* const kPrepared = "prepared-0.3.0";  // written by fabstyle_tools.build prepare
+const char* const kPrepared = "prepared-0.4.0";  // written by fabstyle_tools.build prepare
 
 std::string variant_name(GameVariant v) { return v == GameVariant::Jp ? "jp" : "en"; }
 

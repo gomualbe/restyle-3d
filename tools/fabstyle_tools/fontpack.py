@@ -10,7 +10,6 @@ import struct
 import zlib
 from pathlib import Path
 
-from . import ncsd, romfs
 
 FONT_PATH = "/UI/font.g1t"
 FONT_SHA256 = "612ddbe65e05c553287d20dab3a9ba1e5e26273c49cde6fff80aca3fb47a7056"
@@ -93,18 +92,3 @@ def write_pack(g1t: bytes, textures_dir: Path) -> list[Path]:
         written.append(dest)
     return written
 
-
-def read_romfs_file(rom: Path, path: str) -> bytes:
-    """One RomFS file of a decrypted dump."""
-    with open(rom, "rb") as f:
-        ncch = ncsd.open_ncch(f)
-        for name, off, size in romfs.iter_files(f, ncch.romfs_offset):
-            if name == path:
-                f.seek(off)
-                return f.read(size)
-    raise ValueError(f"{path} is not in the dump")
-
-
-def install_from_rom(rom: Path, title_dir: Path) -> list[Path]:
-    """Write the font pack for this dump into title_dir/textures."""
-    return write_pack(read_romfs_file(rom, FONT_PATH), title_dir / "textures")

@@ -3,7 +3,7 @@ from pathlib import Path
 
 import pytest
 
-from fabstyle_tools import build, extract, fontpack, patch
+from fabstyle_tools import build, english, extract
 
 
 def run(capsys, *argv):
@@ -17,7 +17,7 @@ def ok_dump(monkeypatch):
     """Accept every dump so tests never touch a real ROM."""
     monkeypatch.setattr(extract, "check_dump", lambda rom: None)
     calls = []
-    monkeypatch.setattr(fontpack, "install_from_rom", lambda rom, title_dir: calls.append((rom, title_dir)) or [])
+    monkeypatch.setattr(english, "build", lambda rom, tr, mods, emit: calls.append((rom, tr, mods)))
     return calls
 
 
@@ -31,41 +31,6 @@ def test_prepare_japanese_writes_marker_and_removes_mods(tmp_path, ok_dump, caps
     assert not (tmp_path / "d" / "mods" / build.TITLE).exists()
 
 
-def test_prepare_english_calls_run_patch_download(tmp_path, ok_dump, capsys, monkeypatch):
-    """--english downloads the patch and records no source path."""
-    recorded = {}
-
-    def fake_run_patch(data, *, download, src=None, emit=None):
-        recorded["download"] = download
-        recorded["src"] = src
-        return data / "mods" / build.TITLE
-
-    monkeypatch.setattr(patch, "run_patch", fake_run_patch)
-    rc, _ = run(capsys, "prepare", "--rom", str(tmp_path / "g.3ds"), "--data", str(tmp_path / "d"), "--english")
-    assert rc == 0
-    assert recorded["download"] is True
-    assert recorded["src"] is None
-    assert (tmp_path / "d" / build.PREPARED).read_text(encoding="utf-8") == "en\n"
-
-
-def test_prepare_patch_from_passes_source(tmp_path, ok_dump, capsys, monkeypatch):
-    """--patch-from hands the local patch file to run_patch."""
-    z = tmp_path / "fab.zip"
-    z.write_bytes(b"zip")
-    recorded = {}
-
-    def fake_run_patch(data, *, download, src=None, emit=None):
-        recorded["download"] = download
-        recorded["src"] = src
-        return data / "mods" / build.TITLE
-
-    monkeypatch.setattr(patch, "run_patch", fake_run_patch)
-    rc, _ = run(capsys, "prepare", "--rom", str(tmp_path / "g.3ds"), "--data", str(tmp_path / "d"), "--patch-from", str(z))
-    assert rc == 0
-    assert recorded["download"] is False
-    assert recorded["src"] == z
-
-
 def test_prepare_bad_dump_wrong_input(tmp_path, monkeypatch, capsys):
     """An encrypted dump exits with code 2 and leaves no marker."""
 
@@ -76,20 +41,6 @@ def test_prepare_bad_dump_wrong_input(tmp_path, monkeypatch, capsys):
     rc, lines = run(capsys, "prepare", "--rom", str(tmp_path / "g.3ds"), "--data", str(tmp_path / "d"))
     assert rc == 2
     assert lines[-1] == "wrong-input game encrypted dump: decrypt it and try again"
-    assert not (tmp_path / "d" / build.PREPARED).exists()
-
-
-def test_prepare_failed_patch_leaves_no_marker(tmp_path, ok_dump, capsys, monkeypatch):
-    """A failing patch clears a stale marker before reporting the error."""
-
-    def boom(data, *, download, src=None, emit=None):
-        raise patch.PatchError("boom")
-
-    (tmp_path / "d").mkdir(parents=True)
-    (tmp_path / "d" / build.PREPARED).write_text("en\n", encoding="utf-8")
-    monkeypatch.setattr(patch, "run_patch", boom)
-    rc, _ = run(capsys, "prepare", "--rom", str(tmp_path / "g.3ds"), "--data", str(tmp_path / "d"), "--english")
-    assert rc == 1
     assert not (tmp_path / "d" / build.PREPARED).exists()
 
 
@@ -124,29 +75,37 @@ def test_prepare_wrong_input_with_non_ascii_path_exits_2(tmp_path, monkeypatch, 
     assert any(l.startswith("wrong-input game ") and "ファブ" in l for l in lines)
 
 
-def test_prepare_english_installs_font_pack(tmp_path, ok_dump, capsys, monkeypatch):
-    """The English prepare writes the font pack into the title's mods folder."""
-    monkeypatch.setattr(patch, "run_patch", lambda data, *, download, src=None, emit=None: None)
+def test_prepare_english_builds_into_mods(tmp_path, ok_dump, capsys):
+    """--english runs the English builder on the dump and writes the en marker."""
     rc, _ = run(capsys, "prepare", "--rom", str(tmp_path / "g.3ds"), "--data", str(tmp_path / "d"), "--english")
     assert rc == 0
-    assert ok_dump == [(tmp_path / "g.3ds", tmp_path / "d" / "mods" / build.TITLE)]
+    assert ok_dump == [(tmp_path / "g.3ds", english.default_translations(), tmp_path / "d" / "mods")]
+    assert (tmp_path / "d" / build.PREPARED).read_text(encoding="utf-8") == "en\n"
 
 
-def test_prepare_japanese_has_no_font_pack(tmp_path, ok_dump, capsys):
-    """The Japanese prepare leaves the font alone."""
+def test_prepare_japanese_does_not_build_english(tmp_path, ok_dump, capsys):
     rc, _ = run(capsys, "prepare", "--rom", str(tmp_path / "g.3ds"), "--data", str(tmp_path / "d"))
     assert rc == 0
     assert ok_dump == []
 
 
-def test_prepare_failed_font_pack_leaves_no_marker(tmp_path, ok_dump, capsys, monkeypatch):
-    """A font pack that cannot be written fails the prepare."""
-    monkeypatch.setattr(patch, "run_patch", lambda data, *, download, src=None, emit=None: None)
+def test_prepare_english_mismatch_exits_1_without_marker(tmp_path, ok_dump, capsys, monkeypatch):
+    """A dump of another revision fails cleanly: exit 1, no marker, a clear message."""
+    (tmp_path / "d").mkdir(parents=True)
+    (tmp_path / "d" / build.PREPARED).write_text("en\n", encoding="utf-8")
 
-    def boom(rom, title_dir):
-        raise ValueError("/UI/font.g1t is not in the dump")
+    def boom(rom, tr, mods, emit):
+        raise english.EnglishError("a.dat string 3 differs from the text it was translated from")
 
-    monkeypatch.setattr(fontpack, "install_from_rom", boom)
-    rc, _ = run(capsys, "prepare", "--rom", str(tmp_path / "g.3ds"), "--data", str(tmp_path / "d"), "--english")
-    assert rc != 0
+    monkeypatch.setattr(english, "build", boom)
+    rc, lines = run(capsys, "prepare", "--rom", str(tmp_path / "g.3ds"), "--data", str(tmp_path / "d"), "--english")
+    assert rc == 1
+    assert "a.dat string 3" in lines[-1]
     assert not (tmp_path / "d" / build.PREPARED).exists()
+
+
+def test_prepare_patch_options_are_gone(tmp_path, ok_dump, capsys):
+    with pytest.raises(SystemExit):
+        build.main(["prepare", "--rom", "g.3ds", "--data", str(tmp_path), "--patch-from", "x"])
+    with pytest.raises(SystemExit):
+        build.main(["patch", "--data", str(tmp_path), "--download"])

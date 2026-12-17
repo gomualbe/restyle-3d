@@ -203,6 +203,9 @@ def test_package_zakuro_layout(tmp_path):
     readme.write_text("# FabStyle\n", encoding="utf-8")
     manifest = tmp_path / "manifest.json"
     manifest.write_text(json.dumps({"version": "0.3.0"}), encoding="utf-8")
+    tr = tmp_path / "tr" / "en"
+    (tr / "msg").mkdir(parents=True)
+    (tr / "msg" / "a.json").write_text("{}", encoding="utf-8")
 
     pkg = pk.assemble(
         build,
@@ -215,10 +218,12 @@ def test_package_zakuro_layout(tmp_path):
             license=license_file,
             readme=readme,
             manifest=manifest,
+            translations=tr,
         ),
     )
 
     assert pkg.name == "FabStyle-v0.3.0-Windows-x64"
+    assert (pkg / "python/fabstyle_tools/translations/en/msg/a.json").exists()
 
     for rel in (
         "FabStyle.exe",
@@ -367,10 +372,13 @@ def test_package_macos_layout(tmp_path):
     versions.write_text(json.dumps({"artifacts": arts}), encoding="utf-8")
     (tmp_path / "LICENSE").write_text("FabStyle license\n", encoding="utf-8")
     (tmp_path / "README.txt").write_text("FabStyle\n", encoding="utf-8")
+    tr = tmp_path / "tr" / "en"
+    (tr / "msg").mkdir(parents=True)
+    (tr / "persondata.json").write_text("{}", encoding="utf-8")
 
     pkg = pk.assemble_macos(build, tmp_path / "out", "0.4.0", pk.Sources(
         third_party=tp, tools=tools / "fabstyle_tools", versions=versions,
-        license=tmp_path / "LICENSE", readme=tmp_path / "README.txt"))
+        license=tmp_path / "LICENSE", readme=tmp_path / "README.txt", translations=tr))
 
     assert pkg.name == "FabStyle-v0.4.0-macOS-arm64"
     res = "FabStyle.app/Contents/Resources/"
@@ -378,6 +386,7 @@ def test_package_macos_layout(tmp_path):
                 res + "zakuro/Zakuro.app/Contents/MacOS/zakuro", res + "zakuro/LICENSE",
                 res + "python/bin/python3.13",
                 res + "python/lib/python3.13/site-packages/fabstyle_tools/__init__.py",
+                res + "python/lib/python3.13/site-packages/fabstyle_tools/translations/en/persondata.json",
                 res + "python/lib/python3.13/site-packages/capstone/__init__.py",
                 res + "recomp/3dsrecomp", res + "recomp/LICENSE-3dsrecomp.txt",
                 res + "fonts/MPLUSRounded1c-Medium.ttf",

@@ -220,21 +220,14 @@ set(FAB_ASSETS "${CMAKE_SOURCE_DIR}/original_assets")
 set(FAB_MODS "${CMAKE_SOURCE_DIR}/mods")
 set(FAB_VAR_DIR "${CMAKE_BINARY_DIR}/generated/variants")
 set(FAB_TOOLS_PY "${CMAKE_SOURCE_DIR}/tools/fabstyle_tools/variants.py"
-                 "${CMAKE_SOURCE_DIR}/tools/fabstyle_tools/ips.py"
                  "${CMAKE_SOURCE_DIR}/tools/fabstyle_tools/extract.py")
 if(EXISTS "${FAB_ASSETS}/exefs/code.bin" AND EXISTS "${FAB_ASSETS}/exheader.json")
   foreach(v jp en)
-    if(v STREQUAL "en" AND NOT EXISTS "${FAB_MODS}/0004000000071D00/exefs/code.ips")
-      continue()
-    endif()
     set(G "${CMAKE_BINARY_DIR}/generated/${v}")
     set(GEN_ARGS -DVARIANT=${v} -DPY=${FABSTYLE_PYTHON} -DASSETS=${FAB_ASSETS} -DMODS=${FAB_MODS}
         -DVAR_DIR=${FAB_VAR_DIR} -DOUT=${G} -DSRC=${CMAKE_SOURCE_DIR})
     set(GEN_DEPS ${FABSTYLE_RECOMP_PY} ${FAB_TOOLS_PY} ${CMAKE_SOURCE_DIR}/cmake/generate.cmake
                  "${FAB_ASSETS}/exefs/code.bin")
-    if(v STREQUAL "en")
-      list(APPEND GEN_DEPS "${FAB_MODS}/0004000000071D00/exefs/code.ips")
-    endif()
     if(NOT EXISTS "${G}/manifest.json")
       execute_process(COMMAND ${CMAKE_COMMAND} ${GEN_ARGS} -P ${CMAKE_SOURCE_DIR}/cmake/generate.cmake
                       RESULT_VARIABLE gen_rc)

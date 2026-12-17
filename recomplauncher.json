@@ -21,15 +21,15 @@
     "program": ["python/python.exe"],
     "args": ["-I", "-m", "fabstyle_tools.build", "prepare", "--rom", "{input:game}", "--data", "{data}"],
     "label": "Checking your copy and setting up the game",
-    "done": ["{data}/prepared-0.3.0"],
+    "done": ["{data}/prepared-0.4.0"],
     "options": [
       {
         "id": "english",
-        "label": "English translation (FabStyle-English v0.9.5-beta, 338 MB download)",
+        "label": "English translation (included, no download)",
         "args": ["--english"],
         "license": {
-          "name": "FabStyle-English",
-          "url": "https://github.com/No-Check9467/FabStyle-English"
+          "name": "restyle-3d English text (MIT)",
+          "url": "https://github.com/gomualbe/restyle-3d"
         }
       }
     ]

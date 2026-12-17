@@ -76,13 +76,3 @@ def test_write_pack_names_match_the_dump(tmp_path, monkeypatch):
     assert [p.name for p in written] == list(fontpack.PACK_NAMES)
     assert png_pixels(written[0].read_bytes())[:2] == (8 * fontpack.SCALE, 8 * fontpack.SCALE)
 
-
-def test_install_from_real_rom(tmp_path):
-    """The local dump gives the two enlarged atlas pictures."""
-    from pathlib import Path
-    rom = Path(__file__).resolve().parents[2] / "FabStyle (Japan).3ds"
-    if not rom.exists():
-        pytest.skip("no local dump")
-    written = fontpack.install_from_rom(rom, tmp_path)
-    assert [p.parent.name for p in written] == ["textures", "textures"]
-    assert [p.name for p in written] == list(fontpack.PACK_NAMES)

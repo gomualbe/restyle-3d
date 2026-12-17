@@ -48,7 +48,7 @@ Portable mode: put a file named portable.txt next to FabStyle.exe and everything
 
 Layout of the data folder:
   config.ini                 settings and the dump path
-  prepared-0.3.0             setup done marker
+  prepared-0.4.0             setup done marker
   mods\0004000000071D00\     English patch, if installed
   user\savedata\             save data
   zakuro.log                 emulator log

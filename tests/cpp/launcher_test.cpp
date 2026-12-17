@@ -439,7 +439,7 @@ int main(int argc, char** argv) {
 namespace {
 
 void write_marker(const DataDirs& d, const std::string& lang) {
-    std::ofstream out(d.root / "prepared-0.3.0", std::ios::binary | std::ios::trunc);
+    std::ofstream out(d.root / "prepared-0.4.0", std::ios::binary | std::ios::trunc);
     out << lang << "\n";
 }
 
@@ -746,7 +746,7 @@ TEST_CASE("wizard_new_dump_drops_old_marker") {
 
     w.on_dump_chosen(other);
     CHECK(w.state() == LauncherState::ChoosePatch);
-    CHECK_FALSE(std::filesystem::exists(d.root / "prepared-0.3.0"));
+    CHECK_FALSE(std::filesystem::exists(d.root / "prepared-0.4.0"));
 
     Wizard w2(w.config(), d);
     w2.start();

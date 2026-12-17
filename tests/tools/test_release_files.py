@@ -137,15 +137,8 @@ def test_acceptance_dry_run_lists_steps(tmp_path):
 
     assert proc.returncode == 0, f"dry run failed (rc={proc.returncode}):\n{proc.stderr}"
 
-    for needle in ("prepare jp", "prepare en --patch-from", "zakuro --headless", "--mute"):
+    for needle in ("prepare jp", "prepare en --english", "zakuro --headless", "--mute"):
         assert needle in proc.stdout, f"missing step {needle!r} in dry-run output:\n{proc.stdout}"
-
-    patch_line = next(
-        (line for line in proc.stdout.splitlines() if "prepare en --patch-from" in line), ""
-    )
-    assert "0004000000071D00" in patch_line, (
-        f"default patch source should be the repo mods folder, got: {patch_line!r}"
-    )
 
     assert str(tmp_path / "pkg.zip") in proc.stdout, (
         f"dry run did not echo zip path:\n{proc.stdout}"
