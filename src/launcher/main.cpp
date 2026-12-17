@@ -40,10 +40,7 @@ namespace {
 enum class UiAction {
     None,
     PickDump,
-    PickPatchFile,
-    PickPatchFolder,
-    ChooseDownload,
-    ChooseFrom,
+    ChooseEnglish,
     ChooseJapanese,
     Cancel,
     Play,
@@ -117,21 +114,6 @@ std::optional<std::string> arg_value(int argc, char** argv, const char* name) {
 void show_startup_error(const std::string& message) {
     std::fprintf(stderr, "error: %s\n", message.c_str());
     SDL_ShowSimpleMessageBox(SDL_MESSAGEBOX_ERROR, "FabStyle", message.c_str(), nullptr);
-}
-
-// Yes/No before the 338 MB download starts: the user consents first (spec: "chiede consenso").
-bool confirm_download(SDL_Window* win) {
-    const SDL_MessageBoxButtonData buttons[] = {
-        {SDL_MESSAGEBOX_BUTTON_RETURNKEY_DEFAULT, 1, "Yes"},
-        {SDL_MESSAGEBOX_BUTTON_ESCAPEKEY_DEFAULT, 0, "No"},
-    };
-    const SDL_MessageBoxData data = {
-        SDL_MESSAGEBOX_INFORMATION, win, "FabStyle",
-        "Download the 338 MB English patch from the author's GitHub release (github.com)?",
-        2, buttons, nullptr};
-    int button = -1;
-    if (!SDL_ShowMessageBox(&data, &button)) return false;
-    return button == 1;
 }
 
 void start_command(App& app, const Command& c) {
@@ -254,21 +236,11 @@ void handle_action(App& app, UiAction a) {
             static const SDL_DialogFileFilter f[] = {{"Game dumps", "3ds;cci"}};
             SDL_ShowOpenFileDialog(on_dialog_result, dialog_userdata(a), app.win, f, 1, nullptr, false);
         } break;
-        case UiAction::ChooseFrom:
-        case UiAction::PickPatchFile: {
-            static const SDL_DialogFileFilter f[] = {{"Patch zip", "zip"}};
-            SDL_ShowOpenFileDialog(on_dialog_result, dialog_userdata(UiAction::PickPatchFile),
-                                   app.win, f, 1, nullptr, false);
-        } break;
-        case UiAction::PickPatchFolder:
-            SDL_ShowOpenFolderDialog(on_dialog_result, dialog_userdata(a), app.win, nullptr, false);
-            break;
-        case UiAction::ChooseDownload:
-            if (confirm_download(app.win))
-                start_command(app, app.wiz->on_patch_choice(PatchChoice{PatchKind::Download, {}}));
+        case UiAction::ChooseEnglish:
+            start_command(app, app.wiz->on_language_choice(Language::English));
             break;
         case UiAction::ChooseJapanese:
-            start_command(app, app.wiz->on_patch_choice(PatchChoice{PatchKind::Japanese, {}}));
+            start_command(app, app.wiz->on_language_choice(Language::Japanese));
             break;
         case UiAction::Cancel:
             if (app.proc && app.proc->running()) {
@@ -310,8 +282,6 @@ void dispatch_dialog_results(App& app) {
     for (const DialogResult& r : results) {
         if (r.action == UiAction::PickDump) {
             start_command(app, app.wiz->on_dump_chosen(path_from_utf8(r.path)));
-        } else if (r.action == UiAction::PickPatchFile || r.action == UiAction::PickPatchFolder) {
-            start_command(app, app.wiz->on_patch_choice(PatchChoice{PatchKind::From, path_from_utf8(r.path)}));
         }
     }
 }
@@ -361,7 +331,7 @@ UiAction draw_need_dump(const Wizard& w, const Fonts& f) {
     return act;
 }
 
-UiAction draw_choose_patch(const Wizard& w, const Fonts& f) {
+UiAction draw_choose_language(const Wizard& w, const Fonts& f) {
     header(f, 2);
 
     UiAction act = UiAction::None;
@@ -370,20 +340,14 @@ UiAction draw_choose_patch(const Wizard& w, const Fonts& f) {
 
         if (!w.rom().empty()) dim_wrapped(("Dump: " + path_to_utf8(w.rom())).c_str());
 
-        ImGui::TextUnformatted("English translation");
-        dim_wrapped(
-            "By No-Check9467 (FabStyle-English v0.9.5-beta). 338 MB download from GitHub.");
-
-        if (big_button("Download English patch", -FLT_MIN)) act = UiAction::ChooseDownload;
-        if (soft_button("Use a patch zip I already have...", -FLT_MIN))
-            act = UiAction::ChooseFrom;
-        if (soft_button("Use an extracted patch folder...", -FLT_MIN))
-            act = UiAction::PickPatchFolder;
+        ImGui::TextUnformatted("English");
+        dim_wrapped("The game's text in English, made from your own dump. Included, no download.");
+        if (big_button("Play in English", -FLT_MIN)) act = UiAction::ChooseEnglish;
 
         ImGui::Separator();
 
         ImGui::TextUnformatted("Japanese");
-        dim_wrapped("Play the original game, no download.");
+        dim_wrapped("The original game, as it is.");
         if (soft_button("Play in Japanese", -FLT_MIN)) act = UiAction::ChooseJapanese;
 
         error_text(w.error());
@@ -507,7 +471,7 @@ UiAction draw_screen(App& app) {
         return draw_progress(*app.wiz, app.fonts);
     switch (app.wiz->state()) {
         case LauncherState::NeedDump:    return draw_need_dump(*app.wiz, app.fonts);
-        case LauncherState::ChoosePatch: return draw_choose_patch(*app.wiz, app.fonts);
+        case LauncherState::ChooseLanguage: return draw_choose_language(*app.wiz, app.fonts);
         case LauncherState::Preparing:   return draw_progress(*app.wiz, app.fonts);
         case LauncherState::Ready:       return draw_home(*app.wiz, app.fonts);
         case LauncherState::Running:     return draw_running(app.fonts);
@@ -628,7 +592,7 @@ int main(int argc, char** argv) {
             app->settings_tab = app->settings.tab;
             if (r == fab::SettingsResult::Closed || r == fab::SettingsResult::RestartRequired) {
                 app->settings_open = false;
-                // The language may have changed: re-check the patch and cache for the variant now set.
+                // The language may have changed: re-check the setup and cache for the variant now set.
                 if (app->wiz->state() == fab::LauncherState::Ready && !app->wiz->busy())
                     fab::start_command(*app, app->wiz->start());
             }

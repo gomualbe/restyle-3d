@@ -12,20 +12,16 @@
 
 namespace fab {
 
-enum class LauncherState { NeedDump, ChoosePatch, Preparing, Ready, Running, Error, NeedCompiler };
+enum class LauncherState { NeedDump, ChooseLanguage, Preparing, Ready, Running, Error, NeedCompiler };
 
-enum class PatchKind { Download, From, Japanese };
-struct PatchChoice {
-    PatchKind kind = PatchKind::Download;
-    std::filesystem::path from;  // PatchKind::From only
-};
+enum class Language { English, Japanese };
 
 enum class CommandKind { None, Prepare, Launch, Recompile };
 struct Command {
     CommandKind kind = CommandKind::None;
     std::filesystem::path path;      // the ROM (Prepare and Launch)
     std::string variant;             // Prepare: "jp" or "en"
-    std::filesystem::path from;      // Prepare: local patch zip or folder, empty to download
+    std::filesystem::path from;      // Recompile only (see below)
     std::vector<std::string> extra;  // Launch: extra Zakuro flags
     // Recompile: path = the ROM, from = the output folder (<data>/recompiled)
 };
@@ -37,7 +33,7 @@ struct Progress {
     std::string message;
     std::string log;           // empty when the line has no "log" key
     std::string failed_phase;  // phase == "error" only
-    long long bytes = -1;      // download progress, -1 when absent
+    long long bytes = -1;      // byte progress, -1 when absent
     long long total = -1;
 };
 
@@ -75,7 +71,7 @@ public:
     CommandKind active_command() const { return active_; }
 
     Command on_dump_chosen(const std::filesystem::path& rom);
-    Command on_patch_choice(const PatchChoice& choice);
+    Command on_language_choice(Language language);
     void on_progress(const Progress& p);
     // Exit code of the child started by the last command. Null-safe when nothing is active.
     Command on_process_exited(int code);

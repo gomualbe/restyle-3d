@@ -471,14 +471,14 @@ TEST_CASE("wizard_dump_then_language_then_prepare_en") {
     touch(rom);
 
     CHECK(w.on_dump_chosen(rom).kind == CommandKind::None);
-    CHECK(w.state() == LauncherState::ChoosePatch);
+    CHECK(w.state() == LauncherState::ChooseLanguage);
     CHECK(w.config().game.rom == path_to_utf8(rom));
 
     Config loaded;
     REQUIRE(load_config(d.config_file, loaded));
     CHECK(loaded.game.rom == path_to_utf8(rom));
 
-    Command c = w.on_patch_choice(PatchChoice{PatchKind::Download, {}});
+    Command c = w.on_language_choice(Language::English);
     CHECK(c.kind == CommandKind::Prepare);
     CHECK(c.path == rom);
     CHECK(c.variant == "en");
@@ -509,7 +509,7 @@ TEST_CASE("wizard_japanese_choice_prepares_jp") {
     touch(rom);
     w.on_dump_chosen(rom);
 
-    Command c = w.on_patch_choice(PatchChoice{PatchKind::Japanese, {}});
+    Command c = w.on_language_choice(Language::Japanese);
     CHECK(c.variant == "jp");
     CHECK(w.config().game.variant == GameVariant::Jp);
 }
@@ -521,7 +521,7 @@ TEST_CASE("wizard_prepare_wrong_input_returns_to_dump") {
     std::filesystem::path rom = d.root / "game.3ds";
     touch(rom);
     w.on_dump_chosen(rom);
-    w.on_patch_choice(PatchChoice{PatchKind::Japanese, {}});
+    w.on_language_choice(Language::Japanese);
 
     Progress e;
     e.phase = "error";
@@ -541,7 +541,7 @@ TEST_CASE("wizard_prepare_failure_returns_to_language") {
     std::filesystem::path rom = d.root / "game.3ds";
     touch(rom);
     w.on_dump_chosen(rom);
-    w.on_patch_choice(PatchChoice{PatchKind::Download, {}});
+    w.on_language_choice(Language::English);
 
     Progress e;
     e.phase = "error";
@@ -549,11 +549,8 @@ TEST_CASE("wizard_prepare_failure_returns_to_language") {
     w.on_progress(e);
     CHECK(w.on_process_exited(1).kind == CommandKind::None);
 
-    CHECK(w.state() == LauncherState::ChoosePatch);
+    CHECK(w.state() == LauncherState::ChooseLanguage);
     CHECK(w.error().find("download failed") != std::string::npos);
-
-    Command c = w.on_patch_choice(PatchChoice{PatchKind::From, "patch.zip"});
-    CHECK(c.from == "patch.zip");
 }
 
 TEST_CASE("wizard_cancel_returns_to_language") {
@@ -563,11 +560,11 @@ TEST_CASE("wizard_cancel_returns_to_language") {
     std::filesystem::path rom = d.root / "game.3ds";
     touch(rom);
     w.on_dump_chosen(rom);
-    w.on_patch_choice(PatchChoice{PatchKind::Download, {}});
+    w.on_language_choice(Language::English);
 
     w.on_cancel();
 
-    CHECK(w.state() == LauncherState::ChoosePatch);
+    CHECK(w.state() == LauncherState::ChooseLanguage);
     CHECK_FALSE(w.busy());
     CHECK(w.error().empty());
 }
@@ -604,7 +601,7 @@ TEST_CASE("wizard_marker_for_other_language_asks_again") {
 
     Wizard w(cfg, d);
     CHECK(w.start().kind == CommandKind::None);
-    CHECK(w.state() == LauncherState::ChoosePatch);
+    CHECK(w.state() == LauncherState::ChooseLanguage);
 }
 
 TEST_CASE("wizard_game_error_shows_log") {
@@ -646,18 +643,8 @@ TEST_CASE("argv_prepare_and_launch") {
     }
 
     {
-        auto b = command_argv(
-            Command{CommandKind::Prepare, rom, "en", path_from_utf8("C:/z/patch.zip"), {}}, lp);
-        auto it = std::find(b.begin(), b.end(), "--patch-from");
-        REQUIRE(it != b.end());
-        CHECK(*std::next(it) == "C:/z/patch.zip");
-        CHECK(std::find(b.begin(), b.end(), "--english") == b.end());
-    }
-
-    {
         auto j = command_argv(Command{CommandKind::Prepare, rom, "jp", {}, {}}, lp);
         CHECK(std::find(j.begin(), j.end(), "--english") == j.end());
-        CHECK(std::find(j.begin(), j.end(), "--patch-from") == j.end());
         REQUIRE_FALSE(j.empty());
         CHECK(j.back() == "--cancel-on-stdin-eof");
     }
@@ -745,12 +732,12 @@ TEST_CASE("wizard_new_dump_drops_old_marker") {
     touch(other);
 
     w.on_dump_chosen(other);
-    CHECK(w.state() == LauncherState::ChoosePatch);
+    CHECK(w.state() == LauncherState::ChooseLanguage);
     CHECK_FALSE(std::filesystem::exists(d.root / "prepared-0.4.0"));
 
     Wizard w2(w.config(), d);
     w2.start();
-    CHECK(w2.state() == LauncherState::ChoosePatch);
+    CHECK(w2.state() == LauncherState::ChooseLanguage);
 }
 
 // Zakuro settings merge (written by qwen4-35b-a3b).
@@ -822,7 +809,7 @@ static Command prepare_jp(Wizard& w, const DataDirs& d) {
     const auto rom = d.root / "game.3ds";
     touch(rom);
     w.on_dump_chosen(rom);
-    w.on_patch_choice(PatchChoice{PatchKind::Japanese, {}});
+    w.on_language_choice(Language::Japanese);
     write_marker(d, "jp");
     return w.on_process_exited(0);
 }

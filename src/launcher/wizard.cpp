@@ -250,7 +250,7 @@ Command Wizard::advance() {
         return {};
     }
     if (!prepared()) {
-        state_ = LauncherState::ChoosePatch;
+        state_ = LauncherState::ChooseLanguage;
         return {};
     }
     if (!recomp_version_.empty() && !skip_recompile_ && !recompiled_current()) {
@@ -296,14 +296,14 @@ Command Wizard::on_dump_chosen(const fs::path& r) {
     std::error_code ec;
     fs::remove(dirs_.root / kPrepared, ec);
     error_.clear();
-    state_ = LauncherState::ChoosePatch;
+    state_ = LauncherState::ChooseLanguage;
     return {};
 }
 
-Command Wizard::on_patch_choice(const PatchChoice& c) {
-    if (state_ != LauncherState::ChoosePatch || busy()) return {};
+Command Wizard::on_language_choice(Language language) {
+    if (state_ != LauncherState::ChooseLanguage || busy()) return {};
 
-    cfg_.game.variant = (c.kind == PatchKind::Japanese) ? GameVariant::Jp : GameVariant::En;
+    cfg_.game.variant = (language == Language::Japanese) ? GameVariant::Jp : GameVariant::En;
     save();
     error_.clear();
     pending_error_.clear();
@@ -314,7 +314,7 @@ Command Wizard::on_patch_choice(const PatchChoice& c) {
     return Command{CommandKind::Prepare,
                    rom(),
                    variant_name(cfg_.game.variant),
-                   c.kind == PatchKind::From ? c.from : fs::path{},
+                   {},
                    {}};
 }
 
@@ -372,7 +372,7 @@ Command Wizard::on_process_exited(int code) {
         return {};
     }
 
-    state_ = LauncherState::ChoosePatch;
+    state_ = LauncherState::ChooseLanguage;
     error_ = msg;
     return {};
 }
@@ -421,7 +421,7 @@ void Wizard::on_cancel() {
     active_ = CommandKind::None;
     error_.clear();
     pending_error_.clear();
-    state_ = LauncherState::ChoosePatch;
+    state_ = LauncherState::ChooseLanguage;
 }
 
 }  // namespace fab
