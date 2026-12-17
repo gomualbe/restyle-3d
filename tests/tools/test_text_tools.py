@@ -135,3 +135,17 @@ def test_relax_widens_only_dialog_lines():
     assert tt.check(wide, line) == "line too long"
     assert tt.check(wide, line, relax=True) is None
     assert tt.check(narrow, "x" * 20, relax=True) == "line too long"
+
+
+def test_value_selector_after_02_must_match():
+    entry = {"ja": "{02}-円の資金で{02}(種", "max_cols": 30, "max_lines": 1}
+    assert tt.check(entry, "Spent {02}- on {02}( types", relax=True) is None
+    assert tt.check(entry, "Spent {02} on {02} types", relax=True) == "placeholders"
+
+
+def test_format_args_may_drop_trailing_but_never_add():
+    entry = {"ja": "%sさんの店、%s位", "max_cols": 30, "max_lines": 1}
+    assert tt.check(entry, "%s, rank %s", relax=True) is None
+    assert tt.check(entry, "Hi %s", relax=True) is None
+    assert tt.check(entry, "%s %s %s", relax=True) == "placeholders"
+    assert tt.check({"ja": "やあ", "max_cols": 30, "max_lines": 1}, "Hi %s", relax=True) == "placeholders"

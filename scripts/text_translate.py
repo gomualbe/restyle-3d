@@ -6,6 +6,7 @@ in work/rejects.json for review."""
 
 import argparse
 import json
+import re
 import sys
 import urllib.request
 from pathlib import Path
@@ -41,11 +42,26 @@ def required(ja: str) -> list[str]:
     return [p for p in msg.placeholders(ja) if p not in MODES]
 
 
+def selectors(text: str) -> list[str]:
+    """The character after each {02}: the game reads it to pick which value to show."""
+    return re.findall(r"\{02\}(?!\{)(.)", text, re.S)
+
+
+def format_args(text: str) -> list[str]:
+    """printf-style %s arguments. English may drop trailing ones but never add or reorder."""
+    return re.findall(r"%[a-z]+", text, re.A)
+
+
 def check(entry: dict, en: str | None, relax: bool = False) -> str | None:
     """Return a reason string if *en* is invalid, else None."""
     if not isinstance(en, str):
         return "not a string"
     if msg.placeholders(en) != required(entry["ja"]):
+        return "placeholders"
+    if selectors(en) != selectors(entry["ja"]):
+        return "placeholders"
+    args, ja_args = format_args(en), format_args(entry["ja"])
+    if args != ja_args[: len(args)]:
         return "placeholders"
     if msg.has_japanese(en):
         return "japanese"

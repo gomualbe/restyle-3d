@@ -44,7 +44,7 @@
   {
    "i": 8,
    "src": "442c50a0",
-   "en": "Your shop must be\naround %s by now.\nYou've done well!{05}{05}{05}"
+   "en": "%s, your shop\nmade rank %s, right?\nYou did great!{05}{05}{05}"
   },
   {
    "i": 9,
@@ -964,7 +964,7 @@
   {
    "i": 193,
    "src": "22c75447",
-   "en": "Whoa, that's weird... Last time you said\n{1B}C9{1B}C1{1B}h0152 was no good,\nbut you've been doing great!{05}{05}{05}"
+   "en": "Huh, that's weird! Last time you said\n\"You're doing well, but your\n{1B}C9finances{1B}C1{1B}h0152 are no good.\"{05}{05}{05}"
   },
   {
    "i": 194,
@@ -984,7 +984,7 @@
   {
    "i": 197,
    "src": "be49e8ea",
-   "en": "You can wear them\nin the \"{1B}C9Closet{1B}C6{1B}h0288}\"{05}{05}{05}"
+   "en": "You can wear them\nin the \"{1B}C9Closet{1B}C6{1B}h0288\"{05}{05}{05}"
   },
   {
    "i": 198,
@@ -1029,7 +1029,7 @@
   {
    "i": 206,
    "src": "9f34aa6a",
-   "en": "It's tough, you know.\nIn England, Fleming is known as\n{1B}C9Lord C9{1B}C1{1B}h0153 Fleming...{05}{05}{05}"
+   "en": "It's tough, you know.\nIn England, Fleming is known as\n{1B}C9Lord{1B}C1{1B}h0153 Fleming...{05}{05}{05}"
   },
   {
    "i": 207,

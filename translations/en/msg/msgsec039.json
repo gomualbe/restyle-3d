@@ -109,7 +109,7 @@
   {
    "i": 21,
    "src": "0a16d03d",
-   "en": "Charm {02}up!{05}{05}{05}"
+   "en": "Charm +{02}(!{05}{05}{05}"
   },
   {
    "i": 22,
@@ -124,12 +124,12 @@
   {
    "i": 24,
    "src": "c75da568",
-   "en": "Hairstyle\nchanged to\n{02}.{05}{05}{05}"
+   "en": "Hairstyle\nchanged to\n{02}-.{05}{05}{05}"
   },
   {
    "i": 25,
    "src": "78f883fc",
-   "en": "Color\nchanged to\n{02}.{05}{05}{05}"
+   "en": "Color\nchanged to\n{02}-.{05}{05}{05}"
   }
  ]
 }
