@@ -21,7 +21,7 @@ import threading
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
-from . import extract, patch
+from . import extract, fontpack, patch
 from .recomp.__main__ import main as recomp_main
 from .variants import IPS_REL, build_variant, write_atomic
 
@@ -393,6 +393,11 @@ def run_prepare(rom: Path, data: Path, english: bool, patch_from: Path | None) -
             patch.run_patch(data, download=patch_from is None, src=patch_from, emit=relay)
         except patch.PatchError as e:
             raise BuildError("patch", str(e)) from e
+        emit("fontpack", 0.9, "sharpening the font")
+        try:
+            fontpack.install_from_rom(rom, data / "mods" / TITLE)
+        except (OSError, ValueError) as e:
+            raise BuildError("fontpack", str(e)) from e
         variant = "en"
     else:
         shutil.rmtree(data / "mods" / TITLE, ignore_errors=True)

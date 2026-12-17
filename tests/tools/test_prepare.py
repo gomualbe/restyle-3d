@@ -3,7 +3,7 @@ from pathlib import Path
 
 import pytest
 
-from fabstyle_tools import build, extract, patch
+from fabstyle_tools import build, extract, fontpack, patch
 
 
 def run(capsys, *argv):
@@ -16,6 +16,9 @@ def run(capsys, *argv):
 def ok_dump(monkeypatch):
     """Accept every dump so tests never touch a real ROM."""
     monkeypatch.setattr(extract, "check_dump", lambda rom: None)
+    calls = []
+    monkeypatch.setattr(fontpack, "install_from_rom", lambda rom, title_dir: calls.append((rom, title_dir)) or [])
+    return calls
 
 
 def test_prepare_japanese_writes_marker_and_removes_mods(tmp_path, ok_dump, capsys):
@@ -119,3 +122,31 @@ def test_prepare_wrong_input_with_non_ascii_path_exits_2(tmp_path, monkeypatch, 
 
     assert rc == 2
     assert any(l.startswith("wrong-input game ") and "ファブ" in l for l in lines)
+
+
+def test_prepare_english_installs_font_pack(tmp_path, ok_dump, capsys, monkeypatch):
+    """The English prepare writes the font pack into the title's mods folder."""
+    monkeypatch.setattr(patch, "run_patch", lambda data, *, download, src=None, emit=None: None)
+    rc, _ = run(capsys, "prepare", "--rom", str(tmp_path / "g.3ds"), "--data", str(tmp_path / "d"), "--english")
+    assert rc == 0
+    assert ok_dump == [(tmp_path / "g.3ds", tmp_path / "d" / "mods" / build.TITLE)]
+
+
+def test_prepare_japanese_has_no_font_pack(tmp_path, ok_dump, capsys):
+    """The Japanese prepare leaves the font alone."""
+    rc, _ = run(capsys, "prepare", "--rom", str(tmp_path / "g.3ds"), "--data", str(tmp_path / "d"))
+    assert rc == 0
+    assert ok_dump == []
+
+
+def test_prepare_failed_font_pack_leaves_no_marker(tmp_path, ok_dump, capsys, monkeypatch):
+    """A font pack that cannot be written fails the prepare."""
+    monkeypatch.setattr(patch, "run_patch", lambda data, *, download, src=None, emit=None: None)
+
+    def boom(rom, title_dir):
+        raise ValueError("/UI/font.g1t is not in the dump")
+
+    monkeypatch.setattr(fontpack, "install_from_rom", boom)
+    rc, _ = run(capsys, "prepare", "--rom", str(tmp_path / "g.3ds"), "--data", str(tmp_path / "d"), "--english")
+    assert rc != 0
+    assert not (tmp_path / "d" / build.PREPARED).exists()
