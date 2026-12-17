@@ -1,6 +1,6 @@
 # Supporters
 
-Thank you to everyone who supports FabStyle Restyle 3D.
+Thank you to everyone who supports restyle-3d.
 
 - Giuseppe Dessena
 
