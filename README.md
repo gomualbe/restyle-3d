@@ -38,6 +38,11 @@ instructions for smooth cutscene movies (recompile the game once in Zakuro, see 
    FabStyle. It takes about ten minutes once and needs a C compiler, or lets Zakuro download Zig.
    After that Zakuro uses the recompiled code by itself and movies run about ten times faster.
 
+## Supporters
+
+Thank you to our [supporters](SUPPORTERS.md)! You can support the project on Ko-fi:
+https://ko-fi.com/gomualbe
+
 ## Developers
 
 ### What you provide
