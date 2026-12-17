@@ -378,9 +378,15 @@ def test_package_macos_layout(tmp_path):
 
     pkg = pk.assemble_macos(build, tmp_path / "out", "0.4.0", pk.Sources(
         third_party=tp, tools=tools / "fabstyle_tools", versions=versions,
-        license=tmp_path / "LICENSE", readme=tmp_path / "README.txt", translations=tr))
+        license=tmp_path / "LICENSE", readme=tmp_path / "README.txt", translations=tr,
+        manifest=REPO / "recomplauncher.json"))
 
     assert pkg.name == "FabStyle-v0.4.0-macOS-arm64"
+    # RecompLauncher reads the manifest beside the .app and runs the first non-Windows program.
+    manifest = json.loads((pkg / "recomplauncher.json").read_text(encoding="utf-8"))
+    for step in ("prepare", "start"):
+        mac = [p for p in manifest[step]["program"] if not p.endswith((".exe", ".cmd", ".bat"))]
+        assert mac and (pkg / mac[0]).exists(), (step, mac)
     res = "FabStyle.app/Contents/Resources/"
     for rel in ("FabStyle.app/Contents/MacOS/FabStyle", res + "icon.icns",
                 res + "zakuro/Zakuro.app/Contents/MacOS/zakuro", res + "zakuro/LICENSE",

@@ -4,8 +4,8 @@ Usage: python -I scripts/package.py --build build/win-mingw --out dist [--versio
        python3 -I scripts/package.py --platform macos-arm64 --build build/macos-arm64 --out dist
 
 macOS: dist/FabStyle-v<ver>-macOS-arm64/ holds FabStyle.app (zakuro/Zakuro.app, python/, recomp/,
-fonts/ under Contents/Resources, where SDL_GetBasePath points), README.txt, LICENSE.txt and
-THIRD_PARTY_NOTICES.txt; symlinks and exec bits survive in the zip.
+fonts/ under Contents/Resources, where SDL_GetBasePath points), README.txt, LICENSE.txt,
+recomplauncher.json and THIRD_PARTY_NOTICES.txt; symlinks and exec bits survive in the zip.
 
 Writes dist/FabStyle-v<ver>-Windows-x64/ (FabStyle.exe, README.txt, LICENSE.txt,
 THIRD_PARTY_NOTICES.txt, recomplauncher.json, zakuro/, fonts/, python/, recomp/) and the matching
@@ -235,6 +235,8 @@ def assemble_macos(build: Path, out: Path, version: str, src: Sources) -> Path:
     mac_readme = src.readme.with_name("README-macOS.txt")
     shutil.copy2(mac_readme if mac_readme.exists() else src.readme, pkg / "README.txt")
     shutil.copy2(src.license, pkg / "LICENSE.txt")
+    if src.manifest is not None:
+        shutil.copy2(src.manifest, pkg / "recomplauncher.json")  # beside the .app, for RecompLauncher
 
     # Zakuro.app keeps only Contents/: a file at a bundle root breaks its code signature.
     zakuro = res / "zakuro"

@@ -18,7 +18,7 @@
     }
   ],
   "prepare": {
-    "program": ["python/python.exe"],
+    "program": ["python/python.exe", "FabStyle.app/Contents/Resources/python/bin/python3.13"],
     "args": ["-I", "-m", "fabstyle_tools.build", "prepare", "--rom", "{input:game}", "--data", "{data}"],
     "label": "Checking your copy and setting up the game",
     "done": ["{data}/prepared-0.4.0"],
@@ -35,7 +35,7 @@
     ]
   },
   "start": {
-    "program": ["zakuro/zakuro.exe"],
+    "program": ["zakuro/zakuro.exe", "FabStyle.app/Contents/Resources/zakuro/Zakuro.app"],
     "args": ["{input:game}", "--data", "{data}"]
   },
   "saves": ["{data}/user/savedata"],
