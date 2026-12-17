@@ -62,6 +62,8 @@ Apple's compiler tools; the launcher offers to install them if they are missing)
 
 If you enjoy the project, you can support it on Ko-fi: https://ko-fi.com/gomualbe
 
+Thank you to our [supporters](SUPPORTERS.md)!
+
 ## Developers
 
 ### What you provide
