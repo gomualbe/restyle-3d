@@ -16,10 +16,9 @@ def test_packaging_readme_has_credits_and_requirements():
     text = (REPO / "packaging" / "README.txt").read_text(encoding="utf-8")
 
     required = (
-        "English translation by No-Check9467 — https://github.com/No-Check9467/FabStyle-English",
-        "https://github.com/No-Check9467/FabStyle-English/releases/tag/v0.9.5-beta",
+        "English translation by the restyle-3d project, MIT license — https://github.com/gomualbe/restyle-3d",
         "decrypted",
-        "not included",
+        "No game data is included",
         "CTR-P-AFVJ",
         "portable.txt",
         r"%APPDATA%\FabStyle",
@@ -206,3 +205,30 @@ def test_placeholder_presets_are_hidden_and_windows_presets_list():
     assert "win-clang" in proc.stdout, "win-clang not listed"
     assert "win-mingw" in proc.stdout, "win-mingw not listed"
     assert "linux-x64" not in proc.stdout, "hidden linux-x64 was listed"
+
+
+def _acceptance():
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("_fab_acc2", REPO / "scripts" / "acceptance.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def test_acceptance_checks_english_text(tmp_path):
+    acc = _acceptance()
+    tr = REPO / "translations" / "en"
+    name, text = acc.english_sample(tr)
+    msg_dir = tmp_path / "mods" / "0004000000071D00" / "romfs" / "Msg"
+    msg_dir.mkdir(parents=True)
+    (msg_dir / name).write_bytes(b"\0" + text + b"\0")
+    acc.check_english(tmp_path, tr)
+    (msg_dir / name).write_bytes(b"\0japanese\0")
+    with pytest.raises(RuntimeError):
+        acc.check_english(tmp_path, tr)
+
+
+def test_readmes_no_longer_mention_the_patch():
+    for name in ("README.txt", "README-macOS.txt"):
+        text = (REPO / "packaging" / name).read_text(encoding="utf-8")
+        assert "No-Check9467" not in text and "338 MB" not in text, name

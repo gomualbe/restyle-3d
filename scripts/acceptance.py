@@ -6,12 +6,13 @@ Usage:
 
 Unzips the package into a temp dir whose path has spaces and non-ASCII characters, then with a
 reduced PATH (Windows system directories only) runs the manifest's prepare command for Japanese
-and for English, and runs Zakuro headless on the English data. Passes when
+and for English (checking that an English string landed in the built message file), and runs Zakuro headless on the English data. Passes when
 Zakuro reports more than MIN_DRAWS draws. Stdlib only.
 """
 from __future__ import annotations
 
 import argparse
+import json
 import os
 import re
 import shutil
@@ -54,6 +55,26 @@ def reduced_env() -> dict[str, str]:
     root = os.environ.get("SystemRoot", r"C:\Windows")
     env["PATH"] = f"{root}\\system32;{root}"
     return env
+
+
+def english_sample(translations: Path) -> tuple[str, bytes]:
+    """A plain-ASCII piece of an English string (between placeholders and line breaks) and its file."""
+    for f in sorted((translations / "msg").glob("*.json")):
+        d = json.loads(f.read_text(encoding="utf-8"))
+        for s in d["strings"]:
+            for piece in re.split(r"\{[0-9A-F]+\}|\n", s["en"]):
+                if len(piece) >= 12 and piece.isascii() and piece.isprintable():
+                    return d["file"], piece.encode("ascii")
+    raise RuntimeError(f"no plain English string in {translations}")
+
+
+def check_english(data: Path, translations: Path) -> None:
+    """The English prepare wrote our text into the message file (the codec keeps ASCII as is)."""
+    name, text = english_sample(translations)
+    built = data / "mods" / "0004000000071D00" / "romfs" / "Msg" / name
+    if not built.is_file() or text not in built.read_bytes():
+        raise RuntimeError(f"{built} does not hold the English text {text.decode()!r}")
+    print(f"OK: English text found in {name}")
 
 
 def run_step(label: str, argv: list[str], env: dict[str, str], cwd: Path) -> str:
@@ -108,6 +129,8 @@ def main(argv: list[str] | None = None) -> int:
             out = ""
             for label, cmd in plan:
                 out = run_step(label, cmd, env, pkg)
+                if label.startswith("prepare en"):
+                    check_english(work / "Fab Niccolò en", REPO / "translations" / "en")
             en_log = work / "Fab Niccolò en" / "zakuro.log"
             draws = last_draws(out)
             if draws == 0 and en_log.is_file():

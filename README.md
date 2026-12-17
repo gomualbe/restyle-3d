@@ -3,7 +3,7 @@
 [![Support on Ko-fi](https://img.shields.io/badge/Ko--fi-support%20the%20project-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/gomualbe)
 
 Port of the Nintendo 3DS game FabStyle (CTR-P-AFVJ) to Windows and macOS (Apple Silicon): a launcher that runs the game with
-the Zakuro emulator today, and a static-recompilation runtime in development. MIT licensed. No game data, patch content or generated code is committed.
+the Zakuro emulator today, and a static-recompilation runtime in development. MIT licensed. No game data or generated code is committed.
 
 See `AGENT.md` for contributor rules.
 
@@ -28,6 +28,11 @@ instructions for smooth cutscene movies (recompile the game once in Zakuro, see 
 about 43 MB, with the same launcher, Zakuro, the English patch option and smooth movies (built with
 Apple's compiler tools; the launcher offers to install them if they are missing).
 
+**v0.4.0** brings our own English translation, included in the package: no download and no
+third-party patch. At setup it is written from your dump: all dialogue and menu text, character
+names and titles, with a sharper font. Text drawn as pictures (Skip/OK/Yes/No buttons, the title
+menu, some tabs) and cutscene subtitles are still Japanese-only and come in later releases.
+
 - Releases: https://github.com/gomualbe/restyle-3d/releases
 - Players: see the Players section below. Developers: see the Developers section below.
 
@@ -38,9 +43,8 @@ Apple's compiler tools; the launcher offers to install them if they are missing)
    390 MB unpacked); spaces and non-ASCII characters in the path are fine. Or install FabStyle from
    RecompLauncher.
 2. **Start `FabStyle.exe`** and follow the three steps: choose your own decrypted Japanese dump of
-   CTR-P-AFVJ (`.3ds` or `.cci`; encrypted dumps are rejected), pick English (the patch
-   FabStyle-English v0.9.5-beta by No-Check9467, 338 MB, downloaded from the author only when you
-   choose it, or a local zip or folder) or Japanese, then press Play.
+   CTR-P-AFVJ (`.3ds` or `.cci`; encrypted dumps are rejected), pick English (our
+   translation, included) or Japanese, then press Play.
 3. **Controls and troubleshooting.** See `README.txt` inside the zip.
 4. **Smooth movies.** After setup FabStyle builds the game's code once with the bundled
    [3dsrecomp](https://github.com/fearkov/3dsrecomp) (MIT) and a trimmed llvm-mingw C compiler,
@@ -70,8 +74,6 @@ Thank you to our [supporters](SUPPORTERS.md)!
 
 - A **decrypted** Japanese dump of CTR-P-AFVJ as `.3ds`/`.cci`, or a decrypted `.cia`.
   Encrypted NCCH images are rejected.
-- The English patch (FabStyle-English v0.9.5-beta), obtained separately. Copy its contents to
-  `mods\0004000000071D00\romfs\` and `mods\0004000000071D00\exefs\code.ips`.
 
 ### Extract
 
@@ -85,7 +87,8 @@ Requires Visual Studio 2022 (clang-cl), CMake >= 3.25 and Ninja on PATH.
     ctest --preset win-clang
 
 `build\win-clang\FabStyleGame_jp.exe` is built when `original_assets` is extracted.
-`FabStyleGame_en.exe` is built only when `mods\0004000000071D00\exefs\code.ips` is present.
+`FabStyleGame_en.exe` runs the same code; its English text comes from the files `prepare --english`
+writes under `mods\0004000000071D00\`.
 
 ### Release build (llvm-mingw, `win-mingw` preset)
 
@@ -109,8 +112,8 @@ that adds or removes a chunk, run `scripts\build.cmd` a second time.
 ### Package and acceptance
 
     .venv\Scripts\python -I scripts\package.py --build build\win-mingw --out dist
-    .venv\Scripts\python -I scripts\check_package.py dist\FabStyle-v0.3.3-Windows-x64.zip
-    .venv\Scripts\python -I scripts\acceptance.py --zip dist\FabStyle-v0.3.3-Windows-x64.zip --rom "<dump.3ds>"
+    .venv\Scripts\python -I scripts\check_package.py dist\FabStyle-v0.4.0-Windows-x64.zip
+    .venv\Scripts\python -I scripts\acceptance.py --zip dist\FabStyle-v0.4.0-Windows-x64.zip --rom "<dump.3ds>"
 
 `acceptance.py` unpacks the zip into a temporary folder (with spaces and non-ASCII characters),
 runs the manifest's prepare command for Japanese and English with the packaged Python and a reduced

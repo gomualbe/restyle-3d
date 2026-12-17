@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.25)
-project(fabstyle LANGUAGES C CXX VERSION 0.3.3)
+project(fabstyle LANGUAGES C CXX VERSION 0.4.0)
 
 # Windows: exe icon (packaging/icon.rc); SDL also uses it for the window.
 set(FAB_ICON_RC "")
