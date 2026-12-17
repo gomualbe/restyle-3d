@@ -86,6 +86,8 @@ jobs:
           install them, or you can skip.
 
           No game data included. You need your own decrypted Japanese dump (CTR-P-AFVJ).
+
+          Support the project on Ko-fi: https://ko-fi.com/gomualbe
           EOF
           gh release create "$GITHUB_REF_NAME" \
             "dist/FabStyle-v${VERSION}-Windows-x64.zip" \

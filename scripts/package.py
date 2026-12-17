@@ -223,7 +223,8 @@ def assemble_macos(build: Path, out: Path, version: str, src: Sources) -> Path:
     app = pkg / "FabStyle.app"
     shutil.copytree(build / "FabStyle.app", app, symlinks=True)
     res = app / "Contents" / "Resources"
-    shutil.copy2(src.readme, pkg / "README.txt")
+    mac_readme = src.readme.with_name("README-macOS.txt")
+    shutil.copy2(mac_readme if mac_readme.exists() else src.readme, pkg / "README.txt")
     shutil.copy2(src.license, pkg / "LICENSE.txt")
 
     # Zakuro.app keeps only Contents/: a file at a bundle root breaks its code signature.

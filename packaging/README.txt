@@ -1,4 +1,4 @@
-FabStyle (Windows) v0.3.2
+FabStyle (Windows) v0.3.3
 
 This release runs the game with the bundled Zakuro emulator (v0.2.33, MIT license, by fearkov,
 https://github.com/fearkov/zakuro). Our own static recompilation runtime is still in development and
@@ -100,6 +100,10 @@ Cutscene movies stutter or play slowly
 Antivirus blocks the game
   Add an exception for the game folder.
 
+SUPPORT THE PROJECT
+
+If you enjoy FabStyle, you can support its development: https://ko-fi.com/gomualbe
+
 CREDITS AND LEGAL
 
 English translation by No-Check9467 — https://github.com/No-Check9467/FabStyle-English
@@ -119,7 +123,7 @@ affiliated with, endorsed by, or sponsored by the rights holders.
 
 Italiano (riassunto)
 
-La v0.3.2 usa l'emulatore Zakuro incluso nel pacchetto.
+La v0.3.3 usa l'emulatore Zakuro incluso nel pacchetto.
 Filmati fluidi: dopo la preparazione FabStyle compila da solo il codice del gioco, una volta (circa 4 minuti).
 Serve il proprio dump giapponese decrittato di CTR-P-AFVJ (.3ds o .cci).
 Il pacchetto non contiene dati di gioco.

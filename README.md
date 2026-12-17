@@ -1,6 +1,8 @@
 # restyle-3d
 
-Port of the Nintendo 3DS game FabStyle (CTR-P-AFVJ) to Windows: a launcher that runs the game with
+[![Support on Ko-fi](https://img.shields.io/badge/Ko--fi-support%20the%20project-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/gomualbe)
+
+Port of the Nintendo 3DS game FabStyle (CTR-P-AFVJ) to Windows and macOS (Apple Silicon): a launcher that runs the game with
 the Zakuro emulator today, and a static-recompilation runtime in development. MIT licensed. No game data, patch content or generated code is committed.
 
 See `AGENT.md` for contributor rules.
@@ -22,6 +24,10 @@ instructions for smooth cutscene movies (recompile the game once in Zakuro, see 
 **v0.3.2** makes movies smooth by itself: after setup the launcher builds the game's code once
 (about four minutes) with the bundled 3dsrecomp and C compiler, no Zakuro steps needed.
 
+**v0.3.3** adds macOS on Apple Silicon (macOS 12 or later): `FabStyle-v<version>-macOS-arm64.zip`,
+about 43 MB, with the same launcher, Zakuro, the English patch option and smooth movies (built with
+Apple's compiler tools; the launcher offers to install them if they are missing).
+
 - Releases: https://github.com/gomualbe/restyle-3d/releases
 - Players: see the Players section below. Developers: see the Developers section below.
 
@@ -40,6 +46,21 @@ instructions for smooth cutscene movies (recompile the game once in Zakuro, see 
    [3dsrecomp](https://github.com/fearkov/3dsrecomp) (MIT) and a trimmed llvm-mingw C compiler,
    both in the `recomp` folder. It takes about four minutes and makes cutscene movies about ten
    times faster. You can skip it; the game still runs, and FabStyle asks again on the next start.
+
+### macOS (Apple Silicon)
+
+1. Download `FabStyle-v<version>-macOS-arm64.zip` from the Releases page and unzip it.
+2. FabStyle is not notarized, so macOS blocks it the first time. In Terminal run
+   `xattr -dr com.apple.quarantine ` followed by the path to `FabStyle.app` (drag the app into the
+   window), or use **Open Anyway** in System Settings > Privacy & Security after a blocked attempt.
+3. Open `FabStyle.app` and follow the same steps as on Windows. The smooth-movies build takes about
+   a minute and needs Apple's Command Line Tools; FabStyle offers to install them, or you can skip.
+4. Data, saves and logs are in `~/Library/Application Support/FabStyle/`. See `README.txt` in the
+   zip for controls and troubleshooting.
+
+## Support
+
+If you enjoy the project, you can support it on Ko-fi: https://ko-fi.com/gomualbe
 
 ## Developers
 
@@ -86,14 +107,23 @@ that adds or removes a chunk, run `scripts\build.cmd` a second time.
 ### Package and acceptance
 
     .venv\Scripts\python -I scripts\package.py --build build\win-mingw --out dist
-    .venv\Scripts\python -I scripts\check_package.py dist\FabStyle-v0.3.2-Windows-x64.zip
-    .venv\Scripts\python -I scripts\acceptance.py --zip dist\FabStyle-v0.3.2-Windows-x64.zip --rom "<dump.3ds>"
+    .venv\Scripts\python -I scripts\check_package.py dist\FabStyle-v0.3.3-Windows-x64.zip
+    .venv\Scripts\python -I scripts\acceptance.py --zip dist\FabStyle-v0.3.3-Windows-x64.zip --rom "<dump.3ds>"
 
 `acceptance.py` unpacks the zip into a temporary folder (with spaces and non-ASCII characters),
 runs the manifest's prepare command for Japanese and English with the packaged Python and a reduced
 PATH, then runs Zakuro headless and checks that the game draws.
-The CMake placeholder presets `linux-x64`, `macos-arm64` and `macos-x64` are hidden and not yet
-supported.
+The CMake placeholder presets `linux-x64` and `macos-x64` are hidden and not yet supported.
+
+### Build and package (macOS, Apple Silicon)
+
+Requires Xcode Command Line Tools, CMake >= 3.25, Ninja, Python 3.10+ and Rust (cargo, for 3dsrecomp).
+The `macos-arm64` preset builds the launcher only (`FAB_LAUNCHER_ONLY`).
+
+    python3 scripts/fetch_deps.py --platform macos-arm64
+    cmake --preset macos-arm64 && cmake --build --preset macos-arm64
+    ./build/macos-arm64/launcher_tests
+    python3 -I scripts/package.py --platform macos-arm64 --build build/macos-arm64 --out dist
 
 ### Run
 
