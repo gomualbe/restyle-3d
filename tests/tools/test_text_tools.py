@@ -123,3 +123,15 @@ def test_garbage_answer_rejected(fake_llm, tmp_path):
 def test_cells():
     assert te.cells("ab{05}") == 2
     assert te.cells("セーブ") == 6
+
+
+def test_relax_widens_only_dialog_lines():
+    wide = {"ja": "abc", "max_cols": 28, "max_lines": 3}
+    narrow = {"ja": "abc", "max_cols": 16, "max_lines": 2}
+    assert tt.budget(wide, False) == 28
+    assert tt.budget(wide, True) == tt.DIALOG_COLS
+    assert tt.budget(narrow, True) == 16
+    line = "x" * 33
+    assert tt.check(wide, line) == "line too long"
+    assert tt.check(wide, line, relax=True) is None
+    assert tt.check(narrow, "x" * 20, relax=True) == "line too long"

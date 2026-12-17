@@ -1,0 +1,25 @@
+{
+ "file": "msgsec047.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "8556afda",
+   "en": "Not enough funds to run\nthis Promotion{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "1f336596",
+   "en": "Wrong time of year to run\nthis Promotion{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "560bad31",
+   "en": "This Promotion\ncan't be run{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "9c8b60cd",
+   "en": "Already run this year,\nso this Promotion can't be run{05}{05}{05}"
+  }
+ ]
+}

@@ -1,0 +1,435 @@
+{
+ "file": "msgsec169.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "edad0e50",
+   "en": "Special Service Lv3_Mirei 1st{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "0321a540",
+   "en": "Oh... Elegant.\nI'll buy one.{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "b5c73460",
+   "en": "...Awful, same as mine\nI'm leaving.{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "43149439",
+   "en": "...Not much to it.\nI'm leaving.{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "0d4c947c",
+   "en": "Special Service Lv3_Mirei 2nd{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "86865471",
+   "en": "Lovely.\nI'll buy it.\nBe grateful.{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "b08bbde3",
+   "en": "...Disappointing.\nSame as mine.\nI'll be going.{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "52bc8bcd",
+   "en": "Disappointing.\nI'll be going.{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "9492f405",
+   "en": "Special Service Lv3_Ruri 1st{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "a172efbf",
+   "en": "...I think it's good.\nThank you very much.{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "a762b975",
+   "en": "...Same as mine, it seems,\nmay I decline?{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "e4a24fd8",
+   "en": "...May I decline?{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "bcb53597",
+   "en": "Special Service Lv3_Ruri 2nd{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "90aa35c4",
+   "en": "Oh, this...\nI really like it.{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "8e1b0085",
+   "en": "...Same as mine.\nShould I look for it\nat other shops?{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "2380515c",
+   "en": "...Should I look for\nit at other shops?{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "3bf80214",
+   "en": "Special Service Lv3_Noriko 1st{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "5e67b859",
+   "en": "Ah!\nSo lovely!{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "065dbabb",
+   "en": "...This is\nsame as mine.{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "5a2454de",
+   "en": "...This doesn't\nsuit me, I think.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "e86031d0",
+   "en": "Special Service Lv3_Noriko 2nd{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "1ac016c2",
+   "en": "Hehe, in these\nI'll do it!{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "c30b407e",
+   "en": "It's the same as mine...\nI wanted you to find\nsomething I don't have...{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "3c5acd09",
+   "en": "I'd like you to find\nsomething better for me.{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "1a641140",
+   "en": "Special Service Lv3_Sara 1st{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "03da70a4",
+   "en": "Yes, I'll take this.{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "ba7607e4",
+   "en": "...Already have it.{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "896a420c",
+   "en": "...Not my vibe.{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "258e6af8",
+   "en": "Special Service Lv3_Sara 2nd{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "911fe3ea",
+   "en": "Yes.\nI'll meet him in this.{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "50e3fcc6",
+   "en": "...This won't do.\nSame as mine!{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "41662d61",
+   "en": "...This won't do.{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "e86699b7",
+   "en": "Special Service Lv3_Neon 1st{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "ed02f62b",
+   "en": "How stylish!\nI'll take this.{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "2e731885",
+   "en": "This is the same\nas mine...{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "2ae4eb3c",
+   "en": "This isn't really my style...{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "adcc590b",
+   "en": "Special Service Lv3_Neon 2nd{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "90faa572",
+   "en": "I love this kind of thing!\nYou know your stuff, boss!{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "1c900e31",
+   "en": "I'll pass on this,\nit's the same as mine...{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "769c465a",
+   "en": "I'll pass on this.{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "ad322798",
+   "en": "Special Service Lv3_Hitomi 2nd{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "5fe67c2c",
+   "en": "This looks perfect!{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "98b18061",
+   "en": "It's the same as mine!\nPlease choose seriously!{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "5f389f0d",
+   "en": "Ugh,\nPlease choose seriously!{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "9c50e676",
+   "en": "Special Service Lv3_Tamaki 2nd{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "5447838c",
+   "en": "Wow... Lovely.\nI'll take this one.{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "44211a2b",
+   "en": "Hmm, I already have one\nlike this... Pass today.{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "e1926f3a",
+   "en": "Ah, that's a bit...\nI'll pass today.{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "7e8daded",
+   "en": "Special Service Lv3_Manami 2nd{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "b5aaf04f",
+   "en": "Ideal!\nI'll take this one.{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "41c89098",
+   "en": "I already have one...{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "2f4d063d",
+   "en": "Somehow, it\ndoesn't quite fit...{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "79f09ce3",
+   "en": "Special Service Lv4_Ange 1st{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "9cec244a",
+   "en": "I'll buy.{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "0bba65cc",
+   "en": "Oh, I already have it...{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "7bb8fda1",
+   "en": "This shop's stock\nisn't very good...{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "3df07fce",
+   "en": "Special Service Lv4_Yoshino 1st{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "f4016983",
+   "en": "My, what lovely tops!\nAt this price, I'd take\ntwo of these.{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "649eca44",
+   "en": "Of course I have one...\nI was going to buy two\nif I found a good top.{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "715facde",
+   "en": "Hmm, I don't like it much.\nI was going to buy two\nif I found a good top.{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "bbcc6c9a",
+   "en": "My husband became a\nboss, so it's tough,\nbut we're richer...{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "4c449d83",
+   "en": "Well, I'll be back.{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "e9d0c31b",
+   "en": "Hey, Manager, did you\nhear? He's a boss!{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "f9bb6e08",
+   "en": "A gangster's wife, right?\nNitpicking is scary!{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "4dfa70d8",
+   "en": "Special Service Lv4_Yoshino 2nd{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "b4e551cf",
+   "en": "I like it!{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "4fddb68e",
+   "en": "I already have one,\nso I don't need it.{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "8a164350",
+   "en": "Not my taste...\nWhat a shame.{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "22438872",
+   "en": "Special Service Lv4_Yoshino 3rd{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "ba08c06b",
+   "en": "Nice... I'll take this.{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "a7142ba8",
+   "en": "I already have one,\nso I don't need...{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "37d5f242",
+   "en": "Not my taste...\nA shame, but\nI'll pass today.{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "4848d0ac",
+   "en": "Special Service Lv4_Kanoko 1st{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "e861e508",
+   "en": "You do good work, huh?\nThanks a lot!{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "3b2f9750",
+   "en": "Same as mine...\nI'll pass today.{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "631cee9d",
+   "en": "Not my image...\nI'll pass today.{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "c281bc90",
+   "en": "Special Service Lv4_Kanoko 2nd{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "a68f4940",
+   "en": "Wow, this is fun!\nShopping should be this!{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "264f610d",
+   "en": "Same as mine...\nI'm heading home.{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "620a4336",
+   "en": "I can't wear this!\nYou should learn\nwhat customers like.{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "3536bd79",
+   "en": "Special Service Lv4_Kanoko 3rd{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "1b8eeeaa",
+   "en": "Yes, this is it!\nYou understand\nmy taste!{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "d3ca9a8d",
+   "en": "In a slump, that's why\nshops that sparkle like\nthis are a must!{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "de85a75d",
+   "en": "I'll come to this shop\nmore often! Women are\nfull of energy, yes!{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "fa33c26d",
+   "en": "Same as mine...{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "8030119b",
+   "en": "No, no...\nYou've still got to learn.{05}{05}{05}"
+  }
+ ]
+}

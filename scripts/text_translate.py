@@ -17,6 +17,16 @@ from fabstyle_tools import msg  # noqa: E402
 MODES = ("{1B48}", "{1B4B}")
 BATCH = 20
 TRIES = 3
+# Dialog boxes (wide lines) take longer English lines than the Japanese cell count: --relax.
+DIALOG_MIN_COLS = 24
+DIALOG_COLS = 35
+
+
+def budget(entry: dict, relax: bool) -> int:
+    """Characters per line allowed for entry; wide (dialog) lines get DIALOG_COLS when relaxed."""
+    if relax and entry["max_cols"] >= DIALOG_MIN_COLS:
+        return max(entry["max_cols"], DIALOG_COLS)
+    return entry["max_cols"]
 
 
 def strip_modes(text: str) -> str:
@@ -31,7 +41,7 @@ def required(ja: str) -> list[str]:
     return [p for p in msg.placeholders(ja) if p not in MODES]
 
 
-def check(entry: dict, en: str | None) -> str | None:
+def check(entry: dict, en: str | None, relax: bool = False) -> str | None:
     """Return a reason string if *en* is invalid, else None."""
     if not isinstance(en, str):
         return "not a string"
@@ -41,7 +51,7 @@ def check(entry: dict, en: str | None) -> str | None:
         return "japanese"
     if en.count("\n") + 1 > entry["max_lines"]:
         return "too many lines"
-    if any(len(msg._PH.sub("", line)) > entry["max_cols"] for line in en.split("\n")):
+    if any(len(msg._PH.sub("", line)) > budget(entry, relax) for line in en.split("\n")):
         return "line too long"
     try:
         msg.from_text(en)
@@ -101,7 +111,8 @@ def system_prompt(glossary: dict) -> str:
     return "\n".join([
         "You are a translator for a Japanese fashion-shop game for Nintendo 3DS. "
         "Translate Japanese text into natural, short English. "
-        "Keep every {XX} or {XXXX} placeholder exactly as-is, in the same order. "
+        "Keep every {XX} or {XXXX} placeholder exactly as-is, in the same order: each item lists "
+        "them in \"keep\"; the English must contain exactly those, no more, no fewer. "
         "Keep \\n line breaks. "
         "Respect each item's max_cols (characters per line, placeholders not counted) and max_lines. "
         "Use ASCII only. "
@@ -117,7 +128,7 @@ def _write(out: Path, file_name: str, strings: list) -> None:
 
 
 def translate_file(ja_path: Path, en_dir: Path, glossary: dict, endpoint: str, model: str,
-                   rejects: list) -> int:
+                   rejects: list, relax: bool = False) -> int:
     """Translate a single ja file. Returns number of new translations."""
     ja_data = json.loads(ja_path.read_text(encoding="utf-8"))
     out = en_dir / "msg" / ja_path.name
@@ -137,13 +148,14 @@ def translate_file(ja_path: Path, en_dir: Path, glossary: dict, endpoint: str, m
         for _ in range(TRIES):
             if not pending:
                 break
-            user = json.dumps([{"id": e["i"], "text": strip_modes(e["ja"]), "max_cols": e["max_cols"],
-                                "max_lines": e["max_lines"]} for e in pending], ensure_ascii=False)
+            user = json.dumps([{"id": e["i"], "text": strip_modes(e["ja"]),
+                                "max_cols": budget(e, relax), "max_lines": e["max_lines"],
+                                "keep": required(e["ja"])} for e in pending], ensure_ascii=False)
             answers = parse_answer(ask(endpoint, model, sys_prompt, user))
             next_pending = []
             for e in pending:
                 en = answers.get(e["i"])
-                why = check(e, en)
+                why = check(e, en, relax)
                 last_en[e["i"]], last_why[e["i"]] = en, why
                 if why is None:
                     results.append({"i": e["i"], "src": e["src"], "en": en})
@@ -194,6 +206,8 @@ def main(argv=None) -> int:
     parser.add_argument("--model", default="qwen4-35b-a3b")
     parser.add_argument("--check", action="store_true", help="review instead of translating")
     parser.add_argument("--work", type=Path, default=repo_root / "work")
+    parser.add_argument("--relax", action="store_true",
+                        help=f"allow {DIALOG_COLS} characters on lines of {DIALOG_MIN_COLS}+ cells (dialog)")
     args = parser.parse_args(argv)
 
     glossary_path = args.out / "glossary.json"
@@ -216,7 +230,7 @@ def main(argv=None) -> int:
     rejects: list = []
     total_new = 0
     for ja_path in ja_files:
-        n = translate_file(ja_path, args.out, glossary, args.endpoint, args.model, rejects)
+        n = translate_file(ja_path, args.out, glossary, args.endpoint, args.model, rejects, args.relax)
         total_new += n
         print(f"{ja_path.stem}: {n} new")
     (args.work / "rejects.json").write_text(json.dumps(rejects, ensure_ascii=False, indent=1),

@@ -1,0 +1,660 @@
+{
+ "file": "msgsec030.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "9237ceb7",
+   "en": "■Flyer (LV1)\nPersuasive flyers\nbring customers in{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "ff4ba312",
+   "en": "■Flyer (LV2)\nStylish flyers\ndraw customers in{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "f3f9abdd",
+   "en": "■Flyer (LV3)\nIrresistible flyers\ncapture customers{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "9c4ceafe",
+   "en": "■Sale (LV1)\nCustomer-friendly prices\nbring the shop to life{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "007a8624",
+   "en": "■Sale (LV2)\nCompelling prices\nmake the shop thrive{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "b4526096",
+   "en": "■Sale (LV3)\nAmazing prices\nbring crowds in!{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "e052c2c8",
+   "en": "■Ad (LV1)\nGreat-deal ads\nboost your reputation{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "26f2c568",
+   "en": "■Ad (LV2)\nStylish ads\nraise your reputation{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "3ed68c3d",
+   "en": "■Ad (LV3)\nUnseen ads\nskyrocket your rep!{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "2d6892b5",
+   "en": "■Buzz (LV1)\nTrusted info\nattracts regulars{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "f69277e2",
+   "en": "■Buzz (LV2)\nExclusive word\ngets regulars excited{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "bfb66fea",
+   "en": "■Buzz (LV3)\nPowerful words\ncapture regulars{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "61fd6925",
+   "en": "■Renovate\nUpgrade your shop\nwith new interior design{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "ffd1d6d1",
+   "en": "- Extended hours\n- KP trust up\n- Shops: Sales v{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "45f8e165",
+   "en": "- Bellpham: Sales ^\n- Shorter hours\n- KP trust v{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "c12d9f50",
+   "en": "- Extended hours\n- KP trust up\n- Shops: Sales vv{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "13aca0ba",
+   "en": "- Bellpham: Sales ^^\n- Shorter hours\n- KP trust v{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "d0f287b2",
+   "en": "- Extended hours\n- KP trust up\n- Shops: Sales vvv{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "b41429a6",
+   "en": "- Bellpham: Sales ^^^\n- Shorter hours\n- KP trust v{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "af74c1bc",
+   "en": "- Turnover up\n- Buy desire up\n- Shops: Sales v{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "9d87c517",
+   "en": "-Belfam: Sales up\n-Cust. buy urge down\n-Traffic down{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "a7d83f12",
+   "en": "Turnover rate up\nBuy desire up\nOther: Sales↓↓{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "85438cad",
+   "en": "-Belfam: Sales up up\n-Cust. buy urge down\n-Traffic down down{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "a99f7956",
+   "en": "Turnover rate up\nBuy desire up\nOther: Sales↓↓↓{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "8fccbdd0",
+   "en": "-Belfam: Sales up up up\n-Cust. buy urge down\n-Traffic down down down{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "4aa9e34f",
+   "en": "-Buy urge up\n-Traffic up\n{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "17d8e2b5",
+   "en": "-Belfam: Sales up\n-Traffic down\n{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "f2712c41",
+   "en": "-Buy urge up up\n-Traffic up up\n{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "49deb25a",
+   "en": "-Belfam: Sales up up\n-Traffic down down\n{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "e7209ed9",
+   "en": "-Buy urge up up up\n-Traffic up up up\n{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "a03854f6",
+   "en": "-Belfam: Sales up up up\n-Traffic down down down\n{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "2268e3b7",
+   "en": "More regulars\nOther: Sales↓\n{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "17d8e2b5",
+   "en": "-Belfam: Sales up\n-Traffic down\n{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "d8e5efe9",
+   "en": "More regulars\nOther: Sales↓↓\n{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "49deb25a",
+   "en": "-Belfam: Sales up up\n-Traffic down down\n{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "6dd8bc88",
+   "en": "More regulars\nOther: Sales↓↓↓\n{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "a03854f6",
+   "en": "-Belfam: Sales up up up\n-Traffic down down down\n{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "cdc99d7a",
+   "en": "-Shop leveled up!\n\n{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "f3e72e5b",
+   "en": "Ask %s to make\nDMs to win over\nhigh-end customers{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "8ba78bb6",
+   "en": "Let's ask %s to make\nDMs to announce\nnew items{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "a1a9f01c",
+   "en": "Contact %s.\nAsk them to make\na DM flyer.{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "48d4329b",
+   "en": "Good, use %s to\nannounce the sale.\nShow top service!{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "6f6206da",
+   "en": "Oh, %s! I was hoping\nyou could announce\ntomorrow's sale...{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "cb80c13c",
+   "en": "Use %s for\nthe sale ad...\nNot a bad idea.{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "ce816ea7",
+   "en": "Let's use %s\nfor the ad.\nCan't wait!{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "df3a5c0c",
+   "en": "%s? I'll leave\nthe ad design to you.\nShow me your style!{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "148a8977",
+   "en": "I know! Let's use\n%s for the ad...\nGo for impact!{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "3ea36ec8",
+   "en": "Contact %s.\nSpread the word\nabout Belfam!{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "3700c537",
+   "en": "True... Let's contact\n%s. That influence\nis too good to waste.{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "120c8c3f",
+   "en": "Call %s?\nAn influential %s\nwould be useful.{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "746a12da",
+   "en": "Owner! Looks like\nBelfam is sending\nout DM flyers!{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "1225ad9c",
+   "en": "Shouldn't we\ndo something\nabout it too?{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "746a12da",
+   "en": "Owner! Looks like\nBelfam is sending\nout DM flyers!{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "1225ad9c",
+   "en": "Shouldn't we\ndo something\nabout it too?{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "746a12da",
+   "en": "Owner! Looks like\nBelfam is sending\nout DM flyers!{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "1225ad9c",
+   "en": "Shouldn't we\ndo something\nabout it too?{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "fab9b456",
+   "en": "Owner! Looks like\nBelfam's sale\nis starting!{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "4565fdb2",
+   "en": "They'll take all\nour customers!\nDo something!{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "fab9b456",
+   "en": "Owner! Looks like\nBelfam's sale\nis starting!{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "4565fdb2",
+   "en": "They'll take all\nour customers!\nDo something!{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "fab9b456",
+   "en": "Owner! Belfam's sale\nseems to be starting\nsoon{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "4565fdb2",
+   "en": "You'll lose your\ncustomers like this!\nDo something!{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "c2879a06",
+   "en": "Looks like Belfam\nis about to run\nan ad{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "e6c5224f",
+   "en": "Should we run\nan ad too?{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "c2879a06",
+   "en": "Looks like Belfam\nis about to run\nan ad{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "e6c5224f",
+   "en": "Should we run\nan ad too?{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "c2879a06",
+   "en": "Looks like Belfam\nis about to run\nan ad{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "e6c5224f",
+   "en": "Should we run\nan ad too?{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "73acda94",
+   "en": "Looks like Belfam\nis trying to draw\ncustomers in{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "76de29f6",
+   "en": "Isn't it bad if we\njust sit back and watch?{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "73acda94",
+   "en": "Looks like Belfam\nis trying to draw\ncustomers in{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "76de29f6",
+   "en": "Isn't it bad if we\njust sit back and watch?{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "73acda94",
+   "en": "Looks like Belfam\nis trying to draw\ncustomers in{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "76de29f6",
+   "en": "Isn't it bad if we\njust sit back and watch?{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "49167c41",
+   "en": "Belfam seems to be\nup to something!{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "b9b1afe2",
+   "en": "It might affect\nour shop too...{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "8c207fd1",
+   "en": "Hmm, I can't find\nanyone to ask for\nhelp...{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "8c207fd1",
+   "en": "Hmm, I can't find\nanyone to ask for\nhelp...{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "8bf1f921",
+   "en": "I can't find anyone\nto help us counter...\nShould we do something?{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "36365144",
+   "en": "Hmm... their great\nservice is making\nme waver a bit{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "3283cc31",
+   "en": "A Bellfam clerk listened\nto me vent. Feeling\na little better!{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "36365144",
+   "en": "Hmm... such attentive\nservice is making my\nheart sway...{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "3283cc31",
+   "en": "A Bellfam clerk listened\nto me vent. Feeling\na little better!{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "36365144",
+   "en": "Hmm... such attentive\nservice is making my\nheart sway...{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "3283cc31",
+   "en": "A Bellfam clerk listened\nto me vent. Feeling\na little better!{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "36365144",
+   "en": "Hmm... such attentive\nservice is making my\nheart sway...{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "3283cc31",
+   "en": "A Bellfam clerk listened\nto me vent. Feeling\na little better!{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "36365144",
+   "en": "Hmm... such attentive\nservice is making my\nheart sway...{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "3283cc31",
+   "en": "A Bellfam clerk listened\nto me vent. Feeling\na little better!{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "36365144",
+   "en": "Hmm... such attentive\nservice is making my\nheart sway...{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "3283cc31",
+   "en": "A Bellfam clerk listened\nto me vent. Feeling\na little better!{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "36365144",
+   "en": "Hmm... such attentive\nservice is making my\nheart sway...{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "3283cc31",
+   "en": "A Bellfam clerk listened\nto me vent. Feeling\na little better!{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "36365144",
+   "en": "Hmm... such attentive\nservice is making my\nheart sway...{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "3283cc31",
+   "en": "A Bellfam clerk listened\nto me vent. Feeling\na little better!{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "36365144",
+   "en": "Hmm... such attentive\nservice is making my\nheart sway...{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "3283cc31",
+   "en": "A Bellfam clerk listened\nto me vent. Feeling\na little better!{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "36365144",
+   "en": "Hmm... such attentive\nservice is making my\nheart sway...{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "3283cc31",
+   "en": "A Bellfam clerk listened\nto me vent. Feeling\na little better!{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "36365144",
+   "en": "Hmm... such attentive\nservice is making my\nheart sway...{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "3283cc31",
+   "en": "A Bellflower clerk\nlistened to my complaints.\nFeels good! {05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "3cd4fb05",
+   "en": "Hahaha! I can still\nsee that little girl\ncried when %s left... {05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "ea80c34a",
+   "en": "It seems %s's heart\nis wavering... Such\nhuman bonds... {05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "a56f5457",
+   "en": "I'll tear %s\naway from\nFabulous! {05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "028f6130",
+   "en": "Owner!\n%s's trust\nis wavering! {05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "35d5f908",
+   "en": "At this rate, my fans\nmight quit following us...\nI have to reach out...! {05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "028f6130",
+   "en": "Owner!\n%s's trust\nis wavering! {05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "bae60679",
+   "en": "At this rate, my fans\nmight quit following us...\nI need a plan...! {05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "028f6130",
+   "en": "Owner!\n%s's trust\nis wavering! {05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "bae60679",
+   "en": "At this rate, my fans\nmight quit following us...\nI need a plan...! {05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "36f5efbc",
+   "en": "Heh heh, I asked %s\nto make a DM. I wonder\nhow it went... {05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "734153a8",
+   "en": "Hmph, I asked %s\nto announce a sale.\nI wonder how it went... {05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "918b0eca",
+   "en": "So, how effective\nwas the ad we asked\n%s to run? {05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "2877d861",
+   "en": "Oh, a report came in\nabout the word-of-mouth\neffect from %s... {05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "0041b663",
+   "en": "I asked %s to\nsend out a DM too! {05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "4ca7d1f7",
+   "en": "The effect is...{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "da34ecff",
+   "en": "I asked %s to\nrun a sale too! {05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "4ca7d1f7",
+   "en": "The effect is...{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "d9b720e7",
+   "en": "I asked %s to\nrun an ad too! {05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "4ca7d1f7",
+   "en": "The effect is...{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "656b924d",
+   "en": "I asked %s for a\nword-of-mouth too!{05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "4ca7d1f7",
+   "en": "Let's see...{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "437301d8",
+   "en": "Our promo's\neffect won out!\nNice work!{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "0ad2dccb",
+   "en": "Belfam's strategy\nis neutralized!{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "fbc17468",
+   "en": "Oh no...\nTheir promo seems to\nhave worked better!{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "1c5b79dd",
+   "en": "Our promo had no\neffect at all...\nWhat a shame!{05}{05}{05}"
+  },
+  {
+   "i": 126,
+   "src": "bec66447",
+   "en": "Hmm...\nWe canceled each\nother out!{05}{05}{05}"
+  },
+  {
+   "i": 127,
+   "src": "929c6b72",
+   "en": "Looks like we need\na higher-level\npromo next time!{05}{05}{05}"
+  },
+  {
+   "i": 128,
+   "src": "c43a0d0c",
+   "en": "...You're quite\nthe entertainer,\naren't you?{05}{05}{05}"
+  },
+  {
+   "i": 129,
+   "src": "b395e199",
+   "en": "Nothing much\nStill room, Meg{05}{05}{05}"
+  },
+  {
+   "i": 130,
+   "src": "db661c94",
+   "en": "I see...\nBut fine.\nI have a plan.{05}{05}{05}"
+  }
+ ]
+}

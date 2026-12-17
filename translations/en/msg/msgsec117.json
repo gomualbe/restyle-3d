@@ -1,0 +1,1260 @@
+{
+ "file": "msgsec117.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "b145b015",
+   "en": "I work anywhere.{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "f724dbde",
+   "en": "I write books at cafes,\nor on park benches.{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "858adc24",
+   "en": "Wow...{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "36719794",
+   "en": "On sunny days, my mood's\ngood, and ideas come\nmore than indoors.{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "1d71fc03",
+   "en": "Not working today?{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "29fa6daf",
+   "en": "Time with %s is good\nstimulation. Right now,\nI want to focus on you.{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "13633efc",
+   "en": "Enjoyed talking\nwith Rick.{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "755ae86d",
+   "en": "I'm staying at a hotel now,\nand a good restaurant is near.{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "e8605495",
+   "en": "When I have time, I look\nforward to going out for drinks.{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "54398667",
+   "en": "Which hotel?{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "da9e81ac",
+   "en": "It's by the sea.\nI've heard of it, and\nit's a great hotel...{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "cea32846",
+   "en": "Oh, by the way, top floor...{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "f90e878f",
+   "en": "{1B}C9Businessman{1B}C1{1B}h0169 George Rogers\nis staying there, I hear.{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "61d7f463",
+   "en": "What restaurant?{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "2514cc59",
+   "en": "Singing voices ring out,\nbeer flows freely...\nGerman place: the best.{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "d37e5f84",
+   "en": "Remember it?{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "0262830b",
+   "en": "I'll take you someday.{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "13633efc",
+   "en": "Enjoyed talking\nwith Rick.{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "b250f5b9",
+   "en": "Many women here work,\nout in the world.{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "d562dfe0",
+   "en": "Met a woman reporter\nrecently, and...{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "d35f6a85",
+   "en": "She, Manami, seems\ncurious about your shop.{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "328e3a0e",
+   "en": "Honored.{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "a5609538",
+   "en": "She's watched the shop\nsince your sister's time.{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "97ef82fb",
+   "en": "Now that you're an\n{1B}C9Owner{1B}C1{1B}h0005, she's cheering.{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "92e13a85",
+   "en": "Why?{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "716cbab2",
+   "en": "Young, but I\nsee potential.{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "a82a1851",
+   "en": "A journalist just can't help\nbut take notice.{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "13633efc",
+   "en": "Enjoyed talking\nwith Rick.{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "b7f70a4a",
+   "en": "There's a good doctor here.\n{1B}C9Hori Clinic{1B}C1{1B}h0127 has skill and\ntrust, gives peace of mind.{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "e0853e7b",
+   "en": "Going to a clinic?{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "4cd8cd16",
+   "en": "Haha, I'm perfectly\nhealthy.{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "5eaf8341",
+   "en": "I interviewed Dr. Hori\nthe other day.{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "0d9efd2e",
+   "en": "He adopts new surgical\nmethods to lighten patients'\nburdens. He's admirable.{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "43a4b5cd",
+   "en": "Covered a clinic?{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "2fa2ca4c",
+   "en": "Yes, I heard Dr. Hori is\na great doctor.{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "41a79dca",
+   "en": "Yes, Dr. Hori has\npublished many papers.{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "82cccb70",
+   "en": "He studied cutting-edge American\nmedicine and I featured him as a doctor\nwho knows {1B}C9alternative medicine{1B}C1{1B}h0138.{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "13633efc",
+   "en": "Enjoyed talking\nwith Rick.{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "fa93636b",
+   "en": "This city hosts the Award\nceremony, so maybe fashion\ninterest is high?{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "7ac34152",
+   "en": "I often hear about the\nAward. You're getting\nattention too.{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "97d6c383",
+   "en": "Being watched, I'm nervous.{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "741b9361",
+   "en": "Running an {1B}C9Apparel Shop{1B}C1{1B}h0019\nis admired by women too, but\ncompetition must be fierce...{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "ab41f4b3",
+   "en": "Strangely, I also sense\npotential in you.{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "518eb1d2",
+   "en": "Hang in!{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "ab153eeb",
+   "en": "Meet expectations,\nwin the Award.{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "6050f9db",
+   "en": "Oh, once you're honored,\nI want to cover you.{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "ab55c488",
+   "en": "I'll tell the world about\nthe wonderful {1B}C9Owner{1B}C1{1B}h0005.{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "e474b2e2",
+   "en": "Encouraged by Rick,\na warm time together.{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "4bcc0547",
+   "en": "Don't I look\nGerman, right?{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "6022f9ab",
+   "en": "An ancestor had\nAfrican blood.{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "785398d7",
+   "en": "My parents in Germany also\nsupport aid in Africa.{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "ba9b11c6",
+   "en": "Parents also writers?{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "9e3edd08",
+   "en": "Zoologists.\nThey protect\nwildlife.{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "3619fd37",
+   "en": "Wonderful parents.{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "436ba973",
+   "en": "Thanks. With my work, I\ndon't get to see them\nmuch.{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "7508094e",
+   "en": "I listened to Rick\nand took it easy.{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "c25a0714",
+   "en": "Most of my year goes\nto reporting trips.{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "22d09846",
+   "en": "Cameras were one of\nmy hobbies, but...{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "336682db",
+   "en": "Ha, this became\na job now, too.{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "6c983f96",
+   "en": "Show me the photos?{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "4d7c2fa3",
+   "en": "Sure.\nI have a collection of\nAfrican landscapes.{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "b4b45244",
+   "en": "The sunrise is so moving.{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "a1d46863",
+   "en": "Take my picture?{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "87a08dfd",
+   "en": "Of course!\nI'll make a great portrait\nfor you.{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "bf67993c",
+   "en": "Okay, smile...\nBest smile.{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "7508094e",
+   "en": "I listened to Rick\nand took it easy.{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "e5e8eb81",
+   "en": "My ancestor was German, who\nmarried a chief's daughter.{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "bb60942f",
+   "en": "But from European invasion\nand infighting, her family\nall died out.{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "b0abfb13",
+   "en": "Our family is from\nhumanity's cradle...{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "d0c9fc56",
+   "en": "For East Africa, a\nunfortunate German colony,{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "5d7deb3c",
+   "en": "Generation after generation,\nwe've given aid of many kinds.{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "16b6bac4",
+   "en": "A sad history...{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "80f1a7b3",
+   "en": "Shocked?{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "02c1d792",
+   "en": "My father and I focus on\nAfrican aid because of\nour ancestry.{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "f5a54678",
+   "en": "I want to help.{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "516ca250",
+   "en": "At the lecture, too, you\nraised your hand in a crowd.{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "b299bfd2",
+   "en": "I'm grateful for\nyour courage.{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "f794fb68",
+   "en": "Besides the lecture, I'm\nhosting a photo show\nin town. Please come.{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "8746f9f4",
+   "en": "When I'm absorbed,\nI forget to eat.{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "a35be6e7",
+   "en": "It's been two days,\nlet's eat together.{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "e39010d4",
+   "en": "You must enjoy your work.\nI can tell by your smile.\nYou look lively!{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "fc9e24ed",
+   "en": "Still a student, huh?\nKeep learning, and a\nbright future awaits.{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "20332d3d",
+   "en": "Grab your dream!{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "8156a208",
+   "en": "Enjoyed a fun time\nwith Rick.{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "59743b73",
+   "en": "I think you know\nthis city well.\nFor example...{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "545290d2",
+   "en": "At the amusement park\nover there, the splash\ncoasters are popular.{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "2cb09f10",
+   "en": "Ride with me?{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "1319bbb2",
+   "en": "With 24/7 contact\nworldwide, I'm irregular.{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "4300f957",
+   "en": "I'm not great at keeping\nmy room tidy...{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "5c69d451",
+   "en": "If you invite me to my\nroom, I'll need to tidy.{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "4a2fd7b7",
+   "en": "The breeze is nice.\nWith you, somehow\nI feel at ease.{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "554a1c2a",
+   "en": "...I think I need you.{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "e207e9d9",
+   "en": "When trouble hits,\nI fly to the site\ninstinctively.{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "0daed268",
+   "en": "Being a {1B}C9reporter{1B}C1{1B}h0191 may\nbe my calling.{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "ff52f2bf",
+   "en": "I spent a calm time\nwith Rick.{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "4e024da8",
+   "en": "I'm eating Japanese food\nmore now that I'm in Japan,\nbut the manners are hard.{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "c822bbfe",
+   "en": "Still can't use\nchopsticks well.{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "12d58f2b",
+   "en": "You pick it up with\nyour left hand and then\nswitch to your right?{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "fa064755",
+   "en": "Huh? Is that right?\nI think it's always a rule\nto use both hands...{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "4ec7011c",
+   "en": "Pinch with your right,\nsupport with your left,\nthen hold with right?{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "65e6dc82",
+   "en": "Do you know the chopstick\nmanners? If so, could you\nteach me?{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "fcb680bb",
+   "en": "I taught Rick\nhow to use chopsticks.{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "8d2be535",
+   "en": "Oh, thanks!\nAs a thank you...{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "cee02f83",
+   "en": "Please accept this\nsmall gift.{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "740be57b",
+   "en": "Received Self-Frame\nGlasses (Yellow).{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "be49e8ea",
+   "en": "Can be worn at the Powder\nRoom's {1B}C9Closet{1B}C6{1B}h0288.{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "a603c679",
+   "en": "Weren't you supposed\nto use only your\nright hand?{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "fa064755",
+   "en": "Huh? Is that right?\nI think it's always a rule\nto use both hands...{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "b219d379",
+   "en": "I enjoyed talking with Rick.{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "1b8df598",
+   "en": "I should get back to\nwork now. See you.{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "3adf0460",
+   "en": "Oh, it's time to go\nhome. Well then...{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "53862926",
+   "en": "Well, then,\nthat's all.{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "c5b1458f",
+   "en": "Then, see\nyou again.{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "bfd4ba0e",
+   "en": "It's late, so\nI'll walk you.{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "dae0b8ae",
+   "en": "Isn't it about time?\nWe should head home.{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "d52ecec6",
+   "en": "Sorry, work today,\nso... Can we meet\nagain?{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "4679ccbe",
+   "en": "Today was fun.\nThank you...\nSo, then...{05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "4bd8bd23",
+   "en": "That's it for today...\nI'll save the rest of\nour talk for next time.{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "96dc9a18",
+   "en": "Meet again!{05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "ea2dbb5c",
+   "en": "What a pity.\nTime to go.{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "7322a9ec",
+   "en": "Thanks for the fun...\n%s,\nI'll walk you home.{05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "9167c60c",
+   "en": "...Time to head home.\nI'm looking forward\nto seeing you again.{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "b930291f",
+   "en": "Walk you?{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "87f5fa9a",
+   "en": "...Sorry. You're busy,\nI kept you here, huh?{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "e0c25f1c",
+   "en": "Walking you.{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "09364632",
+   "en": "I called Jin\non my phone.{05}{05}{05}"
+  },
+  {
+   "i": 126,
+   "src": "564bc85e",
+   "en": "Yes, Morimiya...\nOh, %s?{05}{05}{05}"
+  },
+  {
+   "i": 127,
+   "src": "76badb19",
+   "en": "In the park? Nice,\nperfect weather for a walk.{05}{05}{05}"
+  },
+  {
+   "i": 128,
+   "src": "b6f8318f",
+   "en": "Oh, %s,\ncoming now?\nI'd be glad.{05}{05}{05}"
+  },
+  {
+   "i": 129,
+   "src": "756db631",
+   "en": "%s?\nI'd know your voice.\nDid you call, lonely?{05}{05}{05}"
+  },
+  {
+   "i": 130,
+   "src": "8d364e16",
+   "en": "Spoiled, aren't you?\nWait, I'm on my way.{05}{05}{05}"
+  },
+  {
+   "i": 131,
+   "src": "9a12ed03",
+   "en": "Yes, Morimiya... %s!\nComing to the park?\nHappy! On my way.{05}{05}{05}"
+  },
+  {
+   "i": 132,
+   "src": "82d5194e",
+   "en": "Jin came to see me.{05}{05}{05}"
+  },
+  {
+   "i": 133,
+   "src": "34d607cd",
+   "en": "Jin appeared{05}{05}{05}"
+  },
+  {
+   "i": 134,
+   "src": "d5c238f4",
+   "en": "Hi, hello.{05}{05}{05}"
+  },
+  {
+   "i": 135,
+   "src": "f848a7ff",
+   "en": "Hey, %s,\nDoing well, I see.{05}{05}{05}"
+  },
+  {
+   "i": 136,
+   "src": "07acfebd",
+   "en": "Sorry for the wait!\nI ran here, so I got\na good workout.{05}{05}{05}"
+  },
+  {
+   "i": 137,
+   "src": "7bf98ba9",
+   "en": "%s,\nGlad you called.{05}{05}{05}"
+  },
+  {
+   "i": 138,
+   "src": "d58a0e88",
+   "en": "Hey, %s,\nHow have you been?{05}{05}{05}"
+  },
+  {
+   "i": 139,
+   "src": "26c1537c",
+   "en": "Hey, I was just\nplanning to come see\nyou. Glad we met.{05}{05}{05}"
+  },
+  {
+   "i": 140,
+   "src": "23f8b1e0",
+   "en": "%s,\nThanks for calling me.\nI'm happy.{05}{05}{05}"
+  },
+  {
+   "i": 141,
+   "src": "e778af4d",
+   "en": "Hey,\nYou're in a good mood.\nI'm glad to see you too.{05}{05}{05}"
+  },
+  {
+   "i": 142,
+   "src": "d7b14754",
+   "en": "Hello,\nLovely smile!{05}{05}{05}"
+  },
+  {
+   "i": 143,
+   "src": "6031a5ba",
+   "en": "Ah...{05}{05}{05}"
+  },
+  {
+   "i": 144,
+   "src": "b314285a",
+   "en": "Is that the earring I\ngave you? Thanks. You\nreally like it, huh?{05}{05}{05}"
+  },
+  {
+   "i": 145,
+   "src": "0e3999e2",
+   "en": "Charm went up by 1!{05}{05}{05}"
+  },
+  {
+   "i": 146,
+   "src": "4f21b68e",
+   "en": "Your outfit looks so\nladylike. Going out?{05}{05}{05}"
+  },
+  {
+   "i": 147,
+   "src": "29a4c528",
+   "en": "That outfit suits you.{05}{05}{05}"
+  },
+  {
+   "i": 148,
+   "src": "c7a37fcb",
+   "en": "Lovely look.{05}{05}{05}"
+  },
+  {
+   "i": 149,
+   "src": "ab9b3da8",
+   "en": "You look so\ncute today.{05}{05}{05}"
+  },
+  {
+   "i": 150,
+   "src": "f9769e47",
+   "en": "That look is cute...\nAh, not just outfit,\nbut you, too.{05}{05}{05}"
+  },
+  {
+   "i": 151,
+   "src": "82b67852",
+   "en": "That outfit suits you.\nIt matches your vibe.{05}{05}{05}"
+  },
+  {
+   "i": 152,
+   "src": "6b5b59e0",
+   "en": "You're so charming today...\nIt's almost a waste to\nshow you to others.{05}{05}{05}"
+  },
+  {
+   "i": 153,
+   "src": "2d8242fd",
+   "en": "Just like my %s,\nyou look lovely\ntoday.{05}{05}{05}"
+  },
+  {
+   "i": 154,
+   "src": "05a867a1",
+   "en": "Yes, you're lovely today\ntoo. So cute I want\nto hold you.{05}{05}{05}"
+  },
+  {
+   "i": 155,
+   "src": "580dd4b3",
+   "en": "Charm went up by 2!{05}{05}{05}"
+  },
+  {
+   "i": 156,
+   "src": "6702a0d5",
+   "en": "A trendy outfit? You\nwear it so cutely.{05}{05}{05}"
+  },
+  {
+   "i": 157,
+   "src": "0e3999e2",
+   "en": "Charm went up by 1!{05}{05}{05}"
+  },
+  {
+   "i": 158,
+   "src": "7105f1d4",
+   "en": "Oh, spring-like,\nand lovely.{05}{05}{05}"
+  },
+  {
+   "i": 159,
+   "src": "fa59c559",
+   "en": "Going for spring?\nCute in that look.{05}{05}{05}"
+  },
+  {
+   "i": 160,
+   "src": "e232f11c",
+   "en": "Spring-like, nice.\nYour sense is great.{05}{05}{05}"
+  },
+  {
+   "i": 161,
+   "src": "8eb2dbfd",
+   "en": "A spring look...\nLovely outfit.{05}{05}{05}"
+  },
+  {
+   "i": 162,
+   "src": "5c13b880",
+   "en": "A spring look,\nsuits you well.{05}{05}{05}"
+  },
+  {
+   "i": 163,
+   "src": "d147da20",
+   "en": "Lovely spring look.{05}{05}{05}"
+  },
+  {
+   "i": 164,
+   "src": "0e3999e2",
+   "en": "Charm went up by 1!{05}{05}{05}"
+  },
+  {
+   "i": 165,
+   "src": "84813021",
+   "en": "Oh,\nSummer-like, nice.{05}{05}{05}"
+  },
+  {
+   "i": 166,
+   "src": "6892dfa5",
+   "en": "Going for summer?\nCute in that look.{05}{05}{05}"
+  },
+  {
+   "i": 167,
+   "src": "b631efa2",
+   "en": "Summer-like, nice.\nYour sense is great.{05}{05}{05}"
+  },
+  {
+   "i": 168,
+   "src": "2ecfbb4b",
+   "en": "A summer look...\nLovely outfit.{05}{05}{05}"
+  },
+  {
+   "i": 169,
+   "src": "6acf9d84",
+   "en": "A summer look,\nsuits you well.{05}{05}{05}"
+  },
+  {
+   "i": 170,
+   "src": "6933b761",
+   "en": "Lovely summer look.{05}{05}{05}"
+  },
+  {
+   "i": 171,
+   "src": "0e3999e2",
+   "en": "Charm went up by 1!{05}{05}{05}"
+  },
+  {
+   "i": 172,
+   "src": "1ffa7d6e",
+   "en": "Oh,\nAutumn-like, nice.{05}{05}{05}"
+  },
+  {
+   "i": 173,
+   "src": "6922be9f",
+   "en": "Going for autumn?\nCute in that look.{05}{05}{05}"
+  },
+  {
+   "i": 174,
+   "src": "69277222",
+   "en": "Autumn-like, nice.\nYour sense is great.{05}{05}{05}"
+  },
+  {
+   "i": 175,
+   "src": "873a6829",
+   "en": "Autumn look...\nLovely outfit.{05}{05}{05}"
+  },
+  {
+   "i": 176,
+   "src": "080f36d0",
+   "en": "Autumn look,\nsuits you well.{05}{05}{05}"
+  },
+  {
+   "i": 177,
+   "src": "d0bef7d2",
+   "en": "Lovely autumn look.{05}{05}{05}"
+  },
+  {
+   "i": 178,
+   "src": "0e3999e2",
+   "en": "Charm went up by 1!{05}{05}{05}"
+  },
+  {
+   "i": 179,
+   "src": "cd3c1ba0",
+   "en": "Oh,\nWinter-like, nice.{05}{05}{05}"
+  },
+  {
+   "i": 180,
+   "src": "e943e693",
+   "en": "Going for winter?\nCute in that look.{05}{05}{05}"
+  },
+  {
+   "i": 181,
+   "src": "cc24f1d6",
+   "en": "Winter-like, nice.\nYour sense is great.{05}{05}{05}"
+  },
+  {
+   "i": 182,
+   "src": "f224c7f0",
+   "en": "Winter look...\nLovely outfit.{05}{05}{05}"
+  },
+  {
+   "i": 183,
+   "src": "c96fae30",
+   "en": "A winter look,\nsuits you well.{05}{05}{05}"
+  },
+  {
+   "i": 184,
+   "src": "386697ea",
+   "en": "Lovely winter look.{05}{05}{05}"
+  },
+  {
+   "i": 185,
+   "src": "0e3999e2",
+   "en": "Charm went up by 1!{05}{05}{05}"
+  },
+  {
+   "i": 186,
+   "src": "fad9d73d",
+   "en": "Long hairstyle...\nLooks great on you.{05}{05}{05}"
+  },
+  {
+   "i": 187,
+   "src": "24d13be1",
+   "en": "I got info on Jin's favorite\nhairstyle. Men's data updated.{05}{05}{05}"
+  },
+  {
+   "i": 188,
+   "src": "580dd4b3",
+   "en": "Charm went up by 2!{05}{05}{05}"
+  },
+  {
+   "i": 189,
+   "src": "e86dfa9f",
+   "en": "%s has\ngreat taste.{05}{05}{05}"
+  },
+  {
+   "i": 190,
+   "src": "99722d37",
+   "en": "{1B}C9Casual{1B}C1{1B}h0272, {1B}C9Basic{1B}C1{1B}h0278...{05}{05}{05}"
+  },
+  {
+   "i": 191,
+   "src": "35c48808",
+   "en": "I'll style any look\nto suit you.{05}{05}{05}"
+  },
+  {
+   "i": 192,
+   "src": "add98fcd",
+   "en": "Your favorite clothes?{05}{05}{05}"
+  },
+  {
+   "i": 193,
+   "src": "075f5650",
+   "en": "Me? I haven't thought\nabout it much...{05}{05}{05}"
+  },
+  {
+   "i": 194,
+   "src": "34d317ea",
+   "en": "A gentle, refined style\nmakes a good impression.{05}{05}{05}"
+  },
+  {
+   "i": 195,
+   "src": "855a5eeb",
+   "en": "Really? Thank you.{05}{05}{05}"
+  },
+  {
+   "i": 196,
+   "src": "ba5c2338",
+   "en": "A {1B}C9feminine{1B}C1{1B}h0212 style\nwould surely look great\non you...{05}{05}{05}"
+  },
+  {
+   "i": 197,
+   "src": "0c18e5d9",
+   "en": "As an {1B}C9Owner{1B}C1{1B}h0005,\nI look forward to your\ntaste getting sharper.{05}{05}{05}"
+  },
+  {
+   "i": 198,
+   "src": "c23f0f6f",
+   "en": "I got info on Jin's favorite\nfashion. Men's data updated.{05}{05}{05}"
+  },
+  {
+   "i": 199,
+   "src": "9f0c6b41",
+   "en": "Things have changed a lot\nin recent years. {1B}C9Retail\n{1B}C1{1B}h0149 is tough too.{05}{05}{05}"
+  },
+  {
+   "i": 200,
+   "src": "d10381db",
+   "en": "Manufacturers now sell direct\nonline and cut {1B}C9costs{1B}C1{1B}h0088,\nso prices have dropped too.{05}{05}{05}"
+  },
+  {
+   "i": 201,
+   "src": "f7b8c708",
+   "en": "Prices stay down.\nDo you know what this\nsituation is called?{05}{05}{05}"
+  },
+  {
+   "i": 202,
+   "src": "9dff98f4",
+   "en": "Spiral, right?{05}{05}{05}"
+  },
+  {
+   "i": 203,
+   "src": "cf88de55",
+   "en": "No, that means\n'spiral-shaped.'{05}{05}{05}"
+  },
+  {
+   "i": 204,
+   "src": "48b48a95",
+   "en": "Deflation?{05}{05}{05}"
+  },
+  {
+   "i": 205,
+   "src": "12ba789b",
+   "en": "Just as expected of someone\nat {1B}C9Academy{1B}C1{1B}h0001.{05}{05}{05}"
+  },
+  {
+   "i": 206,
+   "src": "c0c1d942",
+   "en": "Here.\nA reward for studying hard.{05}{05}{05}"
+  },
+  {
+   "i": 207,
+   "src": "3ebe1785",
+   "en": "Received Self-Frame\nGlasses (Blue).{05}{05}{05}"
+  },
+  {
+   "i": 208,
+   "src": "be49e8ea",
+   "en": "Can be worn at the Powder\nRoom's {1B}C9Closet{1B}C6{1B}h0288.{05}{05}{05}"
+  },
+  {
+   "i": 209,
+   "src": "ba954dc0",
+   "en": "Incubation, right?{05}{05}{05}"
+  },
+  {
+   "i": 210,
+   "src": "c2019722",
+   "en": "No. It comes from\nwords for 'culture' or\n'hatching.'{05}{05}{05}"
+  },
+  {
+   "i": 211,
+   "src": "bb5252dc",
+   "en": "In business, it means\nsupporting new firms\nwith management advice.{05}{05}{05}"
+  },
+  {
+   "i": 212,
+   "src": "c458811d",
+   "en": "Enjoyed talking with Jin.{05}{05}{05}"
+  },
+  {
+   "i": 213,
+   "src": "1a25badb",
+   "en": "Grasping your customers'\n{1B}C9needs{1B}C1{1B}h0261 early.{05}{05}{05}"
+  },
+  {
+   "i": 214,
+   "src": "bf34c804",
+   "en": "At the right moment,\nhold a 'fair' event.{05}{05}{05}"
+  },
+  {
+   "i": 215,
+   "src": "4382dd6a",
+   "en": "With {1B}C9Promotion{1B}C6{1B}h0071,\nyou can now choose\n'Hold a Fair.'{05}{05}{05}"
+  },
+  {
+   "i": 216,
+   "src": "1e5accde",
+   "en": "A 'fair' can be held\nonce a year.{05}{05}{05}"
+  },
+  {
+   "i": 217,
+   "src": "25c4d38a",
+   "en": "Smarts up by 2!{05}{05}{05}"
+  },
+  {
+   "i": 218,
+   "src": "a3ba76b6",
+   "en": "Oh, %s,\nCan I ask?{05}{05}{05}"
+  },
+  {
+   "i": 219,
+   "src": "0d124676",
+   "en": "Eyes closed.{05}{05}{05}"
+  },
+  {
+   "i": 220,
+   "src": "0202e097",
+   "en": "Huh...? Okay...{05}{05}{05}"
+  },
+  {
+   "i": 221,
+   "src": "e313664a",
+   "en": "Yes, like that,\nslowly...{05}{05}{05}"
+  },
+  {
+   "i": 222,
+   "src": "d0778a89",
+   "en": "Got it.\nAn eyelash was\non your eyelid.{05}{05}{05}"
+  },
+  {
+   "i": 223,
+   "src": "b370e1e5",
+   "en": "No, in public like this!{05}{05}{05}"
+  },
+  {
+   "i": 224,
+   "src": "a8740afa",
+   "en": "Huh?{05}{05}{05}"
+  },
+  {
+   "i": 225,
+   "src": "db23b224",
+   "en": "...Haha, no, %s.\nThere's an eyelash\non your eyelid.{05}{05}{05}"
+  },
+  {
+   "i": 226,
+   "src": "1e37536d",
+   "en": "...Did I make your\nheart race?{05}{05}{05}"
+  },
+  {
+   "i": 227,
+   "src": "efc8406c",
+   "en": "You're blushing,\nso cute, %s.{05}{05}{05}"
+  },
+  {
+   "i": 228,
+   "src": "6810e63a",
+   "en": "Not in front of people,\nkisses will wait.{05}{05}{05}"
+  },
+  {
+   "i": 229,
+   "src": "63e6b350",
+   "en": "Save that heart-pounding\nfor another time.{05}{05}{05}"
+  },
+  {
+   "i": 230,
+   "src": "ff24c55f",
+   "en": "I spent an intimate time\nas a couple with Jin.{05}{05}{05}"
+  },
+  {
+   "i": 231,
+   "src": "c96e6d96",
+   "en": "When we have time, a trip\nwith everyone's nice.\nWhere would you like?{05}{05}{05}"
+  },
+  {
+   "i": 232,
+   "src": "3e4cece4",
+   "en": "Overseas!{05}{05}{05}"
+  },
+  {
+   "i": 233,
+   "src": "ad0e9345",
+   "en": "Yeah, invite friends for a\ncruise, or relax at a\nsummer resort.{05}{05}{05}"
+  },
+  {
+   "i": 234,
+   "src": "cf87121a",
+   "en": "Hot springs here.{05}{05}{05}"
+  },
+  {
+   "i": 235,
+   "src": "a5fafb42",
+   "en": "Morimiya's cypress bath\nat his villa is great.\nSix or seven fit in.{05}{05}{05}"
+  },
+  {
+   "i": 236,
+   "src": "f6fd736b",
+   "en": "We could all stay at\nan old inn, okay?{05}{05}{05}"
+  },
+  {
+   "i": 237,
+   "src": "15b1bc5d",
+   "en": "Just the two of us...{05}{05}{05}"
+  },
+  {
+   "i": 238,
+   "src": "342e0301",
+   "en": "...Really, %s?\nI'm so moved.{05}{05}{05}"
+  },
+  {
+   "i": 239,
+   "src": "f611cc37",
+   "en": "But a young lady\nshouldn't say such things\nbefore marriage.{05}{05}{05}"
+  },
+  {
+   "i": 240,
+   "src": "2c1f5aa2",
+   "en": "I spent a happy time\nimagining things.{05}{05}{05}"
+  },
+  {
+   "i": 241,
+   "src": "45c2b575",
+   "en": "It's nice to refresh here...\nHow do you spend your\ndays off, %s?{05}{05}{05}"
+  },
+  {
+   "i": 242,
+   "src": "e39631ee",
+   "en": "I train my muscles and\nsweat it all off.{05}{05}{05}"
+  },
+  {
+   "i": 243,
+   "src": "dd33138c",
+   "en": "I also started golf\nsince I joined work.{05}{05}{05}"
+  },
+  {
+   "i": 244,
+   "src": "84d96cf9",
+   "en": "Healthy hobby, nice.{05}{05}{05}"
+  },
+  {
+   "i": 245,
+   "src": "28f2e348",
+   "en": "I like being active.{05}{05}{05}"
+  },
+  {
+   "i": 246,
+   "src": "0574ff44",
+   "en": "What about golf\nfor %s? Let's\nplay a round?{05}{05}{05}"
+  },
+  {
+   "i": 247,
+   "src": "f98dbd2f",
+   "en": "Muscular, huh?{05}{05}{05}"
+  },
+  {
+   "i": 248,
+   "src": "9d738da4",
+   "en": "Hard to imagine\nme in a suit?{05}{05}{05}"
+  },
+  {
+   "i": 249,
+   "src": "632520e1",
+   "en": "But exercise is perfect\nfor stress relief.{05}{05}{05}"
+  },
+  {
+   "i": 250,
+   "src": "c458811d",
+   "en": "Enjoyed talking with Jin.{05}{05}{05}"
+  }
+ ]
+}

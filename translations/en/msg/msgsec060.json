@@ -1,0 +1,670 @@
+{
+ "file": "msgsec060.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "458794d2",
+   "en": "Do you know how to use a\nknife and fork properly?\nLet's review the basics{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "d3260c56",
+   "en": "The knife and fork are\na matched pair{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "bdf364d5",
+   "en": "Use them from the outside in,\nmatching each course{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "46c7d7a0",
+   "en": "Hold the knife with your\nindex finger on the back.{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "4cc0a289",
+   "en": "The fork is usually held\nwith thumb and index finger.{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "3480d714",
+   "en": "Also, spoons are set on the\nright side and above center{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "6d23d3bf",
+   "en": "The right spoon is for soup,\nthe top one for dessert\nor coffee.{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "97dafba6",
+   "en": "Be sure to use the right\nutensil for each dish{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "65e89791",
+   "en": "If trouble arises, it's best\nto leave it to the staff{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "4b6ffab8",
+   "en": "This label is a dummy.\nDo not remove it{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "46dbf79f",
+   "en": "Some things normal in Japan\nmay be considered rude\nin Western dining etiquette{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "cbdd2aea",
+   "en": "In the West, for example,\nyou sit down on a chair\nfrom the left side.{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "c1ae950e",
+   "en": "Small bags should go on\nthe back of your chair.\nThat's proper etiquette.{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "6424edb7",
+   "en": "Napkins have rules too.\nFold it in half and lay\nit across your lap.{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "b0bf784b",
+   "en": "Make sure the fold faces\ntoward you when you\nplace it on your lap{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "ad0332ba",
+   "en": "You may also be served a\nfinger bowl, a metal dish\nfilled with water{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "5b24cd6d",
+   "en": "It's for rinsing fingers\ndirtied by the meal.\nDrink it and you'll be shamed!{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "4b6ffab8",
+   "en": "This label is a dummy.\nDo not remove it{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "2f9bd4c9",
+   "en": "In Western cuisine,\neach dish has\nits proper way to eat it{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "72b429b0",
+   "en": "In old France, meat and fish\nserved on large platters\nwere cut with a knife{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "c56e9c72",
+   "en": "Eating with bare\nhands was once the\nusual way, I hear.{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "da0705dc",
+   "en": "For example, if the\nsoup served to you\nis too hot?{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "9c70e24b",
+   "en": "The right thing is to stir\nit with a spoon to cool it{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "f3c2c342",
+   "en": "Blowing on it to cool it\ndown is considered rude,\nso please be careful{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "ddb7abe5",
+   "en": "Next is a fish dish\nwith bones. How would\nyou eat the other side?{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "730482e7",
+   "en": "Remove the bones and head,\nand eat the meat under\nthe bones. That's proper.{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "e3df99f6",
+   "en": "Lastly, a meat dish.\nLet me explain using\na right-handed person{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "a4a08a3f",
+   "en": "Hold the left edge of the meat\nwith a fork and cut bite-sized\npieces with a knife{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "4b6ffab8",
+   "en": "This label is a dummy.\nDo not remove it.{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "5f2ef60a",
+   "en": "Wine is an essential drink\nat Western meals.\nLet me explain wine etiquette{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "2e8e4210",
+   "en": "Proper manners say you\nshould hold a wine glass\nby the stem, not the bowl{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "1ac5bac7",
+   "en": "So what should you do if\nlipstick gets on the glass?{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "8fa0e908",
+   "en": "Wipe the glass with your\nfingertips, then wipe your\nfingers on the napkin{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "459c552e",
+   "en": "Tasting wine should be done\nsmoothly. Check the color,\nsmell, and taste in order{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "e8d66073",
+   "en": "There is also a proper\nway to decline wine{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "c7b46a09",
+   "en": "Just hold your hand\nlightly over the glass{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "ed438346",
+   "en": "Turning a wine glass upside\ndown is bad manners{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "4b6ffab8",
+   "en": "This label is a dummy.\nDo not remove it.{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "2d0c343a",
+   "en": "Today is about business\netiquette. Take a look\nat your daily behavior{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "d5e3d0ef",
+   "en": "As you know, when you greet\nsomeone, the basics are to\nlook at their face{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "0b55d93c",
+   "en": "Bowing as you walk, or\nbowing over and over,\nis not graceful.{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "f164a05c",
+   "en": "There are also many types of bows.\nThe 30-degree bow is\nused in all situations{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "0039d8c5",
+   "en": "Mind how you walk, too.\nBig movements look unsightly.{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "dde659a7",
+   "en": "To walk gracefully, it is\nimportant to keep your\nback straight and not sway{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "4b6ffab8",
+   "en": "This label is a dummy.\nDo not delete it{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "06bd4a36",
+   "en": "I'm sure you all\nhave business cards{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "9d7164e4",
+   "en": "Exchanging cards is a business\nessential. You're not just\nshoving them away, are you?{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "2896d792",
+   "en": "Don't be careless with cards.\nSort them the same day.\nThey'll come in handy later{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "f91d7a21",
+   "en": "Using polite language is\nalso important. There are\nthree types of polite speech{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "fdee9d2b",
+   "en": "Use honorifics to respect\nothers and humble language\nto lower yourself{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "4b6ffab8",
+   "en": "This label is a dummy.\nDo not delete it{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "038e44bd",
+   "en": "After Western dining, I'll\nteach you Japanese manners.\nToday: chopsticks.{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "862f4cef",
+   "en": "Always pick up chopsticks\nwith both hands.\nNever use just one hand{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "a3fbb537",
+   "en": "With disposable chopsticks,\ndon't rub them together.{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "3e48e0a6",
+   "en": "If splinters bother you,\npick them off gently by hand.{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "2a8f1c34",
+   "en": "When putting used chopsticks\nback in the sleeve, make it\nclear they've been used{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "a752a9e5",
+   "en": "Put them back in the paper sleeve,\nthen fold over the sleeve's tip.{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "d84e217d",
+   "en": "If you lift a bowl to eat,\ntake the bowl, then the sticks.{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "2a994b3c",
+   "en": "Handle chopsticks with care\nso as not to offend anyone.{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "4b6ffab8",
+   "en": "This label is a dummy.\nDo not delete it{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "96d23852",
+   "en": "Bad chopstick manners in\nJapanese dining are called\n\"hate chopsticks\"{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "91714f42",
+   "en": "There are many types of\n\"hate chopsticks.\" Let's\nintroduce the main ones{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "88ffdc82",
+   "en": "First is \"wandering chopsticks.\"\nThis means wavering your\nchopsticks over dishes{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "6360c1d1",
+   "en": "Next is \"passing chopsticks.\"\nPassing food from chopstick\nto chopstick. You can guess{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "ebdc7d42",
+   "en": "Last up, 'pry chopsticks'.\nFor prying food open, {05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "b42513d5",
+   "en": "That is, digging through\na dish with chopsticks\nto find your favorites{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "4b6ffab8",
+   "en": "This label is a dummy.\nDo not delete it{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "e0cdf44b",
+   "en": "Do you know Japanese\ndining manners well?{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "b86bf4af",
+   "en": "For example, there are\nrules for placing dishes{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "26fa4af9",
+   "en": "Chopsticks closest, rice at\nyour left, soup at your right.\nThat is the proper layout{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "3d95c08b",
+   "en": "When serving rice, don't\njust pile it up high{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "3a323226",
+   "en": "Fill it lightly to about\n70-80% capacity. That\nis the best way{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "aff11ec9",
+   "en": "There are proper manners\nfor sashimi and tempura{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "ef5cfbb7",
+   "en": "Start with mild flavors and work\ntoward the stronger ones{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "02aa32a3",
+   "en": "Milder dishes are placed\ncloser to you. Just eat\nin order{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "4b6ffab8",
+   "en": "This label is a dummy.\nDo not delete it{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "37674d7d",
+   "en": "There is a phrase: one soup,\nthree sides. Rice, soup, and\nthree dishes make a meal{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "e82bc92a",
+   "en": "One soup, three sides is the basic\nmeal format, but Japanese cuisine\nhas many styles. Let's see{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "7559056d",
+   "en": "First is shojin ryori,\nvegetarian cuisine\ncentered on vegetables{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "e1251108",
+   "en": "Shojin ryori began with Zen\nmonks in the Kamakura period\nand spread to commoners{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "72e96c1f",
+   "en": "Next is kaiseki cuisine.\nIt comes from the tea ceremony:\na simple, modest meal.{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "1367087b",
+   "en": "Honzen ryori is the most\nformal style of all.{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "10db8c0f",
+   "en": "Honzen ryori developed during\nthe Edo period as samurai fare.{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "1410b3ca",
+   "en": "Hence the name: the first tray\nserved in honzen cuisine\nis the honzen.{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "4b6ffab8",
+   "en": "This label is a dummy.\nDo not remove it{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "bf6b178f",
+   "en": "Today I'll teach you\nthe basics of seating order.\nNot knowing it is shameful!{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "c9796e20",
+   "en": "Japanese and Western rooms\nhave different seating rules.\nLet's start with Japanese.{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "2b0e836f",
+   "en": "In a Japanese room, the seat\nbacking the alcove is the top.{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "dc335d79",
+   "en": "But if there's a Buddhist altar\nin the room, the seat in front\nof it is the top seat instead.{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "d89182b7",
+   "en": "In a Western room, the seat\nfarthest from the door is top.{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "4e9b42cd",
+   "en": "Seating order also\nvaries by furniture set{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "2a99c796",
+   "en": "From top seat down: sofa,\nbench, then armchair.{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "663c1665",
+   "en": "So you need to consider both\ndistance from the door and\nthe type of seating{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "4b6ffab8",
+   "en": "This label is a dummy.\nDo not remove it{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "9ac95ba6",
+   "en": "In business, you may\nsometimes ride with\nyour boss{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "255285ad",
+   "en": "In that case, you need to\nknow the seating order.\nIt differs by vehicle type.{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "5c7ad236",
+   "en": "First, cars.\nIn a car, the seating order\nchanges based on who drives.{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "104ad4d3",
+   "en": "If a family member or employee\nis driving, the front passenger\nseat is the seat of honor{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "9023241c",
+   "en": "Next, the train.\nTrain seating depends on\ndirection and windows.{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "013aa51c",
+   "en": "Window is upper, aisle is lower.\nThe window seat facing forward\nis the very top seat.{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "6bd5ea90",
+   "en": "Did you know escalators also\nhave a seating order? The upper\nside is always the seat of honor{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "b449c94d",
+   "en": "So when going up, let seniors\nboard first. When going down,\nboard first yourself{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "4b6ffab8",
+   "en": "This is a dummy label.\nDo not remove it{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "86f50d6d",
+   "en": "Business means meetings\nand receiving guests, and\nseating order matters.{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "fbc54666",
+   "en": "As a rule, a sofa is\nmore honorable than\na single chair{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "589fd8e8",
+   "en": "So on a sofa, the seat\nfarthest from the door\nis the seat of honor{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "fd37f882",
+   "en": "In meeting rooms, seats closer\nto the chairperson are higher\nrank. Keep that in mind{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "0e2ba1bd",
+   "en": "When seeing off a client,\nyou may need to use\nthe elevator{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "ce69995f",
+   "en": "In an elevator, the back-left\nseat is the seat of honor,\nand by the panel is lowest{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "4b6ffab8",
+   "en": "This is a dummy label.\nDo not remove it{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "517a6354",
+   "en": "Chinese food is probably\nquite familiar to you{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "e5cf2bb5",
+   "en": "Chinese food has few\nformal rules, so just\nknow the basics{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "57281298",
+   "en": "Chinese cuisine features\nshared dishes on a\nrotating table.{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "5f2fe4d8",
+   "en": "Placing used plates or\nglasses on the lazy Susan\nis very rude{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "509bf132",
+   "en": "Chopsticks are used in Chinese\ncuisine too. Place them upright\nlike a knife or fork{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "795c11ac",
+   "en": "Laying chopsticks sideways, as\nin Japan, means you're finished.{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "4b6ffab8",
+   "en": "This is a dummy label.\nDo not remove it{05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "dfd358d7",
+   "en": "Chinese cuisine has what\nare called the Four Great\nTraditions. One is Sichuan{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "23179a14",
+   "en": "It is famous for its\nspicy flavors with\nchili and spices{05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "70817075",
+   "en": "What always comes with\nChinese food is Chinese\ntea, which cuts the oil.{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "c7912d92",
+   "en": "When the teapot is empty,\nshift the lid slightly or\nturn it over{05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "31f35fa1",
+   "en": "That's the signal\nfor a refill{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "c155d9ae",
+   "en": "One thing to remember:\ndon't eat everything\nthat's served{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "c73f6873",
+   "en": "Finishing all the Chinese food\nmeans \"not enough food\"\nwas served{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "2818eff0",
+   "en": "Even though Chinese food\nis casual, showing respect\nto elders still matters{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "c4d5b55f",
+   "en": "Be mindful of others\nand enjoy your meal{05}{05}{05}"
+  },
+  {
+   "i": 126,
+   "src": "4b6ffab8",
+   "en": "This label is a dummy.\nDo not remove it.{05}{05}{05}"
+  },
+  {
+   "i": 127,
+   "src": "001615fb",
+   "en": "Today let's talk about\netiquette for weddings\nand ceremonies{05}{05}{05}"
+  },
+  {
+   "i": 128,
+   "src": "e5e67806",
+   "en": "When you get a wedding invite,\nreply within a week.\nThey need time to plan.{05}{05}{05}"
+  },
+  {
+   "i": 129,
+   "src": "270a68cc",
+   "en": "For dress, a formal suit\nwith a white tie is standard{05}{05}{05}"
+  },
+  {
+   "i": 130,
+   "src": "7ff16785",
+   "en": "Also, bring a\nmonetary gift\nfor the couple{05}{05}{05}"
+  },
+  {
+   "i": 131,
+   "src": "611ffb88",
+   "en": "If you're running late\non the day, be sure\nto call the venue{05}{05}{05}"
+  },
+  {
+   "i": 132,
+   "src": "4b6ffab8",
+   "en": "This label is a dummy.\nDo not remove it.{05}{05}{05}"
+  }
+ ]
+}

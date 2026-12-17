@@ -1,0 +1,30 @@
+{
+ "file": "msgsec174.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "11fbb5d6",
+   "en": "Tutorial_Promotion recommended{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "24024140",
+   "en": "Hey, %s\nYou're looking well.\nHit first-half sales?{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "5a028952",
+   "en": "Be sure to work hard on\n{1B}C9Promotion{1B}C1{1B}h0071, too.{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "027a3921",
+   "en": "You can now choose\n\"{1B}C9Promotion{1B}C6{1B}h0071\".{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "85b8312b",
+   "en": "{1B}C9Promotion{1B}C6{1B}h0071 only\nlasts for that month.{05}{05}{05}"
+  }
+ ]
+}

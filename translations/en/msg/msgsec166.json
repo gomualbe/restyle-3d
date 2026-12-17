@@ -1,0 +1,565 @@
+{
+ "file": "msgsec166.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "1d784e43",
+   "en": "Special Lv2_Helen result 1st time{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "8a509ed3",
+   "en": "Wow, he'll love that!{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "5c39ead0",
+   "en": "Hmm, this is the same\nas mine, isn't it?{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "dc368f30",
+   "en": "Hmm, this is a bit...{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "e11e348c",
+   "en": "Special Lv2_Helen result 2nd time{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "5c3dc66d",
+   "en": "This is just what I wanted!{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "809e9bff",
+   "en": "This is nice too, but\nI already have one...\nI'll pass.{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "aac218c0",
+   "en": "This is nice too...\nI'll pass.{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "8eb1906b",
+   "en": "Special Lv2_Aya result 1st time{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "aaabbb5e",
+   "en": "Wow, that's lovely!{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "5b1eefc0",
+   "en": "I have this one...{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "c11ded04",
+   "en": "This looks weird...{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "76a7305a",
+   "en": "Special Lv2_Aya ask 2nd time{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "10b8c0e3",
+   "en": "Wow, lovely!{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "552ca91e",
+   "en": "Same as mine...{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "823fb1ec",
+   "en": "This outfit's weird{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "bef28267",
+   "en": "Special Lv2_Mitsuki ask 1st time{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "106d18c6",
+   "en": "Nice!\nI like it{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "86285cd2",
+   "en": "Pants suit me better\nthan skirts, I think.\nThey fit me nicely.{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "f10459f3",
+   "en": "Thanks for today!\nI'll stop by again.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "838395dc",
+   "en": "Just like mine...\nI'll ask again next time.{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "eca4491c",
+   "en": "Not my style...\nI'll ask again later.{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "7eb9b8c7",
+   "en": "Special Lv2_Mitsuki ask 2nd time{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "c5a7bcce",
+   "en": "As expected, Manager,\nGlad I left it to you.{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "72e6a8e0",
+   "en": "Oh, I'm an announcer!\nPlease cheer me on.{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "838395dc",
+   "en": "Just like mine...\nI'll ask again next time.{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "eca4491c",
+   "en": "Not my style...\nI'll ask again later.{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "e4819cec",
+   "en": "Special Lv2_Chloe ask 1st time{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "526f357e",
+   "en": "Nice, I like it.{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "d98e4c19",
+   "en": "Dresses work alone,\nso they're handy\nwhen I'm busy.{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "7ce6dae5",
+   "en": "Back to work,\nmore work waits...{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "46283143",
+   "en": "Not this one.\nSame as mine.{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "f47f3143",
+   "en": "Not very flattering...{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "35d6fe5c",
+   "en": "Special Lv2_Urara ask 1st time{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "61295a03",
+   "en": "Wow, so cool! My heart\npounds!{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "df0537d7",
+   "en": "Hmm, Urara, I already\nhave this one...{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "72a52b83",
+   "en": "Hmm, Urara, I don't\nreally like this...{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "b4396136",
+   "en": "Special Lv2_Junko ask 1st time{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "c08bfae0",
+   "en": "That's the same as ours!\nNot okay!{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "73e39791",
+   "en": "How much is this?\nCan't you discount it?{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "26cd8717",
+   "en": "No more...{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "429955c7",
+   "en": "Why? Bad service\nat this shop, huh.{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "5cd083a7",
+   "en": "Y-yes, I'll knock off\nthe change for you.{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "bf9963bf",
+   "en": "I'll drop the change.{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "13d261b8",
+   "en": "That's it?{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "8f660d46",
+   "en": "S-so... If you buy\nmultiples, I'll give\n5% off.{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "fa0331d0",
+   "en": "Hmm, Sirius is cheaper\nthan that, though.{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "6a73a4e7",
+   "en": "I like this one, so\nI'll take it.{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "265150f5",
+   "en": "Well... They seem happy\nnow, good.{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "26531313",
+   "en": "Ah, then Sirius\nis cheaper, you know!{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "2ba6b922",
+   "en": "Going over there!{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "b2664f98",
+   "en": "Special Lv2_Junko result 2nd time{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "31d95aa8",
+   "en": "Nice!\nI'll take this one.{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "2de80401",
+   "en": "Same as mine!\nI'll go to Sirius\nafter all!{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "8021f2c0",
+   "en": "No good! Off to\nSirius after all!{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "bf619b72",
+   "en": "Special Lv2_Junko ask 3rd time{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "d3ec3d27",
+   "en": "Wow, that looks great!\nLet's check out, then.{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "37bca198",
+   "en": "Same as mine!{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "bf1796ca",
+   "en": "...Honestly, it's\nreally weird.{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "49779089",
+   "en": "Special Lv2_Junko ask 4th time{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "417ae6c5",
+   "en": "Thanks!\nI'll keep coming\nto this shop!{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "37bca198",
+   "en": "Same as mine!{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "17554d53",
+   "en": "...No! It's\nreally weird.{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "7e857407",
+   "en": "Special Lv2_Noel result 1st time{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "28315cfc",
+   "en": "I look great in\neverything, it's\na real problem!{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "9ddbb269",
+   "en": "Huh?!\nI already have that one!{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "ce8ba831",
+   "en": "...Not cute!{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "cf900036",
+   "en": "Special Lv2_Noel result 2nd time{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "8b71b623",
+   "en": "Hehe, me in a dress,\nso cute...{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "9ddbb269",
+   "en": "Huh?!\nI already have that one!{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "5b955667",
+   "en": "Ew, not this!{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "3853a236",
+   "en": "Special Lv2_Noel result 3rd time{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "1adbb19b",
+   "en": "Wow, it suits me!\nI'm happiest when\nI'm shopping!{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "9ddbb269",
+   "en": "Huh?!\nI already have that one!{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "14378d16",
+   "en": "I'll skip it today...\nUgh, nothing goes my way{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "b802a181",
+   "en": "Special Lv2_Mako result 1st{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "8a2da160",
+   "en": "Yeah, good!\nSo stylish!{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "d750c9ba",
+   "en": "I have that one.\nMaybe I should try\nanother shop...{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "f92c2739",
+   "en": "Maybe I should try\nanother shop...{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "3b0c5165",
+   "en": "Thanks for listening\nto me.{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "39020ba7",
+   "en": "Want to get dinner\nwith %s sometime?\nAfter work, maybe?{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "561bd4ba",
+   "en": "Sure!{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "49c1a8dd",
+   "en": "Really? Yay!\nCan't wait.{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "512511cd",
+   "en": "I'm busy...{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "ac9ac6f3",
+   "en": "Oh... Too bad.\nSee you.{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "e40377f6",
+   "en": "Special Lv2_Mako result 2nd{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "74d15d95",
+   "en": "Wow...\nYou're a real pro,{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "d750c9ba",
+   "en": "I have that one.\nMaybe I should try\nanother shop...{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "a7a1ebaa",
+   "en": "Hmm, not really\nmy taste...{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "d3a18184",
+   "en": "Special Lv2_Naomi result 1st time{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "634a927a",
+   "en": "Oh, cute!\nI'll get it!{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "3a597291",
+   "en": "All ready! Now, at\nthe party I was\ninvited to...{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "e776bbb0",
+   "en": "I hope lots of\nhandsome guys show up!\nJust kidding!{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "e75207b4",
+   "en": "Huh, is that the same\nas mine?! Not good.{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "9b55e13c",
+   "en": "Eh, no.\nNot a fit.\nNot good.{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "4c20dad3",
+   "en": "Special Lv2_Naomi result 2nd{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "e997101a",
+   "en": "Oh, cute!\nI'm getting it!{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "e08f0d26",
+   "en": "Hey, look properly!\nI already have that one!{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "8951f4c7",
+   "en": "Ugh, this junk!\nBad taste!{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "07900d3e",
+   "en": "Special Lv2_Midori result 1st{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "d404e23b",
+   "en": "Wow... The clothes\n%s picks out are\nso lovely!{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "19757568",
+   "en": "...Same as mine, huh.\nI'll pass, then.{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "713d9498",
+   "en": "...I'll pass\ntoday, sorry.{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "ddc32d11",
+   "en": "Oh, and Akira big brother\nhas been telling the nurses\nabout this shop, too!{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "5217288b",
+   "en": "Akira likes %s, I think!\nSo, what do you think\nof my brother?{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "25dd6fdb",
+   "en": "Oh! I think he's\na wonderful person.{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "363443f1",
+   "en": "Oh, I'm so glad!\nIf you like him,\nI'll cheer you on.{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "11f795c3",
+   "en": "I'm his sister, but he's\nactually quite popular.{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "da9c88e3",
+   "en": "But he's so busy, he\nhasn't got a special\nlady right now...{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "365fe46f",
+   "en": "If someone like you\nwas his girlfriend,\nI'd be thrilled! Hehe!{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "bbd18a3f",
+   "en": "What do I think...\nHe's a great doctor,\nisn't he...?{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "38918646",
+   "en": "Hmm, no sparks for now...?\nIt's a shame, since I'd\nwelcome %s as his girl.{05}{05}{05}"
+  }
+ ]
+}

@@ -1,0 +1,2275 @@
+{
+ "file": "msgsec027.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "3e7c291a",
+   "en": "At a Western restaurant, what\nis the correct order for using\nknives and forks?{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "fdac6572",
+   "en": "Outside inward{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "463259b2",
+   "en": "Inside outward{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "8326469e",
+   "en": "Use in any order{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "4d647955",
+   "en": "Knives and forks come in pairs, so{0D}\nthe basic rule is to use them from{0D}\nthe outside in, to match each dish.{0D}\nBut you don't have to use every\nknife and fork laid out.{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "db7b2779",
+   "en": "Among the knives set above,\nwhich one is used\nto eat a fish dish?{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "83b38251",
+   "en": "Fish knives have a unique shape{0D}\ndesigned for cutting soft fish{0D}\nflesh. Their pointed tips and{0D}\ncreative designs make them{0D}\nquite distinctive. {05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "7d1b5652",
+   "en": "On which side of the table\nshould the bread plate\nbe set?{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "1bb1bba5",
+   "en": "Top{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "0ee1726d",
+   "en": "Left{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "05a35eae",
+   "en": "Rt.{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "b83ec1f4",
+   "en": "Your bread plate goes on your left.{0D}\nIf no bread plate is set, place it{0D}\ndirectly on the tablecloth.{0D}\nTear bread into bite-size pieces{0D}\nby hand. Place the torn edge{0D}\ntoward you.{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "a1e72817",
+   "en": "If no bread plate is set\non the table, what should\nyou do?{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "cfd652bf",
+   "en": "Use another plate as a bread plate{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "c0537c5b",
+   "en": "Wait for a bread plate to be set{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "6402cff0",
+   "en": "Place bread on the tablecloth{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "5350c16e",
+   "en": "A bread plate isn't always provided.{0D}\nIf none is set, place your bread{0D}\ndirectly on the tablecloth to your{0D}\nleft.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "245d24b3",
+   "en": "If you drop your knife\nwhile dining at a restaurant,\nwhat is the correct response?{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "8f60e237",
+   "en": "Call a waiter{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "dbcbb165",
+   "en": "Pick it up{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "5e4ce778",
+   "en": "Use a different knife on the table{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "6ce78f6a",
+   "en": "If something goes wrong, let the{0D}\nstaff handle it. Whether you drop{0D}\nyour knife or fork, or spill food{0D}\nor wine, don't try to fix it{0D}\nyourself.{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "3ba9022e",
+   "en": "What is the spoon set above\nthe center of the table\nused for?{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "7d61f2b9",
+   "en": "Bun{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "14c4f9b8",
+   "en": "Soup{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "101d9e77",
+   "en": "Dessert{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "f5bf4772",
+   "en": "The spoon at the top center is for{0D}\ndessert or coffee.{0D}\nNote: a \"dessert spoon\" is actually{0D}\nfor appetizers, not dessert, so{0D}\nbe careful.{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "2dfa6e03",
+   "en": "What is the spoon set on\nthe far right of the table\nused for?{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "bde3bceb",
+   "en": "Rice{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "14c4f9b8",
+   "en": "Soup{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "101d9e77",
+   "en": "Dessert{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "274e6cbe",
+   "en": "The spoon on the far right is for{0D}\nsoup.{0D}\nFor dessert, use the spoon at the{0D}\ntop center. In Western dining,{0D}\nthere is no spoon for rice.{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "841f224a",
+   "en": "In Western dining etiquette,\nwhich way of holding a knife\nand fork is correct?{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "f5507a9a",
+   "en": "Hold the knife with your index{0D}\nfinger on the spine and grip it{0D}\nfirmly. Support the fork with your{0D}\nthumb and index finger. Knife in{0D}\nright hand, fork in left is the{0D}\nbasic way, but switching is fine.{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "37c02bd8",
+   "en": "Which of these signals that\nyou are done eating?{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "02ba66e4",
+   "en": "After eating, put your knife and{0D}\nfork together at the lower right{0D}\nof the plate, with the blade\nfacing in and the fork tines up.{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "c6790319",
+   "en": "Which of these signals that\nyou are still eating?{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "7ce2138d",
+   "en": "If you pause mid-meal, place the{0D}\nknife on the right and fork on the{0D}\nleft in an inverted V shape. The{0D}\nknife blade faces inward and the{0D}\nfork faces down.{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "17c0ebc8",
+   "en": "Which side should you sit from\nat a restaurant table?{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "0ee1726d",
+   "en": "Left{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "05a35eae",
+   "en": "Rt.{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "fd2f7cd5",
+   "en": "Off hand side{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "f2cb8d3e",
+   "en": "The rule is to sit down from the{0D}\nleft. But if space is tight or{0D}\nyou have bags, either side is{0D}\nfine. When standing up, too,{0D}\nthe rule is to stand to the\nleft of the chair, as when sitting.{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "3ac01950",
+   "en": "At a restaurant, where is it\n\"inappropriate\" to place\nyour handbag?{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "e8c0b747",
+   "en": "On the table{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "36349574",
+   "en": "Behind your back{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "6ad4ec01",
+   "en": "Your feet{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "0a4df9cd",
+   "en": "Put small bags against the back{0D}\nof your chair. If a bag is big{0D}\nand in the way, put it by your{0D}\nright foot. If someone sits on{0D}\nyour right, the left is fine.{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "5938bd36",
+   "en": "Which is the correct way\nto place a napkin at a\nrestaurant?{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "8564b6ff",
+   "en": "Tuck it into your collar{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "15d4def2",
+   "en": "Fold it and place it on your lap{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "03f2f5db",
+   "en": "Keep it unfolded on your lap{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "77cd2326",
+   "en": "Fold the napkin in half and lay{0D}\nit on your lap, with the fold{0D}\nfacing toward you.{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "ccf17da6",
+   "en": "Which is correct dining\netiquette at a restaurant?{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "12f33445",
+   "en": "Don't talk with food in your mouth{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "cbac005d",
+   "en": "Talk even with food in your mouth{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "d1ff9026",
+   "en": "Rest your free hand on your lap{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "9ec9cbd9",
+   "en": "Talking with food in your mouth{0D}\nnot only shows what's inside, it{0D}\ncan send bits flying. Always{0D}\nswallow what's in your mouth{0D}\nbefore you start talking.{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "090cba8a",
+   "en": "Which is correct about a\nfinger bowl?{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "8cb321ff",
+   "en": "To wash dirty fingertips{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "33a84f7d",
+   "en": "Drink as water{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "d7174511",
+   "en": "Once served, you must always use it{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "3fcfe9a2",
+   "en": "A finger bowl is a metal or glass{0D}\nbowl of water used to rinse your{0D}\nfingers at the table. It comes{0D}\nwith foods you may eat by hand,{0D}\nlike fruit, shrimp or crab, but\nyou don't have to use it.{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "95214ab2",
+   "en": "Which of these is the correct\nway to use a finger bowl?{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "71429235",
+   "en": "Wipe fingers with a wet napkin{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "a6110097",
+   "en": "Dip fingertips one hand at a time{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "a498ea1e",
+   "en": "Dip both hands' fingers in and clean{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "e828180b",
+   "en": "Wash your fingers one hand at a time{0D}\nin the bowl, then dry them well{0D}\nwith your napkin.{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "e3b44726",
+   "en": "In a typical French course meal,\nwhich dish is served\nfirst?{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "2c35302e",
+   "en": "Salad{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "14c4f9b8",
+   "en": "Soup{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "7d61f2b9",
+   "en": "Bun{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "d3cf53f1",
+   "en": "In a French course, dishes come in{0D}\na set order. The main ones are:{0D}\n1. Starter  2. Salad  3. Soup{0D}\n4. Bread  5. Fish  6. Sorbet{0D}\n7. Meat  8. Cheese  9. Dessert{0D}\n10. Coffee  11. Petits fours\n{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "52c3d602",
+   "en": "Choose the meat doneness\nfrom most cooked to least{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "71e9ccdc",
+   "en": "Rare{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "36d77bf2",
+   "en": "Well-done{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "01830021",
+   "en": "Medium{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "ef5daa05",
+   "en": "Meat doneness levels: Rare has a{0D}\nseared outside and raw inside.{0D}\nMedium is well-seared outside and{0D}\npink in the center. Well-done is{0D}\ncooked through all the way.{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "4b170ad5",
+   "en": "When eating steak with a\nknife and fork, which is\nthe correct manner?{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "14c1052b",
+   "en": "Cut bites from the off-hand side{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "d5eb2493",
+   "en": "Cut bites from the main-hand side{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "067c5362",
+   "en": "Cut all the meat first{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "2ed6c78e",
+   "en": "If right-handed, hold the meat's{0D}\nleft end with the fork and cut{0D}\none bite at a time with the knife.{0D}\nCutting it all at once lets the{0D}\ntasty juices run out and the\nmeat cool faster, so avoid it.{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "e994120e",
+   "en": "After eating the top layer of a\nbone-in fish, how do you eat\nthe bottom layer?{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "e9d60ff4",
+   "en": "Eat the far side via the bones{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "f5c20f03",
+   "en": "Flip the fish, eat it the same way{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "7d3ac050",
+   "en": "Remove the bone, eat beneath it{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "12b20681",
+   "en": "To eat the underside of a fish,{0D}\ndon't flip it. Remove the spine,{0D}\nhead and so on, then eat the{0D}\nflesh under the bone. This rule{0D}\nis shared by Western and Japanese.{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "4c984965",
+   "en": "If the soup is hot, which is\nNOT an appropriate response?{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "67bcb755",
+   "en": "Blow on the soup to cool it{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "48221575",
+   "en": "Sip a cold drink{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "b0f5049b",
+   "en": "Stir slowly with a spoon to cool it{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "f8505795",
+   "en": "To cool hot soup, stir it slowly\nwith the spoon, or circle the\nback of the spoon on its surface.\nThat's proper table manners.\nBlowing on it is taboo.{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "122de587",
+   "en": "Which is NOT proper\netiquette for eating bread\nin Western dining?{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "54c3e019",
+   "en": "Clean up your own bread crumbs{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "00d93955",
+   "en": "Tear off one bite at a time{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "4edc8336",
+   "en": "No bread plate? Put it on the cloth{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "5eb6f8d0",
+   "en": "Clearing crumbs that fall on the{0D}\ntablecloth is the server's job.{0D}\nYou don't need to do it yourself.{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "1ac89e90",
+   "en": "Why are cookies or wafer biscuits\nserved alongside ice cream?\nWhich is the best reason?{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "c8467d6c",
+   "en": "To enjoy a different texture{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "3a4b481d",
+   "en": "To eat it with ice cream{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "da0ef977",
+   "en": "To reset your chilled palate{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "2ba94c53",
+   "en": "Cookies or wafers served with ice{0D}\ncream restore your tongue's sense{0D}\nafter the cold. Eat them in turns{0D}\nwith the ice cream and you'll{0D}\nenjoy its flavor all the more.{0D}\n{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "9d08032c",
+   "en": "Forks and knives are essential\nfor Western cuisine. When did\nforks first reach France?{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "cec88264",
+   "en": "1300s{05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "813b67b8",
+   "en": "1500s{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "fc38c41b",
+   "en": "1700s{05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "96038702",
+   "en": "In 1533, when Catherine of the{0D}\nItalian Medici family married the{0D}\nFrench king, the fork first came{0D}\nto the French court. Until then,{0D}\nthey say even French royals all{0D}\nate with their hands.{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "feb5e65c",
+   "en": "Which country produced the world's\nfirst table manners guide,\n\"50 Rules of Dining\"?{05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "67bf1478",
+   "en": "JP{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "0f17450f",
+   "en": "France{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "13ac5080",
+   "en": "Italy{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "25d85a67",
+   "en": "The world's first guide to table{0D}\nmanners is said to be by the head{0D}\nchef who came with Catherine de'{0D}\nMedici when she wed the French king.{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "1b5bb64e",
+   "en": "In France before knives and\nforks became common, which\nwas the usual way to eat?{05}{05}{05}"
+  },
+  {
+   "i": 126,
+   "src": "a8f78681",
+   "en": "Using two spoons to pinch and eat{05}{05}{05}"
+  },
+  {
+   "i": 127,
+   "src": "d547879a",
+   "en": "Piercing food with wooden sticks{05}{05}{05}"
+  },
+  {
+   "i": 128,
+   "src": "4d5f6048",
+   "en": "Cut meat by knife, eat by hand{05}{05}{05}"
+  },
+  {
+   "i": 129,
+   "src": "701d1ee8",
+   "en": "In France, before the fork came{0D}\nfrom Italy, meat or fish served on{0D}\nbig platters was cut by knife and{0D}\neaten by hand. Soups and liquids,{0D}\nit's said, were soaked up with{0D}\nbread.{05}{05}{05}"
+  },
+  {
+   "i": 130,
+   "src": "6571a37c",
+   "en": "Which is the correct way to hold\na wine glass?{05}{05}{05}"
+  },
+  {
+   "i": 134,
+   "src": "db7e4451",
+   "en": "Hold a wine glass by the stem,{0D}\nfingers together. Holding the bowl{0D}\nwarms the wine, so it's not good{0D}\nmanners.{05}{05}{05}"
+  },
+  {
+   "i": 135,
+   "src": "856e4d9b",
+   "en": "Wine comes in types like red,\nwhite, and ros. What does\n\"ros\" mean?{05}{05}{05}"
+  },
+  {
+   "i": 136,
+   "src": "10996a54",
+   "en": "Mustard{05}{05}{05}"
+  },
+  {
+   "i": 137,
+   "src": "5c4e0c98",
+   "en": "Rose{05}{05}{05}"
+  },
+  {
+   "i": 138,
+   "src": "e4111c35",
+   "en": "Grn.{05}{05}{05}"
+  },
+  {
+   "i": 139,
+   "src": "e2c7abcd",
+   "en": "Rose comes from the French word\nfor \"pink.\" True to its name, it's\na pink wine said to go well with\nany dish{05}{05}{05}"
+  },
+  {
+   "i": 140,
+   "src": "c3824c17",
+   "en": "What's the right thing to do when\nlipstick gets on a glass?{05}{05}{05}"
+  },
+  {
+   "i": 141,
+   "src": "78ca74b5",
+   "en": "Gently wipe the glass with a napkin{05}{05}{05}"
+  },
+  {
+   "i": 142,
+   "src": "504313dc",
+   "en": "Wipe your fingertips on the napkin{05}{05}{05}"
+  },
+  {
+   "i": 143,
+   "src": "d0289ca5",
+   "en": "Drink from the opposite side{05}{05}{05}"
+  },
+  {
+   "i": 144,
+   "src": "bd02fe44",
+   "en": "If lipstick gets on the glass, wipe{0D}\nit with a fingertip, then wipe the{0D}\nfinger inside your napkin.{0D}\nBetter still, dab your lips with{0D}\nthe napkin before you drink,{0D}\nrather than wiping each time it\nsmudges.{05}{05}{05}"
+  },
+  {
+   "i": 145,
+   "src": "4841f12e",
+   "en": "Which of these\nmeans \"aperitif\"?\n{05}{05}{05}"
+  },
+  {
+   "i": 146,
+   "src": "5ff1144a",
+   "en": "Digestif{05}{05}{05}"
+  },
+  {
+   "i": 147,
+   "src": "8f8a00ce",
+   "en": "Armagnac{05}{05}{05}"
+  },
+  {
+   "i": 148,
+   "src": "69024537",
+   "en": "Appetizer{05}{05}{05}"
+  },
+  {
+   "i": 149,
+   "src": "9d1f21a8",
+   "en": "In French dining, a drink before{0D}\nthe meal to whet the appetite is{0D}\nan aperitif (or appetizer).{0D}\nA drink after the coffee is a{0D}\ndigestif; cognac and brandy{0D}\nare common.\n{05}{05}{05}"
+  },
+  {
+   "i": 150,
+   "src": "dd2759b6",
+   "en": "Which wine etiquette is\n\"inappropriate\"?{05}{05}{05}"
+  },
+  {
+   "i": 151,
+   "src": "47f9aa2a",
+   "en": "Wipe lips before drinking wine{05}{05}{05}"
+  },
+  {
+   "i": 152,
+   "src": "5b42e19e",
+   "en": "Pause eating while wine is poured{05}{05}{05}"
+  },
+  {
+   "i": 153,
+   "src": "b349fac8",
+   "en": "Turn the glass over to decline{05}{05}{05}"
+  },
+  {
+   "i": 154,
+   "src": "ed6a050b",
+   "en": "To decline wine, just hold your{0D}\nhand lightly over the glass.{0D}\nCovering it with your hand or{0D}\nturning it over is bad manners.{05}{05}{05}"
+  },
+  {
+   "i": 155,
+   "src": "3243a1bb",
+   "en": "What order do you check\nwhen tasting wine? {05}{05}{05}"
+  },
+  {
+   "i": 156,
+   "src": "59686fc6",
+   "en": "C{05}{05}{05}"
+  },
+  {
+   "i": 157,
+   "src": "5af2de2e",
+   "en": "Odor{05}{05}{05}"
+  },
+  {
+   "i": 158,
+   "src": "2b776403",
+   "en": "T{05}{05}{05}"
+  },
+  {
+   "i": 159,
+   "src": "5aa0f8cc",
+   "en": "Wine tasting should be done briskly.{0D}\nFirst, with the glass on the table,{0D}\ncheck the color. Then swirl it{0D}\nslowly to release the aroma, and{0D}\nsip a little to check the taste.\n{05}{05}{05}"
+  },
+  {
+   "i": 160,
+   "src": "56ae4767",
+   "en": "Greetings are the core of talk.\nWhich bow is most often used\nto greet a superior?{05}{05}{05}"
+  },
+  {
+   "i": 161,
+   "src": "ca74c462",
+   "en": "Nod{05}{05}{05}"
+  },
+  {
+   "i": 162,
+   "src": "5a4950c9",
+   "en": "Bow{05}{05}{05}"
+  },
+  {
+   "i": 163,
+   "src": "58139a8a",
+   "en": "Deep{05}{05}{05}"
+  },
+  {
+   "i": 164,
+   "src": "f8ffd45a",
+   "en": "A light bow tilts the body\nabout 15 degrees, used when\npassing someone in a hall.\nA deep bow tilts about 45\ndegrees, used for apologies.\nA standard bow is in between.{05}{05}{05}"
+  },
+  {
+   "i": 165,
+   "src": "e8a7a781",
+   "en": "Which is \"wrong\" for\na graceful bow?{05}{05}{05}"
+  },
+  {
+   "i": 166,
+   "src": "7abf853f",
+   "en": "Look at the person, then bow{05}{05}{05}"
+  },
+  {
+   "i": 167,
+   "src": "375e0b1c",
+   "en": "Back straight, lean from the hips{05}{05}{05}"
+  },
+  {
+   "i": 168,
+   "src": "8c520bcb",
+   "en": "Bow your head many times{05}{05}{05}"
+  },
+  {
+   "i": 169,
+   "src": "ce4577e0",
+   "en": "When bowing, look at the\nperson before and after,\nstand straight, and bend\nfrom the waist. Keeping\nfingers together looks\nelegant. Repeated bowing is not.{05}{05}{05}"
+  },
+  {
+   "i": 170,
+   "src": "b90c281b",
+   "en": "Which greeting manner\nis \"not good\"?{05}{05}{05}"
+  },
+  {
+   "i": 171,
+   "src": "f3899342",
+   "en": "Bowing while walking{05}{05}{05}"
+  },
+  {
+   "i": 172,
+   "src": "0eb86f1c",
+   "en": "Looking at them, then bowing{05}{05}{05}"
+  },
+  {
+   "i": 173,
+   "src": "a63e0fb2",
+   "en": "Back straight, bend at hips{05}{05}{05}"
+  },
+  {
+   "i": 174,
+   "src": "476f0928",
+   "en": "Always look at the person\nbefore bowing. Bowing\nwhile walking is not ideal.\nIf you must greet while\nwalking, make sure your\ngreeting is clearly heard.{05}{05}{05}"
+  },
+  {
+   "i": 175,
+   "src": "dc114aaf",
+   "en": "What's the key to\nwalking beautifully?{05}{05}{05}"
+  },
+  {
+   "i": 176,
+   "src": "1edc5446",
+   "en": "Keep torso steady{05}{05}{05}"
+  },
+  {
+   "i": 177,
+   "src": "da2d334a",
+   "en": "Walk with high heels{05}{05}{05}"
+  },
+  {
+   "i": 178,
+   "src": "fc53e939",
+   "en": "Swing arms widely{05}{05}{05}"
+  },
+  {
+   "i": 179,
+   "src": "ea9ad742",
+   "en": "To walk gracefully, stand{0D}\nstraight and keep your upper{0D}\nbody still. Walk as if on a{0D}\nline, without lifting your{0D}\nheels too much{05}{05}{05}"
+  },
+  {
+   "i": 180,
+   "src": "dc8ab7fb",
+   "en": "Which sitting posture is\n\"wrong\"?{05}{05}{05}"
+  },
+  {
+   "i": 181,
+   "src": "7e4b580b",
+   "en": "Put heels down{05}{05}{05}"
+  },
+  {
+   "i": 182,
+   "src": "64738282",
+   "en": "Stand up straight{05}{05}{05}"
+  },
+  {
+   "i": 183,
+   "src": "1ba5cd8a",
+   "en": "Sit shallow and lean back{05}{05}{05}"
+  },
+  {
+   "i": 184,
+   "src": "deda014c",
+   "en": "When sitting, stand straight{0D}\nand sit deep against the{0D}\nbackrest{05}{05}{05}"
+  },
+  {
+   "i": 185,
+   "src": "f559dac9",
+   "en": "Which is the proper manner when\nexchanging business cards?{05}{05}{05}"
+  },
+  {
+   "i": 186,
+   "src": "1f21521e",
+   "en": "Always offer to the junior first{05}{05}{05}"
+  },
+  {
+   "i": 187,
+   "src": "103a9b28",
+   "en": "Hold their card above your waist{05}{05}{05}"
+  },
+  {
+   "i": 188,
+   "src": "29625d27",
+   "en": "Put the card away right away{05}{05}{05}"
+  },
+  {
+   "i": 189,
+   "src": "6e4e14d2",
+   "en": "Don't put away their card right{0D}\naway; check their title and{0D}\nname. Pulling out a put-away{0D}\ncard is rude. The lower-ranked{0D}\nperson offers first, but at{0D}\nvisits, the visitor offers first{05}{05}{05}"
+  },
+  {
+   "i": 190,
+   "src": "5ad32971",
+   "en": "Which is \"undesirable\"\nwhen managing cards\nyou received?{05}{05}{05}"
+  },
+  {
+   "i": 191,
+   "src": "6ad7b634",
+   "en": "Sort them the same day{05}{05}{05}"
+  },
+  {
+   "i": 192,
+   "src": "1364580a",
+   "en": "Note the date and their details{05}{05}{05}"
+  },
+  {
+   "i": 193,
+   "src": "ae18329b",
+   "en": "Put it in a pocket{05}{05}{05}"
+  },
+  {
+   "i": 194,
+   "src": "6c4dbfc1",
+   "en": "Sort received cards the same day{0D}\nyou get them while fresh.{0D}\nWrite the date, purpose, and{0D}\nnotes on the card for later.{0D}\nBut writing on a card in front{0D}\nof the giver is bad manners{05}{05}{05}"
+  },
+  {
+   "i": 195,
+   "src": "281e3dcc",
+   "en": "If you're out of cards,\nwhat should you do?{05}{05}{05}"
+  },
+  {
+   "i": 196,
+   "src": "c19dc28f",
+   "en": "Give it later{05}{05}{05}"
+  },
+  {
+   "i": 197,
+   "src": "9219ea9d",
+   "en": "Rush back for it{05}{05}{05}"
+  },
+  {
+   "i": 198,
+   "src": "9e0abd4f",
+   "en": "Give a memo{05}{05}{05}"
+  },
+  {
+   "i": 199,
+   "src": "36d54318",
+   "en": "If you're out of cards, apologize{0D}\nand introduce yourself.{0D}\nBring cards next visit with{0D}\nan apology{05}{05}{05}"
+  },
+  {
+   "i": 200,
+   "src": "1ff01469",
+   "en": "There are 3 kinds.\nWhich humbles your\nown actions?{05}{05}{05}"
+  },
+  {
+   "i": 201,
+   "src": "da346100",
+   "en": "Polite{05}{05}{05}"
+  },
+  {
+   "i": 202,
+   "src": "cc36b578",
+   "en": "Resp.{05}{05}{05}"
+  },
+  {
+   "i": 203,
+   "src": "9edaa3de",
+   "en": "Humble{05}{05}{05}"
+  },
+  {
+   "i": 204,
+   "src": "80f4bc03",
+   "en": "Keigo has three types: sonkeigo,{0D}\nkigo, and teineigo. Sonkeigo shows{0D}\nrespect to others, kigo humbles{0D}\nyourself, and teineigo uses polite{0D}\nwording.{05}{05}{05}"
+  },
+  {
+   "i": 205,
+   "src": "5a0f565e",
+   "en": "Honorifics matter in business.\nWhat follows \"Customer...\"? {05}{05}{05}"
+  },
+  {
+   "i": 206,
+   "src": "766f58cf",
+   "en": "have come {05}{05}{05}"
+  },
+  {
+   "i": 207,
+   "src": "e290a860",
+   "en": "Came{05}{05}{05}"
+  },
+  {
+   "i": 208,
+   "src": "b7afbf05",
+   "en": "have arrived {05}{05}{05}"
+  },
+  {
+   "i": 209,
+   "src": "6143d381",
+   "en": "To show respect to a customer,{0D}\nhonorifics are appropriate. \"Mairu\"{0D}\nis humble, so it does not fit{05}{05}{05}"
+  },
+  {
+   "i": 210,
+   "src": "7e9e309e",
+   "en": "How do you correctly make loanwords\nlike \"coffee\" and \"beer\" polite?{05}{05}{05}"
+  },
+  {
+   "i": 211,
+   "src": "d6ed808a",
+   "en": "As-is {05}{05}{05}"
+  },
+  {
+   "i": 212,
+   "src": "ab60100b",
+   "en": "Add \"o-\" prefix {05}{05}{05}"
+  },
+  {
+   "i": 213,
+   "src": "75055d73",
+   "en": "Add \"go-\" prefix {05}{05}{05}"
+  },
+  {
+   "i": 214,
+   "src": "702428bd",
+   "en": "Loanwords usually don't take \"o\" or{0D}\n\"go\" prefixes. Overly polite forms{0D}\nsound odd instead{05}{05}{05}"
+  },
+  {
+   "i": 215,
+   "src": "9d030d8c",
+   "en": "Which is the right\nway to hold them?{05}{05}{05}"
+  },
+  {
+   "i": 219,
+   "src": "8c9bf3a5",
+   "en": "Hold the lower stick between thumb{0D}\nbase and ring finger; the upper{0D}\none lightly with thumb, index and{0D}\nmiddle finger. Move only the upper{0D}\nstick to pick up food.{05}{05}{05}"
+  },
+  {
+   "i": 220,
+   "src": "1474bb61",
+   "en": "Which is the right\nway to take them?{05}{05}{05}"
+  },
+  {
+   "i": 221,
+   "src": "db1d3cd7",
+   "en": "Pick up left, switch to right{05}{05}{05}"
+  },
+  {
+   "i": 222,
+   "src": "61b19a29",
+   "en": "Use both hands, pick up with three{05}{05}{05}"
+  },
+  {
+   "i": 223,
+   "src": "ec096885",
+   "en": "Use only right hand{05}{05}{05}"
+  },
+  {
+   "i": 224,
+   "src": "39bc0025",
+   "en": "Pick up chopsticks with both hands:{0D}\nlift with the right, put the left{0D}\nunder them, slide the right along,{0D}\nshift your grip, then let go with{0D}\nthe left.{05}{05}{05}"
+  },
+  {
+   "i": 225,
+   "src": "fdb5aa17",
+   "en": "Which is NOT proper\netiquette for chopsticks?{05}{05}{05}"
+  },
+  {
+   "i": 226,
+   "src": "9f4ddd45",
+   "en": "Rub the split ends together{05}{05}{05}"
+  },
+  {
+   "i": 227,
+   "src": "000a4f28",
+   "en": "Remove wood splinters by hand{05}{05}{05}"
+  },
+  {
+   "i": 228,
+   "src": "3e11dc01",
+   "en": "Put used chopsticks back in sleeve{05}{05}{05}"
+  },
+  {
+   "i": 229,
+   "src": "1f37a107",
+   "en": "Rubbing split chopsticks together{0D}\nimplies they're poor quality,{0D}\nso avoid it. If splinters bother{0D}\nyou, pick them off by hand{0D}\ndiscreetly.{05}{05}{05}"
+  },
+  {
+   "i": 230,
+   "src": "2e0b4cd2",
+   "en": "When eating while holding a bowl,\nhow should you pick up chopsticks?{05}{05}{05}"
+  },
+  {
+   "i": 231,
+   "src": "94537b8d",
+   "en": "Take both at once{05}{05}{05}"
+  },
+  {
+   "i": 232,
+   "src": "72a77a90",
+   "en": "Holding sticks, pick up the bowl{05}{05}{05}"
+  },
+  {
+   "i": 233,
+   "src": "7fab99d7",
+   "en": "Take bowl, then sticks{05}{05}{05}"
+  },
+  {
+   "i": 234,
+   "src": "e95ff47b",
+   "en": "Eating from a bowl, first take it{0D}\nin both hands, free your right,{0D}\nand pick up the chopsticks. Don't{0D}\nhandle them with only the right:{0D}\nuse the left hand holding the{0D}\nbowl to shift your grip.{05}{05}{05}"
+  },
+  {
+   "i": 235,
+   "src": "ef953f25",
+   "en": "After a meal, what is the\ncorrect way to handle\nused chopsticks?{05}{05}{05}"
+  },
+  {
+   "i": 236,
+   "src": "c918d290",
+   "en": "Put back in sleeve and fold the tip{05}{05}{05}"
+  },
+  {
+   "i": 237,
+   "src": "243cfe88",
+   "en": "Lay them sideways on the bowl{05}{05}{05}"
+  },
+  {
+   "i": 238,
+   "src": "f16ddeae",
+   "en": "Fold in two, rest on sleeve{05}{05}{05}"
+  },
+  {
+   "i": 239,
+   "src": "0db487dd",
+   "en": "When putting used chopsticks back{0D}\nin their sleeve, fold the tip so{0D}\nit's clear at a glance they're used.{05}{05}{05}"
+  },
+  {
+   "i": 240,
+   "src": "245d0699",
+   "en": "What do we call bad chopstick\nhabits all together?{05}{05}{05}"
+  },
+  {
+   "i": 241,
+   "src": "33a468f2",
+   "en": "Mayoi{05}{05}{05}"
+  },
+  {
+   "i": 242,
+   "src": "b55a4159",
+   "en": "Chigai{05}{05}{05}"
+  },
+  {
+   "i": 243,
+   "src": "5c88c383",
+   "en": "Hated{05}{05}{05}"
+  },
+  {
+   "i": 244,
+   "src": "0a516ca5",
+   "en": "Chopstick misuses frowned upon in{0D}\nJapan are called \"kirai-bashi\":{0D}\nmayoi-bashi, namida-bashi,{0D}\nseseri-bashi and many more.{0D}\n{05}{05}{05}"
+  },
+  {
+   "i": 245,
+   "src": "d601e574",
+   "en": "Which of these means using\nchopsticks to search through\nfood?{05}{05}{05}"
+  },
+  {
+   "i": 246,
+   "src": "d0390ad8",
+   "en": "Licking{05}{05}{05}"
+  },
+  {
+   "i": 247,
+   "src": "fb5d1fa2",
+   "en": "Prying{05}{05}{05}"
+  },
+  {
+   "i": 248,
+   "src": "eb286dc9",
+   "en": "Sashi{05}{05}{05}"
+  },
+  {
+   "i": 249,
+   "src": "41a354cd",
+   "en": "\"Digging\" means using chopsticks\nto search for food instead of\neating from the top. \"Licking\"\nis putting chopstick tips in your\nmouth, and \"Pointing\" is using\nchopsticks to point at things{05}{05}{05}"
+  },
+  {
+   "i": 250,
+   "src": "16f049ee",
+   "en": "Which of these refers to passing\nfood from chopsticks to chopsticks,\na rude chopstick habit?{05}{05}{05}"
+  },
+  {
+   "i": 251,
+   "src": "0007b11a",
+   "en": "Watas.{05}{05}{05}"
+  },
+  {
+   "i": 252,
+   "src": "6480df32",
+   "en": "Utsuri{05}{05}{05}"
+  },
+  {
+   "i": 253,
+   "src": "716bede0",
+   "en": "Hiroi{05}{05}{05}"
+  },
+  {
+   "i": 254,
+   "src": "29b05c7e",
+   "en": "\"Hiroi-bashi\" is passing food{0D}\nfrom chopsticks to chopsticks.{0D}\n\"Watashi-bashi\" is laying them{0D}\nacross a bowl; \"utsuri-bashi\" is{0D}\ntouching one dish, then taking\nanother. All are bad manners.{05}{05}{05}"
+  },
+  {
+   "i": 255,
+   "src": "120c3d74",
+   "en": "Which of these means hovering\nchopsticks over food, unsure\nwhat to pick?{05}{05}{05}"
+  },
+  {
+   "i": 256,
+   "src": "33a468f2",
+   "en": "Mayoi{05}{05}{05}"
+  },
+  {
+   "i": 257,
+   "src": "6480df32",
+   "en": "Utsuri{05}{05}{05}"
+  },
+  {
+   "i": 258,
+   "src": "d7322cef",
+   "en": "Mawas.{05}{05}{05}"
+  },
+  {
+   "i": 259,
+   "src": "49891c85",
+   "en": "\"Mayoi-bashi\" is waving chopsticks{0D}\nabout, unsure which dish to eat.{0D}\n\"Utsuri-bashi\" is touching one dish{0D}\nthen taking another; \"mawashi-bashi\"{0D}\nis stirring soup with chopsticks.{0D}\nAll are bad manners.\n{05}{05}{05}"
+  },
+  {
+   "i": 260,
+   "src": "830082ff",
+   "en": "Which of these is bad\nchopstick etiquette? Dripping\njuice from food as you eat it?{05}{05}{05}"
+  },
+  {
+   "i": 261,
+   "src": "79977929",
+   "en": "Drip{05}{05}{05}"
+  },
+  {
+   "i": 262,
+   "src": "6480df32",
+   "en": "Utsuri{05}{05}{05}"
+  },
+  {
+   "i": 263,
+   "src": "d0390ad8",
+   "en": "Licking{05}{05}{05}"
+  },
+  {
+   "i": 264,
+   "src": "a39372b3",
+   "en": "\"Namida-bashi\" is eating while{0D}\nthe food drips sauce everywhere.{0D}\n\"Utsuri-bashi\" is touching one{0D}\ndish, then taking another, and{0D}\n\"neburi-bashi\" is sucking the tips.\nAll are bad manners.{05}{05}{05}"
+  },
+  {
+   "i": 265,
+   "src": "27ba54ed",
+   "en": "Which is NOT correct for\nsetting a Japanese tray?{05}{05}{05}"
+  },
+  {
+   "i": 266,
+   "src": "9716e344",
+   "en": "Soup on the right{05}{05}{05}"
+  },
+  {
+   "i": 267,
+   "src": "d27f6697",
+   "en": "Soup on the left{05}{05}{05}"
+  },
+  {
+   "i": 268,
+   "src": "037cf9c1",
+   "en": "Rice at front left{05}{05}{05}"
+  },
+  {
+   "i": 269,
+   "src": "4fd85e81",
+   "en": "In Japanese meals, what you pick{0D}\nup most goes closest to you. So{0D}\nchopsticks are nearest, rice at\nfront left, soup at front right.{05}{05}{05}"
+  },
+  {
+   "i": 270,
+   "src": "dd6a54ec",
+   "en": "When serving rice into a bowl,\nwhat amount is\na good guideline?{05}{05}{05}"
+  },
+  {
+   "i": 271,
+   "src": "40c633fb",
+   "en": "About 70% full{05}{05}{05}"
+  },
+  {
+   "i": 272,
+   "src": "f2517959",
+   "en": "Up to bowl's rim{05}{05}{05}"
+  },
+  {
+   "i": 273,
+   "src": "7c7490fb",
+   "en": "Shape into a mound{05}{05}{05}"
+  },
+  {
+   "i": 274,
+   "src": "67e5ea72",
+   "en": "Don't press rice down with the{0D}\npaddle; fill the bowl 70-80% with{0D}\nair in it. A heaped bowl is a{0D}\n\"makura-meshi,\" an offering to{0D}\nthe dead, so take care.{05}{05}{05}"
+  },
+  {
+   "i": 275,
+   "src": "e0f74bde",
+   "en": "What is proper etiquette when\nyou want more rice?{05}{05}{05}"
+  },
+  {
+   "i": 276,
+   "src": "d5e430ed",
+   "en": "Clap twice to call staff{05}{05}{05}"
+  },
+  {
+   "i": 277,
+   "src": "e6ec4625",
+   "en": "Wait with empty bowl off the tray{05}{05}{05}"
+  },
+  {
+   "i": 278,
+   "src": "519a0b79",
+   "en": "Wait with one bite of rice left{05}{05}{05}"
+  },
+  {
+   "i": 279,
+   "src": "55942ba2",
+   "en": "In Japanese dining, when you want{0D}\nmore rice, you leave one bite and{0D}\nwait, meaning \"may our ties not{0D}\nbe cut.\" These days few mind it{0D}\noutside formal kaiseki meals.{0D}\n{05}{05}{05}"
+  },
+  {
+   "i": 280,
+   "src": "57d03910",
+   "en": "When eating a whole grilled fish\nat a Japanese meal, what do you\ndo after finishing the top side?{05}{05}{05}"
+  },
+  {
+   "i": 281,
+   "src": "7d3ac050",
+   "en": "Remove the spine, eat below it{05}{05}{05}"
+  },
+  {
+   "i": 282,
+   "src": "f5c20f03",
+   "en": "Flip the fish and eat the other side{05}{05}{05}"
+  },
+  {
+   "i": 283,
+   "src": "e9d60ff4",
+   "en": "Eat the underside through gaps{05}{05}{05}"
+  },
+  {
+   "i": 284,
+   "src": "65f34824",
+   "en": "Eating a whole fish, start at the{0D}\nback behind the head. When the top{0D}\nis done, don't flip it: remove the{0D}\nspine and head, then eat the flesh{0D}\nbeneath the bone.{05}{05}{05}"
+  },
+  {
+   "i": 285,
+   "src": "e0e0f483",
+   "en": "Which is proper etiquette\nwhen eating sashimi\nat a Japanese meal?{05}{05}{05}"
+  },
+  {
+   "i": 286,
+   "src": "920c627a",
+   "en": "Eat from the mildest flavors first{05}{05}{05}"
+  },
+  {
+   "i": 287,
+   "src": "eb263420",
+   "en": "Dissolve the wasabi in soy sauce{05}{05}{05}"
+  },
+  {
+   "i": 288,
+   "src": "08830ea1",
+   "en": "The garnish is for looks, not to eat{05}{05}{05}"
+  },
+  {
+   "i": 289,
+   "src": "591e1f95",
+   "en": "Eat sashimi from mild to rich.{0D}\nMilder pieces are set in front,{0D}\nso if unsure, eat from the front.{0D}\nThe garnish isn't decoration: it{0D}\ncuts fishy smells and aids{0D}\ndigestion.\n{05}{05}{05}"
+  },
+  {
+   "i": 290,
+   "src": "fe095af4",
+   "en": "When a tempura platter is served,\nwhat is the proper order\nin which to eat it?{05}{05}{05}"
+  },
+  {
+   "i": 291,
+   "src": "70344c76",
+   "en": "Front{05}{05}{05}"
+  },
+  {
+   "i": 292,
+   "src": "75dd4f3e",
+   "en": "Hot ones first{05}{05}{05}"
+  },
+  {
+   "i": 293,
+   "src": "e4a888c4",
+   "en": "Small first{05}{05}{05}"
+  },
+  {
+   "i": 294,
+   "src": "5b5ad3ae",
+   "en": "Tempura is plated with mild items{0D}\nin front and rich ones behind.{0D}\nTo keep the arrangement neat, eat{0D}\nfrom the front, in order.{05}{05}{05}"
+  },
+  {
+   "i": 295,
+   "src": "a7bf8037",
+   "en": "Which is NOT proper\netiquette for eating\nsaucy dishes?{05}{05}{05}"
+  },
+  {
+   "i": 296,
+   "src": "cb8f409e",
+   "en": "Lift the bowl{05}{05}{05}"
+  },
+  {
+   "i": 297,
+   "src": "f5a30057",
+   "en": "Use the paper as a small plate{05}{05}{05}"
+  },
+  {
+   "i": 298,
+   "src": "65e73ed7",
+   "en": "Hold food, hand cupped below{05}{05}{05}"
+  },
+  {
+   "i": 299,
+   "src": "c7d5b575",
+   "en": "In Japan, bowls that fit in your{0D}\npalm are lifted to eat from. If{0D}\nyou can't lift a dish, use a small{0D}\nplate or paper as a saucer so you{0D}\ndon't soil the tray.{05}{05}{05}"
+  },
+  {
+   "i": 300,
+   "src": "1fd58c18",
+   "en": "Which is bad manners when\neating chawanmushi?{05}{05}{05}"
+  },
+  {
+   "i": 301,
+   "src": "1ab6c399",
+   "en": "Placing chopsticks around the bowl{05}{05}{05}"
+  },
+  {
+   "i": 302,
+   "src": "ec7820bd",
+   "en": "Digging in the bowl for fillings{05}{05}{05}"
+  },
+  {
+   "i": 303,
+   "src": "c2314313",
+   "en": "Drinking leftover broth from it{05}{05}{05}"
+  },
+  {
+   "i": 304,
+   "src": "c74aa220",
+   "en": "For chawanmushi, first run your{0D}\nchopsticks or spoon around the{0D}\ninside of the cup to free it; then{0D}\nit's easy to eat neatly. Digging{0D}\nin food with chopsticks is rude:\nit's called \"koji-bashi.\"{05}{05}{05}"
+  },
+  {
+   "i": 305,
+   "src": "9ae841a2",
+   "en": "In Japanese dining,\nwhat should you do with\nthe lid of an empty bowl?{05}{05}{05}"
+  },
+  {
+   "i": 306,
+   "src": "46cb712b",
+   "en": "Put the lid back on{05}{05}{05}"
+  },
+  {
+   "i": 307,
+   "src": "b358c833",
+   "en": "Place it slightly askew{05}{05}{05}"
+  },
+  {
+   "i": 308,
+   "src": "38b3e683",
+   "en": "Flip the lid upside down{05}{05}{05}"
+  },
+  {
+   "i": 309,
+   "src": "52e493a7",
+   "en": "After finishing, put the lid back\non as it was. Placing it upside\ndown can damage the lacquer,\nso be careful.\nWhen removing the lid, place it\non the right side by custom{05}{05}{05}"
+  },
+  {
+   "i": 310,
+   "src": "2666cf20",
+   "en": "What is the traditional Japanese\ncuisine served on a legged tray\nfollowing set rules?{05}{05}{05}"
+  },
+  {
+   "i": 311,
+   "src": "7aab6538",
+   "en": "Kaiseki{05}{05}{05}"
+  },
+  {
+   "i": 312,
+   "src": "c7e59b64",
+   "en": "Kai-seki{05}{05}{05}"
+  },
+  {
+   "i": 313,
+   "src": "e1275da5",
+   "en": "Honzen{05}{05}{05}"
+  },
+  {
+   "i": 314,
+   "src": "01acec93",
+   "en": "Honzen is the most formal style of{0D}\nJapanese meal. Born in the Muromachi{0D}\nera, it grew as samurai banquet{0D}\nfood into the Edo era. Today it's{0D}\nmostly used for ceremonies like\nweddings and funerals.{05}{05}{05}"
+  },
+  {
+   "i": 315,
+   "src": "7fb846fb",
+   "en": "What is the vegetable-based\nJapanese cuisine following\nBuddhist teachings?{05}{05}{05}"
+  },
+  {
+   "i": 316,
+   "src": "c7e59b64",
+   "en": "Shojin{05}{05}{05}"
+  },
+  {
+   "i": 317,
+   "src": "fac8a678",
+   "en": "Veg diet{05}{05}{05}"
+  },
+  {
+   "i": 318,
+   "src": "0fb480c6",
+   "en": "Buddhist{05}{05}{05}"
+  },
+  {
+   "i": 319,
+   "src": "c68b1455",
+   "en": "Shojin cuisine began with Zen monks\nin the Kamakura era and spread to\nsamurai and commoners. Kaiseki\ncuisine, on the other hand, grew\nfrom the tea ceremony.{0D}{0D}{0D}{0D}{05}{05}{05}"
+  },
+  {
+   "i": 320,
+   "src": "66b3164b",
+   "en": "Which of these is INCORRECT\nabout Japanese cuisine?{05}{05}{05}"
+  },
+  {
+   "i": 321,
+   "src": "2d3bd13c",
+   "en": "Food for enjoying sake = Kaiseki{05}{05}{05}"
+  },
+  {
+   "i": 322,
+   "src": "39ae407f",
+   "en": "Food for enjoying tea = Kaiseki{05}{05}{05}"
+  },
+  {
+   "i": 323,
+   "src": "e34d93c8",
+   "en": "Food for fine dining = Shojin{05}{05}{05}"
+  },
+  {
+   "i": 324,
+   "src": "e10e7212",
+   "en": "Shojin ryori is vegetable cuisine{0D}\nstarted by Zen monks in Kamakura.{0D}\nIn kaiseki banquets, rice and soup{0D}\ncome last so you can enjoy sake{0D}\nwith the food; in tea kaiseki,\nrice and soup come first.{05}{05}{05}"
+  },
+  {
+   "i": 325,
+   "src": "7d5dac9a",
+   "en": "Which is INCORRECT meaning\nof \"honzen\" in honzen ryori?{05}{05}{05}"
+  },
+  {
+   "i": 326,
+   "src": "e0374b28",
+   "en": "The last tray served{05}{05}{05}"
+  },
+  {
+   "i": 327,
+   "src": "219d89e6",
+   "en": "The first tray served{05}{05}{05}"
+  },
+  {
+   "i": 328,
+   "src": "c911799e",
+   "en": "The tray placed front{05}{05}{05}"
+  },
+  {
+   "i": 329,
+   "src": "8e6a1aba",
+   "en": "In honzen ryori, the first tray{0D}\nis called the honzen. It is placed{0D}\nfront and center. The second tray{0D}\ngoes on the right, and the third{0D}\non the left{05}{05}{05}"
+  },
+  {
+   "i": 330,
+   "src": "0f231203",
+   "en": "Which is NOT part of\n\"ichiju sansai\" in\nJapanese cuisine?{05}{05}{05}"
+  },
+  {
+   "i": 331,
+   "src": "1f08fb06",
+   "en": "Fish{05}{05}{05}"
+  },
+  {
+   "i": 332,
+   "src": "08f9e1aa",
+   "en": "Stir-fry{05}{05}{05}"
+  },
+  {
+   "i": 333,
+   "src": "b1c5c082",
+   "en": "Pkl.{05}{05}{05}"
+  },
+  {
+   "i": 334,
+   "src": "da506dc2",
+   "en": "Ichiju sansai is a meal of rice,{0D}\nsoup, and three side dishes (one{0D}\nmain and two secondary). Pickles{0D}\nare not counted as a side dish{05}{05}{05}"
+  },
+  {
+   "i": 335,
+   "src": "fdb14ace",
+   "en": "Which of these is a\nJapanese pickle dish?{05}{05}{05}"
+  },
+  {
+   "i": 336,
+   "src": "89a4cd7f",
+   "en": "Miso{05}{05}{05}"
+  },
+  {
+   "i": 337,
+   "src": "af70d7f4",
+   "en": "Pkl.{05}{05}{05}"
+  },
+  {
+   "i": 338,
+   "src": "14df7c82",
+   "en": "Vin.{05}{05}{05}"
+  },
+  {
+   "i": 339,
+   "src": "14d9219f",
+   "en": "\"Kounomono\" means pickles, also{0D}\ncalled oshinko. In kaiseki, they{0D}\ncome at the end with rice and soup.{05}{05}{05}"
+  },
+  {
+   "i": 340,
+   "src": "2b5ddf78",
+   "en": "Which of these is a\nJapanese dessert?{05}{05}{05}"
+  },
+  {
+   "i": 341,
+   "src": "37b6b7ae",
+   "en": "Grapes{05}{05}{05}"
+  },
+  {
+   "i": 342,
+   "src": "5146339a",
+   "en": "Kuzukiri{05}{05}{05}"
+  },
+  {
+   "i": 343,
+   "src": "8b3f71bc",
+   "en": "Mizu yokan{05}{05}{05}"
+  },
+  {
+   "i": 344,
+   "src": "cba5f336",
+   "en": "Fruit course refers to fruit.{05}{05}{05}"
+  },
+  {
+   "i": 345,
+   "src": "18abe8ee",
+   "en": "What does \"hashi-arai\" mean\nin Japanese cuisine?{05}{05}{05}"
+  },
+  {
+   "i": 346,
+   "src": "05bd9cca",
+   "en": "A small soup to cleanse the palate{05}{05}{05}"
+  },
+  {
+   "i": 347,
+   "src": "5e2f546c",
+   "en": "A bowl of water to rinse chopsticks{05}{05}{05}"
+  },
+  {
+   "i": 348,
+   "src": "6646514d",
+   "en": "A dish piled high with food{05}{05}{05}"
+  },
+  {
+   "i": 349,
+   "src": "1d7d861a",
+   "en": "A small soup served in kaiseki to\ncleanse the palate between courses{0D}{05}{05}{05}"
+  },
+  {
+   "i": 350,
+   "src": "9783e3c3",
+   "en": "What is mixed with\nvinegar to make\n\"nimai-zu\"?{05}{05}{05}"
+  },
+  {
+   "i": 352,
+   "src": "b476ffdb",
+   "en": "Sug.{05}{05}{05}"
+  },
+  {
+   "i": 353,
+   "src": "61bea813",
+   "en": "Soy{05}{05}{05}"
+  },
+  {
+   "i": 354,
+   "src": "59b4457a",
+   "en": "Nibai-su is a seasoning of vinegar\nand soy sauce. Sanbai-su adds\nequal parts of soy sauce and mirin\n(sugar) to vinegar{0D}{0D}{0D}{05}{05}{05}"
+  },
+  {
+   "i": 355,
+   "src": "2307b2af",
+   "en": "In a room like the one\nabove, which is top seat?{05}{05}{05}"
+  },
+  {
+   "i": 359,
+   "src": "98f04f5a",
+   "en": "In Western-style rooms, the seat\nfarthest from the door is the seat\nof honor. However, the view, a\nfireplace, or artwork may also\ndetermine it, so pay attention{0D}{0D}{0D}{0D}{05}{05}{05}"
+  },
+  {
+   "i": 360,
+   "src": "9b841796",
+   "en": "In a Western-style room with a\nreception set like above, choose\nthe seats from highest rank{05}{05}{05}"
+  },
+  {
+   "i": 364,
+   "src": "c8398eac",
+   "en": "In a Western room with a sofa set,{0D}\nthe sofa seat farthest from the{0D}\ndoor is top. Chairs come in many{0D}\nforms; the order is sofa, armchair,{0D}\nchair without arms, then stool.\n{05}{05}{05}"
+  },
+  {
+   "i": 365,
+   "src": "0adfcd69",
+   "en": "In a Western-style room with\na sofa and armchairs as shown,\nwhich is the most honored seat?{05}{05}{05}"
+  },
+  {
+   "i": 369,
+   "src": "c9c49ced",
+   "en": "Between a sofa and an armchair,{0D}\nthe sofa is the higher rank. Of{0D}\nthe sofa seats, the one farthest{0D}\nfrom the door is highest{05}{05}{05}"
+  },
+  {
+   "i": 370,
+   "src": "a1f33264",
+   "en": "In the Japanese-style room above,\nwhich is the highest-ranked seat?{05}{05}{05}"
+  },
+  {
+   "i": 374,
+   "src": "f6b9c4f7",
+   "en": "In a Japanese room with an alcove,{0D}\nthe seat with its back to it is{0D}\nthe top seat. With no alcove, the{0D}\nspot farthest from the door is top.{05}{05}{05}"
+  },
+  {
+   "i": 375,
+   "src": "45c8a582",
+   "en": "Rank these by priority for top\nand lower seats in a tatami room.{05}{05}{05}"
+  },
+  {
+   "i": 376,
+   "src": "e54e2cc1",
+   "en": "Distance from door{05}{05}{05}"
+  },
+  {
+   "i": 377,
+   "src": "79c0e14b",
+   "en": "Spot vs. alcove{05}{05}{05}"
+  },
+  {
+   "i": 378,
+   "src": "c7b1978a",
+   "en": "Spot vs. altar{05}{05}{05}"
+  },
+  {
+   "i": 379,
+   "src": "f48ffff8",
+   "en": "With an alcove, the seat backing{0D}\nit is usually the top seat. But if{0D}\nthe room also has a Buddhist altar,{0D}\nthe seat in front of it is top.{05}{05}{05}"
+  },
+  {
+   "i": 380,
+   "src": "4650a7e1",
+   "en": "Based on seating etiquette,{0D}\nwhich of these is NOT correct?{05}{05}{05}"
+  },
+  {
+   "i": 381,
+   "src": "034f8ee4",
+   "en": "Seating rank awareness is universal{05}{05}{05}"
+  },
+  {
+   "i": 382,
+   "src": "534ebb10",
+   "en": "Top seat is for those of rank{05}{05}{05}"
+  },
+  {
+   "i": 383,
+   "src": "9c559175",
+   "en": "Usually the seat far from the door{05}{05}{05}"
+  },
+  {
+   "i": 384,
+   "src": "11bdd1f0",
+   "en": "Top and lower seats vary by culture.\nEven within Japan there are regional\ndifferences: in Okinawa, seating\nbeyond the guest of honor matters\nlittle. This lecture covers common\nJapanese business manners.\n{05}{05}{05}"
+  },
+  {
+   "i": 385,
+   "src": "0e547d42",
+   "en": "In a car driven by your boss\nor a client, which is top seat?{05}{05}{05}"
+  },
+  {
+   "i": 389,
+   "src": "29264629",
+   "en": "In a car driven by your boss or a{0D}\nclient, the front passenger seat is{0D}\nthe top. But with a hired driver, it\nbecomes the lowest seat, so take\ncare.{05}{05}{05}"
+  },
+  {
+   "i": 390,
+   "src": "fd2e9db1",
+   "en": "On a train, if three people\nsit in facing seats as shown,\nwhich is the most honored?{05}{05}{05}"
+  },
+  {
+   "i": 394,
+   "src": "623eb61d",
+   "en": "Train seating depends on direction{0D}\nand windows. Window is upper, aisle{0D}\nlower; the window seat facing ahead{0D}\nis the top. Some people prefer the{0D}\naisle, so let your superior choose{0D}\nthe seat they like.\n{05}{05}{05}"
+  },
+  {
+   "i": 395,
+   "src": "39e87d37",
+   "en": "Choose seats on the airplane\nstarting from the best seats.{05}{05}{05}"
+  },
+  {
+   "i": 399,
+   "src": "37c70500",
+   "en": "On a plane, window seats are higher{0D}\nand aisle seats are lower. But{0D}\nsome people prefer aisle seats,{0D}\nso let seniors choose freely{05}{05}{05}"
+  },
+  {
+   "i": 400,
+   "src": "6ba3e347",
+   "en": "When guiding a guest,{0D}\nwhich stairway etiquette{0D}\nis correct?{05}{05}{05}"
+  },
+  {
+   "i": 401,
+   "src": "fdd34ca5",
+   "en": "Lead up/trail down{05}{05}{05}"
+  },
+  {
+   "i": 402,
+   "src": "41fd025f",
+   "en": "Trail both{05}{05}{05}"
+  },
+  {
+   "i": 403,
+   "src": "651516ae",
+   "en": "Lead both{05}{05}{05}"
+  },
+  {
+   "i": 404,
+   "src": "89a6fc4a",
+   "en": "With a superior, the upper side{0D}\nis always theirs. But when guiding\na guest, you usually walk ahead\nto lead the way.{05}{05}{05}"
+  },
+  {
+   "i": 405,
+   "src": "21c19b02",
+   "en": "In a reception room like\nthe one above, which seat\nis the seat of honor?{05}{05}{05}"
+  },
+  {
+   "i": 409,
+   "src": "c97d41fc",
+   "en": "If a sofa faces single armchairs{0D}\nacross a table, the sofa seat{0D}\nfarthest from the door is top.{0D}\nAs a rule, the sofa ranks above{0D}\nsingle chairs.\n{05}{05}{05}"
+  },
+  {
+   "i": 410,
+   "src": "beac7041",
+   "en": "Seat rank in a reception\nroom varies by chair type.\nWhich is the most premium?{05}{05}{05}"
+  },
+  {
+   "i": 411,
+   "src": "aa24a2ee",
+   "en": "Armchair{05}{05}{05}"
+  },
+  {
+   "i": 412,
+   "src": "c92f9be0",
+   "en": "Chair without arms{05}{05}{05}"
+  },
+  {
+   "i": 413,
+   "src": "5c0e5297",
+   "en": "Sofa{05}{05}{05}"
+  },
+  {
+   "i": 414,
+   "src": "6f07f219",
+   "en": "In a reception room, the roomy sofa{0D}\nwith arms and back is the top seat.{0D}\n 1. Sofa{0D}\n 2. Chair with arms and back{0D}\n 3. Chair with a back{0D}\n 4. Chair with no arms or back\n{05}{05}{05}"
+  },
+  {
+   "i": 415,
+   "src": "04521c48",
+   "en": "In a U-shaped meeting\nroom like the one above,\nwhich is the premium seat?{05}{05}{05}"
+  },
+  {
+   "i": 419,
+   "src": "e754c026",
+   "en": "In a meeting room, seats closer to{0D}\nthe chair rank higher; closer to{0D}\nthe door, lower. This holds for{0D}\nU-shaped and round tables alike.{0D}\nOf the chair's neighbors, the one\non the chair's right ranks higher.{05}{05}{05}"
+  },
+  {
+   "i": 420,
+   "src": "5790ceca",
+   "en": "In the conference room above,\nwhen meeting guests face to face,\nchoose your seats by rank{05}{05}{05}"
+  },
+  {
+   "i": 424,
+   "src": "9545f88b",
+   "en": "Usually the seat farthest from{0D}\nthe door is top, but with three or{0D}\nmore per side at a long table, the{0D}\ncenter seat is top.{05}{05}{05}"
+  },
+  {
+   "i": 425,
+   "src": "b10679f6",
+   "en": "In an elevator, which is\nthe seat of honor?{05}{05}{05}"
+  },
+  {
+   "i": 429,
+   "src": "99abafbc",
+   "en": "In an elevator, the back left from{0D}\nthe door is top; by the panel is{0D}\nlowest. With guests or superiors,{0D}\ndon't rush in when the doors open:{0D}\nhold the door and let them\nboard first.{05}{05}{05}"
+  },
+  {
+   "i": 430,
+   "src": "9ebd606f",
+   "en": "At the round table above,\nwhich is the highest seat?{05}{05}{05}"
+  },
+  {
+   "i": 434,
+   "src": "bf5b2e4e",
+   "en": "At round tables, as in Chinese{0D}\nrestaurants, seats deeper in the{0D}\nroom, far from the door, are top.{0D}\nSeats near the door are lower.{05}{05}{05}"
+  },
+  {
+   "i": 435,
+   "src": "91a52469",
+   "en": "At a Chinese banquet, which\nway should a lazy Susan spin?{05}{05}{05}"
+  },
+  {
+   "i": 436,
+   "src": "9e9b41cc",
+   "en": "To right{05}{05}{05}"
+  },
+  {
+   "i": 437,
+   "src": "256d89a9",
+   "en": "Counter-cw{05}{05}{05}"
+  },
+  {
+   "i": 438,
+   "src": "8d0a4909",
+   "en": "Either way{05}{05}{05}"
+  },
+  {
+   "i": 439,
+   "src": "47143059",
+   "en": "Chinese food has few formal rules,{0D}\nbut a lazy Susan turns clockwise.{0D}\nNew dishes are served by the top{0D}\nseat and taken in turn clockwise{0D}\nfrom there. For seconds, you{0D}\nneedn't stick to clockwise.{0D}\n{05}{05}{05}"
+  },
+  {
+   "i": 440,
+   "src": "d89f541e",
+   "en": "What should NOT be placed on\na lazy Susan at a banquet?{05}{05}{05}"
+  },
+  {
+   "i": 441,
+   "src": "b3a55b0d",
+   "en": "Sauces{05}{05}{05}"
+  },
+  {
+   "i": 442,
+   "src": "a417f9c7",
+   "en": "A serving spoon{05}{05}{05}"
+  },
+  {
+   "i": 443,
+   "src": "7bcff7f0",
+   "en": "Used small plates{05}{05}{05}"
+  },
+  {
+   "i": 444,
+   "src": "b7c1941f",
+   "en": "The lazy Susan holds shared dishes.{0D}\nPutting used plates or glasses on{0D}\nit is very rude.{0D}\n{05}{05}{05}"
+  },
+  {
+   "i": 445,
+   "src": "c6f080c1",
+   "en": "How should you hold\nchopsticks when eating\nChinese food?{05}{05}{05}"
+  },
+  {
+   "i": 449,
+   "src": "2a9d886c",
+   "en": "Chinese chopsticks are longer{0D}\nthan Japanese ones, but the{0D}\ngrip and use are the same.{0D}\nHold the bottom stick steady{0D}\nagainst the base of your thumb{0D}\nand ring finger. Move only{0D}\nthe top stick to pick up.{05}{05}{05}"
+  },
+  {
+   "i": 450,
+   "src": "5ac3380e",
+   "en": "Which is the correct\nway to hold a soup spoon?{05}{05}{05}"
+  },
+  {
+   "i": 454,
+   "src": "12045bf3",
+   "en": "Rest your index finger in the groove{0D}\nof the handle and pinch it between{0D}\nyour thumb and middle finger.{05}{05}{05}"
+  },
+  {
+   "i": 455,
+   "src": "c224622c",
+   "en": "At a Chinese banquet, which\nway of placing chopsticks\nsignals you're done eating?{05}{05}{05}"
+  },
+  {
+   "i": 456,
+   "src": "009dcecc",
+   "en": "Lay sideways{05}{05}{05}"
+  },
+  {
+   "i": 457,
+   "src": "d0289165",
+   "en": "Lay vertically{05}{05}{05}"
+  },
+  {
+   "i": 458,
+   "src": "bbdef918",
+   "en": "Drop on floor{05}{05}{05}"
+  },
+  {
+   "i": 459,
+   "src": "203a2e6e",
+   "en": "In China, chopsticks are placed{0D}\nupright, unlike Japan where they{0D}\nare laid sideways to signal the{0D}\nmeal is over.{0D}\nHowever, Chinese restaurants in{0D}\nJapan may still lay chopsticks{0D}\nsideways, Japanese style.{05}{05}{05}"
+  },
+  {
+   "i": 460,
+   "src": "bbdec9d2",
+   "en": "Which is proper manners\nat a Chinese banquet?{05}{05}{05}"
+  },
+  {
+   "i": 461,
+   "src": "288a16f4",
+   "en": "Elders start eating first{05}{05}{05}"
+  },
+  {
+   "i": 462,
+   "src": "31d4fa7c",
+   "en": "Everyone starts eating at once{05}{05}{05}"
+  },
+  {
+   "i": 463,
+   "src": "323c21ad",
+   "en": "There is no set order{05}{05}{05}"
+  },
+  {
+   "i": 464,
+   "src": "06082f03",
+   "en": "Once everyone has been served,\nit is polite to take the first\nbite together. Chinese food is\ncasual, but always show care\nfor others.{05}{05}{05}"
+  },
+  {
+   "i": 465,
+   "src": "fc7783b3",
+   "en": "Which is bad manners\nat a Chinese banquet?{05}{05}{05}"
+  },
+  {
+   "i": 466,
+   "src": "b5b4fb87",
+   "en": "Eating with your plate on the table{05}{05}{05}"
+  },
+  {
+   "i": 467,
+   "src": "095ef3e6",
+   "en": "Standing up to serve food{05}{05}{05}"
+  },
+  {
+   "i": 468,
+   "src": "a301fe1e",
+   "en": "Spin the table counterclockwise{05}{05}{05}"
+  },
+  {
+   "i": 469,
+   "src": "3e6fd085",
+   "en": "Standing up to serve food is a\nbreach of etiquette. If there is\na lazy Susan, spin it to bring\nthe dish to you before serving.{05}{05}{05}"
+  },
+  {
+   "i": 470,
+   "src": "fc7783b3",
+   "en": "Which of these is rude at\na Chinese banquet?{05}{05}{05}"
+  },
+  {
+   "i": 471,
+   "src": "6684cfc3",
+   "en": "Stain the tablecloth{05}{05}{05}"
+  },
+  {
+   "i": 472,
+   "src": "6545d198",
+   "en": "Use a new plate for each dish{05}{05}{05}"
+  },
+  {
+   "i": 473,
+   "src": "6aaea143",
+   "en": "Hold your plate up to eat{05}{05}{05}"
+  },
+  {
+   "i": 474,
+   "src": "bd5159b4",
+   "en": "Unlike Japanese meals, you{0D}\ndon't lift your bowl when{0D}\neating Chinese food. For{0D}\nnoodles, use a small plate.{0D}\nWiping your mouth with a{0D}\nnapkin shows the food was{0D}\ngood, so it's not rude.{05}{05}{05}"
+  },
+  {
+   "i": 475,
+   "src": "a40d0748",
+   "en": "What is the proper etiquette\nwhen you want a refill of\nChinese tea from a teapot?{05}{05}{05}"
+  },
+  {
+   "i": 476,
+   "src": "2ea71db9",
+   "en": "Leave lid off{05}{05}{05}"
+  },
+  {
+   "i": 477,
+   "src": "70b8fe00",
+   "en": "Leave the lid ajar{05}{05}{05}"
+  },
+  {
+   "i": 478,
+   "src": "09b19df3",
+   "en": "Turn the pot over{05}{05}{05}"
+  },
+  {
+   "i": 479,
+   "src": "00bd7ba1",
+   "en": "Chinese tea goes with Chinese\nfood. Since it is served during\nthe meal too, a large pot or\nteapot is often on the table\nfor refills. When it runs out,\nleaving the lid slightly ajar\nor turning it upside down\nsignals you want a refill.{05}{05}{05}"
+  },
+  {
+   "i": 480,
+   "src": "30c7a0b9",
+   "en": "Chinese food varies by region.\nWhich is known for strongly\nsour and spicy flavors?{05}{05}{05}"
+  },
+  {
+   "i": 481,
+   "src": "a2918033",
+   "en": "Sichuan{05}{05}{05}"
+  },
+  {
+   "i": 482,
+   "src": "568a1bed",
+   "en": "Beijing{05}{05}{05}"
+  },
+  {
+   "i": 483,
+   "src": "3dd375dc",
+   "en": "Canton{05}{05}{05}"
+  },
+  {
+   "i": 484,
+   "src": "84652226",
+   "en": "Sichuan food is famed for spicy,{0D}\nchili- and pepper-laden flavors.{0D}\nSichuan is humid with big swings{0D}\nin temperature, so cuisine with\nsweat-inducing spices developed.{05}{05}{05}"
+  },
+  {
+   "i": 485,
+   "src": "de0f27ef",
+   "en": "What tie color is right for\na wedding?{05}{05}{05}"
+  },
+  {
+   "i": 486,
+   "src": "780ae58f",
+   "en": "Wh{05}{05}{05}"
+  },
+  {
+   "i": 487,
+   "src": "fc5170b1",
+   "en": "Bk{05}{05}{05}"
+  },
+  {
+   "i": 488,
+   "src": "38fe7bc2",
+   "en": "Orange{05}{05}{05}"
+  },
+  {
+   "i": 489,
+   "src": "a0a7fbf8",
+   "en": "A white tie is appropriate\nfor a wedding. White ties\nare for happy events.{0D}{0D}{05}{05}{05}"
+  },
+  {
+   "i": 490,
+   "src": "461d94d3",
+   "en": "You received a wedding invitation.\nWhat's the proper way to reply?{05}{05}{05}"
+  },
+  {
+   "i": 491,
+   "src": "d1f45c41",
+   "en": "Reply in a week{05}{05}{05}"
+  },
+  {
+   "i": 492,
+   "src": "efa7e249",
+   "en": "Reply at last minute{05}{05}{05}"
+  },
+  {
+   "i": 493,
+   "src": "978aac2e",
+   "en": "Call them{05}{05}{05}"
+  },
+  {
+   "i": 494,
+   "src": "766c66b1",
+   "en": "When a wedding invitation arrives,\nreply within a week. The couple\nneeds your reply to plan seating, so\nuse the enclosed reply postcard.\nThat is proper etiquette.{0D}{0D}{0D}{0D}{05}{05}{05}"
+  },
+  {
+   "i": 495,
+   "src": "caa96cd8",
+   "en": "If you must be late to a\nwedding, what should you do?{05}{05}{05}"
+  },
+  {
+   "i": 496,
+   "src": "5b49196e",
+   "en": "Text someone{05}{05}{05}"
+  },
+  {
+   "i": 497,
+   "src": "273eed84",
+   "en": "Call a guest{05}{05}{05}"
+  },
+  {
+   "i": 498,
+   "src": "b5739e90",
+   "en": "Call the venue{05}{05}{05}"
+  },
+  {
+   "i": 499,
+   "src": "2acc9859",
+   "en": "If you must be late, call the\nvenue directly, not the guest.\nAs a rule, arriving late to\na celebration is strictly forbidden.{0D}{0D}{0D}{05}{05}{05}"
+  },
+  {
+   "i": 500,
+   "src": "6ca5ebbc",
+   "en": "What is money given at\na wedding called?{05}{05}{05}"
+  },
+  {
+   "i": 501,
+   "src": "f1f09015",
+   "en": "Wake{05}{05}{05}"
+  },
+  {
+   "i": 502,
+   "src": "a33b99c2",
+   "en": "Gift{05}{05}{05}"
+  },
+  {
+   "i": 503,
+   "src": "d9a628ba",
+   "en": "Tip{05}{05}{05}"
+  },
+  {
+   "i": 504,
+   "src": "8361e68a",
+   "en": "Money given for celebrations is\ncalled a congratulatory gift.{0D}{05}{05}{05}"
+  },
+  {
+   "i": 505,
+   "src": "9f0b8cab",
+   "en": "Which is proper\ntoasting manners?{05}{05}{05}"
+  },
+  {
+   "i": 506,
+   "src": "b378ddb9",
+   "en": "Raise your glass to eye level{05}{05}{05}"
+  },
+  {
+   "i": 507,
+   "src": "dfdacb31",
+   "en": "Clink the glasses{05}{05}{05}"
+  },
+  {
+   "i": 508,
+   "src": "360b1bbd",
+   "en": "Toast sitting{05}{05}{05}"
+  },
+  {
+   "i": 509,
+   "src": "13da6a5b",
+   "en": "When toasting, hold the glass\nby the stem and raise it to\neye level. Don't clink glasses\ntogether or toast while seated.{0D}{0D}{0D}{05}{05}{05}"
+  },
+  {
+   "i": 510,
+   "src": "540f0f85",
+   "en": "Which of these is proper\nattire for a funeral?{05}{05}{05}"
+  },
+  {
+   "i": 511,
+   "src": "1e1973cc",
+   "en": "White Dress{05}{05}{05}"
+  },
+  {
+   "i": 512,
+   "src": "3ae7f245",
+   "en": "Furi{05}{05}{05}"
+  },
+  {
+   "i": 513,
+   "src": "e873a6db",
+   "en": "Dark-toned suit{05}{05}{05}"
+  },
+  {
+   "i": 514,
+   "src": "b2a4f779",
+   "en": "Women should wear a black suit\nor dress; men a black or dark\nsuit. Avoid revealing or\nbrightly colored clothing.{0D}{0D}{0D}{05}{05}{05}"
+  }
+ ]
+}
