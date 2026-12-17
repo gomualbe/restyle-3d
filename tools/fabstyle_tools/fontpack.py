@@ -1,7 +1,7 @@
-"""Font texture pack: the game's font atlas at 4x, for Zakuro's texture packs.
+"""Font texture pack: the game's font atlas at 3x, for Zakuro's texture packs.
 
 The atlas packs its glyphs with no margin, so an emulator drawing above 1x with smooth filtering
-blends each glyph with its neighbour (grey lines in English spaces). A 4x copy with the glyphs in
+blends each glyph with its neighbour (grey lines in English spaces). A 3x copy with the glyphs in
 the same places leaves that blending too thin to see. Built from the player's own dump: no game
 picture is stored in the project.
 """
@@ -19,7 +19,7 @@ PACK_NAMES = (
     "tex1_1024x1024_01EB3F808A76E3E8_11_mip0.png",
     "tex1_1024x1024_2FF8398DD25F8609_11_mip0.png",
 )
-SCALE = 4
+SCALE = 3  # matches Zakuro at 3x resolution: a texel per screen pixel, so no blending at glyph edges
 FORMAT_A4 = 0x44
 
 # Position inside an 8x8 tile of pixel (x, y): Morton order, x in the even bits.
@@ -79,7 +79,7 @@ def png_alpha(alpha: bytes, w: int, h: int, scale: int) -> bytes:
 
 
 def write_pack(g1t: bytes, textures_dir: Path) -> list[Path]:
-    """Write the 4x atlas under textures_dir; nothing when the font is not the unmodified one."""
+    """Write the 3x atlas under textures_dir; nothing when the font is not the unmodified one."""
     if hashlib.sha256(g1t).hexdigest() != FONT_SHA256:
         return []
     texs = g1t_textures(g1t)

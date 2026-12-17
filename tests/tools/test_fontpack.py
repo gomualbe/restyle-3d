@@ -74,11 +74,11 @@ def test_write_pack_names_match_the_dump(tmp_path, monkeypatch):
     monkeypatch.setattr(fontpack, "FONT_SHA256", hashlib.sha256(raw).hexdigest())
     written = fontpack.write_pack(raw, tmp_path / "t")
     assert [p.name for p in written] == list(fontpack.PACK_NAMES)
-    assert png_pixels(written[0].read_bytes())[:2] == (32, 32)
+    assert png_pixels(written[0].read_bytes())[:2] == (8 * fontpack.SCALE, 8 * fontpack.SCALE)
 
 
 def test_install_from_real_rom(tmp_path):
-    """The local dump gives the two 4x atlas pictures."""
+    """The local dump gives the two enlarged atlas pictures."""
     from pathlib import Path
     rom = Path(__file__).resolve().parents[2] / "FabStyle (Japan).3ds"
     if not rom.exists():
