@@ -1,5 +1,7 @@
 FabStyle (macOS, Apple Silicon) v0.4.0
 
+Free project, made in spare time. If you enjoy it: https://ko-fi.com/gomualbe
+
 This release runs the game with the bundled Zakuro emulator (v0.2.33, MIT license, by fearkov,
 https://github.com/fearkov/zakuro). FabStyle is an unofficial port of the game; the port code itself
 is released under the MIT license.

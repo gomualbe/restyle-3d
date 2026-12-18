@@ -1,5 +1,7 @@
 FabStyle (Windows) v0.4.0
 
+Free project, made in spare time. If you enjoy it: https://ko-fi.com/gomualbe
+
 This release runs the game with the bundled Zakuro emulator (v0.2.33, MIT license, by fearkov,
 https://github.com/fearkov/zakuro). Our own static recompilation runtime is still in development and
 is not used yet; it will replace Zakuro in a later release. FabStyle is an unofficial port of the

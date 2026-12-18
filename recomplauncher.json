@@ -27,6 +27,7 @@
         "id": "english",
         "label": "English translation (included, no download)",
         "args": ["--english"],
+        "note": "Menus, dialogue and movie subtitles. Free project: support it at ko-fi.com/gomualbe",
         "license": {
           "name": "restyle-3d English text (MIT)",
           "url": "https://github.com/gomualbe/restyle-3d"

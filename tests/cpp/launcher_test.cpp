@@ -1024,3 +1024,35 @@ TEST_CASE("zakuro_env_points_at_our_folder") {
     CHECK_EQ(zakuro_appdata_dir(data), data / "zakuro-appdata");
 #endif
 }
+
+TEST_CASE("wizard_language_changed_in_settings_prepares_without_asking") {
+    auto d = fresh_dirs("wizard-language-changed");
+    Wizard w(config_with(GameVariant::En), d);
+    std::filesystem::path rom = d.root / "game.3ds";
+    touch(rom);
+    w.on_dump_chosen(rom);
+    w.on_language_choice(Language::English);
+    write_marker(d, "en");
+    w.on_process_exited(0);
+    REQUIRE(w.state() == LauncherState::Ready);
+
+    w.config().game.variant = GameVariant::Jp;
+    Command c = w.on_language_changed();
+    CHECK(c.kind == CommandKind::Prepare);
+    CHECK(c.variant == "jp");
+    CHECK(w.state() == LauncherState::Preparing);
+}
+
+TEST_CASE("wizard_language_unchanged_stays_ready") {
+    auto d = fresh_dirs("wizard-language-same");
+    Wizard w(config_with(GameVariant::En), d);
+    std::filesystem::path rom = d.root / "game.3ds";
+    touch(rom);
+    w.on_dump_chosen(rom);
+    w.on_language_choice(Language::English);
+    write_marker(d, "en");
+    w.on_process_exited(0);
+
+    CHECK(w.on_language_changed().kind == CommandKind::None);
+    CHECK(w.state() == LauncherState::Ready);
+}

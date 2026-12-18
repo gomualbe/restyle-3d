@@ -72,6 +72,8 @@ public:
 
     Command on_dump_chosen(const std::filesystem::path& rom);
     Command on_language_choice(Language language);
+    // The language was changed in the settings: prepare that one straight away (no choice screen).
+    Command on_language_changed();
     void on_progress(const Progress& p);
     // Exit code of the child started by the last command. Null-safe when nothing is active.
     Command on_process_exited(int code);

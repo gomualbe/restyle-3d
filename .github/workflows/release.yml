@@ -30,6 +30,9 @@ jobs:
       - name: Fetch pinned toolchain and libraries
         run: python scripts/fetch_deps.py
 
+      - name: Build our Zakuro (v0.2.33 with packaging/zakuro patches)
+        run: python scripts/build_zakuro.py
+
       # The recompiler fixture step (CMakeLists.txt FABSTYLE_PYTHON) runs .venv/Scripts/python,
       # so the venv with fabstyle_tools and the dev extras must exist before configure.
       - name: Create .venv with fabstyle_tools and dev extras
@@ -64,16 +67,18 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           cat > release-notes.md <<'EOF'
-          FabStyle for Windows x64. The launcher checks your dump, installs the English patch if you want it,
-          and runs the game with the bundled Zakuro emulator (https://github.com/fearkov/zakuro, MIT).
-          Our own static-recompilation runtime is still in development.
+          FabStyle for Windows x64. The launcher checks your dump, writes the English (or keeps Japanese)
+          and runs the game with the bundled Zakuro emulator (https://github.com/fearkov/zakuro, MIT), v0.2.33
+          with our subtitle patch (packaging/zakuro in the repository). Our own static-recompilation runtime
+          is still in development.
 
           Also installable from RecompLauncher (recomplauncher.json is in the zip).
 
-          English translation by No-Check9467 — https://github.com/No-Check9467/FabStyle-English
-
-          The English patch (v0.9.5-beta, 338 MB) is downloaded from the author's release only with your consent,
-          or you choose a local zip or folder: https://github.com/No-Check9467/FabStyle-English/releases/tag/v0.9.5-beta
+          English: our own translation, included and written from your dump at setup, no download. Dialogue,
+          menus, names, glossary, text in pictures, month names, and subtitles for the movies and voiced scenes.
+          Translated with Claude and fixed by hand; subtitles transcribed from the game's audio with whisper.cpp.
+          Thanks to No-Check9467, whose English patch served as a checklist of what needed translating
+          (none of its text or pictures is used): https://github.com/No-Check9467/FabStyle-English
 
           Smooth cutscene movies: after setup the launcher builds the game's code once (about four minutes)
           with the bundled 3dsrecomp (https://github.com/fearkov/3dsrecomp, MIT) and a trimmed llvm-mingw
@@ -118,6 +123,9 @@ jobs:
 
       - name: Fetch dependencies (macOS set; 3dsrecomp built with cargo)
         run: python scripts/fetch_deps.py --platform macos-arm64
+
+      - name: Build our Zakuro (v0.2.33 with packaging/zakuro patches)
+        run: python scripts/build_zakuro.py --platform macos-arm64
 
       - name: Install Ninja
         run: brew install ninja

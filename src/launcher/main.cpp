@@ -592,9 +592,10 @@ int main(int argc, char** argv) {
             app->settings_tab = app->settings.tab;
             if (r == fab::SettingsResult::Closed || r == fab::SettingsResult::RestartRequired) {
                 app->settings_open = false;
-                // The language may have changed: re-check the setup and cache for the variant now set.
-                if (app->wiz->state() == fab::LauncherState::Ready && !app->wiz->busy())
-                    fab::start_command(*app, app->wiz->start());
+                // The language may have changed: set up the variant now chosen, without asking again.
+                const fab::LauncherState s = app->wiz->state();
+                if ((s == fab::LauncherState::Ready || s == fab::LauncherState::ChooseLanguage) && !app->wiz->busy())
+                    fab::start_command(*app, app->wiz->on_language_changed());
             }
         }
 

@@ -51,3 +51,21 @@ def apply(raw: bytes, fields: list[dict]) -> bytes:
             raise PersonError(f"{f['off']}: {f['en']!r} is longer than {size - 1} characters")
         out[off:off + size] = en + b"\0" + bytes([FILL]) * (size - len(en) - 1)
     return bytes(out)
+
+
+RANK = NAME_LEN + TITLE_LEN  # one byte after the title: the record's place in the character list
+
+
+def rerank(raw: bytes, fields: list[dict]) -> bytes:
+    """raw with every record's list place set to English alphabetical order of the names.
+
+    Records whose name has no English keep their old order, after the others.
+    """
+    count = (len(raw) - FIRST + STRIDE - 1) // STRIDE
+    names = {int(f["off"], 16): f["en"] for f in fields}
+    starts = [FIRST + k * STRIDE for k in range(count) if FIRST + k * STRIDE + RANK < len(raw)]
+    starts.sort(key=lambda s: (s not in names, names.get(s, "").lower(), raw[s + RANK]))
+    out = bytearray(raw)
+    for place, s in enumerate(starts):
+        out[s + RANK] = place
+    return bytes(out)

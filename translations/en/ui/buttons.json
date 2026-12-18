@@ -1,0 +1,311 @@
+{
+ "comment": "Button pictures: the texture (file, index, hash of its original data) and its English label.",
+ "buttons": [
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 3,
+   "src": "F4ACC07D61D13A28",
+   "en": "Reset"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 4,
+   "src": "AD3776CC5C8992B1",
+   "en": "Search"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 5,
+   "src": "CAD5D268BC39D21E",
+   "en": "Yes"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 6,
+   "src": "F244B82BA59556FF",
+   "en": "No"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 7,
+   "src": "AD79FC3C91512C9E",
+   "en": "Confirm"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 8,
+   "src": "09ADD3980EC53CDF",
+   "en": "Back"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 9,
+   "src": "4011C1F4646EDE32",
+   "en": "Leave"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 11,
+   "src": "5A4DB73F26C7FAC2",
+   "en": "Done"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 12,
+   "src": "41568D0789ADB9EB",
+   "en": "Close"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 13,
+   "src": "533844F1C1CC3257",
+   "en": "Skip"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 14,
+   "src": "CD3EC4465A14EEED",
+   "en": "Delete"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 15,
+   "src": "93DC7641BF37FF70",
+   "en": "Go Out"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 16,
+   "src": "997343B64F8CC5DF",
+   "en": "Go Home"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 17,
+   "src": "6E7124B182A0D066",
+   "en": "Info"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 18,
+   "src": "EB04DEC3016D8E1E",
+   "en": "Info On"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 19,
+   "src": "E0A75E7C860E6362",
+   "en": "Info Off"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 20,
+   "src": "39D9496A9FC406CA",
+   "en": "Checkout"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 21,
+   "src": "F409C6197D94DD9A",
+   "en": "Restock"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 22,
+   "src": "F5CE813E8DF741A2",
+   "en": "Customers"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 23,
+   "src": "964642EA15B92D41",
+   "en": "Details"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 24,
+   "src": "ABA3F2130BFB78A6",
+   "en": "Listen"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 25,
+   "src": "DB0C5BB10CFCFAC4",
+   "en": "Save"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 26,
+   "src": "CBF610D73074858B",
+   "en": "Load"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 27,
+   "src": "4448B7A5A8EB35C9",
+   "en": "Next"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 28,
+   "src": "1B1DECCF70FBA09D",
+   "en": "Open Shop"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 29,
+   "src": "B20D6E22F99442B9",
+   "en": "Buy"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 30,
+   "src": "352B16C927CD3B7F",
+   "en": "Show"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 31,
+   "src": "61632C0AE7BEA937",
+   "en": "Start"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 32,
+   "src": "FF3BDF1E36F88049",
+   "en": "Stop"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 33,
+   "src": "841C015BA7CA1535",
+   "en": "Watch"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 34,
+   "src": "0968DEA59576468F",
+   "en": "Glossary"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 35,
+   "src": "714A32EC0CB7C5B6",
+   "en": "Auto"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 36,
+   "src": "5DD28328CFC4F890",
+   "en": "Auto Restock"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 37,
+   "src": "9C601536224D044E",
+   "en": "Theme Restock"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 38,
+   "src": "31443D8E177FD66A",
+   "en": "Own Restock"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 39,
+   "src": "4814842CCF9E55DB",
+   "en": "Clear All"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 40,
+   "src": "B11BC1DE50C84F06",
+   "en": "Staff Costs"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 41,
+   "src": "96D84FB4E2911D69",
+   "en": "Ranking"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 42,
+   "src": "D0E6B46F89F50824",
+   "en": "Balance Sheet"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 43,
+   "src": "D472C2ED96707D22",
+   "en": "Income Stmt."
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 44,
+   "src": "C3DB175373D109C9",
+   "en": "Sort"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 45,
+   "src": "E9937EBAACC4029D",
+   "en": "Answer"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 46,
+   "src": "209B200140B67E6A",
+   "en": "Explanation"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 47,
+   "src": "EDBF763345ACF09E",
+   "en": "Skip Expl."
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 48,
+   "src": "4066A73DA79BBD01",
+   "en": "Next"
+  },
+  {
+   "file": "/Title/title.g1t",
+   "index": 3,
+   "src": "459E98A60DF0F8FE",
+   "en": "Continue"
+  },
+  {
+   "file": "/Title/title.g1t",
+   "index": 4,
+   "src": "EFFD3C3C5602896C",
+   "en": "New Game"
+  },
+  {
+   "file": "/Title/title.g1t",
+   "index": 5,
+   "src": "885B72C813C10F2B",
+   "en": "Collection"
+  },
+  {
+   "file": "/Title/title.g1t",
+   "index": 6,
+   "src": "E2B182045C0B6554",
+   "en": "Sound"
+  },
+  {
+   "file": "/Title/title.g1t",
+   "index": 7,
+   "src": "5BA6B33BD33B19D5",
+   "en": "Events"
+  },
+  {
+   "file": "/Title/title.g1t",
+   "index": 8,
+   "src": "10025D8948057006",
+   "en": "Music"
+  }
+ ]
+}

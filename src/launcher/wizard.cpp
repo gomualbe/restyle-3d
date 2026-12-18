@@ -318,6 +318,12 @@ Command Wizard::on_language_choice(Language language) {
                    {}};
 }
 
+Command Wizard::on_language_changed() {
+    if (busy() || !rom_present() || prepared()) return advance();
+    state_ = LauncherState::ChooseLanguage;
+    return on_language_choice(cfg_.game.variant == GameVariant::Jp ? Language::Japanese : Language::English);
+}
+
 void Wizard::on_progress(const Progress& p) {
     progress_ = p;
     if (!p.log.empty()) log_ = path_from_utf8(p.log);
