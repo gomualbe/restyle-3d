@@ -153,6 +153,20 @@ def test_package_zakuro_layout(tmp_path):
             "llvm-mingw/x86_64-w64-mingw32/share/mingw32/COPYING.MinGW-w64-runtime.txt": b"X",
             "llvm-mingw/x86_64-w64-mingw32/share/mingw32/COPYING.winpthreads.txt": b"X",
             "llvm-mingw/x86_64-w64-mingw32/share/mingw32/COPYING.MinGW-w64.txt": b"X",
+            "llvm-mingw/x86_64-w64-mingw32/lib/libkernel32.a": b"A",
+            "llvm-mingw/i686-w64-mingw32/lib/libkernel32.a": b"A",
+            "llvm-mingw/LICENSE.TXT": b"LLVM",
+            "llvm-mingw/include/stdint.h": b"H",
+            "llvm-mingw/include/mshtml.idl": b"IDL",
+            "llvm-mingw/include/c++/v1/vector": b"H",
+            "llvm-mingw/lib/clang/23/include/stddef.h": b"H",
+            "llvm-mingw/lib/clang/23/lib/windows/libclang_rt.builtins-x86_64.a": b"A",
+            "llvm-mingw/lib/clang/23/lib/windows/libclang_rt.builtins-i386.a": b"A",
+            "llvm-mingw/lib/clang/23/lib/linux/libclang_rt.x.a": b"A",
+            "llvm-mingw/bin/clangd.exe": b"MZ",
+            **{f"llvm-mingw/bin/{n}": b"MZ" for n in pk.RECOMP_CC_BIN},
+            "3dsrecomp/bin/3dsrecomp.exe": b"MZ",
+            "3dsrecomp/LICENSE": b"RECOMP MIT",
         },
     )
     tools = make_tree(tmp_path / "tools", {"fabstyle_tools/__init__.py": b""})
@@ -175,6 +189,7 @@ def test_package_zakuro_layout(tmp_path):
                         ("mplus-rounded", "OFL-1.1", "OFL.txt"),
                         ("cpython-embed", "PSF-2.0", "LICENSE.txt"),
                         ("capstone", "BSD-3-Clause", "LICENSE.TXT"),
+                        ("3dsrecomp", "MIT", "LICENSE"),
                     )
                 ]
             }
@@ -188,6 +203,9 @@ def test_package_zakuro_layout(tmp_path):
     readme.write_text("# FabStyle\n", encoding="utf-8")
     manifest = tmp_path / "manifest.json"
     manifest.write_text(json.dumps({"version": "0.3.0"}), encoding="utf-8")
+    tr = tmp_path / "tr" / "en"
+    (tr / "msg").mkdir(parents=True)
+    (tr / "msg" / "a.json").write_text("{}", encoding="utf-8")
 
     pkg = pk.assemble(
         build,
@@ -200,10 +218,12 @@ def test_package_zakuro_layout(tmp_path):
             license=license_file,
             readme=readme,
             manifest=manifest,
+            translations=tr,
         ),
     )
 
     assert pkg.name == "FabStyle-v0.3.0-Windows-x64"
+    assert (pkg / "python/fabstyle_tools/translations/en/msg/a.json").exists()
 
     for rel in (
         "FabStyle.exe",
@@ -217,14 +237,30 @@ def test_package_zakuro_layout(tmp_path):
         "README.txt",
         "LICENSE.txt",
         "THIRD_PARTY_NOTICES.txt",
+        "recomp/3dsrecomp.exe",
+        "recomp/LICENSE-3dsrecomp.txt",
+        "recomp/llvm-mingw/LICENSE.TXT",
+        "recomp/llvm-mingw/bin/clang.exe",
+        "recomp/llvm-mingw/bin/ld.lld.exe",
+        "recomp/llvm-mingw/include/stdint.h",
+        "recomp/llvm-mingw/lib/clang/23/include/stddef.h",
+        "recomp/llvm-mingw/lib/clang/23/lib/windows/libclang_rt.builtins-x86_64.a",
+        "recomp/llvm-mingw/x86_64-w64-mingw32/lib/libkernel32.a",
     ):
         assert (pkg / rel).exists(), rel
 
-    for rel in ("toolchain", "sdk", "zakuro/README.md"):
+    for rel in ("toolchain", "sdk", "zakuro/README.md",
+                "recomp/llvm-mingw/bin/clangd.exe",
+                "recomp/llvm-mingw/i686-w64-mingw32",
+                "recomp/llvm-mingw/include/c++",
+                "recomp/llvm-mingw/include/mshtml.idl",
+                "recomp/llvm-mingw/lib/clang/23/lib/linux",
+                "recomp/llvm-mingw/lib/clang/23/lib/windows/libclang_rt.builtins-i386.a"):
         assert not (pkg / rel).exists(), rel
 
     notices = (pkg / "THIRD_PARTY_NOTICES.txt").read_text(encoding="utf-8")
     assert "ZAKURO MIT" in notices
+    assert "RECOMP MIT" in notices
     assert "OFL TEXT" in notices
     assert "OFL-1.1" in notices
 
@@ -297,3 +333,95 @@ def test_zip_has_files_at_top_level(tmp_path):
 
     with zipfile.ZipFile(tmp_path / "p.zip") as zf:
         assert sorted(zf.namelist()) == ["FabStyle.exe", "zakuro/zakuro.exe"]
+
+
+def test_package_macos_layout(tmp_path):
+    pk = load_package()
+    build = make_tree(tmp_path / "build", {
+        "FabStyle.app/Contents/MacOS/FabStyle": b"\xcf\xfa\xed\xfe",
+        "FabStyle.app/Contents/Info.plist": b"<plist/>",
+        "FabStyle.app/Contents/Resources/icon.icns": b"icns",
+    })
+    tp = make_tree(tmp_path / "tp", {
+        "zakuro-macos/Contents/MacOS/zakuro": b"\xcf\xfa\xed\xfe",
+        "zakuro-macos/Contents/Info.plist": b"<plist/>",
+        "zakuro-macos/LICENSE": b"ZAKURO MIT",
+        "zakuro-macos/.sha256": b"x",
+        "cpython-macos/bin/python3.13": b"\xcf\xfa\xed\xfe",
+        "cpython-macos/lib/python3.13/LICENSE.txt": b"PSF MAC",
+        "cpython-macos/lib/python3.13/data.bin": b"b",
+        "cpython-macos/lib/python3.13/site-packages/README.txt": b"r",
+        "capstone-macos/capstone/__init__.py": b"",
+        "capstone-macos/capstone-5.0.9.dist-info/LICENSE.TXT": b"BSD3",
+        "mplus-rounded/MPLUSRounded1c-Medium.ttf": b"TTF",
+        "mplus-rounded/OFL.txt": b"OFL TEXT",
+        "3dsrecomp/bin/3dsrecomp": b"\xcf\xfa\xed\xfe",
+        "3dsrecomp/LICENSE": b"RECOMP MIT",
+        "llvm-mingw/LICENSE.TXT": b"LLVM",
+    })
+    tools = make_tree(tmp_path / "tools", {"fabstyle_tools/__init__.py": b""})
+    arts = [{"name": n, "version": "1", "url": "https://example.invalid/x", "sha256": "0" * 64,
+             "license": "MIT", "license_file": f, **({"platform": pl} if pl else {})}
+            for n, f, pl in (("zakuro-macos", "LICENSE", "macos-arm64"),
+                             ("cpython-macos", "lib/python3.13/LICENSE.txt", "macos-arm64"),
+                             ("capstone-macos", "capstone-5.0.9.dist-info/LICENSE.TXT", "macos-arm64"),
+                             ("mplus-rounded", "OFL.txt", "any"),
+                             ("3dsrecomp", "LICENSE", "any"),
+                             ("llvm-mingw", "LICENSE.TXT", None))]
+    versions = tmp_path / "versions.json"
+    versions.write_text(json.dumps({"artifacts": arts}), encoding="utf-8")
+    (tmp_path / "LICENSE").write_text("FabStyle license\n", encoding="utf-8")
+    (tmp_path / "README.txt").write_text("FabStyle\n", encoding="utf-8")
+    tr = tmp_path / "tr" / "en"
+    (tr / "msg").mkdir(parents=True)
+    (tr / "persondata.json").write_text("{}", encoding="utf-8")
+
+    pkg = pk.assemble_macos(build, tmp_path / "out", "0.4.0", pk.Sources(
+        third_party=tp, tools=tools / "fabstyle_tools", versions=versions,
+        license=tmp_path / "LICENSE", readme=tmp_path / "README.txt", translations=tr,
+        manifest=REPO / "recomplauncher.json"))
+
+    assert pkg.name == "FabStyle-v0.4.0-macOS-arm64"
+    # RecompLauncher reads the manifest beside the .app and runs the first non-Windows program.
+    manifest = json.loads((pkg / "recomplauncher.json").read_text(encoding="utf-8"))
+    for step in ("prepare", "start"):
+        mac = [p for p in manifest[step]["program"] if not p.endswith((".exe", ".cmd", ".bat"))]
+        assert mac and (pkg / mac[0]).exists(), (step, mac)
+    res = "FabStyle.app/Contents/Resources/"
+    for rel in ("FabStyle.app/Contents/MacOS/FabStyle", res + "icon.icns",
+                res + "zakuro/Zakuro.app/Contents/MacOS/zakuro", res + "zakuro/LICENSE",
+                res + "python/bin/python3.13",
+                res + "python/lib/python3.13/site-packages/fabstyle_tools/__init__.py",
+                res + "python/lib/python3.13/site-packages/fabstyle_tools/translations/en/persondata.json",
+                res + "python/lib/python3.13/site-packages/capstone/__init__.py",
+                res + "recomp/3dsrecomp", res + "recomp/LICENSE-3dsrecomp.txt",
+                res + "fonts/MPLUSRounded1c-Medium.ttf",
+                "README.txt", "LICENSE.txt", "THIRD_PARTY_NOTICES.txt"):
+        assert (pkg / rel).exists(), rel
+    # A file at a bundle root breaks the signature; the marker never ships.
+    assert sorted(p.name for p in (pkg / res / "zakuro/Zakuro.app").iterdir()) == ["Contents"]
+    assert not (pkg / res / "python/.sha256").exists()
+    notices = (pkg / "THIRD_PARTY_NOTICES.txt").read_text(encoding="utf-8")
+    assert "ZAKURO MIT" in notices and "PSF MAC" in notices and "RECOMP MIT" in notices
+    assert "LLVM" not in notices  # Windows-only artifact
+    assert (tmp_path / "out" / "FabStyle-v0.4.0-macOS-arm64.zip").exists()
+    # Bundled Python may hold .bin files; the exemption follows it into Contents/Resources.
+    assert load_check().main([str(pkg), "--repo-root", str(tmp_path / "empty")]) == 0
+
+
+@pytest.mark.skipif(sys.platform == "win32", reason="unix modes and symlinks")
+def test_zip_keeps_exec_bit_and_symlinks(tmp_path):
+    import stat
+    import zipfile
+
+    pk = load_package()
+    src = make_tree(tmp_path / "src", {"bin/python3.13": b"x", "lib/a.txt": b"a"})
+    (src / "bin" / "python3.13").chmod(0o755)
+    (src / "bin" / "python3").symlink_to("python3.13")
+    pk.zip_tree(src, tmp_path / "t.zip")
+    with zipfile.ZipFile(tmp_path / "t.zip") as zf:
+        exe = zf.getinfo("bin/python3.13").external_attr >> 16
+        link = zf.getinfo("bin/python3")
+        assert exe & 0o111
+        assert stat.S_ISLNK(link.external_attr >> 16)
+        assert zf.read(link) == b"python3.13"

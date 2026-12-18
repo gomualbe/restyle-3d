@@ -337,7 +337,6 @@ def test_game_build_en_real(tmp_path, capsys, romfs_cache_root):
     rom = REPO / "FabStyle (Japan).3ds"
     toolchain = REPO / "third_party" / "llvm-mingw"
     sdk_dir = REPO / "build" / "win-mingw" / "sdk"
-    release = REPO / "patch" / "FabStyle-English-v0.9.5-beta"
 
     if not rom.exists():
         pytest.skip(f"missing ROM: {rom}")
@@ -345,12 +344,10 @@ def test_game_build_en_real(tmp_path, capsys, romfs_cache_root):
         pytest.skip(f"missing toolchain clang: {toolchain / 'bin' / 'clang.exe'}")
     if not (sdk_dir / "build.json").exists():
         pytest.skip(f"missing SDK build.json: {sdk_dir / 'build.json'}")
-    if not release.is_dir():
-        pytest.skip(f"missing release folder: {release}")
 
     data = tmp_path / "data"
     build.import_rom(rom, data)
-    rc = build.main(["patch", "--data", str(data), "--from", str(release)])
+    rc = build.main(["prepare", "--rom", str(rom), "--data", str(data), "--english"])
     assert rc == 0
 
     rc = build.main([
@@ -468,23 +465,6 @@ def test_error_output_is_ascii_through_pipe(tmp_path):
     last = lines[-1]
     assert last["failed_phase"] == "import"
     assert "日本" in last["message"]
-
-
-def test_en_without_patch_fails_in_patch_phase(tmp_path, monkeypatch, capsys):
-    data = _make_data(tmp_path / "d")
-    sdk = _make_sdk(tmp_path / "sdk")
-    _wire(monkeypatch, tmp_path)
-
-    rc, lines = _run(
-        capsys,
-        "game", "--variant", "en",
-        "--data", str(data), "--sdk", str(sdk),
-        "--toolchain", str(tmp_path),
-    )
-    assert rc == 1
-    last = lines[-1]
-    assert last["failed_phase"] == "patch"
-    assert "English patch is missing" in last["message"]
 
 
 def test_cancel_terminates_running_compiles(tmp_path, monkeypatch):
@@ -669,62 +649,6 @@ sys.exit(build.main(["game", "--variant", "jp", "--data", {str(data_dir)!r}, "--
     assert not (data_dir / "cache" / "jp" / "manifest.json").exists()
 
 
-def test_cancel_mid_download_leaves_no_partial_files(tmp_path):
-    data = tmp_path / "data"
-
-    class Handler(http.server.BaseHTTPRequestHandler):
-        def log_message(self, *a):
-            pass
-
-        def do_GET(self):
-            self.send_response(200)
-            self.send_header("Content-Length", "337809216")
-            self.end_headers()
-            try:
-                self.wfile.write(b"x" * 65536)
-                self.wfile.flush()
-                time.sleep(60)
-            except Exception:
-                pass
-
-    server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), Handler)
-    port = server.server_address[1]
-    thread = threading.Thread(target=server.serve_forever, daemon=True)
-    thread.start()
-    child = (
-        "import sys\nfrom pathlib import Path\n"
-        "from fabstyle_tools import build, patch\n"
-        f'patch.RELEASE_URL = "http://127.0.0.1:{port}/release.zip"\n'
-        f'sys.exit(build.main(["patch", "--data", {str(data)!r}, "--download", "--cancel-on-stdin-eof"]))\n'
-    )
-    proc = subprocess.Popen(
-        [sys.executable, "-I", "-c", child], stdin=subprocess.PIPE,
-        stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, cwd=str(tmp_path))
-    part = data / "mods" / ".download.part"
-    try:
-        deadline = time.time() + 30
-        while time.time() < deadline and not (part.exists() and part.stat().st_size > 0):
-            if proc.poll() is not None:
-                break
-            time.sleep(0.1)
-        assert part.exists() and part.stat().st_size > 0, "download never started"
-        proc.stdin.close()
-        try:
-            rc = proc.wait(timeout=30)
-        except subprocess.TimeoutExpired:
-            pytest.fail("child did not exit after cancel")
-        assert rc == 130
-        assert not part.exists(), "partial download left behind"
-        assert not (data / "mods" / ".staging").exists()
-    finally:
-        if proc.poll() is None:
-            proc.kill()
-            proc.wait(timeout=10)
-        server.shutdown()
-        server.server_close()
-        thread.join(timeout=5)
-
-
 def test_cache_hit_requires_code_bin(tmp_path, monkeypatch, capsys):
     data = _make_data(tmp_path / "d")
     sdk = _make_sdk(tmp_path / "sdk")
@@ -738,20 +662,6 @@ def test_cache_hit_requires_code_bin(tmp_path, monkeypatch, capsys):
     assert rc == 0
     assert lines[-1]["message"] != "up to date"
     assert (data / "cache" / "jp" / "code.bin").exists()
-
-
-def test_dispatch_removes_stale_partial_download(tmp_path, monkeypatch, capsys):
-    data = _make_data(tmp_path / "d")
-    sdk = _make_sdk(tmp_path / "sdk")
-    _wire(monkeypatch, tmp_path)
-    mods = data / "mods"
-    (mods / ".staging").mkdir(parents=True)
-    (mods / ".download.part").write_bytes(b"partial")
-    rc, _ = _run(capsys, "game", "--variant", "jp", "--data", str(data),
-                 "--sdk", str(sdk), "--toolchain", str(tmp_path))
-    assert rc == 0
-    assert not (mods / ".download.part").exists()
-    assert not (mods / ".staging").exists()
 
 
 def test_write_variant_c_per_variant(tmp_path):

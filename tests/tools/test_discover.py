@@ -120,19 +120,6 @@ def test_ldrcc_dispatch_with_distant_cmp():
     assert funcs[0x100000].jump_tables[0x100014] == table
 
 
-CAVE_EDGE_SRC, CAVE_EDGE_DST = 0x1E6178, 0x284F80
-
-
-def test_en_variant_discovers_code_cave(assets_path, mods_path):
-    img = Image(build_variant("en", assets_path, mods_path))
-    funcs = discover(img, OVERRIDES)
-    assert CAVE_EDGE_DST in funcs or any(
-        CAVE_EDGE_DST in f.blocks for f in funcs.values())
-    addrs = [b for f in funcs.values() for b in f.blocks]
-    assert any(0x284200 <= a < 0x285000 for a in addrs)
-    assert any(0x284200 <= a < 0x285000 for a in funcs)
-
-
 def test_jp_has_no_code_in_cave(assets_path):
     img = Image(build_variant("jp", assets_path, None))
     funcs = discover(img, OVERRIDES)

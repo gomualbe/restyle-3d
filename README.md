@@ -1,56 +1,94 @@
-# restyle-3d
+# FabStyle, in English, on your PC and Mac
 
-Port of the Nintendo 3DS game FabStyle (CTR-P-AFVJ) to Windows: a launcher that runs the game with
-the Zakuro emulator today, and a static-recompilation runtime in development. MIT licensed. No game data, patch content or generated code is committed.
+[![Support on Ko-fi](https://img.shields.io/badge/Ko--fi-support%20the%20project-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/gomualbe)
+[![Latest release](https://img.shields.io/github/v/release/gomualbe/restyle-3d?include_prereleases&label=download)](https://github.com/gomualbe/restyle-3d/releases)
 
-See `AGENT.md` for contributor rules.
+**restyle-3d** lets you play **FabStyle** (Nintendo 3DS, Japan only) on Windows and macOS,
+in English. Bring your own copy of the game, open the launcher, pick a language, and play.
 
-## Releases
+> **Like the project?** It is free and made in my spare time. A coffee on
+> [Ko-fi](https://ko-fi.com/gomualbe) keeps it going. Thank you to our [supporters](SUPPORTERS.md)!
 
-Releases are published on GitHub: https://github.com/gomualbe/restyle-3d/releases
+## What you get
 
-**v0.3.0** is the first playable release: it runs FabStyle with the bundled
-[Zakuro](https://github.com/fearkov/zakuro) emulator (v0.2.33, MIT), with a launcher that checks
-your dump and installs the English patch. Our own static-recompilation runtime is still in
-development and will replace Zakuro later. Windows x64 zip, about 31 MB. The earlier
-v0.1.0-preview was a technical preview that was never published. The package also ships
-`recomplauncher.json`, so it can be installed from [RecompLauncher](https://recomplauncher.com).
+- **The whole game in English**: dialogue, menus, names, the glossary, buttons and labels, month names.
+- **English subtitles** on movies and voiced scenes.
+- **One-click setup**: the launcher checks your copy and writes the translation. Nothing else to download.
+- **Smooth movies**: the game's code is built once for your computer (a few minutes, optional).
+- **Windows x64** and **macOS on Apple Silicon** (macOS 12 or later).
+- Japanese is still one click away.
 
-**v0.3.1** is the first stable release: same game setup as v0.3.0 (no new setup needed), plus
-instructions for smooth cutscene movies (recompile the game once in Zakuro, see Players step 4).
-
-- Releases: https://github.com/gomualbe/restyle-3d/releases
-- Players: see the Players section below. Developers: see the Developers section below.
+You need your own **decrypted** dump of the Japanese cartridge (CTR-P-AFVJ, `.3ds` or `.cci`). No game
+data is included.
 
 ## Players
 
-1. **Download and unzip.** Get `FabStyle-v<version>-Windows-x64.zip` from the
-   [Releases page](https://github.com/gomualbe/restyle-3d/releases) and extract it anywhere (about
-   79 MB unpacked); spaces and non-ASCII characters in the path are fine. Or install FabStyle from
-   RecompLauncher.
-2. **Start `FabStyle.exe`** and follow the three steps: choose your own decrypted Japanese dump of
-   CTR-P-AFVJ (`.3ds` or `.cci`; encrypted dumps are rejected), pick English (the patch
-   FabStyle-English v0.9.5-beta by No-Check9467, 338 MB, downloaded from the author only when you
-   choose it, or a local zip or folder) or Japanese, then press Play.
-3. **Controls and troubleshooting.** See `README.txt` inside the zip.
-4. **Smooth movies.** Cutscene movies can stutter because Zakuro interprets the game's code. Fix:
-   run `zakuro\zakuro.exe` with no game, pick the folder holding your dump and press Recompile on
-   FabStyle. It takes about ten minutes once and needs a C compiler, or lets Zakuro download Zig.
-   After that Zakuro uses the recompiled code by itself and movies run about ten times faster.
+### Windows
 
-## Supporters
+1. Download `FabStyle-v<version>-Windows-x64.zip` from the
+   [Releases page](https://github.com/gomualbe/restyle-3d/releases) and unzip it anywhere.
+2. Open `FabStyle.exe`.
+3. Choose your dump, pick **English** (or Japanese), and press **Play**.
 
-Thank you to our [supporters](SUPPORTERS.md)! You can support the project on Ko-fi:
-https://ko-fi.com/gomualbe
+That's it. Controls and troubleshooting are in `README.txt` inside the zip.
+
+### macOS (Apple Silicon)
+
+1. Download `FabStyle-v<version>-macOS-arm64.zip` from the
+   [Releases page](https://github.com/gomualbe/restyle-3d/releases) and unzip it.
+2. FabStyle is not notarized, so macOS blocks it the first time. In Terminal run
+   `xattr -dr com.apple.quarantine ` followed by the path to `FabStyle.app` (drag the app into the
+   window), or use **Open Anyway** in System Settings > Privacy & Security.
+3. Open `FabStyle.app` and follow the same steps as on Windows.
+
+Data, saves and logs are in `~/Library/Application Support/FabStyle/`.
+
+### RecompLauncher
+
+FabStyle can also be installed from [RecompLauncher](https://recomplauncher.com): the zip ships
+`recomplauncher.json`. Tick **English** during setup.
+
+### Smooth movies
+
+After setup FabStyle offers to build the game's code once with the bundled
+[3dsrecomp](https://github.com/fearkov/3dsrecomp) (MIT): about four minutes on Windows (with a trimmed
+llvm-mingw C compiler) or one on a Mac (with Apple's Command Line Tools, which it offers to install).
+Movies then play about ten times faster. You can skip it; the game still runs.
+
+## Releases
+
+| Version | What's new |
+|---------|------------|
+| **v0.4.0** | Our own English translation, included (no download, no third-party patch), English subtitles, month names, English sound menu. |
+| v0.3.3 | macOS on Apple Silicon. |
+| v0.3.2 | Smooth movies built automatically after setup. |
+| v0.3.1 | First stable release. |
+| v0.3.0 | First playable release, with the [Zakuro](https://github.com/fearkov/zakuro) emulator (v0.2.33, MIT). |
+
+All downloads: https://github.com/gomualbe/restyle-3d/releases
+
+## Credits
+
+- **[Zakuro](https://github.com/fearkov/zakuro)** by fearkov (MIT) runs the game. We ship v0.2.33 with a
+  small patch of ours that draws the subtitles (`packaging/zakuro/`).
+- **[3dsrecomp](https://github.com/fearkov/3dsrecomp)** by fearkov (MIT) builds the smooth-movie code.
+- **The English text** was translated with Claude and fixed by hand. The subtitles were transcribed from
+  the game's audio with whisper.cpp and translated the same way.
+- **Thanks to No-Check9467**, whose [English patch](https://github.com/No-Check9467/FabStyle-English)
+  served as a checklist of what needed translating. None of its text or pictures is used.
+- FabStyle is (c) 2011 KOEI TECMO GAMES. This project is not affiliated with them or with Nintendo.
+
+Our own static-recompilation runtime, which will replace the emulator one day, is in development.
+restyle-3d is MIT licensed; no game data or generated code is committed.
 
 ## Developers
+
+See `AGENT.md` for contributor rules.
 
 ### What you provide
 
 - A **decrypted** Japanese dump of CTR-P-AFVJ as `.3ds`/`.cci`, or a decrypted `.cia`.
   Encrypted NCCH images are rejected.
-- The English patch (FabStyle-English v0.9.5-beta), obtained separately. Copy its contents to
-  `mods\0004000000071D00\romfs\` and `mods\0004000000071D00\exefs\code.ips`.
 
 ### Extract
 
@@ -64,7 +102,8 @@ Requires Visual Studio 2022 (clang-cl), CMake >= 3.25 and Ninja on PATH.
     ctest --preset win-clang
 
 `build\win-clang\FabStyleGame_jp.exe` is built when `original_assets` is extracted.
-`FabStyleGame_en.exe` is built only when `mods\0004000000071D00\exefs\code.ips` is present.
+`FabStyleGame_en.exe` runs the same code; its English text comes from the files `prepare --english`
+writes under `mods\0004000000071D00\`.
 
 ### Release build (llvm-mingw, `win-mingw` preset)
 
@@ -72,6 +111,10 @@ No Visual Studio needed. Fetch the pinned toolchain and libraries first (into th
 `third_party\`, SHA-256 verified against `deps\versions.json`):
 
     .venv\Scripts\python -I scripts\fetch_deps.py [--only llvm-mingw,sdl3,...]
+    .venv\Scripts\python -I scripts\build_zakuro.py
+
+`build_zakuro.py` builds Zakuro v0.2.33 with our patches in `packaging/zakuro/` (subtitles) into
+`third_party\zakuro\`; it needs Rust (rustup, `stable-x86_64-pc-windows-gnu`).
 
 Then:
 
@@ -88,14 +131,24 @@ that adds or removes a chunk, run `scripts\build.cmd` a second time.
 ### Package and acceptance
 
     .venv\Scripts\python -I scripts\package.py --build build\win-mingw --out dist
-    .venv\Scripts\python -I scripts\check_package.py dist\FabStyle-v0.3.1-Windows-x64.zip
-    .venv\Scripts\python -I scripts\acceptance.py --zip dist\FabStyle-v0.3.1-Windows-x64.zip --rom "<dump.3ds>"
+    .venv\Scripts\python -I scripts\check_package.py dist\FabStyle-v0.4.0-Windows-x64.zip
+    .venv\Scripts\python -I scripts\acceptance.py --zip dist\FabStyle-v0.4.0-Windows-x64.zip --rom "<dump.3ds>"
 
 `acceptance.py` unpacks the zip into a temporary folder (with spaces and non-ASCII characters),
 runs the manifest's prepare command for Japanese and English with the packaged Python and a reduced
 PATH, then runs Zakuro headless and checks that the game draws.
-The CMake placeholder presets `linux-x64`, `macos-arm64` and `macos-x64` are hidden and not yet
-supported.
+The CMake placeholder presets `linux-x64` and `macos-x64` are hidden and not yet supported.
+
+### Build and package (macOS, Apple Silicon)
+
+Requires Xcode Command Line Tools, CMake >= 3.25, Ninja, Python 3.10+ and Rust (cargo, for 3dsrecomp).
+The `macos-arm64` preset builds the launcher only (`FAB_LAUNCHER_ONLY`).
+
+    python3 scripts/fetch_deps.py --platform macos-arm64
+    python3 scripts/build_zakuro.py --platform macos-arm64
+    cmake --preset macos-arm64 && cmake --build --preset macos-arm64
+    ./build/macos-arm64/launcher_tests
+    python3 -I scripts/package.py --platform macos-arm64 --build build/macos-arm64 --out dist --version 0.4.0
 
 ### Run
 

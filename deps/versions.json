@@ -14,7 +14,8 @@
       "url": "https://github.com/libsdl-org/SDL/releases/download/release-3.4.22/SDL3-3.4.22.zip",
       "sha256": "a1835e60125cce9a84ebc6f8cc45895b548d6d4303ff6a35567440b21d3d0fe8",
       "license": "Zlib",
-      "license_file": "LICENSE.txt"
+      "license_file": "LICENSE.txt",
+      "platform": "any"
     },
     {
       "name": "imgui",
@@ -22,7 +23,8 @@
       "url": "https://github.com/ocornut/imgui/archive/refs/tags/v1.93.1.zip",
       "sha256": "46995be2b3185c6132491673635945b0b18b22a4d28f31ef0e6f331ac165a267",
       "license": "MIT",
-      "license_file": "LICENSE.txt"
+      "license_file": "LICENSE.txt",
+      "platform": "any"
     },
     {
       "name": "cpython-embed",
@@ -56,7 +58,48 @@
       "sha256": "8c4bf1b2b3ec7eb1956b0603197a95dafa5981e4b17053f7948d149ecc37972d",
       "license": "OFL-1.1",
       "license_file": "OFL.txt",
-      "license_src": "packaging/fonts/OFL.txt"
+      "license_src": "packaging/fonts/OFL.txt",
+      "platform": "any"
+    },
+    {
+      "name": "3dsrecomp",
+      "version": "0.1.0 (d143f2c)",
+      "kind": "cargo",
+      "url": "https://github.com/fearkov/3dsrecomp",
+      "rev": "d143f2c51834bd89f32c0ac79465f1855d7d6f8e",
+      "crate": "recomp3ds",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "license_src": "packaging/licenses/3dsrecomp-LICENSE.txt",
+      "platform": "any"
+    },
+    {
+      "name": "zakuro-macos",
+      "platform": "macos-arm64",
+      "version": "0.2.33",
+      "url": "https://github.com/fearkov/zakuro/releases/download/v0.2.33/zakuro-macos-arm64.zip",
+      "sha256": "412c6abfb7b937427b225859ffb69af9da4d58936fcf9ed43d481a91ca3b2903",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "license_src": "packaging/licenses/zakuro-LICENSE.txt"
+    },
+    {
+      "name": "cpython-macos",
+      "platform": "macos-arm64",
+      "version": "3.13.18 (python-build-standalone 20261215)",
+      "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.13.18%2B20261215-aarch64-apple-darwin-install_only.tar.gz",
+      "sha256": "181427362c2020b901e316118aecf7f1c8960a5cba34981c597e2dde35b01793",
+      "license": "PSF-2.0",
+      "license_file": "lib/python3.13/LICENSE.txt"
+    },
+    {
+      "name": "capstone-macos",
+      "platform": "macos-arm64",
+      "version": "5.0.9",
+      "url": "https://files.pythonhosted.org/packages/42/9a/4eecfbc94961cda70301fd13de69042be1943bee456e37bc1369840601b1/capstone-5.0.9-py3-none-macosx_11_0_arm64.whl",
+      "sha256": "fc269c5082e17d7f9f265cd6980e2fdc6ab572df913951d76db0357e06b8001d",
+      "license": "BSD-3-Clause",
+      "license_file": "capstone-5.0.9.dist-info/LICENSE.TXT"
     }
   ]
 }

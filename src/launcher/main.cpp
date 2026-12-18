@@ -7,7 +7,9 @@
 #include <cfloat>
 #include <cstdint>
 #include <cstdio>
+#include <cstdlib>
 #include <cstring>
+#include <algorithm>
 #include <filesystem>
 #include <map>
 #include <memory>
@@ -23,6 +25,7 @@
 #include "game/input.hpp"
 #include "launcher/commands.hpp"
 #include "launcher/game_log.hpp"
+#include "launcher/zakuro_settings.hpp"
 #include "launcher/process.hpp"
 #include "launcher/theme.hpp"
 #include "platform/utf8path.hpp"
@@ -37,18 +40,28 @@ namespace {
 enum class UiAction {
     None,
     PickDump,
-    PickPatchFile,
-    PickPatchFolder,
-    ChooseDownload,
-    ChooseFrom,
+    ChooseEnglish,
     ChooseJapanese,
     Cancel,
     Play,
     OpenSettings,
     OpenAbout,
     Quit,
-    Back
+    Back,
+    InstallCompiler,
+    CheckCompiler,
+    SkipMovies
 };
+
+// macOS: "xcode-select -p" fails until Apple's compiler tools are installed. Elsewhere the
+// shipped compiler is always there.
+bool compiler_tools_present() {
+#ifdef __APPLE__
+    return std::system("xcode-select -p >/dev/null 2>&1") == 0;
+#else
+    return true;
+#endif
+}
 
 struct DialogResult {
     UiAction action;
@@ -103,21 +116,6 @@ void show_startup_error(const std::string& message) {
     SDL_ShowSimpleMessageBox(SDL_MESSAGEBOX_ERROR, "FabStyle", message.c_str(), nullptr);
 }
 
-// Yes/No before the 338 MB download starts: the user consents first (spec: "chiede consenso").
-bool confirm_download(SDL_Window* win) {
-    const SDL_MessageBoxButtonData buttons[] = {
-        {SDL_MESSAGEBOX_BUTTON_RETURNKEY_DEFAULT, 1, "Yes"},
-        {SDL_MESSAGEBOX_BUTTON_ESCAPEKEY_DEFAULT, 0, "No"},
-    };
-    const SDL_MessageBoxData data = {
-        SDL_MESSAGEBOX_INFORMATION, win, "FabStyle",
-        "Download the 338 MB English patch from the author's GitHub release (github.com)?",
-        2, buttons, nullptr};
-    int button = -1;
-    if (!SDL_ShowMessageBox(&data, &button)) return false;
-    return button == 1;
-}
-
 void start_command(App& app, const Command& c) {
     if (c.kind == CommandKind::None) return;
     if (app.proc && app.proc->running()) { app.queued = c; return; }
@@ -127,7 +125,44 @@ void start_command(App& app, const Command& c) {
         app.proc = std::make_unique<ProcessRunner>();
         app.proc_is_game = (cmd.kind == CommandKind::Launch);
         app.proc_cancelled = false;
-        if (app.proc->start(argv)) {
+        // A failed write only leaves Zakuro's previous settings.
+        if (app.proc_is_game) write_zakuro_settings(app.paths.data, app.wiz->config());
+        bool started = false;
+        if (app.proc_is_game) {
+            std::vector<std::string> game_argv = argv;
+#ifdef _WIN32
+            // Not built here (skipped or failed): code the player recompiled in their own Zakuro.
+            wchar_t old[32768];
+            const DWORD n = GetEnvironmentVariableW(L"APPDATA", old, 32768);
+            const bool has_recomp = std::find(argv.begin(), argv.end(), "--recompiled") != argv.end();
+            if (!has_recomp && n > 0 && n < 32768) {
+                const std::filesystem::path recomp = std::filesystem::path(old) / "3dsrecomp";
+                std::error_code ec;
+                if (std::filesystem::exists(recomp / "0004000000071D00.dll", ec)) {
+                    game_argv.push_back("--recompiled");
+                    game_argv.push_back(path_to_utf8(recomp));
+                }
+            }
+#endif
+            // Zakuro reads its settings.toml from the user folder: point it at our own folder for
+            // this child only, so the player's own Zakuro settings stay untouched.
+            started = app.proc->start(game_argv, {}, {zakuro_env(app.paths.data)});
+        } else if (cmd.kind == CommandKind::Recompile) {
+            app.game_log.open(app.paths.data / "logs" / "recompile.log",
+                              "=== 3dsrecomp build: " + path_to_utf8(cmd.path) + " ===");
+#ifdef _WIN32
+            // 3dsrecomp finds its C compiler in PATH: put the shipped llvm-mingw first for this child.
+            const wchar_t* old_path = _wgetenv(L"PATH");
+            std::string path = path_to_utf8(app.paths.cc_bin);
+            if (old_path && *old_path) path += ";" + path_to_utf8(std::filesystem::path(old_path));
+            started = app.proc->start(argv, {}, {{"PATH", path}});
+#else
+            started = app.proc->start(argv);  // macOS: Apple's clang from the Command Line Tools
+#endif
+        } else {
+            started = app.proc->start(argv);
+        }
+        if (started) {
             if (app.proc_is_game) {
                 app.game_log.open(app.paths.data / "logs" / "game.log",
                                   "=== Zakuro launch: " + path_to_utf8(cmd.path) + " ===");
@@ -161,6 +196,13 @@ void pump_process(App& app) {
             continue;
         }
         Progress p;
+        if (app.wiz->active_command() == CommandKind::Recompile) {
+            app.game_log.append(line);
+            if (!parse_recompile_line(line, p)) continue;
+            if (p.progress < 0.0) p.progress = app.wiz->progress().progress;  // plain message: keep the bar
+            app.wiz->on_progress(p);
+            continue;
+        }
         if (parse_progress_line(line, p)) app.wiz->on_progress(p);
     }
     if (!exited) return;
@@ -169,6 +211,10 @@ void pump_process(App& app) {
     app.proc.reset();
     app.proc_is_game = false;
     app.proc_cancelled = false;
+    if (app.game_log.is_open() && !was_game) {
+        app.game_log.append("=== 3dsrecomp exited with code " + std::to_string(code) + " ===");
+        app.game_log.close();
+    }
     if (cancelled) { start_queued(app); return; }  // the wizard already moved on
 
     Command next{};
@@ -190,34 +236,38 @@ void handle_action(App& app, UiAction a) {
             static const SDL_DialogFileFilter f[] = {{"Game dumps", "3ds;cci"}};
             SDL_ShowOpenFileDialog(on_dialog_result, dialog_userdata(a), app.win, f, 1, nullptr, false);
         } break;
-        case UiAction::ChooseFrom:
-        case UiAction::PickPatchFile: {
-            static const SDL_DialogFileFilter f[] = {{"Patch zip", "zip"}};
-            SDL_ShowOpenFileDialog(on_dialog_result, dialog_userdata(UiAction::PickPatchFile),
-                                   app.win, f, 1, nullptr, false);
-        } break;
-        case UiAction::PickPatchFolder:
-            SDL_ShowOpenFolderDialog(on_dialog_result, dialog_userdata(a), app.win, nullptr, false);
-            break;
-        case UiAction::ChooseDownload:
-            if (confirm_download(app.win))
-                start_command(app, app.wiz->on_patch_choice(PatchChoice{PatchKind::Download, {}}));
+        case UiAction::ChooseEnglish:
+            start_command(app, app.wiz->on_language_choice(Language::English));
             break;
         case UiAction::ChooseJapanese:
-            start_command(app, app.wiz->on_patch_choice(PatchChoice{PatchKind::Japanese, {}}));
+            start_command(app, app.wiz->on_language_choice(Language::Japanese));
             break;
         case UiAction::Cancel:
             if (app.proc && app.proc->running()) {
                 app.proc_cancelled = true;
                 app.proc->stop();  // closes the child's stdin; the job is killed after the grace period
             }
-            app.wiz->on_cancel();
+            if (app.wiz->active_command() == CommandKind::Recompile) app.wiz->on_skip_recompile();
+            else app.wiz->on_cancel();
             break;
         case UiAction::Play: start_command(app, app.wiz->on_play()); break;
         case UiAction::OpenSettings: app.settings_open = true; app.settings_tab = SettingsTab::Video; break;
         case UiAction::OpenAbout: app.settings_open = true; app.settings_tab = SettingsTab::About; break;
         case UiAction::Quit: app.quit = true; break;
         case UiAction::Back: start_command(app, app.wiz->start()); break;
+        case UiAction::InstallCompiler:
+#ifdef __APPLE__
+            // Opens Apple's own installer window; we don't wait for it.
+            std::system("xcode-select --install >/dev/null 2>&1 &");
+#endif
+            break;
+        case UiAction::CheckCompiler:
+            app.wiz->set_compiler_available(compiler_tools_present());
+            start_command(app, app.wiz->start());
+            break;
+        case UiAction::SkipMovies:
+            app.wiz->on_skip_recompile();
+            break;
         case UiAction::None: break;
     }
 }
@@ -232,8 +282,6 @@ void dispatch_dialog_results(App& app) {
     for (const DialogResult& r : results) {
         if (r.action == UiAction::PickDump) {
             start_command(app, app.wiz->on_dump_chosen(path_from_utf8(r.path)));
-        } else if (r.action == UiAction::PickPatchFile || r.action == UiAction::PickPatchFolder) {
-            start_command(app, app.wiz->on_patch_choice(PatchChoice{PatchKind::From, path_from_utf8(r.path)}));
         }
     }
 }
@@ -283,7 +331,7 @@ UiAction draw_need_dump(const Wizard& w, const Fonts& f) {
     return act;
 }
 
-UiAction draw_choose_patch(const Wizard& w, const Fonts& f) {
+UiAction draw_choose_language(const Wizard& w, const Fonts& f) {
     header(f, 2);
 
     UiAction act = UiAction::None;
@@ -292,20 +340,14 @@ UiAction draw_choose_patch(const Wizard& w, const Fonts& f) {
 
         if (!w.rom().empty()) dim_wrapped(("Dump: " + path_to_utf8(w.rom())).c_str());
 
-        ImGui::TextUnformatted("English translation");
-        dim_wrapped(
-            "By No-Check9467 (FabStyle-English v0.9.5-beta). 338 MB download from GitHub.");
-
-        if (big_button("Download English patch", -FLT_MIN)) act = UiAction::ChooseDownload;
-        if (soft_button("Use a patch zip I already have...", -FLT_MIN))
-            act = UiAction::ChooseFrom;
-        if (soft_button("Use an extracted patch folder...", -FLT_MIN))
-            act = UiAction::PickPatchFolder;
+        ImGui::TextUnformatted("English");
+        dim_wrapped("The game's text in English, made from your own dump. Included, no download.");
+        if (big_button("Play in English", -FLT_MIN)) act = UiAction::ChooseEnglish;
 
         ImGui::Separator();
 
         ImGui::TextUnformatted("Japanese");
-        dim_wrapped("Play the original game, no download.");
+        dim_wrapped("The original game, as it is.");
         if (soft_button("Play in Japanese", -FLT_MIN)) act = UiAction::ChooseJapanese;
 
         error_text(w.error());
@@ -343,7 +385,10 @@ UiAction draw_progress(const Wizard& w, const Fonts& f) {
 
         if (!w.log_path().empty()) dim_wrapped(("Log: " + path_to_utf8(w.log_path())).c_str());
 
-        if (soft_button("Cancel", -FLT_MIN)) act = UiAction::Cancel;
+        const bool recompiling = w.active_command() == CommandKind::Recompile;
+        if (recompiling) dim_wrapped("You can skip this: the game runs anyway, with slower movies. "
+                                     "FabStyle asks again next time.");
+        if (soft_button(recompiling ? "Skip" : "Cancel", -FLT_MIN)) act = UiAction::Cancel;
     }
     end_card();
     return act;
@@ -403,17 +448,35 @@ UiAction draw_error(const Wizard& w, const Fonts& f) {
     return act;
 }
 
+UiAction draw_need_compiler(const Fonts& f) {
+    header(f, 3);
+
+    UiAction act = UiAction::None;
+    if (begin_card("cc", kCardWidth)) {
+        draw_title(f, "Smooth movies need Apple's compiler tools");
+        dim_wrapped("FabStyle builds the smooth movies once, on your Mac. That needs Apple's "
+                    "free compiler tools. Install them, then press Check again. Or skip: the "
+                    "game runs anyway, with slower movies.");
+        if (big_button("Install compiler tools", -FLT_MIN)) act = UiAction::InstallCompiler;
+        if (soft_button("Check again", -FLT_MIN)) act = UiAction::CheckCompiler;
+        if (soft_button("Skip", -FLT_MIN)) act = UiAction::SkipMovies;
+    }
+    end_card();
+    return act;
+}
+
 UiAction draw_screen(App& app) {
     if (!app.wiz) return UiAction::None;
     if (app.wiz->busy() && app.wiz->state() != LauncherState::Running)
         return draw_progress(*app.wiz, app.fonts);
     switch (app.wiz->state()) {
         case LauncherState::NeedDump:    return draw_need_dump(*app.wiz, app.fonts);
-        case LauncherState::ChoosePatch: return draw_choose_patch(*app.wiz, app.fonts);
+        case LauncherState::ChooseLanguage: return draw_choose_language(*app.wiz, app.fonts);
         case LauncherState::Preparing:   return draw_progress(*app.wiz, app.fonts);
         case LauncherState::Ready:       return draw_home(*app.wiz, app.fonts);
         case LauncherState::Running:     return draw_running(app.fonts);
         case LauncherState::Error:       return draw_error(*app.wiz, app.fonts);
+        case LauncherState::NeedCompiler: return draw_need_compiler(app.fonts);
     }
     return UiAction::None;
 }
@@ -442,12 +505,29 @@ int main(int argc, char** argv) {
     }
 
     auto app = std::make_unique<fab::App>();
+#ifdef __APPLE__
+    // exe_dir is FabStyle.app/Contents/Resources (SDL_GetBasePath inside a bundle).
+    app->paths.python = path_arg("--python", exe_dir / "python" / "bin" / "python3");
+    app->paths.zakuro = path_arg("--zakuro", exe_dir / "zakuro" / "Zakuro.app" / "Contents" / "MacOS" / "zakuro");
+    app->paths.recomp = path_arg("--recomp", exe_dir / "recomp" / "3dsrecomp");
+#else
     app->paths.python = path_arg("--python", exe_dir / "python" / "python.exe");
     app->paths.zakuro = path_arg("--zakuro", exe_dir / "zakuro" / "zakuro.exe");
+#endif
     app->paths.data = dirs.root;
+#ifndef __APPLE__
+    app->paths.recomp = path_arg("--recomp", exe_dir / "recomp" / "3dsrecomp.exe");
+#endif
+    app->paths.cc_bin = path_arg("--cc-bin", exe_dir / "recomp" / "llvm-mingw" / "bin");
     app->config_file = dirs.config_file;
     app->notices_dir = exe_dir;
     app->wiz = std::make_unique<fab::Wizard>(cfg, dirs);
+    {
+        std::error_code ec;
+        // Bump when zakuro.exe or 3dsrecomp.exe change: players rebuild once.
+        if (fs::is_regular_file(app->paths.recomp, ec)) app->wiz->set_recomp_version("zakuro-0.2.33+3dsrecomp-d143f2c");
+        app->wiz->set_compiler_available(fab::compiler_tools_present());
+    }
 
     if (!SDL_Init(SDL_INIT_VIDEO | SDL_INIT_GAMEPAD)) {
         fab::show_startup_error(std::string("SDL_Init failed: ") + SDL_GetError());
@@ -512,9 +592,10 @@ int main(int argc, char** argv) {
             app->settings_tab = app->settings.tab;
             if (r == fab::SettingsResult::Closed || r == fab::SettingsResult::RestartRequired) {
                 app->settings_open = false;
-                // The language may have changed: re-check the patch and cache for the variant now set.
-                if (app->wiz->state() == fab::LauncherState::Ready && !app->wiz->busy())
-                    fab::start_command(*app, app->wiz->start());
+                // The language may have changed: set up the variant now chosen, without asking again.
+                const fab::LauncherState s = app->wiz->state();
+                if ((s == fab::LauncherState::Ready || s == fab::LauncherState::ChooseLanguage) && !app->wiz->busy())
+                    fab::start_command(*app, app->wiz->on_language_changed());
             }
         }
 

@@ -1,0 +1,1740 @@
+{
+ "file": "persondata.bin",
+ "fields": [
+  {
+   "off": "0x80",
+   "src": "0ebd4493",
+   "en": "Meg"
+  },
+  {
+   "off": "0x8d",
+   "src": "42b573c3",
+   "en": "Fabulous Owner"
+  },
+  {
+   "off": "0x130",
+   "src": "0706cf8a",
+   "en": "Jin"
+  },
+  {
+   "off": "0x13d",
+   "src": "29b21024",
+   "en": "Banker"
+  },
+  {
+   "off": "0x1e0",
+   "src": "3e88e887",
+   "en": "Leo"
+  },
+  {
+   "off": "0x1ed",
+   "src": "e42e6795",
+   "en": "Academy Student"
+  },
+  {
+   "off": "0x290",
+   "src": "4bad0def",
+   "en": "Yves"
+  },
+  {
+   "off": "0x29d",
+   "src": "7e7f9f0c",
+   "en": "Fashion Model"
+  },
+  {
+   "off": "0x340",
+   "src": "a1d08dd2",
+   "en": "Akira"
+  },
+  {
+   "off": "0x34d",
+   "src": "85f8bd90",
+   "en": "Hori Clinic Doctor"
+  },
+  {
+   "off": "0x3f0",
+   "src": "d5708909",
+   "en": "Fleming"
+  },
+  {
+   "off": "0x3fd",
+   "src": "bb3394f7",
+   "en": "Academy Professor"
+  },
+  {
+   "off": "0x4a0",
+   "src": "58d5c70d",
+   "en": "George"
+  },
+  {
+   "off": "0x4ad",
+   "src": "d87c8e00",
+   "en": "Entrepreneur"
+  },
+  {
+   "off": "0x550",
+   "src": "35776792",
+   "en": "Rick"
+  },
+  {
+   "off": "0x55d",
+   "src": "94a82726",
+   "en": "Journalist"
+  },
+  {
+   "off": "0x600",
+   "src": "85c4e4ed",
+   "en": "Arisa"
+  },
+  {
+   "off": "0x60d",
+   "src": "918a197b",
+   "en": "Former Shop Owner"
+  },
+  {
+   "off": "0x6b0",
+   "src": "3d7114a2",
+   "en": "Mari"
+  },
+  {
+   "off": "0x6bd",
+   "src": "ee426245",
+   "en": "Fabulous Clerk"
+  },
+  {
+   "off": "0x760",
+   "src": "de3f58a1",
+   "en": "Naomi"
+  },
+  {
+   "off": "0x76d",
+   "src": "e42e6795",
+   "en": "Academy Student"
+  },
+  {
+   "off": "0x810",
+   "src": "8df99cd4",
+   "en": "Yumiko"
+  },
+  {
+   "off": "0x81d",
+   "src": "82cd284c",
+   "en": "U&A Owner"
+  },
+  {
+   "off": "0x8c0",
+   "src": "9e49b89a",
+   "en": "Suezou"
+  },
+  {
+   "off": "0x8cd",
+   "src": "809cb27e",
+   "en": "G Fashion Owner"
+  },
+  {
+   "off": "0x970",
+   "src": "968cf5a0",
+   "en": "Yoshikuni"
+  },
+  {
+   "off": "0x97d",
+   "src": "7b27bc5a",
+   "en": "Company President"
+  },
+  {
+   "off": "0xa20",
+   "src": "325644e6",
+   "en": "Hekiru"
+  },
+  {
+   "off": "0xa2d",
+   "src": "9f84bbab",
+   "en": "Shop Owner"
+  },
+  {
+   "off": "0xad0",
+   "src": "897c92cb",
+   "en": "Moe"
+  },
+  {
+   "off": "0xadd",
+   "src": "9f84bbab",
+   "en": "Shop Owner"
+  },
+  {
+   "off": "0xb80",
+   "src": "895b2e54",
+   "en": "Minori"
+  },
+  {
+   "off": "0xb8d",
+   "src": "9f84bbab",
+   "en": "Shop Owner"
+  },
+  {
+   "off": "0xc30",
+   "src": "4203dd8c",
+   "en": "Hiromi"
+  },
+  {
+   "off": "0xc3d",
+   "src": "9f84bbab",
+   "en": "Shop Owner"
+  },
+  {
+   "off": "0xce0",
+   "src": "4d8dda9f",
+   "en": "Rinko"
+  },
+  {
+   "off": "0xced",
+   "src": "9f84bbab",
+   "en": "Shop Owner"
+  },
+  {
+   "off": "0xd90",
+   "src": "d1830eea",
+   "en": "Jasmine"
+  },
+  {
+   "off": "0xd9d",
+   "src": "9f84bbab",
+   "en": "Shop Owner"
+  },
+  {
+   "off": "0xe40",
+   "src": "1f8181f1",
+   "en": "Kayo"
+  },
+  {
+   "off": "0xe4d",
+   "src": "9f84bbab",
+   "en": "Shop Owner"
+  },
+  {
+   "off": "0xef0",
+   "src": "7e3cd78e",
+   "en": "Tsubasa"
+  },
+  {
+   "off": "0xefd",
+   "src": "e0a951c7",
+   "en": "Sirius Owner"
+  },
+  {
+   "off": "0xfa0",
+   "src": "918b94d4",
+   "en": "Saya"
+  },
+  {
+   "off": "0xfad",
+   "src": "f285a2cc",
+   "en": "Gelpin Owner"
+  },
+  {
+   "off": "0x1050",
+   "src": "c9820750",
+   "en": "Haruki"
+  },
+  {
+   "off": "0x105d",
+   "src": "9f84bbab",
+   "en": "Shop Owner"
+  },
+  {
+   "off": "0x1100",
+   "src": "ad0a61e2",
+   "en": "Suzu"
+  },
+  {
+   "off": "0x110d",
+   "src": "9f84bbab",
+   "en": "Shop Owner"
+  },
+  {
+   "off": "0x11b0",
+   "src": "77ac9347",
+   "en": "Kate"
+  },
+  {
+   "off": "0x11bd",
+   "src": "9f84bbab",
+   "en": "Shop Owner"
+  },
+  {
+   "off": "0x1260",
+   "src": "7433a1e8",
+   "en": "Maki"
+  },
+  {
+   "off": "0x126d",
+   "src": "9f84bbab",
+   "en": "Shop Owner"
+  },
+  {
+   "off": "0x1310",
+   "src": "0c0b9c76",
+   "en": "Nanako"
+  },
+  {
+   "off": "0x131d",
+   "src": "9f84bbab",
+   "en": "Shop Owner"
+  },
+  {
+   "off": "0x13c0",
+   "src": "d387d592",
+   "en": "Wakana"
+  },
+  {
+   "off": "0x13cd",
+   "src": "9f84bbab",
+   "en": "Shop Owner"
+  },
+  {
+   "off": "0x1470",
+   "src": "a12ff415",
+   "en": "Yayoi"
+  },
+  {
+   "off": "0x147d",
+   "src": "4e1d7b08",
+   "en": "Pepel Owner"
+  },
+  {
+   "off": "0x1520",
+   "src": "911a9ee1",
+   "en": "Betty"
+  },
+  {
+   "off": "0x152d",
+   "src": "2d13f0ce",
+   "en": "V Owner"
+  },
+  {
+   "off": "0x15d0",
+   "src": "0d6ad98e",
+   "en": "Terumi"
+  },
+  {
+   "off": "0x15dd",
+   "src": "9f84bbab",
+   "en": "Shop Owner"
+  },
+  {
+   "off": "0x1680",
+   "src": "b7df7413",
+   "en": "Kazuha"
+  },
+  {
+   "off": "0x168d",
+   "src": "9f84bbab",
+   "en": "Shop Owner"
+  },
+  {
+   "off": "0x1730",
+   "src": "9f482bd8",
+   "en": "Chelsea"
+  },
+  {
+   "off": "0x173d",
+   "src": "9f84bbab",
+   "en": "Shop Owner"
+  },
+  {
+   "off": "0x17e0",
+   "src": "1e151590",
+   "en": "Sora"
+  },
+  {
+   "off": "0x17ed",
+   "src": "9f84bbab",
+   "en": "Shop Owner"
+  },
+  {
+   "off": "0x1890",
+   "src": "0a817c18",
+   "en": "Kozue"
+  },
+  {
+   "off": "0x189d",
+   "src": "9f84bbab",
+   "en": "Shop Owner"
+  },
+  {
+   "off": "0x1940",
+   "src": "8c6e86f3",
+   "en": "Yuka"
+  },
+  {
+   "off": "0x194d",
+   "src": "9f84bbab",
+   "en": "Shop Owner"
+  },
+  {
+   "off": "0x19f0",
+   "src": "4dc50156",
+   "en": "Ryo"
+  },
+  {
+   "off": "0x19fd",
+   "src": "9f84bbab",
+   "en": "Shop Owner"
+  },
+  {
+   "off": "0x1aa0",
+   "src": "43b3e8f0",
+   "en": "Luna"
+  },
+  {
+   "off": "0x1aad",
+   "src": "8b3d3c92",
+   "en": "Hikari Owner"
+  },
+  {
+   "off": "0x1b50",
+   "src": "72887988",
+   "en": "Fumie"
+  },
+  {
+   "off": "0x1b5d",
+   "src": "9f84bbab",
+   "en": "Shop Owner"
+  },
+  {
+   "off": "0x1c00",
+   "src": "798b0f9b",
+   "en": "Tony"
+  },
+  {
+   "off": "0x1c0d",
+   "src": "9f84bbab",
+   "en": "Shop Owner"
+  },
+  {
+   "off": "0x1cb0",
+   "src": "533426fc",
+   "en": "Takana"
+  },
+  {
+   "off": "0x1cbd",
+   "src": "9f84bbab",
+   "en": "Shop Owner"
+  },
+  {
+   "off": "0x1d60",
+   "src": "e33f95d9",
+   "en": "Matilda"
+  },
+  {
+   "off": "0x1d6d",
+   "src": "9f84bbab",
+   "en": "Shop Owner"
+  },
+  {
+   "off": "0x1e10",
+   "src": "92d651be",
+   "en": "Kirari"
+  },
+  {
+   "off": "0x1e1d",
+   "src": "9f84bbab",
+   "en": "Shop Owner"
+  },
+  {
+   "off": "0x1ec0",
+   "src": "b0d1637b",
+   "en": "Sato"
+  },
+  {
+   "off": "0x1ecd",
+   "src": "9f84bbab",
+   "en": "Shop Owner"
+  },
+  {
+   "off": "0x1f70",
+   "src": "1556c286",
+   "en": "Miyabi"
+  },
+  {
+   "off": "0x1f7d",
+   "src": "9f84bbab",
+   "en": "Shop Owner"
+  },
+  {
+   "off": "0x2020",
+   "src": "9159644c",
+   "en": "Ekko"
+  },
+  {
+   "off": "0x202d",
+   "src": "b953f227",
+   "en": "Zaida Owner"
+  },
+  {
+   "off": "0x20d0",
+   "src": "b8a71fb1",
+   "en": "Extra 28"
+  },
+  {
+   "off": "0x2180",
+   "src": "a4b51c02",
+   "en": "Extra 29"
+  },
+  {
+   "off": "0x2230",
+   "src": "2bebd72c",
+   "en": "Extra 30"
+  },
+  {
+   "off": "0x2390",
+   "src": "a4f2ff80",
+   "en": "Mayu"
+  },
+  {
+   "off": "0x239d",
+   "src": "1454ea14",
+   "en": "Top Artist"
+  },
+  {
+   "off": "0x2440",
+   "src": "77cb42dd",
+   "en": "Nozomi"
+  },
+  {
+   "off": "0x244d",
+   "src": "fc81d14f",
+   "en": "College Student"
+  },
+  {
+   "off": "0x24f0",
+   "src": "4e2950f7",
+   "en": "Maria"
+  },
+  {
+   "off": "0x24fd",
+   "src": "06efc9b3",
+   "en": "Club Hostess"
+  },
+  {
+   "off": "0x25a0",
+   "src": "faaffcff",
+   "en": "Coco"
+  },
+  {
+   "off": "0x25ad",
+   "src": "f1e1dc88",
+   "en": "High Schooler"
+  },
+  {
+   "off": "0x2650",
+   "src": "5c5a2adb",
+   "en": "Ran"
+  },
+  {
+   "off": "0x265d",
+   "src": "7b27bc5a",
+   "en": "Company President"
+  },
+  {
+   "off": "0x2700",
+   "src": "35fadaf2",
+   "en": "Sachiko"
+  },
+  {
+   "off": "0x270d",
+   "src": "cbb1a060",
+   "en": "Ad Agent"
+  },
+  {
+   "off": "0x27b0",
+   "src": "90c5e5db",
+   "en": "Ellie"
+  },
+  {
+   "off": "0x27bd",
+   "src": "1bedbe6c",
+   "en": "Model"
+  },
+  {
+   "off": "0x2860",
+   "src": "62f69357",
+   "en": "Bella"
+  },
+  {
+   "off": "0x286d",
+   "src": "132730a6",
+   "en": "Fashion Critic"
+  },
+  {
+   "off": "0x2910",
+   "src": "d3cd3e79",
+   "en": "Minako"
+  },
+  {
+   "off": "0x291d",
+   "src": "1bedbe6c",
+   "en": "Model"
+  },
+  {
+   "off": "0x29c0",
+   "src": "2a04dd2c",
+   "en": "Emi"
+  },
+  {
+   "off": "0x29cd",
+   "src": "9686e27e",
+   "en": "Furniture Designer"
+  },
+  {
+   "off": "0x2a70",
+   "src": "503a68eb",
+   "en": "Sakura"
+  },
+  {
+   "off": "0x2a7d",
+   "src": "e6953ccd",
+   "en": "DJ"
+  },
+  {
+   "off": "0x2b20",
+   "src": "c089b359",
+   "en": "Saki"
+  },
+  {
+   "off": "0x2b2d",
+   "src": "d8f4ecdb",
+   "en": "Helps at Home"
+  },
+  {
+   "off": "0x2bd0",
+   "src": "4c181016",
+   "en": "Karen"
+  },
+  {
+   "off": "0x2bdd",
+   "src": "1bedbe6c",
+   "en": "Model"
+  },
+  {
+   "off": "0x2c80",
+   "src": "641cdd05",
+   "en": "Junko"
+  },
+  {
+   "off": "0x2c8d",
+   "src": "71ad1e89",
+   "en": "Architect"
+  },
+  {
+   "off": "0x2d30",
+   "src": "20257f85",
+   "en": "Cathy"
+  },
+  {
+   "off": "0x2d3d",
+   "src": "4a2de1e1",
+   "en": "Ranch Owner"
+  },
+  {
+   "off": "0x2de0",
+   "src": "05ec60bd",
+   "en": "Sayaka"
+  },
+  {
+   "off": "0x2ded",
+   "src": "67eb574e",
+   "en": "Opera Singer"
+  },
+  {
+   "off": "0x2e90",
+   "src": "3e167c3f",
+   "en": "Sara"
+  },
+  {
+   "off": "0x2e9d",
+   "src": "a021ed05",
+   "en": "Editor-in-Chief"
+  },
+  {
+   "off": "0x2f40",
+   "src": "e48539f6",
+   "en": "Asuka"
+  },
+  {
+   "off": "0x2f4d",
+   "src": "2a4c4e5f",
+   "en": "Guitarist"
+  },
+  {
+   "off": "0x2ff0",
+   "src": "bad20c78",
+   "en": "Noel"
+  },
+  {
+   "off": "0x2ffd",
+   "src": "2dd5a128",
+   "en": "Fortune Teller"
+  },
+  {
+   "off": "0x30a0",
+   "src": "40ba3e0b",
+   "en": "Mitsuki"
+  },
+  {
+   "off": "0x30ad",
+   "src": "78cc10d1",
+   "en": "Announcer"
+  },
+  {
+   "off": "0x3150",
+   "src": "8c312994",
+   "en": "Airi"
+  },
+  {
+   "off": "0x315d",
+   "src": "d80c93a5",
+   "en": "Sommelier"
+  },
+  {
+   "off": "0x3200",
+   "src": "3331c5a6",
+   "en": "Yuki"
+  },
+  {
+   "off": "0x320d",
+   "src": "313bf38d",
+   "en": "Sales Rep"
+  },
+  {
+   "off": "0x32b0",
+   "src": "576617fe",
+   "en": "Manami"
+  },
+  {
+   "off": "0x32bd",
+   "src": "5741f672",
+   "en": "Newspaper Reporter"
+  },
+  {
+   "off": "0x3360",
+   "src": "e4985445",
+   "en": "Tomoyo"
+  },
+  {
+   "off": "0x336d",
+   "src": "fbc88f95",
+   "en": "Illustrator"
+  },
+  {
+   "off": "0x3410",
+   "src": "c7e37340",
+   "en": "Leona"
+  },
+  {
+   "off": "0x341d",
+   "src": "07138082",
+   "en": "Race Queen"
+  },
+  {
+   "off": "0x34c0",
+   "src": "7101a9d7",
+   "en": "Akane"
+  },
+  {
+   "off": "0x34cd",
+   "src": "fd0744b9",
+   "en": "Pro Surfer"
+  },
+  {
+   "off": "0x3570",
+   "src": "60ef576d",
+   "en": "Satsuki"
+  },
+  {
+   "off": "0x357d",
+   "src": "ff26a892",
+   "en": "Jockey"
+  },
+  {
+   "off": "0x3620",
+   "src": "499154e3",
+   "en": "Kaoru"
+  },
+  {
+   "off": "0x362d",
+   "src": "fc97d5e3",
+   "en": "Esthetician"
+  },
+  {
+   "off": "0x36d0",
+   "src": "1a994d06",
+   "en": "Mako"
+  },
+  {
+   "off": "0x36dd",
+   "src": "02429610",
+   "en": "Hairdresser"
+  },
+  {
+   "off": "0x3780",
+   "src": "de3f58a1",
+   "en": "Naomi"
+  },
+  {
+   "off": "0x378d",
+   "src": "e42e6795",
+   "en": "Academy Student"
+  },
+  {
+   "off": "0x3830",
+   "src": "5345237f",
+   "en": "Rei"
+  },
+  {
+   "off": "0x383d",
+   "src": "63ef2483",
+   "en": "Finance Trader"
+  },
+  {
+   "off": "0x38e0",
+   "src": "719fa91d",
+   "en": "Ange"
+  },
+  {
+   "off": "0x38ed",
+   "src": "9a02657a",
+   "en": "Housewife"
+  },
+  {
+   "off": "0x3990",
+   "src": "e58d6eca",
+   "en": "Yulia"
+  },
+  {
+   "off": "0x399d",
+   "src": "ad970cda",
+   "en": "Cabaret Hostess"
+  },
+  {
+   "off": "0x3a40",
+   "src": "ac5d528b",
+   "en": "Rina"
+  },
+  {
+   "off": "0x3a4d",
+   "src": "0f0323c0",
+   "en": "Tennis Player"
+  },
+  {
+   "off": "0x3af0",
+   "src": "09950050",
+   "en": "Yoshino"
+  },
+  {
+   "off": "0x3afd",
+   "src": "9a02657a",
+   "en": "Housewife"
+  },
+  {
+   "off": "0x3ba0",
+   "src": "5ea4d287",
+   "en": "Mirei"
+  },
+  {
+   "off": "0x3bad",
+   "src": "ca8217ce",
+   "en": "Tea Ceremony Master"
+  },
+  {
+   "off": "0x3c50",
+   "src": "46e1569c",
+   "en": "Aki"
+  },
+  {
+   "off": "0x3c5d",
+   "src": "ce1c48e5",
+   "en": "Waitress"
+  },
+  {
+   "off": "0x3d00",
+   "src": "584ca834",
+   "en": "Seira"
+  },
+  {
+   "off": "0x3d0d",
+   "src": "8fe9e3e5",
+   "en": "Writer"
+  },
+  {
+   "off": "0x3db0",
+   "src": "50d3a209",
+   "en": "Yasuko"
+  },
+  {
+   "off": "0x3dbd",
+   "src": "6d25aff4",
+   "en": "Ryotei Proprietress"
+  },
+  {
+   "off": "0x3e60",
+   "src": "da22ba00",
+   "en": "Ruri"
+  },
+  {
+   "off": "0x3e6d",
+   "src": "31915483",
+   "en": "Chef"
+  },
+  {
+   "off": "0x3f10",
+   "src": "305a55e7",
+   "en": "Aoi"
+  },
+  {
+   "off": "0x3f1d",
+   "src": "18815bb8",
+   "en": "Librarian"
+  },
+  {
+   "off": "0x3fc0",
+   "src": "b14fb3fa",
+   "en": "Kazumi"
+  },
+  {
+   "off": "0x3fcd",
+   "src": "8087274d",
+   "en": "Flight Attendant"
+  },
+  {
+   "off": "0x4070",
+   "src": "2a7b64ec",
+   "en": "Noriko"
+  },
+  {
+   "off": "0x407d",
+   "src": "1d68faad",
+   "en": "Receptionist"
+  },
+  {
+   "off": "0x4120",
+   "src": "c9ed91a8",
+   "en": "Himeko"
+  },
+  {
+   "off": "0x412d",
+   "src": "aebe9316",
+   "en": "Pet Groomer"
+  },
+  {
+   "off": "0x41d0",
+   "src": "ee2c2966",
+   "en": "Chisa"
+  },
+  {
+   "off": "0x41dd",
+   "src": "e42e6795",
+   "en": "Academy Student"
+  },
+  {
+   "off": "0x4280",
+   "src": "7a2aa7d6",
+   "en": "Miho"
+  },
+  {
+   "off": "0x428d",
+   "src": "e42e6795",
+   "en": "Academy Student"
+  },
+  {
+   "off": "0x4330",
+   "src": "dff5ee3d",
+   "en": "Mami"
+  },
+  {
+   "off": "0x433d",
+   "src": "d98521a5",
+   "en": "Nursery Teacher"
+  },
+  {
+   "off": "0x43e0",
+   "src": "d573bdd8",
+   "en": "Midori"
+  },
+  {
+   "off": "0x43ed",
+   "src": "fc81d14f",
+   "en": "College Student"
+  },
+  {
+   "off": "0x4490",
+   "src": "cc4e3362",
+   "en": "Hana"
+  },
+  {
+   "off": "0x449d",
+   "src": "873b4d12",
+   "en": "Web Designer"
+  },
+  {
+   "off": "0x4540",
+   "src": "3f92ac0d",
+   "en": "Chigusa"
+  },
+  {
+   "off": "0x454d",
+   "src": "4f969139",
+   "en": "ER Surgeon"
+  },
+  {
+   "off": "0x45f0",
+   "src": "d7ced3d0",
+   "en": "Izumi"
+  },
+  {
+   "off": "0x45fd",
+   "src": "73d70dbf",
+   "en": "Bus Guide"
+  },
+  {
+   "off": "0x46a0",
+   "src": "5858b8ff",
+   "en": "Chie"
+  },
+  {
+   "off": "0x46ad",
+   "src": "e42e6795",
+   "en": "Academy Student"
+  },
+  {
+   "off": "0x4750",
+   "src": "dcf47a85",
+   "en": "Sonoko"
+  },
+  {
+   "off": "0x475d",
+   "src": "d69cbbdb",
+   "en": "Cinema Clerk"
+  },
+  {
+   "off": "0x4800",
+   "src": "7652ead7",
+   "en": "Kimi"
+  },
+  {
+   "off": "0x480d",
+   "src": "4f4d6c41",
+   "en": "Insurance Clerk"
+  },
+  {
+   "off": "0x48b0",
+   "src": "a5f39878",
+   "en": "Chihiro"
+  },
+  {
+   "off": "0x48bd",
+   "src": "4f4d6c41",
+   "en": "Insurance Clerk"
+  },
+  {
+   "off": "0x4960",
+   "src": "c5fb01c2",
+   "en": "Aya"
+  },
+  {
+   "off": "0x496d",
+   "src": "0c610e23",
+   "en": "Aromatherapist"
+  },
+  {
+   "off": "0x4a10",
+   "src": "938687c8",
+   "en": "Sanae"
+  },
+  {
+   "off": "0x4a1d",
+   "src": "8e6f45cc",
+   "en": "Copywriter"
+  },
+  {
+   "off": "0x4ac0",
+   "src": "612b5d29",
+   "en": "Yoko"
+  },
+  {
+   "off": "0x4acd",
+   "src": "82397327",
+   "en": "Photographer"
+  },
+  {
+   "off": "0x4b70",
+   "src": "68a956e3",
+   "en": "Kana"
+  },
+  {
+   "off": "0x4b7d",
+   "src": "d7492c58",
+   "en": "Counselor"
+  },
+  {
+   "off": "0x4c20",
+   "src": "b5cd6f44",
+   "en": "Haruka"
+  },
+  {
+   "off": "0x4c2d",
+   "src": "0e8bd514",
+   "en": "Lawyer"
+  },
+  {
+   "off": "0x4cd0",
+   "src": "b2609492",
+   "en": "Rie"
+  },
+  {
+   "off": "0x4cdd",
+   "src": "9a45c8d5",
+   "en": "Choreographer"
+  },
+  {
+   "off": "0x4d80",
+   "src": "aaccaf7f",
+   "en": "Kyoko"
+  },
+  {
+   "off": "0x4d8d",
+   "src": "541c3be7",
+   "en": "Jewelry Buyer"
+  },
+  {
+   "off": "0x4e30",
+   "src": "92e01c8c",
+   "en": "Yukari"
+  },
+  {
+   "off": "0x4e3d",
+   "src": "ac8417aa",
+   "en": "Securities Analyst"
+  },
+  {
+   "off": "0x4ee0",
+   "src": "47de92bd",
+   "en": "Senri"
+  },
+  {
+   "off": "0x4eed",
+   "src": "e42e6795",
+   "en": "Academy Student"
+  },
+  {
+   "off": "0x4f90",
+   "src": "4a319ca6",
+   "en": "Urara"
+  },
+  {
+   "off": "0x4f9d",
+   "src": "cfb913db",
+   "en": "Manga Artist"
+  },
+  {
+   "off": "0x5040",
+   "src": "659c6a19",
+   "en": "Saori"
+  },
+  {
+   "off": "0x504d",
+   "src": "4030f029",
+   "en": "Consultant"
+  },
+  {
+   "off": "0x50f0",
+   "src": "a1271074",
+   "en": "Sumire"
+  },
+  {
+   "off": "0x50fd",
+   "src": "f96a43d0",
+   "en": "Freelance Writer"
+  },
+  {
+   "off": "0x51a0",
+   "src": "c7fc8eec",
+   "en": "Natsu"
+  },
+  {
+   "off": "0x51ad",
+   "src": "e42e6795",
+   "en": "Academy Student"
+  },
+  {
+   "off": "0x5250",
+   "src": "545f506d",
+   "en": "Honoka"
+  },
+  {
+   "off": "0x525d",
+   "src": "f775e4b2",
+   "en": "Curator"
+  },
+  {
+   "off": "0x5300",
+   "src": "c7feeda5",
+   "en": "Hitomi"
+  },
+  {
+   "off": "0x530d",
+   "src": "a8276eed",
+   "en": "Pastry Chef"
+  },
+  {
+   "off": "0x53b0",
+   "src": "e8072399",
+   "en": "Momoka"
+  },
+  {
+   "off": "0x53bd",
+   "src": "684e139d",
+   "en": "Office Clerk"
+  },
+  {
+   "off": "0x5460",
+   "src": "ecc49d8d",
+   "en": "Ichiko"
+  },
+  {
+   "off": "0x546d",
+   "src": "5de73f57",
+   "en": "Police Officer"
+  },
+  {
+   "off": "0x5510",
+   "src": "257d5de5",
+   "en": "Yui"
+  },
+  {
+   "off": "0x551d",
+   "src": "f1e1dc88",
+   "en": "High Schooler"
+  },
+  {
+   "off": "0x55c0",
+   "src": "58466a94",
+   "en": "Akiho"
+  },
+  {
+   "off": "0x55cd",
+   "src": "ec712f2f",
+   "en": "Asst. Director"
+  },
+  {
+   "off": "0x5670",
+   "src": "d57c23f4",
+   "en": "Itsuki"
+  },
+  {
+   "off": "0x567d",
+   "src": "c1dcd5c9",
+   "en": "Grad Student"
+  },
+  {
+   "off": "0x5720",
+   "src": "a13b7bdb",
+   "en": "Tamaki"
+  },
+  {
+   "off": "0x572d",
+   "src": "546f5b74",
+   "en": "Pharmacist"
+  },
+  {
+   "off": "0x57d0",
+   "src": "9c4e9209",
+   "en": "Shizuka"
+  },
+  {
+   "off": "0x57dd",
+   "src": "df5b481b",
+   "en": "Home Care Aide"
+  },
+  {
+   "off": "0x5880",
+   "src": "e37d601f",
+   "en": "Chloe"
+  },
+  {
+   "off": "0x588d",
+   "src": "098cd271",
+   "en": "Restaurant Owner"
+  },
+  {
+   "off": "0x5930",
+   "src": "cd8efefb",
+   "en": "Maika"
+  },
+  {
+   "off": "0x593d",
+   "src": "64d67731",
+   "en": "Game Planner"
+  },
+  {
+   "off": "0x59e0",
+   "src": "c12d83d7",
+   "en": "Riho"
+  },
+  {
+   "off": "0x59ed",
+   "src": "31915483",
+   "en": "Chef"
+  },
+  {
+   "off": "0x5a90",
+   "src": "d4c291ac",
+   "en": "Yuri"
+  },
+  {
+   "off": "0x5a9d",
+   "src": "a8a3307f",
+   "en": "Convenience Clerk"
+  },
+  {
+   "off": "0x5b40",
+   "src": "98359210",
+   "en": "Hinano"
+  },
+  {
+   "off": "0x5b4d",
+   "src": "476cf04c",
+   "en": "Grade School Teacher"
+  },
+  {
+   "off": "0x5bf0",
+   "src": "629d5421",
+   "en": "Kaho"
+  },
+  {
+   "off": "0x5bfd",
+   "src": "1309a324",
+   "en": "Cafe Staff"
+  },
+  {
+   "off": "0x5ca0",
+   "src": "f17ca7bd",
+   "en": "Nene"
+  },
+  {
+   "off": "0x5cad",
+   "src": "831fb358",
+   "en": "Care Worker"
+  },
+  {
+   "off": "0x5d50",
+   "src": "b81886b9",
+   "en": "Hikari"
+  },
+  {
+   "off": "0x5d5d",
+   "src": "c83e42bb",
+   "en": "CG Designer"
+  },
+  {
+   "off": "0x5e00",
+   "src": "f3dbbc30",
+   "en": "Miyu"
+  },
+  {
+   "off": "0x5e0d",
+   "src": "8891545f",
+   "en": "Part-Timer"
+  },
+  {
+   "off": "0x5eb0",
+   "src": "c1d76c79",
+   "en": "Kumi"
+  },
+  {
+   "off": "0x5ebd",
+   "src": "fdf73231",
+   "en": "Nurse"
+  },
+  {
+   "off": "0x5f60",
+   "src": "1e52ed43",
+   "en": "Mio"
+  },
+  {
+   "off": "0x5f6d",
+   "src": "20cf139d",
+   "en": "Instructor"
+  },
+  {
+   "off": "0x6010",
+   "src": "e9bcfb45",
+   "en": "Nagisa"
+  },
+  {
+   "off": "0x601d",
+   "src": "e77ced4f",
+   "en": "Shogi Player"
+  },
+  {
+   "off": "0x60c0",
+   "src": "4762dbdc",
+   "en": "Risa"
+  },
+  {
+   "off": "0x60cd",
+   "src": "7b100852",
+   "en": "Accountant"
+  },
+  {
+   "off": "0x6170",
+   "src": "d47b4547",
+   "en": "Masako"
+  },
+  {
+   "off": "0x617d",
+   "src": "89bd95d7",
+   "en": "Pianist"
+  },
+  {
+   "off": "0x6220",
+   "src": "12e7bde7",
+   "en": "Barbara"
+  },
+  {
+   "off": "0x622d",
+   "src": "7b27bc5a",
+   "en": "Company President"
+  },
+  {
+   "off": "0x62d0",
+   "src": "458b51b3",
+   "en": "Yuzu"
+  },
+  {
+   "off": "0x62dd",
+   "src": "9376c48b",
+   "en": "Blogger"
+  },
+  {
+   "off": "0x6380",
+   "src": "e373d041",
+   "en": "Madoka"
+  },
+  {
+   "off": "0x638d",
+   "src": "3d655e75",
+   "en": "Prosecutor"
+  },
+  {
+   "off": "0x6430",
+   "src": "37ccbd3b",
+   "en": "Rika"
+  },
+  {
+   "off": "0x643d",
+   "src": "5c3880ec",
+   "en": "Dentist"
+  },
+  {
+   "off": "0x64e0",
+   "src": "630d17de",
+   "en": "Erika"
+  },
+  {
+   "off": "0x64ed",
+   "src": "cacb0e49",
+   "en": "Spa Owner"
+  },
+  {
+   "off": "0x6590",
+   "src": "4c8caa1a",
+   "en": "Layla"
+  },
+  {
+   "off": "0x659d",
+   "src": "a7cbb630",
+   "en": "Food Researcher"
+  },
+  {
+   "off": "0x6640",
+   "src": "466dcdcb",
+   "en": "Mika"
+  },
+  {
+   "off": "0x664d",
+   "src": "4eb581bd",
+   "en": "Stylist"
+  },
+  {
+   "off": "0x66f0",
+   "src": "666022dd",
+   "en": "Kei"
+  },
+  {
+   "off": "0x66fd",
+   "src": "ee700128",
+   "en": "Cafe Owner"
+  },
+  {
+   "off": "0x67a0",
+   "src": "a08a0f1f",
+   "en": "Romi"
+  },
+  {
+   "off": "0x67ad",
+   "src": "f1e1dc88",
+   "en": "High Schooler"
+  },
+  {
+   "off": "0x6850",
+   "src": "dbbdd080",
+   "en": "Misao"
+  },
+  {
+   "off": "0x685d",
+   "src": "a77b45a4",
+   "en": "Engineer"
+  },
+  {
+   "off": "0x6900",
+   "src": "9cdb9d70",
+   "en": "Rui"
+  },
+  {
+   "off": "0x690d",
+   "src": "e42e6795",
+   "en": "Academy Student"
+  },
+  {
+   "off": "0x69b0",
+   "src": "04451385",
+   "en": "Azusa"
+  },
+  {
+   "off": "0x69bd",
+   "src": "cd2a029f",
+   "en": "Nail Artist"
+  },
+  {
+   "off": "0x6a60",
+   "src": "58466a94",
+   "en": "Akiho"
+  },
+  {
+   "off": "0x6a6d",
+   "src": "9a02657a",
+   "en": "Housewife"
+  },
+  {
+   "off": "0x6b10",
+   "src": "c7feeda5",
+   "en": "Hitomi"
+  },
+  {
+   "off": "0x6b1d",
+   "src": "a8276eed",
+   "en": "Pastry Chef"
+  },
+  {
+   "off": "0x6bc0",
+   "src": "faaffcff",
+   "en": "Coco"
+  },
+  {
+   "off": "0x6bcd",
+   "src": "12031480",
+   "en": "Idol"
+  },
+  {
+   "off": "0x6c70",
+   "src": "f3dbbc30",
+   "en": "Miyu"
+  },
+  {
+   "off": "0x6c7d",
+   "src": "8891545f",
+   "en": "Part-Timer"
+  },
+  {
+   "off": "0x6d20",
+   "src": "576617fe",
+   "en": "Manami"
+  },
+  {
+   "off": "0x6d2d",
+   "src": "5741f672",
+   "en": "Newspaper Reporter"
+  },
+  {
+   "off": "0x6dd0",
+   "src": "a13b7bdb",
+   "en": "Tamaki"
+  },
+  {
+   "off": "0x6ddd",
+   "src": "546f5b74",
+   "en": "Pharmacist"
+  },
+  {
+   "off": "0x6e80",
+   "src": "e37d601f",
+   "en": "Chloe"
+  },
+  {
+   "off": "0x6e8d",
+   "src": "098cd271",
+   "en": "Restaurant Owner"
+  },
+  {
+   "off": "0x6f30",
+   "src": "503a68eb",
+   "en": "Sakura"
+  },
+  {
+   "off": "0x6f3d",
+   "src": "e6953ccd",
+   "en": "DJ"
+  },
+  {
+   "off": "0x6fe0",
+   "src": "c089b359",
+   "en": "Saki"
+  },
+  {
+   "off": "0x6fed",
+   "src": "d8f4ecdb",
+   "en": "Helps at Home"
+  },
+  {
+   "off": "0x7090",
+   "src": "659c6a19",
+   "en": "Saori"
+  },
+  {
+   "off": "0x709d",
+   "src": "4030f029",
+   "en": "Consultant"
+  },
+  {
+   "off": "0x7140",
+   "src": "5ea4d287",
+   "en": "Mirei"
+  },
+  {
+   "off": "0x714d",
+   "src": "fa6e4fbe",
+   "en": "Hotel Owner"
+  },
+  {
+   "off": "0x71f0",
+   "src": "b5cd6f44",
+   "en": "Haruka"
+  },
+  {
+   "off": "0x71fd",
+   "src": "0e8bd514",
+   "en": "Lawyer"
+  },
+  {
+   "off": "0x72a0",
+   "src": "4762dbdc",
+   "en": "Risa"
+  },
+  {
+   "off": "0x72ad",
+   "src": "7b100852",
+   "en": "Accountant"
+  },
+  {
+   "off": "0x7350",
+   "src": "918b94d4",
+   "en": "Saya"
+  },
+  {
+   "off": "0x735d",
+   "src": "9f84bbab",
+   "en": "Shop Owner"
+  },
+  {
+   "off": "0x7400",
+   "src": "d47b4547",
+   "en": "Masako"
+  },
+  {
+   "off": "0x740d",
+   "src": "89bd95d7",
+   "en": "Pianist"
+  },
+  {
+   "off": "0x74b0",
+   "src": "3d7114a2",
+   "en": "Mari"
+  },
+  {
+   "off": "0x74bd",
+   "src": "d60c836c",
+   "en": "Mari Tachibana"
+  },
+  {
+   "off": "0x7560",
+   "src": "3d7114a2",
+   "en": "Mari"
+  },
+  {
+   "off": "0x756d",
+   "src": "d60c836c",
+   "en": "Mari Tachibana"
+  },
+  {
+   "off": "0x7610",
+   "src": "3d7114a2",
+   "en": "Mari"
+  },
+  {
+   "off": "0x761d",
+   "src": "d60c836c",
+   "en": "Mari Tachibana"
+  },
+  {
+   "off": "0x76c0",
+   "src": "75371810",
+   "en": "Mary"
+  },
+  {
+   "off": "0x76cd",
+   "src": "1759298b",
+   "en": "Aristocrat"
+  },
+  {
+   "off": "0x7770",
+   "src": "d8c500ac",
+   "en": "Bobby"
+  },
+  {
+   "off": "0x777d",
+   "src": "ce391018",
+   "en": "Musician"
+  },
+  {
+   "off": "0x7820",
+   "src": "d8c500ac",
+   "en": "Bobby"
+  },
+  {
+   "off": "0x782d",
+   "src": "ce391018",
+   "en": "Musician"
+  },
+  {
+   "off": "0x78d0",
+   "src": "d8c500ac",
+   "en": "Bobby"
+  },
+  {
+   "off": "0x78dd",
+   "src": "ce391018",
+   "en": "Musician"
+  }
+ ]
+}

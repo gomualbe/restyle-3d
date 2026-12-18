@@ -16,10 +16,9 @@ def test_packaging_readme_has_credits_and_requirements():
     text = (REPO / "packaging" / "README.txt").read_text(encoding="utf-8")
 
     required = (
-        "English translation by No-Check9467 — https://github.com/No-Check9467/FabStyle-English",
-        "https://github.com/No-Check9467/FabStyle-English/releases/tag/v0.9.5-beta",
+        "English translation by the restyle-3d project, MIT license — https://github.com/gomualbe/restyle-3d",
         "decrypted",
-        "not included",
+        "No game data is included",
         "CTR-P-AFVJ",
         "portable.txt",
         r"%APPDATA%\FabStyle",
@@ -92,8 +91,14 @@ def test_workflow_yaml_valid():
     assert windows["permissions"]["contents"] == "write", "windows job needs contents: write"
     assert windows["defaults"]["run"]["shell"] == "bash", "windows job should default to bash shell"
 
-    for name in ("linux", "macos"):
-        assert jobs[name]["if"] is False, f"{name} job must be disabled (if: false)"
+    assert jobs["linux"]["if"] is False, "linux job must be disabled (if: false)"
+    mac = jobs["macos"]
+    assert mac["runs-on"] == "macos-latest" and "if" not in mac
+    # The Windows job creates the release; the macOS job uploads to it, only for a tag.
+    assert mac["needs"] == "windows" and mac["permissions"]["contents"] == "write"
+    upload = [s for s in mac["steps"] if "gh release upload" in s.get("run", "")]
+    assert len(upload) == 1 and "refs/tags/v" in upload[0]["if"]
+    assert "macOS-arm64.zip" in upload[0]["run"]
 
     runs = [s.get("run", "") for s in windows["steps"]]
 
@@ -131,15 +136,8 @@ def test_acceptance_dry_run_lists_steps(tmp_path):
 
     assert proc.returncode == 0, f"dry run failed (rc={proc.returncode}):\n{proc.stderr}"
 
-    for needle in ("prepare jp", "prepare en --patch-from", "zakuro --headless", "--mute"):
+    for needle in ("prepare jp", "prepare en --english", "zakuro --headless", "--mute"):
         assert needle in proc.stdout, f"missing step {needle!r} in dry-run output:\n{proc.stdout}"
-
-    patch_line = next(
-        (line for line in proc.stdout.splitlines() if "prepare en --patch-from" in line), ""
-    )
-    assert "0004000000071D00" in patch_line, (
-        f"default patch source should be the repo mods folder, got: {patch_line!r}"
-    )
 
     assert str(tmp_path / "pkg.zip") in proc.stdout, (
         f"dry run did not echo zip path:\n{proc.stdout}"
@@ -175,7 +173,7 @@ def test_placeholder_presets_are_hidden_and_windows_presets_list():
     data = json.loads((REPO / "CMakePresets.json").read_text(encoding="utf-8"))
     by_name = {p["name"]: p for p in data["configurePresets"]}
 
-    for name in ("linux-x64", "macos-arm64", "macos-x64"):
+    for name in ("linux-x64", "macos-x64"):
         assert name in by_name, f"missing preset {name}"
         assert by_name[name].get("hidden") is True, f"{name} should be hidden"
         desc = str(by_name[name].get("description", "")).lower()
@@ -184,6 +182,12 @@ def test_placeholder_presets_are_hidden_and_windows_presets_list():
     for name in ("win-clang", "win-mingw"):
         assert name in by_name, f"missing preset {name}"
         assert by_name[name].get("hidden", False) is False, f"{name} should be visible"
+
+    mac = by_name["macos-arm64"]  # real preset, only offered on a Mac host
+    assert mac.get("hidden", False) is False
+    assert mac["condition"]["rhs"] == "Darwin"
+    assert mac["cacheVariables"]["CMAKE_OSX_ARCHITECTURES"] == "arm64"
+    assert mac["cacheVariables"]["FAB_LAUNCHER_ONLY"] == "ON"
 
     cmake = shutil.which("cmake")
     if cmake is None:
@@ -201,3 +205,30 @@ def test_placeholder_presets_are_hidden_and_windows_presets_list():
     assert "win-clang" in proc.stdout, "win-clang not listed"
     assert "win-mingw" in proc.stdout, "win-mingw not listed"
     assert "linux-x64" not in proc.stdout, "hidden linux-x64 was listed"
+
+
+def _acceptance():
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("_fab_acc2", REPO / "scripts" / "acceptance.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def test_acceptance_checks_english_text(tmp_path):
+    acc = _acceptance()
+    tr = REPO / "translations" / "en"
+    name, text = acc.english_sample(tr)
+    msg_dir = tmp_path / "mods" / "0004000000071D00" / "romfs" / "Msg"
+    msg_dir.mkdir(parents=True)
+    (msg_dir / name).write_bytes(b"\0" + text + b"\0")
+    acc.check_english(tmp_path, tr)
+    (msg_dir / name).write_bytes(b"\0japanese\0")
+    with pytest.raises(RuntimeError):
+        acc.check_english(tmp_path, tr)
+
+
+def test_readmes_no_longer_mention_the_patch():
+    for name in ("README.txt", "README-macOS.txt"):
+        text = (REPO / "packaging" / name).read_text(encoding="utf-8")
+        assert "No-Check9467" not in text and "338 MB" not in text, name

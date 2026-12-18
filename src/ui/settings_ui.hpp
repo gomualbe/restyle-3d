@@ -6,11 +6,12 @@
 
 #include <SDL3/SDL.h>
 
-#include "game/guest.hpp"
 #include "game/input.hpp"
 #include "platform/config.hpp"
 
 namespace fab {
+
+class GuestRunner;  // game/guest.hpp: only the game links the guest (overlay_pause.cpp)
 
 struct Capabilities {
     bool rendering = false;

@@ -1,0 +1,430 @@
+{
+ "file": "msgsec158.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "5f5aa6df",
+   "en": "Special Lv2_Helen ask 1st time{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "13e6c7e1",
+   "en": "He's taking me to the musical\nI've always wanted to see!{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "87b6653b",
+   "en": "I need to dress up...\nDo you have a dress?{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "160d44db",
+   "en": "Special Lv2_Helen ask 2nd time{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "6367e08a",
+   "en": "I'm going to a seminar.\nDo you have a nice skirt?{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "2ae9a393",
+   "en": "Special Lv2_Aya ask 1st time{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "c1a7085d",
+   "en": "You're a Leo, right?\nLeos are lucky this year,\nwhatever you do.{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "c65b150c",
+   "en": "The fortune said that to\nget closer to my man,\nI need to...{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "118aea06",
+   "en": "They say new shoes\nhelp. Which kind?{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "76a7305a",
+   "en": "Special Lv2_Aya ask 2nd time{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "17c06135",
+   "en": "I'm feeling down today...\nI followed the fortune,\nbut we ended up fighting...{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "ac1ad65e",
+   "en": "I think I'll stop\ndoing fortunes for a while.{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "ad71235e",
+   "en": "Fresh start today,\nI came for new clothes.{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "4b53ee32",
+   "en": "Could you pick a nice\nblouse for me?{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "bef28267",
+   "en": "Special Lv2_Mitsuki ask 1st time{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "1401ba2f",
+   "en": "Oh, sorry... Do you have\n{1B}C9casual{1B}C1{1B}h0272 pants?{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "7eb9b8c7",
+   "en": "Special Lv2_Mitsuki ask 2nd time{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "704c991e",
+   "en": "Got any tops?{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "e4819cec",
+   "en": "Special Lv2_Chloe ask 1st time{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "11a8b297",
+   "en": "Got any one-pieces?{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "35d6fe5c",
+   "en": "Special Lv2_Urara ask 1st time{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "0d9df4e1",
+   "en": "Your {1B}C9Display{1B}C1{1B}h0027\nis full of Christmas joy\nand so lovely...!{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "1ed42850",
+   "en": "Urara wants a {1B}C9basic{1B}C1{1B}h0278\nouter, do you have any here?{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "7712705c",
+   "en": "Um... Aren't you having\nthe {1B}C9Christmas Sale{1B}C1{1B}h0238?{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "7cd58f36",
+   "en": "Oh well... I'm going\nhome for today...{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "b4396136",
+   "en": "Special Lv2_Junko ask 1st time{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "b1ac80bb",
+   "en": "Hey, sis, let me see\nsome innerwear!{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "34460e9e",
+   "en": "Special Lv2_Junko ask 2nd time{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "16ecc612",
+   "en": "Hey, sis, give me the one\nthat suits me most in\nthis shop!{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "ab1548ac",
+   "en": "Budget?{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "3a7d0844",
+   "en": "No matter the price,\nit's fine, it's fine.\nYou listen to me, okay?{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "25e508e4",
+   "en": "What will you use it for?{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "906bbc87",
+   "en": "Glad you asked!{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "8e10535e",
+   "en": "Lately there's a woman who's\nmaking moves on my man...{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "1f7a087c",
+   "en": "And my boyfriend seems\nnot to mind.{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "eeb6ee5b",
+   "en": "They say she dates\nanyone, what a waste!{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "693bd8a5",
+   "en": "I'll open his eyes!{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "bf619b72",
+   "en": "Special Lv2_Junko ask 3rd time{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "6a1a4451",
+   "en": "No way I'll let it go!\nSis, let me see\nsome jackets!{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "12bbb342",
+   "en": "That woman, who\nhit on him...{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "c1d0fd3a",
+   "en": "There's a party soon,\nplease come along!{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "a28473a6",
+   "en": "Ridiculous! Why would I\ngo to a place like that?{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "de2d9b91",
+   "en": "My boyfriend's no better.\nJust because she's pretty,\nhe agreed so easily!{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "0d7448df",
+   "en": "I bet that girl plans to\nout-do me in a frilly dress.\nNot gonna happen!{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "d1181546",
+   "en": "A woman's battle outfit\nis a jacket. Look sharp\nand win the party!{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "49779089",
+   "en": "Special Lv2_Junko ask 4th time{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "b9d4b586",
+   "en": "Listen... Actually,\nI went to a party\nwith my boyfriend.{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "f6889881",
+   "en": "After it was over,\nhe got serious\nand said...{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "4f521317",
+   "en": "\"I still love you.\"\n...That's what he said!\nSo embarrassing!{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "8679026a",
+   "en": "Show me pants today!{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "a092604b",
+   "en": "Special Lv2_Noel ask 1st time{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "3c297b03",
+   "en": "Ugh, the jealousy of\nwomen is so scary!{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "0b0e636d",
+   "en": "You seem tired.{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "459bcff2",
+   "en": "Yeah, I am...{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "b41960ce",
+   "en": "New arrivals in!{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "c934265b",
+   "en": "Oh, show me!\nShopping calms me.{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "cfd94a18",
+   "en": "Oh, there's this guy with\na girlfriend who's into Noel...{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "1b6e49e4",
+   "en": "His girlfriend's jealous, so\nshe's taking it out on Noel.{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "1bd7a029",
+   "en": "Cute girls get\npopular, naturally.{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "82a5a761",
+   "en": "...I'll shop to\ncheer up. Got any\ngood ones?{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "52032ee9",
+   "en": "Special Lv2_Noel ask 2nd time{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "d6899bec",
+   "en": "At my next party, I'm\ninviting lots of guys!{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "e5d190eb",
+   "en": "Since Noel's the star,\nwe need a princess\ndress, for sure.{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "61af5585",
+   "en": "Special Lv2_Noel ask 3rd time{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "b238afe9",
+   "en": "I'm so bored lately.\nShop to cheer up.{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "d354dbf2",
+   "en": "Got anything good~?{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "97465db8",
+   "en": "Special Lv2_Mako ask 1st time{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "15927264",
+   "en": "I got an email the other day.\nI had no idea Kei was in town!{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "344a8185",
+   "en": "We used to play\ntogether as kids.{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "10b56283",
+   "en": "I'm having dinner with\nKei after so long.{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "feccd2a7",
+   "en": "It's been a while, so\nI want to dress up a bit.\nGot any tops?{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "60359e4f",
+   "en": "Special Lv2_Mako ask 2nd time{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "77e40812",
+   "en": "%s, you're always\nso stylish!{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "9e965217",
+   "en": "Could you use that skill\non my look too?{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "4108f690",
+   "en": "Hmm... Could you pick\na top for me?{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "34973584",
+   "en": "Special Lv2_Naomi ask 1st time{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "0b7bb2d6",
+   "en": "Oh, there you are, %s!\nHey, do you have any\ncute dresses in this shop?{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "503bb68b",
+   "en": "Wait here,\nI'll get it.{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "5af991df",
+   "en": "When do you wear it?{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "677d0474",
+   "en": "Oh no, it's a secret!\nS-E-C-R-E-T!{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "cfaae8cb",
+   "en": "Special Lv2_Naomi ask 2nd time{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "6f4e8384",
+   "en": "Oh, %s!\nDo you have any clothes or\naccessories with ribbons?{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "03a113b8",
+   "en": "Special Lv2_Midori ask 1st time{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "1dcfab97",
+   "en": "Hi,\n%s.{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "39196d15",
+   "en": "I'm hoping to find a\nnice top today.{05}{05}{05}"
+  }
+ ]
+}

@@ -18,24 +18,25 @@
     }
   ],
   "prepare": {
-    "program": ["python/python.exe"],
+    "program": ["python/python.exe", "FabStyle.app/Contents/Resources/python/bin/python3.13"],
     "args": ["-I", "-m", "fabstyle_tools.build", "prepare", "--rom", "{input:game}", "--data", "{data}"],
     "label": "Checking your copy and setting up the game",
-    "done": ["{data}/prepared-0.3.0"],
+    "done": ["{data}/prepared-0.4.0"],
     "options": [
       {
         "id": "english",
-        "label": "English translation (FabStyle-English v0.9.5-beta, 338 MB download)",
+        "label": "English translation (included, no download)",
         "args": ["--english"],
+        "note": "Menus, dialogue and movie subtitles. Free project: support it at ko-fi.com/gomualbe",
         "license": {
-          "name": "FabStyle-English",
-          "url": "https://github.com/No-Check9467/FabStyle-English"
+          "name": "restyle-3d English text (MIT)",
+          "url": "https://github.com/gomualbe/restyle-3d"
         }
       }
     ]
   },
   "start": {
-    "program": ["zakuro/zakuro.exe"],
+    "program": ["zakuro/zakuro.exe", "FabStyle.app/Contents/Resources/zakuro/Zakuro.app"],
     "args": ["{input:game}", "--data", "{data}"]
   },
   "saves": ["{data}/user/savedata"],

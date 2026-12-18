@@ -1,4 +1,6 @@
-FabStyle (Windows) v0.3.1
+FabStyle (Windows) v0.4.0
+
+Free project, made in spare time. If you enjoy it: https://ko-fi.com/gomualbe
 
 This release runs the game with the bundled Zakuro emulator (v0.2.33, MIT license, by fearkov,
 https://github.com/fearkov/zakuro). Our own static recompilation runtime is still in development and
@@ -10,23 +12,23 @@ REQUIREMENTS
 - Windows 10 or 11, 64-bit.
 - Your own DECRYPTED Japanese dump of the game, product code CTR-P-AFVJ, as a .3ds or .cci file.
   Encrypted dumps are rejected. No game data is included in this package.
-- English patch (optional): FabStyle-English v0.9.5-beta, a 338 MB download from the author's GitHub
-  release page. It is not included in the package.
-- Disk space: the zip is about 31 MB and unpacks to about 79 MB. The data folder can grow up to
-  about 400 MB with the English patch installed (the mods are about 380 MB), plus your save data.
+- Disk space: the zip is about 106 MB and unpacks to about 390 MB. The data folder needs about
+  40 MB (English text and font about 3 MB, the movie build about 36 MB), plus your save data.
+
+ENGLISH
+
+The English translation is part of this project and included in the package: no download. At setup
+it is written from your own dump into the data folder. What is in English: all dialogue and menu
+text, character names and titles. Not yet: text drawn as pictures (buttons such as Skip/OK/Yes/No,
+the title menu, some tabs), and cutscenes have no subtitles. These come in later releases.
 
 FIRST RUN
 
 1. Start FabStyle.exe.
 2. Choose dump... and pick your .3ds or .cci file. The dump stays where it is: nothing is copied,
    it is only checked.
-3. Language screen. Pick one of these:
-     - Download English patch (a 338 MB download from the author's GitHub release)
-     - Use a patch zip you already have
-     - Use an extracted patch folder
-     - Play in Japanese (no download)
-4. Setup screen with a progress bar; Cancel is available at any time. A few seconds for Japanese,
-   a few seconds for a local patch, and as long as your connection needs for the download.
+3. Language screen: Play in English or Play in Japanese.
+4. Setup screen with a progress bar; Cancel is available at any time. It takes a few seconds.
 5. Ready to play screen: Play starts the game in Zakuro, plus Settings, About and Quit. The window
    mode and scale you set in the launcher settings are passed on to Zakuro. The launcher comes back
    when you close the game window. To change language later, open Settings and choose the other
@@ -35,8 +37,7 @@ FIRST RUN
 RECOMPLAUNCHER
 
 The package contains recomplauncher.json, so RecompLauncher (https://recomplauncher.com) can install
-and run FabStyle for you: it asks for your dump, offers the English option (with a link to the patch
-license at https://github.com/No-Check9467/FabStyle-English), runs the setup and starts Zakuro. In
+and run FabStyle for you: it asks for your dump, offers the English option, runs the setup and starts Zakuro. In
 that case RecompLauncher chooses the data folder.
 
 DATA FOLDER AND PORTABLE MODE
@@ -47,8 +48,8 @@ Portable mode: put a file named portable.txt next to FabStyle.exe and everything
 
 Layout of the data folder:
   config.ini                 settings and the dump path
-  prepared-0.3.0             setup done marker
-  mods\0004000000071D00\     English patch, if installed
+  prepared-0.4.0             setup done marker
+  mods\0004000000071D00\     English text and font, if English is chosen
   user\savedata\             save data
   zakuro.log                 emulator log
   logs\                      launcher logs
@@ -84,27 +85,28 @@ The dump is rejected
 "Your game dump was moved or deleted"
   The path in config.ini no longer points at the file. Choose it again.
 
-The English download failed
-  Check your internet connection, or point the launcher at a local zip.
+English setup fails ("differs from the text it was translated from")
+  Your dump is not the exact revision the translation was made for. Japanese still works.
 
 The game closed with an error
   Open zakuro.log in the data folder and read the last lines.
 
 Cutscene movies stutter or play slowly
-  Zakuro interprets the game's code. Run zakuro\zakuro.exe with no game, pick the folder holding
-  your dump and press Recompile on FabStyle. It takes about ten minutes once and needs a C compiler,
-  or lets Zakuro download Zig. After that movies run about ten times faster.
+  After setup FabStyle builds the game's code once for smooth movies (about four minutes, shown as
+  "Making movies smooth"). The compiler it needs is in the recomp folder. If you pressed Skip, or
+  the build failed, movies are slower; FabStyle asks again the next time it starts. The build log
+  is logs\recompile.log in the data folder.
 
 Antivirus blocks the game
   Add an exception for the game folder.
 
+SUPPORT THE PROJECT
+
+If you enjoy FabStyle, you can support its development: https://ko-fi.com/gomualbe
+
 CREDITS AND LEGAL
 
-English translation by No-Check9467 — https://github.com/No-Check9467/FabStyle-English
-English patch (v0.9.5-beta): https://github.com/No-Check9467/FabStyle-English/releases/tag/v0.9.5-beta
-
-The patch is not included in this package; the launcher downloads it from the author's release only
-when you choose it.
+English translation by the restyle-3d project, MIT license — https://github.com/gomualbe/restyle-3d
 
 Zakuro by fearkov, MIT license, see zakuro\LICENSE.
 Font M PLUS Rounded 1c, SIL Open Font License 1.1, see fonts\OFL.txt.
@@ -117,9 +119,10 @@ affiliated with, endorsed by, or sponsored by the rights holders.
 
 Italiano (riassunto)
 
-La v0.3.1 usa l'emulatore Zakuro incluso nel pacchetto.
-Filmati a scatti: apri zakuro\zakuro.exe senza gioco e premi Recompile su FabStyle (circa 10 minuti, una volta).
+La v0.4.0 usa l'emulatore Zakuro incluso nel pacchetto.
+Filmati fluidi: dopo la preparazione FabStyle compila da solo il codice del gioco, una volta (circa 4 minuti).
 Serve il proprio dump giapponese decrittato di CTR-P-AFVJ (.3ds o .cci).
 Il pacchetto non contiene dati di gioco.
-La patch inglese viene scaricata dall'autore solo se la scegli, oppure indichi una copia locale.
+La traduzione inglese è inclusa, senza download: dialoghi, menu e nomi. Pulsanti disegnati e sottotitoli
+dei filmati arriveranno in seguito.
 La documentazione completa è in inglese qui sopra.

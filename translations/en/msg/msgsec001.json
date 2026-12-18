@@ -1,0 +1,180 @@
+{
+ "file": "msgsec001.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "e707f4c9",
+   "en": "Game start!\nTest{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "1020be19",
+   "en": "A corrupted save file was\nfound. The affected save\nhas been deleted.{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "40756485",
+   "en": "Corrupted save data\nhas been deleted.{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "c2ffa631",
+   "en": "Configure message and\nsound settings.{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "7b83ea4b",
+   "en": "Data already exists.\nOverwrite it?{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "61686f85",
+   "en": "Saving...\nDon't turn off the power\nor remove the card{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "f3fca354",
+   "en": "Saving system data...\nDo not turn off the power\nor remove the card.{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "56f34178",
+   "en": "Initializing save data...\nDo not turn off the power\nor remove the card.{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "0af64902",
+   "en": "Saved!{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "21e91b9a",
+   "en": "Loading...{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "1aa2e87c",
+   "en": "Loaded!{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "286f156d",
+   "en": "Load this save data?\nIs that okay?{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "2406a572",
+   "en": "Save?{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "4b698882",
+   "en": "Initializing\nsave data...{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "ba7d94dc",
+   "en": "Save data\ninitialized!{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "a13ff3b2",
+   "en": "New File{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "c94abee4",
+   "en": "No data found.{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "bd57e92e",
+   "en": "Card removed.\nOperation cancelled.{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "4b155c35",
+   "en": "Failed to load.\nOperation cancelled.{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "1b17e976",
+   "en": "Could not read data.\nTurn off the power and\nreinsert the card.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "55618169",
+   "en": "Failed to save data.\nAborting...{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "4bd67692",
+   "en": "Could not save data.\nTurn off the power and\nreinsert the card.{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "df9ab642",
+   "en": "Enter your last name{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "4ddc85b7",
+   "en": "Enter your name{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "b2a4697b",
+   "en": "Enter a nickname{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "b004bbfb",
+   "en": "Enter your Shop's name{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "51a8d8f6",
+   "en": "Choose your Shop's interior.\nThe BGM changes too!{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "7660c474",
+   "en": "Are you sure?{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "f24eb7f6",
+   "en": "Choose face shape and skin color{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "35d854d3",
+   "en": "Choose brow shape and hair color{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "8aa00b22",
+   "en": "Choose eye shape and color{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "1ac430b6",
+   "en": "Choose lip shape{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "9266f796",
+   "en": "Choose Innerwear{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "7660c474",
+   "en": "Are you sure?{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "a3e59333",
+   "en": "Choose eyebrow shape{05}{05}{05}"
+  }
+ ]
+}

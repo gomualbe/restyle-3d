@@ -1,5 +1,19 @@
 cmake_minimum_required(VERSION 3.25)
-project(fabstyle LANGUAGES C CXX VERSION 0.3.1)
+project(fabstyle LANGUAGES C CXX VERSION 0.4.0)
+
+# Windows: exe icon (packaging/icon.rc); SDL also uses it for the window.
+set(FAB_ICON_RC "")
+if(WIN32)
+  enable_language(RC)
+  set(FAB_ICON_RC "${CMAKE_SOURCE_DIR}/packaging/icon.rc")
+endif()
+
+# macOS/Linux: only the launcher (FabStyle.app) is built; the recompiled runtime is Windows-only.
+if(WIN32)
+  option(FAB_LAUNCHER_ONLY "Build only the launcher and its tests" OFF)
+else()
+  option(FAB_LAUNCHER_ONLY "Build only the launcher and its tests" ON)
+endif()
 
 set(CMAKE_C_STANDARD 11)
 set(CMAKE_C_STANDARD_REQUIRED ON)
@@ -44,10 +58,63 @@ add_library(fab_imgui STATIC
 target_include_directories(fab_imgui PUBLIC third_party/imgui third_party/imgui/backends)
 target_link_libraries(fab_imgui PUBLIC fab_sdl3)
 
-# Shell logic: guest thread, screen layout, SVC trap, input mapping (SDL event types only).
-add_library(fabstyle_game STATIC src/game/guest.cpp src/game/screens.cpp src/game/input.cpp src/game/frame_loop.cpp)
+# Input mapping and screen layout (SDL event types only): shared by the game and the launcher.
+add_library(fabstyle_input STATIC src/game/screens.cpp src/game/input.cpp)
+target_include_directories(fabstyle_input PUBLIC include src)
+target_link_libraries(fabstyle_input PUBLIC fabstyle_platform fab_sdl3)
+
+# Settings screens and button glyphs, without the guest (launcher and game).
+add_library(fabstyle_ui_core STATIC src/ui/glyphs.cpp src/ui/settings_ui.cpp)
+target_include_directories(fabstyle_ui_core PUBLIC include src)
+target_link_libraries(fabstyle_ui_core PUBLIC fabstyle_input fabstyle_platform fab_imgui)
+
+# Launcher core: first-run wizard state machine and child process runner (no UI).
+add_library(fab_launcher_core STATIC src/launcher/wizard.cpp src/launcher/process.cpp
+  src/launcher/commands.cpp src/launcher/game_log.cpp src/launcher/zakuro_settings.cpp)
+target_include_directories(fab_launcher_core PUBLIC src)
+target_link_libraries(fab_launcher_core PUBLIC fabstyle_platform)
+
+# Launcher window (FabStyle.exe / FabStyle.app): first-run wizard, build progress, game start.
+# WIN32: no console window next to the launcher (SDL_main.h provides WinMain).
+if(APPLE)
+  # icon.icns is made from packaging/icon.png with the system's sips and iconutil.
+  set(FAB_ICNS "${CMAKE_BINARY_DIR}/icon.icns")
+  set(FAB_ICONSET "${CMAKE_BINARY_DIR}/icon.iconset")
+  set(FAB_ICON_CMDS COMMAND ${CMAKE_COMMAND} -E make_directory "${FAB_ICONSET}")
+  foreach(sz 16 32 128 256 512)
+    math(EXPR sz2 "${sz} * 2")
+    list(APPEND FAB_ICON_CMDS
+      COMMAND sips -z ${sz} ${sz} "${CMAKE_SOURCE_DIR}/packaging/icon.png" --out "${FAB_ICONSET}/icon_${sz}x${sz}.png"
+      COMMAND sips -z ${sz2} ${sz2} "${CMAKE_SOURCE_DIR}/packaging/icon.png" --out "${FAB_ICONSET}/icon_${sz}x${sz}@2x.png")
+  endforeach()
+  add_custom_command(OUTPUT "${FAB_ICNS}" ${FAB_ICON_CMDS}
+    COMMAND iconutil -c icns "${FAB_ICONSET}" -o "${FAB_ICNS}"
+    DEPENDS "${CMAKE_SOURCE_DIR}/packaging/icon.png" VERBATIM)
+  set_source_files_properties("${FAB_ICNS}" PROPERTIES MACOSX_PACKAGE_LOCATION Resources)
+  add_executable(FabStyle MACOSX_BUNDLE src/launcher/main.cpp src/launcher/theme.cpp "${FAB_ICNS}")
+  set_target_properties(FabStyle PROPERTIES
+    MACOSX_BUNDLE_INFO_PLIST "${CMAKE_SOURCE_DIR}/packaging/Info.plist.in"
+    MACOSX_BUNDLE_GUI_IDENTIFIER "io.github.gomualbe.fabstyle"
+    MACOSX_BUNDLE_BUNDLE_NAME "FabStyle"
+    MACOSX_BUNDLE_ICON_FILE "icon"
+    MACOSX_BUNDLE_SHORT_VERSION_STRING "${PROJECT_VERSION}"
+    MACOSX_BUNDLE_BUNDLE_VERSION "${PROJECT_VERSION}")
+else()
+  add_executable(FabStyle WIN32 src/launcher/main.cpp src/launcher/theme.cpp ${FAB_ICON_RC})
+endif()
+target_include_directories(FabStyle PRIVATE src)
+target_link_libraries(FabStyle PRIVATE fab_launcher_core fabstyle_ui_core fabstyle_platform fab_imgui fab_sdl3)
+
+add_executable(launcher_tests tests/cpp/launcher_test.cpp)
+target_include_directories(launcher_tests PRIVATE src ${doctest_SOURCE_DIR})
+target_link_libraries(launcher_tests PRIVATE fab_launcher_core)
+add_test(NAME launcher_tests COMMAND launcher_tests)
+
+if(NOT FAB_LAUNCHER_ONLY)
+# Shell logic: guest thread, SVC trap, frame loop.
+add_library(fabstyle_game STATIC src/game/guest.cpp src/game/frame_loop.cpp)
 target_include_directories(fabstyle_game PUBLIC include src)
-target_link_libraries(fabstyle_game PUBLIC fabstyle_runtime fabstyle_platform fab_sdl3 fabstyle_hle)
+target_link_libraries(fabstyle_game PUBLIC fabstyle_input fabstyle_runtime fabstyle_platform fab_sdl3 fabstyle_hle)
 
 # HLE services (IPC core, service registry, srv:). Linked by the game and shipped in the SDK.
 file(GLOB FABSTYLE_HLE_SOURCES CONFIGURE_DEPENDS src/hle/*.cpp)
@@ -106,9 +173,9 @@ target_link_libraries(game_shell_tests PRIVATE fabstyle_game)
 add_test(NAME game_shell_tests COMMAND game_shell_tests)
 
 # Shared UI (settings overlay, button glyphs): used by the game now and by the launcher later.
-add_library(fabstyle_ui STATIC src/ui/glyphs.cpp src/ui/settings_ui.cpp)
+add_library(fabstyle_ui STATIC src/ui/overlay_pause.cpp)
 target_include_directories(fabstyle_ui PUBLIC src)
-target_link_libraries(fabstyle_ui PUBLIC fabstyle_game fabstyle_platform fab_imgui)
+target_link_libraries(fabstyle_ui PUBLIC fabstyle_ui_core fabstyle_game fabstyle_platform fab_imgui)
 
 add_executable(settings_ui_tests
   tests/cpp/test_main.cpp
@@ -116,23 +183,6 @@ add_executable(settings_ui_tests
 target_include_directories(settings_ui_tests PRIVATE include src ${doctest_SOURCE_DIR})
 target_link_libraries(settings_ui_tests PRIVATE fabstyle_ui)
 add_test(NAME settings_ui_tests COMMAND settings_ui_tests)
-
-# Launcher core: first-run wizard state machine and child process runner (no UI).
-add_library(fab_launcher_core STATIC src/launcher/wizard.cpp src/launcher/process.cpp
-  src/launcher/commands.cpp src/launcher/game_log.cpp)
-target_include_directories(fab_launcher_core PUBLIC src)
-target_link_libraries(fab_launcher_core PUBLIC fabstyle_platform)
-
-# Launcher window (FabStyle.exe): first-run wizard, build progress, game start.
-# WIN32: no console window next to the launcher (SDL_main.h provides WinMain).
-add_executable(FabStyle WIN32 src/launcher/main.cpp src/launcher/theme.cpp)
-target_include_directories(FabStyle PRIVATE src)
-target_link_libraries(FabStyle PRIVATE fab_launcher_core fabstyle_ui fabstyle_platform fab_imgui fab_sdl3)
-
-add_executable(launcher_tests tests/cpp/launcher_test.cpp)
-target_include_directories(launcher_tests PRIVATE src ${doctest_SOURCE_DIR})
-target_link_libraries(launcher_tests PRIVATE fab_launcher_core)
-add_test(NAME launcher_tests COMMAND launcher_tests)
 
 # Test-only DLL for the unicorn differential oracle (tests/tools/test_arm_oracle.py).
 add_library(fabstyle_armtest SHARED tests/cpp/armtest_dll.cpp)
@@ -170,21 +220,14 @@ set(FAB_ASSETS "${CMAKE_SOURCE_DIR}/original_assets")
 set(FAB_MODS "${CMAKE_SOURCE_DIR}/mods")
 set(FAB_VAR_DIR "${CMAKE_BINARY_DIR}/generated/variants")
 set(FAB_TOOLS_PY "${CMAKE_SOURCE_DIR}/tools/fabstyle_tools/variants.py"
-                 "${CMAKE_SOURCE_DIR}/tools/fabstyle_tools/ips.py"
                  "${CMAKE_SOURCE_DIR}/tools/fabstyle_tools/extract.py")
 if(EXISTS "${FAB_ASSETS}/exefs/code.bin" AND EXISTS "${FAB_ASSETS}/exheader.json")
   foreach(v jp en)
-    if(v STREQUAL "en" AND NOT EXISTS "${FAB_MODS}/0004000000071D00/exefs/code.ips")
-      continue()
-    endif()
     set(G "${CMAKE_BINARY_DIR}/generated/${v}")
     set(GEN_ARGS -DVARIANT=${v} -DPY=${FABSTYLE_PYTHON} -DASSETS=${FAB_ASSETS} -DMODS=${FAB_MODS}
         -DVAR_DIR=${FAB_VAR_DIR} -DOUT=${G} -DSRC=${CMAKE_SOURCE_DIR})
     set(GEN_DEPS ${FABSTYLE_RECOMP_PY} ${FAB_TOOLS_PY} ${CMAKE_SOURCE_DIR}/cmake/generate.cmake
                  "${FAB_ASSETS}/exefs/code.bin")
-    if(v STREQUAL "en")
-      list(APPEND GEN_DEPS "${FAB_MODS}/0004000000071D00/exefs/code.ips")
-    endif()
     if(NOT EXISTS "${G}/manifest.json")
       execute_process(COMMAND ${CMAKE_COMMAND} ${GEN_ARGS} -P ${CMAKE_SOURCE_DIR}/cmake/generate.cmake
                       RESULT_VARIABLE gen_rc)
@@ -206,7 +249,7 @@ if(EXISTS "${FAB_ASSETS}/exefs/code.bin" AND EXISTS "${FAB_ASSETS}/exheader.json
     # every chunk compiles only after the generator has rewritten it in this same build
     set_source_files_properties(${FAB_GEN_SRCS} PROPERTIES OBJECT_DEPENDS "${G}/manifest.json")
     add_custom_target(fab_gen_${v} DEPENDS "${G}/manifest.json")
-    add_executable(FabStyleGame_${v} src/game/main.cpp src/game/window.cpp ${FAB_GEN_SRCS})
+    add_executable(FabStyleGame_${v} src/game/main.cpp src/game/window.cpp ${FAB_ICON_RC} ${FAB_GEN_SRCS})
     # GUI subsystem: no console window next to the game (--headless still writes to redirected stdout).
     set_target_properties(FabStyleGame_${v} PROPERTIES WIN32_EXECUTABLE TRUE)
     add_dependencies(FabStyleGame_${v} fab_gen_${v})
@@ -228,8 +271,8 @@ target_link_libraries(fabstyle_game_main PUBLIC fabstyle_ui fabstyle_game fabsty
 # SDK tree at <build>/sdk (include/fabstyle, lib, build.json) for every preset. build.json is the
 # contract read by fabstyle_tools.build (game command) and installed in Plan 2 Task 9.
 set(FAB_SDK "${CMAKE_BINARY_DIR}/sdk")
-set(FAB_SDK_LIBS fabstyle_game_main fabstyle_ui fabstyle_game fabstyle_hle fabstyle_runtime
-                 fabstyle_platform fab_imgui SDL3-static)
+set(FAB_SDK_LIBS fabstyle_game_main fabstyle_ui fabstyle_ui_core fabstyle_game fabstyle_input
+                 fabstyle_hle fabstyle_runtime fabstyle_platform fab_imgui SDL3-static)
 set(FAB_SDK_COPY)
 set(FAB_LIB_ARGS "--lib=-Wl,--start-group")
 foreach(t IN LISTS FAB_SDK_LIBS)
@@ -275,7 +318,11 @@ add_custom_target(fab_sdk ALL
   VERBATIM)
 add_dependencies(fab_sdk ${FAB_SDK_LIBS})
 
+endif()  # NOT FAB_LAUNCHER_ONLY
+
 # Release package install tree (scripts/package.py reads the build tree directly; these rules let
 # `cmake --install` produce the same FabStyle.exe + sdk/ layout for ad-hoc installs).
-install(TARGETS FabStyle RUNTIME DESTINATION .)
-install(DIRECTORY "${FAB_SDK}/" DESTINATION sdk)
+install(TARGETS FabStyle RUNTIME DESTINATION . BUNDLE DESTINATION .)
+if(NOT FAB_LAUNCHER_ONLY)
+  install(DIRECTORY "${FAB_SDK}/" DESTINATION sdk)
+endif()

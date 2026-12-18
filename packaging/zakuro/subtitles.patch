@@ -1,0 +1,369 @@
+diff --git a/crates/zakuro-core/src/lib.rs b/crates/zakuro-core/src/lib.rs
+index 5f4504b..7805ae9 100644
+--- a/crates/zakuro-core/src/lib.rs
++++ b/crates/zakuro-core/src/lib.rs
+@@ -10,6 +10,7 @@ pub mod idle;
+ pub mod spin;
+ pub mod kernel;
+ pub mod loader;
++pub mod media;
+ pub mod memory;
+ pub mod microphone;
+ pub mod mods;
+diff --git a/crates/zakuro-core/src/media.rs b/crates/zakuro-core/src/media.rs
+new file mode 100644
+index 0000000..3d21082
+--- /dev/null
++++ b/crates/zakuro-core/src/media.rs
+@@ -0,0 +1,70 @@
++//! the movie or voiced event stream the game last started reading out of its RomFS, what subtitles go over
++//! the game reads its whole RomFS thru one file, so a file is known by where in it a read lands
++
++use std::sync::atomic::{AtomicU64, Ordering};
++use std::sync::{Arc, Mutex};
++
++use crate::services::fs::FileBacking;
++
++/// how far into a file a read still counts as the game starting on it, its header
++const HEAD: u64 = 0x1000;
++
++/// the files of the image last read, by where it lives, and where each of them is in it
++struct Spans {
++    image: usize,
++    spans: Vec<(u64, u64, String)>,
++}
++
++static SPANS: Mutex<Option<Spans>> = Mutex::new(None);
++/// how many starts there were, and the last one's name w/o its extension
++static STARTED: Mutex<(u64, Option<String>)> = Mutex::new((0, None));
++/// where the file last started is in the image, its start and size
++static CURRENT: Mutex<Option<(u64, u64)>> = Mutex::new(None);
++/// how many reads landed anywhere in the file last started, a movie or stream keeps reading while it plays
++static READS: AtomicU64 = AtomicU64::new(0);
++
++/// the files subtitles can go over, movies and event voice streams
++pub fn wanted(name: &str) -> bool {
++    let name = name.to_ascii_lowercase();
++    name.ends_with(".moflex") || (name.starts_with("strm_ev") && name.ends_with(".bcstm"))
++}
++
++/// the last start, w/ its count, when there was one after seen
++pub fn since(seen: u64) -> Option<(u64, String)> {
++    let started = STARTED.lock().ok()?;
++    (started.0 != seen).then(|| (started.0, started.1.clone().unwrap_or_default()))
++}
++
++/// how many reads landed in the file last started so far, still the same when the game stopped reading it
++pub fn reads() -> u64 {
++    READS.load(Ordering::Relaxed)
++}
++
++/// a read of the RomFS at offset, a start when it lands in the head of a wanted file
++pub(crate) fn read(backing: &FileBacking, offset: u64) {
++    let (image, spans): (usize, &dyn Fn() -> Vec<(u64, u64, String)>) = match backing {
++        FileBacking::Layered(layered, _) => (Arc::as_ptr(layered) as usize, &|| layered.spans(wanted)),
++        FileBacking::RomImage { image, offset: base, .. } => (Arc::as_ptr(image) as usize ^ *base as usize, &|| {
++            zakuro_fs::romfs::RomFs::parse_level3(image.data(), *base).map(|romfs| romfs.spans(wanted)).unwrap_or_default()
++        }),
++        _ => return,
++    };
++    let Ok(mut known) = SPANS.lock() else { return };
++    if known.as_ref().is_none_or(|known| known.image != image) {
++        *known = Some(Spans { image, spans: spans() });
++    }
++    let Some(known) = known.as_ref() else { return };
++    if CURRENT.lock().is_ok_and(|current| current.is_some_and(|(start, size)| offset >= start && offset < start + size)) {
++        READS.fetch_add(1, Ordering::Relaxed);
++        log::trace!("media: read at {offset:#x}");
++    }
++    let Some((start, size, name)) = known.spans.iter().find(|(start, size, _)| offset >= *start && offset < start + size.min(&HEAD)) else { return };
++    let stem = name.rsplit_once('.').map_or(name.as_str(), |(stem, _)| stem).to_owned();
++    if let Ok(mut current) = CURRENT.lock() {
++        *current = Some((*start, *size));
++    }
++    if let Ok(mut started) = STARTED.lock() {
++        log::debug!("media: the game started on {name}");
++        *started = (started.0 + 1, Some(stem));
++    }
++}
+diff --git a/crates/zakuro-core/src/services/fs.rs b/crates/zakuro-core/src/services/fs.rs
+index 0e0f752..d4fcb63 100644
+--- a/crates/zakuro-core/src/services/fs.rs
++++ b/crates/zakuro-core/src/services/fs.rs
+@@ -1142,6 +1142,9 @@ fn read_file(system: &mut System, file_id: u32, offset: u64, size: u32, dest: u3
+     let Some(file) = system.services.fs.files.get(&file_id).cloned() else {
+         return 0;
+     };
++    if file.path == "romfs:/" || file.path == "patch:/" {
++        crate::media::read(&file.backing, offset);
++    }
+ 
+     match file.backing {
+         FileBacking::RomImage {
+diff --git a/crates/zakuro-fs/src/layered.rs b/crates/zakuro-fs/src/layered.rs
+index 67b4eb1..5c90a12 100644
+--- a/crates/zakuro-fs/src/layered.rs
++++ b/crates/zakuro-fs/src/layered.rs
+@@ -151,6 +151,11 @@ impl Layered {
+         files
+     }
+ 
++    /// the files in the layered image whose names wanted takes, as (start, size, name)
++    pub fn spans(&self, wanted: impl Fn(&str) -> bool) -> Vec<(u64, u64, String)> {
++        RomFs::parse_level3(&self.meta, 0).map(|romfs| romfs.spans(wanted)).unwrap_or_default()
++    }
++
+     /// the size bytes at start in the image, when they're a file the mod put there
+     fn modded(&self, start: u64, size: u64) -> Option<Vec<u8>> {
+         let piece = self.pieces.iter().find(|piece| piece.start == start && piece.size == size)?;
+diff --git a/crates/zakuro-fs/src/romfs.rs b/crates/zakuro-fs/src/romfs.rs
+index 7cb19f7..d465d0e 100644
+--- a/crates/zakuro-fs/src/romfs.rs
++++ b/crates/zakuro-fs/src/romfs.rs
+@@ -202,6 +202,22 @@ impl RomFs {
+             .ok_or_else(|| FsError::PathNotFound(path.to_owned()))
+     }
+ 
++    /// the files whose names wanted takes, as (start, size, name), start from where the level 3 image starts
++    pub fn spans(&self, wanted: impl Fn(&str) -> bool) -> Vec<(u64, u64, String)> {
++        let mut out = Vec::new();
++        let Ok(root) = self.root() else { return out };
++        let mut pending = vec![root];
++        while let Some(dir) = pending.pop() {
++            for (_, file) in self.files(&dir) {
++                if wanted(&file.name) {
++                    out.push((self.header.file_data_offset as u64 + file.data_offset, file.data_size, file.name));
++                }
++            }
++            pending.extend(self.subdirs(&dir).into_iter().map(|(_, child)| child));
++        }
++        out
++    }
++
+     /// absolute offset of a file's bytes in the backing image
+     pub fn file_data_offset(&self, file: &FileEntry) -> u64 {
+         self.base + self.header.file_data_offset as u64 + file.data_offset
+diff --git a/crates/zakuro/src/lib.rs b/crates/zakuro/src/lib.rs
+index 301e984..54d3b1a 100644
+--- a/crates/zakuro/src/lib.rs
++++ b/crates/zakuro/src/lib.rs
+@@ -15,6 +15,7 @@ mod pro_controller;
+ mod recompile;
+ mod report;
+ mod settings;
++mod subtitles;
+ mod zig;
+ 
+ use std::path::{Path, PathBuf};
+@@ -356,6 +357,9 @@ struct Running {
+     /// played back in place of the keyboard's and the controllers', and the frames run
+     replay: Option<zakuro_core::replay::Replay>,
+     frame: u64,
++    /// the movie or voiced scene going on, w/ its subtitles, and the media starts seen so far
++    subtitles: Option<subtitles::Playing>,
++    media_seen: u64,
+     /// frames run since counting_since, for the frame rate
+     frames: u32,
+     counting_since: Instant,
+@@ -371,6 +375,8 @@ impl Running {
+             recorder: None,
+             replay: None,
+             frame: 0,
++            subtitles: None,
++            media_seen: 0,
+             frames: 0,
+             counting_since: Instant::now(),
+             fps: 0.0,
+@@ -1456,6 +1462,19 @@ impl App {
+         }
+         game.system.set_input(input);
+         let outcome = game.system.run_frame();
++        if let Some((seen, name)) = zakuro_core::media::since(game.media_seen) {
++            game.media_seen = seen;
++            let going = game.subtitles.as_ref().is_some_and(|playing| playing.name == name && !playing.over(game.frame));
++            let dir = self.data_dir.as_deref().zip(game.system.title.as_ref()).map(|(data_dir, title)| zakuro_core::mods::dir(data_dir, title.program_id()).join("subtitles"));
++            if let (false, Some(cues)) = (going, dir.and_then(|dir| subtitles::load(&dir, &name))) {
++                let reads = zakuro_core::media::reads();
++                game.subtitles = Some(subtitles::Playing { name, cues, start: game.frame, reads, read_at: game.frame });
++            }
++        }
++        let (reads, frame) = (zakuro_core::media::reads(), game.frame);
++        if game.subtitles.as_mut().is_some_and(|playing| playing.over(frame) || !playing.reading(reads, frame)) {
++            game.subtitles = None;
++        }
+         // the overlay reads the game the program was built on, not another one its library opened
+         let ours = self.linked.as_ref().is_none_or(|linked| game.system.title.as_ref().is_some_and(|title| title.program_id() == linked.program_id()));
+         if let Some(overlay) = self.overlay.as_mut().filter(|_| ours) {
+@@ -1701,6 +1720,14 @@ impl App {
+             game.system.cheats.iter().map(|cheat| (cheat.name.clone(), cheat.enabled, cheat.notes.join("\n"), cheat.builtin)).collect::<Vec<_>>()
+         });
+         let corner = self.overlay_corner.clone().filter(|_| game.is_some());
++        // the subtitle line now, and where the top screen is in the window, in points
++        let subtitle = self.game.as_ref().and_then(|game| game.subtitles.as_ref()?.at(game.frame).map(str::to_owned));
++        let top = subtitle.as_ref().and_then(|_| {
++            let size = window.inner_size();
++            let scale = window.scale_factor() as f32;
++            let (top, _) = layout(size.width, size.height, self.layout.screens(), self.orientation.screen_orientation(), self.top_shape.width(), self.active.integer_scale);
++            top.map(|top| egui::Rect::from_min_size(egui::pos2(top.x / scale, top.y / scale), egui::vec2(top.width / scale, top.height / scale)))
++        });
+         let (menus, library, settings, jobs, waiting) = (&mut self.menus, &self.library, &mut self.settings, &self.jobs, &self.waiting);
+         let mut actions = Vec::new();
+         let overlay = gui.frame(window, |ui| {
+@@ -1710,6 +1737,9 @@ impl App {
+                     if let Some(text) = &corner {
+                         menus::corner(ui.ctx(), text);
+                     }
++                    if let (Some(text), Some(top)) = (&subtitle, top) {
++                        subtitles::show(ui.ctx(), top, text);
++                    }
+                 }
+                 None => actions.extend(menus.library(ui, library, settings, jobs, waiting)),
+             }
+diff --git a/crates/zakuro/src/subtitles.rs b/crates/zakuro/src/subtitles.rs
+new file mode 100644
+index 0000000..e716383
+--- /dev/null
++++ b/crates/zakuro/src/subtitles.rs
+@@ -0,0 +1,142 @@
++//! subtitles over a game's movies and voiced scenes, from .srt files in its mods folder's subtitles/, named after
++//! the movie or stream they go with (see zakuro_core::media), timed in the game's frames from when it started on it
++
++use std::path::Path;
++
++/// the console's frame rate
++const FPS: f64 = 59.831;
++/// frames w/o a read of the movie or stream before it counts as stopped, skipped or left, its lines w/ it
++pub const QUIET: u64 = 180;
++
++/// one line, when it shows and stops, in seconds
++#[derive(Debug, Clone, PartialEq)]
++pub struct Cue {
++    pub from: f64,
++    pub to: f64,
++    pub text: String,
++}
++
++/// the lines of a movie going on now
++pub struct Playing {
++    pub name: String,
++    pub cues: Vec<Cue>,
++    /// the game's frame when it started
++    pub start: u64,
++    /// the reads of it seen (see zakuro_core::media::reads), and the frame the last new one came
++    pub reads: u64,
++    pub read_at: u64,
++}
++
++impl Playing {
++    /// the line showing at frame, none between lines
++    pub fn at(&self, frame: u64) -> Option<&str> {
++        let t = frame.saturating_sub(self.start) as f64 / FPS;
++        self.cues.iter().find(|cue| t >= cue.from && t < cue.to).map(|cue| cue.text.as_str())
++    }
++
++    /// past its last line at frame
++    pub fn over(&self, frame: u64) -> bool {
++        let t = frame.saturating_sub(self.start) as f64 / FPS;
++        self.cues.last().is_none_or(|cue| t >= cue.to)
++    }
++
++    /// reads of it so far at frame, whether the game is still on it: no new one for QUIET frames means it stopped
++    pub fn reading(&mut self, reads: u64, frame: u64) -> bool {
++        if reads != self.reads {
++            self.reads = reads;
++            self.read_at = frame;
++        }
++        frame.saturating_sub(self.read_at) < QUIET
++    }
++}
++
++/// the lines in dir for the movie or stream name, none when it has no file
++pub fn load(dir: &Path, name: &str) -> Option<Vec<Cue>> {
++    let text = std::fs::read_to_string(dir.join(format!("{name}.srt"))).ok()?;
++    let cues = parse(&text);
++    (!cues.is_empty()).then_some(cues)
++}
++
++/// an .srt's lines, the ones it can read
++pub fn parse(text: &str) -> Vec<Cue> {
++    let text = text.trim_start_matches('\u{feff}').replace("\r\n", "\n");
++    let mut cues = Vec::new();
++    for block in text.split("\n\n") {
++        let mut lines = block.lines().map(str::trim_end).filter(|line| !line.is_empty());
++        let Some(mut first) = lines.next() else { continue };
++        if !first.contains("-->") {
++            let Some(next) = lines.next() else { continue };
++            first = next;
++        }
++        let Some((from, to)) = first.split_once("-->") else { continue };
++        let (Some(from), Some(to)) = (seconds(from), seconds(to)) else { continue };
++        let text = lines.collect::<Vec<_>>().join("\n");
++        if !text.is_empty() {
++            cues.push(Cue { from, to, text });
++        }
++    }
++    cues.sort_by(|a, b| a.from.total_cmp(&b.from));
++    cues
++}
++
++/// 00:01:02,345 in seconds
++fn seconds(stamp: &str) -> Option<f64> {
++    let stamp = stamp.trim().replace(',', ".");
++    let mut parts = stamp.split(':').rev();
++    let s: f64 = parts.next()?.parse().ok()?;
++    let m: f64 = parts.next().unwrap_or("0").parse().ok()?;
++    let h: f64 = parts.next().unwrap_or("0").parse().ok()?;
++    Some(h * 3600.0 + m * 60.0 + s)
++}
++
++/// the line over the bottom of the top screen, rect being where it shows in the window, in points
++pub fn show(ctx: &egui::Context, rect: egui::Rect, text: &str) {
++    let size = (rect.height() * 0.065).clamp(10.0, 48.0);
++    egui::Area::new(egui::Id::new("subtitles"))
++        .pivot(egui::Align2::CENTER_BOTTOM)
++        .fixed_pos(egui::pos2(rect.center().x, rect.bottom() - rect.height() * 0.03))
++        .interactable(false)
++        .order(egui::Order::Foreground)
++        .show(ctx, |ui| {
++            ui.set_max_width(rect.width() * 0.92);
++            egui::Frame::new()
++                .fill(egui::Color32::from_black_alpha(170))
++                .corner_radius(size * 0.25)
++                .inner_margin(egui::Margin::symmetric((size * 0.5) as i8, (size * 0.2) as i8))
++                .show(ui, |ui| {
++                    ui.label(egui::RichText::new(text).size(size).color(egui::Color32::WHITE));
++                });
++        });
++}
++
++#[cfg(test)]
++mod tests {
++    use super::*;
++
++    #[test]
++    fn parse_reads_numbered_blocks() {
++        let cues = parse("1\n00:00:01,500 --> 00:00:03,000\nHello\n\n2\r\n00:01:00,000 --> 00:01:02,250\r\nTwo\r\nlines\r\n");
++        assert_eq!(cues, vec![
++            Cue { from: 1.5, to: 3.0, text: "Hello".into() },
++            Cue { from: 60.0, to: 62.25, text: "Two\nlines".into() },
++        ]);
++    }
++
++    #[test]
++    fn playing_shows_the_line_for_the_frame() {
++        let playing = Playing { name: "x".into(), cues: parse("1\n00:00:01,000 --> 00:00:02,000\nHi\n"), start: 100, reads: 0, read_at: 100 };
++        assert_eq!(playing.at(100), None);
++        assert_eq!(playing.at(100 + 90), Some("Hi"));
++        assert!(!playing.over(100 + 90));
++        assert!(playing.over(100 + 200));
++    }
++
++    #[test]
++    fn playing_stops_when_the_reads_do() {
++        let mut playing = Playing { name: "x".into(), cues: Vec::new(), start: 0, reads: 5, read_at: 0 };
++        assert!(playing.reading(6, 50));
++        assert!(playing.reading(6, 50 + QUIET - 1));
++        assert!(!playing.reading(6, 50 + QUIET));
++        assert!(playing.reading(7, 50 + QUIET + 1));
++    }
++}

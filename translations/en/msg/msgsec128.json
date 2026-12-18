@@ -1,0 +1,735 @@
+{
+ "file": "msgsec128.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "9238b1a0",
+   "en": "Jin's Heart{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "8c35349b",
+   "en": "Visit Jin{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "b8720782",
+   "en": "Cafe Meet{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "b974de48",
+   "en": "Top Model{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "c43aac36",
+   "en": "Rick's Blood{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "3dd6a62c",
+   "en": "Rick & Merchants{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "4547fb32",
+   "en": "Rick's Pain{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "a75aaef6",
+   "en": "Jin's Promo Get{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "3ffb0ed3",
+   "en": "%s\nGlad to see you here!{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "e778af4d",
+   "en": "Hey,\nLooking good today.\nHappy to see you, too.{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "d7b14754",
+   "en": "Hello,\nSuch a lovely smile.{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "288e9c12",
+   "en": "I asked Jin for\nadvice on my shop.{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "4ce54486",
+   "en": "See you later.{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "855d9316",
+   "en": "Leo's Promo Get{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "f0f78418",
+   "en": "%s\nWhat luck, meeting here,\nhuh!{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "d40425b5",
+   "en": "Hey, %s!\nHow are you?{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "18392e17",
+   "en": "Yo!\nNice day.{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "db576b35",
+   "en": "I asked Leo for\nadvice on my shop.{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "ea5c8935",
+   "en": "...Time's up.\nTalk again soon!{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "af2230a4",
+   "en": "Yves's Promo Get 1{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "e94c6dca",
+   "en": "Oh, did you come\nto see me? Hehe,\njust kidding.{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "22626242",
+   "en": "{1B}C9Bonjour{1B}C1{1B}h0111, Sis.\nWhat a coincidence here!{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "06cbedb0",
+   "en": "Sis,\nHello.{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "5c4dbda2",
+   "en": "I asked Yves for\nadvice on my shop.{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "0bdfbbb2",
+   "en": "I go to an international\nschool. Everyone shops\non {1B}C9e-commerce{1B}C1{1B}h0301, you know.{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "fe2116eb",
+   "en": "Why not make a shop\nwebsite, maybe?{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "18de2a37",
+   "en": "And your {1B}C9Blog{1B}C1{1B}h0251 too...\nThen I'd check it every day!{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "eccdaf73",
+   "en": "At {1B}C9Promotion{1B}C6{1B}h0071,\nyou can now choose\n\"Online Ads\".{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "25c4d38a",
+   "en": "Intelligence up by 2{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "3c316705",
+   "en": "Had fun.\nSee you again?{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "208fd85d",
+   "en": "Akira's Promo Get 1{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "c5af0e51",
+   "en": "Oh, you're %s?\nIt's good to meet you.{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "79110b42",
+   "en": "Hello,\nI felt I'd meet you here,\nI can't say why, though...{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "d6ac001c",
+   "en": "%s,\nGlad to see you well.{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "eb249382",
+   "en": "I asked Akira for\nadvice on my shop.{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "4adb051b",
+   "en": "In medical fields too,\n{1B}C9DM{1B}C1{1B}h0075 for each\nfield is very active.{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "a48e39e7",
+   "en": "A handwritten {1B}C9DM{1B}C1{1B}h0075\nwith a woman's touch\nwould work well too.{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "74616910",
+   "en": "At {1B}C9Promotion{1B}C6{1B}h0071,\nyou can now choose\n\"{1B}C9DM{1B}C6{1B}h0075\".{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "25c4d38a",
+   "en": "Intelligence up by 2{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "0763d141",
+   "en": "I'd like to stay a while,\nbut it looks like time's up.\nUntil next time, then.{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "563b2101",
+   "en": "Fleming's Promo Get 1{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "eb7c8331",
+   "en": "You again?\nOften, eh?{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "7f8b6ed4",
+   "en": "Hey,\nWorking hard lately.{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "4cb29da2",
+   "en": "Hello,\nLovely day.{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "7c406f1d",
+   "en": "Feels like going\nfor a picnic.{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "b1d522dc",
+   "en": "I asked Fleming for\nadvice on my shop.{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "4adc10ca",
+   "en": "Isn't it about time?\nToday was fun.\nLet's meet again.{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "41174542",
+   "en": "George's Promo Get 1{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "5538076c",
+   "en": "Mayu appeared{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "9b79b660",
+   "en": "Oh, good timing.\nI wanted to talk.{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "1715f7f4",
+   "en": "Let me help out\nat your shop?{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "162692b0",
+   "en": "I quit my exclusive deal\nfrom \"Belle Fam\" now.\nI don't like exclusives.{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "8ef76565",
+   "en": "I haven't signed\nanything yet.{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "2bd7938c",
+   "en": "How about a fashion show\nat your shop? I'll model\nfor it!{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "4fc97d4e",
+   "en": "At {1B}C9Promotion{1B}C6{1B}h0071,\nyou can now choose\n\"{1B}C9Floor Show{1B}C6{1B}h0249\".{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "21f838cd",
+   "en": "\"{1B}C9Floor Show{1B}C6{1B}h0249\"\ncan be held once a year.{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "25c4d38a",
+   "en": "Intelligence up by 2{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "dde1e398",
+   "en": "Hey,\nCute %s{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "9027d83f",
+   "en": "%s, that smile...\nGlad to see me, huh?{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "3d2d3498",
+   "en": "Oh, the famous {1B}C9Owner{1B}C1{1B}h0005!\nHow have you been?{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "5f5664d1",
+   "en": "I asked George for\nadvice on my shop.{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "dfadc923",
+   "en": "Time's up. I must go.\nWe'll meet again soon.\nCall me anytime.{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "a55e41dc",
+   "en": "Rick's Promo Get 1{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "a6180a2c",
+   "en": "Hey, %s{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "85eaeac7",
+   "en": "Hello, lovely day.{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "77f221c9",
+   "en": "Oh, %s?\nCoincidence!{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "2d64582d",
+   "en": "I asked Rick for\nadvice on my shop.{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "eac48486",
+   "en": "One idea is to run\nads in fashion mags.{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "b3220986",
+   "en": "It reaches fashion fans,\nso ads work better.{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "3e924b7d",
+   "en": "At {1B}C9Promotion{1B}C6{1B}h0071,\nyou can now choose\n\"Magazine Ads\".{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "25c4d38a",
+   "en": "Intelligence up by 2{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "c5b1458f",
+   "en": "Well then,\nSee you!{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "9199c174",
+   "en": "First Cafe{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "dc9e10b9",
+   "en": "Welcome!\nWelcome to Cafe Pumera!{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "99ff771e",
+   "en": "Enjoy our specialty\ncocktails and great\nfood, relax here.{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "8e82a62c",
+   "en": "Cafes are useful for\npicking up rumors and\nboosting your stats.{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "87b23a9e",
+   "en": "Gave my name.{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "8567d3f8",
+   "en": "Oh... you're %s?\nAre you, perhaps,\nArisa's sister?{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "74bb038f",
+   "en": "I see, you became\n{1B}C9Owner{1B}C1{1B}h0005 too.{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "156ab17e",
+   "en": "Arisa was a regular here,\ntoo... Isn't she in America?{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "fae7a7b1",
+   "en": "In America, women owners\nare respected and have\nmany backers, I hear.{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "7f1c2c90",
+   "en": "A sign of respect\nfor women's work.{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "9a3fd30c",
+   "en": "Here in {1B}C9Harbor City{1B}C1{1B}h0273,\nI'm Kei, and I'll support you.{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "dc36686c",
+   "en": "As an older friend,\nTell me your worries.\nNice to meet you, %s.{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "e1f7b2ee",
+   "en": "Drink with me?{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "b258703c",
+   "en": "I want your work advice.{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "c9005c31",
+   "en": "Thanks!\nWell, that's all\nfor today.{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "23dbbfca",
+   "en": "Bye, %s\nCome back!{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "ca23baaf",
+   "en": "Tell me business tips!{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "645ef99a",
+   "en": "Intelligence up by 1{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "1fc2a28b",
+   "en": "Love advice, please?{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "b6a825ab",
+   "en": "%s, what kind of\nguy catches your eye?{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "0e3999e2",
+   "en": "Charm up by 1{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "5bafd8fd",
+   "en": "Any menu recommendations?{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "645ef99a",
+   "en": "Intelligence up by 1{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "53267f49",
+   "en": "See you, %s.\nWork matters,\nbut love shines!{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "4465faf9",
+   "en": "Enjoy your life!{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "68e9b614",
+   "en": "Check the \"Mens Data\" to\nsee your romance with\nthe men you've met.{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "5554dea3",
+   "en": "Cafe Misc 1{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "e1f7b2ee",
+   "en": "Drink with me?{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "b258703c",
+   "en": "I want your work advice.{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "c9005c31",
+   "en": "Thanks!\nWell, that's all\nfor today.{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "23dbbfca",
+   "en": "Bye, %s\nCome back!{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "ca23baaf",
+   "en": "Tell me business tips!{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "645ef99a",
+   "en": "Intelligence up by 1{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "1fc2a28b",
+   "en": "Love advice, please?{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "b6a825ab",
+   "en": "%s, what kind of\nguy catches your eye?{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "0e3999e2",
+   "en": "Charm up by 1{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "5bafd8fd",
+   "en": "Any menu recommendations?{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "645ef99a",
+   "en": "Intelligence up by 1{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "0feadf7a",
+   "en": "Cafe Misc 2{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "e1f7b2ee",
+   "en": "Drink with me?{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "b258703c",
+   "en": "I want your work advice.{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "c9005c31",
+   "en": "Thanks!\nWell, that's all\nfor today.{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "23dbbfca",
+   "en": "Bye, %s\nCome back!{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "ca23baaf",
+   "en": "Tell me business tips!{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "645ef99a",
+   "en": "Intelligence up by 1{05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "1fc2a28b",
+   "en": "Love advice, please?{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "b6a825ab",
+   "en": "%s, what kind of\nguy catches your eye?{05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "0e3999e2",
+   "en": "Charm up by 1{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "5bafd8fd",
+   "en": "Any menu recommendations?{05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "645ef99a",
+   "en": "Intelligence up by 1{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "b12df155",
+   "en": "Cafe Misc 3{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "e1f7b2ee",
+   "en": "Drink with me?{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "b258703c",
+   "en": "I want your work advice.{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "c9005c31",
+   "en": "Thanks!\nWell, that's all\nfor today.{05}{05}{05}"
+  },
+  {
+   "i": 126,
+   "src": "23dbbfca",
+   "en": "Bye, %s\nCome back!{05}{05}{05}"
+  },
+  {
+   "i": 127,
+   "src": "ca23baaf",
+   "en": "Tell me business tips!{05}{05}{05}"
+  },
+  {
+   "i": 128,
+   "src": "645ef99a",
+   "en": "Intelligence up by 1{05}{05}{05}"
+  },
+  {
+   "i": 129,
+   "src": "1fc2a28b",
+   "en": "Love advice, please?{05}{05}{05}"
+  },
+  {
+   "i": 130,
+   "src": "b6a825ab",
+   "en": "%s, what kind of\nguy catches your eye?{05}{05}{05}"
+  },
+  {
+   "i": 131,
+   "src": "0e3999e2",
+   "en": "Charm up by 1{05}{05}{05}"
+  },
+  {
+   "i": 132,
+   "src": "5bafd8fd",
+   "en": "Any menu recommendations?{05}{05}{05}"
+  },
+  {
+   "i": 133,
+   "src": "645ef99a",
+   "en": "Intelligence up by 1{05}{05}{05}"
+  },
+  {
+   "i": 134,
+   "src": "5d4783a6",
+   "en": "Cafe Misc 4{05}{05}{05}"
+  },
+  {
+   "i": 135,
+   "src": "e1f7b2ee",
+   "en": "Drink with me?{05}{05}{05}"
+  },
+  {
+   "i": 136,
+   "src": "b258703c",
+   "en": "I want your work advice.{05}{05}{05}"
+  },
+  {
+   "i": 137,
+   "src": "c9005c31",
+   "en": "Thanks!\nWell, that's all\nfor today.{05}{05}{05}"
+  },
+  {
+   "i": 138,
+   "src": "23dbbfca",
+   "en": "Bye, %s\nCome back!{05}{05}{05}"
+  },
+  {
+   "i": 139,
+   "src": "ca23baaf",
+   "en": "Tell me business tips!{05}{05}{05}"
+  },
+  {
+   "i": 140,
+   "src": "645ef99a",
+   "en": "Intelligence up by 1{05}{05}{05}"
+  },
+  {
+   "i": 141,
+   "src": "1fc2a28b",
+   "en": "Love advice, please?{05}{05}{05}"
+  },
+  {
+   "i": 142,
+   "src": "b6a825ab",
+   "en": "%s, what kind of\nguy catches your eye?{05}{05}{05}"
+  },
+  {
+   "i": 143,
+   "src": "0e3999e2",
+   "en": "Charm up by 1{05}{05}{05}"
+  },
+  {
+   "i": 144,
+   "src": "5bafd8fd",
+   "en": "Any menu recommendations?{05}{05}{05}"
+  },
+  {
+   "i": 145,
+   "src": "645ef99a",
+   "en": "Intelligence up by 1{05}{05}{05}"
+  }
+ ]
+}

@@ -1,0 +1,885 @@
+{
+ "file": "msgsec182.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "d63ec89e",
+   "en": "Invitation{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "f9254c3f",
+   "en": "Tonight, you have a meeting\nwith {1B}C9Tanic Innovation{1B}C6{1B}h0053{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "5b8eea31",
+   "en": "We've been waiting.\nThis way, please.{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "4b8e45ce",
+   "en": "Ohtani has reserved the\ncorner seat over there.{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "b5e54b98",
+   "en": "Ohtani was waiting\nat the corner seat.{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "b3559382",
+   "en": "Thanks for coming. Please,\nhave a drink.{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "beaf52fa",
+   "en": "Once seated, Ohtani\nsmoothly offered a drink\nwith refined grace.{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "af512741",
+   "en": "Actually, I went to\nelementary school with\nYumiko Shima of \"U&A\",{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "e665cef5",
+   "en": "Thanks to her intro,\nI also deal with\nSuezou Ida.{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "93319781",
+   "en": "Ohtani takes out\nthe property documents and\nbegins to explain.{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "0b9fced4",
+   "en": "You seem busy, so\nlet's get right to it,\nif I may...{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "89769138",
+   "en": "In Ginza and Aoyama,\nperfect ones for you\nare going cheap.{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "0af96984",
+   "en": "You can buy or rent.\nThe best property,\nnever to come again.{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "d765ae56",
+   "en": "Owned by a {1B}C9Foreign Fund{1B}C1{1B}h0060,\nand they must sell suddenly,\nso I'm introducing it to you.{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "7139d05a",
+   "en": "Small {1B}C9Down Payment{1B}C1{1B}h0061\nand a loan is all you need.{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "4df752f9",
+   "en": "Once you apply, you can\npay by next month's end.{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "f5f7d68d",
+   "en": "No thanks.{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "5fc2653d",
+   "en": "I see. Thanks for taking\nyour time, you're busy.\nThank you very much.{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "1d5f204d",
+   "en": "Quick decision!{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "aaef0749",
+   "en": "I'll see.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "15418ed2",
+   "en": "Thank you.{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "df711e0f",
+   "en": "After the property talk,\nOhtani took out a file.{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "c029ff2b",
+   "en": "The papers covered a bigger\nreal estate {1B}C9Investment{1B}C6{1B}h0064\nin more detail.{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "1de065b4",
+   "en": "We buy cheap, old properties,\nhave affiliates renovate them,\nand resell them...{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "09af3cc8",
+   "en": "We take over businesses\nforeign firms are leaving,\nrevive them or sell them.{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "0d61f736",
+   "en": "All paid in {1B}C9Cash{1B}C1{1B}h0062, so the\n{1B}C9Profit Margins{1B}C1{1B}h0090 are high,\n{1B}C9Customer Satisfaction{1B}C1{1B}h0063 #1.{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "18cc9046",
+   "en": "Aside from this, do you\nhave any plans to make an\n{1B}C9Investment{1B}C1{1B}h0064?{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "58dd4951",
+   "en": "Funds return within\n2 weeks to 7 months.{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "0a1593b4",
+   "en": "{1B}C9Returns{1B}C1{1B}h0065 come to 20%-50%\nof your {1B}C9Investment{1B}C1{1B}h0064.{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "94767154",
+   "en": "How about a stable\nasset investment?{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "3037ed33",
+   "en": "Investing.{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "e065cf08",
+   "en": "I see... What a shame,\nsuch a good property,\nthat's unfortunate.{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "e9bf8e19",
+   "en": "Amounts are in units of\n1 million yen. How much\nwill you invest?{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "96dac44f",
+   "en": "Invest 1M yen.{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "ba6ddc3a",
+   "en": "Invest 3M yen.{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "0998feab",
+   "en": "Invest 5M yen.{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "62213833",
+   "en": "Then, I'll hand over\nthe documents, so...{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "c679e7d0",
+   "en": "Please fill in the forms,\nthen make the payment.\nWhenever suits you.{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "067c98fe",
+   "en": "Oh, these... I hope\nthey suit your taste.{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "1b87eb0e",
+   "en": "Handed a box of\nassorted sweets.{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "3a4a680b",
+   "en": "No, I'll pass.{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "e065cf08",
+   "en": "I see... What a shame,\nsuch a good property,\nthat's unfortunate.{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "cac0fae4",
+   "en": "Thanks for today.\nIf I find a good one,\nI'll give you a call.{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "23d07831",
+   "en": "I put 1M yen into\n{1B}C9Investment{1B}C6{1B}h0064.{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "a37c7350",
+   "en": "I put 3M yen into\n{1B}C9Investment{1B}C6{1B}h0064.{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "0c2429d4",
+   "en": "I put 5M yen into\n{1B}C9Investment{1B}C6{1B}h0064.{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "e06b218f",
+   "en": "Tutorial_Trends{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "3e23f244",
+   "en": "Found you!\n%s%s{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "f1d3456e",
+   "en": "You run a shop, right?\nKnown at {1B}C9Academy{1B}C1{1B}h0001 too.{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "885e34d0",
+   "en": "Yo, %s{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "a10292ed",
+   "en": "I took a quick look\nat your shop...{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "1d33614c",
+   "en": "Fleming mentioned the\n{1B}C9Concept{1B}C1{1B}h0147, right?{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "9d0c3b5e",
+   "en": "Are you stocking with the\n{1B}C9Concept{1B}C1{1B}h0147 in mind?{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "40759246",
+   "en": "If your shop has its own\nstyle in its lineup, you\ncan narrow your customers?{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "9f69dc61",
+   "en": "\"{1B}C9Concept{1B}C6{1B}h0147 Stocking\"\nis now available.{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "94371538",
+   "en": "Pick a favorite brand and\nstock is 70% that brand,\n30% other brands.{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "f9141d94",
+   "en": "You can expect customers\nwho like that style\nto visit your shop.{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "f00fa0ea",
+   "en": "Also, {1B}C9Trend{1B}C1{1B}h0243 and\n{1B}C9Research{1B}C1{1B}h0176 properly, OK?{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "b4224f76",
+   "en": "Stock up on trend items\nand sales will rise!{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "7009614e",
+   "en": "{1B}C9Trend{1B}C1{1B}h0243, are you\ndoing {1B}C9Research{1B}C1{1B}h0176 properly?{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "b4224f76",
+   "en": "Stock up on trend items\nand sales will rise!{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "96c5dc2d",
+   "en": "Careful when\nyou stock up.\nSee ya!{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "97779f8a",
+   "en": "With \"Self-Stock\" you can\nnow buy trend items\nmarked with a star.{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "13dd1d29",
+   "en": "Academy Warning 1{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "feb7427e",
+   "en": "Phone is ringing{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "0e868342",
+   "en": "Hey! Midterms are\nnext month, they say.{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "9858b9ed",
+   "en": "Are you studying\nat {1B}C9Academy{1B}C1{1B}h0001?{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "e1d816f1",
+   "en": "Let me tell you, don't\nlose to Naomi, okay?\nSame major, right?{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "92966af3",
+   "en": "Study for the exam\nat {1B}C9Academy{1B}C6{1B}h0001\nnow, okay?{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "66eefd20",
+   "en": "Academy Warning 2{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "feb7427e",
+   "en": "Phone is ringing{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "2f649ec5",
+   "en": "%s\nMidterm exam next\nmonth. Studying?{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "89f3badb",
+   "en": "The exam scope is\nreally tough, you know.\nI need to ask teacher...{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "92966af3",
+   "en": "Study for the exam\nat {1B}C9Academy{1B}C6{1B}h0001\nnow, okay?{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "82df7979",
+   "en": "Academy Warning 3{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "feb7427e",
+   "en": "Phone is ringing{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "0979a0c8",
+   "en": "Hey there, Ms. %s\nMidterms are next month...\nDo you remember my assignment?{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "a77b4759",
+   "en": "If you want to be the\nbest lady, gain knowledge\nand show results, understood?{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "8f87b0f4",
+   "en": "To get closer to Fleming,\nget honored as a top\nscorer on the finals.{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "bcd37fe9",
+   "en": "Hey, %s\nMidterms next month?{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "d5ba4eee",
+   "en": "Are you studying at\n{1B}C9Academy{1B}C1{1B}h0001?{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "b123dee4",
+   "en": "Hmm, I want to study\nhard and get praise from\nFleming, but...{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "92966af3",
+   "en": "Study for the exam\nat {1B}C9Academy{1B}C6{1B}h0001\nnow, okay?{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "f195a7fa",
+   "en": "Academy Warning 4{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "feb7427e",
+   "en": "Phone is ringing{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "2bccd9a2",
+   "en": "%s\nMidterms next month,\nare you prepared?{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "c8132c11",
+   "en": "Every year, this\nseason's a drag.\nUgh... Hate it.{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "92966af3",
+   "en": "Study for the exam\nat {1B}C9Academy{1B}C6{1B}h0001\nnow, okay?{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "13dd1d29",
+   "en": "Academy Warning 1{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "feb7427e",
+   "en": "Phone is ringing{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "0e9b8918",
+   "en": "Hey, %s\nFinals next month,\nare you prepared?{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "825daff2",
+   "en": "For Fashion class,\nI'll help you guess the\nexam topics, promise!{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "92966af3",
+   "en": "Study for the exam\nat {1B}C9Academy{1B}C6{1B}h0001\nnow, okay?{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "66eefd20",
+   "en": "Academy Warning 2{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "feb7427e",
+   "en": "Phone is ringing{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "25781fed",
+   "en": "Oh, %s\nFinals next month?{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "117e1206",
+   "en": "I really want the next\n{1B}C9Owl{1B}C1{1B}h0245! I need to\nstudy hard...{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "92966af3",
+   "en": "Study for the exam\nat {1B}C9Academy{1B}C6{1B}h0001\nnow, okay?{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "82df7979",
+   "en": "Academy Warning 3{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "feb7427e",
+   "en": "Phone is ringing{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "44651ba5",
+   "en": "Hey there, Ms. %s\nFinals are next month...\nDo you remember my assignment?{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "a77b4759",
+   "en": "If you want to be the\nbest lady, gain knowledge\nand show results, understood?{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "4d75d41c",
+   "en": "To advance your romance\nwith Fleming, get an {1B}C9Owl{1B}C6{1B}h0245\nat the finals and get honored.{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "a1374cdc",
+   "en": "Hey, %s\nHehe, listen up!{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "f08b0b10",
+   "en": "I'm ready for the exam,\nI'm all set!\n{1B}C9Gold Owl{1B}C1{1B}h0214 is mine~{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "92966af3",
+   "en": "Study for the exam\nat {1B}C9Academy{1B}C6{1B}h0001\nnow, okay?{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "f195a7fa",
+   "en": "Academy Warning 4{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "feb7427e",
+   "en": "Phone is ringing{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "966e1ac7",
+   "en": "%s\nNext finals are our\nlast showdown!{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "f80aff7e",
+   "en": "This is my last exam at\n{1B}C9Academy{1B}C1{1B}h0001, so\nI'm going to study hard!{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "92966af3",
+   "en": "Study for the exam\nat {1B}C9Academy{1B}C6{1B}h0001\nnow, okay?{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "beaea1e2",
+   "en": "Gift from Arisa 1{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "4e3ac0fc",
+   "en": "Costume box came!{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "07bb5d2f",
+   "en": "Inside is a lovely\npink dress.{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "2449a345",
+   "en": "Mail arrived.{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "a6c462c9",
+   "en": "Subject: To %s{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "b1bad46f",
+   "en": "\"Did the dress arrive?\nI picked a design\nthat suits you.\"{05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "bbb28870",
+   "en": "\"The {1B}C9Business Award{1B}C1{1B}h0002\nis coming up, right? You'll\nsurely take {1B}C9Bronze Award{1B}C1{1B}h0020.\"{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "6476420b",
+   "en": "\"Wear that dress when\nyou go to the ceremony.\n                Arisa\"{05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "1615e5db",
+   "en": "Received Rose Dress\n(Pink).{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "0ccacbb9",
+   "en": "Change in the Powder Room\n\"{1B}C9Closet{1B}C6{1B}h0288\"{05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "eb5990d2",
+   "en": "Gift from Arisa 2{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "4e3ac0fc",
+   "en": "Costume box came!{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "a7ea9dd3",
+   "en": "Inside is a lovely\nlight blue dress.{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "2449a345",
+   "en": "Mail arrived.{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "413660aa",
+   "en": "Subject: Been ages{05}{05}{05}"
+  },
+  {
+   "i": 126,
+   "src": "bb8c799e",
+   "en": "\"The {1B}C9Business Award{1B}C1{1B}h0002\nceremony is near. How are\nyou doing?\"{05}{05}{05}"
+  },
+  {
+   "i": 127,
+   "src": "4c320ffa",
+   "en": "\"To cheer you on, I'm\nsending another dress.\nDifferent from last year.\"{05}{05}{05}"
+  },
+  {
+   "i": 128,
+   "src": "7b363778",
+   "en": "\"You'll wear this at the\n{1B}C9Silver Award{1B}C1{1B}h0022 ceremony.\nI'm looking forward to it.\"{05}{05}{05}"
+  },
+  {
+   "i": 129,
+   "src": "aa8c8184",
+   "en": "\"Always watching over you.\n                Arisa\"{05}{05}{05}"
+  },
+  {
+   "i": 130,
+   "src": "56220a13",
+   "en": "Received Rose Dress\n(Light Blue).{05}{05}{05}"
+  },
+  {
+   "i": 131,
+   "src": "0ccacbb9",
+   "en": "Change in the Powder Room\n\"{1B}C9Closet{1B}C6{1B}h0288\"{05}{05}{05}"
+  },
+  {
+   "i": 132,
+   "src": "c299e0a7",
+   "en": "Gift from Arisa 3{05}{05}{05}"
+  },
+  {
+   "i": 133,
+   "src": "4e3ac0fc",
+   "en": "Costume box came!{05}{05}{05}"
+  },
+  {
+   "i": 134,
+   "src": "d84fff31",
+   "en": "Inside is a lovely\norange dress.{05}{05}{05}"
+  },
+  {
+   "i": 135,
+   "src": "2449a345",
+   "en": "Mail arrived.{05}{05}{05}"
+  },
+  {
+   "i": 136,
+   "src": "079c6a2b",
+   "en": "Subject: Dear sis{05}{05}{05}"
+  },
+  {
+   "i": 137,
+   "src": "5590af72",
+   "en": "\"This year, the announcement\nof {1B}C9Gold Award{1B}C1{1B}h0023!\"{05}{05}{05}"
+  },
+  {
+   "i": 138,
+   "src": "373c788d",
+   "en": "\"You'll win.\n You're my sis!\n You'll be OK!\"{05}{05}{05}"
+  },
+  {
+   "i": 139,
+   "src": "be04386f",
+   "en": "\"A dress that suits you\nwell. Wear it at the\nceremony. Arisa\"{05}{05}{05}"
+  },
+  {
+   "i": 140,
+   "src": "f58b7080",
+   "en": "Received Rose Dress\n(Orange).{05}{05}{05}"
+  },
+  {
+   "i": 141,
+   "src": "0ccacbb9",
+   "en": "Change in the Powder Room\n\"{1B}C9Closet{1B}C6{1B}h0288\"{05}{05}{05}"
+  },
+  {
+   "i": 142,
+   "src": "dc42177d",
+   "en": "Gift from Arisa 4{05}{05}{05}"
+  },
+  {
+   "i": 143,
+   "src": "4e3ac0fc",
+   "en": "Costume box came!{05}{05}{05}"
+  },
+  {
+   "i": 144,
+   "src": "d9e485d9",
+   "en": "Inside is a lovely\npurple dress.{05}{05}{05}"
+  },
+  {
+   "i": 145,
+   "src": "2449a345",
+   "en": "Mail arrived.{05}{05}{05}"
+  },
+  {
+   "i": 146,
+   "src": "a6c462c9",
+   "en": "Subject: To %s{05}{05}{05}"
+  },
+  {
+   "i": 147,
+   "src": "0537a27b",
+   "en": "\"The ceremony is\ncoming up soon.\"{05}{05}{05}"
+  },
+  {
+   "i": 148,
+   "src": "a3c685f4",
+   "en": "\"You've worked so hard,\nbelieve in your dreams.\"{05}{05}{05}"
+  },
+  {
+   "i": 149,
+   "src": "7aa5e008",
+   "en": "\"A special dress and pearl\nearrings for you. Wear them\nat the ceremony. Arisa\"{05}{05}{05}"
+  },
+  {
+   "i": 150,
+   "src": "4475fd9e",
+   "en": "Received Rose Mermaid Dress\n(Purple) and Pearl Earrings.{05}{05}{05}"
+  },
+  {
+   "i": 151,
+   "src": "0ccacbb9",
+   "en": "Change in the Powder Room\n\"{1B}C9Closet{1B}C6{1B}h0288\"{05}{05}{05}"
+  },
+  {
+   "i": 152,
+   "src": "66c7b76f",
+   "en": "Arisa's Blessing 3{05}{05}{05}"
+  },
+  {
+   "i": 153,
+   "src": "2ab51f93",
+   "en": "A present box\narrived.{05}{05}{05}"
+  },
+  {
+   "i": 154,
+   "src": "f0b7c45b",
+   "en": "Inside, a {1B}C9Sleeper Pin{1B}C6{1B}h0102\nwith colorful ribbons.{05}{05}{05}"
+  },
+  {
+   "i": 155,
+   "src": "2449a345",
+   "en": "Mail arrived.{05}{05}{05}"
+  },
+  {
+   "i": 156,
+   "src": "3cdf4982",
+   "en": "Subject: Congrats on Level 3{05}{05}{05}"
+  },
+  {
+   "i": 157,
+   "src": "e498832d",
+   "en": "\"As a congratulations gift,\nI'm sending you a {1B}C9Sleeper Pin{1B}C1{1B}h0102.\"{05}{05}{05}"
+  },
+  {
+   "i": 158,
+   "src": "69f0b6d7",
+   "en": "\"%s,\nCongrats, for real!\nAs expected!\"{05}{05}{05}"
+  },
+  {
+   "i": 159,
+   "src": "392f44c5",
+   "en": "\"I'm now working at a\nfamous {1B}C9Boutique{1B}C1{1B}h0058\nthat handles Level 4 items.\"{05}{05}{05}"
+  },
+  {
+   "i": 160,
+   "src": "a27091c8",
+   "en": "\"Win the {1B}C9Gold Award{1B}C1{1B}h0023\ntoo, and become a Level 4 shop.\"{05}{05}{05}"
+  },
+  {
+   "i": 161,
+   "src": "52f5ac4b",
+   "en": "\"I'm always praying for\nyour success.\n                Arisa\"{05}{05}{05}"
+  },
+  {
+   "i": 162,
+   "src": "8838ec71",
+   "en": "Received Circle Ribbon\n{1B}C9Sleeper Pin{1B}C6{1B}h0102\n(6 types).{05}{05}{05}"
+  },
+  {
+   "i": 163,
+   "src": "be49e8ea",
+   "en": "Equip in the Powder Room\n\"{1B}C9Closet{1B}C6{1B}h0288\"{05}{05}{05}"
+  },
+  {
+   "i": 164,
+   "src": "9ce88777",
+   "en": "Arisa's Blessing 4{05}{05}{05}"
+  },
+  {
+   "i": 165,
+   "src": "2ab51f93",
+   "en": "A present box\narrived.{05}{05}{05}"
+  },
+  {
+   "i": 166,
+   "src": "321630e5",
+   "en": "Inside are elegant\nsilver and gold\nearrings.{05}{05}{05}"
+  },
+  {
+   "i": 167,
+   "src": "2449a345",
+   "en": "Mail arrived.{05}{05}{05}"
+  },
+  {
+   "i": 168,
+   "src": "bc8fb9ea",
+   "en": "Subject: Keep it up{05}{05}{05}"
+  },
+  {
+   "i": 169,
+   "src": "a0d67790",
+   "en": "\"Congratulations on your\nrank up to Level 4!\nHere are earrings as a gift.\"{05}{05}{05}"
+  },
+  {
+   "i": 170,
+   "src": "daf79b61",
+   "en": "\"Your shop is getting attention\nonline, you know.\"{05}{05}{05}"
+  },
+  {
+   "i": 171,
+   "src": "8beb774c",
+   "en": "\"My work is going well,\nI'm a manager at\n{1B}C9Boutique{1B}C1{1B}h0058.\"{05}{05}{05}"
+  },
+  {
+   "i": 172,
+   "src": "a7d2da24",
+   "en": "\"Surpass me and win the\n{1B}C9Platinum Award{1B}C1{1B}h0003.\"{05}{05}{05}"
+  },
+  {
+   "i": 173,
+   "src": "eec5038f",
+   "en": "\"%s, your health is\nyour capital. Take care.\n                Arisa\"{05}{05}{05}"
+  },
+  {
+   "i": 174,
+   "src": "e8e1a934",
+   "en": "Received Elegant Earrings\n(Silver and Gold).{05}{05}{05}"
+  },
+  {
+   "i": 175,
+   "src": "be49e8ea",
+   "en": "Equip in the Powder Room\n\"{1B}C9Closet{1B}C6{1B}h0288\"{05}{05}{05}"
+  }
+ ]
+}

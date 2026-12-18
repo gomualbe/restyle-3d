@@ -1,0 +1,1045 @@
+{
+ "file": "msgsec180.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "1db7a6ef",
+   "en": "Meet Yoshikuni{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "6d7a2d51",
+   "en": "A car stops in front of\nthe shop. A man gets out.{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "fafad55f",
+   "en": "Excuse me.{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "2683bee4",
+   "en": "Sorry to bother you, but\ncan I borrow a phone?\nI can't find my cell.{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "fa6456ba",
+   "en": "I lent the man the\nshop phone.{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "b9be584b",
+   "en": "Hey, it's me.\nNot 2-chome, no.{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "366af3e3",
+   "en": "Secure the property on\n6-chome right away.\nNext one, {1B}C9Shirogane{1B}C1{1B}h0057?{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "b63243b3",
+   "en": "Oh, no, sorry,\nthere's no driver,\nit was urgent.{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "2dd2984f",
+   "en": "Pardon me.\nI'm Ohtani.{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "a2c9a2cb",
+   "en": "Got his card.{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "06a8c40e",
+   "en": "(Corp.) {1B}C9Tanic Innovation{1B}C6{1B}h0053\nRepresentative Director\nYoshikuni Ohtani{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "5374efe8",
+   "en": "Manager, right?{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "238877b8",
+   "en": "I'm the {1B}C9Owner{1B}C1{1B}h0005 here.{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "87b23a9e",
+   "en": "Gave an intro.{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "bfc8a384",
+   "en": "So accomplished for\nyour age. Thanks for\nhelping today.{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "ac3ecb25",
+   "en": "Nice shop.\nWell then, I'm off.{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "6b527d5e",
+   "en": "Checked the card again.{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "0c5789dd",
+   "en": "Hmm,\nYoshikuni Ohtani, huh?\nIs he from Tanic?{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "c4ecbb32",
+   "en": "Boss, that guy\ndrove an amazing car!{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "08748d74",
+   "en": "Met Yoshikuni.\nMen's data has been updated.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "5b62f72a",
+   "en": "Thank-you call{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "feb7427e",
+   "en": "Phone is ringing{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "2a954e17",
+   "en": "Hello?\nAm I speaking with\n{1B}C9Owner{1B}C1{1B}h0005 Ms. %s?{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "5d96e4bc",
+   "en": "Nice to meet you.\nI'm Nonaka from\n{1B}C9Tanic Innovation{1B}C1{1B}h0053.{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "777a012e",
+   "en": "Sorry to call you.{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "2c0e3baa",
+   "en": "%s,\nOur CEO Ohtani\nthanks you again.{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "bf43e935",
+   "en": "To show our thanks,\nwe've sent a small\ngift.{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "297df739",
+   "en": "We're in real estate.{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "0c22b6ac",
+   "en": "We also have good\n{1B}C9Boutique{1B}C1{1B}h0058 ones.{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "4c77d53a",
+   "en": "Thank you for your\ncontinued support.\nWell then, goodbye.{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "ac33b03c",
+   "en": "A pretty box came.{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "6ee48210",
+   "en": "Inside the gift were\na soap set and a\nletter.{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "b93de7b3",
+   "en": "Wow, a lovely soap set!\nI can't bear to use it,\nit's too nice to use.{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "2170a127",
+   "en": "Oh, there's a card, too.{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "42d27812",
+   "en": "Thank you for\nyour help last time.{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "3a4a4c3e",
+   "en": "I was thrilled to meet\na lovely shop and you\nby chance.{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "b3877450",
+   "en": "Taking this opportunity,\nI hope I can be of help\nto you in some way.{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "fe2571db",
+   "en": "I hope we meet again\nsomeday.\n        Yoshikuni Ohtani{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "d63ec89e",
+   "en": "Invitation{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "feb7427e",
+   "en": "Phone is ringing{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "7bf380c9",
+   "en": "Is this Ms. %s?\nI'm Nonaka from\n{1B}C9Tanic Innovation{1B}C1{1B}h0053.{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "6edfe689",
+   "en": "Ms. %s, when is convenient\nfor you? President Ohtani\nwould like to meet you.{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "7520e100",
+   "en": "It won't take long, but\nhe has business talk.{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "fd8d1b33",
+   "en": "How about the lounge\nat a hotel near our\noffice?{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "04120a90",
+   "en": "I'll go.{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "c120cf33",
+   "en": "Thanks. On the day,\nwe'll wait for you\nin the lounge.{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "f5f7d68d",
+   "en": "No thanks.{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "00e52b5a",
+   "en": "What a shame, it's\na very good offer.{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "ab7e6aea",
+   "en": "Well then, goodbye.{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "ca4203ba",
+   "en": "Invest After 1{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "f789a52c",
+   "en": "Thanks for your support.\nI'm Ohtani from\n{1B}C9Tanic Innovation{1B}C1{1B}h0053.{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "e2d93af2",
+   "en": "The day after your payment,\n{1B}C9Settlement{1B}C1{1B}h0066 was set.{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "de1f4cc0",
+   "en": "It was a {1B}C9Dual Sale{1B}C1{1B}h0067,\nso {1B}C9Profit{1B}C1{1B}h0068 of\nabout 40% came in quickly.{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "c9166f9d",
+   "en": "Transferred to your\nbank account, so\nplease check it.{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "82a50b92",
+   "en": "Ms. %s,\nYou're sharp in\nbusiness, and lucky too.{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "6bb21dc7",
+   "en": "To see you again,\nif a {1B}C9Prime Property{1B}C1{1B}h0069\ncomes up, I'll contact you.{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "ab7e6aea",
+   "en": "Well then, goodbye.{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "15a497eb",
+   "en": "Received\n1.4M yen.{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "01234ed7",
+   "en": "Received\n4.2M yen.{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "be51764f",
+   "en": "Received\n7M yen.{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "ea88f8dc",
+   "en": "Invest After 2{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "feb7427e",
+   "en": "Phone is ringing{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "7bf380c9",
+   "en": "Is this Ms. %s?\nI'm Nonaka from\n{1B}C9Tanic Innovation{1B}C1{1B}h0053.{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "e7a958c1",
+   "en": "Could you spare a\nmoment right now?{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "b6249e62",
+   "en": "Ohtani is abroad,\nso I'll be contacting\nyou instead.{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "b820938b",
+   "en": "This time, a rare\n{1B}C9Prime Property{1B}C1{1B}h0069 came up,\nbut settlement is fast.{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "80303f6a",
+   "en": "Pay within 10 days,\nand we'll make it\nin time.{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "3037ed33",
+   "en": "Investing.{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "63572359",
+   "en": "Amounts are in 1M units,\nhow much will you invest?{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "0998feab",
+   "en": "Invest 5M yen.{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "5150ffc3",
+   "en": "Thank you.\nPayment of 5M yen,\nthank you in advance.{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "0c2429d4",
+   "en": "I put 5M yen into\n{1B}C9Investment{1B}C6{1B}h0064.{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "edba06c8",
+   "en": "Invest 10M yen.{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "967dc1ca",
+   "en": "Thanks.\nPayment of 10M yen,\nthank you in advance.{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "2d257269",
+   "en": "I put 10M yen into\n{1B}C9Investment{1B}C6{1B}h0064.{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "28ba13bb",
+   "en": "Invest 15M yen.{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "48721037",
+   "en": "Thanks.\nPayment of 15M yen,\nthank you in advance.{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "20a5db6b",
+   "en": "I put 15M yen into\n{1B}C9Investment{1B}C6{1B}h0064.{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "2282ec5e",
+   "en": "I'd like a bank loan\nto invest a lot.\n{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "c1648f3f",
+   "en": "{1B}C9Loan{1B}C1{1B}h0004 from bank?\nThat's great.{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "5fa486e6",
+   "en": "This is the best one\nyou'll ever see, so you\nshouldn't miss it.{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "ab7e6aea",
+   "en": "Well then, goodbye.{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "b926dcea",
+   "en": "Called Jin.{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "77cc1a1b",
+   "en": "Hello?\nIs it %s?\nWhat's up?{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "fbc380ee",
+   "en": "...A {1B}C9Loan{1B}C1{1B}h0004?\nWhat's this all of a sudden?\nHuh? For {1B}C9Investment{1B}C1{1B}h0064?{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "3eb86562",
+   "en": "Our bank can't offer a {1B}C9Loan{1B}C1{1B}h0004\nfor non-core business right now.{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "a793b4a2",
+   "en": "And we can't lend money\nfor real estate investments.{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "429b04e2",
+   "en": "Fine, I give up...{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "19642a2a",
+   "en": "Yes, that's wise.\nBe careful with real\nestate {1B}C9Investment{1B}C1{1B}h0064.{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "b74396e4",
+   "en": "For {1B}C9Investment{1B}C1{1B}h0064, I can't\ngive a {1B}C9Loan{1B}C1{1B}h0004, but{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "2c0c6eae",
+   "en": "If you have any troubles,\nfeel free to call anytime.\nTake care.{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "b019c3bf",
+   "en": "Ask someone else.{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "8effe5fb",
+   "en": "%s,\nAsking me for a {1B}C9Loan{1B}C1{1B}h0004?{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "c24690e7",
+   "en": "I'll pass.{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "a17a03d2",
+   "en": "So you won't invest\nthis time.\nUnderstood.{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "f0c4a775",
+   "en": "Invest After 3{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "feb7427e",
+   "en": "Phone is ringing{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "111e139a",
+   "en": "Is this Ms. %s?{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "6957c568",
+   "en": "I'm Nonaka from\n{1B}C9Tanic Innovation{1B}C1{1B}h0053.{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "433ab531",
+   "en": "Thanks for the payment.\nIt's the best deal.{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "49c72514",
+   "en": "I think this time too you'll\nsee a big {1B}C9Returns{1B}C1{1B}h0065\nwithin two weeks.{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "ab7e6aea",
+   "en": "Well then, goodbye.{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "3edb0c6c",
+   "en": "Bad invest{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "1b419ad6",
+   "en": "Boss,\nI-it's a disaster!{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "69e65bfb",
+   "en": "Did you hear?\nAbout {1B}C9Tanic Innovation{1B}C1{1B}h0053{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "b43fc328",
+   "en": "{1B}C9Debt{1B}C1{1B}h0070 tops 20 billion,\nthe president is missing,\nlooks like a scam.{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "ecffd6fe",
+   "en": "President Ohtani,\na photo labeled as a\nfraud was on TV.{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "37f210f8",
+   "en": "I got scammed.\n5M yen {1B}C9invested{1B}C6{1B}h0064\nisn't coming back...{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "e43e576e",
+   "en": "I got scammed.\n10M yen {1B}C9invested{1B}C6{1B}h0064\nisn't coming back...{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "c4c90c00",
+   "en": "I got scammed.\n15M yen {1B}C9invested{1B}C6{1B}h0064\nisn't coming back...{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "feb7427e",
+   "en": "Phone is ringing{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "302ffa96",
+   "en": "%s? It's me.\nI heard about the shop.{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "71a04b83",
+   "en": "I told you.\nYour main job comes first.\n{1B}C9Investment{1B}C1{1B}h0064 needs care.{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "45666b89",
+   "en": "Sometimes this\nhappens, so be\ncareful, okay?{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "ba134e65",
+   "en": "If it were such a good deal,\nI'd keep it to myself\nand take all the profit.{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "2185dd93",
+   "en": "Even now, companies struggle\nto make 1 or 2% profit.\nLet this be a good lesson.{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "feb7427e",
+   "en": "Phone is ringing{05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "5488b7b0",
+   "en": "Oh, %s,\nIt seems it turned out\nbadly, I see.{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "fae60908",
+   "en": "This was a good lesson\nabout the real world.{05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "af6ef2b0",
+   "en": "If it's about this\nmuch, you can pay it\nback. I'll wait.{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "018be60f",
+   "en": "Rushed to pay\nGeorge 10M yen\nback...{05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "4330e0f1",
+   "en": "No funds, so I can't\nrepay George\n10M yen...{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "bdc7973b",
+   "en": "Our relationship cracked.{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "e9ded87f",
+   "en": "Oh... Wait, didn't Chairman\nSuezou also {1B}C9Investment{1B}C1{1B}h0064?{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "f9191d0b",
+   "en": "Big trouble!\nChairman!{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "7a95b28c",
+   "en": "On TV, {1B}C9Tanic Innovation{1B}C1{1B}h0053\nits president is missing,\n{1B}C9Creditors{1B}C1{1B}h0054 are at the office.{05}{05}{05}"
+  },
+  {
+   "i": 126,
+   "src": "a12e3381",
+   "en": "Looks like it's a scam.{05}{05}{05}"
+  },
+  {
+   "i": 127,
+   "src": "04112df3",
+   "en": "No way, oh no...\nHe's skipping town!\nI put in 100M yen!{05}{05}{05}"
+  },
+  {
+   "i": 128,
+   "src": "f4eb38d6",
+   "en": "We had our ups and downs,\nbut we ran into\n{1B}C9No Way Slope{1B}C1{1B}h0055!{05}{05}{05}"
+  },
+  {
+   "i": 129,
+   "src": "0ff7f44e",
+   "en": "Please... Keep it\nsecret until it's over.{05}{05}{05}"
+  },
+  {
+   "i": 130,
+   "src": "74e4c812",
+   "en": "Chairman, even if you say\nthat, it's spread online\nand overseas, too.{05}{05}{05}"
+  },
+  {
+   "i": 131,
+   "src": "daa9c960",
+   "en": "You fool!\nStopping that is\nyour job, got it?{05}{05}{05}"
+  },
+  {
+   "i": 132,
+   "src": "35e7d1ec",
+   "en": "Go right now,\ncut the line or\nwhatever it takes.{05}{05}{05}"
+  },
+  {
+   "i": 133,
+   "src": "fb5a9679",
+   "en": "There's no line,\nit's wireless.{05}{05}{05}"
+  },
+  {
+   "i": 134,
+   "src": "b73ae07e",
+   "en": "Ah! Shut up!{05}{05}{05}"
+  },
+  {
+   "i": 135,
+   "src": "33d18929",
+   "en": "Blah, blah, you,\nyou're fired!\nFired, I say!{05}{05}{05}"
+  },
+  {
+   "i": 136,
+   "src": "10449500",
+   "en": "And so, \"G-Fashion\" couldn't\nget {1B}C9Cash Flow{1B}C6{1B}h0056...{05}{05}{05}"
+  },
+  {
+   "i": 137,
+   "src": "16257e39",
+   "en": "The dream of winning\n{1B}C9Business Award{1B}C6{1B}h0002 is gone.{05}{05}{05}"
+  },
+  {
+   "i": 138,
+   "src": "215cb1a4",
+   "en": "Tutorial_Sales panel{05}{05}{05}"
+  },
+  {
+   "i": 139,
+   "src": "29091e0c",
+   "en": "Oh, Manager!\nBy the way, do you check\nthe sales numbers in the shop?{05}{05}{05}"
+  },
+  {
+   "i": 140,
+   "src": "4df7d602",
+   "en": "Your Sales stat goes up\nas sales numbers and records\nare updated.{05}{05}{05}"
+  },
+  {
+   "i": 141,
+   "src": "da4ae6b2",
+   "en": "Of course, don't slack off,\nbut once sales are enough,\nleave the shop to me!{05}{05}{05}"
+  },
+  {
+   "i": 142,
+   "src": "03633d11",
+   "en": "I'll keep selling hard\nwhile you're away!{05}{05}{05}"
+  },
+  {
+   "i": 143,
+   "src": "4ef0a8d3",
+   "en": "Tutorial_Freedom{05}{05}{05}"
+  },
+  {
+   "i": 144,
+   "src": "a6180a2c",
+   "en": "Hey, %s{05}{05}{05}"
+  },
+  {
+   "i": 145,
+   "src": "78f38288",
+   "en": "Shop or {1B}C9Academy{1B}C1{1B}h0001...\nthere's so much to do,\naren't you a bit lost?{05}{05}{05}"
+  },
+  {
+   "i": 146,
+   "src": "e2de7e60",
+   "en": "You're already 20,\nchoose what to do\nfreely.{05}{05}{05}"
+  },
+  {
+   "i": 147,
+   "src": "dcbbedca",
+   "en": "But don't\nforget to get\nresults.{05}{05}{05}"
+  },
+  {
+   "i": 148,
+   "src": "9fc3faba",
+   "en": "Keep that, and\nthe rest's on you.\nSee you.{05}{05}{05}"
+  },
+  {
+   "i": 149,
+   "src": "78c1f56c",
+   "en": "Run out of cash at\nmonth-end, you go red:\nbankruptcy. Be careful.{05}{05}{05}"
+  },
+  {
+   "i": 150,
+   "src": "c06a9fda",
+   "en": "You can now view\n\"Finances\" on Phone.{05}{05}{05}"
+  },
+  {
+   "i": 151,
+   "src": "f7c12aab",
+   "en": "Check month-end expenses\nand company {1B}C9Financial{1B}C6{1B}h0152 status{05}{05}{05}"
+  },
+  {
+   "i": 152,
+   "src": "2020b438",
+   "en": "Tutorial_Park recommended{05}{05}{05}"
+  },
+  {
+   "i": 153,
+   "src": "56a243ad",
+   "en": "A park is recommended\nfor a change of pace. You\ncan meet friends and grow.{05}{05}{05}"
+  },
+  {
+   "i": 154,
+   "src": "24b2b9a5",
+   "en": "When meeting a man, try to\nchange your outfit and hair\nto match his taste.{05}{05}{05}"
+  },
+  {
+   "i": 155,
+   "src": "de33ab2e",
+   "en": "Tutorial_Academy{05}{05}{05}"
+  },
+  {
+   "i": 156,
+   "src": "853afa46",
+   "en": "Hello, %s.\nAre you attending\n{1B}C9Academy{1B}C1{1B}h0001, okay?{05}{05}{05}"
+  },
+  {
+   "i": 157,
+   "src": "b27ce110",
+   "en": "Trying to boost sales\nby just visiting shops\nevery day won't do.{05}{05}{05}"
+  },
+  {
+   "i": 158,
+   "src": "c16b12d8",
+   "en": "Study properly and build\nyour strength. Your shop\nwill run smoothly.{05}{05}{05}"
+  },
+  {
+   "i": 159,
+   "src": "34eec5a0",
+   "en": "Rooting for you!{05}{05}{05}"
+  },
+  {
+   "i": 160,
+   "src": "1cc17a53",
+   "en": "Tutorial_Cafe{05}{05}{05}"
+  },
+  {
+   "i": 161,
+   "src": "c83e76aa",
+   "en": "Hey, %s\nDoing well?{05}{05}{05}"
+  },
+  {
+   "i": 162,
+   "src": "8dbddaa8",
+   "en": "Used to the shop yet?\nIt must be tough.{05}{05}{05}"
+  },
+  {
+   "i": 163,
+   "src": "9a66bc28",
+   "en": "A cafe break is nice, too.\nTalking with people can\nbring unexpected gains.{05}{05}{05}"
+  },
+  {
+   "i": 164,
+   "src": "0b9ef852",
+   "en": "Tutorial_Salon recommended{05}{05}{05}"
+  },
+  {
+   "i": 165,
+   "src": "844f6967",
+   "en": "Oh, %s!\nTo polish yourself,\ncome to the salon~{05}{05}{05}"
+  },
+  {
+   "i": 166,
+   "src": "ab739557",
+   "en": "Maco will bring out\nthe new charm of %s\nfor you~{05}{05}{05}"
+  },
+  {
+   "i": 167,
+   "src": "c03cfee7",
+   "en": "Academy summer break{05}{05}{05}"
+  },
+  {
+   "i": 168,
+   "src": "feb7427e",
+   "en": "Phone is ringing{05}{05}{05}"
+  },
+  {
+   "i": 169,
+   "src": "c4c31595",
+   "en": "Hey, this month\n{1B}C9Academy{1B}C1{1B}h0001 is on break.{05}{05}{05}"
+  },
+  {
+   "i": 170,
+   "src": "bbab19fc",
+   "en": "Don't accidentally attend,\nha, see you!{05}{05}{05}"
+  },
+  {
+   "i": 171,
+   "src": "d5ffaeaf",
+   "en": "During August\nyou can't move to\n{1B}C9Academy{1B}C6{1B}h0001.{05}{05}{05}"
+  },
+  {
+   "i": 172,
+   "src": "c03cfee7",
+   "en": "Academy summer break{05}{05}{05}"
+  },
+  {
+   "i": 173,
+   "src": "feb7427e",
+   "en": "Phone is ringing{05}{05}{05}"
+  },
+  {
+   "i": 174,
+   "src": "2b953be2",
+   "en": "Hello, %s\n{1B}C9Academy{1B}C1{1B}h0001 is on break\nhow are you doing?{05}{05}{05}"
+  },
+  {
+   "i": 175,
+   "src": "b21fe5df",
+   "en": "Starting tomorrow I'll\nplan a vacation.{05}{05}{05}"
+  },
+  {
+   "i": 176,
+   "src": "6a99141e",
+   "en": "No class for a month,\nGood luck at the shop!{05}{05}{05}"
+  },
+  {
+   "i": 177,
+   "src": "d5ffaeaf",
+   "en": "During August\nyou can't move to\n{1B}C9Academy{1B}C6{1B}h0001.{05}{05}{05}"
+  },
+  {
+   "i": 178,
+   "src": "c03cfee7",
+   "en": "Academy summer break{05}{05}{05}"
+  },
+  {
+   "i": 179,
+   "src": "feb7427e",
+   "en": "Phone is ringing{05}{05}{05}"
+  },
+  {
+   "i": 180,
+   "src": "5be32e0f",
+   "en": "%s, it's summer break!\nI'm planning to have fun\nwhile {1B}C9Academy{1B}C1{1B}h0001 off.{05}{05}{05}"
+  },
+  {
+   "i": 181,
+   "src": "203d1573",
+   "en": "I wanted Hawaii, but I\ncouldn't get tickets now,\nso I'm at my Nagano villa.{05}{05}{05}"
+  },
+  {
+   "i": 182,
+   "src": "aa3146ff",
+   "en": "Have fun, %s\ntoo!{05}{05}{05}"
+  },
+  {
+   "i": 183,
+   "src": "d5ffaeaf",
+   "en": "During August\nyou can't move to\n{1B}C9Academy{1B}C6{1B}h0001.{05}{05}{05}"
+  },
+  {
+   "i": 184,
+   "src": "c03cfee7",
+   "en": "Academy summer break{05}{05}{05}"
+  },
+  {
+   "i": 185,
+   "src": "feb7427e",
+   "en": "Phone is ringing{05}{05}{05}"
+  },
+  {
+   "i": 186,
+   "src": "6d4eac39",
+   "en": "%s\nSummer vacation, how nice.\n{1B}C9Academy{1B}C1{1B}h0001 is off too...{05}{05}{05}"
+  },
+  {
+   "i": 187,
+   "src": "a79ff483",
+   "en": "Oh, %s is working...!\nI'll relax at a villa.{05}{05}{05}"
+  },
+  {
+   "i": 188,
+   "src": "10043aae",
+   "en": "Once I catch a\nguy, I'll report\nit! Bye-bye!{05}{05}{05}"
+  },
+  {
+   "i": 189,
+   "src": "d5ffaeaf",
+   "en": "During August\nyou can't move to\n{1B}C9Academy{1B}C6{1B}h0001.{05}{05}{05}"
+  },
+  {
+   "i": 190,
+   "src": "1d133308",
+   "en": "Academy spring break{05}{05}{05}"
+  },
+  {
+   "i": 191,
+   "src": "feb7427e",
+   "en": "Phone is ringing{05}{05}{05}"
+  },
+  {
+   "i": 192,
+   "src": "e4aff89e",
+   "en": "Hey, {1B}C9Academy{1B}C1{1B}h0001 is on\nspring break now.{05}{05}{05}"
+  },
+  {
+   "i": 193,
+   "src": "707d98cf",
+   "en": "Part-time and homework,\non 2-3 hours of sleep.\nI guess I'm fulfilled.{05}{05}{05}"
+  },
+  {
+   "i": 194,
+   "src": "198e37b7",
+   "en": "Your shop must be\nat a crucial point?\nLet's both try!{05}{05}{05}"
+  },
+  {
+   "i": 195,
+   "src": "714b1d6c",
+   "en": "From February to March\nyou can't move to\n{1B}C9Academy{1B}C6{1B}h0001.{05}{05}{05}"
+  },
+  {
+   "i": 196,
+   "src": "1d133308",
+   "en": "Academy spring break{05}{05}{05}"
+  },
+  {
+   "i": 197,
+   "src": "feb7427e",
+   "en": "Phone is ringing{05}{05}{05}"
+  },
+  {
+   "i": 198,
+   "src": "019f5e0d",
+   "en": "Hello, %s\n{1B}C9Academy{1B}C1{1B}h0001 is on spring break.{05}{05}{05}"
+  },
+  {
+   "i": 199,
+   "src": "761d646d",
+   "en": "Hmm, where should I go?\n...Oh, you're still\nworking, %s?{05}{05}{05}"
+  },
+  {
+   "i": 200,
+   "src": "32d24ce0",
+   "en": "That's rough.\nSee you next term!{05}{05}{05}"
+  },
+  {
+   "i": 201,
+   "src": "714b1d6c",
+   "en": "From February to March\nyou can't move to\n{1B}C9Academy{1B}C6{1B}h0001.{05}{05}{05}"
+  },
+  {
+   "i": 202,
+   "src": "1d133308",
+   "en": "Academy spring break{05}{05}{05}"
+  },
+  {
+   "i": 203,
+   "src": "feb7427e",
+   "en": "Phone is ringing{05}{05}{05}"
+  },
+  {
+   "i": 204,
+   "src": "b70c7786",
+   "en": "%s\n{1B}C9Academy{1B}C1{1B}h0001 is on break,\nhave you started homework?{05}{05}{05}"
+  },
+  {
+   "i": 205,
+   "src": "6db697f2",
+   "en": "I want to play on break,\nbut let me finish it fast...{05}{05}{05}"
+  },
+  {
+   "i": 206,
+   "src": "09e3c167",
+   "en": "You seem busy at\nthe shop. Do your\nbest, bye!{05}{05}{05}"
+  },
+  {
+   "i": 207,
+   "src": "714b1d6c",
+   "en": "From February to March\nyou can't move to\n{1B}C9Academy{1B}C6{1B}h0001.{05}{05}{05}"
+  }
+ ]
+}

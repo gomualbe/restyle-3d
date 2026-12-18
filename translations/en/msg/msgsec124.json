@@ -1,0 +1,505 @@
+{
+ "file": "msgsec124.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "4fd670b1",
+   "en": "Romance Event Check_Jin{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "4fd670b1",
+   "en": "Romance Event Check_Jin{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "dd5d90b9",
+   "en": "Romance Event Check_Eve{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "bd245848",
+   "en": "Romance Event Check_Akira{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "4fd670b1",
+   "en": "Romance Event Check_Jin{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "4fd670b1",
+   "en": "Romance Event Check_Jin{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "4fd670b1",
+   "en": "Romance Event Check_Jin{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "ecc26811",
+   "en": "Romance Event Check_Cafe Promo{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "7650ad6f",
+   "en": "Event test{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "ded442e7",
+   "en": "Trial version playable\nup to this point.{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "87f92f48",
+   "en": "Thank you so much for\nplaying through.{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "66a9507e",
+   "en": "Ch 2{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "10a9486b",
+   "en": "Good morning, %s\nGlad you can work\nat Level 2!{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "e8e7e021",
+   "en": "Next, we should aim for\nthe {1B}C9Silver Prize{1B}C1{1B}h0022.{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "f73e49d7",
+   "en": "To take 1st in rankings,\nyou need 100 million in sales.{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "fbe83162",
+   "en": "It won't be easy, but\nyou can do it.{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "2469cc99",
+   "en": "{1B}UYearly target set{1B}u\nto 100 million yen.{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "11172e08",
+   "en": "Also, at Level 2, the price\nof {1B}C9Promotion{1B}C1{1B}h0071 went up.\nBe careful when you use it.{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "53eea53f",
+   "en": "Be careful and\nplan your moves.{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "31f109f8",
+   "en": "When the shop level goes up,\nthe price of {1B}C9Promotion{1B}C1{1B}h0071\nrises.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "4f596ccc",
+   "en": "Let's do our best again\nthis term. See you!{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "9671b4ee",
+   "en": "Ch 3{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "5c4dd5f5",
+   "en": "Oh, really?\nYumiko came to the shop?{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "3c13080d",
+   "en": "Maybe she finally\nacknowledged %s?{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "d25f19c8",
+   "en": "Hey, %s\nYou worked hard for Lv 3.{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "059a43a0",
+   "en": "Arisa was so busy she\nsometimes couldn't sleep.\nRivals will be tougher now.{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "05150ad7",
+   "en": "And at Level 3, the target\nsales goal: 150 million yen.{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "a6971997",
+   "en": "It'll be a {1B}C9fierce{1B}C1{1B}h0290\ncompetition unlike any before...{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "93ac86ca",
+   "en": "You've grown so much,\nso you'll be fine.\nI'll root for you too.{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "ad33415d",
+   "en": "{1B}UYearly target{1B}u\nis set to\n{1B}U150 million{1B}u.{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "07f33ae5",
+   "en": "Yes, as your level rises,\n{1B}C9Promotion{1B}C1{1B}h0071 also\nbecomes harder to manage.{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "953703a6",
+   "en": "From now on, think about\neffects before you act.{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "fcea0eb6",
+   "en": "Some of the {1B}C9Promotion{1B}C6{1B}h0071\nnow have shifting effects.{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "e95866e7",
+   "en": "Ch 4{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "60264d6f",
+   "en": "Morning, %s{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "85ac3b5b",
+   "en": "Now you'll take on Level 4,\nwhich everyone in fashion\nlongs to reach.{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "7b4187c6",
+   "en": "...I'm getting nervous\nfor you now...{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "4f4083c4",
+   "en": "You've grown so well,\nI'm amazed...\nYou worked hard, %s.{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "c306c4b5",
+   "en": "This year: finally Level 4,\nlots of tough rivals.{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "ab2ef3aa",
+   "en": "Target: 200 million\nIt's a high bar, but\nworth the challenge.{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "b966abf0",
+   "en": "Then let's make this year\na memorable one...\nLet's do our best!{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "13d68e5e",
+   "en": "{1B}UYearly target set to{1B}u\n200 million yen.{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "dfeddbab",
+   "en": "Class 1{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "b0f5c860",
+   "en": "Take your seats.\nClass begins.{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "c721d115",
+   "en": "Good morning,\neveryone.{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "e23f462e",
+   "en": "I'm David Fleming,\nteaching this class.{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "5c47f10c",
+   "en": "Foreign teacher...{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "979a3673",
+   "en": "I'm bad at English\nTeach in Japanese?{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "78374daa",
+   "en": "Be quiet, please.\nYou may have time to waste,\nbut I have none.{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "bca7b02a",
+   "en": "First, I'll say this:\nin business today...{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "3b1cae3c",
+   "en": "Without a {1B}C9Global{1B}C1{1B}h0143\nperspective, no growth.{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "3f11c5ba",
+   "en": "If you don't master English,\nyou'll struggle even with\nweb searches.{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "9b09e307",
+   "en": "You'll be left behind\nby the world.{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "dfe9dabe",
+   "en": "Once you meet me,\nI hope you'll like\nEnglish, too.{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "e080697f",
+   "en": "Good luck!{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "c2b6153b",
+   "en": "Now, goals and time\nare always linked.{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "7841a98d",
+   "en": "To reach your goals,\nnot a second can be\nwasted, get it?{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "1d49eeef",
+   "en": "Understand?{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "d30416fd",
+   "en": "The classroom\nfell silent.{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "de2dfa19",
+   "en": "Good. You're a sharp\nstudent. I'm relieved.{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "88545ea1",
+   "en": "...Though I doubt that\nany of you will run\na business for a bit.{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "299e95df",
+   "en": "I hear one of you runs\na shop. Who is it?{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "520fa185",
+   "en": "It's me.{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "34c1a532",
+   "en": "Keep quiet...{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "bd33221d",
+   "en": "Nobody raised their hand.\nAfter staring at the\nsilent class, for a bit...{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "8c0a6d5f",
+   "en": "Fleming slowly\nread out the roster.{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "28014fd1",
+   "en": "I looked up, unthinking,\nand met Fleming's eyes.{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "c5c3306a",
+   "en": "You?{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "99b11ee8",
+   "en": "Oh, if you understand\n{1B}C9Management{1B}C1{1B}h0144 well,{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "a9c5ef95",
+   "en": "No need to waste time\nor tuition here.{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "5fd0cc18",
+   "en": "So, how is English\nas a world language?{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "57f2ad27",
+   "en": "Studying.{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "3823ce24",
+   "en": "Good. {1B}C9Rome Wasn't Built{1B}C1{1B}h0145\nPersistence is power.{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "c78e2053",
+   "en": "I want to study.{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "69ee79db",
+   "en": "How long will you keep thinking?\nGet started right away.\n{1B}C9Don't waste a moment{1B}C1{1B}h0146{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "629025ea",
+   "en": "Light is sun, shade moon.\nTime won't wait for you.{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "4351fa88",
+   "en": "I speak English.{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "f960c915",
+   "en": "Then spend that time on\nwork, focus on strengths,\nand you may reach the top.{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "f377b3d9",
+   "en": "Then, young owner,\nI have a question.{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "ab091a59",
+   "en": "What's the {1B}C9Concept{1B}C1{1B}h0147\nof your shop?{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "9b9a18b6",
+   "en": "That question threw me,\nand I tilted my head.{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "4da47e00",
+   "en": "{1B}C9Concept{1B}C1{1B}h0147?\nCan't you answer?{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "b8b3ecc3",
+   "en": "Without {1B}C9Concept{1B}C1{1B}h0147,\nbusiness cannot stand.{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "5c6d6e38",
+   "en": "If you can't answer right\nnow, let's make it homework\nfor our next class.{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "7040a415",
+   "en": "Let's begin class.{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "4e7d0dac",
+   "en": "{1B}C9Concept{1B}C1{1B}h0147?\nWhat's a concept?{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "5fbfede1",
+   "en": "Sensei's cool,\nbut this class is\nlooking hard, huh?{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "327d7a0a",
+   "en": "I'm Naomi\nYamashita. Hi!{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "c6d10eb2",
+   "en": "Rick Love End 1{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "d6d8e340",
+   "en": "{1B}C9Business Award{1B}C6{1B}h0002 Venue--{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "91abcd30",
+   "en": "Jin Love End{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "d6d8e340",
+   "en": "{1B}C9Business Award{1B}C6{1B}h0002 Venue--{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "6811ffa7",
+   "en": "Leo Love End 1{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "d6d8e340",
+   "en": "{1B}C9Business Award{1B}C6{1B}h0002 Venue--{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "2171110b",
+   "en": "Leo Love End 2{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "d6d8e340",
+   "en": "{1B}C9Business Award{1B}C6{1B}h0002 Venue--{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "0550a206",
+   "en": "Yves Love End 1{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "d6d8e340",
+   "en": "{1B}C9Business Award{1B}C6{1B}h0002 Venue--{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "731bdf61",
+   "en": "Yves Love End 2{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "d6d8e340",
+   "en": "{1B}C9Business Award{1B}C6{1B}h0002 Venue--{05}{05}{05}"
+  }
+ ]
+}

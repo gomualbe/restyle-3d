@@ -1,0 +1,690 @@
+{
+ "file": "msgsec176.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "40e61be3",
+   "en": "Promo_U&A generic win{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "df9eb776",
+   "en": "Challenging \"U&A\"?\n100 years too early!{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "bf5323d1",
+   "en": "Who dares oppose \"U&A\"?\nWho'd fight a lost cause?{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "ce1975d9",
+   "en": "Boss, our regular\ncustomers are going to\nU&A, one by one!{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "cb6c250d",
+   "en": "At this rate,\nwe're in trouble!{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "7d66c884",
+   "en": "Promo_Light 1{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "33e4904c",
+   "en": "Oh ho ho, the Level 3 {1B}C9Customers{1B}C1{1B}h0031's\n{1B}C9Needs{1B}C1{1B}h0261 can only be understood\nby a {1B}C9Celebrity{1B}C1{1B}h0026 like me.{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "4648bbad",
+   "en": "I'll launch a secret\nplan to outpace them\n...Are you ready?{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "674c551b",
+   "en": "Luna of \"Hikari\"\nheld a fair.{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "9e8011b4",
+   "en": "Promo_Light 2{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "e1d7e37c",
+   "en": "A divine inspiration\ncame at the perfect\nmoment! Light, ohoho!{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "9bd9217d",
+   "en": "Luna of \"Hikari\"\nran a\n{1B}C9Mass Ad{1B}C6{1B}h0076.{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "544a236e",
+   "en": "Suezou down{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "1c21d7c7",
+   "en": "Ah, his dream,\nthe ladder gets pulled\nout and he'll tumble.{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "93d501e1",
+   "en": "Suezou of \"G-Fashion\" spread\nbad rumors about \"%s\".{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "14ac4f10",
+   "en": "...But \"%s\" had good\nreputation, so it had\nno effect.{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "a1339600",
+   "en": "Outsmarted by a kid,\ndang it!{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "1f5912b1",
+   "en": "Who dares defy a life elder,\nyou brat, you're nothing.{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "93d501e1",
+   "en": "Suezou of \"G-Fashion\" spread\nbad rumors about \"%s\".{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "14ac4f10",
+   "en": "...But \"%s\" had good\nreputation, so it had\nno effect.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "a1339600",
+   "en": "Outsmarted by a kid,\ndang it!{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "3380b006",
+   "en": "Challenge me? Please!\nPfft, not impressed,\nheh.{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "34af42c8",
+   "en": "Suezou of \"G-Fashion\"\nlaunched a {1B}C9Mass Ad{1B}C6{1B}h0076.{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "c78a5cd4",
+   "en": "A pretty young lady,\nno fighting for you!{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "0eb58cff",
+   "en": "Business is war, dear,\nyour cute face looks\nlike a demon to me.{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "34af42c8",
+   "en": "Suezou of \"G-Fashion\"\nlaunched a {1B}C9Mass Ad{1B}C6{1B}h0076.{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "9ac59596",
+   "en": "Daring to defy someone\nlike me, what a nerve,\n{1B}C9Grasshopper Piss{1B}C1{1B}h0270!{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "d5c76bb7",
+   "en": "Suezou of \"G-Fashion\" has begun\nhanding out {1B}C9Novelty{1B}C6{1B}h0009.{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "9ac59596",
+   "en": "Daring to defy someone\nlike me, what a nerve,\n{1B}C9Grasshopper Piss{1B}C1{1B}h0270!{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "d5c76bb7",
+   "en": "Suezou of \"G-Fashion\" has begun\nhanding out {1B}C9Novelty{1B}C6{1B}h0009.{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "2c6596a4",
+   "en": "Promo_Light Lv1{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "f0ab667b",
+   "en": "A role reversal?\nI don't believe such a\nthing. The game's still on.{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "f4e198d0",
+   "en": "Luna of \"Hikari\"\nstarted {1B}C9Display{1B}C6{1B}h0027\nchanges.{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "91d379d3",
+   "en": "How shallow.\nDon't you know\nHikari's power?{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "d5d1ce6d",
+   "en": "{1B}C9Seeing is best{1B}C1{1B}h0298\nBut 100 looks lose to 1 deed.{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "6a626d1f",
+   "en": "Great-grandma's words:\nExperience it, dear.{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "f4e198d0",
+   "en": "Luna of \"Hikari\"\nstarted {1B}C9Display{1B}C6{1B}h0027\nchanges.{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "9d80a909",
+   "en": "\"Hikari\" is an old, noble\nfamily. We can't stain\nour name, understand?{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "9bd9217d",
+   "en": "Luna of \"Hikari\"\nran a\n{1B}C9Mass Ad{1B}C6{1B}h0076.{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "ff32b134",
+   "en": "Ohoho, to stand above\n\"Hikari\"? Silly you.\nStrike first, how about that?{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "9bd9217d",
+   "en": "Luna of \"Hikari\"\nran a\n{1B}C9Mass Ad{1B}C6{1B}h0076.{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "4a99f2ae",
+   "en": "Promo_Light win{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "356e3fbf",
+   "en": "Oh ho ho, as I told\nyou, haven't I?{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "472277cc",
+   "en": "The {1B}C9Gold Award{1B}C1{1B}h0023 glow belongs\nonly to Hikari...{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "65bc1b51",
+   "en": "It's the stars' decree,\ncurse your own fate.{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "62b94fb7",
+   "en": "Luxury quality is the key\nin Level 3, you know?{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "6054b2b5",
+   "en": "No reason for \"%s\" to\nbeat \"Hikari\", not one\nto be found... Ohoho.{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "1ab52330",
+   "en": "The gap is obvious now.\nIsn't it rude to keep going,\nwouldn't you agree?{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "cef7d101",
+   "en": "Suezou leads{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "bfdd6b6a",
+   "en": "A fair man like me never\nwould do anything shady,\nbut well, if...{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "5a641075",
+   "en": "All the women are\nhonest and loyal, so,{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "f812ae07",
+   "en": "Only ladies come,\nnever cheat on me,\nbut if...{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "824e7c56",
+   "en": "Oh my, even at my age\nI'm so popular, happy!\nLike a duck and kangaroo!{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "1418e864",
+   "en": "Lots of beauties gather\nhere, so I rake it in,\nwahahaha!{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "8bb1eaba",
+   "en": "Oh, little lady,\nI've got more years\nand guts than you!{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "017e6616",
+   "en": "No matter how you\nstruggle, it's futile.{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "35d4e2a0",
+   "en": "Promo_Bellfam req 1{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "c78e0302",
+   "en": "\"Know foe and self,\n never lose\"... huh{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "f15dfd24",
+   "en": "My country's management\nphilosophy is \"There is always\n{1B}C9A Better Way{1B}C1{1B}h0206.\"{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "5ceecdc4",
+   "en": "\"Belfam\" has a huge\ngap with other shops.\nNow... what will you do?{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "0e685647",
+   "en": "George of \"Belfam\" held\nan event.{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "fd0c16e7",
+   "en": "Promo_Bellfam req 2{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "bd90d174",
+   "en": "{1B}C9Fabulous{1B}C1{1B}h0006\n%s, you're wonderful.{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "2f471e39",
+   "en": "But business is about\nresults. Now, dear %s,\ncan you beat \"Belfam\"...?{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "d6a1f5b3",
+   "en": "George of \"Belfam\" held\n{1B}C9Summer Sale{1B}C6{1B}h0237.{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "fd0c16e7",
+   "en": "Promo_Bellfam req 2{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "28bf3a8b",
+   "en": "%s, business is war.\nIf you hate losing,\ncome at me!{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "3d7208e5",
+   "en": "I wanted to invite you to\n\"Belfam\"'s party, but...{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "8b00140b",
+   "en": "I'd love for you to come\nto Belfam's party, please.{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "bee7c182",
+   "en": "I'll show you all my cards,\nsince I can always think of\na better way.{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "28bf3a8b",
+   "en": "%s, business is war.\nIf you hate losing,\ncome at me!{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "24b50fa0",
+   "en": "Now, behold the finest\nservice of \"Belfam\".\nIt's... showtime!{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "ac5c65f0",
+   "en": "George of \"Belfam\" held\na party.{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "50db8d89",
+   "en": "Promo_Zaida req 1{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "24fb1b15",
+   "en": "Zaida's Ekko is\ntalking to an apparel\nmaker's rep, it seems.{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "18a607cf",
+   "en": "I hear that story\nquite often.{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "e7ffa6fd",
+   "en": "Oh, \"%s\" has\nalready started\nbringing in profits?{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "852c8c1b",
+   "en": "Such a cute newcomer,\nworking so hard, and as the\nveteran \"Zaida\"...{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "4a0e1b44",
+   "en": "I just want to\npick on them.{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "e9731f15",
+   "en": "Huh?\nNow...{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "0935acce",
+   "en": "Ohoho, we're still working\nhard, so please keep us\nin your favor.{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "10f61f0c",
+   "en": "Ekko of \"Zaida\"\nspread bad rumors\nabout \"%s\".{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "bbcc55d7",
+   "en": "Promo_Zaida req 2{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "24fb1b15",
+   "en": "Ekko of \"Zaida\" is\ntalking with an apparel\nmaker's rep, it seems.{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "c7053937",
+   "en": "...You've had hard times.{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "77e5c68d",
+   "en": "Yes, we started from\na tiny clothing shop,\nand got here at last.{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "1e0aedfd",
+   "en": "This year I really want\nthe {1B}C9Platinum Award{1B}C1{1B}h0003,\nbut every shop's working hard.{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "5a3eb5a5",
+   "en": "Especially.\n\"%s\", eh.{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "fee91c50",
+   "en": "...Mutter, what a fool.\nI bullied them myself,\nand they still haven't folded?{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "e9731f15",
+   "en": "Huh?\nNow...{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "5783f36f",
+   "en": "Ohoho, even though it's\nautumn, a stubborn pest.{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "9d320aa1",
+   "en": "If they don't disappear\nsoon, we won't be settled.{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "10f61f0c",
+   "en": "Ekko of \"Zaida\"\nspread bad rumors\nabout \"%s\".{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "51430023",
+   "en": "Promo_Bellfam attack{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "5dbc67d8",
+   "en": "True premium service is\nto subtly capture the hearts\nof customers and entertain them.{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "eba53efb",
+   "en": "There are no rules.\nThink how you'd like to be\ntreated. The answer follows.{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "0e685647",
+   "en": "George of \"Belfam\" held\nan event.{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "a4045048",
+   "en": "From \"Belfam\", give\nthe best hospitality to\nevery customer.{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "0e685647",
+   "en": "George of \"Belfam\" held\nan event.{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "1cc5710b",
+   "en": "A shop is a stage\nwhere customers transform.\nWhat matters: surprise!{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "96edbcf0",
+   "en": "Unexpected experiences\nwill hook everyone!{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "1fc4591c",
+   "en": "George of \"Belfam\" held\n{1B}C9Floor Show{1B}C6{1B}h0249.{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "01e4ceaf",
+   "en": "Without new proposals,\na shop has no value.{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "3fc0dd28",
+   "en": "\"Belfam\" doesn't\nneed to worry.{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "1fc4591c",
+   "en": "George of \"Belfam\" held\n{1B}C9Floor Show{1B}C6{1B}h0249.{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "e85ea821",
+   "en": "Promo_Zaida attack{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "7aeb5544",
+   "en": "Those who know me well\ncall me this...{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "88602a62",
+   "en": "\"Rookie Crusher\nEkko\"\nNice praise, eh?{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "867f78f1",
+   "en": "I'll make you regret\nharming \"Zaida\"'s name.\nWell then... here I go.{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "10f61f0c",
+   "en": "Ekko of \"Zaida\"\nspread bad rumors\nabout \"%s\".{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "14ac4f10",
+   "en": "...But \"%s\" had good\nreputation, so it had\nno effect.{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "0acafe95",
+   "en": "What?!\nWhy, that's not right!\nWorld's gone wrong!{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "235ee102",
+   "en": "Hmm, so you dare\nstand in front of \"Zaida\"?{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "21c06374",
+   "en": "Respect for your guts,\nI'll beat you down\ncompletely.{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "8aebafe2",
+   "en": "Flashy ad coming!\n\"Zaida\" festival!{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "a1a56024",
+   "en": "Ekko of \"Zaida\" launched a\n{1B}C9Mass Ad{1B}C6{1B}h0076.{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "bf4a5576",
+   "en": "Ugh, no, no,\nlately the air in this\ntown feels dirty, right?{05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "6377ada4",
+   "en": "It must be because of\nclueless newcomers.{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "10c5b4ac",
+   "en": "Well, we'll have to use\n\"Zaida\"'s strong medicine\nto exterminate the pests.{05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "76c4c703",
+   "en": "Ekko of \"Zaida\" sent out\n{1B}C9DM{1B}C6{1B}h0075.{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "8829d862",
+   "en": "Promo_Zaida win{05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "e91b7469",
+   "en": "The long-awaited time is here!\nSoon I'll take {1B}C9Platinum Award{1B}C1{1B}h0003!{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "63351b15",
+   "en": "I've been on a roll,\nso, a straight win.{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "faa0d35c",
+   "en": "Dreamed of {1B}C9Platinum Award{1B}C1{1B}h0003\nNo one takes it from me.{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "4395c7ae",
+   "en": "See, dreams are made\nto come true!{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "94df2632",
+   "en": "There you go, the kind of shop\nthat can take {1B}C9Platinum Award{1B}C1{1B}h0003\nis already decided.{05}{05}{05}"
+  },
+  {
+   "i": 126,
+   "src": "bb3e0518",
+   "en": "Isn't that too heavy\na burden for a newcomer?{05}{05}{05}"
+  },
+  {
+   "i": 127,
+   "src": "bf5a425e",
+   "en": "Years of hardship...\nWhatever it took, we rose\nso no one can complain!{05}{05}{05}"
+  },
+  {
+   "i": 128,
+   "src": "3200e896",
+   "en": "{1B}C9Platinum Award{1B}C1{1B}h0003 will be\ntaken by this \"Zaida\"!{05}{05}{05}"
+  },
+  {
+   "i": 129,
+   "src": "e5b000cf",
+   "en": "That's about it.\n\"Zaida\" stays ahead,\nout in front.{05}{05}{05}"
+  },
+  {
+   "i": 130,
+   "src": "23bff474",
+   "en": "Shops that get in our way\nwill be taught a lesson...\nKeep that in mind.{05}{05}{05}"
+  },
+  {
+   "i": 131,
+   "src": "261124fb",
+   "en": "Promo_Bellfam win{05}{05}{05}"
+  },
+  {
+   "i": 132,
+   "src": "3dacc253",
+   "en": "With that level of sales\nskill, \"Belfam\" won't\nlose its top spot.{05}{05}{05}"
+  },
+  {
+   "i": 133,
+   "src": "9f1ed66b",
+   "en": "Think of something\nnew to do.{05}{05}{05}"
+  },
+  {
+   "i": 134,
+   "src": "eb3d4d8c",
+   "en": "%s...\nA challenge to \"Belfam\"?\nFine, I'll take it on.{05}{05}{05}"
+  },
+  {
+   "i": 135,
+   "src": "a601fc2c",
+   "en": "I didn't want to fight\nyou like this... But business\nis cold. I'll get results.{05}{05}{05}"
+  },
+  {
+   "i": 136,
+   "src": "5efd1bdb",
+   "en": "You're seeing it now, %s.\n\"Belfam\" is the best shop.\nShall you surrender already?{05}{05}{05}"
+  }
+ ]
+}

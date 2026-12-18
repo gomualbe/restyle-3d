@@ -22,16 +22,16 @@ def test_manifest_shape():
     assert inputs[0]["formats"][0]["extensions"] == ["3ds", "cci"]
 
     prepare = manifest["prepare"]
-    assert prepare["program"] == ["python/python.exe"]
+    assert prepare["program"] == ["python/python.exe", "FabStyle.app/Contents/Resources/python/bin/python3.13"]
 
     args = prepare["args"]
     assert args[args.index("--rom") + 1] == "{input:game}"
     assert args[args.index("--data") + 1] == "{data}"
 
-    assert prepare["done"] == ["{data}/prepared-0.3.0"]
+    assert prepare["done"] == ["{data}/prepared-0.4.0"]
 
     start = manifest["start"]
-    assert start["program"] == ["zakuro/zakuro.exe"]
+    assert start["program"] == ["zakuro/zakuro.exe", "FabStyle.app/Contents/Resources/zakuro/Zakuro.app"]
     assert start["args"] == ["{input:game}", "--data", "{data}"]
 
     assert manifest["saves"] == ["{data}/user/savedata"]

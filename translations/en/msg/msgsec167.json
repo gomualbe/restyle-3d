@@ -1,0 +1,580 @@
+{
+ "file": "msgsec167.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "94c080db",
+   "en": "Special Service Lv2_Midori 2nd{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "a20cc392",
+   "en": "I really wanted\nsomething like this!{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "19757568",
+   "en": "...Oh, same as mine.\nI'll pass, then.{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "035316eb",
+   "en": "Doesn't quite match\nmy wishes...{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "7bfe1d4c",
+   "en": "Special Service Lv2_Sanae 1st{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "0e96a205",
+   "en": "I love this!\nMay I have it?{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "1c2c33cb",
+   "en": "Same as mine...?\nI'll come again.{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "07394893",
+   "en": "I'll think more.\nI'll come again.{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "18b862fb",
+   "en": "Special Service Lv2_Sanae 2nd{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "7ed94706",
+   "en": "It's lovely...\nCan I check out, please?{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "1c2c33cb",
+   "en": "Same as mine...?\nI'll come again.{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "fe0b182b",
+   "en": "I'll pass today.\nExcuse me.{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "d73e543e",
+   "en": "Special Service Lv2_Natsu 1st{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "607a7c35",
+   "en": "Oh, this is {1B}C9Buyer{1B}C1{1B}h0220's!\nTotally cool!{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "3e01dbe3",
+   "en": "Same as mine?!\n{1B}C9Buyer{1B}C1{1B}h0220!{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "d96f5ad2",
+   "en": "Kinda lame.\nTry another shop...{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "b35385e9",
+   "en": "Special Service Lv2_Kana 1st{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "7b31276b",
+   "en": "I'll make this my battle\noutfit. I love it!{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "d5682e74",
+   "en": "Same as mine...\nSorry, but I'll\npass today.{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "f937d346",
+   "en": "Sorry, but\nI'll pass today.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "1dd3f1f2",
+   "en": "Special Service Lv2_Kana 2nd{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "85e33873",
+   "en": "When I wear what I like,\nI feel so lively...\nThank you very much.{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "d5682e74",
+   "en": "Same as mine...\nSorry, but\nI'll pass today.{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "160eb036",
+   "en": "...Not quite.\nDoesn't suit me.{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "0edfce1d",
+   "en": "Special Service Lv2_Kio 1st{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "95347455",
+   "en": "Wow... Reassuring!\nThat helped a lot!{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "4197d4cf",
+   "en": "Eh? Then it's no different\nfrom my {1B}C9Outfit{1B}C1{1B}h0244!\nI'll go in these clothes!{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "529c3daa",
+   "en": "Wow, this won't do!\nI'll go in these clothes!{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "f0ec2486",
+   "en": "Special Service Lv2_Kio 2nd{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "ef05e5d7",
+   "en": "I want this!\nWow, I found something\ngreat...!{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "5e7ec440",
+   "en": "Eh? Then it's no different\nfrom my {1B}C9Outfit{1B}C1{1B}h0244!\nI'll pass today...{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "fb28e678",
+   "en": "Nothing good\ntoday...{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "5744dbd2",
+   "en": "Special Service Lv2_Chihiro 1st{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "bb38c912",
+   "en": "Just what I wanted\nI'm satisfied!{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "8e34a6b1",
+   "en": "Same as mine...\nLook elsewhere.{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "0000d117",
+   "en": "This isn't what I'm after\nI'll look elsewhere.{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "86b5835b",
+   "en": "Special Service Lv2_Chihiro 2nd{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "92f9ffc6",
+   "en": "With this, I'll work hard\nat work and in private!{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "8e34a6b1",
+   "en": "Same as mine...\nLook elsewhere.{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "17238aca",
+   "en": "I don't think any item\nwill meet my order... Sad.{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "ca24ad20",
+   "en": "Special Service Lv2_Miyu 2nd{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "77005e7c",
+   "en": "Oh, nice,\nLooks great!{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "e4e466b8",
+   "en": "Eh? Same as mine, right?\nHey, hey~ Manager,\ncome on, get serious~{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "fa0c8ee2",
+   "en": "Hey, hey~\nManager, try harder~{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "5f316afc",
+   "en": "Special Service Lv2_Coco 2nd{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "c27fa02d",
+   "en": "Oh, so cute!\nThank you very much!{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "69c3c9c0",
+   "en": "...Same as Coco's,\nI think.{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "4c384b38",
+   "en": "...Think it's odd.{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "256db86b",
+   "en": "Special Svc_George req 2 Result{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "62609770",
+   "en": "Smiling, Mayu\nshowed her phone\nagain...{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "5d341c82",
+   "en": "\"Very nice!\nMay I look at more\nin the store?\"{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "d850275d",
+   "en": "Watching Mayu browse\nthe store. George came\nover to me.{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "12ea8f6c",
+   "en": "Right now, I'm doing Mayu's\n{1B}C9Exclusive Contract{1B}C1{1B}h0173\n{1B}C9Nego{1B}C1{1B}h0174 right now.{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "abad9a2f",
+   "en": "Sorry for the fuss.\nI wanted to see your\nshop once, that's all.{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "e775aa0e",
+   "en": "The woman noticed us\nand came over.{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "a14333d0",
+   "en": "Uncle, introduce me!{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "03f1563b",
+   "en": "My niece, Nozomi.{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "ce1f378b",
+   "en": "Nozomi Davis.\nNice to meet you!{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "8135ca87",
+   "en": "I want to work in fashion\nsomeday, just like you...{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "bec4b0c0",
+   "en": "Nozomi noticed Mayu\nwho had tried it on.{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "817bf548",
+   "en": "Oh, Mayu,\nLooks good~{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "ae4aea48",
+   "en": "Ah, I'll take\nthe payment.{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "69d5b9fa",
+   "en": "Still, to get Mayu to\nlike the outfit suggestion\nso much...{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "0c786cf4",
+   "en": "Well, fine.\nThanks.\nI'll call you.{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "b3aee570",
+   "en": "George left with Mayu,\nNozomi and the others,\nall looking satisfied.{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "4ed2009c",
+   "en": "Thank you very much.{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "94ce1f4d",
+   "en": "Phew, that storm passed!\nManager, huge sales!\nGeorge is so cool!{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "eb53bac4",
+   "en": "Mayu frowned\nshowed her phone\nagain...{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "b98a8bdf",
+   "en": "\"Same as mine.\nI'll pass today.\"{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "75ed4e4d",
+   "en": "\"I'll pass today.\"{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "abad9a2f",
+   "en": "Sorry for the fuss.\nI wanted to see your\nshop once, that's all.{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "a14333d0",
+   "en": "Uncle, introduce me!{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "03f1563b",
+   "en": "My niece, Nozomi.{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "ce1f378b",
+   "en": "Nozomi Davis.\nNice to meet you!{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "30ad2c7c",
+   "en": "I'm modeling now,\nbut...{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "8135ca87",
+   "en": "I want to work in fashion\nsomeday, just like you...{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "bf5234fe",
+   "en": "Nozomi holds an item\nin one hand.{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "ae4aea48",
+   "en": "Ah, I'll take\nthe payment.{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "af3c567d",
+   "en": "George left together\nwith Mayu, Nozomi and\nthe others, leaving.{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "4ed2009c",
+   "en": "Thank you very much.{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "94ce1f4d",
+   "en": "Phew, the storm's over!\nManager, great sales!\nGeorge is so cool!{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "17ca95e9",
+   "en": "Special Service Lv3_Saori 1st{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "12bb8b3c",
+   "en": "Oh, nice.\nCan I check out?{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "6851c9a8",
+   "en": "Same as mine...\nI should look\nelsewhere.{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "8ee6117d",
+   "en": "I should look\nelsewhere.{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "b2c1b457",
+   "en": "Special Service Lv3_Saki 1st{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "fe2f4361",
+   "en": "Hmm, nice,\nYou pass!{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "fb98d677",
+   "en": "That's the one I have,\nyou know? No good.{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "54911669",
+   "en": "Totally weird.\nYou've got to try harder,\nit's no good.{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "7ff853c3",
+   "en": "That's all today.{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "c3c02288",
+   "en": "This city's ramen chain\nis my dad's, so you\nshould come eat there.{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "b92e3703",
+   "en": "I think I might come\nback to this shop, too.{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "eb95ac4b",
+   "en": "Special Service Lv3_Yoko 1st{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "e32c5977",
+   "en": "Wow, it's beautiful,\nthanks for picking it.{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "29ff559d",
+   "en": "...Hey, sis,\ncan you knock off\na bit on this?{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "d573a0f1",
+   "en": "Just kidding,\nI'm kidding!{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "d13439d0",
+   "en": "No way...\n...Same as mine.{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "59cfa8ea",
+   "en": "Sorry~\nNot really my taste.{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "e500679a",
+   "en": "Special Service Lv3_Yoko 2nd{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "29b8e1ae",
+   "en": "Super nice!\nThanks!{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "d13439d0",
+   "en": "No way...\n...Same as mine.{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "a901fb8f",
+   "en": "Sorry, you picked this\nfor me, but I'll pass.{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "6ab70c79",
+   "en": "Special Service Lv3_Yoko 3rd{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "2a31136e",
+   "en": "You know, shopping at\nyour shop, it's so\nsoothing for me.{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "a1d0b77c",
+   "en": "You do good work,\nmaking people happy!\nKeep it up!{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "d13439d0",
+   "en": "No way...\n...Same as mine.{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "7df8af4a",
+   "en": "Seems there aren't any good\nclothes today... Oh well!{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "8eeaf77d",
+   "en": "Special Service Lv3_Chigusa 1st{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "718c968a",
+   "en": "I'll buy this!{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "9c6739d4",
+   "en": "Eh... Same as mine,\nhuh...{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "45549879",
+   "en": "Not quite my taste...{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "f822723f",
+   "en": "Special Service Lv3_Chigusa 2nd{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "653ff045",
+   "en": "Buying!{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "9c6739d4",
+   "en": "Eh... Same as mine,\nhuh...{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "50d605dc",
+   "en": "Not my image...\nI'll pass, then.{05}{05}{05}"
+  }
+ ]
+}

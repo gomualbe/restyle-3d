@@ -1,17 +1,18 @@
 """Acceptance run for the packaged release.
 
 Usage:
-    python -I scripts/acceptance.py --zip dist/FabStyle-v0.3.1-Windows-x64.zip \
-        --rom "FabStyle (Japan).3ds" [--patch DIR] [--keep] [--dry-run]
+    python -I scripts/acceptance.py --zip dist/FabStyle-v0.3.2-Windows-x64.zip \
+        --rom "FabStyle (Japan).3ds" [--keep] [--dry-run]
 
 Unzips the package into a temp dir whose path has spaces and non-ASCII characters, then with a
 reduced PATH (Windows system directories only) runs the manifest's prepare command for Japanese
-and for English (from a local patch), and runs Zakuro headless on the English data. Passes when
+and for English (checking that an English string landed in the built message file), and runs Zakuro headless on the English data. Passes when
 Zakuro reports more than MIN_DRAWS draws. Stdlib only.
 """
 from __future__ import annotations
 
 import argparse
+import json
 import os
 import re
 import shutil
@@ -22,14 +23,13 @@ import zipfile
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[1]
-DEFAULT_PATCH = REPO / "mods" / "0004000000071D00"
 HEADLESS_FRAMES = 5500
 MIN_DRAWS = 20000
 DRAWS_RE = re.compile(r"(\d+) draws")
 
 
-def build_plan(pkg: Path, rom: Path, patch: Path, work: Path) -> list[tuple[str, list[str]]]:
-    """Return the (label, argv) steps: prepare jp, prepare en from the local patch, and Zakuro headless on the en data."""
+def build_plan(pkg: Path, rom: Path, work: Path) -> list[tuple[str, list[str]]]:
+    """Return the (label, argv) steps: prepare jp, prepare en, and Zakuro headless on the en data."""
     py = str(pkg / "python" / "python.exe")
     zakuro = str(pkg / "zakuro" / "zakuro.exe")
     jp = work / "Fab Niccolò jp"
@@ -37,7 +37,7 @@ def build_plan(pkg: Path, rom: Path, patch: Path, work: Path) -> list[tuple[str,
     build = [py, "-I", "-m", "fabstyle_tools.build", "prepare", "--rom", str(rom)]
     return [
         ("prepare jp", build + ["--data", str(jp)]),
-        ("prepare en --patch-from", build + ["--data", str(en), "--patch-from", str(patch)]),
+        ("prepare en --english", build + ["--data", str(en), "--english"]),
         ("zakuro --headless",
          [zakuro, str(rom), "--data", str(en), "--headless", str(HEADLESS_FRAMES), "--mute"]),
     ]
@@ -55,6 +55,26 @@ def reduced_env() -> dict[str, str]:
     root = os.environ.get("SystemRoot", r"C:\Windows")
     env["PATH"] = f"{root}\\system32;{root}"
     return env
+
+
+def english_sample(translations: Path) -> tuple[str, bytes]:
+    """A plain-ASCII piece of an English string (between placeholders and line breaks) and its file."""
+    for f in sorted((translations / "msg").glob("*.json")):
+        d = json.loads(f.read_text(encoding="utf-8"))
+        for s in d["strings"]:
+            for piece in re.split(r"\{[0-9A-F]+\}|\n", s["en"]):
+                if len(piece) >= 12 and piece.isascii() and piece.isprintable():
+                    return d["file"], piece.encode("ascii")
+    raise RuntimeError(f"no plain English string in {translations}")
+
+
+def check_english(data: Path, translations: Path) -> None:
+    """The English prepare wrote our text into the message file (the codec keeps ASCII as is)."""
+    name, text = english_sample(translations)
+    built = data / "mods" / "0004000000071D00" / "romfs" / "Msg" / name
+    if not built.is_file() or text not in built.read_bytes():
+        raise RuntimeError(f"{built} does not hold the English text {text.decode()!r}")
+    print(f"OK: English text found in {name}")
 
 
 def run_step(label: str, argv: list[str], env: dict[str, str], cwd: Path) -> str:
@@ -81,12 +101,6 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Run the packaged-release acceptance pipeline.")
     parser.add_argument("--zip", type=Path, required=True, help="source zip archive")
     parser.add_argument("--rom", type=Path, required=True, help="input rom path")
-    parser.add_argument(
-        "--patch",
-        type=Path,
-        default=DEFAULT_PATCH,
-        help="patch source folder with exefs/code.ips and romfs",
-    )
     parser.add_argument("--keep", action="store_true", help="keep the temp work dir")
     parser.add_argument("--dry-run", action="store_true", help="print the plan only")
     args = parser.parse_args(argv)
@@ -95,13 +109,13 @@ def main(argv: list[str] | None = None) -> int:
         work = Path("<work>")
     else:
         # Steps run with the package folder as cwd, so every input path must be absolute.
-        args.zip, args.rom, args.patch = (p.resolve() for p in (args.zip, args.rom, args.patch))
+        args.zip, args.rom = args.zip.resolve(), args.rom.resolve()
         work = Path(tempfile.mkdtemp(prefix="fab acc Niccolò "))
 
     try:
         root = work / "Prog Ünï"
         pkg = root / args.zip.stem
-        plan = build_plan(pkg, args.rom, args.patch, work)
+        plan = build_plan(pkg, args.rom, work)
 
         if args.dry_run:
             print(f"step 1 extract: {args.zip} -> {root}")
@@ -115,6 +129,8 @@ def main(argv: list[str] | None = None) -> int:
             out = ""
             for label, cmd in plan:
                 out = run_step(label, cmd, env, pkg)
+                if label.startswith("prepare en"):
+                    check_english(work / "Fab Niccolò en", REPO / "translations" / "en")
             en_log = work / "Fab Niccolò en" / "zakuro.log"
             draws = last_draws(out)
             if draws == 0 and en_log.is_file():

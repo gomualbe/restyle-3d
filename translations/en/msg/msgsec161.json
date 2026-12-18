@@ -1,0 +1,480 @@
+{
+ "file": "msgsec161.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "864f4609",
+   "en": "Special Lv3_Mirei ask 1st time{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "a5701a52",
+   "en": "Ugh, cheap stock...\nWell, fine.{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "a0c06767",
+   "en": "Got anything good in beige?\nShow me.{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "0be4b499",
+   "en": "Special Lv3_Mirei ask 2nd time{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "dd5a9af1",
+   "en": "Same old shabby shop...\nWell, if you have a good\ntop, I'll buy it.{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "1f501721",
+   "en": "Special Lv3_Ruri ask 1st time{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "5ba95eb0",
+   "en": "Coworkers invited me\nto a ski trip...\nDo you have outerwear?{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "a666df2a",
+   "en": "Special Lv3_Ruri ask 2nd time{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "556607ae",
+   "en": "A friend from school invited\nme to a hot spring trip.\nCould I see some pants?{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "95c59647",
+   "en": "Special Lv3_Noriko ask 1st time{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "1bb187a6",
+   "en": "At the front desk, the\npresident's son says hi\nto me sometimes.{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "385c1cb3",
+   "en": "He has such a refined\nupbringing, he's lovely.{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "3498afb1",
+   "en": "I want to win him over\nand marry up!{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "00af5b0c",
+   "en": "If I try hard to get prettier,\nwill he notice me someday?{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "f879772e",
+   "en": "Could you pick a\ntight skirt?{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "835331a4",
+   "en": "Special Lv3_Noriko ask 2nd time{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "699d5735",
+   "en": "I think the president's\nson looked my way today...\nDid I imagine it?{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "bbcf4655",
+   "en": "Do I need to look\nmore feminine...?{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "5560cc07",
+   "en": "Got any flower prints\nto recommend?{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "6ad706a0",
+   "en": "Special Lv3_Sara ask 1st time{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "7357be8d",
+   "en": "Hello, lovely shop!\nNo wonder Rick's\narticle praised it!{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "b562ce78",
+   "en": "So, today I'm on a date\nwith my instructor, first\nin a month.{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "20b77944",
+   "en": "On our rare dates, I try\nto look feminine for\nhim.{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "f55d65cd",
+   "en": "Got any one-pieces?{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "64c03004",
+   "en": "Special Lv3_Sara ask 2nd time{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "48a65fb2",
+   "en": "To keep him from cheating,\nI try to have romantic\ndinners now and then.{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "a8194f44",
+   "en": "Got any cocktail dresses?{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "7b54b491",
+   "en": "Special Lv3_Neon ask 1st time{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "654ea9d8",
+   "en": "Hi there! I work as a\ngroomer near here.{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "0a0bb389",
+   "en": "After I groom the dogs,\nI often drop by here.{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "ee5fff91",
+   "en": "Got any good innerwear?{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "8c807102",
+   "en": "Special Lv3_Neon ask 2nd time{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "934d0889",
+   "en": "Seeing cute dogs always\nmakes me feel kind.{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "1cd52398",
+   "en": "Today I'd like innerwear,\nif you have any...{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "6f219757",
+   "en": "Special Lv3_Hitomi ask 2nd time{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "0743392b",
+   "en": "Oh, Manager!\nLong time!{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "018e1c54",
+   "en": "Business has picked up\nat my shop lately...{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "9a93c11d",
+   "en": "Now I'm even on TV,\nso I have to watch\nwhat I wear.{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "7003121b",
+   "en": "Today, I want you to pick\n{1B}C9gorgeous{1B}C1{1B}h0276 bolero!{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "2ce340b3",
+   "en": "Special Lv3_Tamaki ask 2nd time{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "cb0c9a9b",
+   "en": "Good to see you.{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "1d5d3812",
+   "en": "Listen! I opened my\ndream pharmacy...{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "c61795ac",
+   "en": "Going pretty well, hehe...{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "d9d362d6",
+   "en": "Got shoes to match\nthis outfit?{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "ceb241d2",
+   "en": "Special Lv3_Manami ask 2nd time{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "e7634e38",
+   "en": "Business is still booming!\nI got promoted to desk.{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "ca1eb713",
+   "en": "I want to dress more\nlike a grown woman.\nWhat do you recommend?{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "fb0bce6e",
+   "en": "Special Lv4_Ange ask 1st time{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "d7699d2c",
+   "en": "Hey! The clothes I bought\nhere have come unstitched.\nWhat kind of checks do you do?{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "6c052c07",
+   "en": "I'm so sorry.\nI'll replace it now.{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "ad2fae34",
+   "en": "Let me check it.{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "27b54267",
+   "en": "Check? So you don't\ntrust the customer?!{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "8836ca36",
+   "en": "...Manager, that person is\na nasty {1B}C9complainer{1B}C1{1B}h0228!\nLet's be careful with her!{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "2045cf50",
+   "en": "When I wrapped it up, I\nchecked it carefully...{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "cc000617",
+   "en": "Maybe it came\nunstitched after\nyou put it on?{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "46904231",
+   "en": "...Fair point.{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "34bfd34e",
+   "en": "Well, fine. My assistant\ncan sew it. Show me the\nlong dresses.{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "c0a85edb",
+   "en": "Special Lv4_Yoshino ask 1st time{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "a8a1e3de",
+   "en": "Hello.\nGot any tops?{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "70395302",
+   "en": "Special Lv4_Yoshino ask 2nd time{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "7e9c7c49",
+   "en": "Hi, I brought a gift\nto the shop today.{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "a7ae2712",
+   "en": "With my husband as boss,\nI get lots of gifts.\nEat them while fresh!{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "b7fa62fc",
+   "en": "Oh, thank you...\nWhat could this be?{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "11188262",
+   "en": "Oh, it's a luxury brand melon!\nIt's 15,000 yen, you know!\nYou're a good person, Manager!{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "8d218153",
+   "en": "Into the fridge I go!{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "b6bedd94",
+   "en": "Then, pick one thing\nfor me?{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "0b9b35b2",
+   "en": "Special Lv4_Yoshino ask 3rd time{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "c4487b36",
+   "en": "Hey!{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "57155cf8",
+   "en": "Ms. Yoshino,\nwelcome!{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "8d6cefe7",
+   "en": "I heard from the wife\nof one of my boys...{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "3cd9dc04",
+   "en": "I hear another shop's\n{1B}C9owner{1B}C1{1B}h0005 is bugging\nyou, is that right?{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "cb83022e",
+   "en": "Want my boys to\ndeal with it?{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "4c4a2af3",
+   "en": "Eek!!\nNo, not at all, thank you\nfor your concern!{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "be998af3",
+   "en": "It's fine, really.\nNo shops are a problem,\nso, yes!{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "9a7b66b8",
+   "en": "Hmm, fine. Just tell me\nif something happens.{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "54865d36",
+   "en": "Okay, something\nto boost my spirits?{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "d56fddf4",
+   "en": "Special Lv4_Kanoko ask 1st time{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "cf71f04b",
+   "en": "You're just like I was\nwhen I was young...{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "1c423d13",
+   "en": "If women like you don't\ntry hard, the world\nwon't work out, huh.{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "2667c17c",
+   "en": "Did you know?\nFour of seven Swiss\nministers are women.{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "ce568241",
+   "en": "Women ruling a\nland means no wars.{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "5cbf1d41",
+   "en": "Nobody wants a society\nwhere kids get killed.{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "369f0e68",
+   "en": "Oh, oh, never mind my\nrambling... Could you show\ninnerwear today?{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "69cf6c49",
+   "en": "Special Lv4_Kanoko ask 2nd time{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "24744e44",
+   "en": "For me, shopping is\na treat for myself.{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "54c0e913",
+   "en": "The harder I work,\nthe more I shop!{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "517d96a4",
+   "en": "If we don't spend, the\neconomy stalls, too.{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "3b513973",
+   "en": "Compared to that,\nwhat do men spend on?{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "2ae9df5d",
+   "en": "Booze, women,\ngambling, tacky!{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "da08f6b5",
+   "en": "I run a restaurant,\nso I can't blame men.{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "18a6be52",
+   "en": "So, I'm off to shop\nfor the good of all!{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "5369404a",
+   "en": "Let me see some chic\ntops, will you?{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "bbb98ff1",
+   "en": "Special Lv4_Kanoko ask 3rd time{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "f7b347b6",
+   "en": "At a restaurant, you're always\nserving at tatami rooms, right?\nI want to wear frilly clothes.{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "3cb9d916",
+   "en": "Got any skirts?{05}{05}{05}"
+  }
+ ]
+}

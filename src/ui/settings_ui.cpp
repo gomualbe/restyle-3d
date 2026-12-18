@@ -79,14 +79,6 @@ SettingsResult set_game_variant(SettingsContext& ctx, GameVariant v) {
     return SettingsResult::RestartRequired;
 }
 
-void set_overlay_guest_paused(GuestRunner& runner, bool open) {
-    if (open) {
-        runner.pause();
-    } else {
-        runner.resume();
-    }
-}
-
 SettingsResult set_video_size(SettingsContext& ctx, int width, int height) {
     if (!ctx.cfg) return SettingsResult::None;
     ctx.cfg->video.width  = std::clamp(width, 320, 7680);
@@ -331,10 +323,10 @@ SettingsResult draw_controls_tab(SettingsContext& ctx) {
 }
 
 SettingsResult draw_language_tab(SettingsContext& ctx) {
-    ImGui::TextWrapped("English uses the English patch; Japanese is the original game. Changing it sets the game up again from the launcher.");
+    ImGui::TextWrapped("English is this port's own translation, made from your dump; Japanese is the original game. Changing it sets the game up again in that language.");
 
     int sel = static_cast<int>(ctx.cfg->game.variant);
-    if (ImGui::Combo("Game language", &sel, "English (patch)\0Japanese (original)\0"))
+    if (ImGui::Combo("Game language", &sel, "English\0Japanese (original)\0"))
         return set_game_variant(ctx, static_cast<GameVariant>(sel));
 
     return SettingsResult::None;
@@ -348,7 +340,7 @@ void draw_system_tab(const SettingsContext& ctx) {
 
 void draw_about_tab(const SettingsContext& ctx) {
     ImGui::TextWrapped("FabStyle port — MIT License. Runs with the Zakuro emulator by fearkov (MIT). Not affiliated with the rights holders. No game data included.");
-    ImGui::TextWrapped("English translation by No-Check9467 — https://github.com/No-Check9467/FabStyle-English");
+    ImGui::TextWrapped("English translation: this port's own, written for it and built from your dump at setup.");
     ImGui::Separator();
     ImGui::TextUnformatted("Third-party notices");
     const std::string notices = third_party_text(ctx.notices_dir);

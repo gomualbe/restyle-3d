@@ -4,6 +4,7 @@
 
 #include <windows.h>
 #include <cstdint>
+#include <optional>
 #include <string>
 #include <utility>
 #include <vector>
@@ -53,7 +54,8 @@ void ProcessRunner::close_handles() {
     if (job_)       { CloseHandle(job_);       job_ = nullptr; }  // KILL_ON_JOB_CLOSE ends leftovers
 }
 
-bool ProcessRunner::start(const std::vector<std::string>& argv, const std::filesystem::path& cwd) {
+bool ProcessRunner::start(const std::vector<std::string>& argv, const std::filesystem::path& cwd,
+                          const std::vector<std::pair<std::string, std::string>>& env) {
     if (argv.empty()) return false;
     close_handles();
     buffer_.clear();
@@ -75,8 +77,22 @@ bool ProcessRunner::start(const std::vector<std::string>& argv, const std::files
     const std::wstring dir = cwd.empty() ? L"" : cwd.wstring();
     std::vector<wchar_t> buf(cmd.begin(), cmd.end()); buf.push_back(L'\0');
 
-    if (!CreateProcessW(nullptr, buf.data(), nullptr, nullptr, TRUE, CREATE_SUSPENDED | CREATE_NO_WINDOW,
-                        nullptr, dir.empty() ? nullptr : dir.c_str(), &si, &pi)) {
+    // env overrides: set in our environment around CreateProcessW (the child copies it), then restored.
+    std::vector<std::pair<std::wstring, std::optional<std::wstring>>> saved;
+    for (const auto& kv : env) {
+        const std::wstring name = utf8_to_wide(kv.first);
+        std::wstring old(32768, L'\0');
+        const DWORD n = GetEnvironmentVariableW(name.c_str(), old.data(), static_cast<DWORD>(old.size()));
+        if (n > 0 && n < old.size()) { old.resize(n); saved.emplace_back(name, old); }
+        else saved.emplace_back(name, std::nullopt);
+        SetEnvironmentVariableW(name.c_str(), utf8_to_wide(kv.second).c_str());
+    }
+    const BOOL created = CreateProcessW(nullptr, buf.data(), nullptr, nullptr, TRUE,
+                                        CREATE_SUSPENDED | CREATE_NO_WINDOW, nullptr,
+                                        dir.empty() ? nullptr : dir.c_str(), &si, &pi);
+    for (auto it = saved.rbegin(); it != saved.rend(); ++it)
+        SetEnvironmentVariableW(it->first.c_str(), it->second ? it->second->c_str() : nullptr);
+    if (!created) {
         CloseHandle(out_wr); CloseHandle(in_rd);
         CloseHandle(out_rd); CloseHandle(in_wr); return false;
     }
@@ -149,6 +165,176 @@ void ProcessRunner::pump_output() {
     }
 }
 
+
+}  // namespace fab
+
+#else  // POSIX (macOS): posix_spawn in a new process group; the group is killed on stop/kill.
+
+#include <cerrno>
+#include <chrono>
+#include <csignal>
+#include <cstring>
+#include <fcntl.h>
+#include <spawn.h>
+#include <sys/wait.h>
+#include <thread>
+#include <unistd.h>
+
+extern char** environ;
+
+namespace fab {
+namespace {
+
+std::uint64_t now_ms() {
+    return static_cast<std::uint64_t>(std::chrono::duration_cast<std::chrono::milliseconds>(
+        std::chrono::steady_clock::now().time_since_epoch()).count());
+}
+
+int decode_status(int st) {
+    if (WIFEXITED(st)) return WEXITSTATUS(st);
+    if (WIFSIGNALED(st)) return 128 + WTERMSIG(st);
+    return -1;
+}
+
+}  // namespace
+
+ProcessRunner::~ProcessRunner() {
+    if (running()) kill_now(3000);
+    close_handles();
+}
+
+void ProcessRunner::close_handles() {
+    if (out_fd_ >= 0) { ::close(out_fd_); out_fd_ = -1; }
+    close_stdin();
+}
+
+void ProcessRunner::close_stdin() {
+    if (in_fd_ >= 0) { ::close(in_fd_); in_fd_ = -1; }
+}
+
+bool ProcessRunner::start(const std::vector<std::string>& argv, const std::filesystem::path& cwd,
+                          const std::vector<std::pair<std::string, std::string>>& env) {
+    if (argv.empty()) return false;
+    close_handles();
+    buffer_.clear();
+    eof_ = exited_ = stop_requested_ = false; exit_code_ = -1; started_ = false; pid_ = 0;
+
+    // Environment: ours, with each override replacing or adding NAME=VALUE.
+    std::vector<std::string> env_strings;
+    for (char** e = environ; e && *e; ++e) {
+        const std::string entry = *e;
+        bool overridden = false;
+        for (const auto& kv : env)
+            if (entry.size() > kv.first.size() && entry.compare(0, kv.first.size(), kv.first) == 0 &&
+                entry[kv.first.size()] == '=') { overridden = true; break; }
+        if (!overridden) env_strings.push_back(entry);
+    }
+    for (const auto& kv : env) env_strings.push_back(kv.first + "=" + kv.second);
+    std::vector<char*> envp;
+    for (auto& e : env_strings) envp.push_back(e.data());
+    envp.push_back(nullptr);
+
+    std::vector<std::string> args = argv;
+    std::vector<char*> cargv;
+    for (auto& a : args) cargv.push_back(a.data());
+    cargv.push_back(nullptr);
+
+    int out_pipe[2], in_pipe[2];
+    if (::pipe(out_pipe) != 0) return false;
+    if (::pipe(in_pipe) != 0) { ::close(out_pipe[0]); ::close(out_pipe[1]); return false; }
+    // Parent ends never leak into other children.
+    ::fcntl(out_pipe[0], F_SETFD, FD_CLOEXEC);
+    ::fcntl(in_pipe[1], F_SETFD, FD_CLOEXEC);
+
+    posix_spawn_file_actions_t fa;
+    posix_spawn_file_actions_init(&fa);
+    posix_spawn_file_actions_adddup2(&fa, in_pipe[0], STDIN_FILENO);
+    posix_spawn_file_actions_adddup2(&fa, out_pipe[1], STDOUT_FILENO);
+    posix_spawn_file_actions_adddup2(&fa, out_pipe[1], STDERR_FILENO);
+    posix_spawn_file_actions_addclose(&fa, in_pipe[0]);
+    posix_spawn_file_actions_addclose(&fa, out_pipe[1]);
+    const std::string dir = cwd.empty() ? std::string() : cwd.string();
+    if (!dir.empty()) posix_spawn_file_actions_addchdir_np(&fa, dir.c_str());
+
+    posix_spawnattr_t attr;
+    posix_spawnattr_init(&attr);
+    posix_spawnattr_setflags(&attr, POSIX_SPAWN_SETPGROUP);
+    posix_spawnattr_setpgroup(&attr, 0);  // the child leads a new group: killpg reaches grandchildren
+
+    pid_t pid = 0;
+    const bool has_slash = std::strchr(cargv[0], '/') != nullptr;
+    const int err = has_slash ? posix_spawn(&pid, cargv[0], &fa, &attr, cargv.data(), envp.data())
+                              : posix_spawnp(&pid, cargv[0], &fa, &attr, cargv.data(), envp.data());
+    posix_spawnattr_destroy(&attr);
+    posix_spawn_file_actions_destroy(&fa);
+    ::close(in_pipe[0]);
+    ::close(out_pipe[1]);
+    if (err != 0) { ::close(out_pipe[0]); ::close(in_pipe[1]); return false; }
+
+    ::fcntl(out_pipe[0], F_SETFL, ::fcntl(out_pipe[0], F_GETFL, 0) | O_NONBLOCK);
+    out_fd_ = out_pipe[0];
+    in_fd_ = in_pipe[1];
+    pid_ = static_cast<std::uint32_t>(pid);
+    started_ = true;
+    return true;
+}
+
+bool ProcessRunner::running() {
+    if (!started_ || exited_) return false;
+    int st = 0;
+    const pid_t r = ::waitpid(static_cast<pid_t>(pid_), &st, WNOHANG);
+    if (r == 0) return true;
+    exit_code_ = r > 0 ? decode_status(st) : -1;
+    exited_ = true;
+    return false;
+}
+
+void ProcessRunner::stop(std::uint32_t grace_ms) {
+    if (!running()) return;
+    stop_requested_ = true;
+    close_stdin();
+    stop_deadline_ms_ = now_ms() + grace_ms;
+}
+
+void ProcessRunner::kill_now(std::uint32_t wait_ms) {
+    if (!started_ || exited_) return;
+    ::killpg(static_cast<pid_t>(pid_), SIGKILL);
+    const std::uint64_t deadline = now_ms() + wait_ms;
+    do {
+        if (!running()) return;
+        std::this_thread::sleep_for(std::chrono::milliseconds(10));
+    } while (now_ms() < deadline);
+}
+
+bool ProcessRunner::try_wait(int& code) {
+    if (exited_) { pump_output(); code = exit_code_; return true; }
+    if (!started_) return false;
+    if (stop_requested_ && now_ms() >= stop_deadline_ms_) kill_now(2000);
+    if (running()) return false;
+    pump_output();
+    code = exit_code_;
+    return true;
+}
+
+void ProcessRunner::pump_output() {
+    if (out_fd_ < 0 || eof_) return;
+    char tmp[4096];
+    for (;;) {
+        const ssize_t got = ::read(out_fd_, tmp, sizeof(tmp));
+        if (got > 0) { buffer_.append(tmp, static_cast<size_t>(got)); continue; }
+        if (got < 0 && errno == EINTR) continue;
+        if (got < 0 && (errno == EAGAIN || errno == EWOULDBLOCK)) break;
+        eof_ = true;  // 0: every writer closed; other errors: give up on the pipe
+        break;
+    }
+}
+
+}  // namespace fab
+
+#endif  // _WIN32
+
+namespace fab {
+
 std::vector<std::string> ProcessRunner::read_lines() {
     pump_output();
     std::vector<std::string> out;
@@ -169,24 +355,3 @@ std::vector<std::string> ProcessRunner::read_lines() {
 }
 
 }  // namespace fab
-
-#else  // POSIX: TODO. The launcher is Windows-only for now; these stubs keep the target building.
-
-namespace fab {
-
-ProcessRunner::~ProcessRunner() = default;
-void ProcessRunner::close_handles() {}
-void ProcessRunner::close_stdin() {}
-bool ProcessRunner::start(const std::vector<std::string>&, const std::filesystem::path&) {
-    return false;  // TODO(posix): posix_spawn with pipes and a process group
-}
-void ProcessRunner::pump_output() {}
-std::vector<std::string> ProcessRunner::read_lines() { return {}; }
-bool ProcessRunner::running() { return false; }
-void ProcessRunner::stop(std::uint32_t) {}
-void ProcessRunner::kill_now(std::uint32_t) {}
-bool ProcessRunner::try_wait(int&) { return false; }
-
-}  // namespace fab
-
-#endif

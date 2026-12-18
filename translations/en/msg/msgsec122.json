@@ -1,0 +1,945 @@
+{
+ "file": "msgsec122.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "b273e12f",
+   "en": "Ichiko appeared{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "10d42a35",
+   "en": "Good luck with the\n{1B}C9Business Award{1B}C1{1B}h0002!\nI'm rooting for you.{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "279e97a2",
+   "en": "Um, if you like,\nit's legwear, sorry,\nbut here, take it!{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "9b9757d8",
+   "en": "Received Paint-Pattern\nLeggings (Blue).{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "be49e8ea",
+   "en": "Can be worn at the Powder\nRoom's {1B}C9Closet{1B}C6{1B}h0288.{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "e0ea65d7",
+   "en": "Junko appeared{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "2b36b37d",
+   "en": "Oh, big sis, good luck\nwith the Award!\nThis is from me!{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "362824b9",
+   "en": "Received fishnets\n(Beige).{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "be49e8ea",
+   "en": "Can be worn at the Powder\nRoom's {1B}C9Closet{1B}C6{1B}h0288.{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "f0738e9f",
+   "en": "Noel appeared{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "701dae82",
+   "en": "Shop manager's lucky item\nis fishnet tights, it says.{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "49260e3d",
+   "en": "For all your hard\nwork, here!{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "0d2171bd",
+   "en": "Got fishnets\n(Blue).{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "be49e8ea",
+   "en": "Can be worn at the Powder\nRoom's {1B}C9Closet{1B}C6{1B}h0288.{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "d2009ec5",
+   "en": "Saki appeared{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "d1e7cc62",
+   "en": "Hey, the manager!\nNew clothes pump me up!{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "66dff383",
+   "en": "Want me to share\nsome with you?{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "574468f1",
+   "en": "Got fishnets\n(Yellow).{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "be49e8ea",
+   "en": "Can be worn at the Powder\nRoom's {1B}C9Closet{1B}C6{1B}h0288.{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "3d264603",
+   "en": "Masako appeared{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "173f4d8b",
+   "en": "Good day!\nAs a thank you for all\nyour help. Here, take it.{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "81726207",
+   "en": "Received Big Frame Sunglasses\n(White).{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "be49e8ea",
+   "en": "Can be worn at the Powder\nRoom's {1B}C9Closet{1B}C6{1B}h0288.{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "5319ce77",
+   "en": "Yulia appeared{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "367ad2a2",
+   "en": "Hey, boss, doing well?\nIf you like,\nI'll give you this!{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "899ab908",
+   "en": "I bought these in bulk.\nTake them, okay?{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "6c594ebf",
+   "en": "Received Paint-Pattern\nLeggings (Gray).{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "be49e8ea",
+   "en": "Can be worn at the Powder\nRoom's {1B}C9Closet{1B}C6{1B}h0288.{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "6291b47d",
+   "en": "Ellie appeared{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "3bc188c9",
+   "en": "Aiming for the Award?\nGive it your all\nwith no regrets.{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "19bb06ee",
+   "en": "Here, I'll give you this!\nIt's just a small token, but\nplease take it. Good luck!{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "1c99d4b8",
+   "en": "Received Paint-Pattern\nLeggings (Black).{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "be49e8ea",
+   "en": "Can be worn at the Powder\nRoom's {1B}C9Closet{1B}C6{1B}h0288.{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "be3330f4",
+   "en": "Chloe appeared{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "dc76ee70",
+   "en": "Oh, manager,\nwill you accept this?{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "72a9b501",
+   "en": "Don't hold back, take it.\nGood luck with the Award!{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "1bf9aab9",
+   "en": "Received Self-Frame\nGlasses (Red).{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "be49e8ea",
+   "en": "Can be worn at the Powder\nRoom's {1B}C9Closet{1B}C6{1B}h0288.{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "5937ec08",
+   "en": "Rei appeared{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "0cf333a4",
+   "en": "Oh, here, take this.\nI think it suits you!\nGood luck toward the Award!{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "ed5f1428",
+   "en": "Received Big Frame Sunglasses\n(Yellow).{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "be49e8ea",
+   "en": "Can be worn at the Powder\nRoom's {1B}C9Closet{1B}C6{1B}h0288.{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "223d6561",
+   "en": "Kumi appeared{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "49786165",
+   "en": "Um... It may not be much\nthanks for all you do,\nbut will you accept this?{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "68bf66b7",
+   "en": "Received {1B}C9Hori Clinic{1B}C6{1B}h0127\nnurse uniform, nurse shoes,\nand cap.{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "be49e8ea",
+   "en": "Can be worn at the Powder\nRoom's {1B}C9Closet{1B}C6{1B}h0288.{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "ea1c986f",
+   "en": "Naomi appeared{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "7986fa60",
+   "en": "Leo, huh~\nHe's exactly my type.{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "135b6681",
+   "en": "Maybe I should make\nthe first move?{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "68830045",
+   "en": "Listen, %s!\nThe other day, Leo\nactually talked to me!{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "25f495e7",
+   "en": "Did my approach\nwork?{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "1f2220f7",
+   "en": "%s, you're not that\nclose with Leo, right?{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "897c5872",
+   "en": "Oh, nothing~\nFufufu~{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "75f965df",
+   "en": "Leo and I often sit\nnext to each other.{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "400ebce8",
+   "en": "The love gods must be\non my side, right?{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "22adbee2",
+   "en": "Wow, Leo has amazing taste,\nhe really stands out\neven in the Design Dept!{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "0a60db82",
+   "en": "But he's short on cash,\nso I treat him.{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "945446d7",
+   "en": "Do you know which club\nLeo's in? Maybe I'll join\nthat too...{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "e66b90c4",
+   "en": "Lately Leo's been cold\nto me... but he looks at\n%s differently, huh?{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "50e95ca3",
+   "en": "It's my business!\nNothing at all, okay~!{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "e176339d",
+   "en": "I'll give up, thinking\nLeo just wasn't right\nfor me...{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "78354ad5",
+   "en": "Ugh, this heartache...\nCan Dr. Akira heal it?{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "a8b1cea8",
+   "en": "Leo always laughs\nwhen he's with you.{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "5a75b60f",
+   "en": "Ugh, I hate to say it,\nbut you two make a\ncute couple.{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "c389375d",
+   "en": "Hey, %s,\nyou like Leo,\ndon't you?{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "021c7e99",
+   "en": "I gave up, so you must\ntreasure him!{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "ea1c986f",
+   "en": "Naomi appeared{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "24c9b40d",
+   "en": "I'm bringing super tasty cookies\nto the {1B}C9Academy{1B}C1{1B}h0001 next time.{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "32225390",
+   "en": "Not for %s, silly!\nOf course, these are\nfor Dr. Fleming.{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "7a39b9ff",
+   "en": "Dr. Fleming's actually\nso nice to me!{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "d3fdd06b",
+   "en": "Dr. Fleming is\nkind, a true\nEnglish gentleman.{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "568ba5d9",
+   "en": "Get the teacher to\nnotice, grades up!{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "163ad6da",
+   "en": "My plan worked!\nThe teacher praised the\ncookies I brought!{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "133c769d",
+   "en": "Lately, when I give the\nteacher cookies, he says\n'I can't take so many...'{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "60afef47",
+   "en": "Flowers next time!{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "c4e6205f",
+   "en": "Dr. Fleming, doesn't he\npraise %s a lot? Lucky!{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "f75d423f",
+   "en": "He only takes one\nassistant, huh...{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "0d6be30b",
+   "en": "I bet I'm good enough\nfor Dr. Fleming's standards,\nright?{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "bf12d957",
+   "en": "Winning over Dr.\nFleming, %s? Wow,\nyou're something!{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "fd9d179f",
+   "en": "Yumiko appeared{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "a011ccee",
+   "en": "Jin's wonderful...\nYou two are just\nchildhood friends?{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "c8f96a20",
+   "en": "So I can fall\nfor him, right?{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "0301c087",
+   "en": "I introduced Jin to some\ngood clients, and he was\nso grateful.{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "658a6122",
+   "en": "Hehe, for him,\nthat's easy.{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "04e531fc",
+   "en": "I went to the bank\nthe other day. Jin really\nhas such good breeding.{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "0e7a97da",
+   "en": "His speech and manners\nare so wonderful.{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "0d07f7cc",
+   "en": "Apparently I'm similar\nto Arisa. That's what\nJin told me.{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "7e93c9a2",
+   "en": "But I'll prove right away\nthat I'm better than\nArisa.{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "f8601f04",
+   "en": "Win {1B}C9Platinum Award{1B}C1{1B}h0003!{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "410ddf15",
+   "en": "Jin is only kind to you\nbecause you're childhood\nfriends, right?{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "adba65c2",
+   "en": "Rather than a cute\nsister, he deserves\nsomeone more suited.{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "7001fbf1",
+   "en": "Jin really cares\nfor you a lot,\ndoesn't he?{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "c6129d6a",
+   "en": "Seems more than\njust a friend...{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "7ad161c4",
+   "en": "Even in front of me,\nJin talks only of you.{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "51c774d0",
+   "en": "Didn't you lie, saying\nJin wasn't your lover?{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "fc982177",
+   "en": "...Sorry, that\nwas unfair of me.{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "eef16eaa",
+   "en": "I guess I have to\ngive up on Jin...{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "ee16d249",
+   "en": "I'll find a man\nbetter.{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "fd9d179f",
+   "en": "Yumiko appeared{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "ee3002f6",
+   "en": "At a party the other\nday, I met George\nRogers.{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "0dc79951",
+   "en": "Mysterious men like\nthat are attractive.{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "f2a99311",
+   "en": "George is so cool.{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "c2b120a9",
+   "en": "Ah, since the party,\nI've had dinner with him\na few times.{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "82e53c75",
+   "en": "His stories are\nreally useful.{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "05101f6f",
+   "en": "I asked George for\na talk with big\nstar Mayu.{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "6ea8ab72",
+   "en": "She's a big name,\nbut so friendly.{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "fc4876ff",
+   "en": "George's taste is\nsomething else...{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "f487b041",
+   "en": "Just one of his tips\nmade my shop look\nmore refined.{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "0c0f2a85",
+   "en": "George Rogers...{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "aed4e78f",
+   "en": "Never again will I\nmeet a man with that\nkind of range.{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "e5ba407f",
+   "en": "Agree?{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "b9f753bb",
+   "en": "George Rogers is always\nsurrounded by beautiful\nwomen.{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "7613f1b4",
+   "en": "Still, I get it.\nBeing near him\nmeans good dreams.{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "81bf99eb",
+   "en": "Even intros to {1B}C9VIP{1B}C1{1B}h0168.{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "b22bfda2",
+   "en": "Are you trying to get\nclose to George too?{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "bd8811ca",
+   "en": "Know your place.\nEven models and actresses,\nled by Mayu, respect him.{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "c3ba6d2b",
+   "en": "George is paying\nattention to you...\nI wonder why.{05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "42782709",
+   "en": "George said\nyour talent is\nimpressive.{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "825d84e1",
+   "en": "To make George say\nthat much...{05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "fe0af968",
+   "en": "How did you catch\nGeorge's eye, then?{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "ca50563e",
+   "en": "You got George Rogers\nto fall for you...{05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "2f762f6e",
+   "en": "If you have a charm\nlike that, tell me.{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "ea1c986f",
+   "en": "Naomi appeared{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "1a70e85e",
+   "en": "Leo's probably working\nhard in Spain, too...{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "78354ad5",
+   "en": "Ugh, this heartache...\nCan Dr. Akira heal it?{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "402b5581",
+   "en": "Hey, %s,\nhasn't Leo reached out?{05}{05}{05}"
+  },
+  {
+   "i": 126,
+   "src": "9fd5175e",
+   "en": "Spain, a whole year...\nWhen will he be back?{05}{05}{05}"
+  },
+  {
+   "i": 127,
+   "src": "ea1c986f",
+   "en": "Naomi appeared{05}{05}{05}"
+  },
+  {
+   "i": 128,
+   "src": "ef144222",
+   "en": "Have you seen Yves's film\nyet? It's amazing!\nI can't stop watching it.{05}{05}{05}"
+  },
+  {
+   "i": 129,
+   "src": "c260a045",
+   "en": "Yves... you're becoming\nfamous in Hollywood.{05}{05}{05}"
+  },
+  {
+   "i": 130,
+   "src": "8f05bb53",
+   "en": "It should be happy news,\nbut I feel a bit lonely.\nDon't become unreachable!{05}{05}{05}"
+  },
+  {
+   "i": 131,
+   "src": "d30488ac",
+   "en": "Talked about\nthe business.{05}{05}{05}"
+  },
+  {
+   "i": 132,
+   "src": "a9f99d8d",
+   "en": "You need to get better\nat selling. Maybe check\nyour own shop more?{05}{05}{05}"
+  },
+  {
+   "i": 133,
+   "src": "756bfc05",
+   "en": "You could use more knowledge.\nStudy at {1B}C9Academy{1B}C1{1B}h0001,\nI think.{05}{05}{05}"
+  },
+  {
+   "i": 134,
+   "src": "c8d7f979",
+   "en": "You also need the appeal\nof an {1B}C9Owner{1B}C1{1B}h0005.\nStay stylish, love, grow!{05}{05}{05}"
+  },
+  {
+   "i": 135,
+   "src": "78c63fc3",
+   "en": "Right now, %s\nhas plenty of ability\nas an {1B}C9Owner{1B}C1{1B}h0005.{05}{05}{05}"
+  },
+  {
+   "i": 136,
+   "src": "54987b32",
+   "en": "Aim higher: watch\nthe shop closely and\nkeep improving it.{05}{05}{05}"
+  },
+  {
+   "i": 137,
+   "src": "89e42345",
+   "en": "Is there something you\ndon't understand?{05}{05}{05}"
+  },
+  {
+   "i": 138,
+   "src": "f1d1a99a",
+   "en": "Boost sales how?{05}{05}{05}"
+  },
+  {
+   "i": 139,
+   "src": "0fbb6987",
+   "en": "It's not just selling.\nSell from the customer's\npoint of view.{05}{05}{05}"
+  },
+  {
+   "i": 140,
+   "src": "2717b3b0",
+   "en": "Sales will follow\nafter that.{05}{05}{05}"
+  },
+  {
+   "i": 141,
+   "src": "0c2104a2",
+   "en": "Work on {1B}C9Promotion{1B}C1{1B}h0071\nas well.{05}{05}{05}"
+  },
+  {
+   "i": 142,
+   "src": "cabf192a",
+   "en": "Study and build your\n{1B}C9Owner{1B}C1{1B}h0005 skills, too.{05}{05}{05}"
+  },
+  {
+   "i": 143,
+   "src": "c986ebfc",
+   "en": "How do you build\nowner skills?{05}{05}{05}"
+  },
+  {
+   "i": 144,
+   "src": "a1b28562",
+   "en": "Daily effort!\nThat's the key.{05}{05}{05}"
+  },
+  {
+   "i": 145,
+   "src": "80c00fff",
+   "en": "Attend the {1B}C9Academy{1B}C1{1B}h0001\nor work at a shop, and you'll\ngain the skills you need.{05}{05}{05}"
+  },
+  {
+   "i": 146,
+   "src": "12622ebb",
+   "en": "And to get ahead of rival\nshops... win on {1B}C9Promotion{1B}C1{1B}h0071\npower, right?{05}{05}{05}"
+  },
+  {
+   "i": 147,
+   "src": "2f2799a3",
+   "en": "If you polish yourself and\nbuild connections, you can\nuse effective {1B}C9Promotion{1B}C1{1B}h0071.{05}{05}{05}"
+  },
+  {
+   "i": 148,
+   "src": "9dcc4946",
+   "en": "Make a habit of connecting\nwith people from other\nindustries.{05}{05}{05}"
+  },
+  {
+   "i": 149,
+   "src": "c5e935b3",
+   "en": "Shop ideas?\nWhat works?{05}{05}{05}"
+  },
+  {
+   "i": 150,
+   "src": "8076efce",
+   "en": "Your {1B}C9Promotion{1B}C1{1B}h0071\nis working well, right?\nAnd...{05}{05}{05}"
+  },
+  {
+   "i": 151,
+   "src": "36da533f",
+   "en": "Mannequins...\nDo you focus on\n{1B}C9Display{1B}C1{1B}h0027?{05}{05}{05}"
+  },
+  {
+   "i": 152,
+   "src": "51a78f25",
+   "en": "Keep mannequins dressed,\nit appeals to customers.\nAnd also...{05}{05}{05}"
+  },
+  {
+   "i": 153,
+   "src": "a446b41b",
+   "en": "When buying stock, pick\nthe trendy items. Also,\nand...{05}{05}{05}"
+  },
+  {
+   "i": 154,
+   "src": "58c0396a",
+   "en": "It's basic, but try not to\nrun out of stock in\nyour lineup.{05}{05}{05}"
+  },
+  {
+   "i": 155,
+   "src": "8827ada7",
+   "en": "Running out is a lost\nchance... It can be a\nfatal blow.{05}{05}{05}"
+  },
+  {
+   "i": 156,
+   "src": "052c8b01",
+   "en": "Talked about\nJin.{05}{05}{05}"
+  },
+  {
+   "i": 157,
+   "src": "c534db21",
+   "en": "Wait, Mr. Morimiya, the\n{1B}C9Conglomerate{1B}C1{1B}h0240's {1B}C9Heir{1B}C1{1B}h0241?{05}{05}{05}"
+  },
+  {
+   "i": 158,
+   "src": "5a1215c3",
+   "en": "Oh... Arisa told me. You two\nlived close as kids, right?\nChildhood friends?{05}{05}{05}"
+  },
+  {
+   "i": 159,
+   "src": "dca8f5f8",
+   "en": "Morimiya, huh...{05}{05}{05}"
+  },
+  {
+   "i": 160,
+   "src": "8dc47e00",
+   "en": "...But have you thought\nabout staying childhood\nfriends with Mr. Morimiya?{05}{05}{05}"
+  },
+  {
+   "i": 161,
+   "src": "f79b30eb",
+   "en": "If loving him only hurts,\na fun friendship isn't bad,\nI think.{05}{05}{05}"
+  },
+  {
+   "i": 162,
+   "src": "908e67c0",
+   "en": "But %s,\nyou need to climb the Award\nRanking a bit more...{05}{05}{05}"
+  },
+  {
+   "i": 163,
+   "src": "9f7a05bc",
+   "en": "Lose the Award,\nlose love too?{05}{05}{05}"
+  },
+  {
+   "i": 164,
+   "src": "0d378133",
+   "en": "Hey, this year decides\nyour fate. With where\n%s is now, you can move him.{05}{05}{05}"
+  },
+  {
+   "i": 165,
+   "src": "b0baced6",
+   "en": "Win {1B}C9Platinum Award{1B}C1{1B}h0003,\nand in the end, grab a\ndramatic romance.{05}{05}{05}"
+  },
+  {
+   "i": 166,
+   "src": "a6d2c746",
+   "en": "You're still seen as a\nlittle sister to him, right?\nThen...{05}{05}{05}"
+  },
+  {
+   "i": 167,
+   "src": "b00fe0e5",
+   "en": "How about aiming to beat\nArisa? In running a shop\nor in school, too.{05}{05}{05}"
+  },
+  {
+   "i": 168,
+   "src": "6b257ea4",
+   "en": "Surely his view\nwill change?{05}{05}{05}"
+  },
+  {
+   "i": 169,
+   "src": "919e7c8a",
+   "en": "He's probably just a work\nacquaintance. I think you\ncan try harder, %s!{05}{05}{05}"
+  },
+  {
+   "i": 170,
+   "src": "ab0dbf4e",
+   "en": "It won't happen all at once,\nbut step by step, you can\nbecome closer.{05}{05}{05}"
+  },
+  {
+   "i": 171,
+   "src": "dfd1775e",
+   "en": "As %s grows, Mr. Morimiya\nwill surely turn around\nto look at you one day!{05}{05}{05}"
+  },
+  {
+   "i": 172,
+   "src": "231caa2d",
+   "en": "Talked about\nLeo.{05}{05}{05}"
+  },
+  {
+   "i": 173,
+   "src": "15e1af22",
+   "en": "A {1B}C9Academy{1B}C1{1B}h0001 classmate...\nDo you want to be a designer?{05}{05}{05}"
+  },
+  {
+   "i": 174,
+   "src": "cbe22de3",
+   "en": "Sharing dreams is\nreally nice, right?{05}{05}{05}"
+  },
+  {
+   "i": 175,
+   "src": "6d4186c2",
+   "en": "Hmm, Leo, huh.{05}{05}{05}"
+  },
+  {
+   "i": 176,
+   "src": "e2f30085",
+   "en": "...From what I hear,\nyou may have to give up\non Leo...{05}{05}{05}"
+  },
+  {
+   "i": 177,
+   "src": "66957434",
+   "en": "Party time?\nI'll join you!{05}{05}{05}"
+  },
+  {
+   "i": 178,
+   "src": "20ca80d2",
+   "en": "Did you two\nconnect, then?{05}{05}{05}"
+  },
+  {
+   "i": 179,
+   "src": "39d87e9c",
+   "en": "No new progress yet,\nbut a good bond,\nno doubt about it.{05}{05}{05}"
+  },
+  {
+   "i": 180,
+   "src": "6f745bf8",
+   "en": "...Hmm, looks like you\nmissed your timing\nwith him, huh?{05}{05}{05}"
+  },
+  {
+   "i": 181,
+   "src": "75c4c418",
+   "en": "Seeing him more often\nwould have helped...{05}{05}{05}"
+  },
+  {
+   "i": 182,
+   "src": "908e67c0",
+   "en": "But %s,\nyou need to climb the Award\nRanking a bit more...{05}{05}{05}"
+  },
+  {
+   "i": 183,
+   "src": "9f7a05bc",
+   "en": "Lose the Award,\nlose love too?{05}{05}{05}"
+  },
+  {
+   "i": 184,
+   "src": "8f1b26d1",
+   "en": "Then win him over now!\nDon't miss your timing.{05}{05}{05}"
+  },
+  {
+   "i": 185,
+   "src": "66452a4a",
+   "en": "While you're close,\nmeet up often.\nIt can't hurt.{05}{05}{05}"
+  },
+  {
+   "i": 186,
+   "src": "0a864ba7",
+   "en": "You seem compatible.\nWhen you meet, don't\nchoose wrong.{05}{05}{05}"
+  },
+  {
+   "i": 187,
+   "src": "01859936",
+   "en": "You two seem steady,\nand enjoying that time\ngrows you both.{05}{05}{05}"
+  }
+ ]
+}

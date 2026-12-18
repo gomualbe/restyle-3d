@@ -1,7 +1,7 @@
 """Build orchestrator.
 
     python -I -m fabstyle_tools.build import --rom <file> --data <dir>
-    python -I -m fabstyle_tools.build patch --data <dir> (--download | --from <zip-or-folder>)
+    python -I -m fabstyle_tools.build prepare --rom <file> --data <dir> [--english]
     python -I -m fabstyle_tools.build game --variant {jp,en} --data <dir> --sdk <dir> --toolchain <dir> [--jobs N]
 
 stdout is one JSON object per line: {"phase", "progress", "message", "log"?}.
@@ -21,9 +21,9 @@ import threading
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
-from . import extract, patch
+from . import english, extract
 from .recomp.__main__ import main as recomp_main
-from .variants import IPS_REL, build_variant, write_atomic
+from .variants import build_variant, write_atomic
 
 
 class ImportRejected(ValueError):
@@ -264,16 +264,6 @@ def run_game(variant: str, data: Path, sdk_dir: Path, toolchain: Path, jobs: int
 
     if not (assets / "exefs" / "code.bin").exists():
         raise BuildError("import", "no imported ROM; run import first")
-    if variant == "en" and not (mods / IPS_REL).exists():
-        raise BuildError("patch", f"English patch is missing: {mods / IPS_REL}")
-    # Movies installed before the movie fix existed are fixed here; already-fixed movies are left alone.
-    if variant == "en":
-        emit("movies", 0.0, "checking movies")
-        try:
-            patch.fix_staged_movies((mods / IPS_REL).parents[1], lambda f, m: emit("movies", f, m))
-        except patch.PatchError as e:
-            raise BuildError("movies", f"{e}; re-run the English patch step") from e
-
     emit("variant", 0.0, f"building {variant}")
     try:
         code = build_variant(variant, assets, mods)
@@ -346,23 +336,7 @@ def run_game(variant: str, data: Path, sdk_dir: Path, toolchain: Path, jobs: int
     return 0
 
 
-def run_patch_cmd(data: Path, download: bool, src: Path | None) -> int:
-    def relay(fraction, message, done=None, total=None):
-        if done is None:
-            emit("patch", fraction, message)
-        else:
-            emit("patch", fraction, message, bytes=done, total=total)
-
-    try:
-        patch.run_patch(data, download=download, src=src, emit=relay)
-    except patch.PatchError as e:
-        raise BuildError("patch", str(e)) from e
-
-    emit("done", 1.0, "english patch installed")
-    return 0
-
-
-PREPARED = "prepared-0.3.0"
+PREPARED = "prepared-0.4.0"
 TITLE = "0004000000071D00"
 
 
@@ -370,16 +344,9 @@ class WrongInput(Exception):
     """The player's dump cannot be used."""
 
 
-def run_prepare(rom: Path, data: Path, english: bool, patch_from: Path | None) -> int:
-    """Validate a dump and prepare the Zakuro data folder for it (English patch or Japanese)."""
-
-    def relay(fraction, message, done=None, total=None):
-        """Forward a patch progress event to the phase emitter."""
-        if done is None:
-            emit("patch", fraction, message)
-        else:
-            emit("patch", fraction, message, bytes=done, total=total)
-
+def run_prepare(rom: Path, data: Path, english_text: bool) -> int:
+    """Validate a dump and prepare the Zakuro data folder for it (English or Japanese)."""
+    global _phase
     data.mkdir(parents=True, exist_ok=True)
     marker = data / PREPARED
     marker.unlink(missing_ok=True)
@@ -388,11 +355,13 @@ def run_prepare(rom: Path, data: Path, english: bool, patch_from: Path | None) -
         extract.check_dump(rom)
     except ValueError as e:
         raise WrongInput(str(e)) from e
-    if english or patch_from is not None:
+    if english_text:
+        _phase = "english"
         try:
-            patch.run_patch(data, download=patch_from is None, src=patch_from, emit=relay)
-        except patch.PatchError as e:
-            raise BuildError("patch", str(e)) from e
+            english.build(rom, english.default_translations(), data / "mods",
+                          lambda f, m: emit("english", f, m))
+        except (english.EnglishError, OSError) as e:
+            raise BuildError("english", str(e)) from e
         variant = "en"
     else:
         shutil.rmtree(data / "mods" / TITLE, ignore_errors=True)
@@ -406,19 +375,14 @@ def _dispatch(args) -> int:
     global _phase, _DATA
     _CANCEL.clear()
     _DATA = args.data
-    # A download cancelled earlier (process killed) leaves partial files; drop them on every start.
-    patch.cleanup_partial(args.data / "mods")
     if args.cmd == "prepare":
         _phase = "check"
-        return run_prepare(args.rom, args.data, args.english, args.patch_from)
+        return run_prepare(args.rom, args.data, args.english)
     if args.cmd == "import":
         _phase = "import"
         import_rom(args.rom, args.data)
         emit("done", 1.0, "imported")
         return 0
-    if args.cmd == "patch":
-        _phase = "patch"
-        return run_patch_cmd(args.data, args.download, args.src)
     _phase = "sdk"
     return run_game(
         args.variant,
@@ -446,12 +410,9 @@ def _on_stdin_eof() -> None:
     """Cancel from the launcher: kill children, report the error line, exit without a manifest."""
     _CANCEL.set()
     cancel_all()
-    patch.abort_download()
-    if _DATA is not None:
-        try:
-            patch.cleanup_partial(_DATA / "mods")
-        except OSError:
-            pass
+    if _DATA is not None and _phase == "english":
+        # A half-written English folder must not survive a cancel.
+        shutil.rmtree(_DATA / "mods" / TITLE, ignore_errors=True)
     emit_error(_phase, "cancelled: launcher closed stdin")
     os._exit(130)
 
@@ -481,19 +442,10 @@ def main(argv: list[str] | None = None) -> int:
     p_imp.add_argument("--data", required=True, type=Path)
     p_imp.add_argument("--cancel-on-stdin-eof", action="store_true")
 
-    p_patch = sub.add_parser("patch")
-    p_patch.add_argument("--data", required=True, type=Path)
-    src_group = p_patch.add_mutually_exclusive_group(required=True)
-    src_group.add_argument("--download", action="store_true")
-    src_group.add_argument("--from", dest="src", type=Path)
-    p_patch.add_argument("--cancel-on-stdin-eof", action="store_true")
-
     p_prep = sub.add_parser("prepare")
     p_prep.add_argument("--rom", required=True, type=Path)
     p_prep.add_argument("--data", required=True, type=Path)
-    lang = p_prep.add_mutually_exclusive_group()
-    lang.add_argument("--english", action="store_true")
-    lang.add_argument("--patch-from", dest="patch_from", type=Path)
+    p_prep.add_argument("--english", action="store_true")
     p_prep.add_argument("--cancel-on-stdin-eof", action="store_true")
 
     p_game = sub.add_parser("game")
