@@ -1,0 +1,180 @@
+{
+ "file": "msgsec001.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "e707f4c9",
+   "es": "¡A jugar!\nPrueba{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "1020be19",
+   "es": "Había un archivo de guardado\ndañado. Los datos afectados\nse han borrado.{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "40756485",
+   "es": "Los datos dañados se han\nborrado.{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "c2ffa631",
+   "es": "Ajusta los mensajes y\nel sonido.{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "7b83ea4b",
+   "es": "Ya hay datos.\n¿Sobrescribir?{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "61686f85",
+   "es": "Grabando...\nNo apagues la consola\nni saques la tarjeta.{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "f3fca354",
+   "es": "Grabando datos del sistema...\nNo apagues la consola\nni saques la tarjeta.{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "56f34178",
+   "es": "Preparando datos de guardado...\nNo apagues la consola\nni saques la tarjeta.{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "0af64902",
+   "es": "¡Grabado!{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "21e91b9a",
+   "es": "Cargando...{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "1aa2e87c",
+   "es": "¡Cargado!{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "286f156d",
+   "es": "¿Cargar estos datos\nguardados?{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "2406a572",
+   "es": "¿Grabar?{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "4b698882",
+   "es": "Preparando\ndatos...{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "ba7d94dc",
+   "es": "¡Datos\nlistos!{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "a13ff3b2",
+   "es": "Nuevo{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "c94abee4",
+   "es": "No hay datos.{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "bd57e92e",
+   "es": "Tarjeta extraída.\nOperación cancelada.{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "4b155c35",
+   "es": "Error al cargar.\nOperación cancelada.{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "1b17e976",
+   "es": "No se pueden leer los datos.\nApaga la consola y vuelve\na introducir la tarjeta.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "55618169",
+   "es": "Error al grabar.\nCancelando...{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "4bd67692",
+   "es": "No se pudo grabar.\nApaga la consola y vuelve\na introducir la tarjeta.{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "df9ab642",
+   "es": "Escribe tu apellido{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "4ddc85b7",
+   "es": "Escribe tu nombre{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "b2a4697b",
+   "es": "Escribe un apodo{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "b004bbfb",
+   "es": "Escribe el nombre de tu tienda{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "51a8d8f6",
+   "es": "Elige el interior de tu tienda.\n¡La música también cambia!{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "7660c474",
+   "es": "¿Estás segura?{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "f24eb7f6",
+   "es": "Elige forma de cara y tono de piel{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "35d854d3",
+   "es": "Elige cejas y color de pelo{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "8aa00b22",
+   "es": "Elige forma y color de ojos{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "1ac430b6",
+   "es": "Elige los labios{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "9266f796",
+   "es": "Elige ropa interior{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "7660c474",
+   "es": "¿Estás segura?{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "a3e59333",
+   "es": "Elige las cejas{05}{05}{05}"
+  }
+ ]
+}

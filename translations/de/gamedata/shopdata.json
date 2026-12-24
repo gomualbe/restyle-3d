@@ -1,0 +1,449 @@
+{
+ "file": "shopdata.bin",
+ "fields": [
+  {
+   "off": 20,
+   "len": 17,
+   "src": "2fe90d65",
+   "de": "Fabulous"
+  },
+  {
+   "off": 37,
+   "len": 25,
+   "src": "2fe90d65",
+   "de": "Fabulous"
+  },
+  {
+   "off": 84,
+   "len": 17,
+   "src": "b870e911",
+   "de": "Gemini"
+  },
+  {
+   "off": 101,
+   "len": 25,
+   "src": "b870e911",
+   "de": "Gemini"
+  },
+  {
+   "off": 148,
+   "len": 17,
+   "src": "e3b796e0",
+   "de": "Mimosa"
+  },
+  {
+   "off": 165,
+   "len": 25,
+   "src": "e3b796e0",
+   "de": "Mimosa"
+  },
+  {
+   "off": 212,
+   "len": 17,
+   "src": "b3a4264c",
+   "de": "Tonton"
+  },
+  {
+   "off": 229,
+   "len": 25,
+   "src": "b3a4264c",
+   "de": "Tonton"
+  },
+  {
+   "off": 276,
+   "len": 17,
+   "src": "793bd995",
+   "de": "Parbera"
+  },
+  {
+   "off": 293,
+   "len": 25,
+   "src": "793bd995",
+   "de": "Parbera"
+  },
+  {
+   "off": 340,
+   "len": 17,
+   "src": "96d21001",
+   "de": "Sunset"
+  },
+  {
+   "off": 357,
+   "len": 25,
+   "src": "96d21001",
+   "de": "Sunset"
+  },
+  {
+   "off": 404,
+   "len": 17,
+   "src": "6375c08f",
+   "de": "Mokuren"
+  },
+  {
+   "off": 421,
+   "len": 25,
+   "src": "6375c08f",
+   "de": "Mokuren"
+  },
+  {
+   "off": 468,
+   "len": 17,
+   "src": "f2c13b32",
+   "de": "Murasaki"
+  },
+  {
+   "off": 485,
+   "len": 25,
+   "src": "2b2827eb",
+   "de": "Murasaki"
+  },
+  {
+   "off": 532,
+   "len": 17,
+   "src": "70a33c5b",
+   "de": "Sirius"
+  },
+  {
+   "off": 549,
+   "len": 25,
+   "src": "70a33c5b",
+   "de": "Sirius"
+  },
+  {
+   "off": 596,
+   "len": 17,
+   "src": "a13e2342",
+   "de": "U&A"
+  },
+  {
+   "off": 613,
+   "len": 25,
+   "src": "7995b8c4",
+   "de": "U&A"
+  },
+  {
+   "off": 660,
+   "len": 17,
+   "src": "cd89b7a4",
+   "de": "Smo Fla"
+  },
+  {
+   "off": 677,
+   "len": 25,
+   "src": "cd89b7a4",
+   "de": "Smo Fla"
+  },
+  {
+   "off": 724,
+   "len": 17,
+   "src": "4259da86",
+   "de": "Suzukiya"
+  },
+  {
+   "off": 741,
+   "len": 25,
+   "src": "26c44252",
+   "de": "Suzukiya"
+  },
+  {
+   "off": 788,
+   "len": 17,
+   "src": "e86d1974",
+   "de": "Chikita"
+  },
+  {
+   "off": 805,
+   "len": 25,
+   "src": "e86d1974",
+   "de": "Chikita"
+  },
+  {
+   "off": 852,
+   "len": 17,
+   "src": "059b54c9",
+   "de": "Lunar"
+  },
+  {
+   "off": 869,
+   "len": 25,
+   "src": "059b54c9",
+   "de": "Lunar"
+  },
+  {
+   "off": 916,
+   "len": 17,
+   "src": "895ac16a",
+   "de": "Siphon"
+  },
+  {
+   "off": 933,
+   "len": 25,
+   "src": "895ac16a",
+   "de": "Siphon"
+  },
+  {
+   "off": 980,
+   "len": 17,
+   "src": "8cf5f5ec",
+   "de": "Maronier"
+  },
+  {
+   "off": 997,
+   "len": 25,
+   "src": "8cf5f5ec",
+   "de": "Maronier"
+  },
+  {
+   "off": 1044,
+   "len": 17,
+   "src": "deb713cd",
+   "de": "Pepel"
+  },
+  {
+   "off": 1061,
+   "len": 25,
+   "src": "deb713cd",
+   "de": "Pepel"
+  },
+  {
+   "off": 1108,
+   "len": 17,
+   "src": "e03b92e7",
+   "de": "Gelpin"
+  },
+  {
+   "off": 1125,
+   "len": 25,
+   "src": "e03b92e7",
+   "de": "Gelpin"
+  },
+  {
+   "off": 1172,
+   "len": 17,
+   "src": "abf2ec88",
+   "de": "V"
+  },
+  {
+   "off": 1189,
+   "len": 25,
+   "src": "4ce2a3b1",
+   "de": "Vee"
+  },
+  {
+   "off": 1236,
+   "len": 17,
+   "src": "52eaf9d1",
+   "de": "Amber"
+  },
+  {
+   "off": 1253,
+   "len": 25,
+   "src": "52eaf9d1",
+   "de": "Amber"
+  },
+  {
+   "off": 1300,
+   "len": 17,
+   "src": "8841a7a8",
+   "de": "Bluegrass"
+  },
+  {
+   "off": 1317,
+   "len": 25,
+   "src": "8841a7a8",
+   "de": "Bluegrass"
+  },
+  {
+   "off": 1364,
+   "len": 17,
+   "src": "19e8323c",
+   "de": "Souffle"
+  },
+  {
+   "off": 1381,
+   "len": 25,
+   "src": "19e8323c",
+   "de": "Souffle"
+  },
+  {
+   "off": 1428,
+   "len": 17,
+   "src": "3d153f37",
+   "de": "Ox"
+  },
+  {
+   "off": 1445,
+   "len": 25,
+   "src": "3d153f37",
+   "de": "Ox"
+  },
+  {
+   "off": 1492,
+   "len": 17,
+   "src": "fce58e2d",
+   "de": "Ladybug"
+  },
+  {
+   "off": 1509,
+   "len": 25,
+   "src": "fce58e2d",
+   "de": "Ladybug"
+  },
+  {
+   "off": 1556,
+   "len": 17,
+   "src": "95ab2db9",
+   "de": "Beautias"
+  },
+  {
+   "off": 1573,
+   "len": 25,
+   "src": "95ab2db9",
+   "de": "Beautias"
+  },
+  {
+   "off": 1620,
+   "len": 17,
+   "src": "4e73fb4d",
+   "de": "Allspice"
+  },
+  {
+   "off": 1637,
+   "len": 25,
+   "src": "4e73fb4d",
+   "de": "Allspice"
+  },
+  {
+   "off": 1684,
+   "len": 17,
+   "src": "60554c87",
+   "de": "Hikari"
+  },
+  {
+   "off": 1701,
+   "len": 25,
+   "src": "b81886b9",
+   "de": "Hikari"
+  },
+  {
+   "off": 1748,
+   "len": 17,
+   "src": "c7ad0fb1",
+   "de": "G-Fashion"
+  },
+  {
+   "off": 1765,
+   "len": 25,
+   "src": "c7ad0fb1",
+   "de": "G-Fashion"
+  },
+  {
+   "off": 1812,
+   "len": 17,
+   "src": "11be1d9c",
+   "de": "Cosmo"
+  },
+  {
+   "off": 1829,
+   "len": 25,
+   "src": "11be1d9c",
+   "de": "Cosmo"
+  },
+  {
+   "off": 1876,
+   "len": 17,
+   "src": "eb30b6c3",
+   "de": "Sidecar"
+  },
+  {
+   "off": 1893,
+   "len": 25,
+   "src": "eb30b6c3",
+   "de": "Sidecar"
+  },
+  {
+   "off": 1940,
+   "len": 17,
+   "src": "d191033c",
+   "de": "Ala Breve"
+  },
+  {
+   "off": 1957,
+   "len": 25,
+   "src": "d191033c",
+   "de": "Ala Breve"
+  },
+  {
+   "off": 2004,
+   "len": 17,
+   "src": "a570b07a",
+   "de": "Tari"
+  },
+  {
+   "off": 2021,
+   "len": 25,
+   "src": "a570b07a",
+   "de": "Tari"
+  },
+  {
+   "off": 2068,
+   "len": 17,
+   "src": "ab6c77be",
+   "de": "C. Yoshimura"
+  },
+  {
+   "off": 2085,
+   "len": 25,
+   "src": "ab6c77be",
+   "de": "C. Yoshimura"
+  },
+  {
+   "off": 2132,
+   "len": 17,
+   "src": "d144f6ff",
+   "de": "Tangoo"
+  },
+  {
+   "off": 2149,
+   "len": 25,
+   "src": "d144f6ff",
+   "de": "Tangoo"
+  },
+  {
+   "off": 2196,
+   "len": 17,
+   "src": "6115fa50",
+   "de": "Jikante"
+  },
+  {
+   "off": 2213,
+   "len": 25,
+   "src": "6115fa50",
+   "de": "Jikante"
+  },
+  {
+   "off": 2260,
+   "len": 17,
+   "src": "d5e6dc68",
+   "de": "Zaida"
+  },
+  {
+   "off": 2277,
+   "len": 25,
+   "src": "d5e6dc68",
+   "de": "Zaida"
+  },
+  {
+   "off": 2324,
+   "len": 17,
+   "src": "ccb98f49",
+   "de": "Belfam"
+  },
+  {
+   "off": 2341,
+   "len": 25,
+   "src": "ccb98f49",
+   "de": "Belfam"
+  }
+ ]
+}

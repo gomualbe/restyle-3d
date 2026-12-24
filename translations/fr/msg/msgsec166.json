@@ -1,0 +1,565 @@
+{
+ "file": "msgsec166.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "1d784e43",
+   "fr": "Special Lv2_Helen result 1st time{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "8a509ed3",
+   "fr": "Il va adorer !{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "5c39ead0",
+   "fr": "Hmm, c'est comme le\nmien, non ?{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "dc368f30",
+   "fr": "Hmm, c'est un peu...{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "e11e348c",
+   "fr": "Special Lv2_Helen result 2nd time{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "5c3dc66d",
+   "fr": "C'est tout ce que je voulais !{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "809e9bff",
+   "fr": "C'est joli aussi, mais\nj'en ai déjà un...\nJe passe.{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "aac218c0",
+   "fr": "C'est joli aussi...\nJe passe.{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "8eb1906b",
+   "fr": "Special Lv2_Aya result 1st time{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "aaabbb5e",
+   "fr": "Oh, que c'est joli !{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "5b1eefc0",
+   "fr": "Je l'ai déjà...{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "c11ded04",
+   "fr": "Ça fait bizarre...{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "76a7305a",
+   "fr": "Special Lv2_Aya ask 2nd time{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "10b8c0e3",
+   "fr": "Oh, ravissant !{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "552ca91e",
+   "fr": "Comme le mien...{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "823fb1ec",
+   "fr": "Tenue bizarre.{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "bef28267",
+   "fr": "Special Lv2_Mitsuki ask 1st time{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "106d18c6",
+   "fr": "Joli !\nJ'aime{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "86285cd2",
+   "fr": "Le pantalon me va\nmieux que la jupe.\nIl me va bien.{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "f10459f3",
+   "fr": "Merci pour tout !\nJe reviendrai.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "838395dc",
+   "fr": "Comme le mien... Je\nredemanderai une autre fois.{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "eca4491c",
+   "fr": "Pas mon style... Je\nredemanderai plus tard.{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "7eb9b8c7",
+   "fr": "Special Lv2_Mitsuki ask 2nd time{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "c5a7bcce",
+   "fr": "Bravo, patronne, j'ai\nbien fait de me fier.{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "72e6a8e0",
+   "fr": "Oh, je suis présentatrice !\nSoutenez-moi.{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "838395dc",
+   "fr": "Comme le mien... Je\nredemanderai une autre fois.{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "eca4491c",
+   "fr": "Pas mon style... Je\nredemanderai plus tard.{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "e4819cec",
+   "fr": "Special Lv2_Chloe ask 1st time{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "526f357e",
+   "fr": "Joli, j'aime bien.{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "d98e4c19",
+   "fr": "Une robe se suffit,\npratique quand on\nest débordée.{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "7ce6dae5",
+   "fr": "Au boulot, on\nm'attend...{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "46283143",
+   "fr": "Pas celui-ci.\nJ'ai pareil.{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "f47f3143",
+   "fr": "Pas très flatteur...{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "35d6fe5c",
+   "fr": "Special Lv2_Urara ask 1st time{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "61295a03",
+   "fr": "Waouh, trop cool ! Mon\ncœur bat !{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "df0537d7",
+   "fr": "Hmm, Urara a déjà\ncelui-là...{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "72a52b83",
+   "fr": "Hmm, Urara n'aime pas\ntrop ça...{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "b4396136",
+   "fr": "Special Lv2_Junko ask 1st time{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "c08bfae0",
+   "fr": "C'est comme le nôtre !\nPas bien !{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "73e39791",
+   "fr": "C'est combien ?\nPas de remise ?{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "26cd8717",
+   "fr": "J'en ai assez...{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "429955c7",
+   "fr": "Pourquoi ? Mauvais\naccueil, ici, hein.{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "5cd083a7",
+   "fr": "D-d'accord, je vous enlève\nla monnaie.{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "bf9963bf",
+   "fr": "J'ôte la monnaie.{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "13d261b8",
+   "fr": "C'est tout ?{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "8f660d46",
+   "fr": "B-bon... Pour plusieurs\npièces, je fais\n5 % de remise.{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "fa0331d0",
+   "fr": "Hmm, Sirius reste\nmoins cher, pourtant.{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "6a73a4e7",
+   "fr": "Celui-ci me plaît,\nje le prends.{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "265150f5",
+   "fr": "Bon... Elle a l'air\ncontente, tant mieux.{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "26531313",
+   "fr": "Ah, alors Sirius\nest moins cher, tu sais !{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "2ba6b922",
+   "fr": "J'y vais !{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "b2664f98",
+   "fr": "Special Lv2_Junko result 2nd time{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "31d95aa8",
+   "fr": "Joli !\nJe le prends.{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "2de80401",
+   "fr": "J'ai pareil !\nFinalement, je vais\nchez Sirius !{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "8021f2c0",
+   "fr": "Raté ! Je file\nchez Sirius !{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "bf619b72",
+   "fr": "Special Lv2_Junko ask 3rd time{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "d3ec3d27",
+   "fr": "Waouh, c'est super !\nOn passe en caisse.{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "37bca198",
+   "fr": "J'ai le même !{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "bf1796ca",
+   "fr": "...Franchement,\nbien étrange.{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "49779089",
+   "fr": "Special Lv2_Junko ask 4th time{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "417ae6c5",
+   "fr": "Merci !\nJe reviendrai\nsouvent !{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "37bca198",
+   "fr": "J'ai le même !{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "17554d53",
+   "fr": "...Non ! C'est\ntrès bizarre.{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "7e857407",
+   "fr": "Special Lv2_Noel result 1st time{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "28315cfc",
+   "fr": "Tout me va, c'est\nun vrai problème !{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "9ddbb269",
+   "fr": "Hein ?!\nJe l'ai déjà !{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "ce8ba831",
+   "fr": "...Pas mignon !{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "cf900036",
+   "fr": "Special Lv2_Noel result 2nd time{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "8b71b623",
+   "fr": "Héhé, moi en robe,\ntrop mignonne...{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "9ddbb269",
+   "fr": "Hein ?!\nJe l'ai déjà !{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "5b955667",
+   "fr": "Beurk, pas ça !{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "3853a236",
+   "fr": "Special Lv2_Noel result 3rd time{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "1adbb19b",
+   "fr": "Ça me va bien ! Je\nsuis aux anges quand\nje fais les magasins !{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "9ddbb269",
+   "fr": "Hein ?!\nJe l'ai déjà !{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "14378d16",
+   "fr": "Pas aujourd'hui... Ah,\nrien ne va{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "b802a181",
+   "fr": "Special Lv2_Mako result 1st{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "8a2da160",
+   "fr": "Oui, joli !\nTrop chic !{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "d750c9ba",
+   "fr": "Je l'ai déjà. Je\ndevrais peut-être\nvoir ailleurs...{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "f92c2739",
+   "fr": "Je devrais voir\nailleurs...{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "3b0c5165",
+   "fr": "Merci de m'avoir\nécoutée.{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "39020ba7",
+   "fr": "On dîne avec %s\nun de ces jours ?\nAprès le travail ?{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "561bd4ba",
+   "fr": "Avec joie !{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "49c1a8dd",
+   "fr": "Vrai ? Super !\nJ'ai hâte.{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "512511cd",
+   "fr": "Je suis prise...{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "ac9ac6f3",
+   "fr": "Oh... Dommage.\nÀ plus.{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "e40377f6",
+   "fr": "Special Lv2_Mako result 2nd{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "74d15d95",
+   "fr": "Waouh... Tu es une\nvraie pro.{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "d750c9ba",
+   "fr": "Je l'ai déjà. Je\ndevrais peut-être\nvoir ailleurs...{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "a7a1ebaa",
+   "fr": "Hmm, pas vraiment\nmon goût...{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "d3a18184",
+   "fr": "Special Lv2_Naomi result 1st time{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "634a927a",
+   "fr": "Trop joli !\nJe prends !{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "3a597291",
+   "fr": "Me voilà prête ! À\nla fête où l'on\nm'a invitée...{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "e776bbb0",
+   "fr": "J'espère y voir plein\nde beaux garçons !\nJe plaisante !{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "e75207b4",
+   "fr": "Hein, c'est le même\nque le mien ?! Aïe.{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "9b55e13c",
+   "fr": "Euh, non.\nÇa ne va\npas.{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "4c20dad3",
+   "fr": "Special Lv2_Naomi result 2nd{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "e997101a",
+   "fr": "Trop joli !\nJe le prends !{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "e08f0d26",
+   "fr": "Hé, regarde bien !\nJe l'ai déjà, ça !{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "8951f4c7",
+   "fr": "Quel navet !\nAucun goût !{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "07900d3e",
+   "fr": "Special Lv2_Midori result 1st{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "d404e23b",
+   "fr": "Waouh... Les habits\nque %s choisit\nsont si jolis !{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "19757568",
+   "fr": "...J'ai pareil.\nJe passe, alors.{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "713d9498",
+   "fr": "...Pas\naujourd'hui.{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "ddc32d11",
+   "fr": "Et grand frère Akira\nparle aussi de la\nboutique aux infirmières !{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "5217288b",
+   "fr": "Akira aime bien %s, je\ncrois ! Et toi, tu penses\nquoi de mon frère ?{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "25dd6fdb",
+   "fr": "Oh ! C'est quelqu'un\nde formidable.{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "363443f1",
+   "fr": "Oh, quelle joie !\nS'il te plaît, je\nte soutiendrai.{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "11f795c3",
+   "fr": "Je suis sa sœur, mais il a\ndu succès, en fait.{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "da9c88e3",
+   "fr": "Mais il est si occupé qu'il\nn'a personne dans sa vie\nen ce moment...{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "365fe46f",
+   "fr": "Si quelqu'un comme toi était\nsa copine, je serais\nravie ! Héhé !{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "bbd18a3f",
+   "fr": "Ce que j'en pense...\nC'est un très bon\nmédecin, non... ?{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "38918646",
+   "fr": "Hmm, pas d'étincelle... ?\nDommage, je voulais bien\nde %s pour lui.{05}{05}{05}"
+  }
+ ]
+}

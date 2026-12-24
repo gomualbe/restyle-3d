@@ -1,0 +1,510 @@
+{
+ "file": "msgsec127.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "5d1117f3",
+   "de": "Ziel erreicht{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "9cab4d0e",
+   "de": "Glückwunsch, Chefin!\nH2-Umsatzziel geschafft.{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "586ec7dd",
+   "de": "Wow, toll!\nDamit ist auch der\nAward drin.{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "67e14c48",
+   "de": "Ich melde %ss Fleiß\nmeinem Filialleiter. Ich\nbin so froh.{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "5e42f10d",
+   "de": "Lass Rivalen keinen Anteil\nholen. Bleib scharf und\nweiter so!{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "46bad3ef",
+   "de": "Laden-Gruß{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "9d54a62e",
+   "de": "Ähm... Chefin, jetzt\nist Frühling. Was\nFrühlingshaftes?{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "e72095f3",
+   "de": "Charme 1 runter{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "edc2d269",
+   "de": "Oh, Chefin, heute...\nDu gehst mit dem {1B}C9Trend{1B}C1{1B}h0243!\nSteht dir toll.{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "0e3999e2",
+   "de": "Charme 1 rauf{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "d0baf3de",
+   "de": "Oh, deine Kleidung...\nSo frühlingshaft und\nschön!{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "a71f3f30",
+   "de": "Und... du folgst dem\n{1B}C9Trend{1B}C1{1B}h0243, oder?\nWie erwartet!{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "580dd4b3",
+   "de": "Charme 2 rauf{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "0e3999e2",
+   "de": "Charme 1 rauf{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "46bad3ef",
+   "de": "Laden-Gruß{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "7d1d310e",
+   "de": "Chefin, Mode hat auch\nSaisons... Magst du etwas\nSommerliches anziehen?{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "e72095f3",
+   "de": "Charme 1 runter{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "5325ec57",
+   "de": "Oh, mit dem {1B}C9Outfit{1B}C1{1B}h0244 triffst\ndu den Trend! Ganz die\nChefin.{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "0e3999e2",
+   "de": "Charme 1 rauf{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "772eadac",
+   "de": "Wow, Chefin,\nheute ganz das\nSommermädchen!{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "8684f08f",
+   "de": "Voraus beim {1B}C9Trend{1B}C1{1B}h0243,\nda komme ich nicht mit,\nChefin, ehrlich!{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "580dd4b3",
+   "de": "Charme 2 rauf{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "0e3999e2",
+   "de": "Charme 1 rauf{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "46bad3ef",
+   "de": "Laden-Gruß{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "8ffed705",
+   "de": "Chefin, denk auch an den\nHerbststil... Zieh dich\nnächstes Mal um.{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "e72095f3",
+   "de": "Charme 1 runter{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "a9c4eb28",
+   "de": "Oh, du greifst den {1B}C9Trend{1B}C1{1B}h0243\nschnell auf, was?\nDas sehe ich!{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "0e3999e2",
+   "de": "Charme 1 rauf{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "3d89edbf",
+   "de": "Herbst steht dir auch,\nich bin hin und weg!{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "6c2b4234",
+   "de": "Oh, und du trägst\n{1B}C9Trend{1B}C1{1B}h0243-Kleidung...\nZu schön, echt!{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "580dd4b3",
+   "de": "Charme 2 rauf{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "0e3999e2",
+   "de": "Charme 1 rauf{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "46bad3ef",
+   "de": "Laden-Gruß{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "3bcdcf3c",
+   "de": "Chefin,\ndenk an die\nWintermode...{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "e72095f3",
+   "de": "Charme 1 runter{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "89dc83e6",
+   "de": "Den Winter-{1B}C9Trend{1B}C1{1B}h0243 nimmst\ndu auf, schön!\nWie erwartet!{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "0e3999e2",
+   "de": "Charme 1 rauf{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "f415b1b1",
+   "de": "Oh, Chefin, das warme\n{1B}C9Outfit{1B}C1{1B}h0244! Du kennst den\nWinterstil.{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "a16c5316",
+   "de": "Hm? Und noch dazu...\nVoll im Trend,\nwie schön!{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "580dd4b3",
+   "de": "Charme 2 rauf{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "0e3999e2",
+   "de": "Charme 1 rauf{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "46bad3ef",
+   "de": "Laden-Gruß{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "9d54a62e",
+   "de": "Ähm... Chefin, jetzt\nist Frühling. Was\nFrühlingshaftes?{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "e72095f3",
+   "de": "Charme 1 runter{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "b8d178fd",
+   "de": "Frühling ist ein Neuanfang.\nMit frischem Herzen los...\nAuf gute Zusammenarbeit!{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "d1a58907",
+   "de": "Die Tage werden ruhig. Möge\nheute ein guter Tag sein...{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "7fd6bc7c",
+   "de": "Der schöne Raps macht mich\nfroh. Geben wir lächelnd\nalles!{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "0b2a4849",
+   "de": "Der Frühlingswind tut gut.\nEin guter Tag steht an.{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "b1a8e2af",
+   "de": "Die Kirschen in voller Blüte,\nheute Vollgas!{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "ff481f68",
+   "de": "Ein stiller Frühlingstag...\nHeute wird's wohl voll.{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "5b0ca4b6",
+   "de": "Voller Frühling.\nHoffentlich viele Kundinnen!{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "135b69a2",
+   "de": "Der Frühling ist halb um.\nGeben wir heute alles.{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "906999aa",
+   "de": "Die Brise ist frisch. Zur\nGolden Week kommen hoffentlich\nGäste von auswärts.{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "b29c0641",
+   "de": "Frisches Grün!\nDa kommt was Gutes.{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "ee1fdf5c",
+   "de": "Bald Zeit zum Wechsel der\nSaisonkleidung. Füllen wir\nSommerware auf?{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "12c971cb",
+   "de": "Das frische Grün entspannt.\nIch kann die Kundinnen\nbestimmt froh bedienen!{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "46bad3ef",
+   "de": "Laden-Gruß{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "7d1d310e",
+   "de": "Chefin, Mode hat auch\nSaisons... Magst du etwas\nSommerliches anziehen?{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "e72095f3",
+   "de": "Charme 1 runter{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "62cf300c",
+   "de": "Kurzärmlig wirkt frisch,\nalso frisch ans Werk!{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "cdb3f9d5",
+   "de": "Hast du einen Sonnenschirm?\nPass auf Sonnenbrand auf.\nGeben wir alles!{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "9397e56f",
+   "de": "Regenzeit vorbei, Sommer!\nGenießen wir ihn frisch.{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "48e78f37",
+   "de": "Man schwitzt leicht.\nBasics und Kleider dürften\nheute gut gehen.{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "b0ebca94",
+   "de": "Sommer ist da!\nSommerware raus!{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "b6535d54",
+   "de": "Die Zikaden singen. Wir\nsind bereit, holen wir uns\nden Sommersale!{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "eb221a43",
+   "de": "Gestern Sternenhimmel,\nheute wird es wohl schön.{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "cb19d49f",
+   "de": "So viel Sonne!\nLegen wir fröhlich\nlos, ja?{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "21376809",
+   "de": "Vorsicht, Sommerschlappe...\nGenießen wir den Sommer gut.{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "b64355bc",
+   "de": "Hochsommer. Wir arbeiten\nso hart wie die Sonne\nbrennt!{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "a3b4227a",
+   "de": "Morgens riecht's nach Herbst\n...{1B}C9Trend{1B}C1{1B}h0243 gecheckt?{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "7a14b165",
+   "de": "Sommerware: letzter\nTag im Laden...\nAlles soll weg!{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "46bad3ef",
+   "de": "Laden-Gruß{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "8ffed705",
+   "de": "Chefin, denk auch an den\nHerbststil... Zieh dich\nnächstes Mal um.{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "e72095f3",
+   "de": "Charme 1 runter{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "29c3a824",
+   "de": "Jetzt kommt Langarm.\n{1B}C9Outfit{1B}C1{1B}h0244 der Puppen?{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "db63543f",
+   "de": "Schöne Herbstbrise,\ngeben wir alles.{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "33e238c2",
+   "de": "Die Duftblüte ist schön.\nBedienen wir lächelnd\nunsere Kundinnen!{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "fda075d5",
+   "de": "Morgens und abends\nkühler. Schöne Zeit.\nMit Schwung ran!{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "3f16563c",
+   "de": "Klarer Herbsthimmel...\nHoffentlich kommen heute\nviele Kundinnen.{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "7869f9c7",
+   "de": "Freizeitsaison!\nWie verbringst du\ndeine freien Tage?{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "c0bc3e0f",
+   "de": "Der Herbst wird tief.\nReichen unsere\nJacken?{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "ce51f8fa",
+   "de": "Schon die Herbstblätter gesehen?\nGeben wir lächelnd alles.{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "950bc41e",
+   "de": "Heute Altweibersommer.\nDa arbeitet man\nfröhlich.{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "37b3faae",
+   "de": "Jeden Tag kälter.\nStrick und Pelz gehen\njetzt gut.{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "0a84067a",
+   "de": "Weihnachten ist aufregend!\nVerkaufen wir alles vor\nder Sale-Zeit.{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "8487a82c",
+   "de": "Heute erster Frost.\nZiehen wir die Puppen\num?{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "46bad3ef",
+   "de": "Laden-Gruß{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "3bcdcf3c",
+   "de": "Chefin,\ndenk an die\nWintermode...{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "e72095f3",
+   "de": "Charme 1 runter{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "b305857b",
+   "de": "Der Weihnachtssale läuft!\nGeben wir alles und\nschlagen jeden Laden!{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "e5cca705",
+   "de": "Schon Jahresende...\nMachen wir den Laden\nbis zuletzt großartig.{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "8c583b07",
+   "de": "Weihnachten ist nah!\nIch werde ganz\naufgeregt...{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "bb970355",
+   "de": "Letzter Sale des Jahres!\nVerkaufen wir alles.{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "b34dd8ce",
+   "de": "Frohes neues Jahr!\nChefin, danke, dass wir\nweiter zusammenarbeiten.{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "94b744a4",
+   "de": "Dieses Jahr ist der Award das\nZiel, oder?\nGeben wir alles!{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "85b4b774",
+   "de": "Es ist kalt, also pass auf\ndich auf... Ich lächle auch\nim Winter!{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "84c5ae68",
+   "de": "Wintersterne sind schön.\nIch bin froh, also geben\nwir heute alles.{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "a4db32e8",
+   "de": "Noch kalt, aber\nfast geschafft.\nJetzt Vollgas!{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "b8218b83",
+   "de": "Kommen Paare zum Valentinstag\nshoppen? Ich will alle\nsorgfältig bedienen.{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "5bec1130",
+   "de": "Die Pflaumenknospen schwellen.\nSo ein Duft...\nDanke für heute!{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "efc506df",
+   "de": "Schon wie Frühling.\nHolen wir den Award,\nwillkommen Frühling!{05}{05}{05}"
+  }
+ ]
+}

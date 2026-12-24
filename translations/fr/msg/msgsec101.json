@@ -1,0 +1,2410 @@
+{
+ "file": "msgsec101.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "228f014d",
+   "fr": "Noël : Yves{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "77c9869b",
+   "fr": "Oh ! Je pensais\njustement à toi...\nJe voulais te voir.{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "ae6dd369",
+   "fr": "Cette robe te va à merveille !\nTu es si belle que j'en ai\nle vertige ! Une fête ?{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "35d096b1",
+   "fr": "Oh, dommage... J'aurais aimé\nvenir aussi. J'ai une autre\nfête aujourd'hui...{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "34fcf715",
+   "fr": "Mais je filerai tôt !\nRetrouvons-nous\njuste ici !{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "ef61de08",
+   "fr": "Je veux voir le ciel de nuit\navec toi... D'accord ?{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "e0481841",
+   "fr": "Oui.{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "1c068f5b",
+   "fr": "Héhé, ça me fait plaisir !\nC'est un rendez-vous !{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "4ed9b714",
+   "fr": "Joyeux Noël !\n%s, bienvenue à notre\nsoirée de Noël !{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "ea1c986f",
+   "fr": "Naomi apparaît !{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "2216a4b7",
+   "fr": "Waouh, %s,\nquelle jolie tenue !\nElle vient d'où ?{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "5ee97dc8",
+   "fr": "Avec ta boutique, tu trouves\ntout ce que tu veux ?\nC'est pas juste !{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "10109007",
+   "fr": "On est amies, pourquoi tu ne\nm'as rien dit ?\nQuelle radine !{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "4e503a23",
+   "fr": "Yves t'attendait.{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "d82a3c0d",
+   "fr": "Attendu{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "d0959299",
+   "fr": "Mmm, ça sent bon...\n{1B}C9Jurvean{1B}C1{1B}h0013,\ntu en portes !{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "ead72667",
+   "fr": "... Tu sembles\ntriste. Un\nsouci ?{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "a440e35e",
+   "fr": "Tu m'avais dit qu'un proche\nétait décédé.{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "52c28f27",
+   "fr": "Tu m'avais dit qu'un proche\nétait parti en danger.{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "951729dd",
+   "fr": "Je vois...{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "531cc315",
+   "fr": "Je suis là pour toi aujourd'hui.\nOublie ça pour l'instant.{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "81398b2c",
+   "fr": "La fin d'année était chargée...\nMais te voir aujourd'hui...\nMa fatigue s'est envolée.{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "0c760f5c",
+   "fr": "Je vous souhaite à tous deux\nune merveilleuse année !{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "89421584",
+   "fr": "Joyeux Noël !\n... Et un cadeau du coeur.\nOuvre-le vite.{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "356b7490",
+   "fr": "Dans le paquet, une boîte à\nmusique qui jouait\n\"Je Te Veux\".{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "3b596c06",
+   "fr": "On a passé un joli Noël\navec Yves.{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "5d08d6ae",
+   "fr": "Désolée, occupée...{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "6fd8e07a",
+   "fr": "Ouais... tant pis. Bon,\njoyeux Noël ! J'espère\nte revoir bientôt !{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "5287bb67",
+   "fr": "Oh, joyeux Noël !\n%s\nTu es venue !{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "ea1c986f",
+   "fr": "Naomi arrive.{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "2216a4b7",
+   "fr": "W-waouh, %s\nQuelle jolie tenue !\nElle vient d'où ?{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "5ee97dc8",
+   "fr": "Avec ta boutique, tu\ntrouves tout ce que tu\nveux. C'est de la triche !{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "10109007",
+   "fr": "On est amies, pourquoi tu ne\nm'as rien dit ?\nQuelle radine !{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "097f94ed",
+   "fr": "Super journée !{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "371e5e24",
+   "fr": "Bonjour, ma jolie.\nSeule à Noël ?{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "09ae18fc",
+   "fr": "Au revoir.\nJe file.{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "a78c259e",
+   "fr": "Oh, bonjour.\nCette tenue... Ne seriez-vous\npas en route pour une fête ?{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "65214eb8",
+   "fr": "Quelle gaieté...{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "a0451c5a",
+   "fr": "Je suis allée seule\nà la fête du café.{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "4ed9b714",
+   "fr": "Joyeux Noël !\n%s, bienvenue à notre\nsoirée de Noël.{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "ea1c986f",
+   "fr": "Naomi arrive !{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "2216a4b7",
+   "fr": "T-tu portes une\nsi jolie tenue !\nElle vient d'où ?{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "5ee97dc8",
+   "fr": "Parce que tu as une boutique,\ntu trouves tout !\nC'est pas juste !{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "10109007",
+   "fr": "On est amies, pourquoi tu ne\nm'as rien dit ?\nQuelle radine !{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "097f94ed",
+   "fr": "Un super moment ensemble.{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "5951eff8",
+   "fr": "En casual...\nUne balade ?{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "ad3d8862",
+   "fr": "Je file à une\nfête pour le boulot.\nÀ plus !{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "419ced82",
+   "fr": "En tenue casual, j'ai\nséché la fête pour\naller me promener.{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "097f94ed",
+   "fr": "Un super moment ensemble.{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "18daeef4",
+   "fr": "Noël : Akira{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "f42390ec",
+   "fr": "Midori apparaît !{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "dff92e9e",
+   "fr": "Oh là là, %s !\nTu es ravissante !{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "d886c855",
+   "fr": "Tu irais à la\nfête du café,\npar hasard ?{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "b5e7d859",
+   "fr": "J'invite Akira aussi.\nTu veux venir ?{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "b48e96c4",
+   "fr": "Avec grand plaisir !{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "9b67197c",
+   "fr": "Trop bien !\nAkira sera ravi,\nlui aussi !{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "2b7dc28b",
+   "fr": "Cachons-lui que %s\nest là pour le\nsurprendre !{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "523af94e",
+   "fr": "Qu'y a-t-il, Midori ?\nDe quoi as-tu besoin ?{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "b7a03b33",
+   "fr": "Oh, %s !\nVous, ici ?!{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "6de6f370",
+   "fr": "Héhé, vous avez une\nsuper petite sœur,{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "322fe3ba",
+   "fr": "Luna apparaît !{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "ce632de2",
+   "fr": "Oh, tu es là aussi !\nQuelle coïncidence !{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "1e5bc188",
+   "fr": "Beaucoup de vos clientes sont\nvenues chez nous. Elles semblent\nfâchées contre vous.{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "ee1d92b0",
+   "fr": "Ce fut une journée\ninattendue.\nMidori est une bonne sœur.{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "7a856698",
+   "fr": "%s,\nvous serez très prise\navec le prix qui vient.{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "8b597183",
+   "fr": "Ne forcez pas.\nJe serai là.{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "e900f2e2",
+   "fr": "Au moindre malaise,\ndites-le-moi tout de suite.{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "668346a0",
+   "fr": "Ah...\nJ'espère que ça\nn'arrivera jamais.{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "fa8545df",
+   "fr": "Situation délicate !{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "d838d7f3",
+   "fr": "J'ai passé un bon\nmoment avec Akira.{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "9bebd09b",
+   "fr": "Je passe.{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "56b24092",
+   "fr": "Je vois...\nDommage, mais\ntant pis.{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "097f94ed",
+   "fr": "On a bien profité.{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "07ee088f",
+   "fr": "%s !\nQuelle surprise.\nDu shopping ?{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "717d9d8e",
+   "fr": "Akira travaille encore\ntard aujourd'hui.\nJoyeux Noël !{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "a0451c5a",
+   "fr": "Je suis allée seule\nà la fête du café.{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "322fe3ba",
+   "fr": "Luna apparaît !{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "ce632de2",
+   "fr": "Oh, tu es là aussi !\nQuelle coïncidence !{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "1e5bc188",
+   "fr": "Beaucoup de vos clientes sont\nvenues chez nous. Elles semblent\nfâchées contre vous.{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "1c39b809",
+   "fr": "J'ai passé un\njoyeux Noël !{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "9a990c71",
+   "fr": "Une balade ? Akira doit\ntravailler même un jour\ncomme celui-ci...{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "d8637861",
+   "fr": "Joyeux Noël !{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "419ced82",
+   "fr": "En tenue casual, on a\nséché la fête pour\naller se promener.{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "097f94ed",
+   "fr": "Merveilleux moment.{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "a487023d",
+   "fr": "Noël avec Fleming{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "405a766f",
+   "fr": "Fleming apparaît !{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "2beda2da",
+   "fr": "Oh, c'est vous.{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "476cbbbd",
+   "fr": "... {1B}C9Fabulous{1B}C1{1B}h0006 !\nCette robe vous sied.\nUne fête ?{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "873f8370",
+   "fr": "Pour Noël, je voudrais un repas\nau calme. Si cela vous dit,\nvoulez-vous me tenir compagnie ?{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "561bd4ba",
+   "fr": "Volontiers.{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "6cd171d1",
+   "fr": "Allons-y.{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "e0030590",
+   "fr": "Intimidée devant Fleming,\nj'ai soigné mes manières\njusqu'à la fin du dîner.{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "077cf78e",
+   "fr": "Vous avez tant grandi,\net vous voilà plus\nbelle aussi.{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "5c781971",
+   "fr": "Vos progrès remarquables\nme rendent si fier.{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "4edec93c",
+   "fr": "Belles étoiles, mais\nil fait froid.\nRentrons.{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "fc111de3",
+   "fr": "Enfiler mon manteau{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "54c148a6",
+   "fr": "Un Noël plein de chaleur\net de bonheur dans mon coeur.{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "11df7f6a",
+   "fr": "La fête de cette année, géniale !{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "2e5d44e3",
+   "fr": "... On dirait que vous\nm'invitez.{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "795c808c",
+   "fr": "Je suis allée à la soirée\ndu café avec Fleming.{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "c9728621",
+   "fr": "Cela faisait si longtemps\nqu'un Noël n'avait été si vif.\nCela me rappelle l'Angleterre.{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "322fe3ba",
+   "fr": "Luna apparaît !{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "7fb576aa",
+   "fr": "Oh, quelle surprise.\nJe ne voulais\npas vous voir...{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "11cfc1ae",
+   "fr": "Le prix nous revient, à\n\"Hikari\", et rien n'y\nchangera.{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "02df534f",
+   "fr": "Vos progrès sont\nremarquables.\nVous êtes ma fierté.{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "37d38da3",
+   "fr": "Ah, quel beau ciel. Mais\nje dois rentrer à présent.{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "899b15b7",
+   "fr": "Il fait froid ce soir.\nTenez, mon manteau.\nJe vous raccompagne.{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "54c148a6",
+   "fr": "Un Noël plein de chaleur\net de bonheur dans mon coeur.{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "7c41311e",
+   "fr": "Bonjour,\nquelle coïncidence.\nJoyeux Noël !{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "a0451c5a",
+   "fr": "Je suis allée seule\nà la soirée du café.{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "322fe3ba",
+   "fr": "Luna apparaît !{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "7fb576aa",
+   "fr": "Oh, quelle surprise.\nJe n'espérais pas\nvous voir...{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "11cfc1ae",
+   "fr": "Le prix nous revient, à\n\"Hikari\", et rien n'y\nchangera.{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "1c39b809",
+   "fr": "J'ai passé un beau\nNoël.{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "3d7245fc",
+   "fr": "En tenue casual, une balade ?\nToute la ville fête Noël, et\nvous semblez au quotidien.{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "75079db8",
+   "fr": "Plus tard{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "097f94ed",
+   "fr": "On a bien profité.{05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "139875e5",
+   "fr": "Saint-Valentin : Leo{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "e2eebbeb",
+   "fr": "Oh, %s ! Tu vas\nacheter du chocolat,\ntoi aussi ?{05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "6ca3aafd",
+   "fr": "C'est la Saint-Valentin.\nJe ne sais pas quel\nchocolat acheter...{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "1ba7c00e",
+   "fr": "Assortiment de\ntruffes d'un grand\npâtissier{05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "37eca229",
+   "fr": "J'ai acheté des truffes chez\nun {1B}C9pâtissier{1B}C6{1B}h0208\nréputé.{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "8ebcbdcf",
+   "fr": "Brownie en coeur{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "cae8cfd1",
+   "fr": "J'ai acheté un\nbrownie en coeur.{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "ff6e8254",
+   "fr": "Gâteau au chocolat original{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "2e350664",
+   "fr": "J'ai acheté un gâteau au\nchocolat à la forme insolite.{05}{05}{05}"
+  },
+  {
+   "i": 127,
+   "src": "8735eb55",
+   "fr": "Haha, couru ?\nJoues rouges.\nPressée ?{05}{05}{05}"
+  },
+  {
+   "i": 128,
+   "src": "b281ba7b",
+   "fr": "J'ai offert le\nchocolat acheté.{05}{05}{05}"
+  },
+  {
+   "i": 129,
+   "src": "2e594c11",
+   "fr": "Pour moi ? Ah, c'est un\nchocolat de politesse, hein.\nMerci beaucoup !{05}{05}{05}"
+  },
+  {
+   "i": 130,
+   "src": "b281ba7b",
+   "fr": "J'ai offert le\nchocolat acheté.{05}{05}{05}"
+  },
+  {
+   "i": 131,
+   "src": "e3d5efa9",
+   "fr": "Waouh, du chocolat de\nSaint-Valentin ! Pour moi ?{05}{05}{05}"
+  },
+  {
+   "i": 132,
+   "src": "e5dadb17",
+   "fr": "Merci ! Je te rendrai ça\nau White Day !{05}{05}{05}"
+  },
+  {
+   "i": 133,
+   "src": "2d8bb769",
+   "fr": "%s !\nPrends ce choco.\nMerci pour tout...{05}{05}{05}"
+  },
+  {
+   "i": 134,
+   "src": "b281ba7b",
+   "fr": "J'ai offert le\nchocolat acheté.{05}{05}{05}"
+  },
+  {
+   "i": 135,
+   "src": "1d7b4835",
+   "fr": "Hein, tu m'en donnes un ?\nMerci, saint Valentin !{05}{05}{05}"
+  },
+  {
+   "i": 136,
+   "src": "af5a0061",
+   "fr": "J'ose pas le manger, alors\nje vais juste le lécher...{05}{05}{05}"
+  },
+  {
+   "i": 137,
+   "src": "53f965db",
+   "fr": "Plaisir qui dure.\nJe peux regarder ?{05}{05}{05}"
+  },
+  {
+   "i": 138,
+   "src": "89845376",
+   "fr": "Waouh, du chocolat chic ! J'adore\nle chocolat cru, mais jamais\nles moyens d'en acheter.{05}{05}{05}"
+  },
+  {
+   "i": 139,
+   "src": "535edf07",
+   "fr": "J'accepte avec\nplaisir !{05}{05}{05}"
+  },
+  {
+   "i": 140,
+   "src": "b02e424d",
+   "fr": "Un coeur, hein...\nDur à manger.\nMerci !{05}{05}{05}"
+  },
+  {
+   "i": 141,
+   "src": "a478dd22",
+   "fr": "Hé, ahaha ! Le\ngâteau au choco,\nmon préféré !{05}{05}{05}"
+  },
+  {
+   "i": 142,
+   "src": "774e0462",
+   "fr": "Sacré butin, hein ?\nNon, c'est le meilleur.{05}{05}{05}"
+  },
+  {
+   "i": 143,
+   "src": "db1940ee",
+   "fr": "Doux souvenir.\nMerci.{05}{05}{05}"
+  },
+  {
+   "i": 144,
+   "src": "0f7ec95f",
+   "fr": "Après un doux moment,\nj'ai quitté Leo.{05}{05}{05}"
+  },
+  {
+   "i": 145,
+   "src": "0bf2735d",
+   "fr": "Un peu plus tard,\nNaomi est arrivée.{05}{05}{05}"
+  },
+  {
+   "i": 146,
+   "src": "d947a516",
+   "fr": "Hein, %s,\ntu as vu Leo ?{05}{05}{05}"
+  },
+  {
+   "i": 147,
+   "src": "0efca277",
+   "fr": "Je voulais lui donner un\ngâteau, je l'ai appelé, mais{05}{05}{05}"
+  },
+  {
+   "i": 148,
+   "src": "8074ee48",
+   "fr": "il a dit : \"J'ai assez de\nchocolat\" et a refusé !{05}{05}{05}"
+  },
+  {
+   "i": 149,
+   "src": "09e7965d",
+   "fr": "Oh, je veux trouver Leo\net manger ce gâteau géant\nensemble !{05}{05}{05}"
+  },
+  {
+   "i": 150,
+   "src": "20c5a995",
+   "fr": "Après le départ de Jin, j'ai\nvu Leo venir vers moi\ndepuis l'autre trottoir.{05}{05}{05}"
+  },
+  {
+   "i": 151,
+   "src": "bf7f20ea",
+   "fr": "White Day : Leo{05}{05}{05}"
+  },
+  {
+   "i": 152,
+   "src": "da3ba1ca",
+   "fr": "%s !{05}{05}{05}"
+  },
+  {
+   "i": 153,
+   "src": "bcddff2f",
+   "fr": "Ravi de te croiser.\nJ'ai un truc\npour toi...{05}{05}{05}"
+  },
+  {
+   "i": 154,
+   "src": "3aca3f91",
+   "fr": "Un cadeau de White Day...\nUn peu tard, mais voici des\nmoufles faites main !{05}{05}{05}"
+  },
+  {
+   "i": 155,
+   "src": "7351ffcb",
+   "fr": "Moi à droite,\ntoi à gauche.\nChocolats dedans !{05}{05}{05}"
+  },
+  {
+   "i": 156,
+   "src": "fb9e2eea",
+   "fr": "Sur les paumes des moufles,\nLeo et quelqu'un qui te\nressemble sont tricotés.{05}{05}{05}"
+  },
+  {
+   "i": 157,
+   "src": "02e6feef",
+   "fr": "Leo a plié ses moufles en\nforme de bouche.{05}{05}{05}"
+  },
+  {
+   "i": 158,
+   "src": "2b92a3f1",
+   "fr": "\"Merci pour tout, je t'aime\"{05}{05}{05}"
+  },
+  {
+   "i": 159,
+   "src": "f54c2ef9",
+   "fr": "\"Merci, comme toujours\"{05}{05}{05}"
+  },
+  {
+   "i": 160,
+   "src": "a33ad576",
+   "fr": "... il a changé sa\nvoix pour jouer les\nmarionnettes.{05}{05}{05}"
+  },
+  {
+   "i": 161,
+   "src": "bd85bfc0",
+   "fr": "Un doux moment\navec Leo.{05}{05}{05}"
+  },
+  {
+   "i": 162,
+   "src": "35c809f3",
+   "fr": "Valentin : Akira{05}{05}{05}"
+  },
+  {
+   "i": 163,
+   "src": "dfac2f9d",
+   "fr": "Bonjour,\n%s{05}{05}{05}"
+  },
+  {
+   "i": 164,
+   "src": "31e65a86",
+   "fr": "Heu, je pensais faire des\nchocolats de Saint-Valentin\nchez mon frère.{05}{05}{05}"
+  },
+  {
+   "i": 165,
+   "src": "aedce89a",
+   "fr": "Invitons %s\naussi, d'accord ?{05}{05}{05}"
+  },
+  {
+   "i": 166,
+   "src": "0f6832b0",
+   "fr": "J'ai accepté la\nproposition de Midori.{05}{05}{05}"
+  },
+  {
+   "i": 167,
+   "src": "32999ce5",
+   "fr": "Hmm, prenons le chocolat\ncomme base. Que\nfait-on ?{05}{05}{05}"
+  },
+  {
+   "i": 168,
+   "src": "61c010ff",
+   "fr": "Quels ingrédients acheter ?{05}{05}{05}"
+  },
+  {
+   "i": 169,
+   "src": "67a35f12",
+   "fr": "Crème{05}{05}{05}"
+  },
+  {
+   "i": 170,
+   "src": "1f6907db",
+   "fr": "Oui, faisons une boîte de\ntruffes et de chocolats\nfrais !{05}{05}{05}"
+  },
+  {
+   "i": 171,
+   "src": "856aae06",
+   "fr": "Baies{05}{05}{05}"
+  },
+  {
+   "i": 172,
+   "src": "31d3dd58",
+   "fr": "Des fraises\nenrobées ? J'aime\nles fraîches.{05}{05}{05}"
+  },
+  {
+   "i": 173,
+   "src": "1254c99d",
+   "fr": "Fond de tarte{05}{05}{05}"
+  },
+  {
+   "i": 174,
+   "src": "1c5a7664",
+   "fr": "Une tarte au chocolat...\nÇa a l'air délicieux...{05}{05}{05}"
+  },
+  {
+   "i": 175,
+   "src": "f769cf43",
+   "fr": "Me voilà...\nHm ? Ça sent\nle sucré...{05}{05}{05}"
+  },
+  {
+   "i": 176,
+   "src": "c0d9590a",
+   "fr": "Akira, j'ai pris\nta cuisine ! Avec\n%s, ça va ?{05}{05}{05}"
+  },
+  {
+   "i": 177,
+   "src": "324a47ed",
+   "fr": "%s ?\nOh...{05}{05}{05}"
+  },
+  {
+   "i": 178,
+   "src": "c22097e5",
+   "fr": "Bienvenue ! Content\nde vous voir. Qu'y\na-t-il ?{05}{05}{05}"
+  },
+  {
+   "i": 179,
+   "src": "496e649a",
+   "fr": "C'est la Saint-Valentin, bêta !{05}{05}{05}"
+  },
+  {
+   "i": 180,
+   "src": "2d8cdf95",
+   "fr": "Je file.\nAmusez-vous bien,\nhein, %s ?{05}{05}{05}"
+  },
+  {
+   "i": 181,
+   "src": "cc836dba",
+   "fr": "Midori est sortie. Tu as\noffert du chocolat à\nAkira.{05}{05}{05}"
+  },
+  {
+   "i": 182,
+   "src": "337b2176",
+   "fr": "Oh, merci infiniment.\nVous l'avez fait vous-même ?{05}{05}{05}"
+  },
+  {
+   "i": 183,
+   "src": "93f91186",
+   "fr": "... Pour moi ?\nMerci infiniment.\nJe suis honoré.{05}{05}{05}"
+  },
+  {
+   "i": 184,
+   "src": "bf93415a",
+   "fr": "Vous les avez faits\nrien que pour moi ?{05}{05}{05}"
+  },
+  {
+   "i": 185,
+   "src": "5c87943e",
+   "fr": "... Merci infiniment.\nJe suis très touché.{05}{05}{05}"
+  },
+  {
+   "i": 186,
+   "src": "7ce326e7",
+   "fr": "Des truffes ? Quel talent...\nAvec cela, vous pourriez devenir\n{1B}C9pâtissière{1B}C1{1B}h0208 !{05}{05}{05}"
+  },
+  {
+   "i": 187,
+   "src": "b6f899ed",
+   "fr": "Fraises et orange...\nDes fruits enrobés ? Mon\nfavori ! Que c'est gentil.{05}{05}{05}"
+  },
+  {
+   "i": 188,
+   "src": "e8f210c8",
+   "fr": "Une tarte au chocolat ?\nIncroyable... une pro !\nElle a l'air délicieuse.{05}{05}{05}"
+  },
+  {
+   "i": 189,
+   "src": "2059d41b",
+   "fr": "Oh, puisque nous\nsommes là, si nous\ndînions ensemble ?{05}{05}{05}"
+  },
+  {
+   "i": 190,
+   "src": "09641bae",
+   "fr": "Puis nous partagerons\ndu chocolat avec un\ncognac.{05}{05}{05}"
+  },
+  {
+   "i": 191,
+   "src": "506c8063",
+   "fr": "Ce sera une jolie\nSaint-Valentin.{05}{05}{05}"
+  },
+  {
+   "i": 192,
+   "src": "8fccf1f1",
+   "fr": "Un doux moment\navec Akira.{05}{05}{05}"
+  },
+  {
+   "i": 193,
+   "src": "d436de2d",
+   "fr": "Après le départ de Jin, j'ai vu\nAkira venir vers nous depuis\nl'autre trottoir.{05}{05}{05}"
+  },
+  {
+   "i": 194,
+   "src": "8ee82fa2",
+   "fr": "Après le départ de Leo, j'ai vu\nAkira venir vers nous depuis\nl'autre trottoir.{05}{05}{05}"
+  },
+  {
+   "i": 195,
+   "src": "fbfc4f95",
+   "fr": "Après le départ d'Yves, j'ai vu\nAkira venir vers nous depuis\nl'autre trottoir.{05}{05}{05}"
+  },
+  {
+   "i": 196,
+   "src": "a4c87c00",
+   "fr": "White Day : Akira{05}{05}{05}"
+  },
+  {
+   "i": 197,
+   "src": "dc3394d8",
+   "fr": "%s{05}{05}{05}"
+  },
+  {
+   "i": 198,
+   "src": "dfcb6dde",
+   "fr": "Ravi de vous trouver ici...\nIl y a une chose que je\nvoulais vous offrir.{05}{05}{05}"
+  },
+  {
+   "i": 199,
+   "src": "bdecd4d2",
+   "fr": "Akira m'a offert des bougies\nd'aromathérapie et\ndes bonbons.{05}{05}{05}"
+  },
+  {
+   "i": 200,
+   "src": "95b43855",
+   "fr": "Parfum de {1B}C9Bergamote{1B}C1{1B}h0131. Vous\nsembliez aimer cette\nodeur.{05}{05}{05}"
+  },
+  {
+   "i": 201,
+   "src": "a3cc4433",
+   "fr": "Les bonbons contiennent\ngingembre et miel.\nBon pour les mains froides...{05}{05}{05}"
+  },
+  {
+   "i": 202,
+   "src": "1850ab16",
+   "fr": "Je voulais les deux !{05}{05}{05}"
+  },
+  {
+   "i": 203,
+   "src": "6d5eb706",
+   "fr": "Ravi que ça\nvous plaise...{05}{05}{05}"
+  },
+  {
+   "i": 204,
+   "src": "47943501",
+   "fr": "Typique d'Akira...{05}{05}{05}"
+  },
+  {
+   "i": 205,
+   "src": "7f7391d2",
+   "fr": "C'est une habitude : je\nchoisis toujours ce qui\nvous fait du bien...{05}{05}{05}"
+  },
+  {
+   "i": 206,
+   "src": "33527a9b",
+   "fr": "Ils vous plaisent ?{05}{05}{05}"
+  },
+  {
+   "i": 207,
+   "src": "de8f9699",
+   "fr": "C'est mon premier\ncadeau, j'hésitais\nun peu.{05}{05}{05}"
+  },
+  {
+   "i": 208,
+   "src": "2dd8958b",
+   "fr": "Mais en le choisissant en\npensant à vous, je ne vois\npas le temps passer...{05}{05}{05}"
+  },
+  {
+   "i": 209,
+   "src": "389aef59",
+   "fr": "Grâce à vous, j'ai\nune merveilleuse façon\nde passer le temps...{05}{05}{05}"
+  },
+  {
+   "i": 210,
+   "src": "14c16cdb",
+   "fr": "J'en ferai bon usage,\npour votre sourire.{05}{05}{05}"
+  },
+  {
+   "i": 211,
+   "src": "636b3dcc",
+   "fr": "J'ai passé un doux moment\navec Akira...{05}{05}{05}"
+  },
+  {
+   "i": 212,
+   "src": "a8c9973e",
+   "fr": "Valentin : Fleming{05}{05}{05}"
+  },
+  {
+   "i": 213,
+   "src": "3aacea38",
+   "fr": "Oh, %s !\nÇa tombe bien...{05}{05}{05}"
+  },
+  {
+   "i": 214,
+   "src": "a3a4bd15",
+   "fr": "Peut-on offrir au professeur\ndu chocolat à la\nSaint-Valentin ?{05}{05}{05}"
+  },
+  {
+   "i": 215,
+   "src": "65e4bc44",
+   "fr": "Je veux offrir un petit\nquelque chose à mon prof...{05}{05}{05}"
+  },
+  {
+   "i": 216,
+   "src": "2762ec18",
+   "fr": "Je donne le mien à M. Fleming.{05}{05}{05}"
+  },
+  {
+   "i": 217,
+   "src": "8018fc49",
+   "fr": "Vraiment ?\nAlors je donne le\nmien à M. Takagi !{05}{05}{05}"
+  },
+  {
+   "i": 218,
+   "src": "fe3b248e",
+   "fr": "Tu ne devrais pas...{05}{05}{05}"
+  },
+  {
+   "i": 219,
+   "src": "b80beabb",
+   "fr": "Ah bon ? Alors je m'en tiens\nau chocolat d'amitié.{05}{05}{05}"
+  },
+  {
+   "i": 220,
+   "src": "23bde26f",
+   "fr": "Merci, %s !\nÀ plus !{05}{05}{05}"
+  },
+  {
+   "i": 221,
+   "src": "9217c0ca",
+   "fr": "Au fait, %s,\nquel choco ?{05}{05}{05}"
+  },
+  {
+   "i": 222,
+   "src": "517b7724",
+   "fr": "Fondant chocolat{05}{05}{05}"
+  },
+  {
+   "i": 223,
+   "src": "700b7968",
+   "fr": "J'ai apporté un fondant au\nlabo de Fleming pour la\nSaint-Valentin.{05}{05}{05}"
+  },
+  {
+   "i": 224,
+   "src": "75ea31af",
+   "fr": "Chocolat rose-violette{05}{05}{05}"
+  },
+  {
+   "i": 225,
+   "src": "757708c5",
+   "fr": "J'ai apporté des chocolats aux\npétales de rose et violette\nau labo de Fleming.{05}{05}{05}"
+  },
+  {
+   "i": 226,
+   "src": "4d5d4c66",
+   "fr": "Juste une carte{05}{05}{05}"
+  },
+  {
+   "i": 227,
+   "src": "c783ff6f",
+   "fr": "Une carte au labo\nde Fleming pour la\nSaint-Valentin.{05}{05}{05}"
+  },
+  {
+   "i": 228,
+   "src": "2dce3ffa",
+   "fr": "{1B}C9Comment va{1B}C1{1B}h0291 ?\nUne question de cours ?{05}{05}{05}"
+  },
+  {
+   "i": 229,
+   "src": "405557e8",
+   "fr": "J'ai offert du chocolat\nà Fleming.{05}{05}{05}"
+  },
+  {
+   "i": 230,
+   "src": "d3d959bd",
+   "fr": "... Ah, au Japon, à la\nSaint-Valentin, les femmes\noffrent des cadeaux, non ?{05}{05}{05}"
+  },
+  {
+   "i": 231,
+   "src": "8f8a78a0",
+   "fr": "Un fondant ?\nMerci. Parfait avec\ndu thé.{05}{05}{05}"
+  },
+  {
+   "i": 232,
+   "src": "405557e8",
+   "fr": "J'ai offert du chocolat\nà Fleming.{05}{05}{05}"
+  },
+  {
+   "i": 233,
+   "src": "d3d959bd",
+   "fr": "... Ah, au Japon, à la\nSaint-Valentin, les femmes\noffrent des cadeaux, non ?{05}{05}{05}"
+  },
+  {
+   "i": 234,
+   "src": "2b4057ab",
+   "fr": "Hmm... chocolat rose-violette{05}{05}{05}"
+  },
+  {
+   "i": 235,
+   "src": "d72c539f",
+   "fr": "En Angleterre, ce chocolat\nserait le favori de la\nfamille royale.{05}{05}{05}"
+  },
+  {
+   "i": 236,
+   "src": "48e54d01",
+   "fr": "Quel cadeau\nsurprise raffiné.\nMerci.{05}{05}{05}"
+  },
+  {
+   "i": 237,
+   "src": "def248ba",
+   "fr": "J'ai donné à Fleming\nla carte préparée.{05}{05}{05}"
+  },
+  {
+   "i": 238,
+   "src": "c2f16b96",
+   "fr": "Ha, une carte en main propre ?\nHardi ! Une déclaration à\nl'anglaise, le saviez-vous ?{05}{05}{05}"
+  },
+  {
+   "i": 239,
+   "src": "4a0bd855",
+   "fr": "... Je la lirai\ntranquillement.{05}{05}{05}"
+  },
+  {
+   "i": 240,
+   "src": "82e06ba4",
+   "fr": "Un doux moment\navec Fleming.{05}{05}{05}"
+  },
+  {
+   "i": 241,
+   "src": "fa18d740",
+   "fr": "Après le départ de Jin,\nj'ai vu Fleming passer\nde l'autre côté de la rue...{05}{05}{05}"
+  },
+  {
+   "i": 242,
+   "src": "2b298c91",
+   "fr": "Après le départ de Leo,\nj'ai vu Fleming passer\nde l'autre côté de la rue...{05}{05}{05}"
+  },
+  {
+   "i": 243,
+   "src": "3391fb13",
+   "fr": "Après le départ d'Yves,\nj'ai vu Fleming passer\nde l'autre côté de la rue...{05}{05}{05}"
+  },
+  {
+   "i": 244,
+   "src": "c6b2963e",
+   "fr": "Après le départ d'Akira,\nj'ai vu Fleming passer\nde l'autre côté de la rue...{05}{05}{05}"
+  },
+  {
+   "i": 245,
+   "src": "dc5981aa",
+   "fr": "White Day : Fleming{05}{05}{05}"
+  },
+  {
+   "i": 246,
+   "src": "225931bb",
+   "fr": "Ravi de vous voir.\n... Tenez.{05}{05}{05}"
+  },
+  {
+   "i": 247,
+   "src": "f85a54dd",
+   "fr": "Fleming m'a offert un\nmagnifique oeuf de {1B}C9Pâques{1B}C6{1B}h0285 !{05}{05}{05}"
+  },
+  {
+   "i": 248,
+   "src": "3fc4ce50",
+   "fr": "Merci pour le cadeau de\nla Saint-Valentin !{05}{05}{05}"
+  },
+  {
+   "i": 249,
+   "src": "70f1c059",
+   "fr": "En remerciement, un oeuf de {1B}C9Pâques{1B}C1{1B}h0285.\nPlutôt chic, non ?{05}{05}{05}"
+  },
+  {
+   "i": 250,
+   "src": "02927d35",
+   "fr": "Joli{05}{05}{05}"
+  },
+  {
+   "i": 251,
+   "src": "6aa661ca",
+   "fr": "On l'offre en signe\nd'amitié ou\nd'amour.{05}{05}{05}"
+  },
+  {
+   "i": 252,
+   "src": "f39e8c14",
+   "fr": "Un oeuf de Pâques ?{05}{05}{05}"
+  },
+  {
+   "i": 253,
+   "src": "85a2ecae",
+   "fr": "Pâques : symbole de\nvie et de renouveau.{05}{05}{05}"
+  },
+  {
+   "i": 254,
+   "src": "6122fc0d",
+   "fr": "La coutume veut qu'on les offre en\ngage d'amitié à {1B}C9Pâques{1B}C1{1B}h0285.\nJe l'ai suivie.{05}{05}{05}"
+  },
+  {
+   "i": 255,
+   "src": "1387857c",
+   "fr": "J'ai hâte de la suite,\nmademoiselle %s.{05}{05}{05}"
+  },
+  {
+   "i": 256,
+   "src": "82e06ba4",
+   "fr": "J'ai passé un doux\nmoment avec Fleming.{05}{05}{05}"
+  },
+  {
+   "i": 257,
+   "src": "bcf49f0b",
+   "fr": "Noël : Jin{05}{05}{05}"
+  },
+  {
+   "i": 258,
+   "src": "34d607cd",
+   "fr": "Jin apparaît !{05}{05}{05}"
+  },
+  {
+   "i": 259,
+   "src": "175712e1",
+   "fr": "Hein ?\n%s...{05}{05}{05}"
+  },
+  {
+   "i": 260,
+   "src": "8240c48d",
+   "fr": "Tu es superbe comme ça.\nTu sors quelque part... ?{05}{05}{05}"
+  },
+  {
+   "i": 261,
+   "src": "e34fd772",
+   "fr": "Si tu es libre, je voulais\nt'inviter à une fête. J'ai\nun{05}{05}{05}"
+  },
+  {
+   "i": 262,
+   "src": "02383686",
+   "fr": "Avec plaisir.{05}{05}{05}"
+  },
+  {
+   "i": 263,
+   "src": "0abfcf80",
+   "fr": "Allons-y alors !{05}{05}{05}"
+  },
+  {
+   "i": 264,
+   "src": "c5db60c2",
+   "fr": "Salut, éblouissante{05}{05}{05}"
+  },
+  {
+   "i": 265,
+   "src": "ea720e01",
+   "fr": "George arrive !{05}{05}{05}"
+  },
+  {
+   "i": 266,
+   "src": "2f4e1219",
+   "fr": "Salut, %s.\nJe ne pensais pas te voir.{05}{05}{05}"
+  },
+  {
+   "i": 267,
+   "src": "286ca849",
+   "fr": "Dommage...\nUn rencard...{05}{05}{05}"
+  },
+  {
+   "i": 268,
+   "src": "30ab27c3",
+   "fr": "Avec l'héritier Morimiya,\nje n'ose guère demander :\n\"On danse ?\"...{05}{05}{05}"
+  },
+  {
+   "i": 269,
+   "src": "c0ae546f",
+   "fr": "J'y vais.\nÀ bientôt.{05}{05}{05}"
+  },
+  {
+   "i": 270,
+   "src": "59064c9f",
+   "fr": "... Quel succès,\n%s. Jaloux !{05}{05}{05}"
+  },
+  {
+   "i": 271,
+   "src": "98ebafd9",
+   "fr": "%s,\nalors ?{05}{05}{05}"
+  },
+  {
+   "i": 272,
+   "src": "8a63d3be",
+   "fr": "Tu es si mignonne\nque je ne veux pas\nte voir rentrer...{05}{05}{05}"
+  },
+  {
+   "i": 273,
+   "src": "d9d4b0a8",
+   "fr": "Mais il le faut, hein ?\nÀ une merveilleuse\nannée à nous deux !{05}{05}{05}"
+  },
+  {
+   "i": 274,
+   "src": "ca535172",
+   "fr": "Joyeux Noël !{05}{05}{05}"
+  },
+  {
+   "i": 275,
+   "src": "6472d9db",
+   "fr": "J'ai passé Noël avec Jin,\nquel bonheur.{05}{05}{05}"
+  },
+  {
+   "i": 276,
+   "src": "c8e9bf94",
+   "fr": "J'ai un autre plan{05}{05}{05}"
+  },
+  {
+   "i": 277,
+   "src": "b009987a",
+   "fr": "Je vois.\nAlors, joyeux Noël !{05}{05}{05}"
+  },
+  {
+   "i": 278,
+   "src": "097f94ed",
+   "fr": "Une soirée merveilleuse !{05}{05}{05}"
+  },
+  {
+   "i": 279,
+   "src": "b4c471da",
+   "fr": "Hé, %s !\nUne fête ?\nAmusons-nous !{05}{05}{05}"
+  },
+  {
+   "i": 280,
+   "src": "16f7d028",
+   "fr": "Seule à une fête,\nj'ai savouré des\nmets raffinés.{05}{05}{05}"
+  },
+  {
+   "i": 281,
+   "src": "1c39b809",
+   "fr": "Un joyeux Noël\nensemble !{05}{05}{05}"
+  },
+  {
+   "i": 282,
+   "src": "acfc27a3",
+   "fr": "Je passerai Noël\nà la maison.\nAllez, à plus !{05}{05}{05}"
+  },
+  {
+   "i": 283,
+   "src": "097f94ed",
+   "fr": "Un moment merveilleux.{05}{05}{05}"
+  },
+  {
+   "i": 284,
+   "src": "3a3eef6b",
+   "fr": "Noël : George{05}{05}{05}"
+  },
+  {
+   "i": 285,
+   "src": "ea720e01",
+   "fr": "George apparaît !{05}{05}{05}"
+  },
+  {
+   "i": 287,
+   "src": "cd0c14c1",
+   "fr": "... Hé, c'est Noël,\nalors fêtons ça à fond !\nC'est génial !{05}{05}{05}"
+  },
+  {
+   "i": 288,
+   "src": "9831ec46",
+   "fr": "Tu viens à une fête avec moi ?{05}{05}{05}"
+  },
+  {
+   "i": 289,
+   "src": "70eaf55b",
+   "fr": "... Être invité par toi,\nquel honneur. Bien sûr !{05}{05}{05}"
+  },
+  {
+   "i": 290,
+   "src": "30fc247a",
+   "fr": "Joyeux Noël !\nOublions le travail.\nJe sors le champagne !{05}{05}{05}"
+  },
+  {
+   "i": 291,
+   "src": "e489249b",
+   "fr": "George a posé des flûtes\nsur la table,{05}{05}{05}"
+  },
+  {
+   "i": 292,
+   "src": "4997a0a6",
+   "fr": "et un petit étui de cuir\nprès de la bougie.{05}{05}{05}"
+  },
+  {
+   "i": 293,
+   "src": "f68be16a",
+   "fr": "Pour toi{05}{05}{05}"
+  },
+  {
+   "i": 294,
+   "src": "be0dfa20",
+   "fr": "Dedans, une bague\nornée d'une pierre\nverte.{05}{05}{05}"
+  },
+  {
+   "i": 295,
+   "src": "935fff63",
+   "fr": "Approche-la de la bougie.{05}{05}{05}"
+  },
+  {
+   "i": 296,
+   "src": "4f83b30d",
+   "fr": "La bague près de la\nflamme, la pierre a\nviré au violet{05}{05}{05}"
+  },
+  {
+   "i": 297,
+   "src": "2ce84659",
+   "fr": "Waouh, superbe{05}{05}{05}"
+  },
+  {
+   "i": 298,
+   "src": "d288d878",
+   "fr": "{1B}C9Alexandrite{1B}C1{1B}h0021. J'adore\ncette pierre. Elle change\nà la lumière !{05}{05}{05}"
+  },
+  {
+   "i": 299,
+   "src": "0b337205",
+   "fr": "C'est cher.\nJe ne peux pas\naccepter...{05}{05}{05}"
+  },
+  {
+   "i": 300,
+   "src": "4eb8d1f4",
+   "fr": "{1B}C9Alexandrite{1B}C1{1B}h0021. Elle vaut\nplus qu'un diamant, mais\nce n'est rien de spécial.{05}{05}{05}"
+  },
+  {
+   "i": 301,
+   "src": "7791f973",
+   "fr": "5,5 carats, avec un diamant\nbleu de chaque côté.{05}{05}{05}"
+  },
+  {
+   "i": 302,
+   "src": "1758d756",
+   "fr": "Si nous n'étions\npas rivaux...{05}{05}{05}"
+  },
+  {
+   "i": 303,
+   "src": "8525c985",
+   "fr": "Non... mieux pas.{05}{05}{05}"
+  },
+  {
+   "i": 304,
+   "src": "c39e1d88",
+   "fr": "Le ciel avec toi...\nest encore plus beau\nque d'habitude...{05}{05}{05}"
+  },
+  {
+   "i": 305,
+   "src": "0b1c85fa",
+   "fr": "J'ai passé Noël\navec George.{05}{05}{05}"
+  },
+  {
+   "i": 306,
+   "src": "8fa1bab8",
+   "fr": "Joyeux Noël !{05}{05}{05}"
+  },
+  {
+   "i": 307,
+   "src": "64eb9c8e",
+   "fr": "Toi aussi !{05}{05}{05}"
+  },
+  {
+   "i": 308,
+   "src": "0c3a6bd8",
+   "fr": "Dommage.\nL'an prochain, à deux.\nJe réserve !{05}{05}{05}"
+  },
+  {
+   "i": 309,
+   "src": "097f94ed",
+   "fr": "Un moment merveilleux.{05}{05}{05}"
+  },
+  {
+   "i": 310,
+   "src": "61d48560",
+   "fr": "Joyeux Noël !\nUne fête ?\nBonne soirée !{05}{05}{05}"
+  },
+  {
+   "i": 311,
+   "src": "16f7d028",
+   "fr": "Seule à une fête,\nj'ai savouré des\nmets raffinés.{05}{05}{05}"
+  },
+  {
+   "i": 312,
+   "src": "1c39b809",
+   "fr": "J'ai passé un beau\nNoël.{05}{05}{05}"
+  },
+  {
+   "i": 313,
+   "src": "51f40a21",
+   "fr": "C'est Noël... et tu\nn'as aucune fête\nde prévue ?{05}{05}{05}"
+  },
+  {
+   "i": 314,
+   "src": "ff843e4f",
+   "fr": "Le réseau compte aussi\npour une {1B}C9gérante{1B}C1{1B}h0005.\nNe l'oublie pas.{05}{05}{05}"
+  },
+  {
+   "i": 315,
+   "src": "097f94ed",
+   "fr": "Un moment merveilleux.{05}{05}{05}"
+  },
+  {
+   "i": 316,
+   "src": "e8047453",
+   "fr": "Saint-Valentin : Jin{05}{05}{05}"
+  },
+  {
+   "i": 317,
+   "src": "f3b93274",
+   "fr": "%s !\nLa pâtisserie chic là-bas\na une file énorme...{05}{05}{05}"
+  },
+  {
+   "i": 318,
+   "src": "0b77f511",
+   "fr": "La queue avec moi ?\nIl me faut mon choco\nde Saint-Valentin !{05}{05}{05}"
+  },
+  {
+   "i": 319,
+   "src": "53ca0072",
+   "fr": "%s, toi\naussi ? Lequel\ntu prends ?{05}{05}{05}"
+  },
+  {
+   "i": 320,
+   "src": "56fc020d",
+   "fr": "Pudding chocolat{05}{05}{05}"
+  },
+  {
+   "i": 321,
+   "src": "845b098a",
+   "fr": "J'ai pris un pudding\nau chocolat.{05}{05}{05}"
+  },
+  {
+   "i": 322,
+   "src": "0701cdba",
+   "fr": "Marron glacé{05}{05}{05}"
+  },
+  {
+   "i": 323,
+   "src": "59987718",
+   "fr": "J'ai pris des\nmarrons glacés.{05}{05}{05}"
+  },
+  {
+   "i": 324,
+   "src": "8d23c9ba",
+   "fr": "Opéra{05}{05}{05}"
+  },
+  {
+   "i": 325,
+   "src": "e7111637",
+   "fr": "J'ai acheté\nun opéra.{05}{05}{05}"
+  },
+  {
+   "i": 326,
+   "src": "be9beaf9",
+   "fr": "Hé, %s\nÇa va ?{05}{05}{05}"
+  },
+  {
+   "i": 327,
+   "src": "b281ba7b",
+   "fr": "Voici le choco\nque j'ai pris.{05}{05}{05}"
+  },
+  {
+   "i": 328,
+   "src": "98ffecac",
+   "fr": "Ah, c'est la Saint-Valentin ?{05}{05}{05}"
+  },
+  {
+   "i": 329,
+   "src": "97025eac",
+   "fr": "On est proches depuis l'enfance,\nmais ce cadeau me touche\nbeaucoup.{05}{05}{05}"
+  },
+  {
+   "i": 330,
+   "src": "153722e5",
+   "fr": "Quel bonheur...\nJe chérirai ce cadeau et\npenserai toujours à toi.{05}{05}{05}"
+  },
+  {
+   "i": 331,
+   "src": "bd420303",
+   "fr": "Oh, le fameux pudding,\nnon ? Tu as fait la queue\npour moi ? Merci !{05}{05}{05}"
+  },
+  {
+   "i": 332,
+   "src": "f88d254b",
+   "fr": "Marron glacé ? J'adore ce\nparfum de cognac.{05}{05}{05}"
+  },
+  {
+   "i": 333,
+   "src": "fcc7fc23",
+   "fr": "Enrobé de chocolat...\nÇa a l'air délicieux !\nMerci !{05}{05}{05}"
+  },
+  {
+   "i": 334,
+   "src": "3c2f3207",
+   "fr": "Oh, un opéra... C'est un\ngâteau au chocolat.\nSi beau et brillant.{05}{05}{05}"
+  },
+  {
+   "i": 335,
+   "src": "358ae635",
+   "fr": "Parfait avec thé ou café.\nJ'adore ça aussi !{05}{05}{05}"
+  },
+  {
+   "i": 336,
+   "src": "b66c3576",
+   "fr": "Je t'invite à une comédie\nmusicale pour te remercier !\nÇa te dit ?{05}{05}{05}"
+  },
+  {
+   "i": 337,
+   "src": "0effdcf6",
+   "fr": "Un doux moment\navec Jin.{05}{05}{05}"
+  },
+  {
+   "i": 338,
+   "src": "96a52a57",
+   "fr": "White Day : Jin{05}{05}{05}"
+  },
+  {
+   "i": 339,
+   "src": "beeb0846",
+   "fr": "Oh, %s\nJe te reconnais partout.\nTu es superbe !{05}{05}{05}"
+  },
+  {
+   "i": 340,
+   "src": "bc857472",
+   "fr": "Tiens, c'est pour toi.\nÇa te plaît... ?{05}{05}{05}"
+  },
+  {
+   "i": 341,
+   "src": "d2ae6a1e",
+   "fr": "Jin m'offre une boîte\nnouée d'un ruban.{05}{05}{05}"
+  },
+  {
+   "i": 342,
+   "src": "7fbda5f3",
+   "fr": "Puits d'Amour...\nUne douceur appelée\nfontaine d'amour !{05}{05}{05}"
+  },
+  {
+   "i": 343,
+   "src": "b924a940",
+   "fr": "Le goût du bonheur !{05}{05}{05}"
+  },
+  {
+   "i": 344,
+   "src": "d64057b6",
+   "fr": "C'est si bon,\nque j'espère te\nrendre heureuse !{05}{05}{05}"
+  },
+  {
+   "i": 345,
+   "src": "d8bebe8a",
+   "fr": "En le mangeant, pense à moi,\net ressens ce que je ressens...{05}{05}{05}"
+  },
+  {
+   "i": 346,
+   "src": "4259d20e",
+   "fr": "Trop bon !{05}{05}{05}"
+  },
+  {
+   "i": 347,
+   "src": "89317d0e",
+   "fr": "Ça sent bon.\nSavoure plus tard.{05}{05}{05}"
+  },
+  {
+   "i": 348,
+   "src": "0effdcf6",
+   "fr": "Un doux moment\navec Jin !{05}{05}{05}"
+  },
+  {
+   "i": 349,
+   "src": "1350caff",
+   "fr": "Valentin : George{05}{05}{05}"
+  },
+  {
+   "i": 350,
+   "src": "833d711b",
+   "fr": "Oh, %s !{05}{05}{05}"
+  },
+  {
+   "i": 351,
+   "src": "1bc7c37a",
+   "fr": "Pas de chocolat pour\ntonton George ?\nC'est la Saint-Valentin !{05}{05}{05}"
+  },
+  {
+   "i": 352,
+   "src": "41922708",
+   "fr": "En donner{05}{05}{05}"
+  },
+  {
+   "i": 353,
+   "src": "2b286099",
+   "fr": "Héhé, sûr !\nVas-y !{05}{05}{05}"
+  },
+  {
+   "i": 354,
+   "src": "c78a319d",
+   "fr": "Non{05}{05}{05}"
+  },
+  {
+   "i": 355,
+   "src": "188bd44f",
+   "fr": "Roh...\nMoi, j'en donne !{05}{05}{05}"
+  },
+  {
+   "i": 356,
+   "src": "758ed62d",
+   "fr": "À plus !{05}{05}{05}"
+  },
+  {
+   "i": 357,
+   "src": "200e550c",
+   "fr": "Alors, quel chocolat\nvas-tu offrir ?{05}{05}{05}"
+  },
+  {
+   "i": 358,
+   "src": "ed91f2b0",
+   "fr": "Orangettes au choco{05}{05}{05}"
+  },
+  {
+   "i": 359,
+   "src": "125b4561",
+   "fr": "Avec des orangettes au\nchocolat, chez George !{05}{05}{05}"
+  },
+  {
+   "i": 360,
+   "src": "50d05ebd",
+   "fr": "Bonbon chocolat{05}{05}{05}"
+  },
+  {
+   "i": 361,
+   "src": "7a2a4890",
+   "fr": "Avec des bonbons au\nchocolat, chez George !{05}{05}{05}"
+  },
+  {
+   "i": 362,
+   "src": "9d23d1d7",
+   "fr": "Choco japonais{05}{05}{05}"
+  },
+  {
+   "i": 363,
+   "src": "1dd0b09d",
+   "fr": "Avec un assortiment japonais,\nchez George.{05}{05}{05}"
+  },
+  {
+   "i": 364,
+   "src": "8819d928",
+   "fr": "... Oh, salut.\n%s\nUn souci ?{05}{05}{05}"
+  },
+  {
+   "i": 365,
+   "src": "19f24db7",
+   "fr": "J'ai offert du chocolat\nà George.{05}{05}{05}"
+  },
+  {
+   "i": 366,
+   "src": "0bf4be85",
+   "fr": "Oh, c'est quoi ?{05}{05}{05}"
+  },
+  {
+   "i": 367,
+   "src": "b0f732bc",
+   "fr": "Ah, la Saint-Valentin.\nNozomi m'en a parlé.\nCoutumes japonaises...{05}{05}{05}"
+  },
+  {
+   "i": 368,
+   "src": "df722a2b",
+   "fr": "Une orangette ? C'est\nbon avec du cognac{05}{05}{05}"
+  },
+  {
+   "i": 369,
+   "src": "b6848977",
+   "fr": "Un bonbon, hein.\nPas mal du tout.\nJe prends.{05}{05}{05}"
+  },
+  {
+   "i": 370,
+   "src": "ef734c8c",
+   "fr": "C'est... si beau.\nComme des cerisiers{05}{05}{05}"
+  },
+  {
+   "i": 371,
+   "src": "b2997096",
+   "fr": "Très japonais !\nPile mon goût,\nhein ? Merci !{05}{05}{05}"
+  },
+  {
+   "i": 372,
+   "src": "2aae98e7",
+   "fr": "Oh, tiens.{05}{05}{05}"
+  },
+  {
+   "i": 373,
+   "src": "8c37af42",
+   "fr": "George a ôté une broche de\nsa poche de poitrine et\nme l'a offerte.{05}{05}{05}"
+  },
+  {
+   "i": 374,
+   "src": "113d5e44",
+   "fr": "Elle mêle or,\nplatine et\ndiamants.{05}{05}{05}"
+  },
+  {
+   "i": 375,
+   "src": "fb295d51",
+   "fr": "Elle est ancienne.\nCe charme... {1B}C9Hermès{1B}C1{1B}h0283\nest le dieu du commerce.{05}{05}{05}"
+  },
+  {
+   "i": 376,
+   "src": "f7d9e407",
+   "fr": "C'est mon cadeau de Valentin.\nAccepte-le.{05}{05}{05}"
+  },
+  {
+   "i": 377,
+   "src": "d0a86e08",
+   "fr": "George me l'a fait\nporter.{05}{05}{05}"
+  },
+  {
+   "i": 378,
+   "src": "c92146f0",
+   "fr": "White Day : George{05}{05}{05}"
+  },
+  {
+   "i": 379,
+   "src": "feb7427e",
+   "fr": "Le téléphone sonne !{05}{05}{05}"
+  },
+  {
+   "i": 380,
+   "src": "5a94c3df",
+   "fr": "Je t'ai fait livrer des\noeillets roses.\nC'est ma vérité.{05}{05}{05}"
+  },
+  {
+   "i": 381,
+   "src": "b5f94240",
+   "fr": "Joli cadeau, merci !{05}{05}{05}"
+  },
+  {
+   "i": 382,
+   "src": "7729e266",
+   "fr": "Si tu es contente,\nça me suffit.{05}{05}{05}"
+  },
+  {
+   "i": 383,
+   "src": "538f79cf",
+   "fr": "J'ignore le langage des\nfleurs... Dis-moi ce que\nça veut dire !{05}{05}{05}"
+  },
+  {
+   "i": 384,
+   "src": "0ab6c368",
+   "fr": "Que je le dise ?\nJ'y réfléchirai.{05}{05}{05}"
+  },
+  {
+   "i": 385,
+   "src": "3eccd414",
+   "fr": "Un doux moment\navec George.{05}{05}{05}"
+  },
+  {
+   "i": 386,
+   "src": "dd3853f0",
+   "fr": "Valentin : Yves{05}{05}{05}"
+  },
+  {
+   "i": 387,
+   "src": "d84e9f77",
+   "fr": "Oh, %s !{05}{05}{05}"
+  },
+  {
+   "i": 388,
+   "src": "b2ddc7fc",
+   "fr": "Devine ! Des soldes de\nchocolat ont lieu tout\nprès en ce moment !{05}{05}{05}"
+  },
+  {
+   "i": 389,
+   "src": "164cfd34",
+   "fr": "Quelle foule, l'horreur.\n%s,\ntu as choisi ton choco ?{05}{05}{05}"
+  },
+  {
+   "i": 390,
+   "src": "2074d835",
+   "fr": "Truffes liqueur{05}{05}{05}"
+  },
+  {
+   "i": 391,
+   "src": "7e5a8387",
+   "fr": "J'ai des truffes\nà la liqueur.{05}{05}{05}"
+  },
+  {
+   "i": 392,
+   "src": "46865bee",
+   "fr": "Gaufrettes{05}{05}{05}"
+  },
+  {
+   "i": 393,
+   "src": "48150cbd",
+   "fr": "J'ai pris des\ngaufrettes choco.{05}{05}{05}"
+  },
+  {
+   "i": 394,
+   "src": "81e08788",
+   "fr": "Gâteau à la ganache{05}{05}{05}"
+  },
+  {
+   "i": 395,
+   "src": "84589ac9",
+   "fr": "J'ai pris un gâteau à\nla ganache.{05}{05}{05}"
+  },
+  {
+   "i": 396,
+   "src": "4946953d",
+   "fr": "Grande sœur ?{05}{05}{05}"
+  },
+  {
+   "i": 397,
+   "src": "bc583059",
+   "fr": "Désolé, je ne suis\npas en forme...{05}{05}{05}"
+  },
+  {
+   "i": 398,
+   "src": "2f213f31",
+   "fr": "Plein de chocolat à un fan\nmeeting ce matin. Genre\ntrois cartons pleins...{05}{05}{05}"
+  },
+  {
+   "i": 399,
+   "src": "46ac167e",
+   "fr": "J'en ai assez de\nl'odeur du cacao.{05}{05}{05}"
+  },
+  {
+   "i": 400,
+   "src": "2e4adc0b",
+   "fr": "Hésitante, j'ai\noffert le chocolat\nacheté.{05}{05}{05}"
+  },
+  {
+   "i": 401,
+   "src": "5c09cd80",
+   "fr": "Un cadeau pour moi ?{05}{05}{05}"
+  },
+  {
+   "i": 402,
+   "src": "e055659a",
+   "fr": "... {1B}C9Merci beaucoup{1B}C1{1B}h0117\nJe vais le savourer.{05}{05}{05}"
+  },
+  {
+   "i": 403,
+   "src": "beeba174",
+   "fr": "Hein ?\nPour moi aussi ?{05}{05}{05}"
+  },
+  {
+   "i": 404,
+   "src": "d37a7571",
+   "fr": "Juste ça ?\nAlors ça va.{05}{05}{05}"
+  },
+  {
+   "i": 405,
+   "src": "dd12ca59",
+   "fr": "Jolie Saint-Valentin.\n{1B}C9Merci beaucoup{1B}C1{1B}h0117{05}{05}{05}"
+  },
+  {
+   "i": 406,
+   "src": "ccd39f34",
+   "fr": "Hein...\nUn cadeau pour moi ?{05}{05}{05}"
+  },
+  {
+   "i": 407,
+   "src": "dda7d401",
+   "fr": "Désolé,\nj'ai parlé\nsans réfléchir.{05}{05}{05}"
+  },
+  {
+   "i": 408,
+   "src": "b709f385",
+   "fr": "Héhé, content.\n{1B}C9Merci beaucoup{1B}C1{1B}h0117, sœurette.\nTon choco d'amour est spécial.{05}{05}{05}"
+  },
+  {
+   "i": 409,
+   "src": "02a29140",
+   "fr": "Il y a de l'alcool...\nÇa veut dire que je dois\nfaire plus adulte ?{05}{05}{05}"
+  },
+  {
+   "i": 410,
+   "src": "22201828",
+   "fr": "Je ne peux pas d'un coup,\nmais je vais te rattraper.{05}{05}{05}"
+  },
+  {
+   "i": 411,
+   "src": "115953cd",
+   "fr": "Oh... des gaufrettes ?\nLégères et faciles. Je les\nadore depuis petit...{05}{05}{05}"
+  },
+  {
+   "i": 412,
+   "src": "da465452",
+   "fr": "Comment sais-tu mes goûts ?\nTu me comprends.\nJ'ai hâte de goûter.{05}{05}{05}"
+  },
+  {
+   "i": 413,
+   "src": "20e8f820",
+   "fr": "Un vrai gâteau...{05}{05}{05}"
+  },
+  {
+   "i": 414,
+   "src": "73267632",
+   "fr": "Hé, on partage ?\nLe manger à deux\nserait génial.{05}{05}{05}"
+  },
+  {
+   "i": 415,
+   "src": "359561bb",
+   "fr": "Partageons ce moment\nfondant\n... je plaisante.{05}{05}{05}"
+  },
+  {
+   "i": 416,
+   "src": "f9d62321",
+   "fr": "Un doux moment\navec Yves.{05}{05}{05}"
+  },
+  {
+   "i": 417,
+   "src": "93bcdf66",
+   "fr": "White Day : Yves{05}{05}{05}"
+  },
+  {
+   "i": 418,
+   "src": "15070383",
+   "fr": "Après le départ de Jin,\nj'ai vu Yves passer\nde l'autre côté.{05}{05}{05}"
+  },
+  {
+   "i": 419,
+   "src": "80f25d76",
+   "fr": "Après le départ de Leo,\nj'ai vu Yves passer\nde l'autre côté.{05}{05}{05}"
+  },
+  {
+   "i": 420,
+   "src": "1c2613aa",
+   "fr": "Oh, te voilà !{05}{05}{05}"
+  },
+  {
+   "i": 421,
+   "src": "e6822a89",
+   "fr": "J'allais t'appeler. Hé,\nc'est le White Day,\ndonc : un cadeau !{05}{05}{05}"
+  },
+  {
+   "i": 422,
+   "src": "8f085f32",
+   "fr": "Yves m'a offert un bouquet\net des pâtisseries.\n{05}{05}{05}"
+  },
+  {
+   "i": 423,
+   "src": "9119c2ca",
+   "fr": "Une galette se cachait\nsous le bouquet !{05}{05}{05}"
+  },
+  {
+   "i": 424,
+   "src": "6e7c0573",
+   "fr": "J'ai couru les boutiques\nà la recherche d'un truc\nqui te plairait.{05}{05}{05}"
+  },
+  {
+   "i": 425,
+   "src": "79179162",
+   "fr": "Trop mignon !{05}{05}{05}"
+  },
+  {
+   "i": 426,
+   "src": "74e21569",
+   "fr": "Héhé...\nTon sourire est bien\nplus mignon.{05}{05}{05}"
+  },
+  {
+   "i": 427,
+   "src": "8a4fce04",
+   "fr": "Merci !{05}{05}{05}"
+  },
+  {
+   "i": 428,
+   "src": "761d3407",
+   "fr": "Ravi que ça plaise.\nJ'aime ce sourire.{05}{05}{05}"
+  },
+  {
+   "i": 429,
+   "src": "c564e93b",
+   "fr": "Le cadeau en\nvalait la peine.{05}{05}{05}"
+  },
+  {
+   "i": 430,
+   "src": "f9d62321",
+   "fr": "Un doux moment\navec Yves.{05}{05}{05}"
+  },
+  {
+   "i": 431,
+   "src": "34e0ba00",
+   "fr": "Jin est passé\nl'autre jour.{05}{05}{05}"
+  },
+  {
+   "i": 432,
+   "src": "e73f7a40",
+   "fr": "Il te complimentait :\nil disait combien\ntu travailles.{05}{05}{05}"
+  },
+  {
+   "i": 433,
+   "src": "310b14e0",
+   "fr": "\"Arisa, Yumiko... Il y a\nbien de bonnes {1B}C9gérantes{1B}C1{1B}h0005,\nmais...\"{05}{05}{05}"
+  },
+  {
+   "i": 434,
+   "src": "3e29e6d5",
+   "fr": "\"Mais je n'ai jamais vu de\nfille aussi travailleuse\nque toi.\"{05}{05}{05}"
+  },
+  {
+   "i": 435,
+   "src": "6a68ea1c",
+   "fr": "... Tu es\nbluffante.{05}{05}{05}"
+  },
+  {
+   "i": 436,
+   "src": "46374d01",
+   "fr": "C'est quoi, ça !\nC'est trop dur !\nPas question !{05}{05}{05}"
+  },
+  {
+   "i": 437,
+   "src": "18d3138a",
+   "fr": "T'es là pour ça,\nt'entends !{05}{05}{05}"
+  },
+  {
+   "i": 438,
+   "src": "fc2061f7",
+   "fr": "Courbe l'échine et échange-moi\ndes {1B}C9tuyaux{1B}C1{1B}h0039, idiot !{05}{05}{05}"
+  },
+  {
+   "i": 439,
+   "src": "8eb7ed17",
+   "fr": "Ne pars pas avant\nqu'ils craquent !{05}{05}{05}"
+  },
+  {
+   "i": 440,
+   "src": "d0a25371",
+   "fr": "Je dirai que tu t'es\npendu à l'entrée\ndu bureau !{05}{05}{05}"
+  },
+  {
+   "i": 441,
+   "src": "e39ceb49",
+   "fr": "Tu sais c'qui compte\nle plus au monde ?\nLe GNN !{05}{05}{05}"
+  },
+  {
+   "i": 442,
+   "src": "f3745b30",
+   "fr": "Président, c'est\nquoi, le GNN ?{05}{05}{05}"
+  },
+  {
+   "i": 443,
+   "src": "9bdf2f0f",
+   "fr": "Encore toi, l'intello\ndébile ! T'as rien pigé\ndu tout, hein ?{05}{05}{05}"
+  },
+  {
+   "i": 444,
+   "src": "bd128afd",
+   "fr": "G : giri, le devoir ! N : ninjo,\nla chaleur humaine, pigé ?\nC'est ça qui touche le coeur !{05}{05}{05}"
+  },
+  {
+   "i": 445,
+   "src": "a4af4e2d",
+   "fr": "L'autre N : le naniwabushi.{05}{05}{05}"
+  },
+  {
+   "i": 446,
+   "src": "fc5b9011",
+   "fr": "C'est une sorte d'opéra ?{05}{05}{05}"
+  },
+  {
+   "i": 447,
+   "src": "932a04b5",
+   "fr": "Allez, pas de timidité !\n{1B}C9Jirocho de Shimizu{1B}C1{1B}h0041,\n{1B}C9Monzaemon Kiiya{1B}C1{1B}h0042,{05}{05}{05}"
+  },
+  {
+   "i": 448,
+   "src": "38e254c8",
+   "fr": "Étudie ça, t'entends !{05}{05}{05}"
+  },
+  {
+   "i": 449,
+   "src": "c3a1a2c5",
+   "fr": "{1B}C9Taki no Shiraito{1B}C1{1B}h0043, ça me\nfait chialer, snif snif.\nLes femmes, quelle affaire !{05}{05}{05}"
+  },
+  {
+   "i": 450,
+   "src": "99bcd9a7",
+   "fr": "Tu vas demander à qui ?{05}{05}{05}"
+  },
+  {
+   "i": 451,
+   "src": "3ba589e2",
+   "fr": "Au Dr Akira de la clinique ?{05}{05}{05}"
+  },
+  {
+   "i": 452,
+   "src": "cdc58de7",
+   "fr": "Compris.\nFais comme tu veux.{05}{05}{05}"
+  },
+  {
+   "i": 453,
+   "src": "3574ce66",
+   "fr": "Notre banque ne fait pas de {1B}C9prêts{1B}C1{1B}h0004\npour des {1B}C9placements{1B}C1{1B}h0064, mais{05}{05}{05}"
+  },
+  {
+   "i": 454,
+   "src": "2c0c6eae",
+   "fr": "Besoin de parler ?\nN'hésitez pas.\nBon courage !{05}{05}{05}"
+  },
+  {
+   "i": 455,
+   "src": "5ab6e35d",
+   "fr": "J'ai appelé Akira.{05}{05}{05}"
+  },
+  {
+   "i": 456,
+   "src": "2aa11081",
+   "fr": "Allô... ?\nOh, c'est %s ?{05}{05}{05}"
+  },
+  {
+   "i": 457,
+   "src": "f361c20c",
+   "fr": "Je vois, un {1B}C9placement{1B}C1{1B}h0064...\nQuelle somme !{05}{05}{05}"
+  },
+  {
+   "i": 458,
+   "src": "4c9cdd7e",
+   "fr": "Je vois.\nAprès la fin du mois\nprochain, je peux{05}{05}{05}"
+  },
+  {
+   "i": 459,
+   "src": "0554d8b6",
+   "fr": "C'est urgent,\nai-je dit.{05}{05}{05}"
+  },
+  {
+   "i": 460,
+   "src": "1de7cf21",
+   "fr": "... Je vois, alors ce\nserait trop tard.{05}{05}{05}"
+  },
+  {
+   "i": 461,
+   "src": "1eedab24",
+   "fr": "Désolé, je ne\npeux pas plus...{05}{05}{05}"
+  },
+  {
+   "i": 462,
+   "src": "d95f0556",
+   "fr": "Désolé, je n'ai pu aider.\nBien, %s...\nD'ici là...{05}{05}{05}"
+  },
+  {
+   "i": 463,
+   "src": "3e313690",
+   "fr": "M. Fleming, à l'Académie ?{05}{05}{05}"
+  },
+  {
+   "i": 464,
+   "src": "cdc58de7",
+   "fr": "Compris.\nFais comme tu veux.{05}{05}{05}"
+  },
+  {
+   "i": 465,
+   "src": "3574ce66",
+   "fr": "Notre banque ne fait pas de {1B}C9prêts{1B}C1{1B}h0004\npour des {1B}C9placements{1B}C1{1B}h0064, mais{05}{05}{05}"
+  },
+  {
+   "i": 466,
+   "src": "84af9894",
+   "fr": "Si besoin, appelez-moi\nquand vous voulez.\nEh bien...{05}{05}{05}"
+  },
+  {
+   "i": 467,
+   "src": "833938ef",
+   "fr": "J'ai appelé Fleming...{05}{05}{05}"
+  },
+  {
+   "i": 468,
+   "src": "fcc7084e",
+   "fr": "C'est moi.\nMlle %s ?{05}{05}{05}"
+  },
+  {
+   "i": 469,
+   "src": "7950df40",
+   "fr": "... Un {1B}C9prêt{1B}C1{1B}h0004 ?\nVotre {1B}C9banque principale{1B}C1{1B}h0000\na donc refusé.{05}{05}{05}"
+  },
+  {
+   "i": 470,
+   "src": "3ad42e5d",
+   "fr": "Votre affaire est encore petite.\nUn {1B}C9placement{1B}C1{1B}h0064 est trop tôt.{05}{05}{05}"
+  },
+  {
+   "i": 471,
+   "src": "cb1bc316",
+   "fr": "Songez-y quand vous\naurez des fonds.{05}{05}{05}"
+  },
+  {
+   "i": 472,
+   "src": "4a71e70e",
+   "fr": "Alors, Mlle %s,\nà l'{1B}C9Académie{1B}C1{1B}h0001{05}{05}{05}"
+  },
+  {
+   "i": 473,
+   "src": "e9bda766",
+   "fr": "George, le magnat ?{05}{05}{05}"
+  },
+  {
+   "i": 474,
+   "src": "cdc58de7",
+   "fr": "Compris.\nFais comme tu veux.{05}{05}{05}"
+  },
+  {
+   "i": 475,
+   "src": "3574ce66",
+   "fr": "Notre banque ne fait pas de {1B}C9prêts{1B}C1{1B}h0004\npour des {1B}C9placements{1B}C1{1B}h0064, mais{05}{05}{05}"
+  },
+  {
+   "i": 476,
+   "src": "84af9894",
+   "fr": "Si besoin, appelez-moi\nquand vous voulez.\nEh bien...{05}{05}{05}"
+  },
+  {
+   "i": 477,
+   "src": "69d64689",
+   "fr": "J'ai appelé George...{05}{05}{05}"
+  },
+  {
+   "i": 478,
+   "src": "b0f5d808",
+   "fr": "Ah, %s.\nOui ?{05}{05}{05}"
+  },
+  {
+   "i": 479,
+   "src": "ddb3d0c0",
+   "fr": "J'ai demandé un prêt\npour un {1B}C9placement{1B}C6{1B}h0064.{05}{05}{05}"
+  },
+  {
+   "i": 480,
+   "src": "998262ba",
+   "fr": "Toi, demander ? Bien.\n{1B}C9Placer{1B}C1{1B}h0064 ? Marrant.\nHahaha !{05}{05}{05}"
+  },
+  {
+   "i": 481,
+   "src": "f391f60b",
+   "fr": "L'argent... d'accord.\nJe le vire tout de suite.\nNe te brûle pas...{05}{05}{05}"
+  },
+  {
+   "i": 482,
+   "src": "7e9514a3",
+   "fr": "10 000 000 empruntés à George,\net {1B}C9placés{1B}C6{1B}h0064 !{05}{05}{05}"
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "file": "MailData.bin",
+ "fields": [
+  {
+   "off": 4,
+   "len": 32,
+   "src": "71837fae",
+   "fr": "Ça bosse ?"
+  },
+  {
+   "off": 36,
+   "len": 256,
+   "src": "e8b49faf",
+   "fr": "Tu travailles dur ?\nNe force pas\ntrop,\nsinon ton corps\nne tiendra pas.\n"
+  },
+  {
+   "off": 296,
+   "len": 32,
+   "src": "14c7c16b",
+   "fr": "Tutoriel 0"
+  },
+  {
+   "off": 328,
+   "len": 256,
+   "src": "a4ce9454",
+   "fr": "Tutoriel 0\n\nPeut-être qu'on enverra\nun e-mail de tutoriel\nle premier jour"
+  },
+  {
+   "off": 588,
+   "len": 32,
+   "src": "094faed6",
+   "fr": "Tutoriel 1"
+  },
+  {
+   "off": 620,
+   "len": 256,
+   "src": "8b2241d0",
+   "fr": "Depuis, tu t'es\nhabituée au\njeu ?\n\n(o)/"
+  },
+  {
+   "off": 880,
+   "len": 32,
+   "src": "805e9baf",
+   "fr": "La boutique"
+  },
+  {
+   "off": 912,
+   "len": 256,
+   "src": "e434e151",
+   "fr": "Va à la boutique et\n\ntu pourras assurer\nle Service\nen semaine,\net la Vente\nle week-end !"
+  },
+  {
+   "off": 1172,
+   "len": 32,
+   "src": "767f2261",
+   "fr": "Annonce soldes 3"
+  },
+  {
+   "off": 1204,
+   "len": 256,
+   "src": "8e6e409e",
+   "fr": "Il y a des soldes 3"
+  },
+  {
+   "off": 1464,
+   "len": 32,
+   "src": "2367ec94",
+   "fr": "Annonce soldes 4"
+  },
+  {
+   "off": 1496,
+   "len": 256,
+   "src": "fc3251a5",
+   "fr": "Il y a des soldes 4"
+  },
+  {
+   "off": 2924,
+   "len": 32,
+   "src": "71837fae",
+   "fr": "Ça bosse ?"
+  },
+  {
+   "off": 2956,
+   "len": 256,
+   "src": "e8b49faf",
+   "fr": "Tu travailles dur ?\nNe force pas\ntrop,\nsinon ton corps\nne tiendra pas.\n"
+  },
+  {
+   "off": 3216,
+   "len": 32,
+   "src": "8f15301b",
+   "fr": "Soldes"
+  },
+  {
+   "off": 3248,
+   "len": 256,
+   "src": "7394f254",
+   "fr": "On dirait qu'ils font des soldes"
+  },
+  {
+   "off": 5844,
+   "len": 32,
+   "src": "2f31967c",
+   "fr": "Annonce soldes"
+  },
+  {
+   "off": 5876,
+   "len": 256,
+   "src": "3313f6d9",
+   "fr": "Il y a des soldes"
+  },
+  {
+   "off": 8764,
+   "len": 32,
+   "src": "2f31967c",
+   "fr": "Annonce soldes"
+  },
+  {
+   "off": 8796,
+   "len": 256,
+   "src": "3313f6d9",
+   "fr": "Il y a des soldes"
+  },
+  {
+   "off": 11684,
+   "len": 32,
+   "src": "2f31967c",
+   "fr": "Annonce soldes"
+  },
+  {
+   "off": 11716,
+   "len": 256,
+   "src": "3313f6d9",
+   "fr": "Il y a des soldes"
+  },
+  {
+   "off": 14604,
+   "len": 32,
+   "src": "2f31967c",
+   "fr": "Annonce soldes"
+  },
+  {
+   "off": 14636,
+   "len": 256,
+   "src": "3313f6d9",
+   "fr": "Il y a des soldes"
+  }
+ ]
+}

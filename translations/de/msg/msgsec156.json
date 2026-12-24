@@ -1,0 +1,580 @@
+{
+ "file": "msgsec156.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "caf24c99",
+   "de": "Spezial Lv1_Miho Frage 1. Mal{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "1721cc90",
+   "de": "Oh, dieser Laden\nhat aufgemacht?{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "344dc318",
+   "de": "Schau dir die Kundin\nan und empfiehl, was\nihr gefallen könnte.{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "50da5b92",
+   "de": "Ich brauche ein Basicshirt. Was\nempfiehlst du?{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "1de17564",
+   "de": "Es gefällt, wenn es ihre Marke ist\noder zum Anlass passt.{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "dfac43bc",
+   "de": "Spezial Lv1_Yuki Frage 1. Mal{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "a4c7ba92",
+   "de": "Hey, was hältst du\nvon meinem Outfit?{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "ac403c57",
+   "de": "Meine Freundin Leona fand es\nkomisch, aber das stimmt nicht,\noder?{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "49d3c518",
+   "de": "Das steht dir gut.{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "2944710a",
+   "de": "Eben! Wir haben halt nicht den\ngleichen Geschmack~{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "9b3e8eb6",
+   "de": "Geschmackssache.{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "2dc83cb3",
+   "de": "Schon, aber das war\ngemein, oder?{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "693ae41b",
+   "de": "Ich treffe Leona wieder im\nKochkurs. Suchst du mir was Cooles\nraus?{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "ebed14e3",
+   "de": "Spezial Lv1_Yuki Frage 2. Mal{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "74a59726",
+   "de": "Danke für neulich.\nLeona und ich\nverstehen uns gut.{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "ca4ae67f",
+   "de": "...Aber im Kochkurs steckt sie\nimmer ein Fähnchen ins Omelett.\nDas soll sie lassen!{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "4b770545",
+   "de": "Beste Freundinnen,\naber grundverschieden.{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "18d836f8",
+   "de": "Hast du heute ein\nOberteil für mich?{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "53b4e4ae",
+   "de": "Spezial Lv1_Leona Frage 1. Mal{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "c8b739c6",
+   "de": "Yuki kommt auch oft her, oder? Sie\nsieht ein bisschen nach Gal aus...{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "96fdb68a",
+   "de": "Haha, wir sind total verschieden,\naber seit der Schule befreundet.{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "5e681e90",
+   "de": "Hast du Schuhe?{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "472137c7",
+   "de": "Spezial Lv1_Leona Frage 2. Mal{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "8f5c0e8e",
+   "de": "Yuki und ich tauschen\nGeschenke aus, Mode\noder Accessoires.{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "8cfebca0",
+   "de": "Wer Vorlieben teilt,\nversteht sich besser.{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "75b17b3c",
+   "de": "Hast du Empfehlungen?{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "69b30bb0",
+   "de": "Spezial Lv1_Misao Frage 1. Mal{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "105018f0",
+   "de": "Ein sportliches\nOberteil suche ich...\nHast du was?{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "c7e109c3",
+   "de": "Ja, ich bringe es\ndir gleich.{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "411a3b6d",
+   "de": "Ah, siehst du aus wie\neine, die ratlos ist?\nAlso...{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "0bcfa861",
+   "de": "Wofür\nbrauchst du sie?{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "a1131ad2",
+   "de": "Hä? Na, für Comedy-Auftritte.\nOh, nicht als\nZuschauerin...{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "1939c974",
+   "de": "Statt im Büro zu sitzen,\nwill ich zur Comedy.{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "073c3334",
+   "de": "Ich hab da echt\nTalent, weißt du.{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "36b33b5e",
+   "de": "An meiner Schule gibt's eine\nComedyshow. Dafür will ich\nein schickes neues Top.{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "2077acc1",
+   "de": "Spezial Lv1_Misao 2. Frage{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "ab31e0b7",
+   "de": "Ich will Comedy machen, aber\nes gibt niemanden, an dem\nich Witze testen kann.{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "af1bc705",
+   "de": "Der Jobwechsel\nist noch geheim,\nhihihi...{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "56da6ab1",
+   "de": "Ah, Chefin!\nHast du kurz Zeit?{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "8ddd2b85",
+   "de": "Steine rocken!\nNeuer Schleifer!{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "d479c4c6",
+   "de": "Kaviar essen und\ntrotzdem schuften:\ndie Kaviarfrau!{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "a4b8908e",
+   "de": "Und so?{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "5c6f2398",
+   "de": "...Hä? Kein\nLacher? Nicht\nerfrischend?{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "0f2bf46f",
+   "de": "Um mich frisch zu\nfühlen: ein Rock!{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "05cfc61c",
+   "de": "Spezial Lv1_Iri 1. Frage{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "8e7a410a",
+   "de": "Heute geh ich shoppen!{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "1f513adb",
+   "de": "...Meine Schwiegermutter hängt\nden ganzen Tag am Telefon.{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "60b58020",
+   "de": "Sie ist fröhlich, aber\nstaubsaugen? Niemals...{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "6c6e733a",
+   "de": "Oh, jetzt jammer ich rum.\nSorry. Also, hast du\nUnterwäsche?{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "8a92a167",
+   "de": "Spezial Lv1_Iri 2. Frage{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "c9d5eafb",
+   "de": "Ich kaufe fürs\nAbendessen ein.{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "27826696",
+   "de": "Schwiegermama isst alles, aber es\nmüssen {1B}C9Suppe und drei Beilagen{1B}C1{1B}h0207\nsein.{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "527dfb20",
+   "de": "Uff, mir fällt\nnichts ein.{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "28f78db5",
+   "de": "Ach, bei dir, Chefin, lande\nich immer beim Jammern...{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "9d83be34",
+   "de": "Zeigst du mir\nein paar Tops?{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "fc44447f",
+   "de": "Spezial Lv1_Chie 1. Frage{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "30d6c160",
+   "de": "Komisch, dass\nausgerechnet %s\nmich bedient...{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "d0fe88c4",
+   "de": "Gleiche Klasse...{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "875b5052",
+   "de": "Hast du einen {1B}C9Casual{1B}C1{1B}h0272-Hoodie,\nden ich zur {1B}C9Akademie{1B}C1{1B}h0001 tragen kann?{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "7769b437",
+   "de": "Spezial Lv1_Chie 2. Frage{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "e10a57cb",
+   "de": "Du, Naomi ist ja\nganz schön oft\nbei Leo.{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "1126bf05",
+   "de": "Mag sie ihn?{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "e08184a0",
+   "de": "Aber Leo ist ja\nauch cool!{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "ab1a4db0",
+   "de": "Oh! Ich will heute\nUnterwäsche kaufen!{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "3d699e5d",
+   "de": "Spezial Lv1_Hitomi 1. Frage{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "218f684c",
+   "de": "Irgendwelche Tops oder so?{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "c7e109c3",
+   "de": "Ja, ich bringe es\ndir gleich.{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "0bcfa861",
+   "de": "Wofür\nbrauchst du sie?{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "397e5b5c",
+   "de": "Ich bin nämlich\n{1B}C9Konditorin{1B}C1{1B}h0208.{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "3172b33b",
+   "de": "Bald ist angeblich ein\nShooting fürs Magazin.{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "b25640a7",
+   "de": "Spezial Lv1_Akiho 1. Frage{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "b09c5f4d",
+   "de": "Ich suche lässige\nUnterwäsche...{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "c7e109c3",
+   "de": "Ja, ich bringe es\ndir gleich.{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "0bcfa861",
+   "de": "Wofür\nbrauchst du sie?{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "c69a0af8",
+   "de": "Ich bin gerade erst\nhergezogen.{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "5f88fcf4",
+   "de": "Mein Gehalt ist da! Ich will\nbequeme Unterwäsche für\ndie Arbeit.{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "4fefe199",
+   "de": "Spezial Lv1_Miyu 1. Frage{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "0d2d02c3",
+   "de": "Hey! Heute frei vom\nNebenjob, mir war so\nöde, also shoppen!{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "c31885ec",
+   "de": "Dagegen ist Chefin\nsein doch bestimmt\nmega hart, oder?{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "a8dacdd2",
+   "de": "Mach auch mal frei, ja?\nSich totarbeiten ist doch\nvöllig verrückt, oder?{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "775a1de3",
+   "de": "Na ja.\nHast du Westen?{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "265a8e9e",
+   "de": "Spezial Lv1_Kaoru 1. Frage{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "d40ddf06",
+   "de": "Ich suche einen schönen Rock,\nweil ich heute ausgehe.{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "c7e109c3",
+   "de": "Ja, ich bringe es\ndir gleich.{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "0bcfa861",
+   "de": "Wofür\nbrauchst du sie?{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "eee646d8",
+   "de": "Er hat mich in ein\nKlassikkonzert eingeladen.\nIch war noch nie in einem...{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "1fa7825c",
+   "de": "Nicht zu auffällig, es ist\nunser erstes Date.{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "5df22b80",
+   "de": "Teile, die zu\ndeinem Geschmack\npassen.{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "fc09679e",
+   "de": "Vielleicht mag sie\nden {1B}C9Feminin{1B}C1{1B}h0212-Stil?{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "4f5e138d",
+   "de": "Spezial Lv1_Kaoru 2. Frage{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "5c325df2",
+   "de": "Ich geh mit Freunden\nzu meinem Schatz.\nWas Hübsches da?{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "d4c36d1b",
+   "de": "Spezial Lv1_Hana 1. Frage{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "6ef681af",
+   "de": "Gibt's süße Röcke?{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "c7e109c3",
+   "de": "Ja, ich bringe es\ndir gleich.{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "ad6e426a",
+   "de": "Hä? Keine Reaktion?\nHör mir doch zu~{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "0bcfa861",
+   "de": "Wofür\nbrauchst du sie?{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "e346b607",
+   "de": "Unter uns: Ich hab\nmich total in jemanden\nverguckt...{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "e254c093",
+   "de": "Er ist so cool, vielleicht\nbin ich nicht sein Niveau...{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "035741f3",
+   "de": "Mut fassen und gestehen!{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "7d88e52f",
+   "de": "Spezial Lv1_Hana 2. Frage{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "58998b41",
+   "de": "Chefin, ich hab 'nen Korb!!\nJin hat mich abblitzen lassen!\nEr will nur an die Arbeit...{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "806940cf",
+   "de": "Seufz... Immer, wenn ich ihn\nin der Bank sah, klopfte mein\nHerz... So traurig...{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "9ad574cd",
+   "de": "Na gut, dann arbeite ich\nan mir als Frau, ja?\nAlso: Latzhosen für mich!{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "b935e094",
+   "de": "Spezial Lv1_Coco 1. Frage{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "55d5d249",
+   "de": "Hast du Einteiler, die auf\nder Bühne gut aussehen?{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "c7e109c3",
+   "de": "Ja, ich bringe es\ndir gleich.{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "0bcfa861",
+   "de": "Wofür\nbrauchst du sie?{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "d76ce7d0",
+   "de": "Ich geh bald zu einem\nIdol-Casting~{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "7c295ad0",
+   "de": "Ich will was mit Rüschen,\nso süß wie {1B}C9AK84B{1B}C1{1B}h0209!{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "9c28ac50",
+   "de": "Spezial Lv1_Holly 1. Frage{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "5bd99eb8",
+   "de": "...Äh... Die Röcke... Ich kann\nmich nicht entscheiden...{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "c7e109c3",
+   "de": "Ja, ich bringe es\ndir gleich.{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "0bcfa861",
+   "de": "Wofür\nbrauchst du sie?{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "b708a056",
+   "de": "Meine Freundin meint, ich soll\nmein Foto auf meinen {1B}C9Blog{1B}C1{1B}h0251\nstellen...{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "056f7648",
+   "de": "Ich, äh, will einen\nRock kaufen...{05}{05}{05}"
+  }
+ ]
+}

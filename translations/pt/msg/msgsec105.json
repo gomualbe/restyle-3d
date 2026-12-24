@@ -1,0 +1,1375 @@
+{
+ "file": "msgsec105.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "cfbc774d",
+   "pt": "Ei, ei, Leo,\nfiz biscoitos.\nCome uns{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "3e17f31a",
+   "pt": "Valeu!{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "6f7ae4d6",
+   "pt": "Pareciam felizes{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "161986e0",
+   "pt": "Ah... %s\nLeo...{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "0b4cfa6c",
+   "pt": "Você está abatido... o que houve?{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "16984dc7",
+   "pt": "É...\nBom...{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "00a14f3c",
+   "pt": "Leo?{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "c8b12353",
+   "pt": "Ah..\n%s{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "825f0c17",
+   "pt": "Você sabe de %s, né?\nLeo voltou pra casa da\nfamília... O pai adoeceu...{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "4a8dee2a",
+   "pt": "Na {1B}C9Academia{1B}C1{1B}h0001 e em\nqualquer lugar...\nNão o vejo mais!{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "ddfbf167",
+   "pt": "Leo voltou pra casa.\nO pai adoeceu,\nentão teve que ir...{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "24eb039a",
+   "pt": "Ele disse que sente muito\npor não se despedir\nde %s também...{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "1920b5ac",
+   "pt": "Que tristeza...\nO que eu faço?{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "5b6a15fb",
+   "pt": "Ânimo!{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "105bb7d6",
+   "pt": "Valeu...\nFalar com %s me\ndeixou um pouco melhor{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "b048663b",
+   "pt": "Um novo amor?{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "eb9c93ef",
+   "pt": "É... pois é...{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "fa16ff0f",
+   "pt": "{1B}C9Longe dos olhos{1B}C1{1B}h0279.\nPreciso de um novo amor logo{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "04ebd3e3",
+   "pt": "Até mais!\n%s!{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "4d49d7ab",
+   "pt": "Ah, oi, %s!\nQue bom te\nencontrar aqui!{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "b040a4d2",
+   "pt": "Queria conversar, mas\nestou meio com pressa...\nA gente se fala logo{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "b55e6255",
+   "pt": "Depois de me despedir de\nLeo, ouvi Naomi e Chie\nfofocando{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "fd3faf37",
+   "pt": "Ei, ei, soube que o Leo\nvai jogar basquete contra\na {1B}C9Academia Newstar{1B}C1{1B}h0040{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "365f9c7e",
+   "pt": "Hã?\nMas o Leo não é\ndo time, né?{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "b43ca2ef",
+   "pt": "Mas ele é famoso por\njogar basquete muito bem!{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "cb05aab7",
+   "pt": "Chamaram ele como reforço pra\nvencer a {1B}C9Academia Newstar{1B}C1{1B}h0040!{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "26ccf406",
+   "pt": "Hoje tenho que\nir ver o treino dele!{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "d2287ed9",
+   "pt": "Ah, Naomi, por isso seus\ncílios estão tão cheios!\nSeus olhos estão enormes?!{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "b8bd6ce3",
+   "pt": "Não só os cílios,\no cabelo também!{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "7257fec5",
+   "pt": "...Foi o que\neu ouvi{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "6a146d61",
+   "pt": "E aí, %s. Vai\npra aula? Boa\nsorte pra nós{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "5a18e8d7",
+   "pt": "Leo se foi, e\nNaomi apareceu{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "13711eb5",
+   "pt": "%s, o Leo é demais!{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "c6dc36a7",
+   "pt": "Ele era famoso no colégio\ncomo arremessador de\ntrês pontos{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "73e87a13",
+   "pt": "Achei os\ncomentários!{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "84862d83",
+   "pt": "Mesmo?{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "77120db7",
+   "pt": "Sério!{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "cff6ca27",
+   "pt": "As cestas do Leo vão enfim vencer a\n{1B}C9Academia Newstar{1B}C1{1B}h0040, que sempre\nganha, e apagar o sorrisinho deles{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "db126623",
+   "pt": "Os veteranos estão a mil{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "ee006886",
+   "pt": "Uau! É o Leo mesmo{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "78435eab",
+   "pt": "Ele era o craque, dizem.\nNossa {1B}C9Academia{1B}C1{1B}h0001 é um\nfiasco no esporte{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "f63d38de",
+   "pt": "O Leo é\nlindo demais!{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "b8ee9221",
+   "pt": "Que bom que ele voltou\nà {1B}C9Academia{1B}C1{1B}h0001!{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "8212b1da",
+   "pt": "Ei, não roube\no meu Leo,\n%s!{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "65ffc0b0",
+   "pt": "Nossa, Leo!\nO uniforme ficou lindo!\nCombina com você!{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "8c8648c5",
+   "pt": "Outro jogo de\nbasquete pra você?{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "a0ccab37",
+   "pt": "É, que saco.\nFaz tempo que não jogo,\nmas os veteranos pediram{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "f1527f1b",
+   "pt": "Aff, que fome{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "51f3fc32",
+   "pt": "Eu pago!\nVamos!\n%s não vai{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "7f31802f",
+   "pt": "Tudo bem.\nUm veterano\nvai me pagar{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "1886a316",
+   "pt": "Resmungo...\nAmanhã eu pago{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "ef7f6372",
+   "pt": "Que pena.\nAmanhã no almoço\nnão dá. Tchau!{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "9c38326d",
+   "pt": "Ah...{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "2f0ded2d",
+   "pt": "O Leo não está me\nevitando, né?\n%s{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "678833a7",
+   "pt": "Leo e {1B}C9Shinji{1B}C6{1B}h0059 parecem\nestar conversando{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "2394dd87",
+   "pt": "E aí! Leo, escuta!\nNaquela prova, meus\nchutes acertaram em cheio{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "392ed8be",
+   "pt": "Os veteranos do time me\ntreinaram, foi tudo de\núltima hora, mas me salvou{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "ea3e7fde",
+   "pt": "Você foi bem também?{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "c26317f0",
+   "pt": "Mais ou menos...\nMas não me arraste\npro time de basquete{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "12feed31",
+   "pt": "Justo quando tudo\ncomeça a dar certo{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "67ce2ecc",
+   "pt": "Tudo? Até a\nsua namorada?{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "acd933ba",
+   "pt": "Que bom, você é\npopular. Eu só tenho\no clube de esportes!{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "2af57b4e",
+   "pt": "Olha, a banda quer\nque eu cante{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "c7741590",
+   "pt": "Mas se um veterano do\nbasquete me vir cantando...\nvai ser um desastre...{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "ee47c2db",
+   "pt": "Você não parece\ntão contra assim...{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "a21181d4",
+   "pt": "Vocalista da banda?\nVai chover garota.\n{1B}C9Shinji{1B}C1{1B}h0059, que voz boa{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "64abf9c5",
+   "pt": "Você também acha?\nQuero muito fazer{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "bc8bf4e8",
+   "pt": "Vencer o próximo jogo e\ncantar na banda de música\nleve? Vitória total!{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "6e74ab18",
+   "pt": "E o Leo, claro que\nvai no próximo\njogo também!{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "456c2d8e",
+   "pt": "De novo, cara...\nFez o dever? Encare a real.\nVai reprovar, {1B}C9Shinji{1B}C1{1B}h0059{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "4afcc516",
+   "pt": "A real, é.\nQuem precisa dela{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "5f7bf223",
+   "pt": "Só de pensar no\nsr. Fleming, me\nbate um arrepio{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "65d03c29",
+   "pt": "Estude e ele vai\nparecer um deus.\nBobão{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "bb45c99c",
+   "pt": "...Não que eu seja\nbom nisso também...{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "8081fdb0",
+   "pt": "Ah, Chefe! Olha\nsó!{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "a4d39685",
+   "pt": "Aquele Yves vem à\nsessão de fotos!{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "b4b989ab",
+   "pt": "O super modelo Yves Odier!\nQue garoto lindo!{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "71849ed2",
+   "pt": "Consegui permissão\npra assistir. Quer\nvir comigo?{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "494c2d00",
+   "pt": "Se disser que é do\nmundo da moda, vão\ndeixar você entrar!{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "3b18608b",
+   "pt": "Vem, vamos!\nChance assim não volta{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "3edde289",
+   "pt": "Vamos!{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "69bbdd33",
+   "pt": "Que ansiedade!\nVer o Yves{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "65dd3b2a",
+   "pt": "Vou passar...{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "f0815e09",
+   "pt": "O quê!? Que papo é esse!\nSe não for, vai se arrepender!\nVem comigo{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "c9404a3a",
+   "pt": "Mika me convenceu\ne agora estou indo\nao estúdio de fotos{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "d85e9469",
+   "pt": "Então vamos!{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "cd45e38d",
+   "pt": "Yves está em\nfoto no Estúdio 2{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "cd45e38d",
+   "pt": "Yves está em\nfoto no Estúdio 2{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "84b3cc0e",
+   "pt": "Vamos{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "ee8f4fd7",
+   "pt": "Mika e eu corremos\npro estúdio de fotos{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "d7a029ec",
+   "pt": "Olhe pra cima. Ok, olhe de lado\npra baixo. Sim, pra cima.\nDe frente, olhos aqui{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "18e82757",
+   "pt": "Me empresta o seu.\nFotografa melhor{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "306e4550",
+   "pt": "Isso, mãos mais alto!\nMuito bem, Yves!\nPausa{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "9ff75d99",
+   "pt": "Visitantes, saiam pela\nporta dos fundos à esquerda{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "c35443b5",
+   "pt": "Ah, não\nTenho reunião às cinco\nDesculpa, preciso correr{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "3d12c1d8",
+   "pt": "Que lindo! O Yves e eu\nacabamos de nos olhar...\nMe deu um branco{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "7e52ae84",
+   "pt": "A opção amarela\nmuda o seu amor{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "167295e4",
+   "pt": "Ah, não!\nEsqueci o celular\nnuma mesa{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "64b9b051",
+   "pt": "Celular é coisa de\ntrabalho!\nVá buscar já{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "e336ca23",
+   "pt": "Desculpa, não posso ir junto\nTenho que voltar ao trabalho\nDepois eu agradeço, juro{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "6dae544b",
+   "pt": "É um saco...\nVocê me acompanha\naté em casa?{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "e7fdfda3",
+   "pt": "Mika ligou pro estúdio e\nme deu o número dela{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "b1aa6f8e",
+   "pt": "Desculpa mesmo.\nEu te pago algo{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "d5fc5de3",
+   "pt": "O celular foi entregue\nem segurança, afinal...{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "f3def243",
+   "pt": "Se você tivesse ido logo\nbuscar o celular, talvez\ntivesse um belo encontro...{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "346a1986",
+   "pt": "O amor se foi{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "5dba38d9",
+   "pt": "Que chatice!{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "f036f791",
+   "pt": "Ouvindo vozes{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "3d9cddfd",
+   "pt": "Já falei pra não\ndeixar gente assim\nentrar no set{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "6daa4d0c",
+   "pt": "Yves estava com seu celular...\nVocê falou{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "1ea3310f",
+   "pt": "É seu?{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "820c842f",
+   "pt": "\"Não ouvi nada.\"\nSe prometer isso,\neu devolvo{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "8a2ea624",
+   "pt": "Você assentiu e\npegou o celular{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "ef8776dc",
+   "pt": "Sim, decorei seu número.\nCumpra a promessa,\n{1B}C9s'il vous plait{1B}C1{1B}h0110?{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "b3d96082",
+   "pt": "Tremendo, conferi\no celular.{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "5a0c17cf",
+   "pt": "O papel de parede\nagora era o melhor\nsorriso do Yves!{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "4ff0dc05",
+   "pt": "E ele até piscou{05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "6897c4b5",
+   "pt": "Naomi e Chie parecem\nestar fofocando{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "b0583b02",
+   "pt": "Yves é tão lindo!\nQue sorriso fofo\nCompro as revistas!{05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "8cbe72f8",
+   "pt": "Dizem que às vezes ele\nfaz fotos em estúdios\npor aqui{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "d96391c6",
+   "pt": "Dizem que a segurança apertou\ne agora visitantes estão\ntotalmente proibidos{05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "89b5088f",
+   "pt": "Hã, sério?\nO que houve?{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "fbb74044",
+   "pt": "Depois de ouvir isso,\nolhei o celular disfarçando{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "0662a94d",
+   "pt": "Um sorriso de anjo ainda\nestá na minha tela...{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "47b6471b",
+   "pt": "O telefone toca!{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "b089ed95",
+   "pt": "{1B}C9Bonjour{1B}C1{1B}h0111,\nsabe quem sou?\nSou Yves Odier{05}{05}{05}"
+  },
+  {
+   "i": 126,
+   "src": "9a63a33d",
+   "pt": "Queria saber o que foi\nfeito da promessa{05}{05}{05}"
+  },
+  {
+   "i": 127,
+   "src": "51d62739",
+   "pt": "Vem comer comigo?\nVem, né?{05}{05}{05}"
+  },
+  {
+   "i": 128,
+   "src": "56e6826e",
+   "pt": "Mana!{05}{05}{05}"
+  },
+  {
+   "i": 129,
+   "src": "b5f90b7d",
+   "pt": "Fiquei sabendo\npelo estilista{05}{05}{05}"
+  },
+  {
+   "i": 130,
+   "src": "e60d897f",
+   "pt": "Mana, você é uma\nbaita empresária, hein!{05}{05}{05}"
+  },
+  {
+   "i": 131,
+   "src": "3abd857d",
+   "pt": "Curti o jantar com\no alegre Yves{05}{05}{05}"
+  },
+  {
+   "i": 132,
+   "src": "f2cba3e9",
+   "pt": "Você cumpriu a promessa,\nentão toma um presente!\nVai, abre{05}{05}{05}"
+  },
+  {
+   "i": 133,
+   "src": "ecd7251e",
+   "pt": "Yves me entregou\numa caixinha{05}{05}{05}"
+  },
+  {
+   "i": 134,
+   "src": "effb6c81",
+   "pt": "Com a insistência do Yves,\nabri a caixa--{05}{05}{05}"
+  },
+  {
+   "i": 136,
+   "src": "34438ee6",
+   "pt": "Haha...{05}{05}{05}"
+  },
+  {
+   "i": 137,
+   "src": "0aeaa3ea",
+   "pt": "Era uma cobra de susto...{05}{05}{05}"
+  },
+  {
+   "i": 138,
+   "src": "1f3453f3",
+   "pt": "Fiquei muito mais chocado\nquando você me ouviu!\nÉ isso que eu acho{05}{05}{05}"
+  },
+  {
+   "i": 139,
+   "src": "b1bf61da",
+   "pt": "Pra agradecer o susto,\nisto é por minha conta{05}{05}{05}"
+  },
+  {
+   "i": 140,
+   "src": "fe8a53a0",
+   "pt": "Curti uma refeição\ncom o alegre Yves{05}{05}{05}"
+  },
+  {
+   "i": 141,
+   "src": "2449a345",
+   "pt": "Chegou mensagem!{05}{05}{05}"
+  },
+  {
+   "i": 142,
+   "src": "ff3ee1df",
+   "pt": "\"Valeu por vir hoje.\nFoi ótimo conhecer\nvocê e sua mana!\"{05}{05}{05}"
+  },
+  {
+   "i": 143,
+   "src": "bd7ff6d5",
+   "pt": "\"Sua cara de susto...\nhehehe ()\nfoi tão fofa!\"{05}{05}{05}"
+  },
+  {
+   "i": 144,
+   "src": "94912416",
+   "pt": "\"Me diverti tanto\nque nem falei\"{05}{05}{05}"
+  },
+  {
+   "i": 145,
+   "src": "3bf5802c",
+   "pt": "\"Na verdade, se gritam\nnuma sessão de fotos,\nnão me concentro.\"{05}{05}{05}"
+  },
+  {
+   "i": 146,
+   "src": "d59718bf",
+   "pt": "\"Posso parecer relaxado, mas\nfoco em cada pose.\nDistração não dá!\"{05}{05}{05}"
+  },
+  {
+   "i": 147,
+   "src": "cecfea80",
+   "pt": "\"A gente se vê!\"{05}{05}{05}"
+  },
+  {
+   "i": 148,
+   "src": "d7957815",
+   "pt": "Você conheceu o Yves!\nDados dos homens atualizados{05}{05}{05}"
+  },
+  {
+   "i": 149,
+   "src": "feb7427e",
+   "pt": "O telefone toca{05}{05}{05}"
+  },
+  {
+   "i": 150,
+   "src": "c20041d5",
+   "pt": "{1B}C9Bonjour!{1B}C1{1B}h0111,\nsou eu, Yves Odier{05}{05}{05}"
+  },
+  {
+   "i": 151,
+   "src": "90b9e06d",
+   "pt": "{1B}C9Comment ca va{1B}C1{1B}h0017?{05}{05}{05}"
+  },
+  {
+   "i": 152,
+   "src": "09a766e6",
+   "pt": "Vem comer algo?\nTe espero no café\nà beira-mar.{05}{05}{05}"
+  },
+  {
+   "i": 153,
+   "src": "a8295833",
+   "pt": "Oi, que bom\nte ver{05}{05}{05}"
+  },
+  {
+   "i": 154,
+   "src": "49fecaf6",
+   "pt": "Ah, %s! Olá,\nvocês são amigas?{05}{05}{05}"
+  },
+  {
+   "i": 155,
+   "src": "c57a1734",
+   "pt": "Que coincidência!\nTe encontrar aqui.\nVocê está ótima hoje!{05}{05}{05}"
+  },
+  {
+   "i": 156,
+   "src": "97ca70f4",
+   "pt": "Fiquem à\nvontade.{05}{05}{05}"
+  },
+  {
+   "i": 157,
+   "src": "074a49dc",
+   "pt": "Ei, por que você e\naquele cara são tão íntimos?{05}{05}{05}"
+  },
+  {
+   "i": 158,
+   "src": "e01655d0",
+   "pt": "Estou cansado, vou embora.\n{1B}C9A bientot{1B}C1{1B}h0126!{05}{05}{05}"
+  },
+  {
+   "i": 159,
+   "src": "e617c1d1",
+   "pt": "Yves levantou de repente\ne foi embora sozinho{05}{05}{05}"
+  },
+  {
+   "i": 160,
+   "src": "feb7427e",
+   "pt": "O telefone toca{05}{05}{05}"
+  },
+  {
+   "i": 161,
+   "src": "48c1f084",
+   "pt": "E aí, mana!{05}{05}{05}"
+  },
+  {
+   "i": 162,
+   "src": "aa9b8083",
+   "pt": "Quer sair?\nNo parque, tá?{05}{05}{05}"
+  },
+  {
+   "i": 163,
+   "src": "eb94f3e9",
+   "pt": "Quando surgir\numa inicial,\nvá ao parque{05}{05}{05}"
+  },
+  {
+   "i": 164,
+   "src": "39834bca",
+   "pt": "Ei, vamos ver\numa peça hoje?{05}{05}{05}"
+  },
+  {
+   "i": 165,
+   "src": "5eefe863",
+   "pt": "Um grupo que\namo veio{05}{05}{05}"
+  },
+  {
+   "i": 166,
+   "src": "1791ea1e",
+   "pt": "A peça era um grande\nromance. Yves pareceu\nmuito comovido.{05}{05}{05}"
+  },
+  {
+   "i": 167,
+   "src": "1eba85c7",
+   "pt": "Valeu por sempre vir\ncomigo.\nToma, é pra você.{05}{05}{05}"
+  },
+  {
+   "i": 168,
+   "src": "56399f91",
+   "pt": "Yves disse isso e me\nestendeu uma caixinha.{05}{05}{05}"
+  },
+  {
+   "i": 169,
+   "src": "8e6b2ff4",
+   "pt": "Calma. Não repito\num truque{05}{05}{05}"
+  },
+  {
+   "i": 170,
+   "src": "265d6cd2",
+   "pt": "Abrindo a caixa--\ndentro havia um lindo\nfrasco de perfume.{05}{05}{05}"
+  },
+  {
+   "i": 171,
+   "src": "e16c3121",
+   "pt": "\"{1B}C9Je reviens{1B}C1{1B}h0013\",\num perfume feito pra você{05}{05}{05}"
+  },
+  {
+   "i": 172,
+   "src": "52ae78bc",
+   "pt": "Quer dizer \"nos vemos de novo\".\nAceita, por favor.{05}{05}{05}"
+  },
+  {
+   "i": 173,
+   "src": "cc8e2ccb",
+   "pt": "Ei, lembra aquele gato\nque deu em cima de\nvocê no café?{05}{05}{05}"
+  },
+  {
+   "i": 174,
+   "src": "7e52ae84",
+   "pt": "A opção amarela\nmuda o seu destino.{05}{05}{05}"
+  },
+  {
+   "i": 175,
+   "src": "e0f420cc",
+   "pt": "É seu?{05}{05}{05}"
+  },
+  {
+   "i": 176,
+   "src": "8ff1b869",
+   "pt": "É!\nO sr. Akira é meu\norgulho e alegria.{05}{05}{05}"
+  },
+  {
+   "i": 177,
+   "src": "f3ff8552",
+   "pt": "O qu... desculpa,\nvou indo...\nAté mais.{05}{05}{05}"
+  },
+  {
+   "i": 178,
+   "src": "bdc7973b",
+   "pt": "O laço com ele trincou{05}{05}{05}"
+  },
+  {
+   "i": 179,
+   "src": "4e04089d",
+   "pt": "Yves saiu e foi pra\ncasa sozinho.{05}{05}{05}"
+  },
+  {
+   "i": 180,
+   "src": "10856613",
+   "pt": "Não, não é isso!\nVocê está\nentendendo mal...{05}{05}{05}"
+  },
+  {
+   "i": 181,
+   "src": "47fada4f",
+   "pt": "Eu sabia que tinha algo.\nAquele cara não parecia\nbem um namorado{05}{05}{05}"
+  },
+  {
+   "i": 182,
+   "src": "4d1a9976",
+   "pt": "Um cara brincalhão ou mais\nnovo combinaria com\nalguém como eu{05}{05}{05}"
+  },
+  {
+   "i": 183,
+   "src": "f87342dc",
+   "pt": "Yves me contou que ama\natuar em peças{05}{05}{05}"
+  },
+  {
+   "i": 184,
+   "src": "4c57b95b",
+   "pt": "Ei, olha.\nUm dia quero ser ator{05}{05}{05}"
+  },
+  {
+   "i": 185,
+   "src": "be732133",
+   "pt": "Por isso faço aulas{05}{05}{05}"
+  },
+  {
+   "i": 186,
+   "src": "8ce83379",
+   "pt": "Minha mãe diz que o ator\nvive várias vidas,\ne que é maravilhoso{05}{05}{05}"
+  },
+  {
+   "i": 187,
+   "src": "4cf3dfd6",
+   "pt": "Uma atriz!{05}{05}{05}"
+  },
+  {
+   "i": 188,
+   "src": "91403e66",
+   "pt": "Quero ser modelo\ne ator--{05}{05}{05}"
+  },
+  {
+   "i": 189,
+   "src": "73b70c0a",
+   "pt": "Disse com olhar sonhador,\ne recitou falas da peça\nque acabamos de ver{05}{05}{05}"
+  },
+  {
+   "i": 190,
+   "src": "598d55d9",
+   "pt": "Não temo a morte.\nMas a vida sem você\nnão teria sentido...{05}{05}{05}"
+  },
+  {
+   "i": 191,
+   "src": "9a378119",
+   "pt": "Hehe...\nUm dia quero fazer\npapéis assim{05}{05}{05}"
+  },
+  {
+   "i": 192,
+   "src": "efa3d75d",
+   "pt": "Ah, minha professora de teatro\ndisse que, pra cena de amor,\no melhor é viver de verdade{05}{05}{05}"
+  },
+  {
+   "i": 193,
+   "src": "aca27be5",
+   "pt": "Então...\nPosso me apaixonar por você?{05}{05}{05}"
+  },
+  {
+   "i": 194,
+   "src": "aac95448",
+   "pt": "Claro?{05}{05}{05}"
+  },
+  {
+   "i": 195,
+   "src": "c4b10b32",
+   "pt": "Sim!\nMas você concorda\ntão fácil assim?{05}{05}{05}"
+  },
+  {
+   "i": 196,
+   "src": "c3330233",
+   "pt": "Pode acabar caindo\nno meu charme...\nHehehe...{05}{05}{05}"
+  },
+  {
+   "i": 197,
+   "src": "110674cd",
+   "pt": "Não quero que\nseja só um\nensaio...{05}{05}{05}"
+  },
+  {
+   "i": 198,
+   "src": "af6a01f1",
+   "pt": "Hehe...\nÉ verdade.\nMas verá!{05}{05}{05}"
+  },
+  {
+   "i": 199,
+   "src": "1e6d972e",
+   "pt": "Vou fazer você\nse apaixonar!{05}{05}{05}"
+  },
+  {
+   "i": 200,
+   "src": "ead30ee1",
+   "pt": "Ei, olha.\nUm dia quero ser ator{05}{05}{05}"
+  },
+  {
+   "i": 201,
+   "src": "020335aa",
+   "pt": "Por isso vivo\npraticando{05}{05}{05}"
+  },
+  {
+   "i": 202,
+   "src": "8ce83379",
+   "pt": "Minha mãe diz que ser\nator permite viver\nvárias vidas{05}{05}{05}"
+  },
+  {
+   "i": 203,
+   "src": "4cf3dfd6",
+   "pt": "Uma atriz!{05}{05}{05}"
+  },
+  {
+   "i": 204,
+   "src": "9a5dff2c",
+   "pt": "Naomi apareceu de repente{05}{05}{05}"
+  },
+  {
+   "i": 205,
+   "src": "767d7292",
+   "pt": "%s!\nP-por que você\nestá com o Yves?{05}{05}{05}"
+  },
+  {
+   "i": 206,
+   "src": "1bb11e77",
+   "pt": "Sou sua maior fã.\nSou a Naomi, a melhor\namiga dela{05}{05}{05}"
+  },
+  {
+   "i": 207,
+   "src": "62262683",
+   "pt": "Um autógrafo, vai!{05}{05}{05}"
+  },
+  {
+   "i": 208,
+   "src": "dd2b45cc",
+   "pt": "Por que nunca contou que\nconhece o Yves? Sua\negoísta!{05}{05}{05}"
+  },
+  {
+   "i": 209,
+   "src": "f64ac7f9",
+   "pt": "Melhor amiga?\nMuito prazer.\nSó um autógrafo?{05}{05}{05}"
+  },
+  {
+   "i": 210,
+   "src": "c9c7e8ea",
+   "pt": "Pode escrever também\nalgo pra minha\nNaomi?{05}{05}{05}"
+  },
+  {
+   "i": 211,
+   "src": "f95fe135",
+   "pt": "Vou guardar\npra sempre{05}{05}{05}"
+  },
+  {
+   "i": 212,
+   "src": "7273d943",
+   "pt": "Claro, mas em troca,\nme conte muito\nsobre ela, tá?{05}{05}{05}"
+  },
+  {
+   "i": 213,
+   "src": "df6b51c7",
+   "pt": "Claro.\nA qualquer hora e\nlugar, eu vou{05}{05}{05}"
+  },
+  {
+   "i": 214,
+   "src": "d31812d4",
+   "pt": "Cabelo loiro, demais!\nNunca vi loiro de\nverdade tão de perto{05}{05}{05}"
+  },
+  {
+   "i": 215,
+   "src": "f42c23e3",
+   "pt": "Naomi ficou radiante e\nnós três nos\ndivertimos muito{05}{05}{05}"
+  },
+  {
+   "i": 216,
+   "src": "feb7427e",
+   "pt": "O telefone toca{05}{05}{05}"
+  },
+  {
+   "i": 217,
+   "src": "182ff455",
+   "pt": "Vem ao parque?\nUm parque à noite é\nromântico, né?{05}{05}{05}"
+  },
+  {
+   "i": 218,
+   "src": "007ce0c5",
+   "pt": "Ugh...{05}{05}{05}"
+  },
+  {
+   "i": 219,
+   "src": "46543aa4",
+   "pt": "Yves desmaiou!{05}{05}{05}"
+  },
+  {
+   "i": 220,
+   "src": "d37892af",
+   "pt": "Corri e ajudei\no Yves a levantar{05}{05}{05}"
+  },
+  {
+   "i": 221,
+   "src": "8f181ba6",
+   "pt": "Ah...{05}{05}{05}"
+  },
+  {
+   "i": 222,
+   "src": "c9135d42",
+   "pt": "Mana...\nVocê de novo{05}{05}{05}"
+  },
+  {
+   "i": 223,
+   "src": "2d50cf07",
+   "pt": "Já que não posso ter você\nsó pra mim... andei pensando\nque quero morrer{05}{05}{05}"
+  },
+  {
+   "i": 224,
+   "src": "6777711e",
+   "pt": "Yves, exausto,\nme olhou nos olhos\ne sussurrou{05}{05}{05}"
+  },
+  {
+   "i": 225,
+   "src": "ee74df6d",
+   "pt": "O amor é eterno?{05}{05}{05}"
+  },
+  {
+   "i": 226,
+   "src": "f08ca1a9",
+   "pt": "Perdida nos olhos\ndo Yves, me vi\nassentindo{05}{05}{05}"
+  },
+  {
+   "i": 227,
+   "src": "3368ce49",
+   "pt": "Então, renda-se a mim...{05}{05}{05}"
+  },
+  {
+   "i": 228,
+   "src": "cd567117",
+   "pt": "Dito isso, Yves\nde repente...{05}{05}{05}"
+  },
+  {
+   "i": 230,
+   "src": "2118f2f2",
+   "pt": "avançou no meu pescoço!{05}{05}{05}"
+  },
+  {
+   "i": 232,
+   "src": "70923f0a",
+   "pt": "Hahahaha...{05}{05}{05}"
+  },
+  {
+   "i": 233,
+   "src": "47ddd2ba",
+   "pt": "Só um ensaio{05}{05}{05}"
+  },
+  {
+   "i": 234,
+   "src": "63a94ef9",
+   "pt": "Escuta essa!\nFiz teste pro grupo de teatro\ndos meus sonhos...{05}{05}{05}"
+  },
+  {
+   "i": 235,
+   "src": "478d14a9",
+   "pt": "E consegui o papel principal!{05}{05}{05}"
+  },
+  {
+   "i": 236,
+   "src": "f1501a1e",
+   "pt": "O herdeiro de\num vampiro que\nama uma humana{05}{05}{05}"
+  },
+  {
+   "i": 237,
+   "src": "dea25623",
+   "pt": "Doce amor, você deixou\nem meu coração uma marca\nque nunca se apaga{05}{05}{05}"
+  },
+  {
+   "i": 238,
+   "src": "adce91f3",
+   "pt": "Meu coração é só seu.\nQuero fazer você\nser toda minha...{05}{05}{05}"
+  },
+  {
+   "i": 239,
+   "src": "853e699c",
+   "pt": "E aí?\nDeu clima?{05}{05}{05}"
+  },
+  {
+   "i": 240,
+   "src": "6ff186b4",
+   "pt": "Hmm...{05}{05}{05}"
+  },
+  {
+   "i": 241,
+   "src": "33a0ffdf",
+   "pt": "Eu devia ter feito o\nteste antes...{05}{05}{05}"
+  },
+  {
+   "i": 242,
+   "src": "24a0c5b1",
+   "pt": "Yves falava de atuar tão\nfeliz que nós dois mal\nvimos o tempo passar...{05}{05}{05}"
+  },
+  {
+   "i": 243,
+   "src": "3b913daa",
+   "pt": "%s... O site de fãs\ndo Yves está sendo\natacado!{05}{05}{05}"
+  },
+  {
+   "i": 244,
+   "src": "996a8b42",
+   "pt": "Vou consolar Yves{05}{05}{05}"
+  },
+  {
+   "i": 245,
+   "src": "55d97ecc",
+   "pt": "Quando entrei no site do\nYves, estava lotado de\npostagens.{05}{05}{05}"
+  },
+  {
+   "i": 246,
+   "src": "ad0905b4",
+   "pt": "\"Na TV o Yves não\nparece nada com as\nfotos de revista!\"{05}{05}{05}"
+  },
+  {
+   "i": 247,
+   "src": "dc9ece73",
+   "pt": "\"Ele é meio metido...\"\n\"Fazendo um romance\"{05}{05}{05}"
+  },
+  {
+   "i": 248,
+   "src": "e7cbf0c5",
+   "pt": "\"Por que atuar com alguém\ncomo a {1B}C9Sayaka Minami{1B}C6{1B}h0114?\nQue burrice\"{05}{05}{05}"
+  },
+  {
+   "i": 249,
+   "src": "00b1bc7d",
+   "pt": "\"Ela devia ter ficado só\ncomo modelo.\"{05}{05}{05}"
+  },
+  {
+   "i": 250,
+   "src": "5a52ae77",
+   "pt": "Oi, mana.\nTe esperei{05}{05}{05}"
+  },
+  {
+   "i": 251,
+   "src": "f329efbc",
+   "pt": "O que foi? Está abatida...\nPor acaso você viu\nas {1B}C9críticas{1B}C1{1B}h0116?{05}{05}{05}"
+  },
+  {
+   "i": 252,
+   "src": "0a32f8c7",
+   "pt": "É por isso que está\ntão triste, né?\nNé não?{05}{05}{05}"
+  },
+  {
+   "i": 253,
+   "src": "3f9d9419",
+   "pt": "{1B}C9Merci beaucoup{1B}C1{1B}h0117\nVocê se preocupa\ncomigo, né?{05}{05}{05}"
+  },
+  {
+   "i": 254,
+   "src": "f364a612",
+   "pt": "Só não olhe coisa ruim.\nÉ tudo mundo {1B}C9virtual{1B}C1{1B}h0118{05}{05}{05}"
+  },
+  {
+   "i": 255,
+   "src": "7e52ae84",
+   "pt": "A opção amarela\nmuda o seu amor.{05}{05}{05}"
+  },
+  {
+   "i": 256,
+   "src": "b2a827be",
+   "pt": "{1B}C9Que sera sera{1B}C1{1B}h0119, o que for será.\nSe eu fizer um bom trabalho,\nvão entender{05}{05}{05}"
+  },
+  {
+   "i": 257,
+   "src": "c8185d45",
+   "pt": "É, não desista!\nContinue até\nconseguir!{05}{05}{05}"
+  },
+  {
+   "i": 258,
+   "src": "e10eecba",
+   "pt": "Obrigado por dizer isso.\nFico feliz. Com sua\ntorcida, eu consigo{05}{05}{05}"
+  },
+  {
+   "i": 259,
+   "src": "e6dedf52",
+   "pt": "Prometo,\nvou vencer como ator.{05}{05}{05}"
+  },
+  {
+   "i": 260,
+   "src": "b0e720a6",
+   "pt": "Mas... vou ficar um\ntempo sumido.{05}{05}{05}"
+  },
+  {
+   "i": 261,
+   "src": "343f52e4",
+   "pt": "Mas me espera.{05}{05}{05}"
+  },
+  {
+   "i": 262,
+   "src": "6c920b23",
+   "pt": "Yves me olhou\nmuito sério{05}{05}{05}"
+  },
+  {
+   "i": 263,
+   "src": "ec56ee76",
+   "pt": "Sem beijo...?\nVai me fazer esperar\naté vencer...{05}{05}{05}"
+  },
+  {
+   "i": 264,
+   "src": "8367bcc2",
+   "pt": "Yves me abraçou\ncom ternura{05}{05}{05}"
+  },
+  {
+   "i": 265,
+   "src": "6e05be04",
+   "pt": "{1B}C9Je t'aime{1B}C1{1B}h0112\nMeu amor{05}{05}{05}"
+  },
+  {
+   "i": 266,
+   "src": "45aebe65",
+   "pt": "{1B}C9Je t'adore{1B}C1{1B}h0013!{05}{05}{05}"
+  },
+  {
+   "i": 267,
+   "src": "063387c1",
+   "pt": "Yves me abraçou\ncom carinho e\nfoi embora{05}{05}{05}"
+  },
+  {
+   "i": 268,
+   "src": "8c3dc164",
+   "pt": "Crítica assusta...\nNão me veja até\neu vencer{05}{05}{05}"
+  },
+  {
+   "i": 269,
+   "src": "2643a71a",
+   "pt": "Não! Não e não!\nNão ligo pro que\nfalem disso{05}{05}{05}"
+  },
+  {
+   "i": 270,
+   "src": "d4163974",
+   "pt": "Juro que vou vencer\ncomo ator também.\nEntão retire o que disse{05}{05}{05}"
+  },
+  {
+   "i": 271,
+   "src": "2738cfe6",
+   "pt": "Jura de dedinho{05}{05}{05}"
+  },
+  {
+   "i": 272,
+   "src": "454e58cb",
+   "pt": "Yves pegou minha mão\ne juramos de dedinho{05}{05}{05}"
+  },
+  {
+   "i": 273,
+   "src": "e41d3254",
+   "pt": "Por que você não\ndiz logo que sim?{05}{05}{05}"
+  },
+  {
+   "i": 274,
+   "src": "dec72480",
+   "pt": "É sério... você não\nvai mesmo me ver?\nQue crueldade...{05}{05}{05}"
+  },
+  {
+   "i": 275,
+   "src": "26277e5b",
+   "pt": "{1B}C9Je t'adore{1B}C1{1B}h0013{05}{05}{05}"
+  },
+  {
+   "i": 276,
+   "src": "5d866e79",
+   "pt": "Yves murmurou isso\ne foi embora{05}{05}{05}"
+  }
+ ]
+}

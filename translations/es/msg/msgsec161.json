@@ -1,0 +1,480 @@
+{
+ "file": "msgsec161.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "864f4609",
+   "es": "Especial Nv3_Mirei 1.ª vez{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "a5701a52",
+   "es": "Uf, género barato...\nEn fin.{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "a0c06767",
+   "es": "¿Algo bueno en beis?\nEnséñamelo.{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "0be4b499",
+   "es": "Especial Nv3_Mirei 2.ª vez{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "dd5a9af1",
+   "es": "La cutrería de siempre...\nBueno, si hay un buen top,\nme lo llevo.{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "1f501721",
+   "es": "Especial Nv3_Ruri 1.ª vez{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "5ba95eb0",
+   "es": "Los del curro me\ninvitan a esquiar...\n¿Tienes abrigos?{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "a666df2a",
+   "es": "Especial Nv3_Ruri 2.ª vez{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "556607ae",
+   "es": "Una amiga del cole me invita\na unas aguas termales.\n¿Me enseñas pantalones?{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "95c59647",
+   "es": "Especial Nv3_Noriko 1.ª vez{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "1bb187a6",
+   "es": "En recepción, a veces el\nhijo del director me\nsaluda.{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "385c1cb3",
+   "es": "Tiene una educación tan\nfina, es un encanto.{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "3498afb1",
+   "es": "¡Quiero conquistarlo y\ndar el braguetazo!{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "00af5b0c",
+   "es": "Si me pongo guapa, ¿se\nfijará en mí algún día?{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "f879772e",
+   "es": "¿Me eliges una\nfalda de tubo?{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "835331a4",
+   "es": "Especial Nv3_Noriko 2.ª vez{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "699d5735",
+   "es": "Creo que hoy el hijo del\ndirector me ha mirado...\n¿Serán imaginaciones?{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "bbcf4655",
+   "es": "¿Tendré que verme más\nfemenina...?{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "5560cc07",
+   "es": "¿Algo con flores que\nme recomiendes?{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "6ad706a0",
+   "es": "Especial Nv3_Sara 1.ª vez{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "7357be8d",
+   "es": "¡Hola, qué tienda tan mona!\n¡Normal que Rick la\nelogiara en su artículo!{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "b562ce78",
+   "es": "Hoy tengo cita con mi\nprofesor, la primera\nen un mes.{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "20b77944",
+   "es": "En nuestras raras citas,\nintento ir muy femenina\npara él.{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "f55d65cd",
+   "es": "¿Tienes vestidos?{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "64c03004",
+   "es": "Especial Nv3_Sara 2.ª vez{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "48a65fb2",
+   "es": "Para que no me engañe,\nprocuro que tengamos cenas\nrománticas de vez en cuando.{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "a8194f44",
+   "es": "¿Vestidos de cóctel?{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "7b54b491",
+   "es": "Especial Nv3_Neon 1.ª vez{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "654ea9d8",
+   "es": "¡Hola! Soy peluquera\ncanina aquí cerca.{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "0a0bb389",
+   "es": "Después de arreglar perros,\nsuelo pasarme por aquí.{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "ee5fff91",
+   "es": "¿Tienes ropa interior?{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "8c807102",
+   "es": "Especial Nv3_Neon 2.ª vez{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "934d0889",
+   "es": "Ver perritos monos me pone\nde buen humor.{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "1cd52398",
+   "es": "Hoy quiero ropa interior,\nsi tienes...{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "6f219757",
+   "es": "Especial Nv3_Hitomi 2.ª vez{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "0743392b",
+   "es": "¡Ay, jefa!\n¡Cuánto tiempo!{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "018e1c54",
+   "es": "Últimamente mi local\nva mucho mejor...{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "9a93c11d",
+   "es": "Hasta salgo en la\ntele, así que debo\ncuidar lo que llevo.{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "7003121b",
+   "es": "¡Hoy quiero que me elijas\nun bolero de {1B}C9glamur{1B}C1{1B}h0276!{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "2ce340b3",
+   "es": "Especial Nv3_Tamaki 2.ª vez{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "cb0c9a9b",
+   "es": "Me alegro de verte.{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "1d5d3812",
+   "es": "¡Escucha! He abierto\nla farmacia de mis\nsueños...{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "c61795ac",
+   "es": "Y va muy bien, je, je...{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "d9d362d6",
+   "es": "¿Tienes zapatos a juego\ncon este look?{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "ceb241d2",
+   "es": "Especial Nv3_Manami 2.ª vez{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "e7634e38",
+   "es": "¡Seguimos a tope! Me han\nascendido a jefa de mesa.{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "ca1eb713",
+   "es": "Quiero vestir más como\nuna mujer adulta.\n¿Qué me recomiendas?{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "fb0bce6e",
+   "es": "Especial Nv4_Ange 1.ª vez{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "d7699d2c",
+   "es": "¡Oye! La ropa que compré aquí\nse ha descosido. ¿Qué clase\nde control hacéis?{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "6c052c07",
+   "es": "Lo siento mucho.\nTe la cambio ya.{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "ad2fae34",
+   "es": "Déjame revisarla.{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "27b54267",
+   "es": "¿Revisar? ¡¿Es que\nno te fías de la\nclienta?!{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "8836ca36",
+   "es": "...Jefa, es una {1B}C9quejica{1B}C1{1B}h0228\nde cuidado. ¡Hay que\nandar con ojo!{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "2045cf50",
+   "es": "Cuando la envolví, la\nrevisé con cuidado...{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "cc000617",
+   "es": "¿No se habrá\ndescosido después\nde ponérsela?{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "46904231",
+   "es": "...Puede ser.{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "34bfd34e",
+   "es": "Bueno. Ya la coserá mi\nayudante. Enséñame los\nvestidos largos.{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "c0a85edb",
+   "es": "Especial Nv4_Yoshino 1.ª vez{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "a8a1e3de",
+   "es": "Hola.\n¿Tienes tops?{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "70395302",
+   "es": "Especial Nv4_Yoshino 2.ª vez{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "7e9c7c49",
+   "es": "Hola, hoy traigo un\nregalo para la tienda.{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "a7ae2712",
+   "es": "Con mi marido de jefe nos\nllueven regalos.\n¡Comedlo fresco!{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "b7fa62fc",
+   "es": "Oh, gracias...\n¿Qué será?{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "11188262",
+   "es": "¡Anda, un melón de marca!\n¡Vale 15.000 yenes!\n¡Qué buena eres!{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "8d218153",
+   "es": "¡A la nevera!{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "b6bedd94",
+   "es": "Y ahora, ¿me eliges\nalgo?{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "0b9b35b2",
+   "es": "Especial Nv4_Yoshino 3.ª vez{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "c4487b36",
+   "es": "¡Hola!{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "57155cf8",
+   "es": "¡Sra. Yoshino,\nbienvenida!{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "8d6cefe7",
+   "es": "La mujer de uno de mis\nchicos me ha contado...{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "3cd9dc04",
+   "es": "Que la {1B}C9dueña{1B}C1{1B}h0005 de otra\ntienda te anda molestando,\n¿es verdad?{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "cb83022e",
+   "es": "¿Quieres que mis\nchicos se encarguen?{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "4c4a2af3",
+   "es": "¡¡Ay!!\nNo, no, para nada, ¡gracias\npor preocuparte!{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "be998af3",
+   "es": "De verdad, todo bien.\nNinguna tienda molesta,\n¡así que sí!{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "9a7b66b8",
+   "es": "Mmm, vale. Avísame si\npasa algo.{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "54865d36",
+   "es": "Venga, ¿algo que me\nsuba el ánimo?{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "d56fddf4",
+   "es": "Especial Nv4_Kanoko 1.ª vez{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "cf71f04b",
+   "es": "Eres como yo cuando\nera joven...{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "1c423d13",
+   "es": "Si mujeres como tú no se\nesfuerzan, el mundo no\nirá bien, ¿eh?{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "2667c17c",
+   "es": "¿Sabías que cuatro de\nlos siete ministros\nsuizos son mujeres?{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "ce568241",
+   "es": "Si mandan mujeres,\nno hay guerras.{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "5cbf1d41",
+   "es": "Nadie quiere que\nmaten a niños.{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "369f0e68",
+   "es": "Ay, perdona el rollo...\n¿Me enseñas ropa interior?{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "69cf6c49",
+   "es": "Especial Nv4_Kanoko 2.ª vez{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "24744e44",
+   "es": "Para mí, comprar es\ndarme un capricho.{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "54c0e913",
+   "es": "¡Cuanto más curro,\nmás compro!{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "517d96a4",
+   "es": "Si no gastamos, la\neconomía se para.{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "3b513973",
+   "es": "¿Y los hombres en qué\nse lo gastan?{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "2ae9df5d",
+   "es": "¡Copas, mujeres,\njuego, qué cutres!{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "da08f6b5",
+   "es": "Tengo un restaurante, no\npuedo quejarme de ellos.{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "18a6be52",
+   "es": "Así que me voy de compras\n¡por el bien de todos!{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "5369404a",
+   "es": "Enséñame tops chic,\n¿quieres?{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "bbb98ff1",
+   "es": "Especial Nv4_Kanoko 3.ª vez{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "f7b347b6",
+   "es": "En el restaurante atiendes\nsiempre en salas de tatami,\n¿no? Quiero volantes.{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "3cb9d916",
+   "es": "¿Tienes faldas?{05}{05}{05}"
+  }
+ ]
+}

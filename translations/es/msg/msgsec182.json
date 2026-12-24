@@ -1,0 +1,885 @@
+{
+ "file": "msgsec182.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "d63ec89e",
+   "es": "Invitación{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "f9254c3f",
+   "es": "Esta noche tienes reunión\ncon {1B}C9Tanic Innovation{1B}C6{1B}h0053{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "5b8eea31",
+   "es": "La esperábamos.\nPor aquí, por favor.{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "4b8e45ce",
+   "es": "Ohtani ha reservado la mesa\nde aquel rincón.{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "b5e54b98",
+   "es": "Ohtani esperaba en\nla mesa del rincón.{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "b3559382",
+   "es": "Gracias por venir. Tome\nalgo, por favor.{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "beaf52fa",
+   "es": "Ya sentada, Ohtani me ofreció\nuna copa con elegancia\nexquisita.{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "af512741",
+   "es": "La verdad, fui al colegio\ncon Yumiko Shima,\nde \"U&A\".{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "e665cef5",
+   "es": "Por ella conozco\ntambién a Suezou\nIda.{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "93319781",
+   "es": "Ohtani saca los papeles\ndel local y empieza a\nexplicar.{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "0b9fced4",
+   "es": "La veo ocupada, así que\nvamos al grano, si me\npermite...{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "89769138",
+   "es": "En Ginza y Aoyama salen\nbaratos locales ideales\npara usted.{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "0af96984",
+   "es": "Comprar o alquilar.\nLo mejor, no habrá\notra ocasión.{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "d765ae56",
+   "es": "Son de un {1B}C9fondo foráneo{1B}C1{1B}h0060 que\ndebe vender ya, por eso\nse lo presento.{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "7139d05a",
+   "es": "Basta una pequeña {1B}C9entrada{1B}C1{1B}h0061\ny un préstamo.{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "4df752f9",
+   "es": "Si lo solicita, puede pagar\nhasta fin del mes que viene.{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "f5f7d68d",
+   "es": "No, gracias.{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "5fc2653d",
+   "es": "Entiendo. Gracias por su\ntiempo, con lo ocupada que\nestá. Muchas gracias.{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "1d5f204d",
+   "es": "¡Qué decidida!{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "aaef0749",
+   "es": "Ya veré.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "15418ed2",
+   "es": "Gracias.{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "df711e0f",
+   "es": "Tras hablar del local,\nOhtani sacó una carpeta.{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "c029ff2b",
+   "es": "Los papeles detallaban una\n{1B}C9inversión{1B}C6{1B}h0064 inmobiliaria\nmayor.{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "1de065b4",
+   "es": "Compramos locales viejos y\nbaratos, filiales los reforman\ny los revendemos...{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "09af3cc8",
+   "es": "Nos quedamos negocios que\ndejan firmas extranjeras, los\nreflotamos o vendemos.{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "0d61f736",
+   "es": "Todo en {1B}C9efectivo{1B}C1{1B}h0062, así que el\n{1B}C9Margen{1B}C1{1B}h0090 es alto, número 1 en\n{1B}C9Satisfacción del cliente{1B}C1{1B}h0063.{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "18cc9046",
+   "es": "Aparte de esto, ¿tiene\nplanes de hacer alguna\n{1B}C9inversión{1B}C1{1B}h0064?{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "58dd4951",
+   "es": "Se recupera en 2\nsemanas a 7 meses.{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "0a1593b4",
+   "es": "El {1B}C9Retorno{1B}C1{1B}h0065 es del 20 al 50 %\nde su {1B}C9inversión{1B}C1{1B}h0064.{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "94767154",
+   "es": "¿Qué tal invertir en\nun activo estable?{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "3037ed33",
+   "es": "Invierto.{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "e065cf08",
+   "es": "Entiendo... Qué pena,\nun local tan bueno,\nes una lástima.{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "e9bf8e19",
+   "es": "Cuantías de 1 millón en\n1 millón. ¿Cuánto va\na invertir?{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "96dac44f",
+   "es": "Invierto 1 M.{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "ba6ddc3a",
+   "es": "Invierto 3 M.{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "0998feab",
+   "es": "Invierto 5 M.{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "62213833",
+   "es": "Entonces le entrego\nlos documentos...{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "c679e7d0",
+   "es": "Rellene los impresos y\nhaga el pago, cuando\nle venga bien.{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "067c98fe",
+   "es": "Ah, esto... Espero que\nsea de su agrado.{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "1b87eb0e",
+   "es": "Le dan una caja de\ndulces variados.{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "3a4a680b",
+   "es": "No, paso.{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "e065cf08",
+   "es": "Entiendo... Qué pena,\nun local tan bueno,\nes una lástima.{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "cac0fae4",
+   "es": "Gracias por hoy.\nSi veo uno bueno,\nla llamaré.{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "23d07831",
+   "es": "Metí 1 M de yenes en\n{1B}C9Inversión{1B}C6{1B}h0064.{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "a37c7350",
+   "es": "Metí 3 M de yenes en\n{1B}C9Inversión{1B}C6{1B}h0064.{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "0c2429d4",
+   "es": "Metí 5 M de yenes en\n{1B}C9Inversión{1B}C6{1B}h0064.{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "e06b218f",
+   "es": "Tutorial_Tendencias{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "3e23f244",
+   "es": "¡Ajá!\n%s%s{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "f1d3456e",
+   "es": "Tienes tienda, ¿no?\nEn la {1B}C9Academia{1B}C1{1B}h0001 te conocen.{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "885e34d0",
+   "es": "¡Eh, %s!{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "a10292ed",
+   "es": "He echado un ojo\na tu tienda...{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "1d33614c",
+   "es": "Fleming habló del\n{1B}C9Concepto{1B}C1{1B}h0147, ¿no?{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "9d0c3b5e",
+   "es": "¿Compras género pensando\nen tu {1B}C9Concepto{1B}C1{1B}h0147?{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "40759246",
+   "es": "Si tu tienda tiene un estilo\npropio, ¿puedes centrar a\ntu clientela?{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "9f69dc61",
+   "es": "Ya puedes hacer\n\"Compra de {1B}C9Concepto{1B}C6{1B}h0147\".{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "94371538",
+   "es": "Elige una marca favorita:\nel género será 70 % de ella\ny 30 % de otras.{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "f9141d94",
+   "es": "Puedes esperar clientas\na las que les guste ese\nestilo en tu tienda.{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "f00fa0ea",
+   "es": "Ah, y estudia bien la\n{1B}C9Tendencia{1B}C1{1B}h0243, ¿eh? ¡{1B}C9Estudio{1B}C1{1B}h0176!{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "b4224f76",
+   "es": "¡Con artículos de moda\nsubirán las ventas!{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "7009614e",
+   "es": "¿Haces bien el {1B}C9Estudio{1B}C1{1B}h0176\nde la {1B}C9Tendencia{1B}C1{1B}h0243?{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "b4224f76",
+   "es": "¡Con artículos de moda\nsubirán las ventas!{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "96c5dc2d",
+   "es": "Cuidado al\ncomprar.\n¡Adiós!{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "97779f8a",
+   "es": "Con \"Compra manual\" ya\npuedes comprar lo que va\nmarcado con estrella.{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "13dd1d29",
+   "es": "Aviso Academia 1{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "feb7427e",
+   "es": "Suena el teléfono{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "0e868342",
+   "es": "¡Eh! Dicen que el mes que\nviene hay parciales.{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "9858b9ed",
+   "es": "¿Estás estudiando en\nla {1B}C9Academia{1B}C1{1B}h0001?{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "e1d816f1",
+   "es": "¿Sabes qué? No pierdas con\nNaomi, ¿eh? Es de tu\nmisma carrera, ¿no?{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "92966af3",
+   "es": "Ponte a estudiar\nya en la\n{1B}C9Academia{1B}C6{1B}h0001, ¿eh?{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "66eefd20",
+   "es": "Aviso Academia 2{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "feb7427e",
+   "es": "Suena el teléfono{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "2f649ec5",
+   "es": "%s. Parciales el\nmes que viene.\n¿Estudias?{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "89f3badb",
+   "es": "El temario es durísimo,\n¿eh? Tengo que preguntar\nal profe...{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "92966af3",
+   "es": "Ponte a estudiar\nya en la\n{1B}C9Academia{1B}C6{1B}h0001, ¿eh?{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "82df7979",
+   "es": "Aviso Academia 3{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "feb7427e",
+   "es": "Suena el teléfono{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "0979a0c8",
+   "es": "Hola, señorita %s.\nLos parciales llegan...\n¿Recuerdas mi encargo?{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "a77b4759",
+   "es": "Para ser la mejor dama,\naprende y demuestra\nresultados, ¿entendido?{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "8f87b0f4",
+   "es": "Para acercarte a Fleming,\ndestaca entre las mejores\nen los finales.{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "bcd37fe9",
+   "es": "Eh, %s.\n¿Parciales en un mes?{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "d5ba4eee",
+   "es": "¿Estás estudiando en\nla {1B}C9Academia{1B}C1{1B}h0001?{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "b123dee4",
+   "es": "Mmm, quiero estudiar\nmucho y que Fleming me\nelogie, pero...{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "92966af3",
+   "es": "Ponte a estudiar\nya en la\n{1B}C9Academia{1B}C6{1B}h0001, ¿eh?{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "f195a7fa",
+   "es": "Aviso Academia 4{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "feb7427e",
+   "es": "Suena el teléfono{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "2bccd9a2",
+   "es": "%s.\nParciales el mes que\nviene, ¿lista?{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "c8132c11",
+   "es": "Cada año esto\nes un rollo.\nUf... Qué asco.{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "92966af3",
+   "es": "Ponte a estudiar\nya en la\n{1B}C9Academia{1B}C6{1B}h0001, ¿eh?{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "13dd1d29",
+   "es": "Aviso Academia 1{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "feb7427e",
+   "es": "Suena el teléfono{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "0e9b8918",
+   "es": "Eh, %s.\nFinales el mes que\nviene, ¿lista?{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "825daff2",
+   "es": "En la clase de Moda te\nayudo a adivinar lo que\ncae, ¡prometido!{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "92966af3",
+   "es": "Ponte a estudiar\nya en la\n{1B}C9Academia{1B}C6{1B}h0001, ¿eh?{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "66eefd20",
+   "es": "Aviso Academia 2{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "feb7427e",
+   "es": "Suena el teléfono{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "25781fed",
+   "es": "Ah, %s.\n¿Finales en un mes?{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "117e1206",
+   "es": "¡Quiero el próximo\n{1B}C9Búho{1B}C1{1B}h0245! Tengo que\nestudiar mucho...{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "92966af3",
+   "es": "Ponte a estudiar\nya en la\n{1B}C9Academia{1B}C6{1B}h0001, ¿eh?{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "82df7979",
+   "es": "Aviso Academia 3{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "feb7427e",
+   "es": "Suena el teléfono{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "44651ba5",
+   "es": "Hola, señorita %s.\nLos finales llegan...\n¿Recuerdas mi encargo?{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "a77b4759",
+   "es": "Para ser la mejor dama,\naprende y demuestra\nresultados, ¿entendido?{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "4d75d41c",
+   "es": "Para avanzar con Fleming,\nsaca un {1B}C9Búho{1B}C6{1B}h0245 en los\nfinales y destaca.{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "a1374cdc",
+   "es": "Eh, %s.\n¡Je, je, escucha!{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "f08b0b10",
+   "es": "¡Lista para el examen,\nlo tengo todo!\nEl {1B}C9Búho oro{1B}C1{1B}h0214 es mío{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "92966af3",
+   "es": "Ponte a estudiar\nya en la\n{1B}C9Academia{1B}C6{1B}h0001, ¿eh?{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "f195a7fa",
+   "es": "Aviso Academia 4{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "feb7427e",
+   "es": "Suena el teléfono{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "966e1ac7",
+   "es": "%s.\n¡Los próximos finales son\nel duelo definitivo!{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "f80aff7e",
+   "es": "Este es mi último examen en\nla {1B}C9Academia{1B}C1{1B}h0001, ¡así que\nvoy a estudiar a tope!{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "92966af3",
+   "es": "Ponte a estudiar\nya en la\n{1B}C9Academia{1B}C6{1B}h0001, ¿eh?{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "beaea1e2",
+   "es": "Regalo de Arisa 1{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "4e3ac0fc",
+   "es": "¡Llegó una caja de ropa!{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "07bb5d2f",
+   "es": "Dentro hay un lindo\nvestido rosa.{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "2449a345",
+   "es": "Llegó un mail.{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "a6c462c9",
+   "es": "Asunto: Para %s{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "b1bad46f",
+   "es": "\"¿Llegó el vestido?\nElegí un diseño que\nte favorece\".{05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "bbb28870",
+   "es": "\"El {1B}C9Business Award{1B}C1{1B}h0002 se\nacerca, ¿no? Seguro que\nganas el {1B}C9Bronze Award{1B}C1{1B}h0020\".{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "6476420b",
+   "es": "\"Llévalo cuando vayas\na la ceremonia.\nArisa\"{05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "1615e5db",
+   "es": "Recibido: Vestido Rose\n(rosa).{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "0ccacbb9",
+   "es": "Cámbiate en el tocador,\n\"{1B}C9Armario{1B}C6{1B}h0288\"{05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "eb5990d2",
+   "es": "Regalo de Arisa 2{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "4e3ac0fc",
+   "es": "¡Llegó una caja de ropa!{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "a7ea9dd3",
+   "es": "Dentro hay un lindo\nvestido celeste.{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "2449a345",
+   "es": "Llegó un mail.{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "413660aa",
+   "es": "Asunto: Tanto tiempo{05}{05}{05}"
+  },
+  {
+   "i": 126,
+   "src": "bb8c799e",
+   "es": "\"La ceremonia del\n{1B}C9Business Award{1B}C1{1B}h0002 está cerca.\n¿Qué tal?\".{05}{05}{05}"
+  },
+  {
+   "i": 127,
+   "src": "4c320ffa",
+   "es": "\"Para animarte te mando\notro vestido, distinto\ndel año pasado\".{05}{05}{05}"
+  },
+  {
+   "i": 128,
+   "src": "7b363778",
+   "es": "\"Lo llevarás en la ceremonia\ndel {1B}C9Silver Award{1B}C1{1B}h0022.\nQué ganas tengo\".{05}{05}{05}"
+  },
+  {
+   "i": 129,
+   "src": "aa8c8184",
+   "es": "\"Siempre velo por ti.\nArisa\"{05}{05}{05}"
+  },
+  {
+   "i": 130,
+   "src": "56220a13",
+   "es": "Recibido: Vestido\nRose (celeste).{05}{05}{05}"
+  },
+  {
+   "i": 131,
+   "src": "0ccacbb9",
+   "es": "Cámbiate en el tocador,\n\"{1B}C9Armario{1B}C6{1B}h0288\"{05}{05}{05}"
+  },
+  {
+   "i": 132,
+   "src": "c299e0a7",
+   "es": "Regalo de Arisa 3{05}{05}{05}"
+  },
+  {
+   "i": 133,
+   "src": "4e3ac0fc",
+   "es": "¡Llegó una caja de ropa!{05}{05}{05}"
+  },
+  {
+   "i": 134,
+   "src": "d84fff31",
+   "es": "Dentro hay un lindo\nvestido naranja.{05}{05}{05}"
+  },
+  {
+   "i": 135,
+   "src": "2449a345",
+   "es": "Llegó un mail.{05}{05}{05}"
+  },
+  {
+   "i": 136,
+   "src": "079c6a2b",
+   "es": "Asunto: Hermanita{05}{05}{05}"
+  },
+  {
+   "i": 137,
+   "src": "5590af72",
+   "es": "\"¡Este año se anuncia\nel {1B}C9Gold Award{1B}C1{1B}h0023!\".{05}{05}{05}"
+  },
+  {
+   "i": 138,
+   "src": "373c788d",
+   "es": "\"Ganarás.\n¡Mi hermanita!\n¡Irá bien!\".{05}{05}{05}"
+  },
+  {
+   "i": 139,
+   "src": "be04386f",
+   "es": "\"Un vestido que te sienta\nmuy bien. Póntelo en la\nceremonia. Arisa\"{05}{05}{05}"
+  },
+  {
+   "i": 140,
+   "src": "f58b7080",
+   "es": "Recibido: Vestido Rose\n(naranja).{05}{05}{05}"
+  },
+  {
+   "i": 141,
+   "src": "0ccacbb9",
+   "es": "Cámbiate en el tocador,\n\"{1B}C9Armario{1B}C6{1B}h0288\"{05}{05}{05}"
+  },
+  {
+   "i": 142,
+   "src": "dc42177d",
+   "es": "Regalo de Arisa 4{05}{05}{05}"
+  },
+  {
+   "i": 143,
+   "src": "4e3ac0fc",
+   "es": "¡Llegó una caja de ropa!{05}{05}{05}"
+  },
+  {
+   "i": 144,
+   "src": "d9e485d9",
+   "es": "Dentro hay un lindo\nvestido morado.{05}{05}{05}"
+  },
+  {
+   "i": 145,
+   "src": "2449a345",
+   "es": "Llegó un mail.{05}{05}{05}"
+  },
+  {
+   "i": 146,
+   "src": "a6c462c9",
+   "es": "Asunto: Para %s{05}{05}{05}"
+  },
+  {
+   "i": 147,
+   "src": "0537a27b",
+   "es": "\"La ceremonia ya\nestá cerca\".{05}{05}{05}"
+  },
+  {
+   "i": 148,
+   "src": "a3c685f4",
+   "es": "\"Has currado tanto, cree\nen tus sueños\".{05}{05}{05}"
+  },
+  {
+   "i": 149,
+   "src": "7aa5e008",
+   "es": "\"Un vestido especial y unos\npendientes de perla. Póntelos\nen la ceremonia. Arisa\"{05}{05}{05}"
+  },
+  {
+   "i": 150,
+   "src": "4475fd9e",
+   "es": "Recibido: Vestido sirena\nRose (morado) y pendientes\nde perla.{05}{05}{05}"
+  },
+  {
+   "i": 151,
+   "src": "0ccacbb9",
+   "es": "Cámbiate en el tocador,\n\"{1B}C9Armario{1B}C6{1B}h0288\"{05}{05}{05}"
+  },
+  {
+   "i": 152,
+   "src": "66c7b76f",
+   "es": "Bendición de Arisa 3{05}{05}{05}"
+  },
+  {
+   "i": 153,
+   "src": "2ab51f93",
+   "es": "Ha llegado\nun regalo.{05}{05}{05}"
+  },
+  {
+   "i": 154,
+   "src": "f0b7c45b",
+   "es": "Dentro, una {1B}C9pinza clac{1B}C6{1B}h0102\ncon lazos de colores.{05}{05}{05}"
+  },
+  {
+   "i": 155,
+   "src": "2449a345",
+   "es": "Llegó un mail.{05}{05}{05}"
+  },
+  {
+   "i": 156,
+   "src": "3cdf4982",
+   "es": "Asunto: ¡Felicidades, nivel 3!{05}{05}{05}"
+  },
+  {
+   "i": 157,
+   "src": "e498832d",
+   "es": "\"Como regalo de felicitación,\nte mando una {1B}C9pinza clac{1B}C1{1B}h0102\".{05}{05}{05}"
+  },
+  {
+   "i": 158,
+   "src": "69f0b6d7",
+   "es": "\"%s, ¡felicidades de\nverdad! ¡Cómo no!\".{05}{05}{05}"
+  },
+  {
+   "i": 159,
+   "src": "392f44c5",
+   "es": "\"Ahora trabajo en una\nfamosa {1B}C9boutique{1B}C1{1B}h0058\nque vende nivel 4\".{05}{05}{05}"
+  },
+  {
+   "i": 160,
+   "src": "a27091c8",
+   "es": "\"Gana también el {1B}C9Gold Award{1B}C1{1B}h0023\ny sé una tienda de nivel 4\".{05}{05}{05}"
+  },
+  {
+   "i": 161,
+   "src": "52f5ac4b",
+   "es": "\"Rezo siempre por tu\néxito.\nArisa\"{05}{05}{05}"
+  },
+  {
+   "i": 162,
+   "src": "8838ec71",
+   "es": "Recibidas: lazo circular\n{1B}C9pinza clac{1B}C6{1B}h0102\n(6 tipos).{05}{05}{05}"
+  },
+  {
+   "i": 163,
+   "src": "be49e8ea",
+   "es": "Póntelas en el tocador,\n\"{1B}C9Armario{1B}C6{1B}h0288\"{05}{05}{05}"
+  },
+  {
+   "i": 164,
+   "src": "9ce88777",
+   "es": "Bendición de Arisa 4{05}{05}{05}"
+  },
+  {
+   "i": 165,
+   "src": "2ab51f93",
+   "es": "Ha llegado\nun regalo.{05}{05}{05}"
+  },
+  {
+   "i": 166,
+   "src": "321630e5",
+   "es": "Dentro hay elegantes\npendientes de plata\ny oro.{05}{05}{05}"
+  },
+  {
+   "i": 167,
+   "src": "2449a345",
+   "es": "Llegó un mail.{05}{05}{05}"
+  },
+  {
+   "i": 168,
+   "src": "bc8fb9ea",
+   "es": "Asunto: Sigue así{05}{05}{05}"
+  },
+  {
+   "i": 169,
+   "src": "a0d67790",
+   "es": "\"¡Felicidades por subir al\nnivel 4!\nTe regalo unos pendientes\".{05}{05}{05}"
+  },
+  {
+   "i": 170,
+   "src": "daf79b61",
+   "es": "\"Tu tienda está dando que\nhablar en la red\".{05}{05}{05}"
+  },
+  {
+   "i": 171,
+   "src": "8beb774c",
+   "es": "\"Me va muy bien, soy\nencargada en la\n{1B}C9boutique{1B}C1{1B}h0058\".{05}{05}{05}"
+  },
+  {
+   "i": 172,
+   "src": "a7d2da24",
+   "es": "\"Supérame y gana el\n{1B}C9Platinum Award{1B}C1{1B}h0003\".{05}{05}{05}"
+  },
+  {
+   "i": 173,
+   "src": "eec5038f",
+   "es": "\"%s, la salud es tu\ncapital. Cuídate.\nArisa\"{05}{05}{05}"
+  },
+  {
+   "i": 174,
+   "src": "e8e1a934",
+   "es": "Recibido: pendientes\nelegantes (plata y oro).{05}{05}{05}"
+  },
+  {
+   "i": 175,
+   "src": "be49e8ea",
+   "es": "Póntelas en el tocador,\n\"{1B}C9Armario{1B}C6{1B}h0288\"{05}{05}{05}"
+  }
+ ]
+}

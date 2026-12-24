@@ -1,0 +1,285 @@
+{
+ "file": "msgsec129.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "c9ef238f",
+   "fr": "Café{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "fa789fef",
+   "fr": "{1B}C9Académie de mode{1B}C6{1B}h0018 --\nécole de commerce de mode réputée{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "a10dae90",
+   "fr": "En robe noire chic,\nje suis sortie.{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "ee4e4ab9",
+   "fr": "Un café à la main, je\nregardais les ventes\nen allant à l'école.{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "697b927e",
+   "fr": "Naomi & Leo 1{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "45b4581a",
+   "fr": "Finance{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "58be868f",
+   "fr": "Naomi & Leo 2{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "4d07868d",
+   "fr": "Naomi & Leo 4{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "5ddc7177",
+   "fr": "Naomi & Leo 5{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "4e1bdb71",
+   "fr": "Campus Leo 1{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "4e1bdb71",
+   "fr": "Campus Leo 1{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "4e1bdb71",
+   "fr": "Campus Leo 1{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "cce6577d",
+   "fr": "%s ! En voyant Leo au\nbasket, ses gestes n'ont\nrien à voir avec les autres.{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "4134ffac",
+   "fr": "Hé, de quoi\nvous parlez ?{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "d2014db2",
+   "fr": "Campus Leo 4{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "108daf3b",
+   "fr": "Critiques{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "21c0bc26",
+   "fr": "Tâche{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "66264346",
+   "fr": "Mannequin remplaçant{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "40ddfd1c",
+   "fr": "Rumeurs{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "67737ae1",
+   "fr": "Test d'assistante{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "e0e56df4",
+   "fr": "Avis des élèves{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "12b5be82",
+   "fr": "Après échec Leo 2{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "75341e49",
+   "fr": "Astuces Académie 1{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "b4d86e9b",
+   "fr": "Oh, bonjour.\nChie Ogawa.{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "1ee4a326",
+   "fr": "Tu es {1B}C9Gérante{1B}C1{1B}h0005 ?\nC'est vrai, ça ?{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "710d8cba",
+   "fr": "On l'a dit au cours\nde Fleming. C'est\nincroyable !{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "9c8edb82",
+   "fr": "Plein d'élèves en commerce\nveulent devenir {1B}C9Gérante{1B}C1{1B}h0005,\nil y en a beaucoup.{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "263f7739",
+   "fr": "Tu vas devenir\nl'idole de tout le\nmonde, hein ?{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "2c111146",
+   "fr": "Je t'appellerai %s,\nça te va ?\nEnchantée !{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "c3813000",
+   "fr": "Astuces Académie 2{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "f7f63f93",
+   "fr": "Hé, %s\nJe voulais te\ndemander.{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "dd9c00f4",
+   "fr": "Arisa \"%s\",\nta sœur ?{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "c07e78d9",
+   "fr": "Ah, hein ? Le même\nnom de famille, voilà.{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "4ad0a04a",
+   "fr": "À la bibliothèque, il y a\nles photos de tous les\nlauréats du {1B}C9Hibou{1B}C1{1B}h0245.{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "9bbfa49a",
+   "fr": "Ta sœur a eu le\n{1B}C9Hibou or{1B}C1{1B}h0214, non ?{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "c092ccea",
+   "fr": "Le {1B}C9Hibou{1B}C6{1B}h0245 a quatre types :\n{1B}C9Hibou bronze{1B}C6{1B}h0136, {1B}C9Hibou argent{1B}C6{1B}h0183,\n{1B}C9Hibou or{1B}C6{1B}h0214, {1B}C9Hibou diamant{1B}C6{1B}h0216.{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "9acd8328",
+   "fr": "1re année, en janvier :\n{1B}C9Hibou bronze{1B}C6{1B}h0136.{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "dc23ad54",
+   "fr": "Et on m'a dit que tu as gagné\nle {1B}C9Gold Award{1B}C1{1B}h0023 du\n{1B}C9Business Award{1B}C1{1B}h0002, hein ?{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "4c965cd1",
+   "fr": "Belle et parfaite, franchement.\nTu devrais bosser encore\nplus !{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "bd5da997",
+   "fr": "Je vise le\nPlatinum Award,\nalors ça ira !{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "05410cd5",
+   "fr": "Le {1B}C9Platinum Award{1B}C1{1B}h0003 ?\nAmbitieuse...{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "ee671df1",
+   "fr": "Tant mieux.\nFonce !{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "0302a50d",
+   "fr": "Hé ! Garde\ntout ton cran !{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "998453f0",
+   "fr": "Pour battre ta sœur, le\n{1B}C9Platinum Award{1B}C1{1B}h0003\nsuffit, non ?{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "163e54dc",
+   "fr": "Mais à l'{1B}C9Académie{1B}C1{1B}h0001, il faut aussi\nle {1B}C9Hibou diamant{1B}C1{1B}h0216.\nDonnons tout !{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "13bd36b2",
+   "fr": "Astuces Académie 3{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "deec4e00",
+   "fr": "Excuse-moi,\ntu es %s ?{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "ff1122ce",
+   "fr": "Serais-tu %s,\nla sœur\nd'Arisa ?{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "57a7a452",
+   "fr": "Je vois... Comme on a le\nmême nom de famille.{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "92916db9",
+   "fr": "À la bibliothèque, il y a\nles photos de tous les\nlauréats du {1B}C9Hibou{1B}C1{1B}h0245.{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "e88e5e70",
+   "fr": "Ta sœur Arisa y figure\naussi comme lauréate du\n{1B}C9Hibou or{1B}C1{1B}h0214.{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "c092ccea",
+   "fr": "Le {1B}C9Hibou{1B}C6{1B}h0245 a quatre types :\n{1B}C9Hibou bronze{1B}C6{1B}h0136, {1B}C9Hibou argent{1B}C6{1B}h0183,\n{1B}C9Hibou or{1B}C6{1B}h0214, {1B}C9Hibou diamant{1B}C6{1B}h0216.{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "9acd8328",
+   "fr": "1re année, en janvier :\n{1B}C9Hibou bronze{1B}C6{1B}h0136.{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "22597453",
+   "fr": "Pour le {1B}C9Gold Award{1B}C1{1B}h0023 du\n{1B}C9Business Award{1B}C1{1B}h0002, il faut\nde telles notes, paraît-il.{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "9228716a",
+   "fr": "Tu as une sœur formidable,\nça doit être dur pour\ntoi.{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "94830f2e",
+   "fr": "Oh là là...\nBon, excuse-moi.{05}{05}{05}"
+  }
+ ]
+}

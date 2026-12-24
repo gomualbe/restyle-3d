@@ -1,0 +1,660 @@
+{
+ "file": "msgsec030.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "9237ceb7",
+   "es": "■Folleto (NV1)\nFolletos con gancho\nque atraen clientas{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "ff4ba312",
+   "es": "■Folleto (NV2)\nFolletos con\nmucho estilo{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "f3f9abdd",
+   "es": "■Folleto (NV3)\nFolletos irresistibles\nque enamoran{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "9c4ceafe",
+   "es": "■Rebajas (NV1)\nPrecios amables que\naniman la tienda{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "007a8624",
+   "es": "■Rebajas (NV2)\nPrecios tentadores\nque llenan la tienda{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "b4526096",
+   "es": "■Rebajas (NV3)\n¡Precios increíbles\nque atraen multitudes!{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "e052c2c8",
+   "es": "■Anuncio (NV1)\nAnuncios de ofertas\nque te dan fama{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "26f2c568",
+   "es": "■Anuncio (NV2)\nAnuncios con estilo\nque suben tu fama{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "3ed68c3d",
+   "es": "■Anuncio (NV3)\n¡Anuncios nunca vistos\nque te hacen famosa!{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "2d6892b5",
+   "es": "■Rumor (NV1)\nBuena información\ny más habituales{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "f69277e2",
+   "es": "■Rumor (NV2)\nNoticias exclusivas\nque entusiasman{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "bfb66fea",
+   "es": "■Rumor (NV3)\nPalabras que\nconquistan habituales{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "61fd6925",
+   "es": "■Reforma\nRenueva la tienda\ncon otra decoración{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "ffd1d6d1",
+   "es": "- Más horario\n- Confianza KP +\n- Tiendas: ventas -{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "45f8e165",
+   "es": "- Belfam: ventas +\n- Menos horario\n- Confianza KP -{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "c12d9f50",
+   "es": "- Más horario\n- Confianza KP +\n- Tiendas: ventas --{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "13aca0ba",
+   "es": "- Belfam: ventas ++\n- Menos horario\n- Confianza KP -{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "d0f287b2",
+   "es": "- Más horario -\nConfianza KP + -\nTiendas: ventas ---{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "b41429a6",
+   "es": "- Belfam: ventas +++\n- Menos horario\n- Confianza KP -{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "af74c1bc",
+   "es": "- Rotación + -\nGanas + - Otras:\nventas -{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "9d87c517",
+   "es": "- Belfam: ventas +\n- Ganas de comprar -\n- Afluencia -{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "a7d83f12",
+   "es": "Rotación +\nGanas +\nOtras: ventas↓↓{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "85438cad",
+   "es": "- Belfam: ventas ++\n- Ganas de comprar -\n- Afluencia --{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "a99f7956",
+   "es": "Rotación +\nGanas +\nOtras: ventas↓↓↓{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "8fccbdd0",
+   "es": "- Belfam: ventas +++\n- Ganas de comprar -\n- Afluencia ---{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "4aa9e34f",
+   "es": "- Ganas +\n- Gente +\n{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "17d8e2b5",
+   "es": "- Belfam: ventas +\n- Afluencia -\n{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "f2712c41",
+   "es": "- Ganas ++\n- Gente ++\n{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "49deb25a",
+   "es": "- Belfam: ventas ++\n- Afluencia --\n{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "e7209ed9",
+   "es": "- Ganas +++\n- Gente +++\n{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "a03854f6",
+   "es": "- Belfam: ventas +++\n- Afluencia ---\n{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "2268e3b7",
+   "es": "Más habituales\nOtras: ventas↓\n{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "17d8e2b5",
+   "es": "- Belfam: ventas +\n- Afluencia -\n{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "d8e5efe9",
+   "es": "Más habituales\nOtras: ventas↓↓\n{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "49deb25a",
+   "es": "- Belfam: ventas ++\n- Afluencia --\n{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "6dd8bc88",
+   "es": "Más habituales\nOtras: ventas↓↓↓\n{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "a03854f6",
+   "es": "- Belfam: ventas +++\n- Afluencia ---\n{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "cdc99d7a",
+   "es": "- ¡La tienda sube de\nnivel!  {05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "f3e72e5b",
+   "es": "Pide a %s que haga\nbuzoneo para atraer\nclientas de lujo{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "8ba78bb6",
+   "es": "Pidamos a %s un\nbuzoneo para las\nnovedades{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "a1a9f01c",
+   "es": "Contacta con %s.\nPídele un folleto\npor correo.{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "48d4329b",
+   "es": "Bien, con %s\nanunciaré las rebajas.\n¡A dar lo mejor!{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "6f6206da",
+   "es": "¡Ay, %s! Quería\npedirte que anuncies\nlas rebajas de mañana...{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "cb80c13c",
+   "es": "¿%s para\nlas rebajas?\nNo está mal.{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "ce816ea7",
+   "es": "Que %s haga\nel anuncio.\n¡Qué ganas!{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "df3a5c0c",
+   "es": "¿%s? Te dejo\nel diseño del anuncio.\n¡Luce tu estilo!{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "148a8977",
+   "es": "¡Ya sé! %s para\nel anuncio...\n¡Que impacte!{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "3ea36ec8",
+   "es": "Contacta con %s.\n¡Que todo el mundo\nsepa de Belfam!{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "3700c537",
+   "es": "Cierto... Avisemos\na %s. No hay que\ndesperdiciar su tirón.{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "120c8c3f",
+   "es": "¿Llamo a %s?\n%s tiene\nmucho tirón.{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "746a12da",
+   "es": "¡Jefa! Parece que\nBelfam está\nmandando folletos.{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "1225ad9c",
+   "es": "¿No deberíamos\nhacer algo\nnosotras también?{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "746a12da",
+   "es": "¡Jefa! Parece que\nBelfam está\nmandando folletos.{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "1225ad9c",
+   "es": "¿No deberíamos\nhacer algo\nnosotras también?{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "746a12da",
+   "es": "¡Jefa! Parece que\nBelfam está\nmandando folletos.{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "1225ad9c",
+   "es": "¿No deberíamos\nhacer algo\nnosotras también?{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "fab9b456",
+   "es": "¡Jefa! ¡Parece que\nempiezan las\nrebajas de Belfam!{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "4565fdb2",
+   "es": "¡Nos van a quitar\ntoda la clientela!\n¡Haz algo!{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "fab9b456",
+   "es": "¡Jefa! ¡Parece que\nempiezan las\nrebajas de Belfam!{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "4565fdb2",
+   "es": "¡Nos van a quitar\ntoda la clientela!\n¡Haz algo!{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "fab9b456",
+   "es": "¡Jefa! Parece que\nBelfam empieza las\nrebajas pronto.{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "4565fdb2",
+   "es": "¡Así vas a perder\nclientas!\n¡Haz algo!{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "c2879a06",
+   "es": "Parece que Belfam\nva a lanzar\nun anuncio.{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "e6c5224f",
+   "es": "¿Hacemos otro\nnosotras?{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "c2879a06",
+   "es": "Parece que Belfam\nva a lanzar\nun anuncio.{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "e6c5224f",
+   "es": "¿Hacemos otro\nnosotras?{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "c2879a06",
+   "es": "Parece que Belfam\nva a lanzar\nun anuncio.{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "e6c5224f",
+   "es": "¿Hacemos otro\nnosotras?{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "73acda94",
+   "es": "Parece que Belfam\nquiere atraer a\nla clientela.{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "76de29f6",
+   "es": "¿No es mala idea\nquedarnos de brazos cruzados?{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "73acda94",
+   "es": "Parece que Belfam\nquiere atraer a\nla clientela.{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "76de29f6",
+   "es": "¿No es mala idea\nquedarnos de brazos cruzados?{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "73acda94",
+   "es": "Parece que Belfam\nquiere atraer a\nla clientela.{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "76de29f6",
+   "es": "¿No es mala idea\nquedarnos de brazos cruzados?{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "49167c41",
+   "es": "¡Parece que Belfam\nestá tramando algo!{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "b9b1afe2",
+   "es": "Podría afectarnos\na nosotras...{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "8c207fd1",
+   "es": "Vaya, no encuentro\na nadie a quien\npedir ayuda...{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "8c207fd1",
+   "es": "Vaya, no encuentro\na nadie a quien\npedir ayuda...{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "8bf1f921",
+   "es": "No encuentro a nadie que\nnos ayude a responder...\n¿Hacemos algo?{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "36365144",
+   "es": "Mmm... Tratan tan bien\nque empiezo\na dudar.{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "3283cc31",
+   "es": "Una dependienta de Belfam\nescuchó mis penas. ¡Ya\nestoy mejor!{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "36365144",
+   "es": "Mmm... Son tan atentas\nque mi corazón\nempieza a flaquear...{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "3283cc31",
+   "es": "Una dependienta de Belfam\nescuchó mis penas. ¡Ya\nestoy mejor!{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "36365144",
+   "es": "Mmm... Son tan atentas\nque mi corazón\nempieza a flaquear...{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "3283cc31",
+   "es": "Una dependienta de Belfam\nescuchó mis penas. ¡Ya\nestoy mejor!{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "36365144",
+   "es": "Mmm... Son tan atentas\nque mi corazón\nempieza a flaquear...{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "3283cc31",
+   "es": "Una dependienta de Belfam\nescuchó mis penas. ¡Ya\nestoy mejor!{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "36365144",
+   "es": "Mmm... Son tan atentas\nque mi corazón\nempieza a flaquear...{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "3283cc31",
+   "es": "Una dependienta de Belfam\nescuchó mis penas. ¡Ya\nestoy mejor!{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "36365144",
+   "es": "Mmm... Son tan atentas\nque mi corazón\nempieza a flaquear...{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "3283cc31",
+   "es": "Una dependienta de Belfam\nescuchó mis penas. ¡Ya\nestoy mejor!{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "36365144",
+   "es": "Mmm... Son tan atentas\nque mi corazón\nempieza a flaquear...{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "3283cc31",
+   "es": "Una dependienta de Belfam\nescuchó mis penas. ¡Ya\nestoy mejor!{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "36365144",
+   "es": "Mmm... Son tan atentas\nque mi corazón\nempieza a flaquear...{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "3283cc31",
+   "es": "Una dependienta de Belfam\nescuchó mis penas. ¡Ya\nestoy mejor!{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "36365144",
+   "es": "Mmm... Son tan atentas\nque mi corazón\nempieza a flaquear...{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "3283cc31",
+   "es": "Una dependienta de Belfam\nescuchó mis penas. ¡Ya\nestoy mejor!{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "36365144",
+   "es": "Mmm... Son tan atentas\nque mi corazón\nempieza a flaquear...{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "3283cc31",
+   "es": "Una dependienta de Belfam\nescuchó mis penas. ¡Ya\nestoy mejor!{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "36365144",
+   "es": "Mmm... Son tan atentas\nque mi corazón\nempieza a flaquear...{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "3283cc31",
+   "es": "Una dependienta de Belfam\nescuchó mis quejas.\n¡Qué gusto!{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "3cd4fb05",
+   "es": "¡Jajaja! Aún veo a esa\nniñita llorando\ncuando se fue %s...{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "ea80c34a",
+   "es": "Parece que %s\nempieza a dudar...\nEsos lazos humanos...{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "a56f5457",
+   "es": "¡Voy a\narrancar a %s\nde Fabulous!{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "028f6130",
+   "es": "¡Jefa!\n¡%s\nya duda!{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "35d5f908",
+   "es": "Así mis fans podrían\ndejar de seguirnos...\n¡Tengo que contactarlos!{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "028f6130",
+   "es": "¡Jefa!\n¡%s\nya duda!{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "bae60679",
+   "es": "Así mis fans podrían\ndejar de seguirnos...\n¡Necesito un plan!{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "028f6130",
+   "es": "¡Jefa!\n¡%s\nya duda!{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "bae60679",
+   "es": "Así mis fans podrían\ndejar de seguirnos...\n¡Necesito un plan!{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "36f5efbc",
+   "es": "Je, je, pedí a %s\nun buzoneo. A ver\ncómo ha ido...{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "734153a8",
+   "es": "Mm, pedí a %s\nanunciar unas rebajas.\nA ver cómo ha ido...{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "918b0eca",
+   "es": "¿Y qué tal ha ido\nel anuncio que\npedimos a %s?{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "2877d861",
+   "es": "Ha llegado un informe\ndel boca a boca\nde %s...{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "0041b663",
+   "es": "¡Yo también pedí a\n%s un buzoneo!{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "4ca7d1f7",
+   "es": "El efecto es...{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "da34ecff",
+   "es": "¡Yo también pedí a %s\nque anuncie rebajas!{05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "4ca7d1f7",
+   "es": "El efecto es...{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "d9b720e7",
+   "es": "¡Yo también pedí a\n%s un anuncio!{05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "4ca7d1f7",
+   "es": "El efecto es...{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "656b924d",
+   "es": "¡Yo también pedí a %s\nel boca a boca!{05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "4ca7d1f7",
+   "es": "A ver...{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "437301d8",
+   "es": "¡Ganó nuestra\npromoción!\n¡Buen trabajo!{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "0ad2dccb",
+   "es": "¡La estrategia de\nBelfam, anulada!{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "fbc17468",
+   "es": "Oh, no...\n¡Parece que su promoción\nha funcionado mejor!{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "1c5b79dd",
+   "es": "Nuestra promoción\nno ha servido de\nnada... ¡Qué pena!{05}{05}{05}"
+  },
+  {
+   "i": 126,
+   "src": "bec66447",
+   "es": "Mmm...\n¡Nos hemos\nanulado!{05}{05}{05}"
+  },
+  {
+   "i": 127,
+   "src": "929c6b72",
+   "es": "¡La próxima vez\nhará falta una\npromoción mejor!{05}{05}{05}"
+  },
+  {
+   "i": 128,
+   "src": "c43a0d0c",
+   "es": "...Vaya,\n¡menudo\nespectáculo!{05}{05}{05}"
+  },
+  {
+   "i": 129,
+   "src": "b395e199",
+   "es": "Muy fácil.\nAún verde, Meg{05}{05}{05}"
+  },
+  {
+   "i": 130,
+   "src": "db661c94",
+   "es": "Ya veo...\nDa igual.\nTengo un plan.{05}{05}{05}"
+  }
+ ]
+}

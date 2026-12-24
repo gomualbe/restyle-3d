@@ -14,8 +14,6 @@ namespace fab {
 
 enum class LauncherState { NeedDump, ChooseLanguage, Preparing, Ready, Running, Error, NeedCompiler };
 
-enum class Language { English, Italian, Japanese };
-
 enum class CommandKind { None, Prepare, Launch, Recompile };
 struct Command {
     CommandKind kind = CommandKind::None;
@@ -71,7 +69,7 @@ public:
     CommandKind active_command() const { return active_; }
 
     Command on_dump_chosen(const std::filesystem::path& rom);
-    Command on_language_choice(Language language);
+    Command on_language_choice(GameVariant language);
     // The language was changed in the settings: prepare that one straight away (no choice screen).
     Command on_language_changed();
     void on_progress(const Progress& p);
@@ -100,7 +98,7 @@ public:
 
 private:
     bool rom_present() const;
-    bool prepared() const;  // <data>/prepared-0.4.1 names the configured variant
+    bool prepared() const;  // <data>/prepared-0.4.5 names the configured variant
     bool save();
     Command advance();
     Command launch_command() const;

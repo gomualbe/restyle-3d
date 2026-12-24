@@ -1,0 +1,25 @@
+{
+ "file": "msgsec047.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "8556afda",
+   "es": "No hay fondos para\nesta promoción.{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "1f336596",
+   "es": "No es época para\nesta promoción.{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "560bad31",
+   "es": "No se puede hacer\nesta promoción.{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "9c8b60cd",
+   "es": "Ya se hizo este año,\nno se puede repetir.{05}{05}{05}"
+  }
+ ]
+}

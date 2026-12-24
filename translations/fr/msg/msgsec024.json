@@ -1,0 +1,570 @@
+{
+ "file": "msgsec024.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "e95410f5",
+   "fr": "Mode 1\nLes bases de la mode et\nles connaissances courantes{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "356dc6a9",
+   "fr": "Mode 2\nDécouvre les différents\nstyles de mode{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "110ee027",
+   "fr": "Mode 3\nTout sur les bases de la\ncouleur dans la mode{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "0254469c",
+   "fr": "Métier de la mode 1\nLes bases de la boutique et\nles termes clés pour\ntravailler dans la mode{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "d369b57c",
+   "fr": "Métier de la mode 2\nLes bases du commerce de la\nmode pour travailler\ndans le secteur{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "fe9cb630",
+   "fr": "Métier de la mode 3\nLes bases des tendances\npour travailler dans\nla mode{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "0f2ff5d8",
+   "fr": "Gérante 1\nLes bases du métier de\ngérante de boutique.{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "caf6e706",
+   "fr": "Gérante 2\nLe travail quotidien d'une\ngérante de boutique.{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "01671f30",
+   "fr": "Gérante 3\nPremiers pas de gérante : la\npromotion pour booster les\nventes de la boutique{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "8fff8889",
+   "fr": "Couleurs 1\nLes bases de la couleur,\nun élément clé\nde la mode{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "162d171d",
+   "fr": "Couleurs 2\nLes couleurs tendance et les\nbases de l'association des\ncouleurs{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "6f161893",
+   "fr": "Articles de mode 1\nDes articles comme les jupes\net les leggings, utilisés\ndans le métier{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "e1fe7d26",
+   "fr": "Articles de mode 2\nDes articles comme les hauts\net les robes, utilisés\ndans le métier{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "0991f891",
+   "fr": "Articles de mode 3\nLes matières courantes en\nmode, comme la soie et\nle cachemire{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "b5b0a6a3",
+   "fr": "Anecdotes mode 1\nDes anecdotes, comme\nl'origine de mots tels que\n\"dress shirt\"{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "8177505f",
+   "fr": "Anecdotes mode 2\nDes anecdotes, comme\nl'origine de termes de mode\nbien connus{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "97ba5fcf",
+   "fr": "Économie 1\nLes notions de base de\nl'économie expliquées\nclairement pour le commerce{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "6a3e9219",
+   "fr": "Économie 2\nUn guide simple sur les\nactions, pour être à l'aise.{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "b32b5f2b",
+   "fr": "Économie 3\nComment l'argent circule\ndans le monde, expliqué\nclairement{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "d135aa15",
+   "fr": "La finance facile\nC'est quoi, la finance ?\nUn guide pour débutantes{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "e8c957f8",
+   "fr": "Commerce 1\nLes termes de base\nindispensables pour réussir\ndans les affaires{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "42eb027b",
+   "fr": "Commerce 2\nDes termes de base, comme\nles règles du marketing,\nutiles en affaires{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "d4b7647f",
+   "fr": "États financiers\nQu'est-ce que les états\nfinanciers, documents clés ?\nPour débutantes{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "5df7d19a",
+   "fr": "Termes des états financiers\nLes bases des états\nfinanciers que tout\ndirigeant doit connaître{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "33b57bfa",
+   "fr": "Bilan 1\nLes bases du bilan, l'un\ndes états financiers\nessentiels{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "9cb3cf02",
+   "fr": "Bilan 2\nÀ l'intérieur du bilan...\nL'actif et le passif\nexpliqués simplement{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "0ed7ec50",
+   "fr": "Compte de résultat 1\nUne explication simple du\ncompte de résultat, un état\nfinancier essentiel{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "81709646",
+   "fr": "Compte de résultat 2\nLe sens des bénéfices\naffichés au compte de\nrésultat{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "5f6af999",
+   "fr": "Compte de résultat 3\nLe résultat d'exploitation,\nl'un des cinq résultats du\ncompte de résultat{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "7c5510ab",
+   "fr": "Compte de résultat 4\nMieux comprendre la marge\nbrute et le résultat\nd'exploitation{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "b36f835d",
+   "fr": "Compte de résultat 5\nRésumé des trois autres\nrésultats du compte de\nrésultat{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "119d36f8",
+   "fr": "Flux de trésorerie\nLes bases du tableau de flux\nde trésorerie, votre atout\ncontre la faillite{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "5b581275",
+   "fr": "Table à l'occidentale 1\nBien se servir des couverts\net autres bases du savoir-\nvivre à table{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "3fb13b1d",
+   "fr": "Table à l'occidentale 2\nLes bonnes manières et les\nusages simples pour dîner\nau restaurant{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "afe4ad79",
+   "fr": "Table à l'occidentale 3\nLes usages à table et des\nanecdotes sur la cuisine\noccidentale{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "6b9c3804",
+   "fr": "Table à l'occidentale 4\nLe vocabulaire du vin et les\nusages à suivre quand on\nboit du vin{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "473a6e06",
+   "fr": "Usages 1\nLes bases : marcher avec\ngrâce et saluer en\ns'inclinant correctement{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "04701af6",
+   "fr": "Usages 2\nÉtiquette des affaires :\néchanger des cartes et\nparler avec respect{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "b17a85e3",
+   "fr": "Table japonaise 1\nLes usages de base et les\nmots, comme l'emploi des\nbaguettes et des bols{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "0be5df80",
+   "fr": "Table japonaise 2\nLes erreurs avec les\nbaguettes à table,\navec des exemples{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "9ce897c0",
+   "fr": "Table japonaise 3\nLes usages de base pour\nsavourer divers plats\njaponais{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "e4783b34",
+   "fr": "Table japonaise 4\nLes plats japonais\ntraditionnels et les termes\nde cette cuisine{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "552d484e",
+   "fr": "Places en salle\nLes usages pour s'asseoir\nà l'intérieur{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "0cb7743d",
+   "fr": "Places en véhicule\nLes usages pour s'asseoir en\ntrain, en avion, etc.{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "b8fe87e3",
+   "fr": "Places d'affaires\nLes usages en salle\nde réception, de réunion,\ndans l'ascenseur, etc.{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "f077d155",
+   "fr": "Table chinoise 1\nLes usages de base et les\nmots, comme le plateau\ntournant et la cuillère{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "a6693565",
+   "fr": "Table chinoise 2\nLes interdits à table et les\nspécificités des cuisines\nrégionales chinoises{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "62e6da53",
+   "fr": "Usages des cérémonies\nLes convenances aux mariages,\nobsèques et autres\ncérémonies, tenue comprise{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "1a6d1f40",
+   "fr": "Vous ne pouvez pas encore\nsuivre ce cours{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "23d1af65",
+   "fr": "Ce cours n'est pas à l'examen\n{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "5b207e5f",
+   "fr": "Suivre ce cours ?\n{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "1deaf13f",
+   "fr": "Suivre le cours avant l'examen ?{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "1afe037d",
+   "fr": "Exact !{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "e06d12c1",
+   "fr": "Excellent !{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "b020a295",
+   "fr": "Magnifique...{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "67a95d64",
+   "fr": "Continuez comme ça{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "c54d0c8f",
+   "fr": "Une très bonne élève{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "23290c09",
+   "fr": "Vous voir progresser me ravit{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "628127aa",
+   "fr": "Oui !{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "8efa2035",
+   "fr": "Bien{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "d829a853",
+   "fr": "Faux !{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "e68efbba",
+   "fr": "Tu écoutais ?{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "54277707",
+   "fr": "Très décevant.{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "e03c3e52",
+   "fr": "Il faut réviser.{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "9e12e622",
+   "fr": "Hm... Vous en êtes vraiment\nsûre, de cette réponse ?{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "0b113ae5",
+   "fr": "Mode 1{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "6d1394fc",
+   "fr": "Mode 2{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "bfdb9669",
+   "fr": "Mode 3{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "dee46f11",
+   "fr": "Métier de la mode 1{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "ff4ebcab",
+   "fr": "Métier de la mode 2{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "27ddd389",
+   "fr": "Métier de la mode 3{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "49e0a0d2",
+   "fr": "Gérante 1{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "10cdea5c",
+   "fr": "Gérante 2{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "a6c6ac86",
+   "fr": "Gérante 3{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "1dc3342a",
+   "fr": "Couleurs 1{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "6caebd50",
+   "fr": "Couleurs 2{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "6db1d858",
+   "fr": "Articles de mode 1{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "3b4883dc",
+   "fr": "Articles de mode 2{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "8c0be783",
+   "fr": "Articles de mode 3{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "7c8c2b80",
+   "fr": "Anecdotes mode 1{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "4b933483",
+   "fr": "Anecdotes mode 2{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "6c00d8d6",
+   "fr": "Économie 1{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "eb35592f",
+   "fr": "Économie 2{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "45579e5a",
+   "fr": "Économie 3{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "13916bf0",
+   "fr": "La finance facile{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "30bf3f5a",
+   "fr": "Commerce 1{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "fdd73c88",
+   "fr": "Commerce 2{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "ce8a1059",
+   "fr": "États financiers{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "91c648b0",
+   "fr": "Termes comptables{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "e36b1a88",
+   "fr": "Bilan (B/S) 1{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "a33716a6",
+   "fr": "Bilan (B/S) 2{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "5aa4cd33",
+   "fr": "Résultat (P/L) 1{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "7002620d",
+   "fr": "Résultat (P/L) 2{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "d8b95ad2",
+   "fr": "Résultat (P/L) 3{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "3b5c42a6",
+   "fr": "Résultat (P/L) 4{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "b29d6274",
+   "fr": "Résultat (P/L) 5{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "8c99f4e0",
+   "fr": "Flux de trésorerie{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "c95282a1",
+   "fr": "Repas occidental 1{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "33620fae",
+   "fr": "Repas occidental 2{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "837b8c61",
+   "fr": "Repas occidental 3{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "3339de5c",
+   "fr": "Repas occidental 4{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "2c264501",
+   "fr": "Usages 1{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "32fd6432",
+   "fr": "Usages 2{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "a1ac4061",
+   "fr": "Repas japonais 1{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "54580e30",
+   "fr": "Repas japonais 2{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "8363b6d6",
+   "fr": "Repas japonais 3{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "0a8986ab",
+   "fr": "Repas japonais 4{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "b1107a79",
+   "fr": "Ordre des places{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "4ffed13d",
+   "fr": "Places en voiture{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "c1cff0d1",
+   "fr": "Places d'affaires{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "6fb86f74",
+   "fr": "Usages chinois 1{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "13576041",
+   "fr": "Usages chinois 2{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "5ba3355c",
+   "fr": "Cérémonies{05}{05}{05}"
+  }
+ ]
+}

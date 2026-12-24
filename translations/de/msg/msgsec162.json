@@ -1,0 +1,395 @@
+{
+ "file": "msgsec162.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "57986222",
+   "de": "Spezial Lv4_Ellie 1. Frage{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "0fdf1ffe",
+   "de": "Hast du schicke Hosen?{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "95172628",
+   "de": "Ich trage sie beim Date mit\neinem vom TV, also nicht zu\nsteif, bitte.{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "f0f3d686",
+   "de": "Spezial Lv4_Ellie 2. Frage{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "83c90323",
+   "de": "Dank des Outfits gab's\nKomplimente, und es läuft\nrichtig gut!{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "34e3336a",
+   "de": "Ich hab ein Date,\ndiesmal ein Anwalt...\nIch will glänzen!{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "05d670ce",
+   "de": "Spezial Lv4_Ellie 3. Frage{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "7f62de73",
+   "de": "Danke für neulich!\nDas Date war super,\naber ich hab schon wieder eins...{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "4e3fb689",
+   "de": "Auf zum nächsten Date...{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "bb7525d5",
+   "de": "Hä? Diesmal fünf Künstler,\ndie sich nicht begegnen\ndürfen. Stressig!{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "266ec75f",
+   "de": "Aber ich kauf mir was Schönes\nvon meinem Taschengeld!{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "7e844c3d",
+   "de": "Spezial Lv4_Sonia 1. Frage{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "08cf09f1",
+   "de": "Was zieh ich heute zum\nGruppendate an? Noch kein\nLohn, aber egal!{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "93c08bdf",
+   "de": "Spezial Lv4_Sonia 2. Frage{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "134ce7ae",
+   "de": "Das Gruppendate war super!{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "4f1113b6",
+   "de": "Mit dem Typen von\ndort esse ich jetzt\nwöchentlich.{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "6f5f5a1e",
+   "de": "Ich geh mit ihm ins Konzert,\nsuchst du mir Hosen aus?{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "faa5cb3d",
+   "de": "Spezial Lv4_Maria 1. Frage{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "f93d6a39",
+   "de": "George hat mir von\ndem Laden erzählt.\nHeh.{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "b101ba9e",
+   "de": "Hast du was {1B}C9Basic{1B}C1{1B}h0278es?{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "e0605014",
+   "de": "Spezial Lv4_Maria 2. Frage{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "c1867176",
+   "de": "Papa besucht mich im Hotel,\nda mach ich mich schick.{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "05158c1e",
+   "de": "Suchst du mir was aus?{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "34eee142",
+   "de": "Spezial Lv4_Cathy 1. Frage{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "2d263896",
+   "de": "Oh, was für schöne\nSachen...!{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "e1e1f87d",
+   "de": "Ich bin aus England\nhergezogen.{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "9056546a",
+   "de": "Ich möchte Sachen oder\nAccessoires mit Punkten.{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "883f95d3",
+   "de": "Spezial Lv4_Cathy 2. Frage{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "a958da69",
+   "de": "Hallo. Japan ist\nwunderschön.{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "480758e8",
+   "de": "Heute hätte ich gern was aus\nTweed, Kleidung oder\nAccessoires. Gibt's das?{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "5827f387",
+   "de": "Spezial Lv4_Rei 1. Frage{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "5e1fca55",
+   "de": "Die {1B}C9Auslage{1B}C1{1B}h0027 ist schön.\nHast du tolle Hosen?{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "9a6c8828",
+   "de": "Spezial Lv4_Rei 2. Frage{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "02d6d272",
+   "de": "Ich mache Diät. Was macht\nmich optisch schlanker?{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "2f6b680e",
+   "de": "Helle Kleidung.{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "5078e0df",
+   "de": "Hä? Die macht mich doch\ndicker!{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "0b0e7e56",
+   "de": "Äh, wenn du schlanker\nwirken willst, wie wär's\nmit dunklen Farben?{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "5bedebd7",
+   "de": "Bei Mustern wirken auch\nschmale Längsstreifen schick.{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "9020f6bd",
+   "de": "Hm, das könnte\ngehen.{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "d965dc0c",
+   "de": "Dunkle Kleidung.{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "f348ea39",
+   "de": "Ah ja... Die wirkt\ngleich straffer.{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "d7646e8c",
+   "de": "Danke, das hilft!\nDann kaufe ich\nauch was.{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "ee637e19",
+   "de": "Spezial Lv4_Haruka 1. Frage{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "7cb70e55",
+   "de": "Ah, gut!\nDu bist da.{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "143d608f",
+   "de": "Du studierst bei\nProfessor Fleming, oder?\nMan hat mich hergeschickt...{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "5df17612",
+   "de": "Ich hab wenig Zeit, um vier\nkommt Besuch. Suchst du mir\nschnell was aus?{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "a7b05375",
+   "de": "Spezial Lv4_Haruka 2. Frage{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "fe91cf47",
+   "de": "Heute hab ich wohl\nZeit. Also, ähm...{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "d3a7673c",
+   "de": "...Mail vom Büro.{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "fe54faed",
+   "de": "...Oh, noch ein\nBesuch um vier?\nWusste ich das?{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "995cd4cc",
+   "de": "Uff, so viel los... Aber 30\nMinuten hab ich noch. Suchst\ndu mir Hosen aus?{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "2a8732f0",
+   "de": "Spezial Lv4_Kyouko 1. Frage{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "ae40ae35",
+   "de": "Ich mache bald Urlaub in\nParis. Suchst du mir einen\nEinteiler aus?{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "5c56ab09",
+   "de": "Spezial Lv4_Kyouko 2. Frage{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "e05218d6",
+   "de": "Für die Reise auch\nein Top gegen\ndie Sonne.{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "14189750",
+   "de": "Zeigst du mir was?{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "49f79869",
+   "de": "Spezial Lv4_Sachiko 1. Frage{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "f72185a9",
+   "de": "Hey, alles gut?{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "a9129238",
+   "de": "Ich hab den Laden\neiner Kommilitonin\nempfohlen. Hilf ihr!{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "7b3341e2",
+   "de": "Heh, kein Wunder, dass Jin\nden Laden empfohlen hat...{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "8d4ca537",
+   "de": "Die {1B}C9Präsentation{1B}C1{1B}h0235 ist voller\n{1B}C9VIPs{1B}C1{1B}h0168.{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "534de9f9",
+   "de": "Ich muss auch auf die\nSchuhe achten. Suchst\ndu mir welche aus?{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "b77a6542",
+   "de": "Spezial Lv4_Sachiko 2. Frage{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "11bf8309",
+   "de": "Zeigst du mir heute Hosen?{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "270bf785",
+   "de": "Spezial Lv4_Lisa 1. Frage{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "be4095cb",
+   "de": "Ich bin zum\nFußball geladen,\nalso nach Spanien!{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "d78079bf",
+   "de": "Hä? Im Heimatland\nzuschauen ist doch\nnormal, oder?{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "a2a0355e",
+   "de": "Findest du Unterwäsche?{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "44eff030",
+   "de": "Spezial Lv4_Lisa 2. Frage{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "d42103be",
+   "de": "Ich gebe eine Party zu Hause.{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "f0fc1528",
+   "de": "Suchst du mir einen Einteiler?\nNicht zu schick, sonst wirkt\ner billig.{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "1cc5839f",
+   "de": "Spezial Lv4_Akiho 2. Frage{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "f227fd1d",
+   "de": "Hehe, auch hier hat sich\ndie Stimmung verändert...{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "71690246",
+   "de": "Als ich neu in der Stadt war,\nkam ich oft. Ich werde\nwieder Stammkundin.{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "6e758fb7",
+   "de": "Ich hab geheiratet! Mein Mann\nwar in meinem schicken Outfit\nsofort hin und weg...{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "d04fc25e",
+   "de": "Das hier trug ich, und du\nwarst mein Liebesengel,\nChefin.{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "33e3fd54",
+   "de": "Suchst du mir was,\ndas mir steht?{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "6db29203",
+   "de": "Ach, der Preis ist egal.\nMein Mann sagt, ich darf\nkaufen, was ich will.{05}{05}{05}"
+  }
+ ]
+}

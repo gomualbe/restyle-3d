@@ -1,0 +1,570 @@
+{
+ "file": "msgsec024.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "e95410f5",
+   "pt": "Moda 1\nAprenda o básico da moda\ne o que todos devem saber{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "356dc6a9",
+   "pt": "Moda 2\nConheça os diferentes\nestilos da moda{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "110ee027",
+   "pt": "Moda 3\nAprenda tudo sobre o\nbásico das cores na moda{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "0254469c",
+   "pt": "Ramo de roupas 1\nAprenda o básico de loja e os\ntermos da moda para\ntrabalhar no ramo{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "d369b57c",
+   "pt": "Ramo de roupas 2\nAprenda o básico de Negócios\nda Moda para trabalhar\nno ramo{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "fe9cb630",
+   "pt": "Ramo de roupas 3\nAprenda o básico das\ntendências para trabalhar\nno ramo da moda{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "0f2ff5d8",
+   "pt": "Dona de loja 1\nAprenda o básico de ser\ndona de uma loja.{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "caf6e706",
+   "pt": "Dona de loja 2\nConheça o dia a dia de\numa dona de loja.{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "01671f30",
+   "pt": "Dona de loja 3\nPara donas de loja: o básico\nde promoção para aumentar\nas vendas{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "8fff8889",
+   "pt": "Coordenação de cores 1\nAprenda o básico das cores,\num dos pontos-chave\nda moda{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "162d171d",
+   "pt": "Coordenação de cores 2\nConheça as tendências de cor\nna moda e o básico de\ncombinar cores{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "6f161893",
+   "pt": "Peças de moda 1\nConheça peças como saias e\nleggings usadas\nno ramo{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "e1fe7d26",
+   "pt": "Peças de moda 2\nConheça peças como blusas\ne vestidos usadas\nno ramo{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "0991f891",
+   "pt": "Peças de moda 3\nConheça tecidos comuns\nda moda, como seda e\ncaxemira{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "b5b0a6a3",
+   "pt": "Curiosidades da moda 1\nFatos divertidos, como a\norigem de expressões como\n\"camisa social\"{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "8177505f",
+   "pt": "Curiosidades da moda 2\nFatos divertidos, como a\norigem de termos famosos\nda moda{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "97ba5fcf",
+   "pt": "Economia 1\nConceitos básicos de\neconomia explicados para\najudar nos negócios{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "6a3e9219",
+   "pt": "Economia 2\nUm guia simples de ações para\nnão se apertar nos negócios.{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "b32b5f2b",
+   "pt": "Economia 3\nComo o dinheiro circula no\nmundo, explicado para ajudar\nnos negócios{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "d135aa15",
+   "pt": "Finanças fácil\nO que são finanças, afinal?\nUm guia para\niniciantes{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "e8c957f8",
+   "pt": "Negócios 1\nAprenda termos básicos,\nessenciais para vencer\nno mundo dos negócios{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "42eb027b",
+   "pt": "Negócios 2\nTermos básicos, como regras\nde marketing, que ajudam\nnos negócios{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "d4b7647f",
+   "pt": "Demonstrativos financeiros\nO que são esses documentos-\nchave da empresa?\nExplicado para iniciantes{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "5df7d19a",
+   "pt": "Termos financeiros\nO básico dos demonstrativos\nque todo profissional\ndeveria conhecer{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "33b57bfa",
+   "pt": "Balanço patrimonial 1\nO básico do balanço, um dos\nprincipais demonstrativos\nfinanceiros{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "9cb3cf02",
+   "pt": "Balanço patrimonial 2\nPor dentro do balanço...\nAtivo e passivo explicados\nde forma simples{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "0ed7ec50",
+   "pt": "Demonstr. de resultados 1\nExplicação simples da DRE,\num dos principais\ndemonstrativos{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "81709646",
+   "pt": "Demonstr. de resultados 2\nO significado dos lucros que\naparecem na DRE, explicado\nde forma simples{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "5f6af999",
+   "pt": "Demonstr. de resultados 3\nConheça o lucro operacional,\num dos cinco lucros\nque a DRE mostra{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "7c5510ab",
+   "pt": "Demonstr. de resultados 4\nEntenda melhor o lucro\nbruto e o lucro\noperacional{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "b36f835d",
+   "pt": "Demonstr. de resultados 5\nResumo dos outros três\nlucros que aparecem\nna DRE{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "119d36f8",
+   "pt": "Fluxo de caixa\nO básico do fluxo de caixa,\nsua carta na manga\ncontra a falência{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "5b581275",
+   "pt": "Jantar ocidental 1\nO uso correto de garfo e\nfaca e outras regras\nbásicas à mesa{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "3fb13b1d",
+   "pt": "Jantar ocidental 2\nBoas maneiras e etiqueta\nsimples para comer em\nrestaurantes{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "afe4ad79",
+   "pt": "Jantar ocidental 3\nEtiqueta à mesa e curiosidades\nda cozinha\nocidental{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "6b9c3804",
+   "pt": "Jantar ocidental 4\nTermos de vinho e a etiqueta\nbásica para beber\nvinho{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "473a6e06",
+   "pt": "Etiqueta 1\nAprenda o básico: andar com\nelegância e o jeito certo de\nfazer reverência{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "04701af6",
+   "pt": "Etiqueta 2\nEtiqueta profissional: troca\nde cartões e formas\nde tratamento{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "b17a85e3",
+   "pt": "Jantar japonês 1\nEtiqueta básica e termos,\ncomo usar hashi e\ntigelas{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "0be5df80",
+   "pt": "Jantar japonês 2\nErros com o hashi na\nmesa japonesa, com\nexemplos{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "9ce897c0",
+   "pt": "Jantar japonês 3\nA etiqueta básica para\napreciar vários pratos\njaponeses{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "e4783b34",
+   "pt": "Jantar japonês 4\nPratos tradicionais do Japão\ne termos especiais da\ncozinha japonesa{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "552d484e",
+   "pt": "Lugares na sala\nA etiqueta dos assentos\nem ambientes internos{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "0cb7743d",
+   "pt": "Lugares em veículos\nA etiqueta dos assentos em\ntrens, aviões etc.{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "b8fe87e3",
+   "pt": "Lugares no trabalho\nA etiqueta dos lugares em\nsalas de reunião e visita,\nelevadores e mais{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "f077d155",
+   "pt": "Jantar chinês 1\nEtiqueta básica e termos, como\nusar o prato giratório e a\ncolher de sopa{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "a6693565",
+   "pt": "Jantar chinês 2\nTabus à mesa e as marcas\ndos pratos regionais\nda China{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "62e6da53",
+   "pt": "Etiqueta em cerimônias\nA etiqueta certa em\ncasamentos, velórios etc.,\ninclusive no traje{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "1a6d1f40",
+   "pt": "Você ainda não pode\nfazer esta aula{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "23d1af65",
+   "pt": "Esta aula não cai na prova\n{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "5b207e5f",
+   "pt": "Fazer esta aula?\n{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "1deaf13f",
+   "pt": "Ver a aula antes da prova?{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "1afe037d",
+   "pt": "Certo!{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "e06d12c1",
+   "pt": "Excelente!{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "b020a295",
+   "pt": "Maravilha...{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "67a95d64",
+   "pt": "Continue assim{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "c54d0c8f",
+   "pt": "Ótima aluna{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "23290c09",
+   "pt": "Que alegria ver você crescer{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "628127aa",
+   "pt": "Isso!{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "8efa2035",
+   "pt": "OK{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "d829a853",
+   "pt": "Errado!{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "e68efbba",
+   "pt": "Estava ouvindo?{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "54277707",
+   "pt": "Que pena.{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "e03c3e52",
+   "pt": "Hora de revisar.{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "9e12e622",
+   "pt": "Hm... Tem certeza de que\né essa a sua resposta?{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "0b113ae5",
+   "pt": "Moda 1{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "6d1394fc",
+   "pt": "Moda 2{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "bfdb9669",
+   "pt": "Moda 3{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "dee46f11",
+   "pt": "Ramo de roupas 1{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "ff4ebcab",
+   "pt": "Ramo de roupas 2{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "27ddd389",
+   "pt": "Ramo de roupas 3{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "49e0a0d2",
+   "pt": "Dona de loja 1{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "10cdea5c",
+   "pt": "Dona de loja 2{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "a6c6ac86",
+   "pt": "Dona de loja 3{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "1dc3342a",
+   "pt": "Coordenação de cores 1{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "6caebd50",
+   "pt": "Coordenação de cores 2{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "6db1d858",
+   "pt": "Peças de moda 1{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "3b4883dc",
+   "pt": "Peças de moda 2{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "8c0be783",
+   "pt": "Peças de moda 3{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "7c8c2b80",
+   "pt": "Curiosidades 1{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "4b933483",
+   "pt": "Curiosidades 2{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "6c00d8d6",
+   "pt": "Economia 1{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "eb35592f",
+   "pt": "Economia 2{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "45579e5a",
+   "pt": "Economia 3{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "13916bf0",
+   "pt": "Finanças fácil{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "30bf3f5a",
+   "pt": "Negócios 1{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "fdd73c88",
+   "pt": "Negócios 2{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "ce8a1059",
+   "pt": "Demonstrativos{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "91c648b0",
+   "pt": "Termos financeiros{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "e36b1a88",
+   "pt": "Balanço patrimonial 1{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "a33716a6",
+   "pt": "Balanço patrimonial 2{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "5aa4cd33",
+   "pt": "DRE 1{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "7002620d",
+   "pt": "DRE 2{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "d8b95ad2",
+   "pt": "DRE 3{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "3b5c42a6",
+   "pt": "DRE 4{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "b29d6274",
+   "pt": "DRE 5{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "8c99f4e0",
+   "pt": "Fluxo de caixa{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "c95282a1",
+   "pt": "Etiqueta à mesa 1{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "33620fae",
+   "pt": "Etiqueta à mesa 2{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "837b8c61",
+   "pt": "Etiqueta à mesa 3{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "3339de5c",
+   "pt": "Mesa ocidental 4{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "2c264501",
+   "pt": "Etiqueta 1{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "32fd6432",
+   "pt": "Etiqueta 2{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "a1ac4061",
+   "pt": "Refeições 1{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "54580e30",
+   "pt": "Refeições 2{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "8363b6d6",
+   "pt": "Refeições 3{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "0a8986ab",
+   "pt": "Refeições 4{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "b1107a79",
+   "pt": "Ordem dos lugares{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "4ffed13d",
+   "pt": "Lugares no carro{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "c1cff0d1",
+   "pt": "Lugares no trabalho{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "6fb86f74",
+   "pt": "Etiqueta chinesa 1{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "13576041",
+   "pt": "Etiqueta chinesa 2{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "5ba3355c",
+   "pt": "Cerimônias{05}{05}{05}"
+  }
+ ]
+}

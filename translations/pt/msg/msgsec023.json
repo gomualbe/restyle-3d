@@ -1,0 +1,150 @@
+{
+ "file": "msgsec023.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "f059162c",
+   "pt": "O estoque está cheio!\nNão dá para comprar\nmais peças novas.{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "fbd637bc",
+   "pt": "Gastou {02}- e comprou\n{02}( tipos, {02}) peças.{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "07ce0108",
+   "pt": "Precisa de ao menos\n{02}- para compra auto.{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "f84ee236",
+   "pt": "Comprar peças a {02}- cada?\nTem certeza?{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "86d287d4",
+   "pt": "Você ainda não comprou o\nbastante. Ir pra casa?{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "0c9e7fa2",
+   "pt": "Comprou\n{02}{14}d{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "a58c9e09",
+   "pt": "O depósito está cheio!\nNão dá para comprar peças\nque não estão no estoque.{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "4bb93dbc",
+   "pt": "Não cabe mais {02}{14}d\nno depósito.{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "af65ac25",
+   "pt": "Verba curta{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "05aada17",
+   "pt": "Não dá para comprar sem\nverba suficiente para as\ncontas do fim do mês.{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "e1e5e778",
+   "pt": "Comprar peças a {02}- cada,\nfocando nas marcas escolhidas?{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "113bd383",
+   "pt": "A Panther apresenta as\ntendências da estação!\nVenha conferir!{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "a0a669b3",
+   "pt": "As novidades da Mode C\nvão fazer sucesso!\nNão perca!{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "2465531c",
+   "pt": "A Happy Rose acaba de\nreceber os hits da estação!\nVisite a gente!{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "6cf5e728",
+   "pt": "A Cool Step já tem as\ntendências da estação!\nVenha nos visitar!{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "84171043",
+   "pt": "A Urban está com as peças\nmais quentes do momento.\nPor ordem de chegada{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "5240b17f",
+   "pt": "A Basic Tone anuncia as\ntendências da estação!\nVocê vai adorar!{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "600177ea",
+   "pt": "A Sweet Bell trouxe peças\nbem na moda!\nVisite a nossa loja!{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "ea4c2687",
+   "pt": "Novidade da Lotus!\nEstas peças são um sucesso!\nPonha no estoque!{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "9e39256f",
+   "pt": "A Ocean recebeu as peças\nmais quentes da estação!\nConfira!{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "c159a2bd",
+   "pt": "A escolha da Black vende\nmuito, com pedidos a rodo.\nPeça logo!{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "582666cc",
+   "pt": "Os hits da estação chegaram!\nA Paradise tem de sobra e\nespera por vocês!{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "e70541ae",
+   "pt": "A Million acaba de receber\npeças novas quentíssimas.\nVenha conferir!{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "8e6cfb42",
+   "pt": "A Eternal separou ótimas\npeças para você.\nQue ajudem a sua loja!{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "4bdfb40c",
+   "pt": "A Rachel recebeu os hits\nda estação.\nVenha ver!{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "980c4bad",
+   "pt": "Você já tem essa peça.\nNão dá para comprar mais.{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "ca30d3a9",
+   "pt": "Sem dinheiro{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "989c72e5",
+   "pt": "Você comprou\n{02}{14}d!\nJá dá para usar no Armário!{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "f990591c",
+   "pt": "Peças com ícone de cabide\njá estão no seu\nArmário.{05}{05}{05}"
+  }
+ ]
+}

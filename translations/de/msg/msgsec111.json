@@ -1,0 +1,2260 @@
+{
+ "file": "msgsec111.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "12d275dd",
+   "de": "Hey, hierher!{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "5ad9c050",
+   "de": "Er führte mich in ein\ndeutsches Lokal, das Rick\noft besucht.{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "6ff48b4d",
+   "de": "Magst du deutsche Küche?\nProbier unbedingt\n{1B}C9Bratkartoffeln{1B}C1{1B}h0193.{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "62888222",
+   "de": "Sauerkraut ist\neingelegter Kohl.{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "4f5a4d1e",
+   "de": "{1B}C9Eisbein{1B}C1{1B}h0194 von der Haxe ist\nleicht und zart,{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "2688618f",
+   "de": "passt super zu Senf.{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "b8aec0a0",
+   "de": "Zum Trinken nimm\n{1B}C9Deutsches Bier{1B}C1{1B}h0195!{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "78fd6932",
+   "de": "Daheim in Afrika arbeite ich\nein Drittel des Jahres\nbei meiner Mutter.{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "3ff7a82c",
+   "de": "Manchmal ersticke ich so in\nNotizen, dass ich kaum\nins Bett komme.{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "d9c9e006",
+   "de": "Rick, Deutschland\nund Japan haben eine\nlange Geschichte...{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "dc3ff617",
+   "de": "Japan hat sogar seine\nGesetze übernommen.{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "9902ced7",
+   "de": "Er sagte, Japan lernte viel\nvon Deutschland, auch in\nChemie und Technik.{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "67f43e17",
+   "de": "Deutschland hat seine Größen:\n{1B}C9Brahms{1B}C1{1B}h0196, {1B}C9Bach{1B}C1{1B}h0197\nund auch {1B}C9Beethoven{1B}C1{1B}h0198!{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "6afd5614",
+   "de": "{1B}C9Frankfurt{1B}C1{1B}h0199 hat auch\ndas {1B}C9Goethehaus{1B}C1{1B}h0200!{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "fee631ad",
+   "de": "\"Was heute nicht wird,\nwird morgen nichts.\"{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "37af77af",
+   "de": "\"Und keinen Tag soll man\nverpassen.\"{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "0c95949f",
+   "de": "Das sagt Goethe in\n{1B}C9Faust{1B}C1{1B}h0201.{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "7e52ae84",
+   "de": "Gelbe Antworten ändern\ndein Liebesschicksal!{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "98f462c2",
+   "de": "Mal nach\nDeutschland?{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "9753c042",
+   "de": "Sorry...\nLieber\nnicht.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "31d2dc5c",
+   "de": "Ich wollte, dass\ndu meine Eltern\nkennenlernst.{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "64b85f4c",
+   "de": "Zusammen Musik hören,\ndir die Stadt zeigen...\nSchade.{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "d944b670",
+   "de": "Ich schlug Ricks ehrliche\nEinladung aus, und wir\nentfremdeten uns.{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "bdc7973b",
+   "de": "Unser Band zerbrach{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "ca057697",
+   "de": "Echt?\nJuhu!{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "2a2a9e6b",
+   "de": "Oh, wenn du frei\nbekommst, fahren wir\nzusammen! Wie schön!{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "aedde9e2",
+   "de": "Nach dem schönen Abend\ngingen wir in den Park...{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "14cb022f",
+   "de": "Plötzlich tauchten\nMänner auf.{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "3bf07728",
+   "de": "Wirst frech,\nwas? Misch dich\nnicht ein!{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "b78ca9df",
+   "de": "Denkst du, ich lass\ndas durchgehen?{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "bdc5f228",
+   "de": "Na, Rick!\nDu störst nur!{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "2cb9e4b1",
+   "de": "Verpisst euch!{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "dacb7911",
+   "de": "Auf ihn!{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "ec8f30e2",
+   "de": "Lauf!\nBitte!{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "20731854",
+   "de": "Ich laufe nicht!\nIch kämpfe mit!{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "5d42037b",
+   "de": "Ich muss weg...!\nTut mir leid...{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "8c0781c1",
+   "de": "Ich wollte weg, doch\nsie standen im Weg.{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "a17ab55b",
+   "de": "Keine Polizei da?{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "548e31c4",
+   "de": "Ich wollte Hilfe holen,\ndoch die Männer\nversperrten mir den Weg.{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "c836718d",
+   "de": "Ich schnappte mir einen\nMülldeckel und griff an.{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "4c16596c",
+   "de": "Rick kam mir sofort\nzu Hilfe!{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "5745dc7b",
+   "de": "Haa!{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "18ee9ca8",
+   "de": "Hah!{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "0510085f",
+   "de": "Uff!{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "ec683a46",
+   "de": "Hey!!{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "552f6944",
+   "de": "Uff!!{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "87315cfb",
+   "de": "Haaaah!!{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "ff165036",
+   "de": "Waaah!!{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "3df3a84f",
+   "de": "Hmpf! Nimm das!{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "268c4e3c",
+   "de": "Uff! *hust* Grr!{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "c6ab52d9",
+   "de": "Rick vertrieb die Schläger,\nund alles wurde still.{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "5a7ede43",
+   "de": "Schwer atmend sagte Rick,\ndass manche seine Arbeit\nbekämpfen.{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "16bb48e2",
+   "de": "Es tut mir leid, dass ich\ndich in Gefahr gebracht\nhabe... Wirklich.{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "55177c22",
+   "de": "Sorry...{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "18599e78",
+   "de": "Ich kann nicht mehr mit dir\nzusammen sein. Bei mir\nbist du in Gefahr.{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "3f7a7a1b",
+   "de": "Ich ziehe dich nicht mehr rein{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "7b371ed3",
+   "de": "Danach brachte mich Rick\nheim, doch die Sorge ließ\nmich den Tag nicht los.{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "c6ab52d9",
+   "de": "Rick vertrieb die Schläger,\nund alles wurde still.{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "5a7ede43",
+   "de": "Schwer atmend sagte Rick,\ndass manche seine Arbeit\nbekämpfen.{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "feb7427e",
+   "de": "Telefon klingelt{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "7093f2f1",
+   "de": "Chefin! Hast du\ndie News gesehen?{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "f5d0b416",
+   "de": "Buschbrände und Seuchen\nbreiten sich in Afrika\naus...{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "c13b7696",
+   "de": "Vor Panik gibt es\nsogar Unruhen...{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "8ff097f0",
+   "de": "Rick, dir... dir\nliegt Afrika sehr\nam Herzen, oder?{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "97809f96",
+   "de": "Er macht bestimmt\ngerade viel durch.\nWie traurig...{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "a0b85d22",
+   "de": "Chefin, fertig\nzur Reise?{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "b6baacd4",
+   "de": "Deutschland soll kalt sein.\nWie wär's mit dem Mantel?{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "58a6fcc6",
+   "de": "Oh, Chefin!\nDas ist Rick!\nIch hole Getränke.{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "9f590ff5",
+   "de": "Hey, du siehst\ngut aus. Also...\nschlechte News...{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "55177c22",
+   "de": "Sorry...{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "4f64fdef",
+   "de": "Ich kann nicht nach\nDeutschland. Ich habe\nArbeit zu erledigen.{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "ec3d9516",
+   "de": "Ich liebe dich.\nDas ist unverändert.\nAber...{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "dea57e97",
+   "de": "Manche Leben rette\nich nur, wenn ich\njetzt handle.{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "d2bfd0be",
+   "de": "So gefährlich es auch ist:\nIch will nach Afrika und\ntun, was ich kann.{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "7e52ae84",
+   "de": "Wähl die gelbe Antwort,\ndas ändert dein Liebesglück{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "6d330726",
+   "de": "Es liegt mir im Blut.\nVersteh das bitte.{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "148bdbff",
+   "de": "Also ist das Lebwohl.\nEs war wunderschön\nmit dir.{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "cb708c81",
+   "de": "...\nDanke...{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "190ac393",
+   "de": "Rick nahm seinen {1B}C9Feder{1B}C6{1B}h0202-\nAnhänger ab und legte\nihn mir um.{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "fbb96106",
+   "de": "{1B}C9Lapislazuli{1B}C1{1B}h0203 ist\nmein Stein. Er soll\nErfolg bringen!{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "c20cb1eb",
+   "de": "Ein Talisman.\nEr schützt dich\nan meiner Stelle.{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "a6576766",
+   "de": "Der Anhänger führt\ndich zum Erfolg.{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "c5001099",
+   "de": "Ich glaube, es ist die\nrichtige Wahl für dich.\nIch bete für dich.{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "72379109",
+   "de": "... Okay.\nDanke.{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "190ac393",
+   "de": "Rick nahm den {1B}C9Feder{1B}C6{1B}h0202-\nAnhänger ab, den er trug,\nund gab ihn mir.{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "fbb96106",
+   "de": "{1B}C9Lapislazuli{1B}C1{1B}h0203:\nsoll Erfolg bringen.\nMein Geburtsstein.{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "c20cb1eb",
+   "de": "Ein Talisman.\nEr schützt dich\nan meiner Stelle.{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "a6576766",
+   "de": "Der Anhänger führt\ndich zum Erfolg.{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "310ae033",
+   "de": "Ich bekam einen\nFederanhänger.{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "be49e8ea",
+   "de": "Du kannst ihn im\n\"{1B}C9Schrank{1B}C6{1B}h0288\" im\nWaschraum tragen.{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "3dbfe471",
+   "de": "Rick ist nach Afrika\nabgereist.{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "c4920617",
+   "de": "Chefin! Eben kam ein\nBrief von Rick!{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "4b689f7a",
+   "de": "Ein Brief von Mari ist da{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "be835330",
+   "de": "\"Danke für die\nInterviewhilfe.\"{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "ef4fc53f",
+   "de": "\"Aber beim Buch will der\nVerlag jetzt ein anderes\nThema.\"{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "725d1166",
+   "de": "\"Sorry, wir warten auf die\nnächste Gelegenheit.\nRick\"{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "681ed25c",
+   "de": "Ich erzählte Mari vom Brief{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "eb3ad2ea",
+   "de": "... Wirklich?\nSchade.{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "1bb04bfd",
+   "de": "Oh, du bist's.\nSchön, dich hier zu sehen.\nReden wir ein wenig?{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "ba653e1f",
+   "de": "Warum willst du\nAfrika helfen?{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "e5e8eb81",
+   "de": "Mein Ahn war Deutscher. Er nahm\neine ostafrikanische Fürstin.{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "b4b9ef35",
+   "de": "Doch Europas Invasion und\nStammeskriege löschten\nihre Familie aus.{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "b0abfb13",
+   "de": "Wir helfen der\nWiege der Menschen,{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "d0c9fc56",
+   "de": "dem armen Ostafrika, einst\nauch deutsche Kolonie,{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "66560174",
+   "de": "seit Generationen mit\naller Art von Hilfe.{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "d3fc6dc6",
+   "de": "Ich seh nicht sehr\ndeutsch aus, was?{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "be67c3b2",
+   "de": "Ich will dir\nbei der Arbeit\nhelfen.{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "516ca250",
+   "de": "Beim Vortrag hast du dich\nvor allen gemeldet.{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "b299bfd2",
+   "de": "Danke für deinen\nMut und deine Güte.{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "41c0cb11",
+   "de": "Du bist eine tolle Frau.\nGut, dass ich dich ums\nInterview gebeten habe.{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "4683ae28",
+   "de": "Rick und ich\nredeten und hatten\nes sehr schön.{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "34fa21ff",
+   "de": "Rick liest mit ernster\nMiene die News.{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "0dc1bbcd",
+   "de": "Rick!{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "657d96b8",
+   "de": "... Was jetzt{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "054cb992",
+   "de": "Ricks Gesicht zeigt\ntiefen Kummer.{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "315ac52e",
+   "de": "\"Wir dürfen uns\nnie wiedersehen.\"\nIch dachte daran.{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "5a290c82",
+   "de": "Rick, voller Entschluss,\nging, ohne mich\nzu bemerken.{05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "c6d10eb2",
+   "de": "Ende: Rick 1{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "a11f7ddd",
+   "de": "Glückwunsch! Ich will\nSiegesglück segnen.{05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "f92214ab",
+   "de": "Du strahlst am meisten{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "ee9da545",
+   "de": "Möge er allen Freude und\nReichtum im Herzen bringen.{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "3027c0af",
+   "de": "In Frieden...{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "81c51a9e",
+   "de": "... Du kannst es{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "ea9a5aaf",
+   "de": "Hier ist Rick{05}{05}{05}"
+  },
+  {
+   "i": 126,
+   "src": "f319847d",
+   "de": "Die Maske ist ein Andenken\naus Afrika. Man feiert\ndamit einen Sieg.{05}{05}{05}"
+  },
+  {
+   "i": 127,
+   "src": "3a164933",
+   "de": "Du hast mir gefehlt!{05}{05}{05}"
+  },
+  {
+   "i": 128,
+   "src": "b30199a4",
+   "de": "Ende: Rick 2{05}{05}{05}"
+  },
+  {
+   "i": 129,
+   "src": "3a41dd4b",
+   "de": "Ein Paket kam aus Afrika{05}{05}{05}"
+  },
+  {
+   "i": 130,
+   "src": "a4677195",
+   "de": "Darin eine\nKamera und\nein Brief...{05}{05}{05}"
+  },
+  {
+   "i": 131,
+   "src": "25695fce",
+   "de": "Rick sei bei einem Absturz\nmit dem Helikopter auf\nErkundung gestorben...{05}{05}{05}"
+  },
+  {
+   "i": 132,
+   "src": "5f4da117",
+   "de": "Darin lag ein Zettel\naus seinem Notizbuch,\nnoch zu Lebzeiten.{05}{05}{05}"
+  },
+  {
+   "i": 133,
+   "src": "a9c4d1af",
+   "de": "\"Ich seh dich nicht wieder.\nMeine Augen versagen...\nKannst du das noch lesen?\"{05}{05}{05}"
+  },
+  {
+   "i": 134,
+   "src": "e8756aba",
+   "de": "\"Ich habe das Baby gerettet.\nEs war klein, ich schob es\nzu den Rettern raus.\"{05}{05}{05}"
+  },
+  {
+   "i": 135,
+   "src": "e5764cf2",
+   "de": "\"Sterben macht mir keine\nAngst. Aber dein Schmerz\nist mir unerträglich.\"{05}{05}{05}"
+  },
+  {
+   "i": 136,
+   "src": "5fbc194b",
+   "de": "\"Behalt die Kamera als\nAndenken. Sie ist ich.\"{05}{05}{05}"
+  },
+  {
+   "i": 137,
+   "src": "87281358",
+   "de": "\"Ich bin immer bei dir,\ndirekt an deiner Seite.\"{05}{05}{05}"
+  },
+  {
+   "i": 138,
+   "src": "dc264cb4",
+   "de": "\"Und bitte vergiss mich.\nLeb lange genug\nfür uns beide.\"{05}{05}{05}"
+  },
+  {
+   "i": 139,
+   "src": "00256eea",
+   "de": "\"Sei glücklich.\nSchenk deine Liebe\neinem anderen.\"{05}{05}{05}"
+  },
+  {
+   "i": 140,
+   "src": "78fa9767",
+   "de": "\"Ich verstehe. Leb wohl.\nRick, der dich geliebt hat.\nEs tut mir so leid...\"{05}{05}{05}"
+  },
+  {
+   "i": 141,
+   "src": "ec0bcd21",
+   "de": "Mein Herz brach,\ndie Tränen kamen\nohne Halt...{05}{05}{05}"
+  },
+  {
+   "i": 143,
+   "src": "74d73133",
+   "de": "Was ist?\nDu wirkst bedrückt...{05}{05}{05}"
+  },
+  {
+   "i": 144,
+   "src": "5f80905b",
+   "de": "Bedrückt\ndich was?{05}{05}{05}"
+  },
+  {
+   "i": 145,
+   "src": "21d174ab",
+   "de": "Danke. Kann\nich mit dir\nreden?{05}{05}{05}"
+  },
+  {
+   "i": 146,
+   "src": "e63f8bd9",
+   "de": "Nur zu{05}{05}{05}"
+  },
+  {
+   "i": 147,
+   "src": "d98b42c3",
+   "de": "Ach, nichts...{05}{05}{05}"
+  },
+  {
+   "i": 148,
+   "src": "ef8fc897",
+   "de": "... Du siehst so\ntraurig aus. Was\nist denn los?{05}{05}{05}"
+  },
+  {
+   "i": 149,
+   "src": "4a2d05a8",
+   "de": "Ich erklärte, wie schlimm\ndie Operation Akira\nmitgenommen hat.{05}{05}{05}"
+  },
+  {
+   "i": 150,
+   "src": "2fe778bb",
+   "de": "... Der Arme.\nOP-Blues wohl...{05}{05}{05}"
+  },
+  {
+   "i": 151,
+   "src": "edd4eaef",
+   "de": "Ärzte haben es schwer,\ner ist sicher erschöpft.{05}{05}{05}"
+  },
+  {
+   "i": 152,
+   "src": "ec85a25f",
+   "de": "Als mein Vater in den USA\nzusammenbrach, ging er zu\n{1B}C9Doktor Wan{1B}C1{1B}h0137. Vielleicht hilft...{05}{05}{05}"
+  },
+  {
+   "i": 153,
+   "src": "53fd1282",
+   "de": "Er praktiziert\n{1B}C9Alternativmedizin{1B}C1{1B}h0138\nund...{05}{05}{05}"
+  },
+  {
+   "i": 154,
+   "src": "4ad7cae6",
+   "de": "Sie nutzen {1B}C9Chinesische\nMedizin{1B}C1{1B}h0139 und Kräuter.{05}{05}{05}"
+  },
+  {
+   "i": 155,
+   "src": "7e52ae84",
+   "de": "Die gelben Antworten\nändern dein Schicksal{05}{05}{05}"
+  },
+  {
+   "i": 156,
+   "src": "398c47ca",
+   "de": "Ein Weltstar der\nMedizin.{05}{05}{05}"
+  },
+  {
+   "i": 157,
+   "src": "c2b94d83",
+   "de": "Kannst du nicht Dr. Wan\nfragen, wie man OP-Blues\nbehandelt? Bitte!{05}{05}{05}"
+  },
+  {
+   "i": 158,
+   "src": "90ec2d0e",
+   "de": "Klar, ich maile\nihm gleich.{05}{05}{05}"
+  },
+  {
+   "i": 159,
+   "src": "4b476820",
+   "de": "Er hilft zu, falls der\nDoktor selbst mal Hilfe\nbraucht, sagt er.{05}{05}{05}"
+  },
+  {
+   "i": 160,
+   "src": "3c3f152e",
+   "de": "Ich glaube, Dr.\nAkira findet allein\neinen Weg.{05}{05}{05}"
+  },
+  {
+   "i": 161,
+   "src": "8e1d1951",
+   "de": "Dr. Akira ist Arzt.\nEr kennt sich sicher\ndamit aus.{05}{05}{05}"
+  },
+  {
+   "i": 162,
+   "src": "a2c9819b",
+   "de": "Sei jetzt einfach\nfür ihn da.{05}{05}{05}"
+  },
+  {
+   "i": 163,
+   "src": "b1018bc2",
+   "de": "Dann hörte ich tagelang\nnichts von Akira, und wir\nentfremdeten uns.{05}{05}{05}"
+  },
+  {
+   "i": 164,
+   "src": "7b5adf0a",
+   "de": "Eine Liebe ist zu Ende{05}{05}{05}"
+  },
+  {
+   "i": 165,
+   "src": "74d73133",
+   "de": "Was ist?\nDu wirkst bedrückt...{05}{05}{05}"
+  },
+  {
+   "i": 166,
+   "src": "e12fbd6a",
+   "de": "Wenn was ist,\nsag es mir bitte.{05}{05}{05}"
+  },
+  {
+   "i": 167,
+   "src": "7e52ae84",
+   "de": "Die gelben Antworten\nändern dein Schicksal{05}{05}{05}"
+  },
+  {
+   "i": 168,
+   "src": "64b2c9b5",
+   "de": "Ich kann dir sicher\ngut raten.{05}{05}{05}"
+  },
+  {
+   "i": 169,
+   "src": "21d174ab",
+   "de": "Danke.\nHörst du\nmir zu?{05}{05}{05}"
+  },
+  {
+   "i": 170,
+   "src": "e63f8bd9",
+   "de": "Nur zu{05}{05}{05}"
+  },
+  {
+   "i": 171,
+   "src": "7d935826",
+   "de": "Ach, nichts{05}{05}{05}"
+  },
+  {
+   "i": 172,
+   "src": "4a836163",
+   "de": "Aha. Ich sorge\nmich wohl zu sehr.\nTschüs.{05}{05}{05}"
+  },
+  {
+   "i": 173,
+   "src": "b1018bc2",
+   "de": "Dann hörte ich tagelang\nnichts von Akira, und wir\nentfremdeten uns.{05}{05}{05}"
+  },
+  {
+   "i": 174,
+   "src": "7b5adf0a",
+   "de": "Eine Liebe ist zu Ende{05}{05}{05}"
+  },
+  {
+   "i": 175,
+   "src": "4a2d05a8",
+   "de": "Ich erklärte, dass die\nOperation Akira schwer\ngetroffen hat.{05}{05}{05}"
+  },
+  {
+   "i": 176,
+   "src": "0454b648",
+   "de": "... Schlimm.\nOP-Blues?{05}{05}{05}"
+  },
+  {
+   "i": 177,
+   "src": "dced7c75",
+   "de": "Schon die Operation\nhat ihn in eine\nDepression gestürzt.{05}{05}{05}"
+  },
+  {
+   "i": 178,
+   "src": "dfbb1227",
+   "de": "Sein Job ist fordernd,\nÜberarbeit spielt mit.{05}{05}{05}"
+  },
+  {
+   "i": 179,
+   "src": "67d76552",
+   "de": "{1B}C9Doktor Wan{1B}C1{1B}h0137 könnte\nihm wohl helfen...{05}{05}{05}"
+  },
+  {
+   "i": 180,
+   "src": "33d3ba4f",
+   "de": "Er praktiziert\n{1B}C9Alternativmedizin{1B}C1{1B}h0138,\nwie er es nennt.{05}{05}{05}"
+  },
+  {
+   "i": 181,
+   "src": "aaa9dbe8",
+   "de": "Sie nutzen viel {1B}C9Chinesische\nMedizin{1B}C1{1B}h0139 und Kräuter.{05}{05}{05}"
+  },
+  {
+   "i": 182,
+   "src": "7e52ae84",
+   "de": "Die gelben Antworten\nändern dein Schicksal{05}{05}{05}"
+  },
+  {
+   "i": 183,
+   "src": "398c47ca",
+   "de": "Weltstar in West-\nund Ostmedizin.{05}{05}{05}"
+  },
+  {
+   "i": 184,
+   "src": "0d288f9f",
+   "de": "Ich möchte Dr. Wan nach der\nBehandlung von OP-Blues\nfragen.{05}{05}{05}"
+  },
+  {
+   "i": 185,
+   "src": "b82ccced",
+   "de": "Ja... das geht.\nIch melde mich bei\n{1B}C9Doktor Wan{1B}C1{1B}h0137 für dich.{05}{05}{05}"
+  },
+  {
+   "i": 186,
+   "src": "d731facd",
+   "de": "Ich glaube, Akira\nschafft das\nallein.{05}{05}{05}"
+  },
+  {
+   "i": 187,
+   "src": "5d63a9b2",
+   "de": "Akira ist Arzt, er\nkennt das alles\nbestimmt.{05}{05}{05}"
+  },
+  {
+   "i": 188,
+   "src": "173d6d21",
+   "de": "Behalt ihn jetzt\neinfach im Auge.{05}{05}{05}"
+  },
+  {
+   "i": 189,
+   "src": "28f07712",
+   "de": "Danach verbrachte ich\nden freien Tag allein.{05}{05}{05}"
+  },
+  {
+   "i": 190,
+   "src": "7b5adf0a",
+   "de": "Eine Liebe ist vorbei{05}{05}{05}"
+  },
+  {
+   "i": 191,
+   "src": "b43f0b4d",
+   "de": "Morgen{05}{05}{05}"
+  },
+  {
+   "i": 192,
+   "src": "2e63c91b",
+   "de": "Schöner Tag{05}{05}{05}"
+  },
+  {
+   "i": 193,
+   "src": "e167eee1",
+   "de": "Nacht{05}{05}{05}"
+  },
+  {
+   "i": 194,
+   "src": "32e11d0e",
+   "de": "Bleib nicht so lange auf{05}{05}{05}"
+  },
+  {
+   "i": 195,
+   "src": "5547c464",
+   "de": "Du siehst toll aus{05}{05}{05}"
+  },
+  {
+   "i": 196,
+   "src": "eb8318db",
+   "de": "Du bist so fleißig{05}{05}{05}"
+  },
+  {
+   "i": 197,
+   "src": "79179162",
+   "de": "So süß{05}{05}{05}"
+  },
+  {
+   "i": 198,
+   "src": "74fa98c2",
+   "de": "Sieht gut aus{05}{05}{05}"
+  },
+  {
+   "i": 199,
+   "src": "fe35f19f",
+   "de": "Mm... danke{05}{05}{05}"
+  },
+  {
+   "i": 200,
+   "src": "bdd1ecc9",
+   "de": "Hab dich lieb{05}{05}{05}"
+  },
+  {
+   "i": 201,
+   "src": "427aad19",
+   "de": "Augen zu{05}{05}{05}"
+  },
+  {
+   "i": 202,
+   "src": "dbe50055",
+   "de": "Ich liebe dich am meisten{05}{05}{05}"
+  },
+  {
+   "i": 203,
+   "src": "427aad19",
+   "de": "Augen zu{05}{05}{05}"
+  },
+  {
+   "i": 204,
+   "src": "82398739",
+   "de": "Süßer Kuss{05}{05}{05}"
+  },
+  {
+   "i": 205,
+   "src": "3921be8d",
+   "de": "Nur für mich, ja?{05}{05}{05}"
+  },
+  {
+   "i": 206,
+   "src": "73f3fc32",
+   "de": "Denke stets an dich{05}{05}{05}"
+  },
+  {
+   "i": 207,
+   "src": "7f8422a7",
+   "de": "Was ist?{05}{05}{05}"
+  },
+  {
+   "i": 208,
+   "src": "f9ac1762",
+   "de": "Hey!{05}{05}{05}"
+  },
+  {
+   "i": 209,
+   "src": "33c062e3",
+   "de": "So was macht eine\nDame doch nicht...{05}{05}{05}"
+  },
+  {
+   "i": 210,
+   "src": "d72fccda",
+   "de": "Zeit heimzugehen{05}{05}{05}"
+  },
+  {
+   "i": 212,
+   "src": "3ff7a8a8",
+   "de": "Aua!{05}{05}{05}"
+  },
+  {
+   "i": 213,
+   "src": "26fff7c1",
+   "de": "Schon gut{05}{05}{05}"
+  },
+  {
+   "i": 214,
+   "src": "1109873c",
+   "de": "Träum von mir{05}{05}{05}"
+  },
+  {
+   "i": 215,
+   "src": "21c1deee",
+   "de": "Hab dich lieb{05}{05}{05}"
+  },
+  {
+   "i": 216,
+   "src": "7c705610",
+   "de": "Kann nicht schlafen{05}{05}{05}"
+  },
+  {
+   "i": 217,
+   "src": "aed01528",
+   "de": "Küss mich{05}{05}{05}"
+  },
+  {
+   "i": 218,
+   "src": "9608461a",
+   "de": "... Morgen{05}{05}{05}"
+  },
+  {
+   "i": 219,
+   "src": "9b5f840d",
+   "de": "... Was ist?{05}{05}{05}"
+  },
+  {
+   "i": 220,
+   "src": "98d110b7",
+   "de": "Hey, Morgen!{05}{05}{05}"
+  },
+  {
+   "i": 221,
+   "src": "9a6ff131",
+   "de": "Gut geschlafen?{05}{05}{05}"
+  },
+  {
+   "i": 222,
+   "src": "4d0ea3c1",
+   "de": "Ab ins Bett{05}{05}{05}"
+  },
+  {
+   "i": 223,
+   "src": "c744c6b4",
+   "de": "Bis dann!{05}{05}{05}"
+  },
+  {
+   "i": 224,
+   "src": "38a809cf",
+   "de": "Toll!{05}{05}{05}"
+  },
+  {
+   "i": 225,
+   "src": "766baebd",
+   "de": "Du bist der Beste!{05}{05}{05}"
+  },
+  {
+   "i": 226,
+   "src": "b2889307",
+   "de": "Das muss ich lernen{05}{05}{05}"
+  },
+  {
+   "i": 227,
+   "src": "f4186635",
+   "de": "Ach, hör auf{05}{05}{05}"
+  },
+  {
+   "i": 228,
+   "src": "13b361f5",
+   "de": "Äh... wie schön{05}{05}{05}"
+  },
+  {
+   "i": 229,
+   "src": "e7a8052f",
+   "de": "Ich liebe dich{05}{05}{05}"
+  },
+  {
+   "i": 230,
+   "src": "6779b9e6",
+   "de": "Geh noch nicht{05}{05}{05}"
+  },
+  {
+   "i": 231,
+   "src": "5b7d79d6",
+   "de": "Kussunterricht...\nBitte ohne Nasenstüber!{05}{05}{05}"
+  },
+  {
+   "i": 232,
+   "src": "aedf0199",
+   "de": "So heiß!{05}{05}{05}"
+  },
+  {
+   "i": 233,
+   "src": "5f5a87e6",
+   "de": "So cool{05}{05}{05}"
+  },
+  {
+   "i": 234,
+   "src": "b8211302",
+   "de": "Mmm, schön gemacht{05}{05}{05}"
+  },
+  {
+   "i": 235,
+   "src": "e9d1edba",
+   "de": "Ah... ich werd weich{05}{05}{05}"
+  },
+  {
+   "i": 236,
+   "src": "4f5d4678",
+   "de": "Hm?{05}{05}{05}"
+  },
+  {
+   "i": 237,
+   "src": "c8207787",
+   "de": "Was...{05}{05}{05}"
+  },
+  {
+   "i": 238,
+   "src": "a3d51285",
+   "de": "Hör auf, das kitzelt{05}{05}{05}"
+  },
+  {
+   "i": 239,
+   "src": "19133182",
+   "de": "Los geht's{05}{05}{05}"
+  },
+  {
+   "i": 240,
+   "src": "97137060",
+   "de": "Ach, nichts geworden.\nNa, bleib dran!{05}{05}{05}"
+  },
+  {
+   "i": 241,
+   "src": "2e382f9b",
+   "de": "Gib nicht auf{05}{05}{05}"
+  },
+  {
+   "i": 243,
+   "src": "eaea3c0e",
+   "de": "Au{05}{05}{05}"
+  },
+  {
+   "i": 244,
+   "src": "012dac76",
+   "de": "Jetzt reicht's{05}{05}{05}"
+  },
+  {
+   "i": 245,
+   "src": "089467c9",
+   "de": "Ich träume von dir{05}{05}{05}"
+  },
+  {
+   "i": 246,
+   "src": "0a60fb57",
+   "de": "Ich liebe dich{05}{05}{05}"
+  },
+  {
+   "i": 247,
+   "src": "ecddd758",
+   "de": "Ich schlaf nicht{05}{05}{05}"
+  },
+  {
+   "i": 248,
+   "src": "5cee2581",
+   "de": "Küsst du mich?{05}{05}{05}"
+  },
+  {
+   "i": 249,
+   "src": "8ebaee07",
+   "de": "Morgen!{05}{05}{05}"
+  },
+  {
+   "i": 250,
+   "src": "9608461a",
+   "de": "... Morgen{05}{05}{05}"
+  },
+  {
+   "i": 251,
+   "src": "bea26017",
+   "de": "Gehst du schlafen?{05}{05}{05}"
+  },
+  {
+   "i": 252,
+   "src": "e167eee1",
+   "de": "Nacht{05}{05}{05}"
+  },
+  {
+   "i": 253,
+   "src": "f6c042e4",
+   "de": "... Nacht{05}{05}{05}"
+  },
+  {
+   "i": 254,
+   "src": "3757566e",
+   "de": "Glück gehabt{05}{05}{05}"
+  },
+  {
+   "i": 255,
+   "src": "fb790ff1",
+   "de": "Liebdich{05}{05}{05}"
+  },
+  {
+   "i": 256,
+   "src": "615d58e4",
+   "de": "Ich liebe dich{05}{05}{05}"
+  },
+  {
+   "i": 257,
+   "src": "65b072a4",
+   "de": "... Ich liebe dich{05}{05}{05}"
+  },
+  {
+   "i": 258,
+   "src": "e0a3a437",
+   "de": "... Geh nicht...{05}{05}{05}"
+  },
+  {
+   "i": 259,
+   "src": "83769b0c",
+   "de": "{1B}C9Fabelhaft{1B}C1{1B}h0006!{05}{05}{05}"
+  },
+  {
+   "i": 260,
+   "src": "9ab05702",
+   "de": "Aua!{05}{05}{05}"
+  },
+  {
+   "i": 261,
+   "src": "35095aa0",
+   "de": "Schon gut!{05}{05}{05}"
+  },
+  {
+   "i": 262,
+   "src": "089467c9",
+   "de": "Ich träume von dir{05}{05}{05}"
+  },
+  {
+   "i": 263,
+   "src": "089467c9",
+   "de": "Ich träume von dir{05}{05}{05}"
+  },
+  {
+   "i": 264,
+   "src": "089467c9",
+   "de": "Ich träume von dir{05}{05}{05}"
+  },
+  {
+   "i": 265,
+   "src": "0a60fb57",
+   "de": "Ich liebe dich{05}{05}{05}"
+  },
+  {
+   "i": 266,
+   "src": "0a60fb57",
+   "de": "Ich liebe dich{05}{05}{05}"
+  },
+  {
+   "i": 267,
+   "src": "0a60fb57",
+   "de": "Ich liebe dich{05}{05}{05}"
+  },
+  {
+   "i": 268,
+   "src": "7c705610",
+   "de": "Kann nicht schlafen{05}{05}{05}"
+  },
+  {
+   "i": 269,
+   "src": "5cee2581",
+   "de": "Küsst du mich?{05}{05}{05}"
+  },
+  {
+   "i": 270,
+   "src": "dcae68d9",
+   "de": "Du weißt, ich helfe dir ohne\njede Bedingung.\nWarum also...{05}{05}{05}"
+  },
+  {
+   "i": 271,
+   "src": "1b366595",
+   "de": "Morgen, große Schwester{05}{05}{05}"
+  },
+  {
+   "i": 272,
+   "src": "90b9e06d",
+   "de": "{1B}C9Kommentar{1B}C1{1B}h0017?{05}{05}{05}"
+  },
+  {
+   "i": 273,
+   "src": "13ee400b",
+   "de": "Träum süß{05}{05}{05}"
+  },
+  {
+   "i": 274,
+   "src": "e167eee1",
+   "de": "Nacht{05}{05}{05}"
+  },
+  {
+   "i": 275,
+   "src": "df216c75",
+   "de": "Du bist toll{05}{05}{05}"
+  },
+  {
+   "i": 276,
+   "src": "3871c4d2",
+   "de": "Hübsch{05}{05}{05}"
+  },
+  {
+   "i": 277,
+   "src": "01f073bf",
+   "de": "Ich drück die Daumen{05}{05}{05}"
+  },
+  {
+   "i": 278,
+   "src": "a1dd1d7b",
+   "de": "Küss mich?{05}{05}{05}"
+  },
+  {
+   "i": 279,
+   "src": "601685de",
+   "de": "Mehr, mehr...{05}{05}{05}"
+  },
+  {
+   "i": 280,
+   "src": "3d0d2338",
+   "de": "Ich liebe dich{05}{05}{05}"
+  },
+  {
+   "i": 281,
+   "src": "35a14370",
+   "de": "Spitze{05}{05}{05}"
+  },
+  {
+   "i": 282,
+   "src": "634fd1ea",
+   "de": "Mmm, so glücklich!{05}{05}{05}"
+  },
+  {
+   "i": 283,
+   "src": "0922fda7",
+   "de": "Der Kuss war Magie{05}{05}{05}"
+  },
+  {
+   "i": 284,
+   "src": "8f084bf9",
+   "de": "Es kribbelt{05}{05}{05}"
+  },
+  {
+   "i": 285,
+   "src": "ace83ce5",
+   "de": "Ahh, mir wird ganz weich...{05}{05}{05}"
+  },
+  {
+   "i": 286,
+   "src": "cbede154",
+   "de": "Ahh, ich spür's{05}{05}{05}"
+  },
+  {
+   "i": 287,
+   "src": "3ca21262",
+   "de": "Nur für mich{05}{05}{05}"
+  },
+  {
+   "i": 288,
+   "src": "5b3df282",
+   "de": "So schüchtern...{05}{05}{05}"
+  },
+  {
+   "i": 289,
+   "src": "fd514456",
+   "de": "Hör auf, mich zu necken...{05}{05}{05}"
+  },
+  {
+   "i": 290,
+   "src": "b4baa604",
+   "de": "Hast mich erschreckt{05}{05}{05}"
+  },
+  {
+   "i": 291,
+   "src": "507592ae",
+   "de": "Hihi, das kitzelt!{05}{05}{05}"
+  },
+  {
+   "i": 292,
+   "src": "20362076",
+   "de": "Hör auf...{05}{05}{05}"
+  },
+  {
+   "i": 294,
+   "src": "3e29ea64",
+   "de": "Au!{05}{05}{05}"
+  },
+  {
+   "i": 295,
+   "src": "26fff7c1",
+   "de": "Genug{05}{05}{05}"
+  },
+  {
+   "i": 296,
+   "src": "d95f44fc",
+   "de": "Ich träume von dir{05}{05}{05}"
+  },
+  {
+   "i": 297,
+   "src": "21c1deee",
+   "de": "Hab dich lieb{05}{05}{05}"
+  },
+  {
+   "i": 298,
+   "src": "909ff101",
+   "de": "Heute kein Schlaf{05}{05}{05}"
+  },
+  {
+   "i": 299,
+   "src": "a0e401b4",
+   "de": "Kuss, Kuss!{05}{05}{05}"
+  },
+  {
+   "i": 300,
+   "src": "8eb1eaa1",
+   "de": "Hör mir zu{05}{05}{05}"
+  },
+  {
+   "i": 301,
+   "src": "8ebaee07",
+   "de": "Morgen!{05}{05}{05}"
+  },
+  {
+   "i": 302,
+   "src": "689fd91b",
+   "de": "Moin!{05}{05}{05}"
+  },
+  {
+   "i": 303,
+   "src": "d7e5ee2e",
+   "de": "Morgen!{05}{05}{05}"
+  },
+  {
+   "i": 304,
+   "src": "9a9b74d2",
+   "de": "Guten Morgen.{05}{05}{05}"
+  },
+  {
+   "i": 305,
+   "src": "9a9b74d2",
+   "de": "Guten Morgen.{05}{05}{05}"
+  },
+  {
+   "i": 306,
+   "src": "90b9e06d",
+   "de": "{1B}C9Comment ca va{1B}C1{1B}h0017?{05}{05}{05}"
+  },
+  {
+   "i": 307,
+   "src": "90b9e06d",
+   "de": "{1B}C9Comment ca va{1B}C1{1B}h0017?{05}{05}{05}"
+  },
+  {
+   "i": 308,
+   "src": "13ee400b",
+   "de": "Träum süß{05}{05}{05}"
+  },
+  {
+   "i": 309,
+   "src": "e167eee1",
+   "de": "Nacht{05}{05}{05}"
+  },
+  {
+   "i": 310,
+   "src": "e167eee1",
+   "de": "Nacht{05}{05}{05}"
+  },
+  {
+   "i": 311,
+   "src": "df216c75",
+   "de": "Du bist toll!{05}{05}{05}"
+  },
+  {
+   "i": 312,
+   "src": "3871c4d2",
+   "de": "Hübsch{05}{05}{05}"
+  },
+  {
+   "i": 313,
+   "src": "01f073bf",
+   "de": "Ich drück die Daumen{05}{05}{05}"
+  },
+  {
+   "i": 314,
+   "src": "a1dd1d7b",
+   "de": "Küss mich?{05}{05}{05}"
+  },
+  {
+   "i": 315,
+   "src": "a1dd1d7b",
+   "de": "Küss mich?{05}{05}{05}"
+  },
+  {
+   "i": 316,
+   "src": "601685de",
+   "de": "Mehr, mehr!{05}{05}{05}"
+  },
+  {
+   "i": 317,
+   "src": "3d0d2338",
+   "de": "Ich liebe dich{05}{05}{05}"
+  },
+  {
+   "i": 318,
+   "src": "3d0d2338",
+   "de": "Ich liebe dich{05}{05}{05}"
+  },
+  {
+   "i": 319,
+   "src": "3d0d2338",
+   "de": "Ich liebe dich{05}{05}{05}"
+  },
+  {
+   "i": 320,
+   "src": "35a14370",
+   "de": "Wow{05}{05}{05}"
+  },
+  {
+   "i": 321,
+   "src": "35a14370",
+   "de": "Wow{05}{05}{05}"
+  },
+  {
+   "i": 322,
+   "src": "634fd1ea",
+   "de": "So glücklich!{05}{05}{05}"
+  },
+  {
+   "i": 323,
+   "src": "0922fda7",
+   "de": "Ein Kuss zum Dahinschmelzen...{05}{05}{05}"
+  },
+  {
+   "i": 324,
+   "src": "0922fda7",
+   "de": "Ein Kuss zum Dahinschmelzen...{05}{05}{05}"
+  },
+  {
+   "i": 325,
+   "src": "0922fda7",
+   "de": "Ein Kuss zum Dahinschmelzen...{05}{05}{05}"
+  },
+  {
+   "i": 326,
+   "src": "ace83ce5",
+   "de": "Ahh, mir wird ganz weich...{05}{05}{05}"
+  },
+  {
+   "i": 327,
+   "src": "ace83ce5",
+   "de": "Ahh, mir wird ganz weich...{05}{05}{05}"
+  },
+  {
+   "i": 328,
+   "src": "ace83ce5",
+   "de": "Ahh, mir wird ganz weich...{05}{05}{05}"
+  },
+  {
+   "i": 329,
+   "src": "ace83ce5",
+   "de": "Ahh, mir wird ganz weich...{05}{05}{05}"
+  },
+  {
+   "i": 330,
+   "src": "3ca21262",
+   "de": "Ganz meins...{05}{05}{05}"
+  },
+  {
+   "i": 331,
+   "src": "5b3df282",
+   "de": "So schüchtern...{05}{05}{05}"
+  },
+  {
+   "i": 332,
+   "src": "5b3df282",
+   "de": "So schüchtern...{05}{05}{05}"
+  },
+  {
+   "i": 333,
+   "src": "fd514456",
+   "de": "Hey, neck mich nicht{05}{05}{05}"
+  },
+  {
+   "i": 334,
+   "src": "b4baa604",
+   "de": "Hast mich erschreckt{05}{05}{05}"
+  },
+  {
+   "i": 335,
+   "src": "507592ae",
+   "de": "Hihi, das kitzelt!{05}{05}{05}"
+  },
+  {
+   "i": 338,
+   "src": "3e29ea64",
+   "de": "Au!{05}{05}{05}"
+  },
+  {
+   "i": 339,
+   "src": "26fff7c1",
+   "de": "Genug{05}{05}{05}"
+  },
+  {
+   "i": 340,
+   "src": "26fff7c1",
+   "de": "Genug{05}{05}{05}"
+  },
+  {
+   "i": 341,
+   "src": "d95f44fc",
+   "de": "Ich träume von dir{05}{05}{05}"
+  },
+  {
+   "i": 342,
+   "src": "035ac643",
+   "de": "Ich träume von dir{05}{05}{05}"
+  },
+  {
+   "i": 343,
+   "src": "21c1deee",
+   "de": "Hab dich lieb{05}{05}{05}"
+  },
+  {
+   "i": 344,
+   "src": "21c1deee",
+   "de": "Hab dich lieb{05}{05}{05}"
+  },
+  {
+   "i": 345,
+   "src": "21c1deee",
+   "de": "Hab dich lieb{05}{05}{05}"
+  },
+  {
+   "i": 346,
+   "src": "21c1deee",
+   "de": "Hab dich lieb{05}{05}{05}"
+  },
+  {
+   "i": 347,
+   "src": "21c1deee",
+   "de": "Hab dich lieb{05}{05}{05}"
+  },
+  {
+   "i": 348,
+   "src": "7c705610",
+   "de": "Kann nicht schlafen{05}{05}{05}"
+  },
+  {
+   "i": 349,
+   "src": "a0e401b4",
+   "de": "Kuss, Kuss!{05}{05}{05}"
+  },
+  {
+   "i": 350,
+   "src": "dddaee53",
+   "de": "Abend{05}{05}{05}"
+  },
+  {
+   "i": 351,
+   "src": "dddaee53",
+   "de": "Abend{05}{05}{05}"
+  },
+  {
+   "i": 352,
+   "src": "9a9b74d2",
+   "de": "Guten Morgen!{05}{05}{05}"
+  },
+  {
+   "i": 353,
+   "src": "9d1c910a",
+   "de": "Gut geschlafen?{05}{05}{05}"
+  },
+  {
+   "i": 354,
+   "src": "85adb12b",
+   "de": "So schön, dich zu sehen{05}{05}{05}"
+  },
+  {
+   "i": 355,
+   "src": "021089ad",
+   "de": "Gute Nacht{05}{05}{05}"
+  },
+  {
+   "i": 356,
+   "src": "375997ac",
+   "de": "Träum süß, ja?{05}{05}{05}"
+  },
+  {
+   "i": 357,
+   "src": "89d4cb48",
+   "de": "Hoffe, morgen wird toll{05}{05}{05}"
+  },
+  {
+   "i": 358,
+   "src": "db779031",
+   "de": "Für dich Liebe{05}{05}{05}"
+  },
+  {
+   "i": 359,
+   "src": "ba878d14",
+   "de": "Kopf hoch, ja?{05}{05}{05}"
+  },
+  {
+   "i": 360,
+   "src": "3530af48",
+   "de": "Steht dir!{05}{05}{05}"
+  },
+  {
+   "i": 361,
+   "src": "651f1fb9",
+   "de": "Ich denke immer\nnur an dich.{05}{05}{05}"
+  },
+  {
+   "i": 362,
+   "src": "15418ed2",
+   "de": "Vielen lieben Dank{05}{05}{05}"
+  },
+  {
+   "i": 363,
+   "src": "37e1aa81",
+   "de": "Träum von mir{05}{05}{05}"
+  },
+  {
+   "i": 364,
+   "src": "5148d2ce",
+   "de": "Heut träume\nich von dir.{05}{05}{05}"
+  },
+  {
+   "i": 365,
+   "src": "ccaaad83",
+   "de": "Ich mag dich, weißt du{05}{05}{05}"
+  },
+  {
+   "i": 366,
+   "src": "a3678c3a",
+   "de": "Bleibst du bei mir?{05}{05}{05}"
+  },
+  {
+   "i": 367,
+   "src": "bbc847a9",
+   "de": "Das solltest du nicht\nmit anderen tun.{05}{05}{05}"
+  },
+  {
+   "i": 368,
+   "src": "40456994",
+   "de": "Neck mich nicht{05}{05}{05}"
+  },
+  {
+   "i": 369,
+   "src": "44c36c95",
+   "de": "Wo hast du\ndas gelernt?{05}{05}{05}"
+  },
+  {
+   "i": 370,
+   "src": "e17fda4e",
+   "de": "Nein, nicht das{05}{05}{05}"
+  },
+  {
+   "i": 371,
+   "src": "63f1a4d1",
+   "de": "Nicht gut...{05}{05}{05}"
+  },
+  {
+   "i": 372,
+   "src": "9c914ab3",
+   "de": "Was ist los?{05}{05}{05}"
+  },
+  {
+   "i": 373,
+   "src": "9b471ae8",
+   "de": "Ein Streich?{05}{05}{05}"
+  },
+  {
+   "i": 374,
+   "src": "1f13fbbc",
+   "de": "Gehen wir heim?{05}{05}{05}"
+  },
+  {
+   "i": 376,
+   "src": "742b22ab",
+   "de": "Das tut weh{05}{05}{05}"
+  },
+  {
+   "i": 377,
+   "src": "9ce55f07",
+   "de": "Ist schon gut{05}{05}{05}"
+  },
+  {
+   "i": 378,
+   "src": "4bbcbe1b",
+   "de": "Ich liebe dich{05}{05}{05}"
+  },
+  {
+   "i": 379,
+   "src": "385dd5f2",
+   "de": "Heute kein Schlaf{05}{05}{05}"
+  },
+  {
+   "i": 380,
+   "src": "15c1971e",
+   "de": "Küsst du mich?{05}{05}{05}"
+  },
+  {
+   "i": 381,
+   "src": "9a9b74d2",
+   "de": "Guten Morgen!{05}{05}{05}"
+  },
+  {
+   "i": 382,
+   "src": "b43f0b4d",
+   "de": "Morgen!{05}{05}{05}"
+  },
+  {
+   "i": 383,
+   "src": "021089ad",
+   "de": "Gute Nacht...{05}{05}{05}"
+  },
+  {
+   "i": 384,
+   "src": "e167eee1",
+   "de": "Nacht...{05}{05}{05}"
+  },
+  {
+   "i": 390,
+   "src": "e06b0226",
+   "de": "Ich liebe dich wirklich{05}{05}{05}"
+  },
+  {
+   "i": 391,
+   "src": "aed01528",
+   "de": "Küss mich{05}{05}{05}"
+  },
+  {
+   "i": 392,
+   "src": "15c1971e",
+   "de": "Küsst du mich?{05}{05}{05}"
+  },
+  {
+   "i": 393,
+   "src": "aed01528",
+   "de": "Küss mich{05}{05}{05}"
+  },
+  {
+   "i": 394,
+   "src": "1d40fd6a",
+   "de": "Guten Morgen,{05}{05}{05}"
+  },
+  {
+   "i": 395,
+   "src": "b43f0b4d",
+   "de": "Morgen{05}{05}{05}"
+  },
+  {
+   "i": 396,
+   "src": "7efedf72",
+   "de": "Gute Nacht,{05}{05}{05}"
+  },
+  {
+   "i": 397,
+   "src": "c5990b77",
+   "de": "Geh ins Bett{05}{05}{05}"
+  },
+  {
+   "i": 398,
+   "src": "663ec17a",
+   "de": "Du gibst dein Bestes{05}{05}{05}"
+  },
+  {
+   "i": 399,
+   "src": "67a95d64",
+   "de": "Weiter so{05}{05}{05}"
+  },
+  {
+   "i": 400,
+   "src": "c54d0c8f",
+   "de": "Eine Musterschülerin{05}{05}{05}"
+  },
+  {
+   "i": 401,
+   "src": "c16d2776",
+   "de": "... Ich bleibe bei dir{05}{05}{05}"
+  },
+  {
+   "i": 402,
+   "src": "4790f362",
+   "de": "Über dich zu wachen,\nmacht mich froh.{05}{05}{05}"
+  },
+  {
+   "i": 403,
+   "src": "440225fb",
+   "de": "... Welch eine Dame{05}{05}{05}"
+  },
+  {
+   "i": 404,
+   "src": "6138ba75",
+   "de": "Ich bring dich heim{05}{05}{05}"
+  },
+  {
+   "i": 405,
+   "src": "ebce9fae",
+   "de": "Dann ein echter Kuss{05}{05}{05}"
+  },
+  {
+   "i": 406,
+   "src": "fb012a75",
+   "de": "Halt still{05}{05}{05}"
+  },
+  {
+   "i": 407,
+   "src": "ae60f88e",
+   "de": "... Solch einen Kuss\nkriegt nur die Braut.{05}{05}{05}"
+  },
+  {
+   "i": 408,
+   "src": "5a589cd4",
+   "de": "Ich date keine\nSchülerinnen.{05}{05}{05}"
+  },
+  {
+   "i": 409,
+   "src": "6678859e",
+   "de": "Spät. Los{05}{05}{05}"
+  },
+  {
+   "i": 411,
+   "src": "c007ec1d",
+   "de": "Fangen wir an?{05}{05}{05}"
+  },
+  {
+   "i": 412,
+   "src": "3641dfb2",
+   "de": "Zeit für eine\nlustige Stunde!{05}{05}{05}"
+  },
+  {
+   "i": 413,
+   "src": "99da7fe1",
+   "de": "Bist du bereit?{05}{05}{05}"
+  },
+  {
+   "i": 414,
+   "src": "1afe037d",
+   "de": "Richtig{05}{05}{05}"
+  },
+  {
+   "i": 415,
+   "src": "e06d12c1",
+   "de": "Ausgezeichnet!{05}{05}{05}"
+  },
+  {
+   "i": 416,
+   "src": "b020a295",
+   "de": "Erstaunlich...{05}{05}{05}"
+  },
+  {
+   "i": 417,
+   "src": "d829a853",
+   "de": "Falsch...{05}{05}{05}"
+  },
+  {
+   "i": 418,
+   "src": "e68efbba",
+   "de": "Haben Sie zugehört?{05}{05}{05}"
+  },
+  {
+   "i": 419,
+   "src": "54277707",
+   "de": "Schade{05}{05}{05}"
+  },
+  {
+   "i": 420,
+   "src": "09001fd5",
+   "de": "Hast du verstanden?{05}{05}{05}"
+  },
+  {
+   "i": 421,
+   "src": "4433eae7",
+   "de": "Knapp bestanden,\nwürde ich sagen.{05}{05}{05}"
+  },
+  {
+   "i": 422,
+   "src": "a4bf1f99",
+   "de": "... Gut.\nDas war's.{05}{05}{05}"
+  },
+  {
+   "i": 423,
+   "src": "e03c3e52",
+   "de": "Du musst wiederholen{05}{05}{05}"
+  },
+  {
+   "i": 424,
+   "src": "a1569a07",
+   "de": "Was?{05}{05}{05}"
+  },
+  {
+   "i": 425,
+   "src": "a5a3b5d2",
+   "de": "Lass das!{05}{05}{05}"
+  },
+  {
+   "i": 426,
+   "src": "0f44f49d",
+   "de": "Ich träume von dir{05}{05}{05}"
+  },
+  {
+   "i": 427,
+   "src": "41c65526",
+   "de": "Hab dich lieb{05}{05}{05}"
+  },
+  {
+   "i": 428,
+   "src": "0c064e47",
+   "de": "Heute kein Schlaf{05}{05}{05}"
+  },
+  {
+   "i": 429,
+   "src": "1d40fd6a",
+   "de": "Guten Morgen{05}{05}{05}"
+  },
+  {
+   "i": 430,
+   "src": "1d40fd6a",
+   "de": "Guten Morgen{05}{05}{05}"
+  },
+  {
+   "i": 431,
+   "src": "b43f0b4d",
+   "de": "Morgen!{05}{05}{05}"
+  },
+  {
+   "i": 432,
+   "src": "b43f0b4d",
+   "de": "Morgen!{05}{05}{05}"
+  },
+  {
+   "i": 433,
+   "src": "7efedf72",
+   "de": "Gute Nacht{05}{05}{05}"
+  },
+  {
+   "i": 434,
+   "src": "7efedf72",
+   "de": "Gute Nacht{05}{05}{05}"
+  },
+  {
+   "i": 435,
+   "src": "e167eee1",
+   "de": "Nacht{05}{05}{05}"
+  },
+  {
+   "i": 436,
+   "src": "e167eee1",
+   "de": "Nacht{05}{05}{05}"
+  },
+  {
+   "i": 437,
+   "src": "e167eee1",
+   "de": "Nacht{05}{05}{05}"
+  },
+  {
+   "i": 438,
+   "src": "c5990b77",
+   "de": "Geh ins Bett{05}{05}{05}"
+  },
+  {
+   "i": 439,
+   "src": "c5990b77",
+   "de": "Geh ins Bett{05}{05}{05}"
+  },
+  {
+   "i": 440,
+   "src": "c16d2776",
+   "de": "... Ich bleibe bei dir{05}{05}{05}"
+  },
+  {
+   "i": 441,
+   "src": "440225fb",
+   "de": "... Was für eine Dame{05}{05}{05}"
+  },
+  {
+   "i": 442,
+   "src": "440225fb",
+   "de": "... Was für eine Dame{05}{05}{05}"
+  },
+  {
+   "i": 443,
+   "src": "6138ba75",
+   "de": "Ich bring dich heim{05}{05}{05}"
+  },
+  {
+   "i": 444,
+   "src": "ebce9fae",
+   "de": "Dann ein echter Kuss{05}{05}{05}"
+  },
+  {
+   "i": 445,
+   "src": "fb012a75",
+   "de": "Halt still{05}{05}{05}"
+  },
+  {
+   "i": 446,
+   "src": "6678859e",
+   "de": "Spät. Los{05}{05}{05}"
+  },
+  {
+   "i": 447,
+   "src": "6678859e",
+   "de": "Spät. Los{05}{05}{05}"
+  },
+  {
+   "i": 448,
+   "src": "6678859e",
+   "de": "Spät. Los{05}{05}{05}"
+  },
+  {
+   "i": 453,
+   "src": "c007ec1d",
+   "de": "Fangen wir an?{05}{05}{05}"
+  },
+  {
+   "i": 454,
+   "src": "cc0e9d88",
+   "de": "Zeit für eine lustige Stunde!{05}{05}{05}"
+  },
+  {
+   "i": 455,
+   "src": "99da7fe1",
+   "de": "Bist du bereit?{05}{05}{05}"
+  },
+  {
+   "i": 456,
+   "src": "e06d12c1",
+   "de": "Ausgezeichnet!{05}{05}{05}"
+  },
+  {
+   "i": 457,
+   "src": "b020a295",
+   "de": "Wunderbar...{05}{05}{05}"
+  },
+  {
+   "i": 458,
+   "src": "8cbf3b48",
+   "de": "Gut gemacht{05}{05}{05}"
+  },
+  {
+   "i": 459,
+   "src": "8cbf3b48",
+   "de": "Gut gemacht{05}{05}{05}"
+  },
+  {
+   "i": 460,
+   "src": "e68efbba",
+   "de": "Hast du zugehört?{05}{05}{05}"
+  },
+  {
+   "i": 461,
+   "src": "829dce67",
+   "de": "Nein{05}{05}{05}"
+  },
+  {
+   "i": 462,
+   "src": "829dce67",
+   "de": "Nein{05}{05}{05}"
+  },
+  {
+   "i": 463,
+   "src": "a1569a07",
+   "de": "Was?{05}{05}{05}"
+  },
+  {
+   "i": 464,
+   "src": "a5a3b5d2",
+   "de": "Lass das!{05}{05}{05}"
+  },
+  {
+   "i": 465,
+   "src": "41c65526",
+   "de": "Hab dich lieb{05}{05}{05}"
+  },
+  {
+   "i": 466,
+   "src": "41c65526",
+   "de": "Hab dich lieb{05}{05}{05}"
+  },
+  {
+   "i": 467,
+   "src": "3022e694",
+   "de": "Oh...{05}{05}{05}"
+  },
+  {
+   "i": 468,
+   "src": "628127aa",
+   "de": "Ja{05}{05}{05}"
+  },
+  {
+   "i": 469,
+   "src": "8efa2035",
+   "de": "OK!{05}{05}{05}"
+  }
+ ]
+}

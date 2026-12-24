@@ -1,0 +1,25 @@
+{
+ "file": "msgsec053.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "64ee076e",
+   "fr": "Stock bas pour l'objectif.\nRéassortir ?{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "d356d618",
+   "fr": "Stock épuisé.\nRéassortir ?{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "49e1f751",
+   "fr": "Objectif atteint, mais\nréassortir quand même ?{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "6bb0f251",
+   "fr": "L'argent en haut à droite\npendant WORK TIME : les fonds\nde la boutique pour ses frais.{05}{05}{05}"
+  }
+ ]
+}

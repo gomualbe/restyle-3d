@@ -1,0 +1,690 @@
+{
+ "file": "msgsec175.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "a6b30566",
+   "de": "Promo_G-Fashion Anfrage 1{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "0e2ee839",
+   "de": "Diese freche Hikari-Göre\nklaut mir die Kundinnen,\nsag ich euch!{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "b40f2f74",
+   "de": "Ja! Jetzt gibt's Feuer mit\n{1B}C9scharfer Munition{1B}C1{1B}h0033!{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "2844dfe4",
+   "de": "{1B}C9Scharfe Munition{1B}C1{1B}h0033?\nChef, wieder eine\nGeschenkaktion?{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "cae7cf73",
+   "de": "Frauen lieben halt\nGeschenke, klar.{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "5071c68c",
+   "de": "Waren, Süßes, wir geben\nihnen was Feines.{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "34a11c17",
+   "de": "Ah, willkommen!\nNeue Kimonos da,\nschau sie dir an.{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "bba2d182",
+   "de": "Lass dir Zeit, schau\ndich in Ruhe um.{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "d5c76bb7",
+   "de": "Suezou von \"G-Fashion\" verteilt\njetzt {1B}C9Werbegeschenke{1B}C6{1B}h0009.{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "d2c87d79",
+   "de": "Nach Suezou{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "474bb354",
+   "de": "In letzter Zeit sind\ndie Kundinnen weg,\nfindest du nicht?{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "93d501e1",
+   "de": "Suezou von \"G-Fashion\" streut\nGerüchte über \"%s\".{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "cef7d101",
+   "de": "Suezou führt{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "bfdd6b6a",
+   "de": "Ein ehrlicher Mann wie ich\ntut nichts Krummes,\nnaja, falls doch...{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "5a641075",
+   "de": "Die Frauen sind treu\nund ehrlich, also,{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "f812ae07",
+   "de": "Nur Damen kommen,\nbetrügen mich nie,\ndoch wenn...{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "824e7c56",
+   "de": "Ach, selbst in meinem Alter\nso beliebt, wie schön!\nWie Ente und Känguru!{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "1418e864",
+   "de": "Lauter Schönheiten hier,\nda scheffel ich Geld,\nwahahaha!{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "8bb1eaba",
+   "de": "He, Fräulein,\nich hab mehr Jahre\nund Schneid als du!{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "017e6616",
+   "de": "Strample nur,\nes bringt nichts.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "544a236e",
+   "de": "Suezou am Boden{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "1c21d7c7",
+   "de": "Ah, sein Traum! Man\nzieht die Leiter weg,\nund er fällt.{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "93d501e1",
+   "de": "Suezou von \"G-Fashion\" streut\nGerüchte über \"%s\".{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "14ac4f10",
+   "de": "...Doch \"%s\" hatte\neinen guten Ruf, es\nbrachte nichts.{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "a1339600",
+   "de": "Von einem Kind reingelegt,\nverflixt!{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "1f5912b1",
+   "de": "Wer widerspricht mir Älterem,\ndu Göre, du bist nichts.{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "93d501e1",
+   "de": "Suezou von \"G-Fashion\" streut\nGerüchte über \"%s\".{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "14ac4f10",
+   "de": "...Doch \"%s\" hatte\neinen guten Ruf, es\nbrachte nichts.{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "a1339600",
+   "de": "Von einem Kind reingelegt,\nverflixt!{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "3380b006",
+   "de": "Du forderst mich?\nPfft, das beeindruckt\nmich nicht, heh.{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "34af42c8",
+   "de": "Suezou von \"G-Fashion\" startet\n{1B}C9Massenwerbung{1B}C6{1B}h0076.{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "c78a5cd4",
+   "de": "Ein hübsches junges Fräulein,\nkein Kampf für dich!{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "0eb58cff",
+   "de": "Geschäft ist Krieg, Kind, dein\nsüßes Gesicht sieht für mich\nwie ein Dämon aus.{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "34af42c8",
+   "de": "Suezou von \"G-Fashion\" startet\n{1B}C9Massenwerbung{1B}C6{1B}h0076.{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "9ac59596",
+   "de": "Dich mit mir anzulegen,\nwas für eine Frechheit,\n{1B}C9Heuschreckenpipi{1B}C1{1B}h0270!{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "d5c76bb7",
+   "de": "Suezou von \"G-Fashion\" verteilt\njetzt {1B}C9Werbegeschenke{1B}C6{1B}h0009.{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "9ac59596",
+   "de": "Dich mit mir anzulegen,\nwas für eine Frechheit,\n{1B}C9Heuschreckenpipi{1B}C1{1B}h0270!{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "d5c76bb7",
+   "de": "Suezou von \"G-Fashion\" verteilt\njetzt {1B}C9Werbegeschenke{1B}C6{1B}h0009.{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "f4900770",
+   "de": "Promo_V Anfr. 1{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "13f57463",
+   "de": "So, Zeit für die\n\"{1B}C9Aktion{1B}C1{1B}h0071\"! Wir schalten\nWerbung im Netz!{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "1d15865b",
+   "de": "Damit strömen die Kundinnen!\nDas Geld fließt!{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "11c7e97a",
+   "de": "Betty von \"V\"\nschaltet Werbung\nim Netz.{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "f4900770",
+   "de": "Promo_V Anfr. 1{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "284960fd",
+   "de": "Hm... Die Konkurrenz ist wohl\nnicht so stark...{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "3ffef12f",
+   "de": "\"Vorsicht ist besser\", sagt\nman, also ein kleiner\nSeitenhieb?{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "4d7d8b2d",
+   "de": "\"Die {1B}C9Inhaberin{1B}C1{1B}h0005 von %s\ngibt ihr Geld wohl\nblindlings aus...\"{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "93623fc0",
+   "de": "\"Kein Cashflow mehr,\nder Laden geht unter.\"\nHeh.{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "61324908",
+   "de": "Gut! Ich stell's gleich\nin den {1B}C9Blog{1B}C1{1B}h0251!{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "423fe8ac",
+   "de": "Betty von \"V\"\nstreut Gerüchte\nüber \"%s\".{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "f4900770",
+   "de": "Promo_V Anfr. 1{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "f6c48f39",
+   "de": "Bald ist Weihnacht,\ndie Stadt lebt!{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "8b1d97ec",
+   "de": "Nutzen wir die\nStimmung und\nmachen Sale, ja?{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "6a205452",
+   "de": "Kundinnen sind froh,\n\"V\" verdient fett,\nalles bestens!{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "f61b0159",
+   "de": "Betty von \"V\" macht einen\n{1B}C9Weihnachtssale{1B}C6{1B}h0238.{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "e56c3560",
+   "de": "Promo_Gelpin Anfr. 1{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "447bb65a",
+   "de": "Hm, hm... Ich\nmuss den Umsatz\nsteigern...{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "04391e61",
+   "de": "Oh! Wie wär's mit\ndieser Taktik,\nwas meint ihr?{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "270de9cb",
+   "de": "Saya von \"Gelpin\" macht\neinen {1B}C9Sommersale{1B}C6{1B}h0237.{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "e56c3560",
+   "de": "Promo_Gelpin Anfr. 1{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "3630bbfc",
+   "de": "Ah, %s...{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "56fcfc20",
+   "de": "Hör mal... Ich bin down,\nbei \"Gelpin\" läuft es\nnicht gut...{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "1c49ed0d",
+   "de": "Na ja, anscheinend streut \"V\"\nGerüchte über uns...{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "19c68e46",
+   "de": "Das ist mies, oder?\nEs geht nur abwärts...{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "acce7bdc",
+   "de": "Mein Vater meint, wenn's mich\nso mitnimmt, soll ich den\nLaden aufgeben, der Arme...{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "c7fbe2ac",
+   "de": "\"V\" hat es auf \"Gelpin\"\nabgesehen und tut uns, was\nihnen Mieses einfällt.{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "77b12a93",
+   "de": "Das macht mich so wütend!\nUff... Ich verliere nicht,\nschon gar nicht gegen \"V\"!{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "ce190118",
+   "de": "%s, pass\nauch auf, ja?{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "c5fef118",
+   "de": "Geben wir beide alles\nfür den Award!{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "cb5ebeb4",
+   "de": "Saya von \"Gelpin\" macht einen\n{1B}C9Schlusssale{1B}C6{1B}h0239.{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "d20119a1",
+   "de": "Promo_V allg. Lv1{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "1f272889",
+   "de": "Ups!\n\"V\" verliert?!{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "66a9f39c",
+   "de": "Wenn's so weit kommt...\nDann mach ich noch mehr\n{1B}C9Aktionen{1B}C1{1B}h0071!{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "11c7e97a",
+   "de": "Betty von \"V\"\nschaltet Werbung\nim Netz.{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "df6b4491",
+   "de": "Hm... Jetzt muss\nich ernst machen,\nsonst wird's übel!{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "11c7e97a",
+   "de": "Betty von \"V\"\nschaltet Werbung\nim Netz.{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "613da610",
+   "de": "So ein Frust!\n\"V\" verliert\nnie!!{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "11c7e97a",
+   "de": "Betty von \"V\"\nschaltet Werbung\nim Netz.{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "fc111ddb",
+   "de": "Oh mein Gott!\nStreng dich an,\necht jetzt~{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "11c7e97a",
+   "de": "Betty von \"V\"\nschaltet Werbung\nim Netz.{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "333417bc",
+   "de": "Promo_Gelpin allg. Lv1{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "7fa82930",
+   "de": "Wie erwartet, %s!\n\"Gelpin\" gibt auch nicht auf.{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "bc6676ca",
+   "de": "Saya von \"Gelpin\"\nverschickt {1B}C9DM{1B}C6{1B}h0075.{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "65f6e4ba",
+   "de": "Hm, wir brauchen auch\nein Comeback...!{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "bc6676ca",
+   "de": "Saya von \"Gelpin\"\nverschickt {1B}C9DM{1B}C6{1B}h0075.{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "82c1d50a",
+   "de": "Mal sehen, mal sehen,\n\"Gelpin\" braucht ein Comeback\nund frohe Kundinnen...{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "bc6676ca",
+   "de": "Saya von \"Gelpin\"\nverschickt {1B}C9DM{1B}C6{1B}h0075.{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "3f2aa539",
+   "de": "%s ist toll...\nIch muss mehr tun!{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "04d72159",
+   "de": "Saya von \"Gelpin\" ändert\ndas {1B}C9Facing{1B}C6{1B}h0265.{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "765df196",
+   "de": "Promo_Gelpin Sieg{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "41fe1855",
+   "de": "Wow!\n\"Gelpin\" läuft super!\nSo schön!{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "f58081e5",
+   "de": "Über Kontakte hat mir\nPapa viele Kundinnen\ngebracht...{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "bef360bf",
+   "de": "Auch für meinen Vater will ich\nden {1B}C9Bronze Award{1B}C1{1B}h0020\nholen!{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "a07c0968",
+   "de": "Sorry, %s...\nAber so gewinnt \"Gelpin\"\nweiter!{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "a3b124bf",
+   "de": "Promo_V Sieg{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "b7cb5306",
+   "de": "Wow! \"V\" läuft super!\nAlles verkauft sich,\nder Gewinn sprudelt!{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "49f869e5",
+   "de": "Leichter Sieg!\nDer {1B}C9Bronze Award{1B}C1{1B}h0020\ngeht an \"V\"!{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "db2d13c9",
+   "de": "Oh, \"V\" gewinnt?{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "dd82074e",
+   "de": "Mein Geschäftssinn ist\nunschlagbar. Öde!{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "d535a5e1",
+   "de": "Promo_U&A Anfr. 1{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "42e1c68f",
+   "de": "Hehe...\nMit frühem Sale baue ich\nden Vorsprung aus!{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "0a1ef21f",
+   "de": "Yumiko von \"U&A\" macht Sale\nfrüher als alle anderen.{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "3270cfcc",
+   "de": "Promo_U&A Anfr. 2{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "56e2a469",
+   "de": "Ich hänge ein Plakat\nam Bahnhof auf, das\nU&As Macht zeigt!{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "b92de94f",
+   "de": "Yumiko von \"U&A\" startet\n{1B}C9Massenwerbung{1B}C6{1B}h0076.{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "aac6b242",
+   "de": "Promo_Sirius Anfr. 1{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "463122eb",
+   "de": "Wir machen Riesensale, auch\nmit Verlust!{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "d71993af",
+   "de": "Der Bestand muss raus,\ndamit Neues kommt!{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "e4337edf",
+   "de": "Tsubasa von \"Sirius\" macht\neinen {1B}C9Sommersale{1B}C6{1B}h0237\nmit Verlust.{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "88f3d6a9",
+   "de": "Promo_U&A groß{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "0a91b896",
+   "de": "\"U&A\" blamiert, das\nverzeih ich nicht!{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "f818480c",
+   "de": "Bild dir nichts ein!\nIch zeig dir, was\nU&A wirklich kann!{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "8f056cbe",
+   "de": "Denkst du, du hast\ngesiegt? Falsch!\nUnterschätz U&A nicht!{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "a377fb88",
+   "de": "Yumiko von \"U&A\" wirbt\nin einem Magazin.{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "fceb494a",
+   "de": "Promo_U&A allg. Lv1{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "9ae206ef",
+   "de": "Grr! Zu weit gegangen...\nDas dulde ich nicht mehr.{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "3174c8d7",
+   "de": "...So eine Frechheit, \"U&A\" so\nzu überholen! Du hast mich\nblamiert!{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "59242c49",
+   "de": "Du kommst davon? U&As Werbung\nist eine Klasse höher.\nDas Blatt wendet sich!{05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "a377fb88",
+   "de": "Yumiko von \"U&A\" wirbt\nin einem Magazin.{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "aaaad537",
+   "de": "Ach, Glück kann\njede mal haben.\nWas, nur %s?{05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "7cfee98a",
+   "de": "Ich bin Profi in {1B}C9Marketing{1B}C1{1B}h0034,\nvergiss das nicht.{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "a9d03334",
+   "de": "Hah...\nGenieß es,\nsolange du kannst.{05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "938de7f9",
+   "de": "\"U&A\" ist bald\nwieder ganz oben!{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "0f0386c4",
+   "de": "Uff... Ich veranstalte eine\nMesse. Nur U&A gehört\nan die Spitze!{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "18351162",
+   "de": "Yumiko von \"U&A\"\nmacht eine Messe.{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "6887a360",
+   "de": "Promo_Sirius allg. Lv1{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "9b0173b8",
+   "de": "Oh nein!\nMit mir kann \"Sirius\"\nnicht verlieren!{05}{05}{05}"
+  },
+  {
+   "i": 126,
+   "src": "c984c822",
+   "de": "Jetzt geht nur noch\ndas. Abwarten!{05}{05}{05}"
+  },
+  {
+   "i": 127,
+   "src": "82b7aaa4",
+   "de": "Tsubasa von \"Sirius\" wirbt\nin einem Magazin.{05}{05}{05}"
+  },
+  {
+   "i": 128,
+   "src": "91534808",
+   "de": "Oh nein!\nNicht zaghaft sein!\nAlso: {1B}C9DM{1B}C1{1B}h0075!{05}{05}{05}"
+  },
+  {
+   "i": 129,
+   "src": "a45632e5",
+   "de": "Tsubasa von \"Sirius\"\nverschickt {1B}C9DM{1B}C6{1B}h0075.{05}{05}{05}"
+  },
+  {
+   "i": 130,
+   "src": "b9f03ec2",
+   "de": "Pfft! Keiner versteht's,\nalles Trottel!\n\"Sirius\" räumt das Lager!{05}{05}{05}"
+  },
+  {
+   "i": 131,
+   "src": "d0044176",
+   "de": "Tsubasa von \"Sirius\" macht\nSale mit Verlust.{05}{05}{05}"
+  },
+  {
+   "i": 132,
+   "src": "18daf02c",
+   "de": "Promo_Sirius Sieg{05}{05}{05}"
+  },
+  {
+   "i": 133,
+   "src": "30f1492a",
+   "de": "Der {1B}C9Silver Award{1B}C1{1B}h0022\ngehört \"Sirius\"!\nAha!{05}{05}{05}"
+  },
+  {
+   "i": 134,
+   "src": "6969aa93",
+   "de": "Aha! \"Sirius\" war der\nperfekte Ladenname!\nStrahlend hell!{05}{05}{05}"
+  },
+  {
+   "i": 135,
+   "src": "a362b463",
+   "de": "Ich strahle auch\nimmer mehr!{05}{05}{05}"
+  },
+  {
+   "i": 136,
+   "src": "80e021ba",
+   "de": "\"Sirius\" liegt weit\nvorn, was? Aha-ha!\nKapiert?{05}{05}{05}"
+  }
+ ]
+}

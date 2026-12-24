@@ -1,0 +1,190 @@
+{
+ "file": "msgsec005.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "5c722e20",
+   "de": "Sommerpreis Jahr 4{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "316db911",
+   "de": "Sommerpreis Jahr 3{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "041707be",
+   "de": "Sommerpreis Jahr 2{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "013f32b6",
+   "de": "Sommerpreis Jahr 1{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "87213de6",
+   "de": "Winter-Diamant J. 4{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "e1dbe258",
+   "de": "Goldeule Jahr 3{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "cae10fcc",
+   "de": "Silber Jahr 2{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "adfa049f",
+   "de": "Bronze Jahr 1{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "2a02acca",
+   "de": "Preis: Platinum Award{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "273bfbd3",
+   "de": "Preis: Gold Award{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "f3590d22",
+   "de": "Preis: Silver Award{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "3ca468a6",
+   "de": "Preis: Bronze Grand{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "20edd489",
+   "de": "Akademie\nEhrenpreis\nDotiert: 500.000\n\nFür sehr gute\nNoten im Examen\ndes 1. Halbjahrs\nim 4. Jahr der\nModeakademie.{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "c41a1e9c",
+   "de": "Akademie\nEhrenpreis\nDotiert: 300.000\n\nFür sehr gute\nNoten im Examen\ndes 1. Halbjahrs\nim 3. Jahr der\nModeakademie.{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "29851ce6",
+   "de": "Akademie\nEhrenpreis\nDotiert: 100.000\n\nFür sehr gute\nNoten im Examen\ndes 1. Halbjahrs\nim 2. Jahr der\nModeakademie.{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "6f651be0",
+   "de": "Akademie\nEhrenpreis\nDotiert: 50.000\n\nFür sehr gute\nNoten im Examen\ndes 1. Halbjahrs\nim 1. Jahr der\nModeakademie.{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "76127883",
+   "de": "Akademie\nDiamanteule\nDotiert: 500.000\n\nFür sehr gute\nNoten im Examen\ndes 2. Halbjahrs\nim 4. Jahr der\nModeakademie.{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "37026412",
+   "de": "Akademie\nGoldeule\nDotiert: 300.000\n\nFür sehr gute\nNoten im Examen\ndes 2. Halbjahrs\nim 3. Jahr der\nModeakademie.{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "df912e33",
+   "de": "Akademie\nSilbereule\nDotiert: 100.000\n\nFür sehr gute\nNoten im Examen\ndes 2. Halbjahrs\nim 2. Jahr der\nModeakademie.{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "65ec5a3c",
+   "de": "Akademie\nBronzeeule\nDotiert: 50.000\n\nFür sehr gute\nNoten im Examen\ndes 2. Halbjahrs\nim 1. Jahr der\nModeakademie.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "17d86375",
+   "de": "Business Award\nPlatinum Award\nDotiert: 10.000.000\n\nFür den Laden mit\ndem größten Markt-\nanteil aller\nLäden auf Level 4\nbeim Award.{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "2f464171",
+   "de": "Business Award\nGold Award\nDotiert: 5.000.000\n\nFür den Laden mit\ndem größten Markt-\nanteil aller\nLäden auf Level 3\nbeim Award.{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "4dd92831",
+   "de": "Business Award\nSilver Award\nDotiert: 3.000.000\n\nFür den Laden mit\ndem größten Markt-\nanteil aller\nLäden auf Level 2\nbeim Award.{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "6f9950c9",
+   "de": "Business Award\nBronze Award\nDotiert: 1.000.000\n\nFür den Laden mit\ndem größten Markt-\nanteil aller\nLäden auf Level 1\nbeim Award.{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "98887c26",
+   "de": "Pokal noch nicht\nerhalten{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "f5238f0d",
+   "de": "Akademie\nEhrenpreis\n500.000\n\nEhrenpreis\ngewonnen!{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "b76f23fe",
+   "de": "Akademie\nEhrenpreis\n300.000\n\nEhrenpreis\ngewonnen!{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "4d6078a6",
+   "de": "Akademie\nEhrenpreis\n100.000\n\nEhrenpreis\ngewonnen!{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "f0a80969",
+   "de": "Akademie\nEhrenpreis\n50.000\n\nEhrenpreis\ngewonnen!{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "96a0213c",
+   "de": "Akademie\nDiamanteule\n500.000\n\nDiamanteule\ngewonnen!{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "e801f792",
+   "de": "Akademie\nGoldeule\n300.000\n\nGoldeule\ngewonnen!{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "0c0c375b",
+   "de": "Akademie\nSilbereule\n100.000\n\nSilbereule\ngewonnen!{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "68a3dcce",
+   "de": "Akademie\nBronzeeule\n50.000\n\nBronzeeule\ngewonnen!{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "d37586f7",
+   "de": "Business Award\nPlatinum Award\n10.000.000\n\nDu hast den\nPlatinum Award\ngewonnen!{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "2fd1e81e",
+   "de": "Business Award\nGold Award\n5.000.000\n\nDu hast den\nGold Award\ngewonnen!{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "70699dc2",
+   "de": "Business Award\nSilver Award\n3.000.000\n\nDu hast den\nSilver Award\ngewonnen!{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "12a42401",
+   "de": "Business Award\nBronze Award\n1.000.000\n\nDu hast den\nBronze Award\ngewonnen!{05}{05}{05}"
+  }
+ ]
+}

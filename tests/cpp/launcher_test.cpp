@@ -439,7 +439,7 @@ int main(int argc, char** argv) {
 namespace {
 
 void write_marker(const DataDirs& d, const std::string& lang) {
-    std::ofstream out(d.root / "prepared-0.4.1", std::ios::binary | std::ios::trunc);
+    std::ofstream out(d.root / "prepared-0.4.5", std::ios::binary | std::ios::trunc);
     out << lang << "\n";
 }
 
@@ -478,7 +478,7 @@ TEST_CASE("wizard_dump_then_language_then_prepare_en") {
     REQUIRE(load_config(d.config_file, loaded));
     CHECK(loaded.game.rom == path_to_utf8(rom));
 
-    Command c = w.on_language_choice(Language::English);
+    Command c = w.on_language_choice(GameVariant::En);
     CHECK(c.kind == CommandKind::Prepare);
     CHECK(c.path == rom);
     CHECK(c.variant == "en");
@@ -509,26 +509,35 @@ TEST_CASE("wizard_japanese_choice_prepares_jp") {
     touch(rom);
     w.on_dump_chosen(rom);
 
-    Command c = w.on_language_choice(Language::Japanese);
+    Command c = w.on_language_choice(GameVariant::Jp);
     CHECK(c.variant == "jp");
     CHECK(w.config().game.variant == GameVariant::Jp);
 }
 
-TEST_CASE("Italian is prepared as its own language") {
-    auto d = fresh_dirs("wizard-it-choice");
-    Wizard w(config_with(GameVariant::En), d);
+TEST_CASE("every language is prepared as itself") {
+    for (int i = 0; i < kVariantCount; ++i) {
+        const auto language = static_cast<GameVariant>(i);
+        const std::string code = kVariantNames[i].code;
+        CAPTURE(code);
+        auto d = fresh_dirs("wizard-choice-" + code);
+        Wizard w(config_with(GameVariant::En), d);
 
-    std::filesystem::path rom = d.root / "game.3ds";
-    touch(rom);
-    w.on_dump_chosen(rom);
+        std::filesystem::path rom = d.root / "game.3ds";
+        touch(rom);
+        w.on_dump_chosen(rom);
 
-    Command c = w.on_language_choice(Language::Italian);
-    CHECK(c.variant == "it");
-    CHECK(w.config().game.variant == GameVariant::It);
-    const auto argv = command_argv(c, {});
-    const auto at = std::find(argv.begin(), argv.end(), "--language");
-    REQUIRE(at != argv.end());
-    CHECK(*(at + 1) == "it");
+        Command c = w.on_language_choice(language);
+        CHECK(c.variant == code);
+        CHECK(w.config().game.variant == language);
+        const auto argv = command_argv(c, {});
+        const auto at = std::find(argv.begin(), argv.end(), "--language");
+        if (language == GameVariant::Jp) {
+            CHECK(at == argv.end());
+        } else {
+            REQUIRE(at != argv.end());
+            CHECK(*(at + 1) == code);
+        }
+    }
 }
 
 TEST_CASE("wizard_prepare_wrong_input_returns_to_dump") {
@@ -538,7 +547,7 @@ TEST_CASE("wizard_prepare_wrong_input_returns_to_dump") {
     std::filesystem::path rom = d.root / "game.3ds";
     touch(rom);
     w.on_dump_chosen(rom);
-    w.on_language_choice(Language::Japanese);
+    w.on_language_choice(GameVariant::Jp);
 
     Progress e;
     e.phase = "error";
@@ -558,7 +567,7 @@ TEST_CASE("wizard_prepare_failure_returns_to_language") {
     std::filesystem::path rom = d.root / "game.3ds";
     touch(rom);
     w.on_dump_chosen(rom);
-    w.on_language_choice(Language::English);
+    w.on_language_choice(GameVariant::En);
 
     Progress e;
     e.phase = "error";
@@ -577,7 +586,7 @@ TEST_CASE("wizard_cancel_returns_to_language") {
     std::filesystem::path rom = d.root / "game.3ds";
     touch(rom);
     w.on_dump_chosen(rom);
-    w.on_language_choice(Language::English);
+    w.on_language_choice(GameVariant::En);
 
     w.on_cancel();
 
@@ -750,7 +759,7 @@ TEST_CASE("wizard_new_dump_drops_old_marker") {
 
     w.on_dump_chosen(other);
     CHECK(w.state() == LauncherState::ChooseLanguage);
-    CHECK_FALSE(std::filesystem::exists(d.root / "prepared-0.4.1"));
+    CHECK_FALSE(std::filesystem::exists(d.root / "prepared-0.4.5"));
 
     Wizard w2(w.config(), d);
     w2.start();
@@ -826,7 +835,7 @@ static Command prepare_jp(Wizard& w, const DataDirs& d) {
     const auto rom = d.root / "game.3ds";
     touch(rom);
     w.on_dump_chosen(rom);
-    w.on_language_choice(Language::Japanese);
+    w.on_language_choice(GameVariant::Jp);
     write_marker(d, "jp");
     return w.on_process_exited(0);
 }
@@ -1052,7 +1061,7 @@ TEST_CASE("wizard_language_changed_in_settings_prepares_without_asking") {
     std::filesystem::path rom = d.root / "game.3ds";
     touch(rom);
     w.on_dump_chosen(rom);
-    w.on_language_choice(Language::English);
+    w.on_language_choice(GameVariant::En);
     write_marker(d, "en");
     w.on_process_exited(0);
     REQUIRE(w.state() == LauncherState::Ready);
@@ -1070,7 +1079,7 @@ TEST_CASE("wizard_language_unchanged_stays_ready") {
     std::filesystem::path rom = d.root / "game.3ds";
     touch(rom);
     w.on_dump_chosen(rom);
-    w.on_language_choice(Language::English);
+    w.on_language_choice(GameVariant::En);
     write_marker(d, "en");
     w.on_process_exited(0);
 

@@ -1,0 +1,840 @@
+{
+ "file": "msgsec004.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "3307ee74",
+   "de": "Inhaberin des Modeladens ihrer\nverstorbenen Schwester. 20.{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "16286e99",
+   "de": "Voller Name: Jin Morimiya.\n26 Jahre. Perfekter Butler und\ndein Freund seit Kindertagen.{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "1750208c",
+   "de": "Voller Name: Leo Natsuki.\n19 Jahre. Ein fröhlicher junger\nMann, der Designer werden will.{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "790f9dfe",
+   "de": "Voller Name: Yves Odier.\n16 Jahre. Wirkt kühl, hat aber\neine schelmische Seite.{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "8dabbcac",
+   "de": "Voller Name: Akira Hori.\n27 Jahre. Freundlich und sanft\nzu allen.{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "f4d9299a",
+   "de": "Voller Name: David Fleming.\n32 Jahre. Kultiviert und streng,\nganz der Engländer.{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "ed7b5d8a",
+   "de": "Voller Name: George Rogers.\n29 Jahre. Hat eine starke\nAusstrahlung.{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "129869e1",
+   "de": "Voller Name: Rick Gruber.\n23 Jahre. Sehr gerecht; er kann\nSchwache nicht im Stich lassen.{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "f878e4f1",
+   "de": "Deine große Schwester.\n27 Jahre. Sie hat dir den Laden\nhinterlassen. Jin ist dein\nFreund seit Kindertagen.{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "e0149742",
+   "de": "Voller Name: Mari Tachibana.\n25 Jahre. Erfahrene Mitarbeiterin\nin deinem Laden.{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "15432b26",
+   "de": "Naomi Yamashita.\n19 Jahre. Verliebt.{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "f655ac3d",
+   "de": "Voller Name: Yumiko Shimayumi.\n24 Jahre. Stolz und\nselbstbewusst.{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "d77ddc6d",
+   "de": "Voller Name: Suezou Ida.\n67 Jahre. Ein alter Hase mit\ngerissenem Geschäftssinn.{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "3ddbdf02",
+   "de": "Voller Name: Yoshikuni Otani.\n37 Jahre. Chef der Immobilien-\nfirma Tannic Innovation.{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "62ea1e04",
+   "de": "25 Jahre. Tatkräftig und\neigensinnig.{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "66e82a1f",
+   "de": "20. Hat gerade eröffnet und\nkämpft trotz Flops weiter.{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "aa929966",
+   "de": "31 Jahre. Sehr ernsthaft und\nmanchmal etwas schusselig...{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "f4941267",
+   "de": "28 Jahre. Spricht etwas holprig\nJapanisch, kennt sich aber mit\nWerbung bestens aus.{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "a1850718",
+   "de": "22 Jahre. Als still und ohne\njede Miene bekannt. Stark in\nder Datenanalyse.{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "6f436679",
+   "de": "35 Jahre. Laut und impulsiv,\nentscheidet bei allem\nblitzschnell.{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "2ba5cbf6",
+   "de": "Mag Rich-Casual-Mode.\n32 Jahre. Kennt den\nberühmten Star George.{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "fd64c682",
+   "de": "Mag am liebsten Glamourmode.\n20 Jahre. Georges Nichte,\ninteressiert sich für die\nModebranche.{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "28bf9f18",
+   "de": "Mag Basic-Mode.\n24 Jahre. Steht auf\nältere Männer.{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "bb0feb20",
+   "de": "Mag feminine Mode.\n16 Jahre. Träumt davon,\nein Idol zu werden.{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "ff0a39c8",
+   "de": "Trägt gern Glamourmode.\n26 Jahre. Macherin, die schon\nals Teenager gründete.{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "67f6ecb3",
+   "de": "Mag Glamourmode.\n26 Jahre. Fleißig, bei Kunden\nsehr angesehen.{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "047e2871",
+   "de": "Mag Rich-Casual-Mode.\n24 Jahre. Hat eine schillernde\nLiebesgeschichte.{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "1703451e",
+   "de": "Mag Rich-Casual-Mode.\n33 Jahre. Muss einfach immer\nnach Mode schauen.{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "ce2aaabc",
+   "de": "Mag feminine Mode.\n23 Jahre. Lesermodel\neiner Zeitschrift.{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "ad13e3be",
+   "de": "Mag feminine Mode.\n27 Jahre. Sammelt\nAntiquitäten.{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "6e559077",
+   "de": "Mag den Gal-Stil.\n19 Jahre. Sehr wählerisch\nbei Kopfhörern.{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "642baf62",
+   "de": "Mag Rich-Casual-Mode.\n24 Jahre. Ihr Vater führt\neine große Restaurantkette.{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "5f485ec4",
+   "de": "Mag Glamourmode.\n26 Jahre. Lief schon auf\nden größten Modenschauen.{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "c529ccf2",
+   "de": "Mag Basic-Mode.\n27 Jahre. Hat einen sehr\nfeinen Geschmack.{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "8b819c52",
+   "de": "Mag Basic-Mode.\n31 Jahre. Aus England\nhergezogen.{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "e324f8cd",
+   "de": "Mag Glamourmode.\n34 Jahre. Aus einer langen\nMusikerfamilie.{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "be6f77d0",
+   "de": "Mag Basic-Mode.\n34 Jahre. Seit 8 Jahren mit\nihrem Freund zusammen.{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "8d1d75e5",
+   "de": "Mag Rich-Casual-Mode.\n23 Jahre. Liebt die\nAkustikgitarre.{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "df78e0db",
+   "de": "Mag feminine Mode.\n25 Jahre. Dates sind für sie\nreiner Alltag.{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "4cc45670",
+   "de": "Trägt gern lässige Mode.\n31 Jahre. Das ganze Jahr\nin Hosen.{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "1aeb8757",
+   "de": "Trägt gern Basic-Mode.\n28 Jahre. Lebt bei den\nEltern ihres Mannes.{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "48a414b4",
+   "de": "Trägt gern den Gal-Stil.\n23 Jahre. Fürchtet bei ihren\ntäglichen Wegen Sonnenbrand.{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "faf8d30e",
+   "de": "Trägt gern lässige Mode.\n27 Jahre. Kennt den Laden\nschon lange.{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "760457bf",
+   "de": "Trägt gern lässige Mode.\n25 Jahre. Hat daheim\nein Frettchen.{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "d4e05c64",
+   "de": "Trägt gern feminine Mode.\n22 Jahre. Liebt Make-up und\nprobiert alles Neue aus.{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "a5ed5ea6",
+   "de": "Trägt gern den Gal-Stil.\n25 Jahre. Alleinerziehend,\nlebt mit ihrer Tochter.{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "38ead5dd",
+   "de": "Trägt gern lässige Mode.\n29 Jahre. Hat viele treue\nweibliche Fans.{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "59462b04",
+   "de": "Trägt gern feminine Mode.\n28 Jahre. Hat einen neuen\nFreund.{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "99a2fe9f",
+   "de": "Trägt gern feminine Mode.\n25 Jahre. Inhaberin des\nFriseursalons Maco.{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "5b416906",
+   "de": "Trägt gern feminine Mode.\n19 Jahre. Studiert\nModebusiness.{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "3d855a33",
+   "de": "Trägt gern Rich-Casual.\n33 Jahre. Hat zu Hause\nein Musikzimmer.{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "0bce12a5",
+   "de": "Trägt gern Glamourmode.\n32 Jahre. Ihr Mann soll\nMilliardär sein.{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "06b4182c",
+   "de": "Trägt gern Glamourmode.\n22 Jahre. Gibt täglich viel\nim Salon aus.{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "189506a7",
+   "de": "Trägt gern Rich-Casual.\n19 Jahre. Weltstar, der gerade\nin Harbor City lebt.{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "3ce84ca6",
+   "de": "Trägt gern Basic-Mode.\n40 Jahre. Ihr Mann wurde\nkürzlich befördert.{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "e01cedb8",
+   "de": "Trägt gern Basic-Mode.\n26 Jahre. Ihr Vater ist\nMeister der Teezeremonie.{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "d0290590",
+   "de": "Trägt gern lässige Mode.\n29 Jahre. Kann drei Teller\nin einer Hand tragen.{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "ab9c85a9",
+   "de": "Trägt gern Basic-Mode.\n22 Jahre. Ihr Bestseller\nwurde verfilmt.{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "87108b43",
+   "de": "Trägt gern Glamourmode.\n54 Jahre. Meist in\ntraditioneller japanischer\nKleidung.{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "38f34585",
+   "de": "Trägt gern Rich-Casual.\n28 Jahre. Reist für\nihr Leben gern.{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "f6c3780f",
+   "de": "Trägt gern Basic-Mode.\n28 Jahre. Liebt Kleidung,\naber Bücher noch mehr.{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "cf2534e1",
+   "de": "Trägt gern Rich-Casual.\n27 Jahre. Flugbegleiterin auf\nAuslandsflügen. Liebt die Schweiz.{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "2a73546e",
+   "de": "Trägt gern Glamourmode.\n24 Jahre. Lächelt stets als\nGesicht ihrer Firma.{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "a14a0ba5",
+   "de": "Trägt gern Rich-Casual.\n27 Jahre. Freundet sich schnell\nmit Tieren und Kindern an.{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "fac774c9",
+   "de": "Trägt gern den Gal-Stil.\n19 Jahre. Studiert Modedesign\nan der Akademie.{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "823cdc04",
+   "de": "Trägt gern lässige Mode.\n21 Jahre. Studiert Verkaufs-\nförderung an der Akademie.{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "6495ba42",
+   "de": "Trägt gern lässige Mode.\n22 Jahre. Holt sich Ausdauer\nbeim Kindererziehen.{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "1f1f38b0",
+   "de": "Trägt gern feminine Mode.\n19 Jahre. Akiras kleine\nSchwester, Hori-Klinik.{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "f4859f0d",
+   "de": "Trägt gern Basic-Mode.\n23 Jahre. Ihr Motto:\n\"Carpe diem\".{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "83383a83",
+   "de": "Trägt gern Glamourmode.\n27 Jahre. Shoppt gern, hat\naber viel um die Ohren.{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "db0edd0f",
+   "de": "Trägt gern feminine Mode.\n27 Jahre. Bekannt für ihre\nschöne Enka-Stimme.{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "5ab5ca06",
+   "de": "Trägt gern lässige Mode.\n19 Jahre. Studiert Modedesign\nan der Akademie.{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "80974689",
+   "de": "Trägt gern Basic-Mode.\n19 Jahre. Filmfan mit\n100 Filmen im Jahr.{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "f66afc7f",
+   "de": "Trägt gern lässige Mode.\n23 Jahre. Versteht sich gut\nmit Kollegen, oft unterwegs.{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "b3d0e34a",
+   "de": "Trägt gern Basic-Mode.\n33 Jahre. Herzlich und bei\nJüngeren sehr beliebt.{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "6ddec6ab",
+   "de": "Trägt gern feminine Mode.\n24 Jahre. Schläft nicht ohne\nLavendelduft.{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "979ee396",
+   "de": "Trägt gern den Gal-Stil.\n25 Jahre. Großer Fan von Yves\nOdier, kauft jedes Heft.{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "27677040",
+   "de": "Trägt gern Rich-Casual.\n33 Jahre. Mit einem Kollegen\nverheiratet.{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "fbea0650",
+   "de": "Trägt gern lässige Mode.\n31 Jahre. Sagt ständig, sie\nheiratet in 2 Jahren!{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "4addae35",
+   "de": "Trägt gern Basic-Mode.\n26 Jahre. Noch eng mit ihren\nStudienfreunden.{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "8503e26a",
+   "de": "Mag Rich-Casual. 31 Jahre.\nChoreografin für Bühne\nund Film.{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "446be387",
+   "de": "Mag Basic-Mode.\n34 Jahre. Kauft oft im\nAusland Edelsteine ein.{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "4f0f35f4",
+   "de": "Mag Glamourmode.\n35 Jahre. Prüft jeden\nMorgen die Aktienkurse.{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "eb6f71dd",
+   "de": "Mag lässige Mode.\n20 Jahre. Studiert Mode-\nbusiness an der Akademie.{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "c55b7dca",
+   "de": "Mag Basic-Mode.\n28 Jahre. Zeichnet einen\nLiebeskomödien-Manga.{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "ae704206",
+   "de": "Mag Basic-Mode.\n28 Jahre. Steigert sich tief\nin Dinge hinein.{05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "c02db9cf",
+   "de": "Mag lässige Mode.\n26 Jahre. Cool, mit ganz\neigener Weltsicht.{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "ba7481c2",
+   "de": "Mag lässige Mode.\n20 Jahre. Studiert Verkaufs-\nförderung an der Akademie.{05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "a8aa0fb2",
+   "de": "Mag Basic-Mode.\n23 Jahre. Träumt davon,\nunter Blumen zu leben.{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "90098bbe",
+   "de": "Mag Basic-Mode.\n26 Jahre. Am glücklichsten\nbeim Kuchenessen.{05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "26a8e57f",
+   "de": "Mag feminine Mode.\n21 Jahre. Hat daheim viele\nStofftiere.{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "1c6a1bec",
+   "de": "Mag feminine Mode. 26 Jahre.\nSie und ihre Schwester sind\nbei der Polizei.{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "4c66febe",
+   "de": "Mag den Gal-Stil.\n17 Jahre. Lernt\nStreetdance.{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "a45a0755",
+   "de": "Mag lässige Mode.\n22 Jahre. Gerade nach\nHarbor City gezogen.{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "24932a08",
+   "de": "Mag Rich-Casual.\n24 Jahre. Lernt täglich\nneueste Technik.{05}{05}{05}"
+  },
+  {
+   "i": 126,
+   "src": "8543b999",
+   "de": "Mag Basic-Mode.\n33 Jahre. Oft im\nBotanischen Garten.{05}{05}{05}"
+  },
+  {
+   "i": 127,
+   "src": "73b190d7",
+   "de": "Mag feminine Mode.\n29 Jahre. Hat Sorgen mit\nempfindlicher Haut.{05}{05}{05}"
+  },
+  {
+   "i": 128,
+   "src": "6628bd74",
+   "de": "Mag Basic-Mode.\n30 Jahre. Spricht drei\nSprachen fließend.{05}{05}{05}"
+  },
+  {
+   "i": 129,
+   "src": "d9a20db0",
+   "de": "Mag feminine Mode.\n27 Jahre. Würde gern mit\n3 Stunden Schlaf auskommen.{05}{05}{05}"
+  },
+  {
+   "i": 130,
+   "src": "94069c36",
+   "de": "Mag den Gal-Stil.\n20 Jahre. Unsicher wegen\nihres runden Gesichts.{05}{05}{05}"
+  },
+  {
+   "i": 131,
+   "src": "fc3c652c",
+   "de": "Trägt gern den Gal-Stil.\n18 Jahre. Zur Arbeit sind es\nnur 30 Sekunden.{05}{05}{05}"
+  },
+  {
+   "i": 132,
+   "src": "9ce0fa52",
+   "de": "Trägt gern lässige Mode.\n26 Jahre. Motto: \"Jeden\nachtsam behandeln.\"{05}{05}{05}"
+  },
+  {
+   "i": 133,
+   "src": "1cb14326",
+   "de": "Trägt gern Basic-Mode.\n28 Jahre. Liebt Espresso und\nwäre gern Barista.{05}{05}{05}"
+  },
+  {
+   "i": 134,
+   "src": "613691eb",
+   "de": "Mag feminine Mode.\n25 Jahre. Ihr sind\nBeziehungen wichtig.{05}{05}{05}"
+  },
+  {
+   "i": 135,
+   "src": "434323fd",
+   "de": "Trägt gern den Gal-Stil.\n23 Jahre. Liebt Cooles und\nTrendiges.{05}{05}{05}"
+  },
+  {
+   "i": 136,
+   "src": "c610baa0",
+   "de": "Trägt gern den Gal-Stil.\n19 Jahre. Kann Sperrgebieten\nnie widerstehen.{05}{05}{05}"
+  },
+  {
+   "i": 137,
+   "src": "94e6bc49",
+   "de": "Trägt gern Basic-Mode.\n25 Jahre. Ihre Praxis liegt\nnahe beim Laden.{05}{05}{05}"
+  },
+  {
+   "i": 138,
+   "src": "4b3cd9c9",
+   "de": "Trägt gern Rich-Casual.\n27 Jahre. Karatelehrerin,\nsogar mit eigener DVD.{05}{05}{05}"
+  },
+  {
+   "i": 139,
+   "src": "ea631255",
+   "de": "Trägt gern Rich-Casual.\n25 Jahre. Studiert ständig\nneue Shogi-Eröffnungen.{05}{05}{05}"
+  },
+  {
+   "i": 140,
+   "src": "4fd15256",
+   "de": "Trägt gern Rich-Casual.\n26 Jahre. Im Ausland groß\ngeworden, dort ganz zu Hause.{05}{05}{05}"
+  },
+  {
+   "i": 141,
+   "src": "073c90db",
+   "de": "Mag Glamourmode.\n24 Jahre. Jedes Konzert ein\nneues Outfit.{05}{05}{05}"
+  },
+  {
+   "i": 142,
+   "src": "e83de1a2",
+   "de": "Mag Glamourmode.\n34 Jahre. Frühstückt am\nliebsten im Bett.{05}{05}{05}"
+  },
+  {
+   "i": 143,
+   "src": "0950a79c",
+   "de": "Trägt gern Basic-Mode.\n33 Jahre. Schreibt recht\ndreist in ihrem Blog.{05}{05}{05}"
+  },
+  {
+   "i": 144,
+   "src": "4a021450",
+   "de": "Mag feminine Mode.\n27 Jahre. Streng mit sich,\nmit scharfem Blick.{05}{05}{05}"
+  },
+  {
+   "i": 145,
+   "src": "1bab85b0",
+   "de": "Trägt gern Rich-Casual.\n29 Jahre. Nimmt an jedem 1.\neine neue Zahnbürste.{05}{05}{05}"
+  },
+  {
+   "i": 146,
+   "src": "c9f18cfd",
+   "de": "Trägt gern Basic-Mode.\n34 Jahre. Besessen von\nSonnenschutz und Hautpflege.{05}{05}{05}"
+  },
+  {
+   "i": 147,
+   "src": "74704c52",
+   "de": "Mag Glamourmode.\n36 Jahre. Ihr Kochbuch ist\nein Bestseller.{05}{05}{05}"
+  },
+  {
+   "i": 148,
+   "src": "03ce9176",
+   "de": "Trägt gern den Gal-Stil.\n25 Jahre. In der Branche für\nfrische Ideen bekannt.{05}{05}{05}"
+  },
+  {
+   "i": 149,
+   "src": "828e6eb8",
+   "de": "Trägt gern lässige Mode.\n28 Jahre. Inhaberin des\nStrandcafes Pumera.{05}{05}{05}"
+  },
+  {
+   "i": 150,
+   "src": "417b12f8",
+   "de": "Trägt gern Rich-Casual.\n18 Jahre. Hat schon über\n20 Länder besucht.{05}{05}{05}"
+  },
+  {
+   "i": 151,
+   "src": "173cac3d",
+   "de": "Mag lässige Mode.\n25 Jahre. Übt jeden Tag\nzu Hause.{05}{05}{05}"
+  },
+  {
+   "i": 152,
+   "src": "b94c3357",
+   "de": "Mag Basic-Mode.\n19 Jahre. Studiert\nModebusiness.{05}{05}{05}"
+  },
+  {
+   "i": 153,
+   "src": "18ffffac",
+   "de": "Mag den Gal-Stil.\n25 Jahre. Sehr geschickt\nbei Nagelkunst.{05}{05}{05}"
+  },
+  {
+   "i": 154,
+   "src": "1f2af6a7",
+   "de": "Mag Glamourmode.\n22 Jahre. War Regie-\nassistentin, jetzt Hausfrau.{05}{05}{05}"
+  },
+  {
+   "i": 155,
+   "src": "d56a031e",
+   "de": "Mag Glamourmode.\n26 Jahre. Berühmte\nKonditorin.{05}{05}{05}"
+  },
+  {
+   "i": 156,
+   "src": "ed76cade",
+   "de": "Mag feminine Mode.\n16 Jahre. Hat ihren Traum\nals Idol erreicht.{05}{05}{05}"
+  },
+  {
+   "i": 157,
+   "src": "98f959c4",
+   "de": "Mag den Gal-Stil.\n19 Jahre. Hat für mehr Geld\nden Job gewechselt.{05}{05}{05}"
+  },
+  {
+   "i": 158,
+   "src": "03e75dff",
+   "de": "Mag Basic-Mode.\n27 Jahre. Sie soll sich sehr\nverändert haben.{05}{05}{05}"
+  },
+  {
+   "i": 159,
+   "src": "58f426e6",
+   "de": "Mag Glamourmode.\n33 Jahre. Hat ihre eigene\nTraumapotheke eröffnet.{05}{05}{05}"
+  },
+  {
+   "i": 160,
+   "src": "26bd18fe",
+   "de": "Trägt gern Basic-Mode.\n30 Jahre. Kann simultan\ndolmetschen.{05}{05}{05}"
+  },
+  {
+   "i": 161,
+   "src": "7d581fe8",
+   "de": "Mag Glamourmode.\n19 Jahre. Hat neulich im\nLotto gewonnen.{05}{05}{05}"
+  },
+  {
+   "i": 162,
+   "src": "ff16eab2",
+   "de": "Mag Rich-Casual.\n24 Jahre. Hat immer einen\neigenen Fahrer.{05}{05}{05}"
+  },
+  {
+   "i": 163,
+   "src": "37a4fc55",
+   "de": "Mag Basic-Mode.\n28 Jahre. Hat neuerdings\neinen anderen Stil.{05}{05}{05}"
+  },
+  {
+   "i": 164,
+   "src": "9db70687",
+   "de": "Aktion: Erklärt dir\n\"Messen\".{05}{05}{05}"
+  },
+  {
+   "i": 165,
+   "src": "d0cf8999",
+   "de": "Aktion: Erklärt dir\n\"Werbegeschenke\".{05}{05}{05}"
+  },
+  {
+   "i": 166,
+   "src": "0fb6fe1d",
+   "de": "Aktion: Erklärt dir\n\"Onlinewerbung\".{05}{05}{05}"
+  },
+  {
+   "i": 167,
+   "src": "f0f2dd5f",
+   "de": "Aktion: Erklärt dir\n\"Werbepost\".{05}{05}{05}"
+  },
+  {
+   "i": 168,
+   "src": "ae192416",
+   "de": "Aktion: Erklärt dir\n\"Räumungsverkauf\".{05}{05}{05}"
+  },
+  {
+   "i": 169,
+   "src": "ff21c354",
+   "de": "Aktion: Erklärt dir\n\"Floorshows\".{05}{05}{05}"
+  },
+  {
+   "i": 170,
+   "src": "4bc120e9",
+   "de": "Aktion: Erklärt dir\n\"Zeitschriftenwerbung\".{05}{05}{05}"
+  },
+  {
+   "i": 171,
+   "src": "49dcef96",
+   "de": "Voller Name: Jin Morimiya.\n26. Ein perfekter junger Erbe.\nDein Freund seit Kindertagen.\n\nMag feminine Outfits{05}{05}{05}"
+  },
+  {
+   "i": 172,
+   "src": "337267de",
+   "de": "Voller Name: Jin Morimiya.\n26. Ein perfekter junger Erbe.\nDein Freund seit Kindertagen.\n\nMag langes Haar{05}{05}{05}"
+  },
+  {
+   "i": 173,
+   "src": "0f002071",
+   "de": "Voller Name: Jin Morimiya.\n26. Ein perfekter junger Erbe.\nDein Freund seit Kindertagen.\n\nMag feminine Outfits\nMag langes Haar{05}{05}{05}"
+  },
+  {
+   "i": 174,
+   "src": "96ac106c",
+   "de": "Voller Name: Leo Natsuki.\n19. Ein fröhlicher junger Mann,\nder Designer werden will.\n\nMag rote und blaue Outfits{05}{05}{05}"
+  },
+  {
+   "i": 175,
+   "src": "1944667a",
+   "de": "Voller Name: Leo Natsuki.\n19. Ein fröhlicher junger Mann,\nder Designer werden will.\n\nMag kurzes und\nmittellanges Haar{05}{05}{05}"
+  },
+  {
+   "i": 176,
+   "src": "0bcf9e26",
+   "de": "Voller Name: Leo Natsuki.\n19. Ein fröhlicher junger Mann,\nder Designer werden will.\n\nMag rote und blaue Outfits\nMag kurzes und\nmittellanges Haar{05}{05}{05}"
+  },
+  {
+   "i": 177,
+   "src": "57ec738a",
+   "de": "Voller Name: Leo Natsuki.\n19. Ein fröhlicher junger Mann,\nder Designer werden will.\n\nStudiert gerade in Spanien\nund ist darum nicht in\nHarbor City.{05}{05}{05}"
+  },
+  {
+   "i": 178,
+   "src": "0ecc42d5",
+   "de": "Voller Name: Leo Natsuki.\n19. Ein fröhlicher junger Mann,\nder Designer werden will.\n\nEr ist in seine Heimat\nzurückgekehrt und darum\nnicht in Harbor City.{05}{05}{05}"
+  },
+  {
+   "i": 179,
+   "src": "8647d0d6",
+   "de": "Voller Name: Yves Odier.\n16. Wirkt kühl, kann aber\nauch schelmisch sein.\n\nMag Outfits in Hellblau\nund Rosa{05}{05}{05}"
+  },
+  {
+   "i": 180,
+   "src": "790f9dfe",
+   "de": "Voller Name: Yves Odier.\n16. Wirkt kühl, kann aber\nauch schelmisch sein.{05}{05}{05}"
+  },
+  {
+   "i": 181,
+   "src": "8647d0d6",
+   "de": "Voller Name: Yves Odier.\n16. Wirkt kühl, kann aber\nauch schelmisch sein.\n\nMag Outfits in Hellblau\nund Rosa{05}{05}{05}"
+  },
+  {
+   "i": 182,
+   "src": "9f0007bb",
+   "de": "Voller Name: Yves Odier.\n16. Wirkt kühl, kann aber\nauch schelmisch sein.\n\nEr dreht im Ausland einen\nFilm und ist darum nicht\nin Harbor City.{05}{05}{05}"
+  },
+  {
+   "i": 183,
+   "src": "41c6d2c6",
+   "de": "Voller Name: Akira Hori.\n27. Freundlich und sanft\nzu allen.\n\nMag femininen Look sowie\nWeiß oder Grün{05}{05}{05}"
+  },
+  {
+   "i": 184,
+   "src": "8dabbcac",
+   "de": "Voller Name: Akira Hori.\n27. Freundlich und sanft\nzu allen.{05}{05}{05}"
+  },
+  {
+   "i": 185,
+   "src": "41c6d2c6",
+   "de": "Voller Name: Akira Hori.\n27. Freundlich und sanft\nzu allen.\n\nMag femininen Look sowie\nWeiß oder Grün{05}{05}{05}"
+  },
+  {
+   "i": 186,
+   "src": "595bcba3",
+   "de": "Voller Name: Akira Hori.\n27. Freundlich und sanft\nzu allen.\n\nEr ist für eine OP in Fukuoka\nund darum nicht in\nHarbor City.{05}{05}{05}"
+  },
+  {
+   "i": 187,
+   "src": "8bcfd623",
+   "de": "Voller Name: David Fleming.\n32. Kultiviert und streng,\nganz der Engländer.\n\nMag Basic-Kleidung{05}{05}{05}"
+  },
+  {
+   "i": 188,
+   "src": "f4d9299a",
+   "de": "Voller Name: David Fleming.\n32. Kultiviert und streng,\nganz der Engländer.{05}{05}{05}"
+  },
+  {
+   "i": 189,
+   "src": "8bcfd623",
+   "de": "Voller Name: David Fleming.\n32. Kultiviert und streng,\nganz der Engländer.\n\nMag Basic-Kleidung{05}{05}{05}"
+  },
+  {
+   "i": 190,
+   "src": "000e8a7f",
+   "de": "Voller Name: George Rogers.\n29. Hat starke Ausstrahlung.\n\nMag den Rich-Casual-Stil{05}{05}{05}"
+  },
+  {
+   "i": 191,
+   "src": "ec500788",
+   "de": "Voller Name: George Rogers.\n29. Hat starke Ausstrahlung.\n\nMag langes Haar und\nschwarzes Haar{05}{05}{05}"
+  },
+  {
+   "i": 192,
+   "src": "17e2e4aa",
+   "de": "Voller Name: George Rogers.\n29. Hat starke Ausstrahlung.\n\nMag den Rich-Casual-Stil\nMag langes Haar und\nschwarzes Haar{05}{05}{05}"
+  },
+  {
+   "i": 193,
+   "src": "358af92f",
+   "de": "Voller Name: Rick Gruber.\n23. Sehr gerecht, er\nbeschützt die Schwachen.\n\nMag Einteiler.{05}{05}{05}"
+  },
+  {
+   "i": 194,
+   "src": "129869e1",
+   "de": "Voller Name: Rick Gruber. 23.\nSehr gerecht; er kann Schwache\nnicht im Stich lassen.{05}{05}{05}"
+  },
+  {
+   "i": 195,
+   "src": "358af92f",
+   "de": "Voller Name: Rick Gruber.\n23. Sehr gerecht, er\nbeschützt die Schwachen.\n\nMag Einteiler.{05}{05}{05}"
+  },
+  {
+   "i": 196,
+   "src": "9a2c16b7",
+   "de": "Voller Name: Rick Gruber.\n23. Sehr gerecht, er\nbeschützt die Schwachen.\n\nReporter in Afrika, darum\nnicht in Harbor City.{05}{05}{05}"
+  },
+  {
+   "i": 197,
+   "src": "de54b931",
+   "de": "Voller Name: Rick Gruber.\n23. Sehr gerecht, er\nbeschützt die Schwachen.\n\nEr starb bei einer Reportage\nin Afrika.{05}{05}{05}"
+  }
+ ]
+}

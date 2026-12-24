@@ -1,0 +1,705 @@
+{
+ "file": "msgsec134.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "e39005f8",
+   "pt": "Amor da Maco 3{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "e0ae1aa9",
+   "pt": "Oi!\nBem-vinda!{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "e1e58aa3",
+   "pt": "Desculpa por\naquele dia. Eu\nestava abalada.{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "b439304e",
+   "pt": "...Mas já estou bem,\nnão se preocupe.{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "a08636bd",
+   "pt": "Desta vez, me apaixonei\npor alguém incrível!{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "347058d7",
+   "pt": "Mas não conte ao meu\nnamorado atual... É o Dr.\nAkira da {1B}C9Clínica Hori{1B}C1{1B}h0127{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "760deabc",
+   "pt": "Amor da Maco 4{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "8d165a78",
+   "pt": "Oi, bem-vinda!{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "8894098c",
+   "pt": "Ei, me ouve?\nMeu amor impossível\né o Dr. Akira.{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "334016b9",
+   "pt": "Ir a uma consulta\nagora, nem pensar...{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "ec3bb426",
+   "pt": "Porque se ele encostar\num dedo em mim, eu\ndesmaio na certa!{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "82659dcc",
+   "pt": "Me apaixono cada vez\nmais, nunca me senti\nassim antes!{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "90bed7f6",
+   "pt": "%s, tudo é amor!\nEu não sabia que amar\ndoía tanto assim...{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "988f01e3",
+   "pt": "Amor da Maco 5{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "5efc354e",
+   "pt": "Qual evento ver?{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "acd2432a",
+   "pt": "Sabe que o boato\nda namorada do\nAkira é falso.{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "7279d538",
+   "pt": "Outra{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "8dffd40e",
+   "pt": "...Olá.\nEntre.{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "418411bc",
+   "pt": "...\nMá hora, hein!\n%s{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "e72bf765",
+   "pt": "...Decepção, o amor acabou\nMas não vou desistir,\nporque...{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "e234f5ee",
+   "pt": "Tenho uma arma: as\nconsultas com ele!{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "d50bf008",
+   "pt": "O Dr. Akira tem namorada,\nouvi de uma cliente.\n...Vou fechar o salão hoje!{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "c2712f78",
+   "pt": "Ouvi que é mentira.{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "672bb98d",
+   "pt": "A moça que você achou que\nera namorada é a irmã\ndele, eu disse a ela.{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "681c0ae0",
+   "pt": "Sério?\nMesmo?{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "10977736",
+   "pt": "Ufa, que alívio!\nEstou tão feliz\nque quero chorar!{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "4b03ae46",
+   "pt": "...Desculpa,\nfiquei nervosa.\nPouco profissional.{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "bbad05fa",
+   "pt": "...Desculpa, não sou\numa profissional.{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "4b03ae46",
+   "pt": "...Desculpa,\nfiquei nervosa.\nPouco profissional.{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "a20bbb62",
+   "pt": "Um minutinho,\nja já volto.{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "91590dc2",
+   "pt": "Amor da Maco 6{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "3e16acd7",
+   "pt": "Ah... Bem-vinda,\n%s!{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "ebc29716",
+   "pt": "Ah, é, tenho que contar!\nA Terra está em perigo,\ndá pra gente morrer!{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "643dec0b",
+   "pt": "A ganância humana\nfurou o ozônio, a\ncamada lá de cima!{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "4390a034",
+   "pt": "A coluna do Rick disse\nque é verdade, um homem\nlindo daqueles diz!{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "b767830a",
+   "pt": "Ai, se eu tivesse um\nhomem lindo assim,\nnão precisava de mais!{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "64cd20ad",
+   "pt": "Desculpa, desculpa...\nJá estou me arrumando.{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "c4b66db5",
+   "pt": "O que vai ser?{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "91590dc2",
+   "pt": "Amor da Maco 6{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "db5147bb",
+   "pt": "Oi...\nEntre...{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "356dbf7e",
+   "pt": "...Ai.\nNão aguento mais.{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "52374bf0",
+   "pt": "Terror, guerra, {1B}C9protestos{1B}C1{1B}h0192\nTudo ficando mais sério,\nsabe, essas coisas.{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "9aa70844",
+   "pt": "A humanidade não evoluiu\nnada mesmo...{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "9d784eaa",
+   "pt": "Até o Rick está\nfurioso na coluna.{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "df052621",
+   "pt": "Se mulheres mandassem,\nninguém brigaria\nfeito bobo.{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "a8ca4289",
+   "pt": "Vamos cortar o mal!\nCorta! Ajudo com\num bom corte!{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "e79e6d90",
+   "pt": "Amor da Maco 8{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "afa95d6f",
+   "pt": "...\n%s\nEstou perdida...{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "3e8498a8",
+   "pt": "Perdida de amor, sem\nsaída! ...A saída é\nsó o Dr. Akira, acho.{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "60776e54",
+   "pt": "Dedos delicados, olhar\nafiado... Ai, só quero\nque ele me abrace.{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "610b595b",
+   "pt": "Né?\nSe eu desmaiar na\nconsulta, ele me segura?{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "c665f1aa",
+   "pt": "Ah, desculpa.\nMelhor trabalhar!\nSente-se aqui.{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "85f5b4c2",
+   "pt": "Amor da Maco 9{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "0d9437c0",
+   "pt": "Bem-vinda!\nOs dias frios seguem,\n...A primavera vem aí.{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "58edcf44",
+   "pt": "Na {1B}C9Clínica Hori{1B}C1{1B}h0127,\no Dr. Akira foi tão\ngentil... Ele é caloroso.{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "f3262848",
+   "pt": "Então hoje te dou um\npenteado quente! Quero que\no Dr. Akira sinta.{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "c6ddf041",
+   "pt": "Estou nas nuvens,\nentão perdoe\nalgum errinho!{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "f983831c",
+   "pt": "Novas do salão Nv2{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "a0db8052",
+   "pt": "Oi, bem-vinda!{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "e64a2c16",
+   "pt": "Aliás, as {1B}C9donas{1B}C1{1B}h0005 da\nU&A e da Sirius vêm aqui\nultimamente, sabe.{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "5a772322",
+   "pt": "Elas só falam do\n{1B}C9Silver Award{1B}C1{1B}h0022\nnos prêmios.{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "3d90afc7",
+   "pt": "São ótimas clientes,\nentão não posso dizer...\nmas torço por você.{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "70b03a03",
+   "pt": "Bom, você sabe,\ncom o Jin, e tal.{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "0e6a57e5",
+   "pt": "Então hoje vou te\ndeixar de matar!{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "cf992e8f",
+   "pt": "Novas do salão 2{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "c887a07d",
+   "pt": "Uau, linda de novo\nhoje, %s!{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "a535ff1e",
+   "pt": "Mas a Yumiko, da U&A?\nEla também anda\nmuito linda.{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "4164bc85",
+   "pt": "Parece que ela disse que\ngosta do Jin.{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "b5661266",
+   "pt": "Falei \"Eu também!\"\nmas...{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "3db0bd8e",
+   "pt": "Ela disse \"Sem chance\",\nque maldade, né?\nAquela mulher é afiada.{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "2fa7bd0b",
+   "pt": "Homens fazem sucesso, mas...\no Jin, hein!{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "89416ff3",
+   "pt": "Novas do salão 3{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "ed7485e7",
+   "pt": "Oi, bem-vinda!\nA esposa do premiê veio\naqui outro dia.{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "91eb2126",
+   "pt": "Ela disse: \"Em 20 anos,\num em cada quatro homens\nserá solteiro\".{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "fcc6ec51",
+   "pt": "Daqui a 20 anos, hein,\nainda estarei no auge,\nné? Ainda em flor.{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "85d54a1a",
+   "pt": "Ok, sente-se!\nPensamento feliz, o dia\nvai ser ótimo.{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "e3d8f495",
+   "pt": "Novas do salão 4{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "9af9a97d",
+   "pt": "Ei, %s\nAgora somos loja Nível 4,\nos negócios bombam!{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "20e9ed1f",
+   "pt": "O resto parece ir\nmuito mal. Todos dizem\nque é culpa do governo.{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "2db1aa06",
+   "pt": "Mas a política do\npaís não é comigo,\nné?{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "c7a72174",
+   "pt": "A política é de terceira,\nmas você e eu, a força\ndas mulheres, sabe?{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "69e20ab9",
+   "pt": "É ela que ampara os homens\ne anima o mundo.{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "b4d63498",
+   "pt": "...Sem tempo pra\nchorar, né?{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "f1b7c8d5",
+   "pt": "Novas do salão 5{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "c5adecad",
+   "pt": "Oi, %s!\nBem-vinda!{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "0b8dd105",
+   "pt": "Desculpa, hoje está\ncorrido, estou\nlotada de clientes.{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "afcf32a2",
+   "pt": "Talvez precise\nesperar um pouco.{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "2fe8a247",
+   "pt": "Vou representar o\nJapão na final\nmundial de novo.{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "e4ccf638",
+   "pt": "A notícia trouxe um monte\nde clientes, estou\natolada e nem vejo ele...{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "7e3ea2b0",
+   "pt": "...Nem sei quem é\nmeu principal agora!{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "2636cf20",
+   "pt": "Salão diversos{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "c46dcda2",
+   "pt": "Olá, bem-vinda!\nBem-vinda ao Salão Maco!{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "d267425a",
+   "pt": "Nossa, você está\nlinda! Seu nome?{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "87b23a9e",
+   "pt": "Disse meu nome.{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "27d3dbc3",
+   "pt": "Ah, {1B}C9dona{1B}C1{1B}h0005 de loja?\nImpressionante pra idade.{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "81df7451",
+   "pt": "Ah, sou a Maco.\nMuito prazer, volte\nsempre, viu.{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "c04a4c20",
+   "pt": "Já ganhei o Grand Prize\ntrês vezes em concursos,\nentão sou boa nisso.{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "8d6fcdad",
+   "pt": "Mulher que trabalha precisa\nde mais tempo que homem, né?\n{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "d2c71e28",
+   "pt": "Cabelo, maquiagem, se\narrumar no geral? A gente\nprecisa se cuidar, né?{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "eaeeacff",
+   "pt": "Então continue vindo\nao salão pra ficar\nmais bonita!{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "1c5a120c",
+   "pt": "Aí você vai arrumar\num namorado, aposto!{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "7463d902",
+   "pt": "Oi, bem-vinda.\nTemos muitos cosméticos.{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "fbf8b121",
+   "pt": "Oi, bem-vinda!\nA primavera chegou mesmo.{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "55bfa334",
+   "pt": "...Eu poria aqui dois ou\ntrês homens lindos também.{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "42da2072",
+   "pt": "%s, é?\nBem-vinda...{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "ad65f119",
+   "pt": "...\nÉ primavera...{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "245a5cd5",
+   "pt": "Ele está com outra,\nnão aguento mais,\nposso errar hoje.{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "75217f18",
+   "pt": "...Mas não vá!\nTá tudo bem, não vou\ncortar sua orelha.{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "4b105017",
+   "pt": "Primavera: cão, gato,\ntodos se apaixonam{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "b56a2647",
+   "pt": "Sabe, pra mim, qualquer\nhomem, menos um gordo,\n...então...{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "676e7ee4",
+   "pt": "Me apaixono tão rápido!{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "b03be48e",
+   "pt": "É verão, que tal um\ncabelo preso?{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "bacfc24c",
+   "pt": "Vieram dois homens novos\nde uma vez, dois, tenho\nque dispensar, né?{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "4caaab11",
+   "pt": "Mas o principal e eu\nestamos ótimos, viu?{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "444eaf0b",
+   "pt": "...Faço muito sucesso\ncom os homens, sabe,\nultimamente.{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "83a50d3c",
+   "pt": "É, é verão,\nentão é aventura!\nE a maquiagem nova?{05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "fd8fe34c",
+   "pt": "Falando em verão...\nLembro do alemão loiro\nque amei com tudo.{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "85c7caf6",
+   "pt": "Ele tinha um pai, sabe,\ne foi o pai que\nnos separou.{05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "869a9fc2",
+   "pt": "Lágrimas nos olhos azuis,\nele se foi...{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "7450e737",
+   "pt": "Sim.\nTenho lentes azuis,\nque tal?{05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "83a50d3c",
+   "pt": "Verão, um romance, isso!\nAliás, o que acha\ndos cosméticos novos?{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "49e01de7",
+   "pt": "Outono me abala\nFolhas, insetos...\nUm velho amor...{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "b3fd51d3",
+   "pt": "A gente se amava tanto,\nmas agora é \"não preciso\nde você\".{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "fd74b5e2",
+   "pt": "Mas vou superar essa\nsolidão e trabalhar\nmelhor também.{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "4603b015",
+   "pt": "Ei, experimente os\ncosméticos novos,\ncompre uns, tá?{05}{05}{05}"
+  },
+  {
+   "i": 126,
+   "src": "b15347b5",
+   "pt": "Oi, bem-vinda!\nChegaram tons de outono.{05}{05}{05}"
+  },
+  {
+   "i": 127,
+   "src": "097e242b",
+   "pt": "Passe isto, dê uma piscada\ne todo homem cai.{05}{05}{05}"
+  },
+  {
+   "i": 128,
+   "src": "f009482d",
+   "pt": "Oi, bem-vinda\nAh, esse sorriso, você\nnão mudou nada.{05}{05}{05}"
+  },
+  {
+   "i": 129,
+   "src": "5c246861",
+   "pt": "Se esse sorriso grudasse em\nmim, qualquer homem cairia\nna hora, sabe.{05}{05}{05}"
+  },
+  {
+   "i": 130,
+   "src": "dec4ca71",
+   "pt": "Ah, desculpa.\nFalei demais,\n...Então, o que vai ser?{05}{05}{05}"
+  },
+  {
+   "i": 131,
+   "src": "8d165a78",
+   "pt": "Oi, bem-vinda!{05}{05}{05}"
+  },
+  {
+   "i": 132,
+   "src": "847d5abb",
+   "pt": "Ah, o Award?\nQuer ganhar?\nVou rezar por você.{05}{05}{05}"
+  },
+  {
+   "i": 133,
+   "src": "fff8d167",
+   "pt": "Com minhas mãos de ouro,\nvou arrumar seu visual.{05}{05}{05}"
+  },
+  {
+   "i": 134,
+   "src": "8d165a78",
+   "pt": "Oi, bem-vinda!{05}{05}{05}"
+  },
+  {
+   "i": 135,
+   "src": "86f9f10d",
+   "pt": "Hoje vou te deixar\n{1B}C9Fabuloso{1B}C1{1B}h0006, um estilo\nque vence o frio.{05}{05}{05}"
+  },
+  {
+   "i": 136,
+   "src": "3d80e95f",
+   "pt": "Agora vai bem com\no principal e com o\nnovo também.{05}{05}{05}"
+  },
+  {
+   "i": 137,
+   "src": "7698b018",
+   "pt": "E há outro homem louco\npor mim, sabe,\nentão isto...{05}{05}{05}"
+  },
+  {
+   "i": 138,
+   "src": "6f7a71c3",
+   "pt": "A primavera vem,\ne o que eu faço?\nHehehe.{05}{05}{05}"
+  },
+  {
+   "i": 139,
+   "src": "7463d902",
+   "pt": "Oi, bem-vinda.\nTemos muitos cosméticos.{05}{05}{05}"
+  },
+  {
+   "i": 140,
+   "src": "b7e6fd2a",
+   "pt": "Com este tom novo, elas\nbrilham e eles piram, né?\nEntão, o que vai ser hoje?{05}{05}{05}"
+  }
+ ]
+}

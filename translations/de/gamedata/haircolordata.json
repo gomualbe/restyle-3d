@@ -1,0 +1,239 @@
+{
+ "file": "haircolordata.bin",
+ "fields": [
+  {
+   "off": 4,
+   "len": 25,
+   "src": "13400864",
+   "de": "Milchbeige"
+  },
+  {
+   "off": 42,
+   "len": 25,
+   "src": "cc567eef",
+   "de": "Milchtee"
+  },
+  {
+   "off": 80,
+   "len": 25,
+   "src": "408952c8",
+   "de": "Haselnuss"
+  },
+  {
+   "off": 118,
+   "len": 25,
+   "src": "6bdcae5a",
+   "de": "Aschbraun"
+  },
+  {
+   "off": 156,
+   "len": 25,
+   "src": "f51a748d",
+   "de": "Mokkabraun"
+  },
+  {
+   "off": 194,
+   "len": 25,
+   "src": "6784530b",
+   "de": "Espresso"
+  },
+  {
+   "off": 232,
+   "len": 25,
+   "src": "a7c7a990",
+   "de": "Kanariengelb"
+  },
+  {
+   "off": 270,
+   "len": 25,
+   "src": "664cd89f",
+   "de": "Knallgelb"
+  },
+  {
+   "off": 308,
+   "len": 25,
+   "src": "36fbfa5d",
+   "de": "Honig"
+  },
+  {
+   "off": 346,
+   "len": 25,
+   "src": "c1d86d71",
+   "de": "Ringelblume"
+  },
+  {
+   "off": 384,
+   "len": 25,
+   "src": "fa12e7c8",
+   "de": "Kastanie"
+  },
+  {
+   "off": 422,
+   "len": 25,
+   "src": "cfea02bf",
+   "de": "Milchkaffee"
+  },
+  {
+   "off": 460,
+   "len": 25,
+   "src": "2ecc99ec",
+   "de": "Sepia"
+  },
+  {
+   "off": 498,
+   "len": 25,
+   "src": "6ea85155",
+   "de": "Schokolade"
+  },
+  {
+   "off": 536,
+   "len": 25,
+   "src": "1754799d",
+   "de": "Ahornbraun"
+  },
+  {
+   "off": 574,
+   "len": 25,
+   "src": "cf90b633",
+   "de": "Kakao"
+  },
+  {
+   "off": 612,
+   "len": 25,
+   "src": "811d86be",
+   "de": "Naturbraun"
+  },
+  {
+   "off": 650,
+   "len": 25,
+   "src": "537c5c34",
+   "de": "Dunkelbraun"
+  },
+  {
+   "off": 688,
+   "len": 25,
+   "src": "95886842",
+   "de": "Zimt"
+  },
+  {
+   "off": 726,
+   "len": 25,
+   "src": "74ae97d2",
+   "de": "Karamell-Latte"
+  },
+  {
+   "off": 764,
+   "len": 25,
+   "src": "6dd9660e",
+   "de": "Orangebraun"
+  },
+  {
+   "off": 802,
+   "len": 25,
+   "src": "84e32e23",
+   "de": "Pfirsichorange"
+  },
+  {
+   "off": 840,
+   "len": 25,
+   "src": "1f8229e0",
+   "de": "Aprikose"
+  },
+  {
+   "off": 878,
+   "len": 25,
+   "src": "798b5393",
+   "de": "Rosabraun"
+  },
+  {
+   "off": 916,
+   "len": 25,
+   "src": "29ce0e4d",
+   "de": "Passionsrot"
+  },
+  {
+   "off": 954,
+   "len": 25,
+   "src": "7de7e8cb",
+   "de": "Granat"
+  },
+  {
+   "off": 992,
+   "len": 25,
+   "src": "37bc9ee7",
+   "de": "Dunkle Kirsche"
+  },
+  {
+   "off": 1030,
+   "len": 25,
+   "src": "539b4b47",
+   "de": "Feenrosa"
+  },
+  {
+   "off": 1068,
+   "len": 25,
+   "src": "980228ad",
+   "de": "Nebelmauve"
+  },
+  {
+   "off": 1106,
+   "len": 25,
+   "src": "3858fe61",
+   "de": "Sattes Lila"
+  },
+  {
+   "off": 1144,
+   "len": 25,
+   "src": "f97e73af",
+   "de": "Graurose"
+  },
+  {
+   "off": 1182,
+   "len": 25,
+   "src": "c11571da",
+   "de": "Pflaume"
+  },
+  {
+   "off": 1220,
+   "len": 25,
+   "src": "db686b3d",
+   "de": "Schwarz"
+  },
+  {
+   "off": 1258,
+   "len": 25,
+   "src": "31aa0093",
+   "de": "Blauschwarz"
+  },
+  {
+   "off": 1296,
+   "len": 25,
+   "src": "c6a782bb",
+   "de": "Eisblau"
+  },
+  {
+   "off": 1334,
+   "len": 25,
+   "src": "32d29116",
+   "de": "Himmelblau"
+  },
+  {
+   "off": 1372,
+   "len": 25,
+   "src": "f5e4cbdf",
+   "de": "Pfauenblau"
+  },
+  {
+   "off": 1410,
+   "len": 25,
+   "src": "0889d6c5",
+   "de": "Hellgrün"
+  },
+  {
+   "off": 1448,
+   "len": 25,
+   "src": "e3350dc3",
+   "de": "Aschgrün"
+  }
+ ]
+}

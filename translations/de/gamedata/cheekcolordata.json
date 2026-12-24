@@ -1,0 +1,65 @@
+{
+ "file": "cheekcolordata.bin",
+ "fields": [
+  {
+   "off": 4,
+   "len": 25,
+   "src": "bd9fb01f",
+   "de": "Ohne"
+  },
+  {
+   "off": 42,
+   "len": 25,
+   "src": "6538497b",
+   "de": "Sonnenorange"
+  },
+  {
+   "off": 80,
+   "len": 25,
+   "src": "da611274",
+   "de": "Tangerine"
+  },
+  {
+   "off": 118,
+   "len": 25,
+   "src": "8f0964cd",
+   "de": "Gebranntes Orange"
+  },
+  {
+   "off": 156,
+   "len": 25,
+   "src": "76b91c88",
+   "de": "Muschelrosa"
+  },
+  {
+   "off": 194,
+   "len": 25,
+   "src": "4fec74e0",
+   "de": "Kosmeenrosa"
+  },
+  {
+   "off": 232,
+   "len": 25,
+   "src": "cf148cf4",
+   "de": "Mauve-Rosa"
+  },
+  {
+   "off": 270,
+   "len": 25,
+   "src": "e2c55e27",
+   "de": "Hellrot"
+  },
+  {
+   "off": 308,
+   "len": 25,
+   "src": "5b582d26",
+   "de": "Mohnrot"
+  },
+  {
+   "off": 346,
+   "len": 25,
+   "src": "6bd71010",
+   "de": "Rubinrot"
+  }
+ ]
+}

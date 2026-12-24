@@ -1,0 +1,670 @@
+{
+ "file": "msgsec060.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "458794d2",
+   "fr": "Savez-vous bien manier\ncouteau et fourchette ?\nRevoyons les bases.{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "d3260c56",
+   "fr": "Couteau et fourchette\nforment une paire.{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "bdf364d5",
+   "fr": "Servez-vous-en de l'extérieur\nvers l'intérieur, plat par plat.{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "46c7d7a0",
+   "fr": "Tenez le couteau, l'index posé\nsur le dos.{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "4cc0a289",
+   "fr": "La fourchette se tient entre\nle pouce et l'index.{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "3480d714",
+   "fr": "Les cuillères sont à droite\net au-dessus du couvert.{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "6d23d3bf",
+   "fr": "Celle de droite pour la soupe,\ncelle du haut pour le dessert\nou le café.{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "97dafba6",
+   "fr": "Prenez le bon couvert pour\nchaque plat.{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "65e89791",
+   "fr": "En cas d'incident, mieux vaut\nlaisser faire le personnel.{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "4b6ffab8",
+   "fr": "Ce texte est factice.\nNe pas effacer.{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "46dbf79f",
+   "fr": "Certaines choses normales au\nJapon peuvent être impolies\nà table en Occident.{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "cbdd2aea",
+   "fr": "En Occident, par exemple,\non s'assoit par la\ngauche de la chaise.{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "c1ae950e",
+   "fr": "Un petit sac se pose contre\nle dossier de la chaise.\nC'est l'usage.{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "6424edb7",
+   "fr": "La serviette aussi a ses\nrègles : pliez-la en deux\nsur vos genoux.{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "b0bf784b",
+   "fr": "Veillez à ce que le pli soit\ntourné vers vous quand vous\nla posez.{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "ad0332ba",
+   "fr": "On peut aussi vous servir un\nrince-doigts, un petit bol\nde métal plein d'eau.{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "5b24cd6d",
+   "fr": "Il sert à se rincer les doigts\naprès le repas. Le boire serait\nhonteux !{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "4b6ffab8",
+   "fr": "Ce texte est factice.\nNe pas effacer.{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "2f9bd4c9",
+   "fr": "En cuisine occidentale,\nchaque plat se mange\nd'une certaine façon.{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "72b429b0",
+   "fr": "Autrefois en France, viande et\npoisson, servis sur de grands\nplats, étaient découpés.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "c56e9c72",
+   "fr": "Jadis, on mangeait\nsouvent avec les\nmains, dit-on.{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "da0705dc",
+   "fr": "Par exemple, si la\nsoupe qu'on vous\nsert est brûlante ?{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "9c70e24b",
+   "fr": "Il faut la remuer à la cuillère\npour la refroidir.{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "f3c2c342",
+   "fr": "Souffler dessus pour la\nrefroidir est jugé impoli,\nalors attention.{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "ddb7abe5",
+   "fr": "Voici un poisson à arêtes.\nComment mangeriez-vous\nl'autre côté ?{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "730482e7",
+   "fr": "Ôtez l'arête et la tête, puis\nmangez la chair du dessous.\nC'est la règle.{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "e3df99f6",
+   "fr": "Enfin, la viande.\nVoyons le cas\nd'un droitier.{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "a4a08a3f",
+   "fr": "Tenez le bord gauche avec la\nfourchette et coupez des\nbouchées au couteau.{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "4b6ffab8",
+   "fr": "Ce texte est factice.\nNe pas effacer.{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "5f2ef60a",
+   "fr": "Le vin est la boisson\nindispensable des repas\noccidentaux. Son étiquette :{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "2e8e4210",
+   "fr": "Le savoir-vivre veut qu'on\ntienne le verre par le pied,\nnon par le calice.{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "1ac5bac7",
+   "fr": "Que faire si du rouge à lèvres\nmarque le verre ?{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "8fa0e908",
+   "fr": "Essuyez le verre du bout des\ndoigts, puis les doigts à la\nserviette.{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "459c552e",
+   "fr": "On goûte le vin avec aisance.\nExaminez la couleur, l'odeur,\npuis le goût.{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "e8d66073",
+   "fr": "Il y a aussi une bonne façon\nde refuser du vin.{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "c7b46a09",
+   "fr": "Posez légèrement la main\nau-dessus du verre.{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "ed438346",
+   "fr": "Retourner un verre à vin\nest de mauvais goût.{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "4b6ffab8",
+   "fr": "Ce texte est factice.\nNe pas effacer.{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "2d0c343a",
+   "fr": "Aujourd'hui, l'étiquette des\naffaires. Regardez vos gestes\nde tous les jours.{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "d5e3d0ef",
+   "fr": "Vous le savez : quand on\nsalue, la base est de\nregarder le visage.{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "0b55d93c",
+   "fr": "Saluer en marchant\nou sans arrêt\nmanque de grâce.{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "f164a05c",
+   "fr": "Il y a aussi bien des saluts.\nL'inclinaison à 30 degrés sert\nen toutes occasions.{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "0039d8c5",
+   "fr": "Soignez votre démarche. Les\ngrands gestes sont disgracieux.{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "dde659a7",
+   "fr": "Pour marcher avec grâce, gardez\nle dos droit et ne vous\nbalancez pas.{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "4b6ffab8",
+   "fr": "Ce texte est factice.\nNe pas effacer.{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "06bd4a36",
+   "fr": "Vous avez sûrement\ndes cartes de visite.{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "9d7164e4",
+   "fr": "L'échange de cartes est la base.\nVous ne les fourrez pas\njuste dans un coin, j'espère ?{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "2896d792",
+   "fr": "Soignez les cartes.\nClassez-les le jour même.\nElles serviront plus tard.{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "f91d7a21",
+   "fr": "Le langage poli compte aussi.\nIl y a trois sortes de\npolitesse.{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "fdee9d2b",
+   "fr": "Le respect honore autrui,\nla modestie vous\nabaisse.{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "4b6ffab8",
+   "fr": "Ce texte est factice.\nNe pas effacer.{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "038e44bd",
+   "fr": "Après la table occidentale,\nles usages du Japon.\nAujourd'hui : les baguettes.{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "862f4cef",
+   "fr": "Prenez toujours les baguettes\nà deux mains. Jamais\nd'une seule.{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "a3fbb537",
+   "fr": "Des baguettes jetables, ne les\nfrottez pas l'une à l'autre.{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "3e48e0a6",
+   "fr": "S'il y a des échardes, ôtez-les\ndoucement à la main.{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "2a8f1c34",
+   "fr": "En rangeant des baguettes usées\ndans leur étui, montrez\nqu'elles ont servi.{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "a752a9e5",
+   "fr": "Remettez-les dans l'étui de\npapier puis repliez-en le bout.{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "d84e217d",
+   "fr": "Pour manger un bol en main,\nprenez le bol, puis les baguettes.{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "2a994b3c",
+   "fr": "Maniez-les avec soin pour\nn'offenser personne.{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "4b6ffab8",
+   "fr": "Ce texte est factice.\nNe pas effacer.{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "96d23852",
+   "fr": "Les mauvaises manières aux\nbaguettes au Japon s'appellent\nles \"baguettes détestées\".{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "91714f42",
+   "fr": "Il y en a de\nnombreuses. Voyons\nles principales.{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "88ffdc82",
+   "fr": "D'abord, les \"errantes\" : hésiter,\nles baguettes en l'air\nau-dessus des plats.{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "6360c1d1",
+   "fr": "Puis les \"passeuses\" : se passer\nla nourriture de baguettes à\nbaguettes. Vous voyez.{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "ebdc7d42",
+   "fr": "Enfin, les \"fouineuses\" :\nforcer les aliments.{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "b42513d5",
+   "fr": "C'est-à-dire fouiller un plat\nde ses baguettes pour y\ndénicher ses préférés.{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "4b6ffab8",
+   "fr": "Ce texte est factice.\nNe pas effacer.{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "e0cdf44b",
+   "fr": "Connaissez-vous bien les\nusages de la table japonaise ?{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "b86bf4af",
+   "fr": "Par exemple, les plats ont des\nrègles de disposition.{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "26fa4af9",
+   "fr": "Baguettes au plus près, riz à\ngauche, soupe à droite. Voilà\nla bonne place.{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "3d95c08b",
+   "fr": "Pour le riz, ne l'entassez\npas en montagne.{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "3a323226",
+   "fr": "Remplissez légèrement à 70\nou 80 % : c'est\nl'idéal.{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "aff11ec9",
+   "fr": "Sashimi et tempura ont aussi\nleurs usages.{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "ef5cfbb7",
+   "fr": "Commencez par les saveurs\ndouces, puis les plus fortes.{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "02aa32a3",
+   "fr": "Les plats doux sont placés\nplus près. Mangez\ndans l'ordre.{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "4b6ffab8",
+   "fr": "Ce texte est factice.\nNe pas effacer.{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "37674d7d",
+   "fr": "On dit : une soupe, trois plats.\nRiz, soupe et trois plats\nfont un repas.{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "e82bc92a",
+   "fr": "C'est la base d'un repas, mais la\ncuisine japonaise a bien\ndes styles. Voyons.{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "7559056d",
+   "fr": "D'abord la shojin ryori,\ncuisine végétarienne\nà base de légumes.{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "e1251108",
+   "fr": "La shojin ryori naquit chez des\nmoines zen à Kamakura, puis\ngagna le peuple.{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "72e96c1f",
+   "fr": "Puis la cuisine kaiseki, issue\nde la cérémonie du thé :\nun repas simple et sobre.{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "1367087b",
+   "fr": "La honzen ryori est le style\nle plus formel.{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "10db8c0f",
+   "fr": "La honzen ryori s'est développée\nchez les samouraïs, à Edo.{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "1410b3ca",
+   "fr": "D'où son nom : le premier\nplateau servi est\nle honzen.{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "4b6ffab8",
+   "fr": "Ce texte est factice.\nNe pas effacer.{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "bf6b178f",
+   "fr": "Aujourd'hui, les places\nd'honneur. Les ignorer serait\nhonteux !{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "c9796e20",
+   "fr": "Pièces japonaises et\noccidentales diffèrent.\nVoyons d'abord le Japon.{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "2b0e836f",
+   "fr": "En pièce japonaise, la place\ndos à l'alcôve prime.{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "dc335d79",
+   "fr": "Mais s'il y a un autel bouddhiste,\nla place devant lui est\nla place d'honneur.{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "d89182b7",
+   "fr": "En pièce occidentale, la place\nla plus loin de la porte prime.{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "4e9b42cd",
+   "fr": "L'ordre varie aussi selon le\nmobilier.{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "2a99c796",
+   "fr": "Du plus noble : canapé,\nbanquette, puis fauteuil.{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "663c1665",
+   "fr": "Pesez donc à la fois la distance\nde la porte et le type de\nsiège.{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "4b6ffab8",
+   "fr": "Ce texte est factice.\nNe pas effacer.{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "9ac95ba6",
+   "fr": "Au travail, vous voyagerez\nparfois avec votre\nchef.{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "255285ad",
+   "fr": "Il faut alors connaître l'ordre\ndes places, qui varie selon le\nvéhicule.{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "5c7ad236",
+   "fr": "D'abord, la voiture.\nLes places changent selon\nqui conduit.{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "104ad4d3",
+   "fr": "Si un proche ou un employé\nconduit, le siège avant est\nla place d'honneur.{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "9023241c",
+   "fr": "Puis le train.\nSa place dépend du sens\net des fenêtres.{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "013aa51c",
+   "fr": "Fenêtre avant couloir. La\nfenêtre dans le sens de la\nmarche est la meilleure.{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "6bd5ea90",
+   "fr": "L'escalator a aussi son ordre :\nle côté haut est toujours la\nplace d'honneur.{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "b449c94d",
+   "fr": "En montant, laissez d'abord les\naînés. En descendant,\npassez devant.{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "4b6ffab8",
+   "fr": "Ce texte est factice.\nNe pas effacer.{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "86f50d6d",
+   "fr": "Les affaires, ce sont réunions\net visites : la place\ncompte.{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "fbc54666",
+   "fr": "En règle générale, un canapé\nprime sur un\nfauteuil.{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "589fd8e8",
+   "fr": "Sur un canapé, la place la plus\nloin de la porte est donc\ncelle d'honneur.{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "fd37f882",
+   "fr": "En salle de réunion, près du\nprésident, le rang est plus\nélevé. Retenez-le.{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "0e2ba1bd",
+   "fr": "Pour raccompagner un client,\nil faut parfois prendre\nl'ascenseur.{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "ce69995f",
+   "fr": "Dans l'ascenseur, le fond à\ngauche est la place d'honneur,\nprès des boutons la moindre.{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "4b6ffab8",
+   "fr": "Ce texte est factice.\nNe pas effacer.{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "517a6354",
+   "fr": "La cuisine chinoise vous est\nsûrement familière.{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "e5cf2bb5",
+   "fr": "Elle a peu de règles strictes :\nconnaître les bases\nsuffit.{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "57281298",
+   "fr": "La cuisine chinoise sert des\nplats à partager sur un\nplateau tournant.{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "5f2fe4d8",
+   "fr": "Poser assiettes ou verres\nutilisés sur le plateau est\ntrès impoli.{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "509bf132",
+   "fr": "On y mange aussi avec des\nbaguettes. Posez-les à la\nverticale, tel un couvert.{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "795c11ac",
+   "fr": "À l'horizontale, comme au Japon,\nelles disent : \"j'ai fini\".{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "4b6ffab8",
+   "fr": "Ce texte est factice.\nNe pas effacer.{05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "dfd358d7",
+   "fr": "La cuisine chinoise a ses\nQuatre Grandes Traditions,\ndont celle du Sichuan.{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "23179a14",
+   "fr": "Elle est réputée\npour ses saveurs\nau piment épicé.{05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "70817075",
+   "fr": "La cuisine chinoise va toujours\navec le thé chinois, qui fait\npasser le gras.{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "c7912d92",
+   "fr": "Quand la théière est vide,\ndécalez un peu le couvercle\nou retournez-le.{05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "31f35fa1",
+   "fr": "C'est le signal pour\nen ravoir.{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "c155d9ae",
+   "fr": "Retenez une chose : ne mangez\npas tout ce qui est\nservi.{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "c73f6873",
+   "fr": "Finir tous les plats veut dire\nqu'il n'y avait pas assez\nà manger.{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "2818eff0",
+   "fr": "Même détendu, ce repas\ndemande le respect\ndes aînés.{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "c4d5b55f",
+   "fr": "Pensez aux autres\net régalez-vous.{05}{05}{05}"
+  },
+  {
+   "i": 126,
+   "src": "4b6ffab8",
+   "fr": "Ce texte est factice.\nNe pas effacer.{05}{05}{05}"
+  },
+  {
+   "i": 127,
+   "src": "001615fb",
+   "fr": "Aujourd'hui, parlons\ndes mariages et\ncérémonies.{05}{05}{05}"
+  },
+  {
+   "i": 128,
+   "src": "e5e67806",
+   "fr": "Invitée à un mariage, répondez\nsous une semaine. Il faut\ndu temps pour organiser.{05}{05}{05}"
+  },
+  {
+   "i": 129,
+   "src": "270a68cc",
+   "fr": "La tenue classique : un costume\net une cravate blanche.{05}{05}{05}"
+  },
+  {
+   "i": 130,
+   "src": "7ff16785",
+   "fr": "Apportez aussi\nune enveloppe\naux mariés.{05}{05}{05}"
+  },
+  {
+   "i": 131,
+   "src": "611ffb88",
+   "fr": "Si vous serez en retard le\njour J, pensez à appeler le\nlieu.{05}{05}{05}"
+  },
+  {
+   "i": 132,
+   "src": "4b6ffab8",
+   "fr": "Ce texte est factice.\nNe pas effacer.{05}{05}{05}"
+  }
+ ]
+}

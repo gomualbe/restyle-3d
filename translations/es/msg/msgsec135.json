@@ -1,0 +1,265 @@
+{
+ "file": "msgsec135.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "21ef471c",
+   "es": "Infancia{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "e3f04a75",
+   "es": "Recompensa{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "a2b0128a",
+   "es": "Crecimiento{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "f89b051e",
+   "es": "Noche de gala{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "215018af",
+   "es": "Juicio de Naomi{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "47f56af8",
+   "es": "Jin y George{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "71afcb90",
+   "es": "Mode Festa{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "14c716b8",
+   "es": "Navidad: Leo{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "ed8dffcf",
+   "es": "¡Ah!\n%s{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "c8ddc774",
+   "es": "¿Llevas mi vestido?\nJa, te queda genial.{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "a9e1fa61",
+   "es": "¿También vas\nal café?{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "7f80eb6f",
+   "es": "Hay un evento navideño\nen el café, ¡vamos juntos\nsi quieres!{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "c4890e52",
+   "es": "¡Sí! Vamos{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "d50f41b0",
+   "es": "¡Gracias!\nContigo,\nluciré genial.{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "e421fc19",
+   "es": "Me dieron entrada gratis\nen el trabajo, qué suerte.\n¡Qué ganas de ver el evento!{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "ddebce14",
+   "es": "¡Guau, qué vestido!\n¡Feliz Navidad,\n%s!{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "9091d152",
+   "es": "¡Ah, bienvenida!\n¡Feliz Navidad!{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "437fcf10",
+   "es": "...Vaya, ¿has venido con\nLeo? Pasadlo bien.{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "529a7902",
+   "es": "Toma, ponte esto{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "cd04c8b5",
+   "es": "Recibes un gorro\ny un antifaz.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "ccdf35dd",
+   "es": "Hoy hay lío.{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "e6b4b35b",
+   "es": "Vale, luego te\ndoy tu regalo de\nNavidad, adiós.{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "f40fd22b",
+   "es": "Has recibido leggings de\npinceladas rojos.{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "be49e8ea",
+   "es": "Póntelos en el\n\"{1B}C9Armario{1B}C6{1B}h0288\"\ndel tocador.{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "097f94ed",
+   "es": "Lo pasé genial{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "3bcf724f",
+   "es": "Eh, ¿tan arreglada?\n¿Fiesta de Navidad?{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "b2127b16",
+   "es": "¡Pásalo bien!\nAh, Naomi espera,\n¡adiós!{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "1182974c",
+   "es": "Oye... ¿un paseo?\nSola en Navidad, ¿eh?{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "1d6593d3",
+   "es": "No te preocupes por\nmí. ...¡Déjame!{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "a0451c5a",
+   "es": "Fui a la fiesta del\ncafé yo sola.{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "8063de93",
+   "es": "¡Ah, bienvenida!\n¡Feliz Navidad!\nDisfruta hoy.{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "529a7902",
+   "es": "Toma, ponte esto{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "cd04c8b5",
+   "es": "Recibes un gorro\ny un antifaz.{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "edf1c370",
+   "es": "Yves y Leo{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "f2ce5117",
+   "es": "Fleming y Leo{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "eec97c0e",
+   "es": "Leo falla, luego{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "8cdc90d6",
+   "es": "Regreso{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "47887a72",
+   "es": "Jurvian{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "e5c6eec8",
+   "es": "Ku Sura Sura{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "fcca6520",
+   "es": "Escenario y estrella{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "9b9cc444",
+   "es": "Reunión{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "a817d84e",
+   "es": "Dolor{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "07add18c",
+   "es": "Ayuda de Akira{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "52930df6",
+   "es": "Lío gótico{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "d36f5fe0",
+   "es": "Llamé a Yves para\nvernos en el parque.\nAl rato...{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "78e6508b",
+   "es": "Me acerqué a Yves\ny lo llamé.{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "88d21e55",
+   "es": "¿Eh?\n¿Y esa ropa?{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "8edcdc0e",
+   "es": "Ponte el\nvestido lolita\ny sal.{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "d36f5fe0",
+   "es": "Llamé a Yves para\nvernos en el parque.\nAl rato...{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "78e6508b",
+   "es": "Me acerqué a Yves\ny lo llamé.{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "88d21e55",
+   "es": "¿Eh?\n¿Y esa ropa?{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "b5103bfb",
+   "es": "Mayoría callada{05}{05}{05}"
+  }
+ ]
+}

@@ -1,0 +1,240 @@
+{
+ "file": "msgsec131.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "467b1abb",
+   "fr": "Réassort{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "cb82b269",
+   "fr": "Patronne !\nLe stock est\nvide.{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "517a7667",
+   "fr": "Va faire le\nréassort !{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "503f6660",
+   "fr": "Avec Mari, je suis venue à\n{1B}C9Showcase{1B}C6{1B}h0268.{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "bae2f92a",
+   "fr": "Rivale 1{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "b6714b11",
+   "fr": "\"%s\" va bien ?\nGelpin bosse dur aussi !{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "ff7d631d",
+   "fr": "Oh, %s\nOn m'a parlé des\nefforts de \"%s\".{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "3d14c5fe",
+   "fr": "\"Gelpin\" nous motive\nbeaucoup aussi.{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "561a9e61",
+   "fr": "%s, visons toutes les\ndeux plus de ventes,\net donnons tout !{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "eaee4ec3",
+   "fr": "Oh ! Une rivale de \"V\",\nhein ? On va rafler tout\nle bon stock !{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "85e2fb35",
+   "fr": "Hé, %s\nTu fais quoi ? Réassortir\nmaintenant ne sert à rien !{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "81437ecd",
+   "fr": "Aucune chance pour\nl'Award, héhé !{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "6f6f0ea3",
+   "fr": "J'ai raflé les meilleurs\narticles ! Pas de chance !\nHoho !{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "73af46a6",
+   "fr": "Rivale 2{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "f2eaade5",
+   "fr": "Oh, c'est toi ?\nTu vas nous suivre\nlongtemps ?{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "389d1f08",
+   "fr": "Oh, bonjour.\nRéassortir après nous,\nn'est-ce pas trop tard ?{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "8a104b57",
+   "fr": "U&A s'est réservé les\ntendances, bien sûr.\nHoho, on est parées.{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "fce6296d",
+   "fr": "Nous, on n'est pas des\namatrices d'un jour.{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "964f5b91",
+   "fr": "J'ai de superbes articles,\nles ventes de Sirius vont\ngrimper !{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "36441f4d",
+   "fr": "Tiens-toi prête !{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "4fdd46f9",
+   "fr": "Rivaliser avec Sirius,\nn'est-ce pas trop tôt ?\nTu manques d'expérience.{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "1a169470",
+   "fr": "Trop de stock, c'est du stock\nmort. Tu ne piges pas ?{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "4d46dcc1",
+   "fr": "Rivale 3{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "50f615fa",
+   "fr": "{1B}C9Rien à faire{1B}C1{1B}h0294.\nAbandonne donc.{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "a3d7c015",
+   "fr": "Oh !\n\"%s\" ?!{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "1d8f6116",
+   "fr": "Une fille n'a pas à forcer.\nSe marier jeune et être\nheureuse, voilà tout !{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "40334385",
+   "fr": "Tu vises encore\nl'Award ? Jamais,\npoint final !{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "e87b67c4",
+   "fr": "Oh là, te croiser...\nQuelle sale journée.{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "4c0f13f1",
+   "fr": "N'oublie pas : Hikari est\nbien au-dessus en goût et\nen confiance.{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "d747c810",
+   "fr": "\"%s\", tu te\ndécides, à la\nfin ?{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "efd510a9",
+   "fr": "La victoire d'Hikari\nest acquise.{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "8830098f",
+   "fr": "Tu vas encore tenter\nl'Award ? Aveugle aux\nméthodes d'Hikari.{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "a270d752",
+   "fr": "Rivale 4{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "857386b6",
+   "fr": "Les affaires vont ? Beau\nsourire.\n...Ça durera combien ?{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "e6daa36c",
+   "fr": "Hé, bonjour !\nOh... pas cet air, tu ne\nvoulais pas me voir ?{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "ecdfce36",
+   "fr": "Je veux te voir sourire,\nje l'ai dit, non ?{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "0be0c5eb",
+   "fr": "Et si tu jetais\nl'éponge ?{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "97aaf66a",
+   "fr": "Un réassort ? Un\nconseil, si tu veux ?{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "57a5f67a",
+   "fr": "Oh, de mauvaise humeur ?\nSouris ! Je veux voir ton\nsourire.{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "c1401e11",
+   "fr": "Salut, ma jolie.{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "d6c3f3a8",
+   "fr": "Haha, tu es abattue. Fais-moi\nun sourire et je t'aiderai\nen tout.{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "9a73bedb",
+   "fr": "Bonjour, au réassort ?\nJe t'accompagne ?{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "e6ac98fc",
+   "fr": "Haha, ne fais pas\ncette tête !{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "37829af1",
+   "fr": "\"%s\"...\nPas besoin de tant forcer.\nVas-y doucement, hein ?{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "2700ff11",
+   "fr": "\"%s\"\nTu es bien calme,\nnon ?{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "da5d75f5",
+   "fr": "Héhé, gentille...{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "ea3e9950",
+   "fr": "Oh, \"%s\"\nJe file devant.{05}{05}{05}"
+  }
+ ]
+}

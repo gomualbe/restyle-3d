@@ -1,0 +1,705 @@
+{
+ "file": "msgsec134.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "e39005f8",
+   "es": "Amor de Maco 3{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "e0ae1aa9",
+   "es": "¡Eh, hola!\n¡Bienvenida!{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "e1e58aa3",
+   "es": "Perdona lo de antes.\nEs que estaba muy\nafectada.{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "b439304e",
+   "es": "...Pero ya estoy bien, no te\npreocupes. {05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "a08636bd",
+   "es": "¡Esta vez me he\nenamorado de un tipazo!{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "347058d7",
+   "es": "Pero no se lo digas a mi\nnovio actual... Es el Dr.\nAkira, de la {1B}C9Clínica Hori{1B}C1{1B}h0127{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "760deabc",
+   "es": "Amor de Maco 4{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "8d165a78",
+   "es": "¡Eh, bienvenida!{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "8894098c",
+   "es": "Oye, ¿me escuchas?\nMi gran amor es\nel Dr. Akira.{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "334016b9",
+   "es": "Ahora ni hablar\nde revisiones...{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "ec3bb426",
+   "es": "¡Porque si me toca con\nun dedo, me desmayo\nseguro!{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "82659dcc",
+   "es": "¡Cada vez estoy más\ncolada, nunca había\nsentido esto!{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "90bed7f6",
+   "es": "%s, ¡todo es amor!\nNo sabía que el amor\ndoliera tanto...{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "988f01e3",
+   "es": "Amor de Maco 5{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "5efc354e",
+   "es": "¿Qué evento ver?{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "acd2432a",
+   "es": "Sabe que lo de la\nnovia de Akira es\nfalso.{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "7279d538",
+   "es": "Otro{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "8dffd40e",
+   "es": "...Hola.\nBienvenida.{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "418411bc",
+   "es": "...\n¡Qué mal momento!\n%s{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "e72bf765",
+   "es": "...Desamor, se acabó.\nPero no lo suelto,\nporque...{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "e234f5ee",
+   "es": "¡Tengo un arma:\nsus revisiones!{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "d50bf008",
+   "es": "Una clienta dice que el Dr.\nAkira tiene novia.\n...¡Hoy quiero cerrar!{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "c2712f78",
+   "es": "Dicen que es falso.{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "672bb98d",
+   "es": "La mujer que creías su\nnovia es su hermana,\nle dije.{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "681c0ae0",
+   "es": "¿En serio?\n¿De verdad?{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "10977736",
+   "es": "¡Uf, qué alivio!\n¡Qué feliz, me\ndan ganas de llorar!{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "4b03ae46",
+   "es": "...Perdona, me he\naturullado. Poco\nprofesional.{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "bbad05fa",
+   "es": "...Perdona, no soy\nmuy profesional.{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "4b03ae46",
+   "es": "...Perdona, me he\naturullado. Poco\nprofesional.{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "a20bbb62",
+   "es": "Un momento,\nya voy.{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "91590dc2",
+   "es": "Amor de Maco 6{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "3e16acd7",
+   "es": "Ah... ¡Bienvenida,\n%s!{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "ebc29716",
+   "es": "¡Ah, tengo que contarlo!\n¡La Tierra está en peligro,\npodríamos morir!{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "643dec0b",
+   "es": "¡La codicia humana\nrompió el ozono,\nla capa de arriba!{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "4390a034",
+   "es": "¡Lo pone la columna de\nRick, y un hombre tan\nguapo no miente!{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "b767830a",
+   "es": "¡Ay, si tuviera un\nhombre así de guapo,\nno querría más!{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "64cd20ad",
+   "es": "Perdón, perdón...\nYa me preparo.{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "c4b66db5",
+   "es": "¿Qué te hago?{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "91590dc2",
+   "es": "Amor de Maco 6{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "db5147bb",
+   "es": "Hola...\nBienvenida...{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "356dbf7e",
+   "es": "...Uf.\nNo puedo más.{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "52374bf0",
+   "es": "Terror, guerra, {1B}C9protestas{1B}C1{1B}h0192\nTodo se pone más serio,\ncosas así, ¿sabes?{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "9aa70844",
+   "es": "La humanidad no ha\navanzado nada...{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "9d784eaa",
+   "es": "Hasta Rick está\nfurioso en su columna.{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "df052621",
+   "es": "Si mandaran las mujeres,\nnadie se pelearía\ncomo tontos.{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "a8ca4289",
+   "es": "¡Cortemos el mal!\n¡Zas! ¡Te ayudo\ncon un buen corte!{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "e79e6d90",
+   "es": "Amor de Maco 8{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "afa95d6f",
+   "es": "...\n%s\nEstoy acabada...{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "3e8498a8",
+   "es": "Perdida en el amor, ¡sin\nsalida! ...La única es\nel Dr. Akira, supongo.{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "60776e54",
+   "es": "Esos dedos delicados,\nesa mirada... Ay,\nsolo quiero que me abrace.{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "610b595b",
+   "es": "¿Verdad?\nSi me desmayo en la\nrevisión, ¿me abrazaría...?{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "c665f1aa",
+   "es": "Uy, perdona, perdona.\n¡A trabajar!\nSiéntate aquí, por favor.{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "85f5b4c2",
+   "es": "Amor de Maco 9{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "0d9437c0",
+   "es": "¡Bienvenida!\nSigue el frío,\n...ya casi es primavera.{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "58edcf44",
+   "es": "En la {1B}C9Clínica Hori{1B}C1{1B}h0127,\nel Dr. Akira fue tan amable\nconmigo... Es un sol.{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "f3262848",
+   "es": "¡Hoy te hago un peinado\nardiente! Quiero mostrar\nal Dr. Akira lo que siento.{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "c6ddf041",
+   "es": "¡Estoy en las nubes,\nasí que perdóname\ncualquier fallito!{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "f983831c",
+   "es": "Salón: noticias Niv. 2{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "a0db8052",
+   "es": "¡Eh, bienvenida!{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "e64a2c16",
+   "es": "Por cierto, las {1B}C9dueñas{1B}C1{1B}h0005 de\nU&A y Sirius vienen\núltimamente.{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "5a772322",
+   "es": "Solo hablan del\n{1B}C9Silver Award{1B}C1{1B}h0022\nde los premios.{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "3d90afc7",
+   "es": "Son grandes clientas, así que\nno puedo decirlo...\npero te apoyo.{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "70b03a03",
+   "es": "Ya sabes,\ncon Jin, y eso.{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "0e6a57e5",
+   "es": "¡Así que hoy te voy a\nponer de impresión!{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "cf992e8f",
+   "es": "Noticias: 2{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "c887a07d",
+   "es": "¡Guau, %s,\nhoy vuelves a estar genial!{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "a535ff1e",
+   "es": "¿Y Yumiko, de U&A?\nÚltimamente también\nestá monísima.{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "4164bc85",
+   "es": "Parece que ha dicho que\nle gusta Jin.{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "b5661266",
+   "es": "Le dije: \"¡A mí\ntambién!\", pero...{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "3db0bd8e",
+   "es": "Me dijo: \"Ni en sueños\".\n¡Qué borde!\nTiene mucha púa.{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "2fa7bd0b",
+   "es": "Hay chicos que triunfan...\n¡Pero es que Jin!{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "89416ff3",
+   "es": "Noticias: 3{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "ed7485e7",
+   "es": "¡Eh, bienvenida!\nEl otro día vino la mujer\ndel primer ministro.{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "91eb2126",
+   "es": "Dijo: \"En 20 años,\nuno de cada cuatro\nhombres estará soltero\".{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "fcc6ec51",
+   "es": "De aquí a veinte años,\nyo aún estaré en mi mejor\nmomento, en flor, ¿no?{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "85d54a1a",
+   "es": "¡Venga, siéntate!\nCon buenos pensamientos,\nhoy saldrá genial.{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "e3d8f495",
+   "es": "Noticias: 4{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "9af9a97d",
+   "es": "Oye, %s,\n¡ya somos tienda nivel 4,\nel negocio va de fábula!{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "20e9ed1f",
+   "es": "A los demás les va\nfatal. Todos dicen que\nla culpa es del Gobierno.{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "2db1aa06",
+   "es": "Pero la política\ndel país no es\ncosa mía, ¿no?{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "c7a72174",
+   "es": "La política es de tercera,\npero tú y yo, el poder\nfemenino, ¿sabes?{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "69e20ab9",
+   "es": "Eso sostiene a los hombres\ny anima el mundo.{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "b4d63498",
+   "es": "...No hay tiempo\npara quejarse, ¿no?{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "f1b7c8d5",
+   "es": "Noticias: 5{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "c5adecad",
+   "es": "¡Eh, %s!\n¡Bienvenida!{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "0b8dd105",
+   "es": "Perdona, hoy hay lío,\nestoy a tope de\nclientas.{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "afcf32a2",
+   "es": "Puede que tengas que\nesperar un poco.{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "2fe8a247",
+   "es": "Vuelvo a representar\na Japón en la final\nmundial.{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "e4ccf638",
+   "es": "La noticia trajo tanta gente\nque estoy desbordada,\nni puedo verlo a él...{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "7e3ea2b0",
+   "es": "¡...Ya no sé quién es\nmi chico principal!{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "2636cf20",
+   "es": "Salón varios{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "c46dcda2",
+   "es": "¡Hola, bienvenida!\n¡Esto es el Salón Maco!{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "d267425a",
+   "es": "¡Ay, qué guapa eres!\n¿Cómo te llamas?{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "87b23a9e",
+   "es": "Di mi nombre.{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "27d3dbc3",
+   "es": "¿Ah, {1B}C9dueña{1B}C1{1B}h0005 de tienda?\nImpresionante a tu edad.{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "81df7451",
+   "es": "Yo soy Maco.\nMucho gusto,\ny vuelve.{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "c04a4c20",
+   "es": "He ganado el Gran Premio\nde peluquería tres veces:\nsé lo que hago.{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "8d6fcdad",
+   "es": "La mujer que trabaja necesita\nmás tiempo que el hombre,\n¿no?{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "d2c71e28",
+   "es": "Peinado, maquillaje,\nel cuidado en general...\nHay que cuidarse, ¿no?{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "eaeeacff",
+   "es": "¡Sigue viniendo\na este salón para\nponerte más guapa!{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "1c5a120c",
+   "es": "¡Así seguro que\nconsigues novio!{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "7463d902",
+   "es": "Eh, bienvenida.\nTenemos mucha cosmética.{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "fbf8b121",
+   "es": "¡Eh, bienvenida!\nYa es primavera, ¿eh?{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "55bfa334",
+   "es": "...Aquí también pondría\ndos o tres guapos.{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "42da2072",
+   "es": "¿%s?\nBienvenida...{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "ad65f119",
+   "es": "...\nEs primavera...{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "245a5cd5",
+   "es": "Él tiene otra chica,\nno puedo más,\nhoy la puedo liar.{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "75217f18",
+   "es": "...¡Pero no te vayas!\nTranqui, tranqui, no\nte cortaré las orejas.{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "4b105017",
+   "es": "La primavera nos\npone tiernos...{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "b56a2647",
+   "es": "Para mí, cualquier tío\nque no sea gordo vale,\n...así que...{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "676e7ee4",
+   "es": "¡Me enamoro enseguida!{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "b03be48e",
+   "es": "Es verano: ¿y si\nte hago un recogido?{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "bacfc24c",
+   "es": "Últimamente aparecieron dos\nnuevos a la vez, tengo que\ndejarlos, ¿no?{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "4caaab11",
+   "es": "Pero con el principal\nvoy de maravilla, ¿eh?{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "444eaf0b",
+   "es": "...Últimamente triunfo\ncon los chicos,\n¿sabes?{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "83a50d3c",
+   "es": "¡Sí, es verano,\ntoca aventura!\nAh, ¿y el nuevo maquillaje?{05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "fd8fe34c",
+   "es": "Hablando del verano...\nRecuerdo al alemán rubio\nal que amé con todo.{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "85c7caf6",
+   "es": "Él tenía un padre, ¿sabes?,\ny ese padre nos\nseparó.{05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "869a9fc2",
+   "es": "Con lágrimas en sus ojos\nazules, se marchó...{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "7450e737",
+   "es": "Sí.\nHay lentillas azules,\n¿te animas?{05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "83a50d3c",
+   "es": "¡Verano, un ligue, eso!\nPor cierto, ¿qué te\nparecen los cosméticos?{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "49e01de7",
+   "es": "El Otoño me pone\ntriste. Hojas...\nUn viejo amor...{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "b3fd51d3",
+   "es": "Nos quisimos tanto, y\nahora: \"No te necesito\".{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "fd74b5e2",
+   "es": "Pero superaré esta soledad\ny también trabajaré\nmejor.{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "4603b015",
+   "es": "Oye, deberías\nprobar lo nuevo,\n¿compras algo?{05}{05}{05}"
+  },
+  {
+   "i": 126,
+   "src": "b15347b5",
+   "es": "¡Eh, bienvenida!\nHay tonos de otoño.{05}{05}{05}"
+  },
+  {
+   "i": 127,
+   "src": "097e242b",
+   "es": "Ponte esto, guiña un ojo\ny caerán todos.{05}{05}{05}"
+  },
+  {
+   "i": 128,
+   "src": "f009482d",
+   "es": "Eh, bienvenida\nAh, esa sonrisa,\nno has cambiado nada.{05}{05}{05}"
+  },
+  {
+   "i": 129,
+   "src": "5c246861",
+   "es": "Si esa sonrisa me mirara,\ncualquiera caería al\ninstante.{05}{05}{05}"
+  },
+  {
+   "i": 130,
+   "src": "dec4ca71",
+   "es": "Uy, perdona, perdona.\nHablo demasiado...\n¿Qué te hacemos?{05}{05}{05}"
+  },
+  {
+   "i": 131,
+   "src": "8d165a78",
+   "es": "¡Eh, bienvenida!{05}{05}{05}"
+  },
+  {
+   "i": 132,
+   "src": "847d5abb",
+   "es": "¿Ah, los premios?\n¿Vas a por uno?\nRezaré por ti.{05}{05}{05}"
+  },
+  {
+   "i": 133,
+   "src": "fff8d167",
+   "es": "Con mis manos de oro\nte dejo el estilo.{05}{05}{05}"
+  },
+  {
+   "i": 134,
+   "src": "8d165a78",
+   "es": "¡Eh, bienvenida!{05}{05}{05}"
+  },
+  {
+   "i": 135,
+   "src": "86f9f10d",
+   "es": "Hoy te remato\n{1B}C9¡Fabuloso!{1B}C1{1B}h0006, un estilo\nque vence al frío.{05}{05}{05}"
+  },
+  {
+   "i": 136,
+   "src": "3d80e95f",
+   "es": "Ahora me va bien con\nel principal y también\ncon el nuevo.{05}{05}{05}"
+  },
+  {
+   "i": 137,
+   "src": "7698b018",
+   "es": "Luego hay otro que está\nloco por mí, así que,\nesto...{05}{05}{05}"
+  },
+  {
+   "i": 138,
+   "src": "6f7a71c3",
+   "es": "Ya casi es\nprimavera, ¿qué\nhago? Ji, ji, ji.{05}{05}{05}"
+  },
+  {
+   "i": 139,
+   "src": "7463d902",
+   "es": "Eh, bienvenida.\nTenemos mucha cosmética.{05}{05}{05}"
+  },
+  {
+   "i": 140,
+   "src": "b7e6fd2a",
+   "es": "Con este tono, ellas\nbrillan y ellos deliran.\n¿Qué va a ser hoy?{05}{05}{05}"
+  }
+ ]
+}

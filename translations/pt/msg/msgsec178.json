@@ -1,0 +1,690 @@
+{
+ "file": "msgsec178.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "8286cad5",
+   "pt": "Encontro Yumiko{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "f4d93140",
+   "pt": "Uma loja tão perto pra\nconcorrer... que\ndescuido meu.{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "ec9fadb4",
+   "pt": "Sem a Arisa, fiquei\naliviada, mas bem\ndebaixo do nariz.{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "606eb44d",
+   "pt": "A Yumiko fecharia\nesta loja fácil.{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "c3d5bb5c",
+   "pt": "Vou ganhar!{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "a970459d",
+   "pt": "Encarou a\nloja. Depois\nfoi embora.{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "f8f8403c",
+   "pt": "Yumiko Shima, sabe, é a\ngerente da \"U&A\".{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "349b454f",
+   "pt": "Dizem que é uma loja\nfamosa... Chefe, não dá\npra perder...{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "33d9b082",
+   "pt": "Rival Generic 1-V{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "7990644f",
+   "pt": "Com licença, conhece a\n{1B}C9dona{1B}C1{1B}h0005 da \"%s\"?{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "912e55b8",
+   "pt": "Eu disse a ela que sou a\n{1B}C9dona{1B}C6{1B}h0005 da loja.{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "68ad3c90",
+   "pt": "Hã? Você é a\n{1B}C9dona{1B}C1{1B}h0005?{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "b8d6c580",
+   "pt": "Hum, problemão...\nAssim não dá pra\nespionar...{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "1f9e0730",
+   "pt": "Ah, nem me apresentei.\nSou Elizabeth Garland.\nMe chame de Betty!{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "6bce4524",
+   "pt": "Tenho uma loja, a \"V\",\ncomo {1B}C9dona{1B}C1{1B}h0005, sabe.{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "df6b039a",
+   "pt": "Prêmio: {1B}C9Bronze Award{1B}C1{1B}h0020.\nEu quero muito...\nPor isso...{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "153c7134",
+   "pt": "Não perdemos pra\nrivais. Vale tudo\npra vencer!{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "202cab45",
+   "pt": "Enfim, continue boa\ncomigo, tá? Até a\npróxima!{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "07f1d7a4",
+   "pt": "Rival Generic Lv 2{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "cd9a3e1f",
+   "pt": "Você é %s\nda \"%s\", né?\nSou Tsubasa, da Sirius.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "0343cd91",
+   "pt": "Você é jovem.{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "0b5a3291",
+   "pt": "Miramos o {1B}C9Silver Award{1B}C1{1B}h0022,\nentão vamos pegar pesado.\nTchau!{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "89a8abc3",
+   "pt": "Rival Generic 3{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "1f8b75aa",
+   "pt": "Com licença, você é a\n{1B}C9dona{1B}C1{1B}h0005 da \"%s\"...\n%s%s?{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "7150bdc0",
+   "pt": "Ah, você é bem\nmais simples...{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "a1f8317c",
+   "pt": "Escuta, %s?\nLidar com o nível 3\nnão é demais pra você?{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "3fe164fb",
+   "pt": "Há um ditado sobre saber\nseu lugar, meu bem, nossos\nclientes são outros.{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "0a2c5c1d",
+   "pt": "Ohohoho.\nSou Luna.{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "7b449dd2",
+   "pt": "Minha família tem loja de\nquimonos desde a era Edo.{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "10930b98",
+   "pt": "Hoje temos {1B}C9lojas multimarcas{1B}C1{1B}h0092\npor toda parte.\nLembre-se de mim.{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "793bbc15",
+   "pt": "Rival Generic 4{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "a3e7aefc",
+   "pt": "Olá, oi.\nVocê é %s\nda \"%s\", né?{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "877fb3e3",
+   "pt": "Soube do seu ótimo\ntrabalho no ano passado.\nDizem que é uma estrela.{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "05febf5d",
+   "pt": "É... A \"G-Fashion\"\nfoi uma pena, não\nfoi, meu bem?{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "c4b2e11a",
+   "pt": "Flor grande prensada,\nachatada, hehe.{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "d4e731ea",
+   "pt": "Bom, negócios...{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "aad0af9c",
+   "pt": "Este ano a \"%s\"\nestá de olho no\nPlatinum Award?{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "ad4746b7",
+   "pt": "Sim, claro.{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "f9d9f258",
+   "pt": "Hoho, que medo, que medo.\nOs jovens não temem nada,\nmas...{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "d13dfe86",
+   "pt": "Não... Imagina...{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "d0baf5df",
+   "pt": "Hum, até que você é\nespertinha.{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "320b78ea",
+   "pt": "Então vou te contar\numa coisa boa.{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "e6b9318a",
+   "pt": "Este ano vencemos a \"Belfam\".\nEstá decidido: a \"Zaida\"\nleva o grande prêmio!{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "cb62431d",
+   "pt": "{1B}C9Estreante{1B}C1{1B}h0073 que\nfique quieta...\nou se machuca.{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "c4067919",
+   "pt": "Dei meu aviso, então\nsejamos amigas?{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "793bbc15",
+   "pt": "Rival Generic 4{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "487ece30",
+   "pt": "Um homem conversa\nna frente da loja.{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "3482138c",
+   "pt": "-Não, ele chega à\nreunião de carro.{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "885e17a4",
+   "pt": "...Ah.{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "800ac15a",
+   "pt": "Ora, ora...\nA {1B}C9dona{1B}C1{1B}h0005 da \"%s\".\nMuito prazer.{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "b95d65e1",
+   "pt": "Sou George Rogers.\nTenho uma loja chamada\n\"Belfam\".{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "2072ff67",
+   "pt": "Não esperava competir com\numa {1B}C9dona{1B}C1{1B}h0005 tão fofa,\nmas...{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "b2e55563",
+   "pt": "Bom, pegue leve\ncomigo, por favor.\nSe cuide.{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "cb1222c4",
+   "pt": "Ora, ora...\nA {1B}C9dona{1B}C1{1B}h0005 da \"%s\".\n%s, como vai hoje?{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "16417f18",
+   "pt": "Não esperava disputar com\nvocê, mas... Pegue leve\ncomigo, por favor.{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "e0155fa5",
+   "pt": "Ah, nunca contei:\ntambém tenho uma\n{1B}C9loja de roupas{1B}C1{1B}h0019.{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "642ff666",
+   "pt": "Chama-se Belfam.\nNão se esqueça.{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "d82fb854",
+   "pt": "Até mais.\nBoa sorte!{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "909d50a0",
+   "pt": "Story_Goal Check 1{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "6d73b8dc",
+   "pt": "Ei, a corrida do\n{1B}C9Business Award{1B}C1{1B}h0002\ntá no fim, né?{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "5748ca83",
+   "pt": "Até agora, como anda\na meta de vendas\nda \"%s\"...?{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "5ffe8f55",
+   "pt": "Sim! Indo bem,\nmantenha o ritmo\ne vai dar certo!{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "973a658f",
+   "pt": "Não vai muito bem?\nHum...{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "89b4568c",
+   "pt": "Mas vai dar certo.\nIr a vários lugares\nimporta também...{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "627eeff2",
+   "pt": "Se seguir sem bater metas,\nfoque mais em tocar a\nloja, tá?{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "d64096d8",
+   "pt": "Faltam 4 meses,\ncontinue firme,\ntorço por você!{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "e4beb5df",
+   "pt": "Story_Goal Check 2{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "a105d7a5",
+   "pt": "Ei, %s\nCom o {1B}C9Business Award{1B}C1{1B}h0002\nchegando, todas vão com tudo.{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "e69a00ff",
+   "pt": "A \"%s\" está batendo\na meta de vendas\naté agora...?{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "96c808c3",
+   "pt": "Ah, você tá ralando.\nSe continuar, vai ser\ncotada pro {1B}C9Silver Award{1B}C1{1B}h0022.{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "34629cb4",
+   "pt": "...Os números\nparecem baixos.{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "0e06c7ce",
+   "pt": "Mas dá tempo de virar.\nVá mais vezes à\nloja.{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "80623e95",
+   "pt": "Tô com você.\nVai dar certo.{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "f3d106db",
+   "pt": "Story_Goal Check 3{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "6ae7f89d",
+   "pt": "Olá,\ncomo vai o\n{1B}C9Business Award{1B}C1{1B}h0002?{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "af2f7acf",
+   "pt": "Vim ver a meta de\nvendas da \"%s\".\nVamos ver...{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "c08289d8",
+   "pt": "Uau, bons números!\nContinue assim e é\ncotada pro {1B}C9Gold Award{1B}C1{1B}h0023.{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "591d6e2a",
+   "pt": "...Ainda não bateu a meta,\no teste de verdade vem aí.{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "b9a26953",
+   "pt": "Vai dar certo.\nVá à loja e foque\nna gestão.{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "f08209cb",
+   "pt": "Falta pouco, vamos\naté o resultado!{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "5b95ccf8",
+   "pt": "Story_Goal Check 4{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "b3d5878b",
+   "pt": "Olá,\nfaltam só quatro meses\npro {1B}C9Business Award{1B}C1{1B}h0002.{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "4d272bae",
+   "pt": "Como a \"%s\" vai na\nmeta de vendas?\nVejamos... Hum.{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "4b3511cc",
+   "pt": "Sim, você tá ralando muito.\nNesse ritmo, com certeza\nserá cotada pro {1B}C9Platinum Award{1B}C1{1B}h0003.{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "81b7dc96",
+   "pt": "...Hum, mas ainda\nnão chegou lá.{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "55887a77",
+   "pt": "Você tem quatro meses.\nAcredito em você,\nralou tanto.{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "81007a9a",
+   "pt": "Vai, o {1B}C9Platinum Award{1B}C1{1B}h0003 já\ntá à vista.\nVamos com tudo, %s.{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "21110a66",
+   "pt": "Tutorial_Promo acquired{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "f42123b4",
+   "pt": "Oi, %s\nTrabalhando muito.{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "8dbf328d",
+   "pt": "O prêmio tá chegando...\nAs rivais estão fazendo\n{1B}C9promoção{1B}C1{1B}h0071?{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "1b6eecd4",
+   "pt": "%s, você quer achar um\njeito novo de {1B}C9promoção{1B}C1{1B}h0071\ntambém, né?{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "a6fb0784",
+   "pt": "Afie o que sabe...\nE conviva com gente\nde outros ramos.{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "a374f090",
+   "pt": "Café movimentado é\nchance de aprender\nsobre {1B}C9promoção{1B}C6{1B}h0071.{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "92a89f7d",
+   "pt": "Um homem deu uma dica:\n{1B}C9Promoção{1B}C6{1B}h0071, info\nDados dos homens atualizados.{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "5d1117f3",
+   "pt": "Meta batida{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "86f6654e",
+   "pt": "Ei, chefe! Bateu a meta do 1º\nsemestre!{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "98eb3cab",
+   "pt": "Incrível!\nVamos manter o ritmo\nno 2º semestre!{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "ffb8a4be",
+   "pt": "Uau, bater a meta do\nsemestre tão cedo! Que\norgulho ser do {1B}C9Crédito{1B}C1{1B}h0004!{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "28547411",
+   "pt": "Vou avisar o\nchefe.{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "5d1117f3",
+   "pt": "Meta batida{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "86f6654e",
+   "pt": "Ei, chefe! Bateu a meta do 1º\nsemestre!{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "98eb3cab",
+   "pt": "Incrível!\nVamos manter o ritmo\nno 2º semestre!{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "ffb8a4be",
+   "pt": "Uau, bater a meta do\nsemestre tão cedo! Que\norgulho ser do {1B}C9Crédito{1B}C1{1B}h0004!{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "28547411",
+   "pt": "Vou avisar o\nchefe.{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "5d1117f3",
+   "pt": "Meta batida{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "86f6654e",
+   "pt": "Ei, chefe! Bateu a meta do 1º\nsemestre!{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "98eb3cab",
+   "pt": "Incrível!\nVamos manter o ritmo\nno 2º semestre!{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "ffb8a4be",
+   "pt": "Uau, bater a meta do\nsemestre tão cedo! Que\norgulho ser do {1B}C9Crédito{1B}C1{1B}h0004!{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "28547411",
+   "pt": "Vou avisar o\nchefe.{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "5d1117f3",
+   "pt": "Meta batida{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "86f6654e",
+   "pt": "Ei, chefe! Bateu a meta do 1º\nsemestre!{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "98eb3cab",
+   "pt": "Incrível!\nVamos manter o ritmo\nno 2º semestre!{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "ffb8a4be",
+   "pt": "Uau, bater a meta do\nsemestre tão cedo! Que\norgulho ser do {1B}C9Crédito{1B}C1{1B}h0004!{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "28547411",
+   "pt": "Vou avisar o\nchefe.{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "5d1117f3",
+   "pt": "Meta batida{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "9cab4d0e",
+   "pt": "Parabéns, chefe! Bateu a meta do\n2º semestre.{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "586ec7dd",
+   "pt": "Uau, incrível!\nAssim com certeza dá pra\nmirar um prêmio.{05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "67e14c48",
+   "pt": "Também vou contar o\nesforço de %s ao\ngerente. Tô tão feliz.{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "5e42f10d",
+   "pt": "Fique esperta pras rivais\nnão roubarem sua fatia.\nContinue assim!{05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "5d1117f3",
+   "pt": "Meta batida{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "9cab4d0e",
+   "pt": "Parabéns, chefe! Bateu a meta do\n2º semestre.{05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "586ec7dd",
+   "pt": "Uau, incrível!\nAssim dá pra mirar\num prêmio também!{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "67e14c48",
+   "pt": "Vou contar o esforço de %s\nao gerente da agência.\nFico feliz por você.{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "5e42f10d",
+   "pt": "Fique esperta pras rivais\nnão roubarem sua fatia.\nContinue assim!{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "5d1117f3",
+   "pt": "Meta batida{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "9cab4d0e",
+   "pt": "Parabéns, chefe! Bateu a meta do\n2º semestre.{05}{05}{05}"
+  },
+  {
+   "i": 126,
+   "src": "586ec7dd",
+   "pt": "Uau, incrível!\nAssim dá pra mirar\num prêmio também!{05}{05}{05}"
+  },
+  {
+   "i": 127,
+   "src": "67e14c48",
+   "pt": "Vou contar o esforço de %s\nao gerente da agência.\nFico feliz por você.{05}{05}{05}"
+  },
+  {
+   "i": 128,
+   "src": "5e42f10d",
+   "pt": "Fique esperta pras rivais\nnão roubarem sua fatia.\nContinue assim!{05}{05}{05}"
+  },
+  {
+   "i": 129,
+   "src": "5d1117f3",
+   "pt": "Meta batida{05}{05}{05}"
+  },
+  {
+   "i": 130,
+   "src": "9cab4d0e",
+   "pt": "Parabéns, chefe! Bateu a meta do\n2º semestre.{05}{05}{05}"
+  },
+  {
+   "i": 131,
+   "src": "586ec7dd",
+   "pt": "Uau, incrível!\nAssim dá pra mirar\num prêmio também!{05}{05}{05}"
+  },
+  {
+   "i": 132,
+   "src": "67e14c48",
+   "pt": "Vou contar o esforço de %s\nao gerente da agência.\nFico feliz por você.{05}{05}{05}"
+  },
+  {
+   "i": 133,
+   "src": "5e42f10d",
+   "pt": "Fique esperta pras rivais\nnão roubarem sua fatia.\nContinue assim!{05}{05}{05}"
+  },
+  {
+   "i": 134,
+   "src": "90d0a52a",
+   "pt": "Fim da fase loja{05}{05}{05}"
+  },
+  {
+   "i": 135,
+   "src": "eb0d320f",
+   "pt": "Logo saem os\nresultados do\n{1B}C9Business Award{1B}C1{1B}h0002, né?{05}{05}{05}"
+  },
+  {
+   "i": 136,
+   "src": "c4e8edfd",
+   "pt": "Reta final...!\nVamos com tudo!{05}{05}{05}"
+  }
+ ]
+}

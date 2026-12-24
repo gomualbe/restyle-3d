@@ -1,0 +1,505 @@
+{
+ "file": "msgsec184.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "6ce89767",
+   "es": "Tutorial_Mi cuarto 1.ª vez{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "f68f71ba",
+   "es": "Cambia de ropa en el {1B}C9Armario{1B}C6{1B}h0288\ny maquíllate en el {1B}C9Tocador{1B}C6{1B}h0289{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "54e26084",
+   "es": "Tutorial_Cambio de armario{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "12413a32",
+   "es": "El contenido del {1B}C9Armario{1B}C6{1B}h0288\ncambia con la estación{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "f429ebc8",
+   "es": "Historia_Créditos 1{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "dcd82db5",
+   "es": "Hola, %s.\nTu tienda, ¿eh?{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "6aef69cf",
+   "es": "Veo que curras por el\n{1B}C9Business Award{1B}C1{1B}h0002{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "531f87d0",
+   "es": "...Tus notas van bien, podrías\noptar al {1B}C9Bronze Award{1B}C1{1B}h0020.\n¡A por él!{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "befa28d7",
+   "es": "Sobre tus créditos\ndel curso...{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "d267c2cb",
+   "es": "...Vas atrasada.\nVe a más clases,\npor favor.{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "26695831",
+   "es": "Solo con conocimientos\nllevarás bien la tienda.\nSuerte.{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "0b19365e",
+   "es": "Bueno, nos vemos\nen la {1B}C9Academia{1B}C1{1B}h0001\nel curso que viene.{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "4f867a38",
+   "es": "Historia_Créditos 2{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "8a006546",
+   "es": "Hola.\nVeo que curras por el\n{1B}C9Business Award{1B}C1{1B}h0002{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "4dbfb638",
+   "es": "Vas bien en la {1B}C9Academia{1B}C1{1B}h0001, así\nque eres buena candidata al\n{1B}C9Silver Award{1B}C1{1B}h0022.{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "1d24e55b",
+   "es": "Bueno, sigue así en\nla {1B}C9Academia{1B}C1{1B}h0001 el\ncurso que viene.{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "befa28d7",
+   "es": "Sobre tus créditos\ndel curso...{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "1d2311f4",
+   "es": "...La verdad, flojo. Para el\n{1B}C9Silver Award{1B}C1{1B}h0022 tendrás que\napretar más.{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "7e5c3f5e",
+   "es": "Bueno.\nCuento contigo\nel otro curso.{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "4bcf831e",
+   "es": "Historia_Créditos 3{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "e8f9c5eb",
+   "es": "Hola, %s.\nEste año, ¿puedes por fin\nir a por el {1B}C9Gold Award{1B}C1{1B}h0023?{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "56afbdc5",
+   "es": "Eres buena alumna. Sigue así.\nVe a por el {1B}C9Gold Award{1B}C1{1B}h0023.\nTe apoyo.{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "befa28d7",
+   "es": "Sobre tus créditos\ndel curso...{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "498e2c50",
+   "es": "No llega del todo, me\ntemo... Qué pena.{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "362f251c",
+   "es": "Pero puedes recuperarlo\nel curso que viene.\n¡Nos vemos en la {1B}C9Academia{1B}C1{1B}h0001!{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "0c8ff6cc",
+   "es": "Historia_Créditos 4{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "526b5116",
+   "es": "...Hola.\nEl {1B}C9Platinum Award{1B}C1{1B}h0003\nya casi está.{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "35bf17c7",
+   "es": "Te he visto crecer,\nestoy muy conmovido.{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "1743a898",
+   "es": "Tu esfuerzo te\nllevará más alto.\nTe apoyo.{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "befa28d7",
+   "es": "Sobre tus créditos\ndel curso...{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "43b7b4cd",
+   "es": "...Puedes hacerlo\nmejor. ¿Lo recuperarás\nel curso que viene?{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "e4ddedda",
+   "es": "Eso es todo por hoy.\nEl curso que viene, pásate\npor la {1B}C9Academia{1B}C1{1B}h0001.{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "0d0b49bf",
+   "es": "Salón: menú 1{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "5efc354e",
+   "es": "¿Qué evento ver?{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "5d24d0cc",
+   "es": "Primer encuentro Maco{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "f49fcc18",
+   "es": "2.ª vez o más{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "e630be80",
+   "es": "Hola, buenas.\n¡Ay, qué tienda...\ntan preciosa!{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "b67594fb",
+   "es": "Dije que soy la {1B}C9dueña{1B}C6{1B}h0005\ny di las gracias.{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "338ed178",
+   "es": "Oh... ¡Ah!\n¿Tú eres la {1B}C9dueña{1B}C1{1B}h0005?{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "e13c728c",
+   "es": "Oye, yo también llevo un\nsalón de belleza como\n{1B}C9dueña{1B}C1{1B}h0005, ¿sabes?{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "f028166b",
+   "es": "Se llama Maco Salon.{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "39892f4c",
+   "es": "¡Ven un día!\nTe dejaré {1B}C9Fabulous{1B}C1{1B}h0006,\nprometido.{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "33915c7d",
+   "es": "Ah, soy Maco.\nUn placer.{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "f7904df1",
+   "es": "Ay, hola.\n¿Tu tienda está aquí?\n¡Qué tienda tan mona!{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "33cda11b",
+   "es": "Ay, estás mucho más\nguapa, ¿no crees?\nSin modestias{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "7107f5fa",
+   "es": "¿No oyes que todo el mundo\ndice que has cambiado desde\nque vas a Maco Salon?{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "b1eeccab",
+   "es": "Otro día te tendré\nun menú especial.\n¡Vuelve!{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "3fddbaab",
+   "es": "Ah, el otro día te vi\ncerca de la {1B}C9Academia{1B}C1{1B}h0001\ncon un chico, ¿eh?{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "18c3759b",
+   "es": "Lo sé todo de ti.\nLeo Natsuki...\nSu pelo favorito...{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "503aa0bd",
+   "es": "Corto o media melena...\n¿verdad?{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "77154041",
+   "es": "Cuando quieras cambiar de\npeinado, pásate por el\nsalón.{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "c01b9f46",
+   "es": "Con mi arte, se enamorará\nde ti el doble.{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "0ed8fe61",
+   "es": "...Pero es que a mí\ntambién me va Leo.\nMe gusta mucho.{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "8bcf2ebe",
+   "es": "¡Bueno, chao!{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "2a86c85d",
+   "es": "Ya sé el peinado favorito\nde Leo. Datos chicos,\nal día.{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "72b0b0b8",
+   "es": "Salón: menú 2{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "5efc354e",
+   "es": "¿Qué evento ver?{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "bd903966",
+   "es": "Maco conoce a Jin{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "be580801",
+   "es": "Maco no conoce a Jin{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "e3ebc8f7",
+   "es": "¡Eh, %s!\n¿Vas a por un premio?\nDéjamelo a mí.{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "f888ad35",
+   "es": "Conquistaré a\nchicos y chicas.{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "54cc0516",
+   "es": "Mira, también sé\nleer los dos\ncorazones, ¿sabes?{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "28dd6350",
+   "es": "Al mirarte siento que ese\ncorazón tan puro tuyo\nvuelve a mí...{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "01c85512",
+   "es": "Tanaka, del club de arte.\nCada día miraba su pelo\nliso y sedoso.{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "64eee28a",
+   "es": "Ay... Ese fue mi\nprimer amor,\ncreo...{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "f10bbc12",
+   "es": "¡Calla, calla!\n¡No me hagas decirlo!{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "c4e4ce7d",
+   "es": "Ah, creo que a Jin también\nle va el pelo largo, como\na mí, según he oído.{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "b32606ee",
+   "es": "¿Y un pelo largo y\nliso? Te quedaría\ngenial.{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "45460ef4",
+   "es": "¡Ah, y el otro día me\ncrucé con Jin! ¡Es tan\nguapo como dicen{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "69c0c187",
+   "es": "Dicen que le va\nel pelo largo.{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "15599fa5",
+   "es": "Creo que yo también me\ndejaré el pelo largo y liso\npara estar ideal.{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "24d13be1",
+   "es": "Ya sé el peinado favorito\nde Jin. Datos chicos,\nal día.{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "12e5d9d8",
+   "es": "¡Vuelve cuando quieras y\nte transformaré con mi\nnuevo menú!{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "afec64c4",
+   "es": "Salón: menú 3{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "aafcb6fd",
+   "es": "¡Eh, %s!\n¡He vuelto{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "c574b3cf",
+   "es": "Mmm, estás aún más\nguapa.\n¿Cuál es tu secreto?{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "93a12203",
+   "es": "¿No me digas que te\ngusta algún chico?{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "7868ee87",
+   "es": "Amor... Tanaka, el presi\ndel club de arte.{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "da6c08a4",
+   "es": "Un día le raparon el pelo\nsedoso, ¡y llegó a clase\ncalvo!{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "08d286ad",
+   "es": "Uf, qué disgusto\nme llevé{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "54cd5bdf",
+   "es": "Ay, perdona, me he\nvenido arriba...{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "24038e8b",
+   "es": "Tendré un menú\nnuevo. Vuelve\ncuando quieras.{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "9dce7596",
+   "es": "Salón: menú 4{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "5efc354e",
+   "es": "¿Qué evento ver?{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "7e16838f",
+   "es": "Conoce a George{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "a94ee709",
+   "es": "No conoce a George{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "13c31ade",
+   "es": "¡Hola, %s!\n¡Hala, estás aún más\nguapa últimamente!{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "1bd3be47",
+   "es": "Siento que un hombre que\nhabía olvidado despierta...\nVamos, ¡me late el corazón!{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "014934da",
+   "es": "Ah, esto lo vi en\nuna revista...{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "ca9dc10e",
+   "es": "Parece que a George Rogers\nle gustan las chicas de\nlarga melena negra.{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "6175f60c",
+   "es": "Es que es guapísimo,\n¿a que sí?\nUn chico así{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "a1ed0804",
+   "es": "Ya sé el peinado favorito\nde George. Datos chicos,\nal día.{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "c7e88b9f",
+   "es": "¿Qué tal un cambio de\nlook otra vez?{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "a8b3310e",
+   "es": "¡Con mi técnica, chicos\ny chicas se girarán!{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "c10f8a32",
+   "es": "Si estás guapa, te dará\nunas palmaditas y dirá\n\"buena chica\".{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "a6a09b34",
+   "es": "Vuelve,\nte esperamos.{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "6e7ada86",
+   "es": "Salón: menú 5{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "07b92c64",
+   "es": "¡Hala, felicidades!\n¡Una tienda de nivel\n4, qué pasada!{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "e7408097",
+   "es": "Para brillar\nmás, ¡ven a Maco\nSalon!{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "bea4ad12",
+   "es": "Cuidar piel y pelo es\nla clave para pillar\nun chico, ¿sabes?{05}{05}{05}{00}"
+  }
+ ]
+}

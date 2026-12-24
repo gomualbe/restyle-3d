@@ -1,0 +1,690 @@
+{
+ "file": "msgsec175.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "a6b30566",
+   "es": "Promo_G-Fashion pet. 1{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "0e2ee839",
+   "es": "¡Esa mocosa de Hikari, tan\nchula, me está robando\nla clientela!{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "b40f2f74",
+   "es": "¡Sí! ¡A por todas con\n{1B}C9balas de verdad{1B}C1{1B}h0033!{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "2844dfe4",
+   "es": "¿{1B}C9Balas de verdad{1B}C1{1B}h0033?\nPresi, ¿otro plan de\nregalos?{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "cae7cf73",
+   "es": "A todas les gusta\nque les regalen.{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "5071c68c",
+   "es": "Cosas y dulces,\nregalaremos de todo.{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "34a11c17",
+   "es": "¡Bienvenida!\nHay kimonos nuevos,\néchales un ojo.{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "bba2d182",
+   "es": "Mira sin prisa,\nporfa.{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "d5c76bb7",
+   "es": "Suezou, de \"G-Fashion\", ya\nreparte {1B}C9obsequios{1B}C6{1B}h0009.{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "d2c87d79",
+   "es": "Tras Suezou{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "474bb354",
+   "es": "Parece que últimamente\nvienen menos, ¿no\ncrees?{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "93d501e1",
+   "es": "Suezou, de \"G-Fashion\", hizo\ncorrer rumores sobre \"%s\".{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "cef7d101",
+   "es": "Suezou manda{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "bfdd6b6a",
+   "es": "Un tipo justo como yo\njamás haría nada turbio,\npero claro, si...{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "5a641075",
+   "es": "Ellas son fieles\ny honradas, así que...{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "f812ae07",
+   "es": "Solo vienen ellas,\nno me engañan,\npero si...{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "824e7c56",
+   "es": "¡Ay, a mi edad y tan\nquerido, qué alegría!\n¡Como pato y canguro!{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "1418e864",
+   "es": "¡Aquí hay un montón de\nbellezas, me forro,\njuajuajua!{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "8bb1eaba",
+   "es": "¡Niña, tengo más años\ny más agallas\nque tú!{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "017e6616",
+   "es": "Por mucho que luches,\nes inútil.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "544a236e",
+   "es": "Suezou cae{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "1c21d7c7",
+   "es": "Ay, su sueño: le\nquitan la escalera\ny se la pega.{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "93d501e1",
+   "es": "Suezou, de \"G-Fashion\", hizo\ncorrer rumores sobre \"%s\".{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "14ac4f10",
+   "es": "...Pero \"%s\" tenía\nbuena fama, así que no\nsurtió efecto.{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "a1339600",
+   "es": "¡Una cría me la\nha jugado, maldita!{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "1f5912b1",
+   "es": "¿Osas retar a un veterano,\nmocosa? No eres nadie.{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "93d501e1",
+   "es": "Suezou, de \"G-Fashion\", hizo\ncorrer rumores sobre \"%s\".{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "14ac4f10",
+   "es": "...Pero \"%s\" tenía\nbuena fama, así que no\nsurtió efecto.{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "a1339600",
+   "es": "¡Una cría me la\nha jugado, maldita!{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "3380b006",
+   "es": "¿Retarme? ¡Anda ya!\nPff, ni me inmuto,\nje.{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "34af42c8",
+   "es": "Suezou, de \"G-Fashion\", lanza\n{1B}C9publicidad masiva{1B}C6{1B}h0076.{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "c78a5cd4",
+   "es": "¡Con una chica mona\nno se pelea!{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "0eb58cff",
+   "es": "Esto es la guerra, maja,\ntu carita mona me parece\nun demonio.{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "34af42c8",
+   "es": "Suezou, de \"G-Fashion\", lanza\n{1B}C9publicidad masiva{1B}C6{1B}h0076.{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "9ac59596",
+   "es": "Retar a alguien como yo,\n¡qué cara!,\n¡{1B}C9pis de grillo{1B}C1{1B}h0270!{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "d5c76bb7",
+   "es": "Suezou, de \"G-Fashion\", ya\nreparte {1B}C9obsequios{1B}C6{1B}h0009.{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "9ac59596",
+   "es": "Retar a alguien como yo,\n¡qué cara!,\n¡{1B}C9pis de grillo{1B}C1{1B}h0270!{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "d5c76bb7",
+   "es": "Suezou, de \"G-Fashion\", ya\nreparte {1B}C9obsequios{1B}C6{1B}h0009.{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "f4900770",
+   "es": "Promo_V pet. 1{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "13f57463",
+   "es": "¡Venga, toca\n{1B}C9Promoción{1B}C1{1B}h0071!\n¡Anuncios en la red!{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "1d15865b",
+   "es": "¡Con esto, mil clientas!\n¡A forrarse!{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "11c7e97a",
+   "es": "Betty, de \"V\",\nlanza anuncios\nen internet.{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "f4900770",
+   "es": "Promo_V pet. 1{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "284960fd",
+   "es": "Mmm... Las rivales no\nparecen gran cosa...{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "3ffef12f",
+   "es": "Más vale prevenir,\ndicen. ¿Les doy un\ntoquecito?{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "4d7d8b2d",
+   "es": "\"La {1B}C9dueña{1B}C1{1B}h0005 de %s\nparece que derrocha\nel dinero...\".{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "93623fc0",
+   "es": "\"Sin flujo de caja,\nla tienda se hunde\".\nJe.{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "61324908",
+   "es": "¡Bien! ¡Lo subo\nya al {1B}C9blog{1B}C1{1B}h0251!{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "423fe8ac",
+   "es": "Betty, de \"V\",\nsuelta rumores\nsobre \"%s\".{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "f4900770",
+   "es": "Promo_V pet. 1{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "f6c48f39",
+   "es": "¡Llega la Navidad,\nqué ambiente!{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "8b1d97ec",
+   "es": "¡A aprovecharlo\ncon unas buenas\nrebajas!{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "6a205452",
+   "es": "Clientas felices,\n\"V\" forrándose,\n¡todo genial!{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "f61b0159",
+   "es": "Betty, de \"V\", lanzó una\n{1B}C9Oferta navideña{1B}C6{1B}h0238.{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "e56c3560",
+   "es": "Promo_Gelpin pet. 1{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "447bb65a",
+   "es": "Mmm, mmm...\nTengo que subir\nlas ventas...{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "04391e61",
+   "es": "¡Ah! ¿Y esta\nestrategia,\nqué tal?{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "270de9cb",
+   "es": "Saya, de \"Gelpin\", hace\n{1B}C9Oferta verano{1B}C6{1B}h0237.{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "e56c3560",
+   "es": "Promo_Gelpin pet. 1{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "3630bbfc",
+   "es": "Ah, %s...{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "56fcfc20",
+   "es": "Escúchame...\nEstoy de bajón,\n\"Gelpin\" no va bien...{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "1c49ed0d",
+   "es": "Es que parece que \"V\"\nva soltando rumores\nsobre nosotras...{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "19c68e46",
+   "es": "Qué horror, ¿no?\nVamos cuesta abajo...{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "acce7bdc",
+   "es": "Mi padre dice que si me\nva a afectar, que cierre,\npobrecito...{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "c7fbe2ac",
+   "es": "\"V\" la tiene tomada con\n\"Gelpin\" y nos hace todas\nlas faenas que quiere.{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "77b12a93",
+   "es": "¡Qué rabia me da!\n¡Uf! ¡No pienso perder,\ny menos contra \"V\"!{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "ce190118",
+   "es": "%s, cuídate\ntú también, ¿eh?{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "c5fef118",
+   "es": "¡Demos las dos lo\nmejor por el premio!{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "cb5ebeb4",
+   "es": "Saya, de \"Gelpin\", hace\n{1B}C9Liquidación{1B}C6{1B}h0239.{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "d20119a1",
+   "es": "Promo_V general Nv1{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "1f272889",
+   "es": "¡Ay!\n¡¿\"V\" perdió?!{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "66a9f39c",
+   "es": "Ya puestos...\n¡Meteré más\n{1B}C9Promoción{1B}C1{1B}h0071!{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "11c7e97a",
+   "es": "Betty, de \"V\",\nlanza anuncios\nen internet.{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "df6b4491",
+   "es": "Mmm... Más vale\nque me lo tome\nen serio, ¿eh?{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "11c7e97a",
+   "es": "Betty, de \"V\",\nlanza anuncios\nen internet.{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "613da610",
+   "es": "¡Qué rabia!\n¡\"V\" nunca\npierde!{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "11c7e97a",
+   "es": "Betty, de \"V\",\nlanza anuncios\nen internet.{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "fc111ddb",
+   "es": "¡Ay, madre!\n¡A esforzarse\nmás, eso seguro{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "11c7e97a",
+   "es": "Betty, de \"V\",\nlanza anuncios\nen internet.{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "333417bc",
+   "es": "Promo_Gelpin general Nv1{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "7fa82930",
+   "es": "¡Cómo no, %s!\n\"Gelpin\" tampoco pierde.{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "bc6676ca",
+   "es": "Saya, de \"Gelpin\",\nenvió {1B}C9DM{1B}C6{1B}h0075.{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "65f6e4ba",
+   "es": "Mmm, ¡también hay\nque remontar...!{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "bc6676ca",
+   "es": "Saya, de \"Gelpin\",\nenvió {1B}C9DM{1B}C6{1B}h0075.{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "82c1d50a",
+   "es": "A ver, a ver, \"Gelpin\"\nnecesita remontar, hacen\nfalta clientas felices...{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "bc6676ca",
+   "es": "Saya, de \"Gelpin\",\nenvió {1B}C9DM{1B}C6{1B}h0075.{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "3f2aa539",
+   "es": "%s es alucinante...\n¡A currar más!{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "04d72159",
+   "es": "Saya, de \"Gelpin\", cambió el\n{1B}C9facing{1B}C6{1B}h0265.{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "765df196",
+   "es": "Promo_Gelpin gana{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "41fe1855",
+   "es": "¡Hala!\n¡\"Gelpin\" va genial!\n¡Qué alegría!{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "f58081e5",
+   "es": "Papá, por un contacto,\nme ha traído un montón\nde clientas...{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "bef360bf",
+   "es": "También por mi padre,\n¡me esforzaré por el\n{1B}C9Bronze Award{1B}C1{1B}h0020!{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "a07c0968",
+   "es": "Perdona, %s...\n¡Pero \"Gelpin\" seguirá\nganando así!{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "a3b124bf",
+   "es": "Promo_V gana{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "b7cb5306",
+   "es": "¡Hala! ¡\"V\" va genial!\n¡Vende que no veas,\nmenudo beneficio!{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "49f869e5",
+   "es": "¡Pan comido!\n¡El {1B}C9Bronze Award{1B}C1{1B}h0020\nes para \"V\"!{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "db2d13c9",
+   "es": "Ah, ¿gana \"V\"?{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "dd82074e",
+   "es": "Nadie gana a mi\nolfato. ¡Qué\naburrimiento!{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "d535a5e1",
+   "es": "Promo_U&A pet. 1{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "42e1c68f",
+   "es": "Je, je...\n¡Rebajas anticipadas y\namplío la ventaja!{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "0a1ef21f",
+   "es": "Yumiko, de \"U&A\", rebajó\nantes que las demás.{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "3270cfcc",
+   "es": "Promo_U&A pet. 2{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "56e2a469",
+   "es": "¡Pondré un anuncio\nenorme en la estación,\nel poder de U&A!{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "b92de94f",
+   "es": "Yumiko, de \"U&A\", lanza\n{1B}C9publicidad masiva{1B}C6{1B}h0076.{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "aac6b242",
+   "es": "Promo_Sirius pet. 1{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "463122eb",
+   "es": "¡A tope con rebajas\nperdiendo dinero!{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "d71993af",
+   "es": "¡Hay que liquidar el\ngénero para lo próximo!{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "e4337edf",
+   "es": "Tsubasa, de \"Sirius\", hace\n{1B}C9Oferta verano{1B}C6{1B}h0237\ncon pérdidas.{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "88f3d6a9",
+   "es": "Promo_U&A grande{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "0a91b896",
+   "es": "\"U&A\", humillada,\n¡no lo perdono!{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "f818480c",
+   "es": "¡No te crezcas!\n¡Verás de lo que\nes capaz U&A!{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "8f056cbe",
+   "es": "¿Crees que ganaste?\n¡Te equivocas!\n¡No subestimes a U&A!{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "a377fb88",
+   "es": "Yumiko, de \"U&A\", puso un\nanuncio en una revista.{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "fceb494a",
+   "es": "Promo_U&A general Nv1{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "9ae206ef",
+   "es": "¡Grr! Te pasas...\nNo lo consiento más.{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "3174c8d7",
+   "es": "...¡Qué insolencia,\nadelantar así a \"U&A\"!\n¡Me has ridiculizado!{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "59242c49",
+   "es": "¿Crees que saldrás ilesa?\nNuestros anuncios son de\notro nivel. ¡Vuelco!{05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "a377fb88",
+   "es": "Yumiko, de \"U&A\", puso un\nanuncio en una revista.{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "aaaad537",
+   "es": "Vaya, cualquiera\ntiene suerte.\n¿Qué, solo %s?{05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "7cfee98a",
+   "es": "Soy experta en\n{1B}C9marketing{1B}C1{1B}h0034, no lo olvides.{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "a9d03334",
+   "es": "Ja...\nDisfrútalo\nmientras dure.{05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "938de7f9",
+   "es": "¡\"U&A\" volverá\npronto a la cima!{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "0f0386c4",
+   "es": "Uf... ¡Con una feria,\nsolo U&A merece el\nprimer puesto!{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "18351162",
+   "es": "Yumiko, de \"U&A\",\nhizo una feria.{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "6887a360",
+   "es": "Promo_Sirius general Nv1{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "9b0173b8",
+   "es": "¡Ay, no!\n¡Estando yo, \"Sirius\"\nno puede perder!{05}{05}{05}"
+  },
+  {
+   "i": 126,
+   "src": "c984c822",
+   "es": "No queda otra.\n¡Ya veremos!{05}{05}{05}"
+  },
+  {
+   "i": 127,
+   "src": "82b7aaa4",
+   "es": "Tsubasa, de \"Sirius\", puso\nun anuncio en una revista.{05}{05}{05}"
+  },
+  {
+   "i": 128,
+   "src": "91534808",
+   "es": "¡Ay, no!\n¡Nada de timidez!\n¡Venga, con {1B}C9DM{1B}C1{1B}h0075!{05}{05}{05}"
+  },
+  {
+   "i": 129,
+   "src": "a45632e5",
+   "es": "Tsubasa, de \"Sirius\",\nenvió {1B}C9DM{1B}C6{1B}h0075.{05}{05}{05}"
+  },
+  {
+   "i": 130,
+   "src": "b9f03ec2",
+   "es": "¡Pff! ¡Nadie lo pilla,\nson todos lerdos!\n¡\"Sirius\" liquida todo!{05}{05}{05}"
+  },
+  {
+   "i": 131,
+   "src": "d0044176",
+   "es": "Tsubasa, de \"Sirius\", hizo\nrebajas con pérdidas.{05}{05}{05}"
+  },
+  {
+   "i": 132,
+   "src": "18daf02c",
+   "es": "Promo_Sirius gana{05}{05}{05}"
+  },
+  {
+   "i": 133,
+   "src": "30f1492a",
+   "es": "¡El {1B}C9Silver Award{1B}C1{1B}h0022\nes de \"Sirius\"!\n¡Ajá!{05}{05}{05}"
+  },
+  {
+   "i": 134,
+   "src": "6969aa93",
+   "es": "¡Ajá! ¡\"Sirius\" era el\nnombre perfecto!\n¡A brillar!{05}{05}{05}"
+  },
+  {
+   "i": 135,
+   "src": "a362b463",
+   "es": "¡Yo también brillo\nmás, ya ves!{05}{05}{05}"
+  },
+  {
+   "i": 136,
+   "src": "80e021ba",
+   "es": "\"Sirius\" va muy por\ndelante, ¿eh? ¡Ja, ja!\n¿Pillado?{05}{05}{05}"
+  }
+ ]
+}

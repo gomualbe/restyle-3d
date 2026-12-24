@@ -1,0 +1,1526 @@
+{
+ "comment": "The phone's glossary (GameData/dictionarystrdata.bin): entry i, a hash of the Japanese it replaces, the English. Machine-translated, checked by sample.",
+ "file": "dictionarystrdata.bin",
+ "entries": [
+  {
+   "i": 0,
+   "src": "1c8e06c1",
+   "fr": "Banque principale\nLa banque avec laquelle une\nentreprise ou une boutique\ntravaille le plus."
+  },
+  {
+   "i": 1,
+   "src": "5c0e8462",
+   "fr": "Académie\nTon école, la Fashion Academy.\nOn y enseigne le commerce de la\nmode, avec des cursus de gestion\net de design."
+  },
+  {
+   "i": 2,
+   "src": "4c4b4c90",
+   "fr": "Business Award\nChaque année, les meilleures\ngérantes de la mode sont\nprimées : Bronze, Silver, Gold\net le Platinum Award."
+  },
+  {
+   "i": 3,
+   "src": "a7448936",
+   "fr": "Platinum Award\nPrix suprême du Business Award,\nremis à la boutique leader au\nniveau 4. Le plus grand honneur\npour une gérante."
+  },
+  {
+   "i": 4,
+   "src": "61fc9d26",
+   "fr": "Prêt\nRéunir de l'argent et le prêter.\nTenir une boutique coûte cher :\non peut donc emprunter."
+  },
+  {
+   "i": 5,
+   "src": "35a79c5e",
+   "fr": "Gérante\nPropriétaire d'une entreprise ou\nd'une boutique. Elle peut aussi\nen être la présidente ou la\ndirectrice."
+  },
+  {
+   "i": 6,
+   "src": "77c8bcff",
+   "fr": "Fabulous\nMot anglais qui veut dire\nmerveilleux. En abrégé : fab."
+  },
+  {
+   "i": 7,
+   "src": "15d95d60",
+   "fr": "Branding\nAccroître de façon réfléchie la\nvaleur d'une marque aux yeux des\nclientes, en la démarquant de\nses rivales."
+  },
+  {
+   "i": 8,
+   "src": "6057a669",
+   "fr": "Romanée-Conti\nGrand vin rouge de Bourgogne,\nissu du pinot noir. Extrêmement\ncher."
+  },
+  {
+   "i": 9,
+   "src": "51eca5d9",
+   "fr": "Cadeau promo\nObjets offerts lors d'événements\nou de campagnes pour promouvoir.\nSouvent marqués au nom d'une\nmarque ou d'un produit."
+  },
+  {
+   "i": 10,
+   "src": "c3a36272",
+   "fr": "Ne m'oubliez pas\nUne façon de dire :\nne m'oublie pas."
+  },
+  {
+   "i": 11,
+   "src": "ad12a431",
+   "fr": "Ma chérie\nMot tendre pour une\npersonne aimée."
+  },
+  {
+   "i": 12,
+   "src": "a178c810",
+   "fr": "Adieu\nOn le dit à qui l'on ne\nreverra jamais."
+  },
+  {
+   "i": 13,
+   "src": "c9611d4d",
+   "fr": "Je reviens\nUne façon de dire : à bientôt,\non se reverra."
+  },
+  {
+   "i": 14,
+   "src": "b8574f9a",
+   "fr": "Au revoir\nPour prendre congé en\nespérant se revoir."
+  },
+  {
+   "i": 15,
+   "src": "9db7ce25",
+   "fr": "Style oji\nTenue de gentleman anglais à\nl'ancienne, avec une touche\nféminine."
+  },
+  {
+   "i": 16,
+   "src": "de87d4a8",
+   "fr": "Rendez-vous\nUne rencontre prévue.\nUn rencard."
+  },
+  {
+   "i": 17,
+   "src": "9f8b8a5c",
+   "fr": "Comment allez-vous\nFormule polie pour prendre des\nnouvelles de quelqu'un."
+  },
+  {
+   "i": 18,
+   "src": "f8e54b96",
+   "fr": "Fashion Academy\nTon école. On y apprend le\ncommerce de la mode : gestion et\ndesign. Beaucoup rêvent d'ouvrir\nleur boutique."
+  },
+  {
+   "i": 19,
+   "src": "a06ccfac",
+   "fr": "Boutique de mode\nOn y vend des vêtements, mais\naussi des accessoires et des\nchaussures : il en existe donc\nde toutes sortes."
+  },
+  {
+   "i": 20,
+   "src": "1dfe2e19",
+   "fr": "Bronze Award\nBusiness Award des débutantes :\nleur premier objectif. Remis à\nla boutique leader au niveau 1."
+  },
+  {
+   "i": 21,
+   "src": "064d7be6",
+   "fr": "Alexandrite\nGemme bleu-vert à la lumière du\njour et rouge violacé sous une\nlampe. Très rare et précieuse."
+  },
+  {
+   "i": 22,
+   "src": "6a859515",
+   "fr": "Silver Award\nTroisième Business Award, remis\nà la boutique leader au\nniveau 2."
+  },
+  {
+   "i": 23,
+   "src": "eca58d2d",
+   "fr": "Gold Award\nDeuxième Business Award, remis\nà la boutique leader au\nniveau 3."
+  },
+  {
+   "i": 24,
+   "src": "ce2f658e",
+   "fr": "Habile\nQui règle les choses vite et\nbien. Se dit d'une personne\ntrès douée."
+  },
+  {
+   "i": 25,
+   "src": "b8060014",
+   "fr": "Marque importée\nSurtout des marques classiques\nd'Europe et d'Amérique, ou de\ngrands créateurs. Très prisées\nau Japon aussi."
+  },
+  {
+   "i": 26,
+   "src": "05e98ad3",
+   "fr": "People\nUne personne célèbre, ou issue\nde la haute société."
+  },
+  {
+   "i": 27,
+   "src": "61e56e0c",
+   "fr": "Étalage\nPrésentation des produits en\nboutique. Il crée l'ambiance,\nattire l'œil et facilite le\nchoix."
+  },
+  {
+   "i": 28,
+   "src": "8057bc45",
+   "fr": "Mode Festa\nGrand événement de mode annuel à\nla mairie de Harbor City. Des\nétudiants en design y montrent\net vendent leurs créations."
+  },
+  {
+   "i": 29,
+   "src": "8c108e24",
+   "fr": "Ryutsu Times\nJournal économique de la ville.\nTrès pointu sur la mode, il y\nconsacre souvent des dossiers."
+  },
+  {
+   "i": 30,
+   "src": "bbc48446",
+   "fr": "Muse\nUne déesse. Dans la mythologie\ngrecque, elle préside aux arts."
+  },
+  {
+   "i": 31,
+   "src": "fc45685b",
+   "fr": "Cliente\nCelle qui fréquente\nrégulièrement un commerce."
+  },
+  {
+   "i": 32,
+   "src": "22cbae03",
+   "fr": "Le commerce, c'est patience\nProverbe : il faut durer, comme\nla bave du bœuf qui coule\nlentement, longue et fine."
+  },
+  {
+   "i": 33,
+   "src": "0623b797",
+   "fr": "Pot-de-vin\nIci, des cadeaux offerts aux\nclientes pour les attirer : ce\nn'est donc pas un délit."
+  },
+  {
+   "i": 34,
+   "src": "c9b451b2",
+   "fr": "Marketing\nÉtudier le marché, créer ce que\nveut la clientèle, le faire\nconnaître et offrir ce dont elle\na vraiment besoin."
+  },
+  {
+   "i": 35,
+   "src": "3b4824a5",
+   "fr": "Compter avant de dépenser\nProverbe : évalue d'abord tes\nrevenus, puis dépense en\nconséquence. Tiré des classiques\nchinois."
+  },
+  {
+   "i": 36,
+   "src": "0e796e13",
+   "fr": "Gestion marketing\nMéthode pour créer et développer\nde nouveaux marchés et clients.\nTerme proposé par F. Kotler,\npère du marketing."
+  },
+  {
+   "i": 37,
+   "src": "6ed0a9e6",
+   "fr": "Conseil\nDonner des avis et guider en\nmatière de gestion ou\nd'affaires."
+  },
+  {
+   "i": 38,
+   "src": "2be5803e",
+   "fr": "Petit dernier\nLe benjamin d'une fratrie. Se\nlit basshi ou masshi."
+  },
+  {
+   "i": 39,
+   "src": "6e38c813",
+   "fr": "Puce\nPetit carré portant un circuit,\ncerveau de l'ordinateur. Pour\nSuezou, ça veut dire changer de\ntête."
+  },
+  {
+   "i": 40,
+   "src": "e3fa14ff",
+   "fr": "Newstar Academy\nÉcole de commerce de la mode\nd'une autre ville que\nHarbor City."
+  },
+  {
+   "i": 41,
+   "src": "d2d1183a",
+   "fr": "Shimizu no Jirocho\nHors-la-loi de la fin d'Edo,\nhomme de devoir et de cœur, qui\nœuvra ensuite pour sa région.\nHéros d'une ballade."
+  },
+  {
+   "i": 42,
+   "src": "d0f6a7b9",
+   "fr": "Kinokuniya Bunzaemon\nRiche marchand d'Edo qui brava\nla tempête pour y vendre des\noranges et fit fortune. Héros\nd'une ballade."
+  },
+  {
+   "i": 43,
+   "src": "05bedaa4",
+   "fr": "Taki no Shiraito\nPièce d'Izumi Kyoka, auteur de\nl'ère Meiji. Tragédie d'une\nartiste qui soutient par amour\nun étudiant pauvre."
+  },
+  {
+   "i": 44,
+   "src": "a8dcad3f",
+   "fr": "Hannya\nMasque de nô d'une démone au\nvisage féroce. Se dit d'une\nmine effrayante."
+  },
+  {
+   "i": 45,
+   "src": "454edd78",
+   "fr": "Article phare\nProduit au succès durable, hors\nmode. Souvent des modèles\nsimples et classiques."
+  },
+  {
+   "i": 46,
+   "src": "bbb1abeb",
+   "fr": "Ponctuel\nQui respecte\nl'heure à la minute."
+  },
+  {
+   "i": 47,
+   "src": "0094c59e",
+   "fr": "Poupée Suezou\nPoupée à l'effigie de Suezou,\nle gérant de G-Fashion."
+  },
+  {
+   "i": 48,
+   "src": "332af693",
+   "fr": "Publicité\nAnnonces pour promouvoir une\nentreprise ou ses produits. Au\nJapon, les dépenses se comptent\nen milliers de milliards."
+  },
+  {
+   "i": 49,
+   "src": "d020de12",
+   "fr": "Imiter les meilleurs\nProverbe : boire la crasse\nd'ongle d'un sage pour lui\nressembler. Copie ceux que tu\nadmires."
+  },
+  {
+   "i": 50,
+   "src": "83f88088",
+   "fr": "Fonds Fashion Revival\nIdem que Tanic Innovation."
+  },
+  {
+   "i": 51,
+   "src": "28319219",
+   "fr": "Fonds Tanic Revival\nIdem que Tanic Innovation."
+  },
+  {
+   "i": 52,
+   "src": "512f7d77",
+   "fr": "M&A\nFusions et acquisitions\nd'entreprises, abrégé de Merger\nand Acquisition. Un levier\nimportant de croissance."
+  },
+  {
+   "i": 53,
+   "src": "93c48226",
+   "fr": "Tanic Innovation\nSociété de Yoshikuni. Elle\nrénove des biens bon marché pour\nles revendre et relance ou cède\ndes affaires délaissées."
+  },
+  {
+   "i": 54,
+   "src": "9e18075d",
+   "fr": "Créancier\nPersonne en droit de récupérer\nl'argent ou le bien prêté. Celui\nqui doit rembourser est le\ndébiteur."
+  },
+  {
+   "i": 55,
+   "src": "b2177905",
+   "fr": "Pente masaka\nLa vie a trois pentes : la\nmontée, la descente et le masaka,\nl'imprévu. Courant dans les\ndiscours de mariage."
+  },
+  {
+   "i": 56,
+   "src": "044ca7c9",
+   "fr": "Cash-flow\nGérer l'argent pour qu'une\nentreprise ne manque jamais de\nfonds pour continuer."
+  },
+  {
+   "i": 57,
+   "src": "cad6b527",
+   "fr": "Shirogane\nQuartier de Minato, à Tokyo.\nZone résidentielle huppée où\nvivent bien des célébrités."
+  },
+  {
+   "i": 58,
+   "src": "6edbdbad",
+   "fr": "Boutique\nPetit magasin d'œuvres de\ncréateurs ou de vêtements\nchics. Le mot veut dire petit\nmagasin. Rare aujourd'hui."
+  },
+  {
+   "i": 59,
+   "src": "47ce06f9",
+   "fr": "Shinji\nAmi de Leo. Étudie le stylisme\nà l'Académie. Membre du club de\nbasket."
+  },
+  {
+   "i": 60,
+   "src": "6a432991",
+   "fr": "Fonds externe\nFonds d'investissement étranger\ndans des sociétés japonaises.\nIl achète à bas prix, d'où son\nsurnom de vautour."
+  },
+  {
+   "i": 61,
+   "src": "31c65489",
+   "fr": "Apport\nPremière somme importante versée\npour un prêt ou un achat à\ncrédit."
+  },
+  {
+   "i": 62,
+   "src": "1bf1640e",
+   "fr": "Comptant\nPayer sur-le-champ en liquide.\nLe vendeur y gagne : l'argent\nrentre aussitôt."
+  },
+  {
+   "i": 63,
+   "src": "ab935b16",
+   "fr": "Satisfaction client\nMesure à quel point les clientes\nsont contentes d'une entreprise\nou d'une boutique."
+  },
+  {
+   "i": 64,
+   "src": "82dcd320",
+   "fr": "Placement\nPlacer de l'argent dans des\naffaires, biens ou titres pour\nun gain. C'est aussi miser sur\nl'avenir."
+  },
+  {
+   "i": 65,
+   "src": "5ba6e309",
+   "fr": "Rendement\nLe revenu tiré d'un\ninvestissement."
+  },
+  {
+   "i": 66,
+   "src": "f0bdbcd5",
+   "fr": "Contrat\nS'entendre et fixer les termes.\nIci, la vente du bien est\nconclue."
+  },
+  {
+   "i": 67,
+   "src": "fb1dd2f8",
+   "fr": "Vente simultanée\nLe prêt se rembourse dès la\nsignature. On évite ainsi les\nfrais qu'une attente ajouterait."
+  },
+  {
+   "i": 68,
+   "src": "481e5d64",
+   "fr": "Montant du profit\nArgent gagné en bénéfice. 40 %\nde profit, c'est un taux très\nélevé."
+  },
+  {
+   "i": 69,
+   "src": "1170424f",
+   "fr": "Bien de choix\nBien aux bonnes conditions. Pour\nune boutique : bel emplacement,\nlarge surface, bâtiment récent."
+  },
+  {
+   "i": 70,
+   "src": "70887d25",
+   "fr": "Passif\nDettes et emprunts. S'ils ne\npeuvent être remboursés, c'est\nla faillite. Vérifie les dettes\navant d'investir."
+  },
+  {
+   "i": 71,
+   "src": "ab6169b1",
+   "fr": "Promotion\nPromotion des ventes : soldes,\npublicité et organisation\nd'événements."
+  },
+  {
+   "i": 72,
+   "src": "e00658b9",
+   "fr": "CS\nSatisfaction client : à quel\npoint les clientes sont\ncontentes d'une entreprise ou\nd'une boutique."
+  },
+  {
+   "i": 73,
+   "src": "d641d07c",
+   "fr": "Première fois\nCliente qui vient pour la\npremière fois. Ici : première\nparticipation."
+  },
+  {
+   "i": 74,
+   "src": "62e6374e",
+   "fr": "Manger du lotus\nLa racine de lotus se mange. Ses\ntrous laissent voir loin : un\nporte-bonheur du Nouvel An."
+  },
+  {
+   "i": 75,
+   "src": "3d52a44d",
+   "fr": "DM\nPublipostage : publicités ou\nlettres envoyées par courrier ou\ne-mail à des personnes ciblées."
+  },
+  {
+   "i": 76,
+   "src": "96a361b1",
+   "fr": "Publicité de masse\nGrandes campagnes : affiches,\nspots télé et annonces dans la\npresse, planifiées sur le long\nterme."
+  },
+  {
+   "i": 77,
+   "src": "405206dd",
+   "fr": "Étude de marché\nÉtudier goûts, pouvoir d'achat\net ventes avant de lancer un\nproduit. Sans elle, on passe à\ncôté des attentes."
+  },
+  {
+   "i": 78,
+   "src": "a36d22ea",
+   "fr": "Costa del Sol\nCôte méditerranéenne\nd'Andalousie, au sud de\nl'Espagne. En espagnol : la\ncôte du Soleil."
+  },
+  {
+   "i": 79,
+   "src": "0855fd25",
+   "fr": "Hôtel Impérial\nHôtel de plus de 120 ans de\ntradition, au service parfait.\nLes célébrités du monde entier y\ndescendent."
+  },
+  {
+   "i": 80,
+   "src": "26850b12",
+   "fr": "Imperial Plaza\nGalerie marchande de l'Hôtel\nImpérial, avec des articles\nd'exception venus du monde\nentier."
+  },
+  {
+   "i": 81,
+   "src": "7d25249a",
+   "fr": "Grossiste\nCelui qui fournit des biens.\nIci, des enseignes d'articles et\nde repas haut de gamme."
+  },
+  {
+   "i": 82,
+   "src": "049707d4",
+   "fr": "Banque privée\nÉtablissement qui gère le\npatrimoine des riches. Né pour\nles nobles, il existe désormais\npartout."
+  },
+  {
+   "i": 83,
+   "src": "b63b1591",
+   "fr": "Grande fortune\nPersonne aux nombreux biens,\nsouvent à hauts revenus. Il y en\na peu au Japon."
+  },
+  {
+   "i": 84,
+   "src": "bdb27414",
+   "fr": "Entrepreneur\nPersonne qui lance une affaire,\nsouvent une start-up. Il faut de\nla souplesse et de l'audace."
+  },
+  {
+   "i": 85,
+   "src": "2d0f13d2",
+   "fr": "Célébrité\nUne personne célèbre, ou issue\nde la haute société."
+  },
+  {
+   "i": 86,
+   "src": "8d14d9e8",
+   "fr": "Force financière\nL'argent dont dispose une\naffaire et qu'elle peut lever.\nElle permet de battre ses\nrivales sur prix et pub."
+  },
+  {
+   "i": 87,
+   "src": "0c4b9a49",
+   "fr": "Ma chérie mon amour\nMots tendres : ma bien-aimée,\nmon cher amour."
+  },
+  {
+   "i": 88,
+   "src": "790c8805",
+   "fr": "Coût\nDépenses nécessaires pour\nproduire des biens."
+  },
+  {
+   "i": 89,
+   "src": "d883afd6",
+   "fr": "Prix d'achat\nPrix payé pour des biens ou des\nmatières. Plus il est bas, plus\non gagne à prix de vente égal."
+  },
+  {
+   "i": 90,
+   "src": "3f8a1113",
+   "fr": "Marge\nLa taille du bénéfice. Moins de\ncoûts et plus de recettes, c'est\nune marge plus grande."
+  },
+  {
+   "i": 91,
+   "src": "ff61124a",
+   "fr": "Carafe\nFlacon en verre. On y verse le\nvin pour laisser le dépôt, puis\non le sert à table."
+  },
+  {
+   "i": 92,
+   "src": "55a70f51",
+   "fr": "Concept store\nBoutique qui choisit ses\narticles sans se limiter à une\nmarque."
+  },
+  {
+   "i": 93,
+   "src": "8c34e558",
+   "fr": "Hamanasu\nRosier qui pousse sur les côtes.\nFleurs rouges l'été, puis fruits\nrouges."
+  },
+  {
+   "i": 94,
+   "src": "adb9002a",
+   "fr": "Chauffeur\nPersonne qui conduit la voiture\nd'un particulier."
+  },
+  {
+   "i": 95,
+   "src": "60a688e7",
+   "fr": "Laque écarlate\nPigment rouge vif tirant sur le\njaune."
+  },
+  {
+   "i": 96,
+   "src": "cf2b3f2a",
+   "fr": "Manoir\nDemeure d'un seigneur. En\nAngleterre, bâtie par la petite\nnoblesse ou les propriétaires\nterriens."
+  },
+  {
+   "i": 97,
+   "src": "29b44b1d",
+   "fr": "Introduce\nEn anglais : présenter quelqu'un.\nIntroduce me : présente-moi."
+  },
+  {
+   "i": 98,
+   "src": "9222bfe5",
+   "fr": "Gaudi\nArchitecte espagnol du XXe\nsiècle, aux édifices fantasques\net uniques. Célèbre pour la\nSagrada Familia."
+  },
+  {
+   "i": 99,
+   "src": "af1094df",
+   "fr": "Picasso\nPeintre espagnol, des plus\nconnus de l'art moderne.\nFondateur du cubisme. On lui\ndoit Guernica."
+  },
+  {
+   "i": 100,
+   "src": "457f7d9f",
+   "fr": "Miro\nPeintre espagnol, grand\nsurréaliste au style onirique.\nAussi des estampes, sculptures\net céramiques."
+  },
+  {
+   "i": 101,
+   "src": "c16a57c3",
+   "fr": "Dali\nPeintre espagnol, grand\nsurréaliste avec Miro, aux\nvisions étranges et précises.\nÀ voir : La Persistance de la\nmémoire."
+  },
+  {
+   "i": 102,
+   "src": "56309bf4",
+   "fr": "Barrette clic-clac\nSorte d'épingle à cheveux qui se\nferme d'un clic."
+  },
+  {
+   "i": 103,
+   "src": "a399ba95",
+   "fr": "Weile\nEn allemand : un moment.\nCela fait un bail, Rick."
+  },
+  {
+   "i": 104,
+   "src": "a1e3dc59",
+   "fr": "Critique de mode\nElle juge la mode : présence aux\névénements et écriture\nd'articles."
+  },
+  {
+   "i": 105,
+   "src": "6452886d",
+   "fr": "Clientèle cible\nLes clientes visées : ici, l'âge\nou les goûts pour lesquels un\nmodèle est conçu."
+  },
+  {
+   "i": 106,
+   "src": "a2580c1e",
+   "fr": "Total look\nAccorder tout ce qu'on porte,\nde la veste aux chaussures et\naux accessoires."
+  },
+  {
+   "i": 107,
+   "src": "698c3aa4",
+   "fr": "Couture\nFaire des vêtements en les\ncousant, du sur-mesure à la\ngrande production en usine."
+  },
+  {
+   "i": 108,
+   "src": "6a7ad21b",
+   "fr": "Jose Rita\nCélèbre marque espagnole, surtout\npour femmes, admirée partout\npour ses créations qui\nenchantent."
+  },
+  {
+   "i": 109,
+   "src": "259da9c3",
+   "fr": "Japan\nEn allemand : le Japon. Est-ce\nvraiment le Japon ?"
+  },
+  {
+   "i": 110,
+   "src": "3529ee1b",
+   "fr": "S'il vous plaît\nFormule pour demander poliment."
+  },
+  {
+   "i": 111,
+   "src": "032ff4c1",
+   "fr": "Bonjour\nSalut de la journée."
+  },
+  {
+   "i": 112,
+   "src": "5bb948f7",
+   "fr": "Je t'aime\nPour avouer son amour."
+  },
+  {
+   "i": 113,
+   "src": "ee79b692",
+   "fr": "Finance\nTout ce qui touche à l'argent.\nSurtout lever des fonds pour des\nentreprises et des boutiques."
+  },
+  {
+   "i": 114,
+   "src": "6717f35f",
+   "fr": "Sayaka Minami\nNom d'une artiste : une actrice\npopulaire en pleine ascension, à\nl'image pure."
+  },
+  {
+   "i": 115,
+   "src": "4658b6c3",
+   "fr": "Was\nEn allemand : quoi ? Comment ça ?\nTe croiser ici, quel hasard !"
+  },
+  {
+   "i": 116,
+   "src": "50640f1e",
+   "fr": "Lynchage\nCritiques ou attaques violentes,\nsouvent d'un groupe contre une\nseule cible."
+  },
+  {
+   "i": 117,
+   "src": "5da0e44f",
+   "fr": "Merci beaucoup\nPour remercier\nchaleureusement."
+  },
+  {
+   "i": 118,
+   "src": "a8405164",
+   "fr": "Virtuel\nSe dit surtout d'un monde de\njeu ou d'Internet créé par\nordinateur. Le contraire :\nréel."
+  },
+  {
+   "i": 119,
+   "src": "f9740878",
+   "fr": "Que sera sera\nAdvienne que pourra :\nce qui doit être sera."
+  },
+  {
+   "i": 120,
+   "src": "cb851ff3",
+   "fr": "Coucou\nSalut familier (au téléphone)."
+  },
+  {
+   "i": 121,
+   "src": "8922f880",
+   "fr": "Froh\nEn allemand : content.\nRavi de l'apprendre !"
+  },
+  {
+   "i": 122,
+   "src": "22669042",
+   "fr": "C'est pour toi\nPour offrir un cadeau."
+  },
+  {
+   "i": 123,
+   "src": "069b71a7",
+   "fr": "Gothic lolita\nStyle mêlant le gothique noir\nou pourpre à la dentelle et aux\nvolants."
+  },
+  {
+   "i": 124,
+   "src": "da8b690f",
+   "fr": "Majorité muette\nLa majorité qui ne s'exprime pas\nmais accepte l'état des choses."
+  },
+  {
+   "i": 125,
+   "src": "3c7c483e",
+   "fr": "Je te veux\nChanson d'Erik Satie, célèbre\ncompositeur français."
+  },
+  {
+   "i": 126,
+   "src": "23593d27",
+   "fr": "À bientôt\nPour dire qu'on se reverra\nvite."
+  },
+  {
+   "i": 127,
+   "src": "dc2dc136",
+   "fr": "Clinique Hori\nClinique réputée de Harbor City,\nspacieuse, avec une belle cour\nintérieure."
+  },
+  {
+   "i": 128,
+   "src": "ac9557df",
+   "fr": "Bronze\nEn allemand : le bronze. La\ngérante a eu le Bronze Award ?"
+  },
+  {
+   "i": 129,
+   "src": "3a781074",
+   "fr": "Marguerite\nPlante vivace d'ornement, venue\nd'Europe au Japon à la fin de\nl'ère Meiji. Symbole d'un amour\nsecret."
+  },
+  {
+   "i": 130,
+   "src": "a89b795c",
+   "fr": "Earl Grey\nThé noir parfumé à la bergamote,\nun thé aromatisé. Son parfum\nunique convient au thé glacé."
+  },
+  {
+   "i": 131,
+   "src": "02f18582",
+   "fr": "Bergamote\nAgrume dont l'huile sert à\nparfumer. Sa fraîcheur parfume\nle thé Earl Grey et les eaux de\nCologne."
+  },
+  {
+   "i": 132,
+   "src": "a5fc8e5b",
+   "fr": "Parfum d'ambiance\nIl embaume une pièce : huiles ou\nencens. Il détend ou remonte le\nmoral."
+  },
+  {
+   "i": 133,
+   "src": "7e4a1aa6",
+   "fr": "Hémoglobine\nDans les globules rouges, elle\ntransporte l'oxygène. Trop peu\ndonne l'anémie, avec\npalpitations et essoufflement."
+  },
+  {
+   "i": 134,
+   "src": "8886fd92",
+   "fr": "Bonsoir\nSalut du soir. Bonsoir, Yves !"
+  },
+  {
+   "i": 135,
+   "src": "230e75a9",
+   "fr": "L'aliment-remède\nMaladies et alimentation sont\nliées : des repas équilibrés\npréviennent et soignent."
+  },
+  {
+   "i": 136,
+   "src": "f1ab7826",
+   "fr": "Hibou bronze\nPrix remis aux meilleures\nélèves à l'examen de fin de\npremière année à l'Académie."
+  },
+  {
+   "i": 137,
+   "src": "0c3b8884",
+   "fr": "Docteur Wan\nCélèbre médecin qui soigne par\nla médecine orientale et les\nplantes. Connaît aussi le yoga."
+  },
+  {
+   "i": 138,
+   "src": "2327802e",
+   "fr": "Médecine douce\nAu lieu de médicaments ou de\nchirurgie, elle stimule\nl'énergie vitale : acupuncture,\nplantes et chiropratique."
+  },
+  {
+   "i": 139,
+   "src": "869e06fb",
+   "fr": "Médecine orientale\nMédecine venue de Chine,\ndéveloppée au Japon : plantes,\nchiropratique, acupuncture.\nDouce pour le corps."
+  },
+  {
+   "i": 140,
+   "src": "ee1d6660",
+   "fr": "Ayurvéda\nMédecine traditionnelle indienne\nvieille de 5000 ans. Elle vise\nla prévention, un corps et un\nesprit rarement malades."
+  },
+  {
+   "i": 141,
+   "src": "a1a42d82",
+   "fr": "Immunité\nCapacité du corps à se défendre\ncontre virus et bactéries. Une\nimmunité faible rend souvent\nmalade."
+  },
+  {
+   "i": 142,
+   "src": "a9aa80cc",
+   "fr": "Auto-guérison\nLa force innée qui permet de\nguérir blessures et maladies."
+  },
+  {
+   "i": 143,
+   "src": "52da90d4",
+   "fr": "Mondial\nQui couvre le monde entier. Le\ncontraire, à l'échelle d'une\nrégion, est local."
+  },
+  {
+   "i": 144,
+   "src": "f0ed131a",
+   "fr": "Gestion\nDiriger une entreprise, un club\nou une équipe pour obtenir de\nbons résultats."
+  },
+  {
+   "i": 145,
+   "src": "41e6bf22",
+   "fr": "Rome ne s'est faite en un jour\nRien ne s'obtient sans un long\net patient effort."
+  },
+  {
+   "i": 146,
+   "src": "13b1d054",
+   "fr": "Chaque minute compte\nProverbe : le temps file, n'en\ngâche rien. Tiré d'un classique\nchinois sur l'étude."
+  },
+  {
+   "i": 147,
+   "src": "4f1446c1",
+   "fr": "Concept\nL'idée d'ensemble qui unit le\ndécor d'une boutique et le choix\ndes articles."
+  },
+  {
+   "i": 148,
+   "src": "767d8128",
+   "fr": "1re impression\nL'idée qu'on se fait au premier\nregard."
+  },
+  {
+   "i": 149,
+   "src": "4c4b7be1",
+   "fr": "Détail\nVendre au public des produits\nachetés en gros. Les boutiques\nde mode créent parfois les\nleurs."
+  },
+  {
+   "i": 150,
+   "src": "9ae4bf47",
+   "fr": "Mondialisation\nLiens économiques et culturels\nqui dépassent régions et nations\net unissent le monde."
+  },
+  {
+   "i": 151,
+   "src": "fd331b26",
+   "fr": "Promo des ventes\nFaire vendre par la publicité,\nles relations publiques et les\nsoldes. La manière de faire pèse\nlourd."
+  },
+  {
+   "i": 152,
+   "src": "aea4093b",
+   "fr": "Gestion financière\nTout ce qui touche à l'argent :\nemprunter, payer et gérer les\nfonds."
+  },
+  {
+   "i": 153,
+   "src": "eeabd24d",
+   "fr": "Lord\nTitre de noblesse britannique\n(marquis, comte, vicomte,\nbaron), héréditaire."
+  },
+  {
+   "i": 154,
+   "src": "8cfb741a",
+   "fr": "Gala de charité\nSoirée pour réunir des dons.\nNée en Occident, elle est\ndésormais courante au Japon."
+  },
+  {
+   "i": 155,
+   "src": "f3eaaa97",
+   "fr": "Dancing Joe\nCheval de course de Fleming."
+  },
+  {
+   "i": 156,
+   "src": "1d0793e2",
+   "fr": "Dancing Mill\nCheval de course de Fleming,\npoulain de Dancing Joe. Il lui\nressemble trait pour trait."
+  },
+  {
+   "i": 157,
+   "src": "d730763f",
+   "fr": "Noblesse\nClasse supérieure aux titres et\ndomaines hérités. Ses\nprivilèges s'estompent."
+  },
+  {
+   "i": 158,
+   "src": "e1ff1377",
+   "fr": "Cotswolds\nRégion vallonnée du centre de\nl'Angleterre, aux vieux villages\nde pierre. Très champêtre."
+  },
+  {
+   "i": 159,
+   "src": "f020e054",
+   "fr": "Domaine\nTerre d'un noble, jadis courante\nau Japon et en Europe. Ici, les\nterres d'une famille."
+  },
+  {
+   "i": 160,
+   "src": "57a75c59",
+   "fr": "Gestion de fonds\nPlacer des fonds dans des\naffaires et les faire\nfructifier."
+  },
+  {
+   "i": 161,
+   "src": "63e02c4a",
+   "fr": "Noblesse oblige\nFormule française : un haut rang\nimpose le devoir de servir\nautrui."
+  },
+  {
+   "i": 162,
+   "src": "013516f6",
+   "fr": "Hôte\nCelui qui accueille et divertit\nses invités."
+  },
+  {
+   "i": 163,
+   "src": "a93e61b8",
+   "fr": "Monde aristocratique\nUnivers fermé et traditionnel de\nla noblesse. Souvent dit en\nmauvaise part."
+  },
+  {
+   "i": 164,
+   "src": "df02a9e6",
+   "fr": "Traditionalisme\nS'accrocher aux vieux usages et\nrefuser de changer."
+  },
+  {
+   "i": 165,
+   "src": "5d11694d",
+   "fr": "Darwin\nBiologiste anglais, auteur de la\nthéorie de l'évolution et de\nL'Origine des espèces."
+  },
+  {
+   "i": 166,
+   "src": "1e6b4beb",
+   "fr": "Mariage\nMarque française de thé haut de\ngamme, connue pour ses thés\nparfumés. Bien plus chère qu'un\nthé ordinaire."
+  },
+  {
+   "i": 167,
+   "src": "61fee9a4",
+   "fr": "Réception\nSoirée officielle pour accueillir\ndes invités de marque, souvent\ndans de grands hôtels."
+  },
+  {
+   "i": 168,
+   "src": "28eae576",
+   "fr": "VIP\nPersonne très importante, de\nhaut rang. Abrégé de Very\nImportant Person."
+  },
+  {
+   "i": 169,
+   "src": "59a69305",
+   "fr": "Dirigeant\nPersonne qui dirige une\nentreprise ou un commerce."
+  },
+  {
+   "i": 170,
+   "src": "b8d0394f",
+   "fr": "Suite royale\nLa suite la plus luxueuse d'un\nhôtel, pour les VIP. Très vaste,\nau service irréprochable."
+  },
+  {
+   "i": 171,
+   "src": "8a2ed60c",
+   "fr": "États financiers\nDocuments montrant les résultats\net la situation financière d'une\nentreprise."
+  },
+  {
+   "i": 172,
+   "src": "1c58ee10",
+   "fr": "Merveille\nMot d'éloge pour un travail\nmagnifique."
+  },
+  {
+   "i": 173,
+   "src": "436f6fd4",
+   "fr": "Contrat exclusif\nContrat avec une seule\nentreprise ou chaîne de télé.\nLe rompre peut coûter des\npénalités."
+  },
+  {
+   "i": 174,
+   "src": "fc0a4847",
+   "fr": "Négociation\nDiscussion ou marchandage avec\nautrui pour s'entendre."
+  },
+  {
+   "i": 175,
+   "src": "bd95c65b",
+   "fr": "Fondateur\nCelui qui a créé une entreprise\nou une boutique."
+  },
+  {
+   "i": 176,
+   "src": "8a1329c9",
+   "fr": "Recherche\nSe renseigner à l'avance avant\nde se lancer dans un travail."
+  },
+  {
+   "i": 177,
+   "src": "6bea9ff5",
+   "fr": "Affilié\nSe placer sous une grande force.\nComme un grand arbre, elle\nattire du monde et des choses."
+  },
+  {
+   "i": 178,
+   "src": "ec1cac1b",
+   "fr": "Poste\nUn emploi ou une fonction,\nsouvent élevée."
+  },
+  {
+   "i": 179,
+   "src": "c2d07b08",
+   "fr": "Milan\nVille industrielle du nord de\nl'Italie, capitale de la mode qui\nlance les tendances."
+  },
+  {
+   "i": 180,
+   "src": "b57915ec",
+   "fr": "Monte Napoleone\nRue de la mode à Milan, comme\nGinza à Tokyo, bordée des plus\ngrandes boutiques italiennes."
+  },
+  {
+   "i": 181,
+   "src": "cd40b216",
+   "fr": "Besoin\nMot français qui exprime un\nmanque. Aussi : je jouerai à\nton défilé !"
+  },
+  {
+   "i": 182,
+   "src": "319f3728",
+   "fr": "Hôtesse de l'air\nMembre d'équipage d'un avion.\nAu Japon, on la nomme souvent\nCA."
+  },
+  {
+   "i": 183,
+   "src": "a76c8204",
+   "fr": "Hibou argent\nPrix des meilleures notes à\nl'examen de fin de 2e année à\nl'Académie."
+  },
+  {
+   "i": 184,
+   "src": "0957f0d8",
+   "fr": "Welcome drink\nBoisson offerte pour accueillir\nles invités."
+  },
+  {
+   "i": 185,
+   "src": "bb6e1c3e",
+   "fr": "Framboise\nBaie acidulée de la famille\ndes ronces."
+  },
+  {
+   "i": 186,
+   "src": "436f8b31",
+   "fr": "Dom Pérignon rosé\nLe plus fin champagne de la\ngamme Dom Pérignon. Très rare,\nil coûte des dizaines de\nmilliers la bouteille."
+  },
+  {
+   "i": 187,
+   "src": "69e9e7e0",
+   "fr": "Chambres reliées\nDeux chambres d'hôtel réunies\npar une porte. Surtout pour les\nfamilles ou les groupes."
+  },
+  {
+   "i": 188,
+   "src": "4ce0c2ce",
+   "fr": "Colisée\nArène ronde de la Rome antique\noù les gladiateurs combattaient\nà mort."
+  },
+  {
+   "i": 189,
+   "src": "ce568e25",
+   "fr": "Duomo\nCathédrale d'une ville italienne,\ndu latin \"maison de Dieu\"."
+  },
+  {
+   "i": 190,
+   "src": "39664ea1",
+   "fr": "Zaanse Schans\nSite néerlandais aux vieilles\nmaisons et moulins, près\nd'Amsterdam. Apprécié en\ncroisière."
+  },
+  {
+   "i": 191,
+   "src": "7732c7c4",
+   "fr": "Reporter\nElle couvre les faits et débats\nde société et en tire articles\nou livres."
+  },
+  {
+   "i": 192,
+   "src": "45f08ad4",
+   "fr": "Manif\nProtestation collective pour\nréclamer quelque chose : marches\net sit-in, parfois des heurts\navec la police."
+  },
+  {
+   "i": 193,
+   "src": "74fae1b4",
+   "fr": "Patates allemandes\nPlat allemand : pommes de terre\nbouillies sautées au lard et à\nl'oignon. Un classique de bar."
+  },
+  {
+   "i": 194,
+   "src": "b950fb2d",
+   "fr": "Eisbein\nPlat allemand : jarret de porc\nsalé, bouilli avec des légumes\net servi avec de la moutarde."
+  },
+  {
+   "i": 195,
+   "src": "7ed64503",
+   "fr": "Bière allemande\nBière brassée en Allemagne, avec\nplus de 5000 marques."
+  },
+  {
+   "i": 196,
+   "src": "1e699fdb",
+   "fr": "Brahms\nCompositeur allemand de quatre\nsymphonies, de concertos et de\npièces pour piano. L'un des\ntrois B."
+  },
+  {
+   "i": 197,
+   "src": "287a9749",
+   "fr": "Bach\nCompositeur allemand, dit le\n\"père de la musique\" pour son\ninfluence. L'un des trois B."
+  },
+  {
+   "i": 198,
+   "src": "cff77aee",
+   "fr": "Beethoven\nCompositeur allemand, dit \"le\nmaître de la musique\". L'un des\ntrois B."
+  },
+  {
+   "i": 199,
+   "src": "247f71d2",
+   "fr": "Francfort\nVille de l'ouest de l'Allemagne,\ncentre économique face à Berlin\nla politique. Très\ninternationale."
+  },
+  {
+   "i": 200,
+   "src": "fab79610",
+   "fr": "Chez Goethe\nMaison natale de l'écrivain\nallemand. Faust et Werther y\nfurent écrits."
+  },
+  {
+   "i": 201,
+   "src": "b2ef81b0",
+   "fr": "Faust\nLongue pièce fantastique de\nGoethe, d'après la légende du\ndocteur Faust, qui vendit son\nâme au diable."
+  },
+  {
+   "i": 202,
+   "src": "2866e7e9",
+   "fr": "Plume\nPlume d'oiseau. Ici, un\npendentif en forme de plume."
+  },
+  {
+   "i": 203,
+   "src": "0e9a9bcf",
+   "fr": "Lapis-lazuli\nPierre précieuse prisée depuis\nl'Antiquité, bleu profond\npailleté d'or. Pierre de\ndécembre."
+  },
+  {
+   "i": 204,
+   "src": "12f1d09c",
+   "fr": "Tunique\nHaut féminin décontracté, sorte\nde robe courte et ample qui\ndescend au genou."
+  },
+  {
+   "i": 205,
+   "src": "1727d606",
+   "fr": "Dire\nMot français pour parler. Ne te\nretiens pas, dis-le-moi !"
+  },
+  {
+   "i": 206,
+   "src": "88b35861",
+   "fr": "There Is Always A Better Way\nEn anglais : \"il y a toujours\nune meilleure voie\", une\nmeilleure méthode."
+  },
+  {
+   "i": 207,
+   "src": "53a7f0ff",
+   "fr": "Une soupe, trois plats\nRepas japonais traditionnel :\nune soupe et trois plats (un\nprincipal, deux d'appoint).\nÉquilibré et sain."
+  },
+  {
+   "i": 208,
+   "src": "f0378923",
+   "fr": "Pâtissier\nCelui qui fait des gâteaux et\nautres douceurs occidentales."
+  },
+  {
+   "i": 209,
+   "src": "40fa8913",
+   "fr": "AK84B\nGroupe d'idoles féminin basé à\nAkasaka, quartier des grands\nrestaurants. Il compte\n84 membres et des groupes sœurs."
+  },
+  {
+   "i": 210,
+   "src": "1c0dab06",
+   "fr": "Bilan semestriel\nComptes des six premiers mois de\nl'exercice. À comparer au bilan\nannuel."
+  },
+  {
+   "i": 211,
+   "src": "1f9c8aef",
+   "fr": "Soins\nPrendre soin de sa peau. Désigne\naussi nettoyants, sérums et\nautres produits."
+  },
+  {
+   "i": 212,
+   "src": "98636b69",
+   "fr": "Féminin\nStyle qui met en avant la\nféminité et la douceur."
+  },
+  {
+   "i": 213,
+   "src": "f57ebcae",
+   "fr": "Ça fait un bail\nSe dit à quelqu'un qu'on n'a pas\nvu depuis longtemps."
+  },
+  {
+   "i": 214,
+   "src": "198aaa29",
+   "fr": "Hibou or\nPrix des meilleures notes à\nl'examen de fin de 3e année à\nl'Académie."
+  },
+  {
+   "i": 215,
+   "src": "0dc16cdd",
+   "fr": "Matière brillante\nMatières à reflets en mode :\nlamé, élasthanne ou perles."
+  },
+  {
+   "i": 216,
+   "src": "1ab1c680",
+   "fr": "Hibou diamant\nPrix des meilleures notes à\nl'examen de fin de 4e année à\nl'Académie."
+  },
+  {
+   "i": 217,
+   "src": "8e764143",
+   "fr": "Article soldé\nArticle en promotion, signalé\npar une étiquette rouge."
+  },
+  {
+   "i": 218,
+   "src": "6fba7662",
+   "fr": "Bilan annuel\nComptes de tout l'exercice, soit\ndouze mois. À comparer au bilan\nsemestriel."
+  },
+  {
+   "i": 219,
+   "src": "c77f257b",
+   "fr": "Biita (Trip)\nMot d'argot pour \"trip\",\nutilisé par certains."
+  },
+  {
+   "i": 220,
+   "src": "c685cdf7",
+   "fr": "Baiya (Yabai)\nArgot pour \"yabai\" (nul ou\ngénial), utilisé par certains."
+  },
+  {
+   "i": 221,
+   "src": "085608be",
+   "fr": "Maiu (Jozu)\nArgot pour \"jozu\" (doué),\nutilisé par certains."
+  },
+  {
+   "i": 222,
+   "src": "a599513a",
+   "fr": "Dorio (Odori)\nArgot pour \"odori\" (danse),\nutilisé par certains."
+  },
+  {
+   "i": 223,
+   "src": "83f471ac",
+   "fr": "Buini (Nibui)\nArgot pour \"nibui\" (lourdaud),\nutilisé par certains."
+  },
+  {
+   "i": 224,
+   "src": "76457cb3",
+   "fr": "Volants\nBande froncée décorative à\nl'ourlet, au col ou aux\npoignets d'un vêtement.\nOndulée."
+  },
+  {
+   "i": 225,
+   "src": "7c40ad73",
+   "fr": "Ducky\nSurnom d'une idole très\npopulaire, sur scène et à la\ntélé, en duo avec Zubasa dont\nles concerts affichent complet."
+  },
+  {
+   "i": 226,
+   "src": "86e50bcc",
+   "fr": "Consultant\nIl conseille les entreprises sur\nleurs problèmes. On dit aussi\nconsultant en gestion."
+  },
+  {
+   "i": 227,
+   "src": "9f9018b8",
+   "fr": "Client\nCelui qui fait appel à un\nconsultant : ici, une\nentreprise."
+  },
+  {
+   "i": 228,
+   "src": "a71b363b",
+   "fr": "Râleur\nPersonne qui se plaint d'un\nproduit ou d'un service. Les\nentreprises s'y préparent."
+  },
+  {
+   "i": 229,
+   "src": "dda45c8c",
+   "fr": "Soirée\nRéunion nombreuse : fête ou\naccueil. On y porte volontiers\ndes tenues chics."
+  },
+  {
+   "i": 230,
+   "src": "e236bd89",
+   "fr": "Dom Pérignon\nMarque de champagne français,\nfait des raisins d'une seule\nannée. Très cher."
+  },
+  {
+   "i": 231,
+   "src": "de6773a0",
+   "fr": "Caïd\nLe meneur d'un groupe, le plus\nsouvent d'une bande organisée."
+  },
+  {
+   "i": 232,
+   "src": "323c72f3",
+   "fr": "Manbikiya\nVieille maison de fruits de\nqualité venus du monde entier,\nnommée d'après le village de son\nfondateur."
+  },
+  {
+   "i": 233,
+   "src": "af6ed4c4",
+   "fr": "Mode\nStyle qui suit les dernières\ntendances, à l'allure nette et\népurée."
+  },
+  {
+   "i": 234,
+   "src": "3c58a517",
+   "fr": "Hôtel Sheraton\nChaîne d'hôtels de luxe\nmondiale née en Amérique, avec\nplus de 100 hôtels."
+  },
+  {
+   "i": 235,
+   "src": "3f96e4c7",
+   "fr": "Présentation\nExposer un projet en réunion,\nsouvent avec des diapos ou des\ndocuments."
+  },
+  {
+   "i": 236,
+   "src": "9a0fee38",
+   "fr": "Casual chic\nStyle décontracté et luxueux :\ndes tenues simples en belles\nmatières, aux détails soignés."
+  },
+  {
+   "i": 237,
+   "src": "da567715",
+   "fr": "Soldes d'été\nSoldes d'avant l'été,\nen général vers juillet."
+  },
+  {
+   "i": 238,
+   "src": "3139b905",
+   "fr": "Soldes de Noël\nSoldes de la saison des fêtes,\nde fin novembre à Noël."
+  },
+  {
+   "i": 239,
+   "src": "0e544f3a",
+   "fr": "Soldes de fin\nSoldes avant la fin de\nl'exercice, vers février."
+  },
+  {
+   "i": 240,
+   "src": "6a9c8906",
+   "fr": "Zaibatsu\nVaste groupe d'entreprises aux\nmains d'une famille. Désigne\naussi les très riches."
+  },
+  {
+   "i": 241,
+   "src": "4bcba752",
+   "fr": "Héritier\nEnfant d'une famille noble ou\ncélèbre, en général celui qui\nhérite."
+  },
+  {
+   "i": 242,
+   "src": "962a08c4",
+   "fr": "TPO\nTime, Place, Occasion : adapter\ntenue et paroles à la\nsituation."
+  },
+  {
+   "i": 243,
+   "src": "c2d260cb",
+   "fr": "Tendance\nLa mode ou l'air du temps."
+  },
+  {
+   "i": 244,
+   "src": "d048ee5b",
+   "fr": "Coordination\nComposer une tenue en jouant sur\nla couleur, la matière et le\nmotif."
+  },
+  {
+   "i": 245,
+   "src": "f2790748",
+   "fr": "Hibou\nTrophée pour les meilleures\nnotes à l'examen de janvier. Il\nen existe quatre sortes."
+  },
+  {
+   "i": 246,
+   "src": "d0261d07",
+   "fr": "Bali\nÎle indonésienne aux belles\nplages et stations, surnommée\n\"l'île des dieux\" pour ses\ndanses."
+  },
+  {
+   "i": 247,
+   "src": "5972c1d4",
+   "fr": "Matador\nCocktail à la tequila, ananas et\ncitron vert, secoué et servi\nfrais. Signifie \"torero\"."
+  },
+  {
+   "i": 248,
+   "src": "6ab3df1e",
+   "fr": "Cocktail de crevettes\nPetites crevettes bouillies et\ndécortiquées, au bord d'un\nverre, avec une sauce."
+  },
+  {
+   "i": 249,
+   "src": "5d11278e",
+   "fr": "Floor Show\nSorte de défilé dans un espace\nplus petit qu'une scène."
+  },
+  {
+   "i": 250,
+   "src": "bbdb6deb",
+   "fr": "Ondes alpha\nOndes du cerveau qui\napparaissent quand on est\ndétendu."
+  },
+  {
+   "i": 251,
+   "src": "ada84610",
+   "fr": "Blog\nSite en forme de journal, facile\nà tenir et ouvert aux\ncommentaires, d'où son succès."
+  },
+  {
+   "i": 252,
+   "src": "48dc7914",
+   "fr": "Cols bleus\nSurnom des travailleurs\nmanuels."
+  },
+  {
+   "i": 253,
+   "src": "25e85b12",
+   "fr": "Rentabilité\nL'effet obtenu pour l'argent\ndépensé. Plus elle est haute,\nplus la dépense est utile."
+  },
+  {
+   "i": 254,
+   "src": "4aa246c7",
+   "fr": "Nombre de clics\nFois où une pub en ligne est\ncliquée. Plus il y en a, mieux\nelle marche."
+  },
+  {
+   "i": 255,
+   "src": "481c7d63",
+   "fr": "Page spéciale\nEmplacement qui attire l'œil\ndans un magazine : couverture ou\npages centrales."
+  },
+  {
+   "i": 256,
+   "src": "0c4d915f",
+   "fr": "Démarche\nFaçon de marcher d'un mannequin\nsur le podium : regard droit, dos\nbien droit."
+  },
+  {
+   "i": 257,
+   "src": "8ff8a848",
+   "fr": "Stock optimal\nNiveau de stock qui limite les\npertes. Trop ou trop peu fait\nperdre : garde le bon dosage."
+  },
+  {
+   "i": 258,
+   "src": "c4398742",
+   "fr": "Boucle virale\nDiffusion rapide de personne en\npersonne, comme des bactéries,\nsurtout par le bouche-à-oreille\nen ligne."
+  },
+  {
+   "i": 259,
+   "src": "7570efec",
+   "fr": "Virus\nIci, un virus informatique. Il\nse propage et efface ou abîme\ndes données. Utilise un\nantivirus."
+  },
+  {
+   "i": 260,
+   "src": "e63322e2",
+   "fr": "Taux de remise\nRéduction sur le prix affiché.\nÀ 80 % du prix, un article à\n100 coûte 80."
+  },
+  {
+   "i": 261,
+   "src": "4d03f983",
+   "fr": "Besoins\nCe qui est nécessaire."
+  },
+  {
+   "i": 262,
+   "src": "f5f94e0b",
+   "fr": "Innovation\nTechnique ou idée neuve qui\nchange la société ou un secteur,\ncomme la fast fashion dans la\nmode."
+  },
+  {
+   "i": 263,
+   "src": "c43bdefb",
+   "fr": "Horizon borné\nQui voit étroit et connaît peu\nle monde. D'après \"la grenouille\nau fond du puits ignore la\nmer\"."
+  },
+  {
+   "i": 264,
+   "src": "b7f35ebb",
+   "fr": "Rotation\nVitesse de vente. Rapide, on\npeut racheter du stock , lente,\nla marchandise reste invendue."
+  },
+  {
+   "i": 265,
+   "src": "ec34eccc",
+   "fr": "Facing\nLa manière de présenter les\nproduits pour capter l'intérêt."
+  },
+  {
+   "i": 266,
+   "src": "1a8cafdd",
+   "fr": "Outils numériques\nAppareils comme les PC et les\ntéléphones, opposés aux carnets\nen papier."
+  },
+  {
+   "i": 267,
+   "src": "3ee7bc6e",
+   "fr": "Habituée\nCliente qui aime une boutique et\ny revient souvent."
+  },
+  {
+   "i": 268,
+   "src": "6ab322b4",
+   "fr": "Exposition\nÉvénement pour montrer des\nproduits, prendre commande et\nfaire la promotion."
+  },
+  {
+   "i": 269,
+   "src": "c4474b51",
+   "fr": "Rang de boutique\nClassement selon le service et\nle choix. On débute au niveau 1,\npuis 2, 3 et enfin 4."
+  },
+  {
+   "i": 270,
+   "src": "1d814c32",
+   "fr": "Inago no Shonben\nJeu de mots : l'urine du criquet\n\"fait la rizière\" et \"c'est\ngénial\". Ici, c'est une\nmoquerie, pas un compliment."
+  },
+  {
+   "i": 271,
+   "src": "b338597a",
+   "fr": "Colomb\nNavigateur italien soutenu par\nl'Espagne. Il atteint l'Amérique\nen 1492 : un grand explorateur."
+  },
+  {
+   "i": 272,
+   "src": "950c239b",
+   "fr": "Casual\nStyle détendu\nde tous les jours."
+  },
+  {
+   "i": 273,
+   "src": "6ee3303b",
+   "fr": "Harbor City\nLa ville de ta boutique, avec\nses plages et ses commerces.\nTous l'aiment, célébrités\ncomprises."
+  },
+  {
+   "i": 274,
+   "src": "694a576f",
+   "fr": "Harbor Agency\nAgence de publicité de Harbor\nCity : annonces, événements et\nplus encore."
+  },
+  {
+   "i": 275,
+   "src": "5a17d17c",
+   "fr": "Style gal\nStyle de mode qui mise sur le\nsexy et le cool."
+  },
+  {
+   "i": 276,
+   "src": "a09dc7e6",
+   "fr": "Glamour\nStyle de mode qui mise sur le\nluxe et l'éclat, avec de\nl'allure."
+  },
+  {
+   "i": 277,
+   "src": "8b58ac29",
+   "fr": "Fab\nAbrégé de \"fabulous\",\nc'est-à-dire génial."
+  },
+  {
+   "i": 278,
+   "src": "dabf8c36",
+   "fr": "Basic\nStyle qui privilégie les\ncouleurs et les coupes\nintemporelles."
+  },
+  {
+   "i": 279,
+   "src": "9d44a0d8",
+   "fr": "Loin des yeux, loin du cœur\nProverbe : même des proches\ns'éloignent quand ils sont\nséparés. Tiré d'un classique\nchinois."
+  },
+  {
+   "i": 280,
+   "src": "3edf20e5",
+   "fr": "Tons sorbet\nTeintes pastel douces et\nfraîches comme un sorbet."
+  },
+  {
+   "i": 281,
+   "src": "2c81bc76",
+   "fr": "Phytoncide\nSubstance des plantes aux\nvertus désinfectantes."
+  },
+  {
+   "i": 282,
+   "src": "53a07733",
+   "fr": "Amour aveugle\nComme dans le noir complet :\nl'amour fait perdre la raison."
+  },
+  {
+   "i": 283,
+   "src": "1ed27a57",
+   "fr": "Hermès\nJeune dieu grec du commerce\net des troupeaux."
+  },
+  {
+   "i": 284,
+   "src": "1806deca",
+   "fr": "Œillet\nFleur de la fête des mères,\naimée partout. Elle symbolise\nl'amour passionné."
+  },
+  {
+   "i": 285,
+   "src": "66bc5e77",
+   "fr": "Pâques\nFête chrétienne de la\nrésurrection de Jésus, la plus\nimportante. Connue pour ses\nœufs."
+  },
+  {
+   "i": 286,
+   "src": "02070e66",
+   "fr": "Excuse\nMot qui veut dire explication ou\njustification."
+  },
+  {
+   "i": 287,
+   "src": "5bb13321",
+   "fr": "Clôture\nCalcul des recettes et dépenses\nd'une période. Le Japon clôt\nsouvent en mars, l'Occident en\ndécembre."
+  },
+  {
+   "i": 288,
+   "src": "fe3747af",
+   "fr": "Armoire\nMeuble de rangement pour les\nvêtements."
+  },
+  {
+   "i": 289,
+   "src": "3ef8e90a",
+   "fr": "Coiffeuse\nPetit meuble de toilette\navec un miroir."
+  },
+  {
+   "i": 290,
+   "src": "c9fb868a",
+   "fr": "Féroce\nD'une violence et d'une force\nque rien ne peut arrêter."
+  },
+  {
+   "i": 291,
+   "src": "ed4c09df",
+   "fr": "Comment va ?\nPour demander des nouvelles."
+  },
+  {
+   "i": 292,
+   "src": "7bdaa786",
+   "fr": "Drucker\nSpécialiste de la gestion et\ndes sciences sociales. Son livre\nsur l'entreprise a fait\nconnaître l'art de gérer."
+  },
+  {
+   "i": 293,
+   "src": "dc6ab709",
+   "fr": "Royal Ascot\nCourse de chevaux d'Ascot, en\nAngleterre, tenue par la famille\nroyale. Un grand rendez-vous\nmondain."
+  },
+  {
+   "i": 294,
+   "src": "0f747bc5",
+   "fr": "Rien à faire\nJeu de mots sur \"doo nimo\nnaranai\" (rien à faire) et\n\"nara nai kaki\" (le kaki qui ne\ndonne pas de fruit)."
+  },
+  {
+   "i": 295,
+   "src": "e96f5582",
+   "fr": "Élégance\nLe raffinement et la grâce."
+  },
+  {
+   "i": 296,
+   "src": "d712f57b",
+   "fr": "Côte d'Azur\nBelle côte du sud de la France\net ses environs : Nice, Cannes\net Monaco."
+  },
+  {
+   "i": 297,
+   "src": "81876cea",
+   "fr": "Nice\nVille du sud de la France,\ngrande station de la\nCôte d'Azur."
+  },
+  {
+   "i": 298,
+   "src": "e4240c98",
+   "fr": "Voir, c'est croire\nProverbe : mieux vaut voir une\nfois qu'entendre cent fois."
+  },
+  {
+   "i": 299,
+   "src": "f1b2b262",
+   "fr": "Agonie\nSe tordre de douleur jusqu'à\ns'évanouir."
+  },
+  {
+   "i": 300,
+   "src": "1c81ef4e",
+   "fr": "Archivage\nRanger les documents selon des\nrègles, trier et jeter, pour en\ngérer beaucoup."
+  },
+  {
+   "i": 301,
+   "src": "a7a59cc9",
+   "fr": "E-commerce\nCommerce par des réseaux comme\nInternet, avec contrats et\npaiements. En plein essor."
+  },
+  {
+   "i": 302,
+   "src": "5f0cd292",
+   "fr": "Culatello\nJambon cru italien, salé puis\naffiné dix mois ou plus. Rare,\non le dit fantôme."
+  },
+  {
+   "i": 303,
+   "src": "3bf14952",
+   "fr": "Mimolette\nFromage français teint en\norange. Plus il vieillit, plus\nil durcit et gagne en goût."
+  }
+ ]
+}

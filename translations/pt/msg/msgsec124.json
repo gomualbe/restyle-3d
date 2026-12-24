@@ -1,0 +1,505 @@
+{
+ "file": "msgsec124.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "4fd670b1",
+   "pt": "Teste de romance_Jin{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "4fd670b1",
+   "pt": "Teste de romance_Jin{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "dd5d90b9",
+   "pt": "Teste de romance_Eve{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "bd245848",
+   "pt": "Teste de romance_Akira{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "4fd670b1",
+   "pt": "Teste de romance_Jin{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "4fd670b1",
+   "pt": "Teste de romance_Jin{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "4fd670b1",
+   "pt": "Teste de romance_Jin{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "ecc26811",
+   "pt": "Teste de romance_Promo café{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "7650ad6f",
+   "pt": "Teste de evento{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "ded442e7",
+   "pt": "Versão de teste jogável\naté este ponto.{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "87f92f48",
+   "pt": "Muito obrigado por\njogar até aqui.{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "66a9507e",
+   "pt": "Cap. 2{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "10a9486b",
+   "pt": "Bom dia, %s\nQue bom trabalhar\nno Nível 2!{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "e8e7e021",
+   "pt": "Agora vamos mirar o\n{1B}C9Silver Award{1B}C1{1B}h0022.{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "f73e49d7",
+   "pt": "Pra liderar o ranking,\nsão 100 milhões em vendas.{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "fbe83162",
+   "pt": "Não será fácil, mas\nvocê consegue.{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "2469cc99",
+   "pt": "{1B}UMeta anual{1B}u:\n100 milhões de ienes.{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "11172e08",
+   "pt": "No Nível 2, o preço da\n{1B}C9Promoção{1B}C1{1B}h0071 subiu.\nCuidado ao usar.{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "53eea53f",
+   "pt": "Cuidado e planeje\nseus passos.{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "31f109f8",
+   "pt": "Quando o nível da loja\nsobe, o preço da\n{1B}C9Promoção{1B}C1{1B}h0071 também.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "4f596ccc",
+   "pt": "Vamos dar o nosso melhor\nde novo. Até!{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "9671b4ee",
+   "pt": "Cap. 3{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "5c4dd5f5",
+   "pt": "Ah, é?\nA Yumiko veio à loja?{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "3c13080d",
+   "pt": "Será que enfim ela\nreconheceu a %s?{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "d25f19c8",
+   "pt": "Ei, %s\nVocê suou pro Nv 3.{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "059a43a0",
+   "pt": "A Arisa vivia tão ocupada\nque nem dormia. As rivais\nagora serão mais duras.{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "05150ad7",
+   "pt": "E no Nível 3, a meta de\nvendas: 150 milhões.{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "a6971997",
+   "pt": "Será uma disputa {1B}C9feroz{1B}C1{1B}h0290\ncomo nunca antes...{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "93ac86ca",
+   "pt": "Você cresceu muito,\nentão vai dar certo.\nTorço por você também.{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "ad33415d",
+   "pt": "{1B}UMeta anual{1B}u\nfica em\n{1B}U150 milhões{1B}u.{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "07f33ae5",
+   "pt": "Sim, com o nível maior, a\n{1B}C9Promoção{1B}C1{1B}h0071 também fica\nmais difícil de gerir.{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "953703a6",
+   "pt": "De agora em diante, pense\nnos efeitos antes de agir.{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "fcea0eb6",
+   "pt": "Algumas {1B}C9Promoções{1B}C6{1B}h0071\nagora têm efeito\nvariável.{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "e95866e7",
+   "pt": "Cap. 4{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "60264d6f",
+   "pt": "Bom dia, %s{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "85ac3b5b",
+   "pt": "Agora você encara o\nNível 4, que todos na\nmoda sonham alcançar.{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "7b4187c6",
+   "pt": "...Já estou nervoso\npor você...{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "4f4083c4",
+   "pt": "Você cresceu tanto,\nestou impressionado...\nQue esforço, %s.{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "c306c4b5",
+   "pt": "Este ano: enfim Nível 4,\nmuita rival forte.{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "ab2ef3aa",
+   "pt": "Meta: 200 milhões\nÉ alta, mas vale\no desafio.{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "b966abf0",
+   "pt": "Então vamos tornar o ano\ninesquecível...\nVamos com tudo!{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "13d68e5e",
+   "pt": "{1B}UMeta anual{1B}u:\n200 milhões de ienes.{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "dfeddbab",
+   "pt": "Aula 1{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "b0f5c860",
+   "pt": "Sentem-se.\nVai começar.{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "c721d115",
+   "pt": "Bom dia,\na todos.{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "e23f462e",
+   "pt": "Sou David Fleming,\nprofessor desta turma.{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "5c47f10c",
+   "pt": "Prof. estrangeira!{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "979a3673",
+   "pt": "Sou ruim em inglês\nDá em japonês?{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "78374daa",
+   "pt": "Silêncio, por favor.\nVocês podem ter tempo a\nperder, mas eu não.{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "bca7b02a",
+   "pt": "Primeiro, digo isto:\nnos negócios de hoje...{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "3b1cae3c",
+   "pt": "Sem uma visão {1B}C9global{1B}C1{1B}h0143,\nnão há crescimento.{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "3f11c5ba",
+   "pt": "Sem dominar o inglês,\nvocês vão sofrer até pra\npesquisar na internet.{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "9b09e307",
+   "pt": "O mundo vai te\ndeixar pra trás.{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "dfe9dabe",
+   "pt": "Depois de me conhecer,\ntomara que goste\nde inglês também.{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "e080697f",
+   "pt": "Boa sorte!{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "c2b6153b",
+   "pt": "Metas e tempo\nandam sempre juntos.{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "7841a98d",
+   "pt": "Pra alcançar a meta,\nnem um segundo se\nperde, entende?{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "1d49eeef",
+   "pt": "Entendeu?{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "d30416fd",
+   "pt": "A sala ficou\nem silêncio.{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "de2dfa19",
+   "pt": "Ótimo. Aluna esperta.\nFico aliviado.{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "88545ea1",
+   "pt": "...Mas duvido que\nalguma de vocês vá\nter empresa tão cedo.{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "299e95df",
+   "pt": "Soube que uma de vocês\ntem uma loja. Quem é?{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "520fa185",
+   "pt": "Sou eu.{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "34c1a532",
+   "pt": "Ficar quieta...{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "bd33221d",
+   "pt": "Ninguém levantou a mão.\nApós encarar a turma\nmuda por um tempo...{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "8c0a6d5f",
+   "pt": "Fleming leu devagar\na lista de chamada.{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "28014fd1",
+   "pt": "Ergui o olhar sem pensar\ne cruzei com o de Fleming.{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "c5c3306a",
+   "pt": "Você?{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "99b11ee8",
+   "pt": "Ah, se você entende bem de\n{1B}C9gestão{1B}C1{1B}h0144,{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "a9c5ef95",
+   "pt": "Não precisa gastar tempo\nnem mensalidade aqui.{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "5fd0cc18",
+   "pt": "E então, o inglês como\nlíngua mundial?{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "57f2ad27",
+   "pt": "Estudando.{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "3823ce24",
+   "pt": "Bom. {1B}C9Roma não se fez{1B}C1{1B}h0145\nPersistir é poder.{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "c78e2053",
+   "pt": "Quero estudar.{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "69ee79db",
+   "pt": "Até quando vai pensar?\nComece já.\n{1B}C9Não perca tempo{1B}C1{1B}h0146{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "629025ea",
+   "pt": "Os dias voam como flechas.\nO tempo não espera.{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "4351fa88",
+   "pt": "Eu falo inglês.{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "f960c915",
+   "pt": "Então use o tempo no\ntrabalho, foque no forte\ne pode chegar ao topo.{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "f377b3d9",
+   "pt": "Então, jovem dona,\ntenho uma pergunta.{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "ab091a59",
+   "pt": "Qual é o {1B}C9conceito{1B}C1{1B}h0147\nda sua loja?{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "9b9a18b6",
+   "pt": "A pergunta me pegou, e\ninclinei a cabeça.{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "4da47e00",
+   "pt": "{1B}C9Conceito{1B}C1{1B}h0147?\nNão sabe responder?{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "b8b3ecc3",
+   "pt": "Sem {1B}C9conceito{1B}C1{1B}h0147, um\nnegócio não se sustenta.{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "5c6d6e38",
+   "pt": "Se não sabe responder\nagora, fica de tarefa\npra próxima aula.{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "7040a415",
+   "pt": "Vamos à aula.{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "4e7d0dac",
+   "pt": "{1B}C9Conceito{1B}C1{1B}h0147?\nO que é isso?{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "5fbfede1",
+   "pt": "O professor é\nlegal, mas a aula\nparece dura, né?{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "327d7a0a",
+   "pt": "Sou Naomi\nYamashita. Oi!{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "c6d10eb2",
+   "pt": "Final romance Rick 1{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "d6d8e340",
+   "pt": "Local do {1B}C9Business Award{1B}C6{1B}h0002--{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "91abcd30",
+   "pt": "Final romance Jin{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "d6d8e340",
+   "pt": "Local do {1B}C9Business Award{1B}C6{1B}h0002--{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "6811ffa7",
+   "pt": "Final romance Leo 1{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "d6d8e340",
+   "pt": "Local do {1B}C9Business Award{1B}C6{1B}h0002--{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "2171110b",
+   "pt": "Final romance Leo 2{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "d6d8e340",
+   "pt": "Local do {1B}C9Business Award{1B}C6{1B}h0002--{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "0550a206",
+   "pt": "Final romance Yves 1{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "d6d8e340",
+   "pt": "Local do {1B}C9Business Award{1B}C6{1B}h0002--{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "731bdf61",
+   "pt": "Final romance Yves 2{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "d6d8e340",
+   "pt": "Local do {1B}C9Business Award{1B}C6{1B}h0002--{05}{05}{05}"
+  }
+ ]
+}

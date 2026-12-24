@@ -1,0 +1,580 @@
+{
+ "file": "msgsec156.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "caf24c99",
+   "es": "Nv1 especial_Miho 1.ª vez{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "1721cc90",
+   "es": "Oh, ¿abrieron\nesta tienda, eh?{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "344dc318",
+   "es": "Fíjate en la clienta y\nrecomienda lo que\ncreas que le gustará.{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "50da5b92",
+   "es": "Necesito ropa interior,\n¿qué recomiendas?{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "1de17564",
+   "es": "A las clientas les gusta si\nes de su marca o va con\nla ocasión.{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "dfac43bc",
+   "es": "Nv1 especial_Yuki 1.ª vez{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "a4c7ba92",
+   "es": "Oye, ¿qué te parece\nmi ropa?{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "ac403c57",
+   "es": "Mi amiga Leona la llamó\n\"ropa rara\", pero no\ncreo, ¿no?{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "49d3c518",
+   "es": "Te queda bien.{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "2944710a",
+   "es": "¿A que sí? Es que no\ncompartimos gustos{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "9b3e8eb6",
+   "es": "Gustos distintos.{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "2dc83cb3",
+   "es": "Ya, pero es un poco\nfuerte, ¿no?{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "693ae41b",
+   "es": "Veré a Leona en la clase\nde cocina, ¿me eliges\nalgo que mole?{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "ebed14e3",
+   "es": "Nv1 especial_Yuki 2.ª vez{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "74a59726",
+   "es": "Gracias por lo del\notro día. Leona y yo\nnos llevamos bien.{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "ca4ae67f",
+   "es": "...Pero siempre le pone una\nbanderita a la tortilla en\nclase de cocina. ¡Que pare!{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "4b770545",
+   "es": "Es mi mejor amiga,\npero no pegamos.{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "18d836f8",
+   "es": "¿Algún top para\nhoy?{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "53b4e4ae",
+   "es": "Nv1 especial_Leona 1.ª vez{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "c8b739c6",
+   "es": "¿Yuki no viene también a\nesta tienda? Tiene un\naire algo gal...{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "96fdb68a",
+   "es": "Ja, ja, somos opuestas, pero\nnos llevamos bien desde\nel instituto.{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "5e681e90",
+   "es": "¿Hay zapatos?{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "472137c7",
+   "es": "Nv1 especial_Leona 2.ª vez{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "8f5c0e8e",
+   "es": "Yuki y yo vamos a\nregalarnos ropa o\naccesorios.{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "8cfebca0",
+   "es": "Cambiar gustos ayuda\na entendernos.{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "75b17b3c",
+   "es": "¿Qué me recomiendas?{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "69b30bb0",
+   "es": "Nv1 especial_Misao 1.ª vez{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "105018f0",
+   "es": "Busco un top\ndeportivo... ¿Tienes?{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "c7e109c3",
+   "es": "Sí,\nahora lo traigo.{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "411a3b6d",
+   "es": "¿Te veo extrañada?\nEn realidad, yo...{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "0bcfa861",
+   "es": "¿Para qué lo\nvas a usar?{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "a1131ad2",
+   "es": "¿Eh? Para los monólogos,\n¿sabes? No, no voy\nde público...{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "1939c974",
+   "es": "En vez de una oficina,\nestoy pensando en\ndedicarme al humor.{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "073c3334",
+   "es": "Se me da genial,\n¿sabes?{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "36b33b5e",
+   "es": "En mi academia hay un show\nde humor, y quiero ir\nguapa con un top nuevo.{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "2077acc1",
+   "es": "Especial Nv1_Misao 2.ª vez{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "ab31e0b7",
+   "es": "Elegí ser cómica, pero\nel problema es que no tengo\ncon quién probar chistes.{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "af1bc705",
+   "es": "Lo del cambio es un\nsecreto, je, je...{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "56da6ab1",
+   "es": "¡Ay, jefa!\n¿Me escuchas?{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "8ddd2b85",
+   "es": "¡Rocas al poder!\n¡Tengo cúter!{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "d479c4c6",
+   "es": "¡Como caviar\ny hoy curro:\nmujer caviar!{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "a4b8908e",
+   "es": "¿Qué tal?{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "5c6f2398",
+   "es": "...¿Eh?\n¿Ni una risa?\n¿No refresca?{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "0f2bf46f",
+   "es": "¡Para refrescarme\nquiero una falda!{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "05cfc61c",
+   "es": "Especial Nv1_Iri 1.ª vez{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "8e7a410a",
+   "es": "¡Hoy vengo de compras!{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "1f513adb",
+   "es": "...Mi suegra se pasa\ntodo el día al teléfono.{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "60b58020",
+   "es": "Es muy alegre, pero lo\nde la aspiradora, nada...{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "6c6e733a",
+   "es": "Ay, ya me he desahogado.\nPerdona. ¿Tienes ropa\ninterior?{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "8a92a167",
+   "es": "Especial Nv1_Iri 2.ª vez{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "c9d5eafb",
+   "es": "He salido a por la\ncena y aquí estoy.{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "27826696",
+   "es": "Mi suegra come de todo, pero\nquiere su {1B}C9ichiju-sansai{1B}C1{1B}h0207.{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "527dfb20",
+   "es": "Uf, no sé qué\ncocinar.{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "28f78db5",
+   "es": "Siempre acabo contándote\nmis penas, jefa...{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "9d83be34",
+   "es": "¿Me enseñas\nalgún top?{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "fc44447f",
+   "es": "Especial Nv1_Chie 1.ª vez{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "30d6c160",
+   "es": "Qué raro que\nme atienda %s...{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "d0fe88c4",
+   "es": "¡Y de mi clase!{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "875b5052",
+   "es": "¿Tienes una sudadera {1B}C9casual{1B}C1{1B}h0272\npara ir a la {1B}C9Academia{1B}C1{1B}h0001?{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "7769b437",
+   "es": "Especial Nv1_Chie 2.ª vez{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "e10a57cb",
+   "es": "Oye, Naomi siempre\nestá muy pendiente\nde Leo, ¿no?{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "1126bf05",
+   "es": "¿Le gusta?{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "e08184a0",
+   "es": "¡Es que Leo es\nguapísimo!{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "ab1a4db0",
+   "es": "¡Ah! ¡Hoy venía a\npor ropa interior!{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "3d699e5d",
+   "es": "Especial Nv1_Hitomi 1.ª vez{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "218f684c",
+   "es": "¿Algún top o algo así?{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "c7e109c3",
+   "es": "Sí,\nahora lo traigo.{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "0bcfa861",
+   "es": "¿Para qué lo\nvas a usar?{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "397e5b5c",
+   "es": "Es que soy\n{1B}C9pastelera{1B}C1{1B}h0208.{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "3172b33b",
+   "es": "Dicen que pronto me\nsacan en una revista.{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "b25640a7",
+   "es": "Especial Nv1_Akiho 1.ª vez{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "b09c5f4d",
+   "es": "Busco ropa interior\ncómoda, informal...{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "c7e109c3",
+   "es": "Sí,\nahora lo traigo.{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "0bcfa861",
+   "es": "¿Para qué lo\nvas a usar?{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "c69a0af8",
+   "es": "Es que acabo de\nmudarme aquí.{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "5f88fcf4",
+   "es": "Ya he cobrado, así que\nquiero ropa interior\ncómoda para el trabajo.{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "4fefe199",
+   "es": "Especial Nv1_Miyu 1.ª vez{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "0d2d02c3",
+   "es": "¡Hola! Hoy libro en el\ncurro y me aburría,\n¡así que de compras!{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "c31885ec",
+   "es": "Y lo tuyo, llevar\nuna tienda, será\ndurísimo, ¿no?{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "a8dacdd2",
+   "es": "Descansa algún día, ¿eh?\nMatarte a trabajar\nes una locura, ¿vale?{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "775a1de3",
+   "es": "En fin. ¿Tienes\nchalecos?{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "265a8e9e",
+   "es": "Especial Nv1_Kaoru 1.ª vez{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "d40ddf06",
+   "es": "Hoy busco una falda\nbonita para salir.{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "c7e109c3",
+   "es": "Sí,\nahora lo traigo.{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "0bcfa861",
+   "es": "¿Para qué lo\nvas a usar?{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "eee646d8",
+   "es": "Me ha invitado a un concierto\nde clásica, y yo nunca\nhe ido a ninguno...{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "1fa7825c",
+   "es": "Que no sea muy llamativa,\nes la primera cita.{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "5df22b80",
+   "es": "Artículos a tu\ngusto.{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "fc09679e",
+   "es": "¿Igual le va\nel estilo\n{1B}C9femenino{1B}C1{1B}h0212?{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "4f5e138d",
+   "es": "Especial Nv1_Kaoru 2.ª vez{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "5c325df2",
+   "es": "Voy a casa de mi\nchico con amigas.\n¿Qué me pongo?{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "d4c36d1b",
+   "es": "Especial Nv1_Hana 1.ª vez{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "6ef681af",
+   "es": "¿Alguna falda mona?{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "c7e109c3",
+   "es": "Sí,\nahora lo traigo.{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "ad6e426a",
+   "es": "¿Eh? ¿No dices nada?\nVenga, escúchame{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "0bcfa861",
+   "es": "¿Para qué lo\nvas a usar?{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "e346b607",
+   "es": "Entre tú y yo, me he\nenamorado de alguien\nde verdad...{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "e254c093",
+   "es": "Es tan guapo que igual\nes demasiado para mí...{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "035741f3",
+   "es": "¡Valor, a declararse!{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "7d88e52f",
+   "es": "Especial Nv1_Hana 2.ª vez{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "58998b41",
+   "es": "¡¡Jefa, me han rechazado!!\n¡Jin me ha dicho que no!\n¡Que solo piensa en currar!{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "806940cf",
+   "es": "Ay... Cada vez que lo veía\nen el banco, el corazón\nme iba a mil... Qué pena...{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "9ad574cd",
+   "es": "Bueno, a mejorar como mujer\nse ha dicho, ¿no?\n¡Un peto para mí!{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "b935e094",
+   "es": "Especial Nv1_Coco 1.ª vez{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "55d5d249",
+   "es": "¿Tienes vestidos que\nluzcan en el escenario?{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "c7e109c3",
+   "es": "Sí,\nahora lo traigo.{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "0bcfa861",
+   "es": "¿Para qué lo\nvas a usar?{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "d76ce7d0",
+   "es": "Pronto tengo una prueba\npara ser idol{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "7c295ad0",
+   "es": "¡Quiero algo mono y con\nvolantes, como {1B}C9AK84B{1B}C1{1B}h0209!{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "9c28ac50",
+   "es": "Especial Nv1_Holly 1.ª vez{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "5bd99eb8",
+   "es": "...Eh... Las faldas...\nNo sé cuál elegir...{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "c7e109c3",
+   "es": "Sí,\nahora lo traigo.{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "0bcfa861",
+   "es": "¿Para qué lo\nvas a usar?{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "b708a056",
+   "es": "Mi amiga dice que la próxima\nvez suba mi foto a mi\n{1B}C9blog{1B}C1{1B}h0251...{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "056f7648",
+   "es": "Venía a... a comprar\nuna falda...{05}{05}{05}"
+  }
+ ]
+}

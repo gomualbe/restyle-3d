@@ -1,0 +1,435 @@
+{
+ "file": "msgsec169.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "edad0e50",
+   "fr": "Special Service Lv3_Mirei 1st{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "0321a540",
+   "fr": "Oh... Élégant.\nJ'en prends un.{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "b5c73460",
+   "fr": "...Nul, c'est le mien\nJe m'en vais.{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "43149439",
+   "fr": "...Pas grand-chose.\nJe m'en vais.{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "0d4c947c",
+   "fr": "Special Service Lv3_Mirei 2nd{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "86865471",
+   "fr": "Ravissant.\nJe l'achète.\nRemerciez-moi.{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "b08bbde3",
+   "fr": "...Décevant.\nJ'ai pareil.\nJe m'en vais.{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "52bc8bcd",
+   "fr": "Décevant.\nJe m'en vais.{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "9492f405",
+   "fr": "Special Service Lv3_Ruri 1st{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "a172efbf",
+   "fr": "...C'est bien, je\ncrois. Merci.{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "a762b975",
+   "fr": "...J'ai le même, on dirait,\npuis-je refuser ?{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "e4a24fd8",
+   "fr": "...Puis-je refuser ?{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "bcb53597",
+   "fr": "Special Service Lv3_Ruri 2nd{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "90aa35c4",
+   "fr": "Oh, celui-ci...\nIl me plaît bien.{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "8e1b0085",
+   "fr": "...J'ai pareil.\nJe cherche dans\nd'autres boutiques ?{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "2380515c",
+   "fr": "...Je cherche dans\nd'autres boutiques ?{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "3bf80214",
+   "fr": "Special Service Lv3_Noriko 1st{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "5e67b859",
+   "fr": "Ah !\nRavissant !{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "065dbabb",
+   "fr": "...C'est comme\nle mien.{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "5a2454de",
+   "fr": "...Ça ne me\nva pas, je crois.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "e86031d0",
+   "fr": "Special Service Lv3_Noriko 2nd{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "1ac016c2",
+   "fr": "Héhé, avec ça\nje gagne !{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "c30b407e",
+   "fr": "C'est comme le mien...\nJe voulais quelque chose\nque je n'ai pas...{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "3c5acd09",
+   "fr": "Trouvez-moi plutôt quelque\nchose de mieux.{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "1a641140",
+   "fr": "Special Service Lv3_Sara 1st{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "03da70a4",
+   "fr": "Oui, je le prends.{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "ba7607e4",
+   "fr": "...Je l'ai déjà.{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "896a420c",
+   "fr": "...Pas mon style.{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "258e6af8",
+   "fr": "Special Service Lv3_Sara 2nd{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "911fe3ea",
+   "fr": "Oui. Je le\nrejoindrai avec ça.{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "50e3fcc6",
+   "fr": "...Ça ne va pas.\nC'est le mien !{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "41662d61",
+   "fr": "...Ça ne va pas.{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "e86699b7",
+   "fr": "Special Service Lv3_Neon 1st{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "ed02f62b",
+   "fr": "Trop stylé !\nJe le prends.{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "2e731885",
+   "fr": "C'est le même\nque le mien...{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "2ae4eb3c",
+   "fr": "Ce n'est pas trop mon style...{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "adcc590b",
+   "fr": "Special Service Lv3_Neon 2nd{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "90faa572",
+   "fr": "J'adore ce genre de truc !\nTu t'y connais, patronne !{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "1c900e31",
+   "fr": "Je passe,\nc'est comme le mien...{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "769c465a",
+   "fr": "Je passe.{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "ad322798",
+   "fr": "Special Service Lv3_Hitomi 2nd{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "5fe67c2c",
+   "fr": "Ça a l'air parfait !{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "98b18061",
+   "fr": "C'est comme le mien !\nChoisis sérieusement !{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "5f389f0d",
+   "fr": "Ah, choisis\nsérieusement !{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "9c50e676",
+   "fr": "Special Service Lv3_Tamaki 2nd{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "5447838c",
+   "fr": "Waouh... Joli.\nJe le prends.{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "44211a2b",
+   "fr": "Hmm, j'ai déjà ça...\nPas aujourd'hui.{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "e1926f3a",
+   "fr": "Ah, c'est un peu...\nPas aujourd'hui.{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "7e8daded",
+   "fr": "Special Service Lv3_Manami 2nd{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "b5aaf04f",
+   "fr": "L'idéal !\nJe le prends.{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "41c89098",
+   "fr": "J'en ai déjà un...{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "2f4d063d",
+   "fr": "Bizarre, ça ne\nme va pas bien...{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "79f09ce3",
+   "fr": "Special Service Lv4_Ange 1st{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "9cec244a",
+   "fr": "J'achète.{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "0bba65cc",
+   "fr": "Oh, je l'ai déjà...{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "7bb8fda1",
+   "fr": "Peu de bon choix\ndans ce stock...{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "3df07fce",
+   "fr": "Special Service Lv4_Yoshino 1st{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "f4016983",
+   "fr": "Oh, de jolis hauts ! À ce\nprix, j'en prendrais\ndeux comme ça.{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "649eca44",
+   "fr": "J'en ai un, évidemment...\nJ'en aurais pris deux\nen trouvant un bon haut.{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "715facde",
+   "fr": "Hmm, je n'aime pas trop.\nJ'en aurais pris deux\nen trouvant un bon haut.{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "bbcc6c9a",
+   "fr": "Mon mari est devenu\nchef, c'est dur,\nmais on est riches...{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "4c449d83",
+   "fr": "Bon, je reviendrai.{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "e9d0c31b",
+   "fr": "Hé, patronne, tu\nsais ? C'est un chef !{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "f9bb6e08",
+   "fr": "Femme d'un caïd, hein ?\nElle chipote, ça fait peur !{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "4dfa70d8",
+   "fr": "Special Service Lv4_Yoshino 2nd{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "b4e551cf",
+   "fr": "J'aime !{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "4fddb68e",
+   "fr": "J'en ai déjà un,\npas besoin.{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "8a164350",
+   "fr": "Pas mon goût...\nDommage.{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "22438872",
+   "fr": "Special Service Lv4_Yoshino 3rd{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "ba08c06b",
+   "fr": "Joli... Je le prends.{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "a7142ba8",
+   "fr": "J'en ai déjà un,\npas besoin...{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "37d5f242",
+   "fr": "Pas mon goût...\nDommage, mais\nje passe.{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "4848d0ac",
+   "fr": "Special Service Lv4_Kanoko 1st{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "e861e508",
+   "fr": "Tu fais du bon boulot, hein ?\nMerci beaucoup !{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "3b2f9750",
+   "fr": "J'ai pareil...\nPas aujourd'hui.{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "631cee9d",
+   "fr": "Pas mon image...\nPas aujourd'hui.{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "c281bc90",
+   "fr": "Special Service Lv4_Kanoko 2nd{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "a68f4940",
+   "fr": "Waouh, c'est amusant ! Le\nshopping devrait être ça !{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "264f610d",
+   "fr": "J'ai pareil...\nJe rentre.{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "620a4336",
+   "fr": "Je ne peux pas\nporter ça ! Apprends\nles goûts des gens.{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "3536bd79",
+   "fr": "Special Service Lv4_Kanoko 3rd{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "1b8eeeaa",
+   "fr": "Oui, voilà !\nTu as compris\nmes goûts !{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "d3ca9a8d",
+   "fr": "En pleine crise, des\nboutiques qui brillent comme\nça sont indispensables !{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "de85a75d",
+   "fr": "Je viendrai plus souvent ! Les\nfemmes débordent d'énergie,\npas vrai !{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "fa33c26d",
+   "fr": "J'ai pareil...{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "8030119b",
+   "fr": "Non, non...\nTu as encore à apprendre.{05}{05}{05}"
+  }
+ ]
+}

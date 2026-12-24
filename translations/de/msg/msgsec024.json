@@ -1,0 +1,570 @@
+{
+ "file": "msgsec024.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "e95410f5",
+   "de": "[Mode 1]\nGrundlagen und\nAllgemeinwissen der Mode{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "356dc6a9",
+   "de": "[Mode 2]\nLerne die verschiedenen\nModestile kennen{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "110ee027",
+   "de": "[Mode 3]\nAlles über die Grundlagen\nder Farbe in der Mode{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "0254469c",
+   "de": "[Modebranche 1]\nLadengrundlagen und wichtige\nBegriffe für die Arbeit in\nder Modebranche{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "d369b57c",
+   "de": "[Modebranche 2]\nGrundlagen des Modebusiness\nfür die Arbeit in der\nModebranche{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "fe9cb630",
+   "de": "[Modebranche 3]\nGrundwissen über Trends\nfür die Arbeit in der\nModebranche{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "0f2ff5d8",
+   "de": "[Inhaberin 1]\nGrundlagen für die\nLadeninhaberin.{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "caf6e706",
+   "de": "[Inhaberin 2]\nDer Alltag einer\nLadeninhaberin.{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "01671f30",
+   "de": "[Inhaberin 3]\nEinstieg für Inhaberinnen:\nWerbegrundlagen, die den\nUmsatz steigern{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "8fff8889",
+   "de": "[Farbkombination 1]\nGrundlagen der Farbe,\neinem der wichtigsten\nElemente der Mode{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "162d171d",
+   "de": "[Farbkombination 2]\nFarbtrends in der Mode\nund Grundlagen der\nFarbkombination{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "6f161893",
+   "de": "[Modeartikel 1]\nModeartikel wie Röcke\nund Leggings, die in\nder Branche vorkommen{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "e1fe7d26",
+   "de": "[Modeartikel 2]\nModeartikel wie Tops\nund Kleider, die in\nder Branche vorkommen{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "0991f891",
+   "de": "[Modeartikel 3]\nÜbliche Modematerialien\nwie Seide und\nKaschmir{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "b5b0a6a3",
+   "de": "[Modewissen 1]\nSpannendes rund um Mode,\netwa woher \"Dress Shirt\"\nstammt{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "8177505f",
+   "de": "[Modewissen 2]\nSpannendes rund um Mode,\netwa der Ursprung bekannter\nModebegriffe{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "97ba5fcf",
+   "de": "[Wirtschaft 1]\nGrundbegriffe der\nWirtschaft klar erklärt,\nnützlich fürs Geschäft{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "6a3e9219",
+   "de": "[Wirtschaft 2]\nAktien einfach erklärt, damit\nes im Geschäft nie hakt.{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "b32b5f2b",
+   "de": "[Wirtschaft 3]\nWie das Geld durch die\nWelt fließt, verständlich\nerklärt{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "d135aa15",
+   "de": "[Finanzen leicht]\nWas genau ist Finanzierung?\nEin Leitfaden für\nEinsteiger{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "e8c957f8",
+   "de": "[Business 1]\nWichtige Grundbegriffe\nfür Erfolg in der\nGeschäftswelt{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "42eb027b",
+   "de": "[Business 2]\nBegriffe wie Marketing-\nregeln, die im Geschäft\nhelfen{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "d4b7647f",
+   "de": "[Jahresbericht]\nWas ist dieses wichtige\nGeschäftsdokument?\nFür Einsteiger erklärt{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "5df7d19a",
+   "de": "[Abschlussbegriffe]\nGrundlagen der Berichte,\ndie jeder Geschäftsmensch\nkennen sollte{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "33b57bfa",
+   "de": "[Bilanz 1]\nGrundlagen der Bilanz,\neines der wichtigsten\nAbschlussberichte{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "9cb3cf02",
+   "de": "[Bilanz 2]\nEin Blick in die Bilanz:\nAktiva und Passiva\neinfach erklärt{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "0ed7ec50",
+   "de": "[GuV-Rechnung 1]\nDie Gewinn- und Verlust-\nrechnung, ein wichtiger\nBericht, einfach erklärt{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "81709646",
+   "de": "[GuV-Rechnung 2]\nWas die Gewinne in der\nGewinn- und Verlust-\nrechnung bedeuten{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "5f6af999",
+   "de": "[GuV-Rechnung 3]\nDer Betriebsgewinn, einer\nder fünf Gewinne in der\nGuV-Rechnung{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "7c5510ab",
+   "de": "[GuV-Rechnung 4]\nRohertrag und\nBetriebsgewinn\nnoch besser verstehen{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "b36f835d",
+   "de": "[GuV-Rechnung 5]\nDie drei übrigen Gewinne\nder GuV-Rechnung kurz\nerklärt{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "119d36f8",
+   "de": "[Kapitalfluss]\nGrundlagen der Kapitalfluss-\nrechnung, dein Trumpf\ngegen die Pleite{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "5b581275",
+   "de": "[Westliche Küche 1]\nRichtiger Umgang mit\nMesser und Gabel und\nTischbenimm{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "3fb13b1d",
+   "de": "[Westliche Küche 2]\nTischmanieren und\nEtikette für das\nEssen im Restaurant{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "afe4ad79",
+   "de": "[Westliche Küche 3]\nTischsitten und Spannendes\nüber die westliche\nKüche{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "6b9c3804",
+   "de": "[Westliche Küche 4]\nWeinbegriffe und die\nwichtigsten Regeln\nbeim Weintrinken{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "473a6e06",
+   "de": "[Benimm 1]\nGrundregeln wie anmutiges\nGehen und richtiges\nVerbeugen{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "04701af6",
+   "de": "[Benimm 2]\nBusinessknigge: Visiten-\nkarten tauschen und\nHöflichkeitsformen{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "b17a85e3",
+   "de": "[Japanische Küche 1]\nGrundregeln und Begriffe,\netwa der Umgang mit\nStäbchen und Schalen{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "0be5df80",
+   "de": "[Japanische Küche 2]\nFehler mit Stäbchen\nbeim japanischen Essen,\nmit Beispielen{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "9ce897c0",
+   "de": "[Japanische Küche 3]\nGrundregeln, um japanische\nGerichte richtig zu\ngenießen{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "e4783b34",
+   "de": "[Japanische Küche 4]\nTraditionelle Gerichte und\nFachbegriffe der japanischen\nKüche{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "552d484e",
+   "de": "[Sitzordnung innen]\nWo man in Räumen\nrichtig sitzt{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "0cb7743d",
+   "de": "[Plätze unterwegs]\nSitzregeln in Zug,\nFlugzeug usw.{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "b8fe87e3",
+   "de": "[Sitzordnung im Job]\nSitzregeln in Empfangs-\nund Konferenzräumen,\nim Aufzug und mehr{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "f077d155",
+   "de": "[Chinesische Küche 1]\nGrundregeln und Begriffe,\netwa zu Drehplatte und\nSuppenlöffel{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "a6693565",
+   "de": "[Chinesische Küche 2]\nTabus beim chinesischen\nEssen und Eigenheiten der\nRegionalküchen{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "62e6da53",
+   "de": "[Zeremonien]\nRichtiges Verhalten und\nKleidung bei Hochzeiten,\nTrauerfeiern und mehr{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "1a6d1f40",
+   "de": "Diese Stunde ist noch\nnicht verfügbar{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "23d1af65",
+   "de": "Diese Stunde kommt nicht in der\nPrüfung dran {05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "5b207e5f",
+   "de": "Stunde besuchen?\n{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "1deaf13f",
+   "de": "Vor dem Test zur Vorlesung?{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "1afe037d",
+   "de": "Richtig!{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "e06d12c1",
+   "de": "Ausgezeichnet!{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "b020a295",
+   "de": "Wunderbar...{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "67a95d64",
+   "de": "Weiter so{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "c54d0c8f",
+   "de": "Eine Musterschülerin{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "23290c09",
+   "de": "Schön, wie Sie wachsen!{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "628127aa",
+   "de": "Ja!{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "8efa2035",
+   "de": "OK{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "d829a853",
+   "de": "Falsch!{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "e68efbba",
+   "de": "Hast du zugehört?{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "54277707",
+   "de": "Wie schade.{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "e03c3e52",
+   "de": "Zeit zu wiederholen.{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "9e12e622",
+   "de": "Hm... Sind Sie sich da\nwirklich sicher?{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "0b113ae5",
+   "de": "Mode 1{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "6d1394fc",
+   "de": "Mode 2{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "bfdb9669",
+   "de": "Mode 3{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "dee46f11",
+   "de": "Branche 1{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "ff4ebcab",
+   "de": "Branche 2{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "27ddd389",
+   "de": "Branche 3{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "49e0a0d2",
+   "de": "Inhaberin 1{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "10cdea5c",
+   "de": "Inhaberin 2{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "a6c6ac86",
+   "de": "Inhaberin 3{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "1dc3342a",
+   "de": "Farbkombination 1{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "6caebd50",
+   "de": "Farbkombination 2{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "6db1d858",
+   "de": "Modeartikel 1{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "3b4883dc",
+   "de": "Modeartikel 2{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "8c0be783",
+   "de": "Modeartikel 3{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "7c8c2b80",
+   "de": "Modewissen 1{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "4b933483",
+   "de": "Modewissen 2{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "6c00d8d6",
+   "de": "Wirtschaft 1{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "eb35592f",
+   "de": "Wirtschaft 2{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "45579e5a",
+   "de": "Wirtschaft 3{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "13916bf0",
+   "de": "Finanzen leicht{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "30bf3f5a",
+   "de": "Business 1{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "fdd73c88",
+   "de": "Business 2{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "ce8a1059",
+   "de": "Jahresbericht{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "91c648b0",
+   "de": "Abschlussbegriffe{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "e36b1a88",
+   "de": "Bilanz 1{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "a33716a6",
+   "de": "Bilanz 2{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "5aa4cd33",
+   "de": "GuV-Rechnung 1{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "7002620d",
+   "de": "GuV-Rechnung 2{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "d8b95ad2",
+   "de": "GuV-Rechnung 3{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "3b5c42a6",
+   "de": "GuV-Rechnung 4{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "b29d6274",
+   "de": "GuV-Rechnung 5{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "8c99f4e0",
+   "de": "Kapitalflussrechnung{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "c95282a1",
+   "de": "Tischmanieren 1{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "33620fae",
+   "de": "Tischmanieren 2{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "837b8c61",
+   "de": "Tischmanieren 3{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "3339de5c",
+   "de": "Westl. Manieren 4{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "2c264501",
+   "de": "Benimm 1{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "32fd6432",
+   "de": "Benimm 2{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "a1ac4061",
+   "de": "Essmanieren 1{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "54580e30",
+   "de": "Essmanieren 2{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "8363b6d6",
+   "de": "Essmanieren 3{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "0a8986ab",
+   "de": "Essmanieren 4{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "b1107a79",
+   "de": "Sitzordnung{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "4ffed13d",
+   "de": "Sitzen im Auto{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "c1cff0d1",
+   "de": "Sitzordnung im Job{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "6fb86f74",
+   "de": "Chinesische Manieren 1{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "13576041",
+   "de": "Chinesische Manieren 2{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "5ba3355c",
+   "de": "Zeremonien{05}{05}{05}"
+  }
+ ]
+}

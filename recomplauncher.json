@@ -21,7 +21,7 @@
     "program": ["python/python.exe", "FabStyle.app/Contents/Resources/python/bin/python3.13", "python/bin/python3.13"],
     "args": ["-I", "-m", "fabstyle_tools.build", "prepare", "--rom", "{input:game}", "--data", "{data}"],
     "label": "Checking your copy and setting up the game",
-    "done": ["{data}/prepared-0.4.1"],
+    "done": ["{data}/prepared-0.4.5"],
     "options": [
       {
         "id": "english",
@@ -34,12 +34,52 @@
         }
       },
       {
+        "id": "german",
+        "label": "Deutsche Übersetzung (enthalten, kein Download)",
+        "args": ["--language", "de"],
+        "note": "Wähle nur eine Sprache. Kostenloses Projekt: ko-fi.com/gomualbe",
+        "license": {
+          "name": "restyle-3d German text (MIT)",
+          "url": "https://github.com/gomualbe/restyle-3d"
+        }
+      },
+      {
+        "id": "spanish",
+        "label": "Traducción al español (incluida, sin descargas)",
+        "args": ["--language", "es"],
+        "note": "Elige un solo idioma. Proyecto gratuito: ko-fi.com/gomualbe",
+        "license": {
+          "name": "restyle-3d Spanish text (MIT)",
+          "url": "https://github.com/gomualbe/restyle-3d"
+        }
+      },
+      {
+        "id": "french",
+        "label": "Traduction française (incluse, rien à télécharger)",
+        "args": ["--language", "fr"],
+        "note": "Choisis une seule langue. Projet gratuit : ko-fi.com/gomualbe",
+        "license": {
+          "name": "restyle-3d French text (MIT)",
+          "url": "https://github.com/gomualbe/restyle-3d"
+        }
+      },
+      {
         "id": "italian",
         "label": "Traduzione italiana (inclusa, niente da scaricare)",
         "args": ["--language", "it"],
-        "note": "Se scegli anche l'inglese, vale l'italiano. Progetto gratuito: ko-fi.com/gomualbe",
+        "note": "Scegli una sola lingua. Progetto gratuito: ko-fi.com/gomualbe",
         "license": {
           "name": "restyle-3d Italian text (MIT)",
+          "url": "https://github.com/gomualbe/restyle-3d"
+        }
+      },
+      {
+        "id": "portuguese",
+        "label": "Tradução em português do Brasil (incluída, sem downloads)",
+        "args": ["--language", "pt"],
+        "note": "Escolha só um idioma. Projeto gratuito: ko-fi.com/gomualbe",
+        "license": {
+          "name": "restyle-3d Portuguese text (MIT)",
           "url": "https://github.com/gomualbe/restyle-3d"
         }
       }

@@ -1,0 +1,690 @@
+{
+ "file": "msgsec178.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "8286cad5",
+   "fr": "Rencontre Yumiko{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "f4d93140",
+   "fr": "Rivaliser avec une\nboutique si proche...\nJ'ai été négligente.{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "ec9fadb4",
+   "fr": "Sans Arisa, je\nrespire, mais là,\nsous mon nez.{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "606eb44d",
+   "fr": "Yumiko pourrait\nnous couler.{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "c3d5bb5c",
+   "fr": "Je gagnerai !{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "a970459d",
+   "fr": "Regard noir sur\nla boutique,\npuis départ.{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "f8f8403c",
+   "fr": "Yumiko Shima, tu sais, c'est\nla gérante de \"U&A\".{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "349b454f",
+   "fr": "Il paraît que c'est une\nboutique en vogue...\nOn ne peut pas perdre...{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "33d9b082",
+   "fr": "Rival Generic 1-V{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "7990644f",
+   "fr": "Pardon, connaissez-vous la\n{1B}C9gérante{1B}C1{1B}h0005 de \"%s\" ?{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "912e55b8",
+   "fr": "J'ai dit que j'étais la\n{1B}C9gérante{1B}C6{1B}h0005 de la boutique.{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "68ad3c90",
+   "fr": "Hein ? C'est toi,\nla {1B}C9gérante{1B}C1{1B}h0005 ?{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "b8d6c580",
+   "fr": "Hmm, gros souci...\nPas bon pour notre\nrepérage...{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "1f9e0730",
+   "fr": "Oh, je ne me suis pas\nprésentée. Elizabeth Garland.\nAppelle-moi Betty !{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "6bce4524",
+   "fr": "Je tiens une boutique, \"V\",\ncomme {1B}C9gérante{1B}C1{1B}h0005, tu sais.{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "df6b039a",
+   "fr": "Prix : {1B}C9Bronze Award{1B}C1{1B}h0020\nJe le veux tant...\nAlors...{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "153c7134",
+   "fr": "On ne perdra pas face\naux rivales. Tous les\ncoups pour gagner !{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "202cab45",
+   "fr": "Enfin, reste gentille\navec moi, OK !\nÀ la prochaine !{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "07f1d7a4",
+   "fr": "Rival Generic Lv 2{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "cd9a3e1f",
+   "fr": "C'est toi, %s\nde \"%s\" ? Moi,\nc'est Tsubasa de Sirius.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "0343cd91",
+   "fr": "Donc tu es jeune.{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "0b5a3291",
+   "fr": "On vise le {1B}C9Silver Award{1B}C1{1B}h0022,\ndonc on sera dures avec toi.\nSalut !{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "89a8abc3",
+   "fr": "Rival Generic 3{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "1f8b75aa",
+   "fr": "Pardon, vous êtes la\n{1B}C9gérante{1B}C1{1B}h0005 de \"%s\"...\n%s%s ?{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "7150bdc0",
+   "fr": "Oh, tu es bien plus\nsimple que prévu...{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "a1f8317c",
+   "fr": "Dis, %s ?\nGérer une classe de niveau 3\nte dépasse sûrement ?{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "3fe164fb",
+   "fr": "Un dicton dit de rester à\nsa place, ma chère, nos\nclientes diffèrent.{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "0a2c5c1d",
+   "fr": "Ohohoho.\nJe suis Luna.{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "7b449dd2",
+   "fr": "Ma famille tient un commerce\nde kimonos depuis l'ère Edo.{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "10930b98",
+   "fr": "À présent, nous tenons des\n{1B}C9concept store{1B}C1{1B}h0092s partout.\nSouviens-toi de moi.{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "793bbc15",
+   "fr": "Rival Generic 4{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "a3e7aefc",
+   "fr": "Bonjour, coucou.\nC'est toi,\n%s de \"%s\" ?{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "877fb3e3",
+   "fr": "On m'a vanté ton beau travail\nde l'an dernier.\nTu es une star, dit-on.{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "05febf5d",
+   "fr": "Oui... \"G-Fashion\",\nquel dommage,\nn'est-ce pas ?{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "c4b2e11a",
+   "fr": "De grandes fleurs\naplaties, héhé.{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "d4e731ea",
+   "fr": "Au travail...{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "aad0af9c",
+   "fr": "Cette année, \"%s\"\nvise le\nPlatinum Award ?{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "ad4746b7",
+   "fr": "Oui, bien sûr.{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "f9d9f258",
+   "fr": "Hoho, j'ai peur, j'ai peur.\nLes jeunes n'ont peur de rien,\nmais...{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "d13dfe86",
+   "fr": "Non, pas du tout...{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "d0baf5df",
+   "fr": "Hmm, tu es un peu\nmaligne, finalement.{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "320b78ea",
+   "fr": "Alors, je vais te\ndire une bonne chose.{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "e6b9318a",
+   "fr": "Cette année, on bat \"Belfam\".\nC'est décidé, notre \"Zaida\"\nraflera le grand prix !{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "cb62431d",
+   "fr": "En {1B}C9première fois{1B}C1{1B}h0073,\nmieux vaut se taire,\nou gare à toi.{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "c4067919",
+   "fr": "Te voilà prévenue,\nalors, amies ?{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "793bbc15",
+   "fr": "Rival Generic 4{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "487ece30",
+   "fr": "Un homme parle devant\nla boutique.{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "3482138c",
+   "fr": "-Non, il ira à la\nréunion en voiture.{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "885e17a4",
+   "fr": "...Oh.{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "800ac15a",
+   "fr": "Oh là là...\nLa {1B}C9gérante{1B}C1{1B}h0005 de \"%s\".\nEnchanté.{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "b95d65e1",
+   "fr": "Je suis George Rogers.\nJe tiens une boutique,\n\"Belfam\".{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "2072ff67",
+   "fr": "Je ne pensais pas rivaliser\navec une si mignonne\n{1B}C9gérante{1B}C1{1B}h0005, mais...{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "b2e55563",
+   "fr": "Allez, sois\nindulgente. Prends\nsoin de toi.{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "cb1222c4",
+   "fr": "Oh là là...\nLa {1B}C9gérante{1B}C1{1B}h0005 de \"%s\",\n%s, ça va ?{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "16417f18",
+   "fr": "Je ne pensais pas devoir\nt'affronter, mais...\nSois indulgente.{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "e0155fa5",
+   "fr": "Oh, je ne te l'ai pas dit,\nje tiens aussi une\n{1B}C9boutique de mode{1B}C1{1B}h0019.{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "642ff666",
+   "fr": "Elle s'appelle\nBelfam. Retiens-moi.{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "d82fb854",
+   "fr": "À plus.\nBon vent !{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "909d50a0",
+   "fr": "Story_Goal Check 1{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "6d73b8dc",
+   "fr": "Hé, la course au\n{1B}C9Business Award{1B}C1{1B}h0002\ntouche à sa fin, non ?{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "5748ca83",
+   "fr": "Pour l'instant, où\nen est l'objectif de\nventes de \"%s\"... ?{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "5ffe8f55",
+   "fr": "Oui ! Ça marche,\ngarde ce rythme,\net ça ira !{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "973a658f",
+   "fr": "Pas terrible ?\nHmm...{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "89b4568c",
+   "fr": "Mais ça ira. Aller\ndans plein d'endroits\ncompte aussi...{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "627eeff2",
+   "fr": "Si tu rates souvent tes buts,\nconcentre-toi sur ta\nboutique, d'accord ?{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "d64096d8",
+   "fr": "Plus que 4 mois,\ncontinue à bosser,\nje te soutiens !{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "e4beb5df",
+   "fr": "Story_Goal Check 2{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "a105d7a5",
+   "fr": "Hé, %s\nAvec le {1B}C9Business Award{1B}C1{1B}h0002 qui\narrive, tout le monde fonce.{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "e69a00ff",
+   "fr": "\"%s\" atteint-elle\nl'objectif de\nventes... ?{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "96c808c3",
+   "fr": "Oh, tu travailles dur. Continue\nainsi, et tu seras une candidate\nau {1B}C9Silver Award{1B}C1{1B}h0022.{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "34629cb4",
+   "fr": "...Les chiffres sont\nbas, on dirait.{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "0e06c7ce",
+   "fr": "Mais tu peux te rattraper.\nPasse plus souvent à la\nboutique.{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "80623e95",
+   "fr": "Je suis avec toi.\nÇa ira.{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "f3d106db",
+   "fr": "Story_Goal Check 3{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "6ae7f89d",
+   "fr": "Bonjour,\noù en es-tu pour le\n{1B}C9Business Award{1B}C1{1B}h0002 ?{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "af2f7acf",
+   "fr": "Je viens voir où en est\nl'objectif de ventes\nde \"%s\". Voyons...{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "c08289d8",
+   "fr": "Waouh, bons chiffres ! En gardant\nce cap, tu seras une candidate au\n{1B}C9Gold Award{1B}C1{1B}h0023.{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "591d6e2a",
+   "fr": "...Objectif pas encore atteint,\nle vrai test arrive.{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "b9a26953",
+   "fr": "Ça ira.\nVa à la boutique,\net gère bien.{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "f08209cb",
+   "fr": "On y est presque, alors\nfonçons jusqu'aux résultats !{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "5b95ccf8",
+   "fr": "Story_Goal Check 4{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "b3d5878b",
+   "fr": "Bonjour,\nle {1B}C9Business Award{1B}C1{1B}h0002 n'est\nplus que dans 4 mois.{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "4d272bae",
+   "fr": "Où en est \"%s\" pour\nl'objectif de ventes ?\nVoyons... Hmm.{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "4b3511cc",
+   "fr": "Oui, tu travailles si dur. À ce\nrythme, tu seras sûrement\ncandidate au {1B}C9Platinum Award{1B}C1{1B}h0003.{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "81b7dc96",
+   "fr": "...Hmm, pas encore,\npourtant.{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "55887a77",
+   "fr": "Il te reste 4 mois.\nJe crois en toi, tu as\ntant travaillé.{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "81007a9a",
+   "fr": "Allez, le {1B}C9Platinum Award{1B}C1{1B}h0003\nest en vue. Donnons tout,\n%s.{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "21110a66",
+   "fr": "Tutorial_Promo acquired{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "f42123b4",
+   "fr": "Coucou, %s\nTu bosses dur.{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "8dbf328d",
+   "fr": "La remise du prix approche... Les\nrivales font-elles une\n{1B}C9promotion{1B}C1{1B}h0071 ?{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "1b6eecd4",
+   "fr": "%s, tu veux aussi trouver\nune nouvelle méthode de\n{1B}C9promotion{1B}C1{1B}h0071, non ?{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "a6fb0784",
+   "fr": "Affine tes connaissances...\nEt fréquente des gens\nd'autres milieux.{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "a374f090",
+   "fr": "Quand le café est animé, c'est\nl'occasion d'apprendre des\nméthodes de {1B}C9promotion{1B}C6{1B}h0071.{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "92a89f7d",
+   "fr": "Info d'un homme :\ninfos de {1B}C9promotion{1B}C6{1B}h0071\nDonnées des hommes mises à jour.{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "5d1117f3",
+   "fr": "Objectif atteint{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "86f6654e",
+   "fr": "Coucou, patronne ! Objectif du\nsemestre atteint !{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "98eb3cab",
+   "fr": "Génial !\nGarde ce rythme au\nsecond semestre !{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "ffb8a4be",
+   "fr": "Waouh, l'objectif du semestre\nsi vite, je suis fier d'être\nton chargé de {1B}C9prêt{1B}C1{1B}h0004 !{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "28547411",
+   "fr": "J'avertis le\nchef d'agence.{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "5d1117f3",
+   "fr": "Objectif atteint{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "86f6654e",
+   "fr": "Coucou, patronne ! Objectif du\nsemestre atteint !{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "98eb3cab",
+   "fr": "Génial !\nGarde ce rythme au\nsecond semestre !{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "ffb8a4be",
+   "fr": "Waouh, l'objectif du semestre\nsi vite, je suis fier d'être\nton chargé de {1B}C9prêt{1B}C1{1B}h0004 !{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "28547411",
+   "fr": "J'avertis le\nchef d'agence.{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "5d1117f3",
+   "fr": "Objectif atteint{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "86f6654e",
+   "fr": "Coucou, patronne ! Objectif du\nsemestre atteint !{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "98eb3cab",
+   "fr": "Génial !\nGarde ce rythme au\nsecond semestre !{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "ffb8a4be",
+   "fr": "Waouh, l'objectif du semestre\nsi vite, je suis fier d'être\nton chargé de {1B}C9prêt{1B}C1{1B}h0004 !{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "28547411",
+   "fr": "J'avertis le\nchef d'agence.{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "5d1117f3",
+   "fr": "Objectif atteint{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "86f6654e",
+   "fr": "Coucou, patronne ! Objectif du\nsemestre atteint !{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "98eb3cab",
+   "fr": "Génial !\nGarde ce rythme au\nsecond semestre !{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "ffb8a4be",
+   "fr": "Waouh, l'objectif du semestre\nsi vite, je suis fier d'être\nton chargé de {1B}C9prêt{1B}C1{1B}h0004 !{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "28547411",
+   "fr": "J'avertis le\nchef d'agence.{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "5d1117f3",
+   "fr": "Objectif atteint{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "9cab4d0e",
+   "fr": "Bravo, patronne ! Objectif du 2e\nsemestre atteint.{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "586ec7dd",
+   "fr": "Waouh, génial !\nAvec ça, tu peux\nviser un prix.{05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "67e14c48",
+   "fr": "Je dirai aussi les efforts de\n%s au directeur d'agence.\nJe suis si content.{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "5e42f10d",
+   "fr": "Reste vigilante pour garder\nta part face aux rivales.\nContinue !{05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "5d1117f3",
+   "fr": "Objectif atteint{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "9cab4d0e",
+   "fr": "Bravo, patronne ! Objectif du 2e\nsemestre atteint.{05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "586ec7dd",
+   "fr": "Waouh, génial !\nAvec ça, tu peux aussi\nviser un prix !{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "67e14c48",
+   "fr": "Je dirai aussi les efforts de\n%s au directeur d'agence.\nJe suis ravi pour toi.{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "5e42f10d",
+   "fr": "Reste vigilante pour garder\nta part face aux rivales.\nContinue !{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "5d1117f3",
+   "fr": "Objectif atteint{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "9cab4d0e",
+   "fr": "Bravo, patronne ! Objectif du 2e\nsemestre atteint.{05}{05}{05}"
+  },
+  {
+   "i": 126,
+   "src": "586ec7dd",
+   "fr": "Waouh, génial !\nAvec ça, tu peux aussi\nviser un prix !{05}{05}{05}"
+  },
+  {
+   "i": 127,
+   "src": "67e14c48",
+   "fr": "Je dirai aussi les efforts de\n%s au directeur d'agence.\nJe suis ravi pour toi.{05}{05}{05}"
+  },
+  {
+   "i": 128,
+   "src": "5e42f10d",
+   "fr": "Reste vigilante pour garder\nta part face aux rivales.\nContinue !{05}{05}{05}"
+  },
+  {
+   "i": 129,
+   "src": "5d1117f3",
+   "fr": "Objectif atteint{05}{05}{05}"
+  },
+  {
+   "i": 130,
+   "src": "9cab4d0e",
+   "fr": "Bravo, patronne ! Objectif du 2e\nsemestre atteint.{05}{05}{05}"
+  },
+  {
+   "i": 131,
+   "src": "586ec7dd",
+   "fr": "Waouh, génial !\nAvec ça, tu peux aussi\nviser un prix !{05}{05}{05}"
+  },
+  {
+   "i": 132,
+   "src": "67e14c48",
+   "fr": "Je dirai aussi les efforts de\n%s au directeur d'agence.\nJe suis ravi pour toi.{05}{05}{05}"
+  },
+  {
+   "i": 133,
+   "src": "5e42f10d",
+   "fr": "Reste vigilante pour garder\nta part face aux rivales.\nContinue !{05}{05}{05}"
+  },
+  {
+   "i": 134,
+   "src": "90d0a52a",
+   "fr": "Shop chapter end{05}{05}{05}"
+  },
+  {
+   "i": 135,
+   "src": "eb0d320f",
+   "fr": "Bientôt les résultats du\n{1B}C9Business Award{1B}C1{1B}h0002,\npas vrai ?{05}{05}{05}"
+  },
+  {
+   "i": 136,
+   "src": "c4e8edfd",
+   "fr": "L'heure H... !\nDonnons tout !{05}{05}{05}"
+  }
+ ]
+}

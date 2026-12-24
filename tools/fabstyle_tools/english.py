@@ -64,6 +64,7 @@ def english_msg(name: str, raw: bytes, strings: list[dict]) -> bytes:
 def build(rom: Path, translations: Path, mods: Path, emit=lambda fraction, message: None,
           language: str = "en") -> None:
     """Write the files in this language for this dump into mods/TITLE; EnglishError when they do not fit."""
+    lang.use(language)
     msgs = [lang.load(p)
             for p in sorted((translations / "msg").glob("*.json"))]
     people = lang.load(translations / "persondata.json")
@@ -141,7 +142,7 @@ def build(rom: Path, translations: Path, mods: Path, emit=lambda fraction, messa
         emit(0.75, "sharpening the font")
         if lang.is_accented(language):
             try:
-                font = fontpack.accented(files[fontpack.FONT_PATH])
+                font = fontpack.accented(files[fontpack.FONT_PATH], language)
             except ValueError as e:
                 raise EnglishError(f"font.g1t: {e}") from e
             (out / "UI").mkdir(parents=True, exist_ok=True)

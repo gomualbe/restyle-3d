@@ -1,0 +1,235 @@
+{
+ "file": "msgsec132.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "f460223d",
+   "pt": "Tutorial_Mapa 1ª vez{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "a31e77a9",
+   "pt": "Experimente o {1B}C9Showcase{1B}C6{1B}h0268\npra comprar roupas\nsó pra você.{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "3ebf8cea",
+   "pt": "Toque 2 vezes num\nlugar pra ir lá.{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "b502454b",
+   "pt": "Tutorial_Sistema turnos{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "7f487287",
+   "pt": "Ei, %s\nComo vai o começo\ncomo {1B}C9dona{1B}C1{1B}h0005?{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "ab881b32",
+   "pt": "Trabalho duro, estudo e\nse cuidar: você é muito\nbatalhadora.{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "bfb897b7",
+   "pt": "Que maravilha!\n{1B}C9Fabuloso{1B}C1{1B}h0006!{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "45f82bc3",
+   "pt": "A partir do mês que vem,\ndê o melhor na\n{1B}C9Academia de Moda{1B}C1{1B}h0018.{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "6ce5d34b",
+   "pt": "A Arisa também foi à {1B}C9Academia{1B}C1{1B}h0001\nUse-a e você crescerá mais\ncomo {1B}C9dona{1B}C1{1B}h0005.{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "da3d6b44",
+   "pt": "No tempo livre, entrar num\nlocal usa 1 ponto de ação.{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "03a99088",
+   "pt": "4 pontos, mês que vem.{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "97b75013",
+   "pt": "Ah, há um café legal\nna praia.\nJá foi lá?{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "9121bf13",
+   "pt": "Vamos ao\ncafé.{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "bdfcda29",
+   "pt": "Academia aberta{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "869e99fb",
+   "pt": "Hoje é a cerimônia de abertura da\n{1B}C9Academia{1B}C6{1B}h0001! Vamos lá!{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "218ec4b3",
+   "pt": "Parque{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "2449a345",
+   "pt": "Chegou um e-mail{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "33f7db32",
+   "pt": "Assunto: Oi!!{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "7308be6a",
+   "pt": "\"Chefe, que tal ir ao\nparque um dia desses\npra espairecer?\"{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "7ae2180f",
+   "pt": "Quando um encontro legal\nestá perto, uma inicial\naparece no local.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "e50f26da",
+   "pt": "Loja PT aberta{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "1b31a563",
+   "pt": "Quando a loja\nbrilhar, vá vender\nlá.{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "20cb4c09",
+   "pt": "Loja forçada_Akira antes{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "2449a345",
+   "pt": "Chegou um e-mail{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "6e857897",
+   "pt": "Assunto: Chefe!!{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "0043989c",
+   "pt": "\"Estou zonza de tanto\ntrabalho... Pode vir\naté a loja?\"{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "30761e8c",
+   "pt": "Vá pra loja.{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "b79fcb07",
+   "pt": "Academia forçada_Leo1 antes{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "2449a345",
+   "pt": "Chegou um e-mail{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "80b9e1fa",
+   "pt": "Assunto: Lembra de mim?{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "35c36663",
+   "pt": "\"É a Naomi, da turma.\nVocê nunca vai à aula,\ntá tudo bem?\"{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "54b3d9e4",
+   "pt": "\"As provas são em julho e\nvocê está encrencada!\"{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "41b58b37",
+   "pt": "Vamos à {1B}C9Academia{1B}C6{1B}h0001{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "d1aa4873",
+   "pt": "Antes do jantar{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "2235da34",
+   "pt": "Convite do Jin{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "896172d1",
+   "pt": "Chamado do Jin{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "40480027",
+   "pt": "Valeu{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "a49e21b4",
+   "pt": "Torcida de verdade{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "24f1b62b",
+   "pt": "Ingresso Mode Festa{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "306cb137",
+   "pt": "Vestido com hamanasu{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "0a18eb69",
+   "pt": "Preocupada{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "ca441afb",
+   "pt": "Reencontro{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "49f84368",
+   "pt": "Chamado do Yves{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "ba3ed0d5",
+   "pt": "Ingresso{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "67262473",
+   "pt": "Yves foi embora, cap. 3 em diante{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "5acc0fa9",
+   "pt": "Clínica Hori{05}{05}{05}"
+  }
+ ]
+}

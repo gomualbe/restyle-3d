@@ -1,0 +1,580 @@
+{
+ "file": "msgsec167.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "94c080db",
+   "pt": "Special Service Lv2_Midori 2nd{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "a20cc392",
+   "pt": "Eu queria muito\nalgo assim!{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "19757568",
+   "pt": "...Ah, igual ao meu.\nVou passar, então.{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "035316eb",
+   "pt": "Não é bem o que\neu queria...{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "7bfe1d4c",
+   "pt": "Special Service Lv2_Sanae 1st{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "0e96a205",
+   "pt": "Adorei!\nPosso levar?{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "1c2c33cb",
+   "pt": "Igual ao meu...?\nVolto outro dia.{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "07394893",
+   "pt": "Vou pensar.\nVolto outro dia.{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "18b862fb",
+   "pt": "Special Service Lv2_Sanae 2nd{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "7ed94706",
+   "pt": "É lindo...\nPosso pagar?{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "1c2c33cb",
+   "pt": "Igual ao meu...?\nVolto outro dia.{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "fe0b182b",
+   "pt": "Hoje vou passar.\nCom licença.{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "d73e543e",
+   "pt": "Special Service Lv2_Natsu 1st{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "607a7c35",
+   "pt": "Ah, é da {1B}C9compradora{1B}C1{1B}h0220!\nMuito maneiro!{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "3e01dbe3",
+   "pt": "Igual ao meu?!\n{1B}C9compradora{1B}C1{1B}h0220!{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "d96f5ad2",
+   "pt": "Meio sem graça.\nVou a outra loja...{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "b35385e9",
+   "pt": "Special Service Lv2_Kana 1st{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "7b31276b",
+   "pt": "Vai ser meu traje\nde batalha. Amei!{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "d5682e74",
+   "pt": "Igual ao meu...\nDesculpa, mas\nhoje não.{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "f937d346",
+   "pt": "Desculpa, mas\nhoje não.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "1dd3f1f2",
+   "pt": "Special Service Lv2_Kana 2nd{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "85e33873",
+   "pt": "Quando uso o que gosto,\nme sinto tão viva...\nMuito obrigada.{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "d5682e74",
+   "pt": "Igual à minha...\nDesculpa, mas\nhoje não.{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "160eb036",
+   "pt": "...Não é bem isso.\nNão combina.{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "0edfce1d",
+   "pt": "Special Service Lv2_Kio 1st{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "95347455",
+   "pt": "Uau... Que alívio!\nAjudou muito!{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "4197d4cf",
+   "pt": "Hã? Então não muda nada\ndo meu {1B}C9look{1B}C1{1B}h0244!\nVou com esta roupa mesmo!{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "529c3daa",
+   "pt": "Uau, assim não dá!\nVou com esta roupa mesmo!{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "f0ec2486",
+   "pt": "Special Service Lv2_Kio 2nd{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "ef05e5d7",
+   "pt": "Quero este!\nUau, achei uma\ncoisa incrível...!{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "5e7ec440",
+   "pt": "Hã? Então não muda nada\ndo meu {1B}C9look{1B}C1{1B}h0244!\nHoje vou passar...{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "fb28e678",
+   "pt": "Nada de bom\nhoje...{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "5744dbd2",
+   "pt": "Special Service Lv2_Chihiro 1st{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "bb38c912",
+   "pt": "Bem o que queria.\nTô satisfeita!{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "8e34a6b1",
+   "pt": "Igual ao meu...\nVou ver em outra.{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "0000d117",
+   "pt": "Não é o que procuro.\nVou ver em outro lugar.{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "86b5835b",
+   "pt": "Special Service Lv2_Chihiro 2nd{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "92f9ffc6",
+   "pt": "Com isso vou dar duro no\ntrabalho e na vida!{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "8e34a6b1",
+   "pt": "Igual ao meu...\nVou ver em outra.{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "17238aca",
+   "pt": "Acho que nada vai atender\nmeu pedido... Que triste.{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "ca24ad20",
+   "pt": "Special Service Lv2_Miyu 2nd{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "77005e7c",
+   "pt": "Ah, legal,\nficou ótimo!{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "e4e466b8",
+   "pt": "Hã? É igual ao meu, né?\nEi, ei Dona, vai,\nleva a sério{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "fa0c8ee2",
+   "pt": "Ei, ei\nDona, capricha{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "5f316afc",
+   "pt": "Special Service Lv2_Coco 2nd{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "c27fa02d",
+   "pt": "Ah, que fofo!\nMuito obrigada!{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "69c3c9c0",
+   "pt": "...Acho que é igual\nao da Coco.{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "4c384b38",
+   "pt": "...Acho estranho.{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "256db86b",
+   "pt": "Special Svc_George req 2 Result{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "62609770",
+   "pt": "Sorrindo, Mayu\nmostrou o celular\nde novo...{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "5d341c82",
+   "pt": "\"Muito bom!\nPosso ver mais\npela loja?\"{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "d850275d",
+   "pt": "Enquanto Mayu olhava\na loja, George veio\naté mim.{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "12ea8f6c",
+   "pt": "Tô acertando agora o\n{1B}C9contrato exclusivo{1B}C1{1B}h0173\nda Mayu na {1B}C9negociação{1B}C1{1B}h0174.{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "abad9a2f",
+   "pt": "Desculpa a confusão.\nSó queria conhecer\nsua loja uma vez.{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "e775aa0e",
+   "pt": "A mulher nos viu\ne veio até nós.{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "a14333d0",
+   "pt": "Tio, me apresente!{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "03f1563b",
+   "pt": "Nozomi, sobrinha.{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "ce1f378b",
+   "pt": "Nozomi Davis.\nMuito prazer!{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "8135ca87",
+   "pt": "Um dia quero trabalhar\ncom moda, como você...{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "bec4b0c0",
+   "pt": "Nozomi viu que Mayu\ntinha provado.{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "817bf548",
+   "pt": "Ah, Mayu,\nficou bem{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "ae4aea48",
+   "pt": "Ah, eu\ncobro.{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "69d5b9fa",
+   "pt": "E pensar que a Mayu\ngostou tanto assim da\nsugestão de look...{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "0c786cf4",
+   "pt": "Bom, certo.\nValeu.\nEu te ligo.{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "b3aee570",
+   "pt": "George saiu com Mayu,\nNozomi e os outros,\ntodos satisfeitos.{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "4ed2009c",
+   "pt": "Muito obrigada.{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "94ce1f4d",
+   "pt": "Ufa, passou o furacão!\nDona, que venda!\nO George é demais!{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "eb53bac4",
+   "pt": "Mayu fez careta e\nmostrou o celular\nde novo...{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "b98a8bdf",
+   "pt": "\"Igual ao meu.\nHoje vou passar.\"{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "75ed4e4d",
+   "pt": "\"Hoje vou passar.\"{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "abad9a2f",
+   "pt": "Desculpa a confusão.\nSó queria conhecer\nsua loja uma vez.{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "a14333d0",
+   "pt": "Tio, me apresente!{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "03f1563b",
+   "pt": "Nozomi, sobrinha.{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "ce1f378b",
+   "pt": "Nozomi Davis.\nMuito prazer!{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "30ad2c7c",
+   "pt": "Agora sou modelo,\nmas...{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "8135ca87",
+   "pt": "Um dia quero trabalhar\ncom moda, como você...{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "bf5234fe",
+   "pt": "Nozomi está com uma\npeça na mão.{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "ae4aea48",
+   "pt": "Ah, eu\ncobro.{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "af3c567d",
+   "pt": "George foi embora com\nMayu, Nozomi e os\noutros.{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "4ed2009c",
+   "pt": "Muito obrigada.{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "94ce1f4d",
+   "pt": "Ufa, passou o furacão!\nDona, ótimas vendas!\nO George é demais!{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "17ca95e9",
+   "pt": "Special Service Lv3_Saori 1st{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "12bb8b3c",
+   "pt": "Ah, legal.\nPosso pagar?{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "6851c9a8",
+   "pt": "Igual ao meu...\nVou procurar em\noutro lugar.{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "8ee6117d",
+   "pt": "Vou procurar em\noutro lugar.{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "b2c1b457",
+   "pt": "Special Service Lv3_Saki 1st{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "fe2f4361",
+   "pt": "Hum, boa.\nAprovada!{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "fb98d677",
+   "pt": "É a que eu já tenho,\nsabia? Não dá.{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "54911669",
+   "pt": "Muito esquisito.\nVocê tem que caprichar,\nassim não dá.{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "7ff853c3",
+   "pt": "Por hoje é só.{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "c3c02288",
+   "pt": "A rede de ramen da cidade\né do meu pai, então\nvá comer lá.{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "b92e3703",
+   "pt": "Acho que vou voltar\nnesta loja também.{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "eb95ac4b",
+   "pt": "Special Service Lv3_Yoko 1st{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "e32c5977",
+   "pt": "Uau, é linda,\nvaleu por escolher.{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "29ff559d",
+   "pt": "...Ei, mana,\ndá um descontinho\nnesse?{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "d573a0f1",
+   "pt": "Brincadeira,\né brincadeira!{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "d13439d0",
+   "pt": "Não acredito...\n...Igual ao meu.{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "59cfa8ea",
+   "pt": "Desculpa\nNão é meu gosto.{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "e500679a",
+   "pt": "Special Service Lv3_Yoko 2nd{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "29b8e1ae",
+   "pt": "Super legal!\nValeu!{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "d13439d0",
+   "pt": "Não acredito...\n...Igual ao meu.{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "a901fb8f",
+   "pt": "Desculpa, você que\nescolheu, mas não.{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "6ab70c79",
+   "pt": "Special Service Lv3_Yoko 3rd{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "2a31136e",
+   "pt": "Sabe, comprar na sua\nloja me acalma tanto.{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "a1d0b77c",
+   "pt": "Você trabalha bem,\ndeixa as pessoas\nfelizes! Força!{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "d13439d0",
+   "pt": "Não acredito...\n...Igual ao meu.{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "7df8af4a",
+   "pt": "Parece que hoje não tem\nroupa boa... Enfim!{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "8eeaf77d",
+   "pt": "Special Service Lv3_Chigusa 1st{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "718c968a",
+   "pt": "Vou levar!{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "9c6739d4",
+   "pt": "Hã... Igual à\nminha, né...{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "45549879",
+   "pt": "Não é meu gosto...{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "f822723f",
+   "pt": "Special Service Lv3_Chigusa 2nd{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "653ff045",
+   "pt": "Levo!{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "9c6739d4",
+   "pt": "Hã... Igual à\nminha, né...{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "50d605dc",
+   "pt": "Não é minha\nimagem. Passo.{05}{05}{05}"
+  }
+ ]
+}

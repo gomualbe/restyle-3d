@@ -1,0 +1,2445 @@
+{
+ "file": "msgsec112.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "89ba6866",
+   "de": "Hallo{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "b43f0b4d",
+   "de": "Morgen{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "7efedf72",
+   "de": "Gute Nacht{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "f74319f1",
+   "de": "Träum\nsüß.{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "20bf8714",
+   "de": "Bis dann{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "f2d0e966",
+   "de": "Sieht gut aus{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "b80993db",
+   "de": "Schönes Lächeln{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "74d7c420",
+   "de": "So süß{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "e960999b",
+   "de": "Frech gefällt's{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "30e702b1",
+   "de": "Ich liebe dich{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "2a49df58",
+   "de": "Schön.\nLieb dich.{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "3e17f31a",
+   "de": "Danke dir{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "7638591d",
+   "de": "Ich will dich{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "d1266ca2",
+   "de": "Das war ein Kuss{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "28846210",
+   "de": "So wurdest du sicher\nnoch nie geküsst.{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "f5c58f4c",
+   "de": "Wer hat dir\ndas gezeigt?{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "9c6dca55",
+   "de": "Was ist los?{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "fdb94a71",
+   "de": "... Hm?{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "07c73d7f",
+   "de": "Hoppla...{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "0f8d6374",
+   "de": "... Nächstes Mal{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "cc897050",
+   "de": "Du schlägst dich\nziemlich gut.{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "1fe08bde",
+   "de": "Du tust dich schwer.\nWarum nicht aufgeben?{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "4599b838",
+   "de": "Hmpf...{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "93eafe9c",
+   "de": "Sorry, ich schone\nniemanden.{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "71551542",
+   "de": "Mit dir könnte\nes lustig sein.{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "b723d6c1",
+   "de": "Was?{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "f41ded62",
+   "de": "Hör auf{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "e7e30b85",
+   "de": "Ich träum von dir{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "21c1deee",
+   "de": "Hab dich lieb{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "ea4c265d",
+   "de": "Heute kein Schlaf{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "5cee2581",
+   "de": "Küsst du mich?{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "89ba6866",
+   "de": "Hallo{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "b43f0b4d",
+   "de": "Morgen{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "7efedf72",
+   "de": "Gute Nacht{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "7efedf72",
+   "de": "Gute Nacht{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "7efedf72",
+   "de": "Gute Nacht{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "7efedf72",
+   "de": "Gute Nacht{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "e167eee1",
+   "de": "Nacht{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "e167eee1",
+   "de": "Nacht{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "ac56c509",
+   "de": "Träum süß. Kuss{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "20bf8714",
+   "de": "Bis dann{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "20bf8714",
+   "de": "Bis dann{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "20bf8714",
+   "de": "Bis dann{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "20bf8714",
+   "de": "Bis dann{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "f2d0e966",
+   "de": "Sieht gut aus{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "b80993db",
+   "de": "Schönes Lächeln{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "74d7c420",
+   "de": "So süß{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "e960999b",
+   "de": "Frech gefällt mir{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "30e702b1",
+   "de": "Ich liebe dich{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "3b522b3d",
+   "de": "Schön. Lieb dich{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "3e17f31a",
+   "de": "Danke dir{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "3e17f31a",
+   "de": "Danke dir{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "7638591d",
+   "de": "Ich will dich{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "d1266ca2",
+   "de": "Das war ein Kuss{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "d1266ca2",
+   "de": "Das war ein Kuss{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "d1266ca2",
+   "de": "Das war ein Kuss{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "d1266ca2",
+   "de": "Das war ein Kuss{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "d1266ca2",
+   "de": "Das war ein Kuss{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "d1266ca2",
+   "de": "Das war ein Kuss{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "d1266ca2",
+   "de": "Das war ein Kuss{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "28846210",
+   "de": "So wurdest du noch\nnie geküsst.{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "28846210",
+   "de": "So wurdest du noch\nnie geküsst.{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "28846210",
+   "de": "So wurdest du noch\nnie geküsst.{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "28846210",
+   "de": "So wurdest du noch\nnie geküsst.{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "28846210",
+   "de": "So wurdest du noch\nnie geküsst.{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "28846210",
+   "de": "So wurdest du noch\nnie geküsst.{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "f5c58f4c",
+   "de": "Wer hat dir\ndas gezeigt?{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "9c6dca55",
+   "de": "Was ist los?{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "fdb94a71",
+   "de": "... Hm?{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "07c73d7f",
+   "de": "Hoppla...{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "0f8d6374",
+   "de": "... Nächstes Mal{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "cc897050",
+   "de": "Du schlägst dich\nziemlich gut.{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "1fe08bde",
+   "de": "Du tust dich schwer.\nWarum nicht aufgeben?{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "4599b838",
+   "de": "Hmpf...{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "93eafe9c",
+   "de": "Sorry, ich schone\nniemanden.{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "71551542",
+   "de": "Unterhaltsam\nbist du ja.{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "b723d6c1",
+   "de": "Was?{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "f41ded62",
+   "de": "Gibst du auf?{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "e7e30b85",
+   "de": "Ich träum von dir{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "21c1deee",
+   "de": "Hab dich lieb{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "21c1deee",
+   "de": "Hab dich lieb{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "ea4c265d",
+   "de": "Heute kein Schlaf{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "ea4c265d",
+   "de": "Heute kein Schlaf{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "7c705610",
+   "de": "Schlaf kommt nicht{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "7c705610",
+   "de": "Schlaf kommt nicht{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "7c705610",
+   "de": "Schlaf kommt nicht{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "5cee2581",
+   "de": "Küsst du mich?{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "5cee2581",
+   "de": "Küsst du mich?{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "5cee2581",
+   "de": "Küsst du mich?{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "b43f0b4d",
+   "de": "Morgen!{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "2396783e",
+   "de": "Danke, ciao!{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "73d01820",
+   "de": "Schön, dich zu sehen{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "e167eee1",
+   "de": "Nacht{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "6ee3a653",
+   "de": "Ciao!{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "5e15e006",
+   "de": "Gute Arbeit{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "18ab8d7c",
+   "de": "Noch ein Interview?{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "759a40a8",
+   "de": "Steht dir{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "8a4fce04",
+   "de": "Danke{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "36b7c457",
+   "de": "Du bist so süß!{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "9710166b",
+   "de": "Dein Elan ist toll{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "4802b99e",
+   "de": "Du bist mein Ein{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "824fae0b",
+   "de": "Kussunterricht?{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "6f9c030f",
+   "de": "Mein Herz gehört\njetzt dir.{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "59be1f4c",
+   "de": "All meine Liebe\ngehört dir.{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "d873323e",
+   "de": "Sehen wir uns wieder?{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "3d0d2338",
+   "de": "Ich liebe dich{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "db59dcdb",
+   "de": "Ich will bei dir sein{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "88151422",
+   "de": "... Was?{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "e7b7708e",
+   "de": "Auf keinen Fall{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "024c917c",
+   "de": "Das kitzelt!{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "155391d0",
+   "de": "Ich muss los{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "0628df22",
+   "de": "Aua{05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "26fff7c1",
+   "de": "Schon gut{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "1109873c",
+   "de": "Träum von mir{05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "21c1deee",
+   "de": "Hab dich lieb{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "7c705610",
+   "de": "Kann nicht schlafen{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "aed01528",
+   "de": "Küss mich{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "3894713d",
+   "de": "Ein Blick nur... Kuss{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "eb100c03",
+   "de": "Ich liebe dich, ja{05}{05}{05}"
+  },
+  {
+   "i": 126,
+   "src": "9608461a",
+   "de": "... Morgen{05}{05}{05}"
+  },
+  {
+   "i": 127,
+   "src": "c732431f",
+   "de": "Haha, Morgen{05}{05}{05}"
+  },
+  {
+   "i": 128,
+   "src": "f6c042e4",
+   "de": "... Nacht{05}{05}{05}"
+  },
+  {
+   "i": 129,
+   "src": "f6c042e4",
+   "de": "... Nacht{05}{05}{05}"
+  },
+  {
+   "i": 130,
+   "src": "6ee3a653",
+   "de": "Ciao!{05}{05}{05}"
+  },
+  {
+   "i": 131,
+   "src": "5e15e006",
+   "de": "Gute Arbeit{05}{05}{05}"
+  },
+  {
+   "i": 132,
+   "src": "8a4fce04",
+   "de": "Danke dir!{05}{05}{05}"
+  },
+  {
+   "i": 133,
+   "src": "8a4fce04",
+   "de": "Danke dir!{05}{05}{05}"
+  },
+  {
+   "i": 134,
+   "src": "2f702c05",
+   "de": "Siehst du, so süß!{05}{05}{05}"
+  },
+  {
+   "i": 135,
+   "src": "824fae0b",
+   "de": "Du lehrst mich küssen?{05}{05}{05}"
+  },
+  {
+   "i": 136,
+   "src": "d873323e",
+   "de": "Bis ganz bald!{05}{05}{05}"
+  },
+  {
+   "i": 137,
+   "src": "e7b7708e",
+   "de": "Niemals!{05}{05}{05}"
+  },
+  {
+   "i": 138,
+   "src": "e7b7708e",
+   "de": "Niemals!{05}{05}{05}"
+  },
+  {
+   "i": 139,
+   "src": "e7ebb047",
+   "de": "Gehst du heim?{05}{05}{05}"
+  },
+  {
+   "i": 141,
+   "src": "0628df22",
+   "de": "Au!{05}{05}{05}"
+  },
+  {
+   "i": 142,
+   "src": "26fff7c1",
+   "de": "Schon gut.{05}{05}{05}"
+  },
+  {
+   "i": 143,
+   "src": "21c1deee",
+   "de": "Hab dich lieb{05}{05}{05}"
+  },
+  {
+   "i": 144,
+   "src": "21c1deee",
+   "de": "Hab dich lieb{05}{05}{05}"
+  },
+  {
+   "i": 145,
+   "src": "21c1deee",
+   "de": "Hab dich lieb{05}{05}{05}"
+  },
+  {
+   "i": 146,
+   "src": "21c1deee",
+   "de": "Hab dich lieb{05}{05}{05}"
+  },
+  {
+   "i": 147,
+   "src": "21c1deee",
+   "de": "Hab dich lieb{05}{05}{05}"
+  },
+  {
+   "i": 148,
+   "src": "aed01528",
+   "de": "Küss mich{05}{05}{05}"
+  },
+  {
+   "i": 149,
+   "src": "eb100c03",
+   "de": "Ich liebe dich, ja{05}{05}{05}"
+  },
+  {
+   "i": 150,
+   "src": "eb100c03",
+   "de": "Ich liebe dich, ja{05}{05}{05}"
+  },
+  {
+   "i": 151,
+   "src": "eb100c03",
+   "de": "Ich liebe dich, ja{05}{05}{05}"
+  },
+  {
+   "i": 152,
+   "src": "9a9b74d2",
+   "de": "Guten Morgen!{05}{05}{05}"
+  },
+  {
+   "i": 153,
+   "src": "4820fb59",
+   "de": "Willkommen!{05}{05}{05}"
+  },
+  {
+   "i": 154,
+   "src": "9d8ab47a",
+   "de": "Hallo!{05}{05}{05}"
+  },
+  {
+   "i": 155,
+   "src": "15418ed2",
+   "de": "Vielen lieben Dank!{05}{05}{05}"
+  },
+  {
+   "i": 156,
+   "src": "4a252411",
+   "de": "Wie wär's?{05}{05}{05}"
+  },
+  {
+   "i": 157,
+   "src": "2471b2ee",
+   "de": "Chefin,\nhilf mir!{05}{05}{05}"
+  },
+  {
+   "i": 158,
+   "src": "2f588179",
+   "de": "Ich melde!{05}{05}{05}"
+  },
+  {
+   "i": 159,
+   "src": "07591549",
+   "de": "Geschafft!\nChefin!{05}{05}{05}"
+  },
+  {
+   "i": 160,
+   "src": "0b01b301",
+   "de": "Tolles Ergebnis!{05}{05}{05}"
+  },
+  {
+   "i": 161,
+   "src": "08306fc1",
+   "de": "Ganz okay...{05}{05}{05}"
+  },
+  {
+   "i": 162,
+   "src": "23d70a18",
+   "de": "Wie immer{05}{05}{05}"
+  },
+  {
+   "i": 163,
+   "src": "3bd3b557",
+   "de": "Oh nein!\nSchlimm!{05}{05}{05}"
+  },
+  {
+   "i": 164,
+   "src": "eb29670e",
+   "de": "Ich geb alles!{05}{05}{05}"
+  },
+  {
+   "i": 165,
+   "src": "f4b540d1",
+   "de": "Los geht's!{05}{05}{05}"
+  },
+  {
+   "i": 166,
+   "src": "9a413637",
+   "de": "Gut gemacht!{05}{05}{05}"
+  },
+  {
+   "i": 167,
+   "src": "3ebadcd0",
+   "de": "Wow!{05}{05}{05}"
+  },
+  {
+   "i": 168,
+   "src": "27929899",
+   "de": "Die Beste!{05}{05}{05}"
+  },
+  {
+   "i": 169,
+   "src": "0d44c9be",
+   "de": "Schön!{05}{05}{05}"
+  },
+  {
+   "i": 170,
+   "src": "07c73d7f",
+   "de": "Hoppla...{05}{05}{05}"
+  },
+  {
+   "i": 171,
+   "src": "96392f40",
+   "de": "Bitte sehr{05}{05}{05}"
+  },
+  {
+   "i": 172,
+   "src": "5ef1c3c5",
+   "de": "Packen wir's an!{05}{05}{05}"
+  },
+  {
+   "i": 174,
+   "src": "c82698f7",
+   "de": "Wow!\nDas ist der Wahnsinn!{05}{05}{05}"
+  },
+  {
+   "i": 175,
+   "src": "f0a21c63",
+   "de": "Schnell kaufen\nund weg damit!{05}{05}{05}"
+  },
+  {
+   "i": 176,
+   "src": "cbd9437a",
+   "de": "Ja! Ich gewinne\nganz sicher!{05}{05}{05}"
+  },
+  {
+   "i": 177,
+   "src": "45663764",
+   "de": "Ich versuch's mal!{05}{05}{05}"
+  },
+  {
+   "i": 178,
+   "src": "c68819a8",
+   "de": "Alle lieben mich, also{05}{05}{05}"
+  },
+  {
+   "i": 179,
+   "src": "4b7d0cc0",
+   "de": "Jemand hat Leo einen\nKnutschfleck gemacht! Wut!{05}{05}{05}"
+  },
+  {
+   "i": 180,
+   "src": "6fc46a33",
+   "de": "Man sagt mir immer,\ndass ich süß bin.{05}{05}{05}"
+  },
+  {
+   "i": 181,
+   "src": "50f615fa",
+   "de": "{1B}C9Die Kaki bleibt hängen{1B}C1{1B}h0294.\nGib endlich auf.{05}{05}{05}"
+  },
+  {
+   "i": 182,
+   "src": "fa9177cb",
+   "de": "Gib endlich\nauf!{05}{05}{05}"
+  },
+  {
+   "i": 183,
+   "src": "957216e6",
+   "de": "Du kommst nicht ran!{05}{05}{05}"
+  },
+  {
+   "i": 184,
+   "src": "a1339600",
+   "de": "Von einem Kind besiegt...\nNie!{05}{05}{05}"
+  },
+  {
+   "i": 185,
+   "src": "84c13ee9",
+   "de": "Gar nicht übel{05}{05}{05}"
+  },
+  {
+   "i": 186,
+   "src": "52f12744",
+   "de": "Wie erwartet{05}{05}{05}"
+  },
+  {
+   "i": 187,
+   "src": "685afd21",
+   "de": "Natürlich{05}{05}{05}"
+  },
+  {
+   "i": 188,
+   "src": "76af21c8",
+   "de": "Na, schade.\nDann frag ich Naomi.{05}{05}{05}"
+  },
+  {
+   "i": 189,
+   "src": "40eb7d33",
+   "de": "Liebesfinale: Leo{05}{05}{05}"
+  },
+  {
+   "i": 190,
+   "src": "9011bf44",
+   "de": "Der {1B}C9Platinum Award{1B}C1{1B}h0003...\nHaha, echt der Wahnsinn.\nGlückwunsch, %s.{05}{05}{05}"
+  },
+  {
+   "i": 191,
+   "src": "76eba1e2",
+   "de": "Wenn das mehr Läden heißt,\nwill ich sofort loslegen.{05}{05}{05}"
+  },
+  {
+   "i": 192,
+   "src": "32d88d10",
+   "de": "... Stimmt{05}{05}{05}"
+  },
+  {
+   "i": 193,
+   "src": "3c40a531",
+   "de": "Beim ersten Treffen hast du\nmich mit Kaffee begossen, und\nich flippte aus. Weißt du noch?{05}{05}{05}"
+  },
+  {
+   "i": 194,
+   "src": "f52e3fe6",
+   "de": "Ja. Heute schön zu erinnern{05}{05}{05}"
+  },
+  {
+   "i": 195,
+   "src": "564158f2",
+   "de": "Sorry dafür...\nSo ausgerastet bin\nich nie wieder.{05}{05}{05}"
+  },
+  {
+   "i": 196,
+   "src": "e24a6c4c",
+   "de": "Aber du bist jetzt ein\nganz anderer Mensch.{05}{05}{05}"
+  },
+  {
+   "i": 197,
+   "src": "fc32c59e",
+   "de": "... Wenn du mich so ansiehst,\nbin ich machtlos.\nSchließ die Augen.{05}{05}{05}"
+  },
+  {
+   "i": 198,
+   "src": "6fa0f910",
+   "de": "Leo zog dich sanft an sich\nund küsste dich.{05}{05}{05}"
+  },
+  {
+   "i": 199,
+   "src": "211eeab7",
+   "de": "Süße Gefühle...\nEin Moment, der\nnie enden sollte.{05}{05}{05}"
+  },
+  {
+   "i": 200,
+   "src": "ef846d38",
+   "de": "Ich hatte Angst{05}{05}{05}"
+  },
+  {
+   "i": 201,
+   "src": "7ae01824",
+   "de": "... Sorry{05}{05}{05}"
+  },
+  {
+   "i": 202,
+   "src": "2e892107",
+   "de": "Ich war auch ganz schön fertig.\nIch war sauer, weil du mein\nSkizzenbuch ruiniert {05}{05}{05}"
+  },
+  {
+   "i": 203,
+   "src": "e24a6c4c",
+   "de": "Aber du bist jetzt ein\nganz anderer Mensch.{05}{05}{05}"
+  },
+  {
+   "i": 204,
+   "src": "34f1fe47",
+   "de": "Wie du kämpfst\nund nie aufgibst,\ndas spornt mich an.{05}{05}{05}"
+  },
+  {
+   "i": 205,
+   "src": "d86fd560",
+   "de": "Irgendwann... sollst du ein\nBrautkleid tragen, das\nich entworfen habe.{05}{05}{05}"
+  },
+  {
+   "i": 206,
+   "src": "fe32e92d",
+   "de": "Dann beugte er sich vor\nund küsste dich sanft.{05}{05}{05}"
+  },
+  {
+   "i": 207,
+   "src": "0f348ffd",
+   "de": "--Ich liebe dich{05}{05}{05}"
+  },
+  {
+   "i": 209,
+   "src": "492ca25f",
+   "de": "Liebesfinale: Yves{05}{05}{05}"
+  },
+  {
+   "i": 210,
+   "src": "32778d7c",
+   "de": "Glückwunsch! Ich wusste immer,\ndu holst den\n{1B}C9Platinum Award{1B}C1{1B}h0003!{05}{05}{05}"
+  },
+  {
+   "i": 211,
+   "src": "4a378c96",
+   "de": "Du siehst heute toll aus{05}{05}{05}"
+  },
+  {
+   "i": 212,
+   "src": "7d61a888",
+   "de": "Dein Gesicht, als du für\ndein Handy ins Studio\nkamst...{05}{05}{05}"
+  },
+  {
+   "i": 213,
+   "src": "1673cb46",
+   "de": "Dass dich der Springteufel\nso erschreckt...\nSorry!{05}{05}{05}"
+  },
+  {
+   "i": 214,
+   "src": "7b705a51",
+   "de": "Aber findest du nicht,\ndass ich gereift bin?{05}{05}{05}"
+  },
+  {
+   "i": 215,
+   "src": "eb03eff3",
+   "de": "Also bitte... wirst du\nnur mir allein gehören?{05}{05}{05}"
+  },
+  {
+   "i": 216,
+   "src": "e0481841",
+   "de": "Okay{05}{05}{05}"
+  },
+  {
+   "i": 217,
+   "src": "08a49a2f",
+   "de": "Echt?!\n{1B}C9Merci Beaucoup{1B}C1{1B}h0117,\nmeine %s...!{05}{05}{05}"
+  },
+  {
+   "i": 218,
+   "src": "90ff9aa4",
+   "de": "Ich warte, bis\ndu etwas älter\nbist.{05}{05}{05}"
+  },
+  {
+   "i": 219,
+   "src": "70eae3d3",
+   "de": "Heh, wie fies.\nIch soll warten?{05}{05}{05}"
+  },
+  {
+   "i": 220,
+   "src": "81975e12",
+   "de": "Dann versprich mir, dass\ndu niemanden heiratest,\nbis ich 20 bin?{05}{05}{05}"
+  },
+  {
+   "i": 221,
+   "src": "8831fad2",
+   "de": "Yves hielt dich\nganz fest.{05}{05}{05}"
+  },
+  {
+   "i": 222,
+   "src": "4c3ca0d1",
+   "de": "Meine Gefühle\nändern sich nie.\nIch lass dich nicht.{05}{05}{05}"
+  },
+  {
+   "i": 223,
+   "src": "25aef94f",
+   "de": "{1B}C9Macherie Mon Amour{1B}C1{1B}h0087\n--Küsst du mich?{05}{05}{05}"
+  },
+  {
+   "i": 224,
+   "src": "fcdef5b1",
+   "de": "Als ich Yves nahe kam,\nstreifte mich sein weiches\nblondes Haar...{05}{05}{05}"
+  },
+  {
+   "i": 225,
+   "src": "f7722463",
+   "de": "Yves küsste meine Lider und\nWangen, wieder und wieder...\nEs hörte nicht auf.{05}{05}{05}"
+  },
+  {
+   "i": 226,
+   "src": "ad158be9",
+   "de": "Grrrr!{05}{05}{05}"
+  },
+  {
+   "i": 228,
+   "src": "8e6a7c66",
+   "de": "Liebesfinale: Akira{05}{05}{05}"
+  },
+  {
+   "i": 229,
+   "src": "3df3a76c",
+   "de": "Glückwunsch.\nDu hast so hart\ndafür gearbeitet.{05}{05}{05}"
+  },
+  {
+   "i": 230,
+   "src": "d2494c73",
+   "de": "Ich habe es Midori erzählt,\nsie war so froh! Sie lässt\ndich herzlich grüßen.{05}{05}{05}"
+  },
+  {
+   "i": 231,
+   "src": "db7a383c",
+   "de": "Feiern wir bei mir? Ich habe\n{1B}C9Culatello{1B}C1{1B}h0302, also lass den\nChampagner knallen!{05}{05}{05}"
+  },
+  {
+   "i": 232,
+   "src": "66c660c3",
+   "de": "Danke\nIch komm\n{05}{05}{05}"
+  },
+  {
+   "i": 233,
+   "src": "556a8b4f",
+   "de": "... Wie schön.\nBei der Feier hast du\nalle überstrahlt.{05}{05}{05}"
+  },
+  {
+   "i": 234,
+   "src": "e967a6fd",
+   "de": "Akira hatte {1B}C9Mimolette{1B}C6{1B}h0303,\nBlauschimmel und Trockenobst\nfür uns bereit.{05}{05}{05}"
+  },
+  {
+   "i": 235,
+   "src": "cb7e7e99",
+   "de": "Zu wissen, dass er das lange\nvorbereitet hatte, erfüllte\nmich mit Glück.{05}{05}{05}"
+  },
+  {
+   "i": 236,
+   "src": "0757642e",
+   "de": "Heute Nacht lasse ich dich\nnicht heim. Ist das okay?{05}{05}{05}"
+  },
+  {
+   "i": 237,
+   "src": "3ad8208b",
+   "de": "Ich will dir\nalles geben.{05}{05}{05}"
+  },
+  {
+   "i": 238,
+   "src": "3333739d",
+   "de": "Und ein Feuer in deinem\nHerzen entfachen...{05}{05}{05}"
+  },
+  {
+   "i": 239,
+   "src": "e28bf910",
+   "de": "Entbrenne wie\nFeuer für mich.{05}{05}{05}"
+  },
+  {
+   "i": 240,
+   "src": "28a4c900",
+   "de": "Damit deine Hände nie\nwieder kalt werden.{05}{05}{05}"
+  },
+  {
+   "i": 241,
+   "src": "fca19fdd",
+   "de": "Akira nahm deine Hände\nganz zärtlich in seine.{05}{05}{05}"
+  },
+  {
+   "i": 242,
+   "src": "831ffdf4",
+   "de": "Es wird spät,\nich komme bald\nwieder.{05}{05}{05}"
+  },
+  {
+   "i": 243,
+   "src": "50cd8daa",
+   "de": "Ich bring dich raus{05}{05}{05}"
+  },
+  {
+   "i": 244,
+   "src": "213fd45a",
+   "de": "Unter Sternen gingen\nwir am Meer entlang.{05}{05}{05}"
+  },
+  {
+   "i": 245,
+   "src": "9e6e74ca",
+   "de": "Damals brachst\ndu vor meinem\nLaden zusammen.{05}{05}{05}"
+  },
+  {
+   "i": 246,
+   "src": "fd1575f0",
+   "de": "Dass ich so mit dir hier bin,\ndich so lieben würde...\nHätte ich nie gedacht.{05}{05}{05}"
+  },
+  {
+   "i": 247,
+   "src": "c07d6eb7",
+   "de": "Ich schwöre, ich schenke dir\ndieses brennende Herz,\nund koste es mein Leben.{05}{05}{05}"
+  },
+  {
+   "i": 248,
+   "src": "e90b3c02",
+   "de": "Ich schwöre: Nie\nmehr sollen deine\nHände frieren.{05}{05}{05}"
+  },
+  {
+   "i": 249,
+   "src": "dcb4808e",
+   "de": "Was auch geschieht,\nich beschütze dich\nmit dieser Liebe.{05}{05}{05}"
+  },
+  {
+   "i": 250,
+   "src": "5ddc37e4",
+   "de": "Er hielt mich fest,\nmir blieb die Luft.{05}{05}{05}"
+  },
+  {
+   "i": 253,
+   "src": "cd50834e",
+   "de": "Liebesfinale: Fleming{05}{05}{05}"
+  },
+  {
+   "i": 254,
+   "src": "9f484592",
+   "de": "{1B}C9Fabelhaft{1B}C1{1B}h0006!\nGlückwunsch zum {1B}C9Platinum Award{1B}C1{1B}h0003!{05}{05}{05}"
+  },
+  {
+   "i": 255,
+   "src": "6999068b",
+   "de": "So weit hätte ich dich nie\ngesehen. Jetzt zeige ich\ndich überall gern vor.{05}{05}{05}"
+  },
+  {
+   "i": 256,
+   "src": "6dd32c97",
+   "de": "Mit dir ist die Welt\ndeine Bühne.{05}{05}{05}"
+  },
+  {
+   "i": 257,
+   "src": "0850a546",
+   "de": "Vorausgesetzt, du lernst\nweiter bei mir, oder?{05}{05}{05}"
+  },
+  {
+   "i": 258,
+   "src": "9ce85d3a",
+   "de": "Ja, ich will die Welt!{05}{05}{05}"
+  },
+  {
+   "i": 259,
+   "src": "b9ddf963",
+   "de": "Typisch du. Das\nhatte ich gehofft.{05}{05}{05}"
+  },
+  {
+   "i": 260,
+   "src": "d188465a",
+   "de": "Solange du,\nMr. Fleming,\nbei mir bist.{05}{05}{05}"
+  },
+  {
+   "i": 261,
+   "src": "0bfaa4ff",
+   "de": "Klar{05}{05}{05}"
+  },
+  {
+   "i": 262,
+   "src": "8295889c",
+   "de": "Dich wieder aus der\nNähe wachsen zu sehen,\nist mein Glück.{05}{05}{05}"
+  },
+  {
+   "i": 263,
+   "src": "5321f407",
+   "de": "Fleming lächelte, nahm\ndeine Hand und flüsterte.{05}{05}{05}"
+  },
+  {
+   "i": 264,
+   "src": "5444a7e4",
+   "de": "Du bist mir so gut\ngefolgt all die Zeit.{05}{05}{05}"
+  },
+  {
+   "i": 265,
+   "src": "237a9018",
+   "de": "Dich bei der Feier strahlen\nzu sehen, machte heute zum\nbesten Tag meines Lebens.{05}{05}{05}"
+  },
+  {
+   "i": 266,
+   "src": "396aae2a",
+   "de": "--Ich lieb dich{05}{05}{05}"
+  },
+  {
+   "i": 267,
+   "src": "3f5828fc",
+   "de": "Fleming beugte sich vor und\nküsste sanft deine Wange.{05}{05}{05}"
+  },
+  {
+   "i": 268,
+   "src": "1a6e84ad",
+   "de": "Der Sternenhimmel\nsegnete uns beide...{05}{05}{05}"
+  },
+  {
+   "i": 270,
+   "src": "828cf9eb",
+   "de": "Liebesfinale: Rick{05}{05}{05}"
+  },
+  {
+   "i": 271,
+   "src": "ff6cec61",
+   "de": "Rick kam eilig von einer\nReportage aus Afrika,\nnur für diesen Tag.{05}{05}{05}"
+  },
+  {
+   "i": 272,
+   "src": "8791a1c5",
+   "de": "{1B}C9Platinum Award{1B}C1{1B}h0003, Glückwunsch.\nDu berührst mich immer\nauf neue Art.{05}{05}{05}"
+  },
+  {
+   "i": 273,
+   "src": "35cf41a7",
+   "de": "Du wirst noch viel\nberühmter...\nUnd außerdem...{05}{05}{05}"
+  },
+  {
+   "i": 274,
+   "src": "a7d7cb57",
+   "de": "Ich habe noch in\nAfrika zu tun...\nIch muss zurück.{05}{05}{05}"
+  },
+  {
+   "i": 275,
+   "src": "31a3a70b",
+   "de": "Auch getrennt bist du\nmein Antrieb.{05}{05}{05}"
+  },
+  {
+   "i": 276,
+   "src": "c3d29bbb",
+   "de": "Du bist stets in\nmir. ... Lieb dich{05}{05}{05}"
+  },
+  {
+   "i": 277,
+   "src": "bf0fa7b1",
+   "de": "Ich strenge mich an,\num dir gleichzuziehen.{05}{05}{05}"
+  },
+  {
+   "i": 278,
+   "src": "0a6a3749",
+   "de": "Ah, %s.\nBis wir uns sehen.{05}{05}{05}"
+  },
+  {
+   "i": 279,
+   "src": "2f2d6621",
+   "de": "Ich wünschte so sehr,\nich könnte bei dir\nbleiben.{05}{05}{05}"
+  },
+  {
+   "i": 280,
+   "src": "70c6f6be",
+   "de": "Ja, wenn wir füreinander\nda bleiben, irgendwann...{05}{05}{05}"
+  },
+  {
+   "i": 281,
+   "src": "428d9ec9",
+   "de": "Rick lächelte sanft,\nzog sie an sich und\nflüsterte:{05}{05}{05}"
+  },
+  {
+   "i": 282,
+   "src": "e8f928c8",
+   "de": "Ich lieb\ndich.{05}{05}{05}"
+  },
+  {
+   "i": 284,
+   "src": "36cf2665",
+   "de": "Nun verkünde ich die\nSieger des diesjährigen\nDesignwettbewerbs.{05}{05}{05}"
+  },
+  {
+   "i": 285,
+   "src": "15ea589e",
+   "de": "Jurypreis:\nLeo Natsuki{05}{05}{05}"
+  },
+  {
+   "i": 286,
+   "src": "c64523e0",
+   "de": "Leos Werk überzeugte mit\nEntwurf und\n{1B}C9Näharbeit{1B}C6{1B}h0107.{05}{05}{05}"
+  },
+  {
+   "i": 287,
+   "src": "fbf3c744",
+   "de": "Den ersten Preis verpasste er,\ndoch Entwürfe und sorgfältiges\n{1B}C9Nähen{1B}C6{1B}h0107 wurden gelobt, und{05}{05}{05}"
+  },
+  {
+   "i": 288,
+   "src": "9ae34ac4",
+   "de": "er gewann den\nJurypreis.{05}{05}{05}"
+  },
+  {
+   "i": 289,
+   "src": "0f600f41",
+   "de": "... Ah, heute\nist Spitze.{05}{05}{05}"
+  },
+  {
+   "i": 290,
+   "src": "396f2f5b",
+   "de": "Dank diesem Strand\n... und dir.\nWirklich, danke.{05}{05}{05}"
+  },
+  {
+   "i": 291,
+   "src": "46403b7c",
+   "de": "Nicht ich, das war\nLeos Können.\nGlückwunsch!{05}{05}{05}"
+  },
+  {
+   "i": 292,
+   "src": "e38b5c2b",
+   "de": "Nein...{05}{05}{05}"
+  },
+  {
+   "i": 293,
+   "src": "67472380",
+   "de": "Hey... ähm, nimmst\ndu das an?{05}{05}{05}"
+  },
+  {
+   "i": 294,
+   "src": "fe344a50",
+   "de": "Ich hab's wohl geschafft.\nWo ist mein Preis?{05}{05}{05}"
+  },
+  {
+   "i": 295,
+   "src": "654d9fc6",
+   "de": "Klar habe ich ihn bereit.\nHier, das ist er.{05}{05}{05}"
+  },
+  {
+   "i": 296,
+   "src": "050cac07",
+   "de": "Die Skizze von heute. Das\nKleid kriegst du dazu!{05}{05}{05}"
+  },
+  {
+   "i": 297,
+   "src": "ac06615a",
+   "de": "Du erhältst das\nHamanas-Kleid\n(Schwarz)!{05}{05}{05}"
+  },
+  {
+   "i": 298,
+   "src": "0ccacbb9",
+   "de": "Umziehen kannst du dich im\n\"{1B}C9Schrank{1B}C6{1B}h0288\"\nim Waschraum.{05}{05}{05}"
+  },
+  {
+   "i": 299,
+   "src": "5109774b",
+   "de": "... Seit ich zum ersten\nMal mit dir am Strand\nwar...{05}{05}{05}"
+  },
+  {
+   "i": 300,
+   "src": "c5d63ac6",
+   "de": "Seitdem stelle ich mir\nein Kleid vor, das du\ntragen sollst.{05}{05}{05}"
+  },
+  {
+   "i": 301,
+   "src": "10a2a0c9",
+   "de": "Also, ähm, ich\nmeine... Ich... du...{05}{05}{05}"
+  },
+  {
+   "i": 302,
+   "src": "370a41d4",
+   "de": "Nein, haha...\nAb nach Hause!\nIch bring dich.{05}{05}{05}"
+  },
+  {
+   "i": 303,
+   "src": "cc7b33ef",
+   "de": "Schöne Zeit mit\nLeo gehabt.{05}{05}{05}"
+  },
+  {
+   "i": 304,
+   "src": "6ea88328",
+   "de": "Chefin, da steht ein\nTyp draußen und starrt\nden Laden an.{05}{05}{05}"
+  },
+  {
+   "i": 305,
+   "src": "1e7a7445",
+   "de": "Wer ist das?{05}{05}{05}"
+  },
+  {
+   "i": 306,
+   "src": "027d5d7c",
+   "de": "Ein echt hübscher!\nEr ist so cool!{05}{05}{05}"
+  },
+  {
+   "i": 307,
+   "src": "2773edea",
+   "de": "Was, ein Fremder?{05}{05}{05}"
+  },
+  {
+   "i": 308,
+   "src": "5959a472",
+   "de": "Er wirkt nicht fremd...{05}{05}{05}"
+  },
+  {
+   "i": 309,
+   "src": "f60199e0",
+   "de": "Kennst du ihn nicht?\nChefin?{05}{05}{05}"
+  },
+  {
+   "i": 310,
+   "src": "e70ef480",
+   "de": "Mari schubste mich\nnach draußen.{05}{05}{05}"
+  },
+  {
+   "i": 311,
+   "src": "98978fb9",
+   "de": "Oh...{05}{05}{05}"
+  },
+  {
+   "i": 312,
+   "src": "913f2882",
+   "de": "Wollte dich nur sehen.\nHast du gerade Zeit?{05}{05}{05}"
+  },
+  {
+   "i": 313,
+   "src": "35e5cd8b",
+   "de": "Ja, klar{05}{05}{05}"
+  },
+  {
+   "i": 314,
+   "src": "7ebac9d5",
+   "de": "Dann... ein\nkleiner Gang?{05}{05}{05}"
+  },
+  {
+   "i": 315,
+   "src": "6288a154",
+   "de": "Ich übergab an Mari, und\nwir gingen in den Park.{05}{05}{05}"
+  },
+  {
+   "i": 316,
+   "src": "dac308b1",
+   "de": "Dein Laden läuft gut! Ganz\noben in der Award-\nRangliste, höre ich.{05}{05}{05}"
+  },
+  {
+   "i": 317,
+   "src": "4d87f0d2",
+   "de": "Du hast Talent{05}{05}{05}"
+  },
+  {
+   "i": 318,
+   "src": "d497d64f",
+   "de": "Du wirkst\nbedrückt.{05}{05}{05}"
+  },
+  {
+   "i": 319,
+   "src": "8d7e9020",
+   "de": "Meine Entwürfe\nklappen nicht.\nAber weißt du...{05}{05}{05}"
+  },
+  {
+   "i": 320,
+   "src": "9c81d9df",
+   "de": "Danke. Schön, dich\nzu sehen, Leo.{05}{05}{05}"
+  },
+  {
+   "i": 321,
+   "src": "dd7c6436",
+   "de": "... E-echt?\nDu sagst mir so\nnette Sachen...{05}{05}{05}"
+  },
+  {
+   "i": 322,
+   "src": "81963209",
+   "de": "Okay, mir geht's besser.\n... Ich muss auch ran!{05}{05}{05}"
+  },
+  {
+   "i": 323,
+   "src": "e71b171a",
+   "de": "Danke.\nDein Lächeln\nberuhigt mich total.{05}{05}{05}"
+  },
+  {
+   "i": 324,
+   "src": "1ba633c5",
+   "de": "Bestand prüfen{05}{05}{05}"
+  },
+  {
+   "i": 325,
+   "src": "f3467131",
+   "de": "... Kein Wunder.\nDu bist fast ganz oben\nin der Rangliste!{05}{05}{05}"
+  },
+  {
+   "i": 326,
+   "src": "aa5eb945",
+   "de": "Du gibst echt alles, weißt du...{05}{05}{05}"
+  },
+  {
+   "i": 327,
+   "src": "aec1e891",
+   "de": "Genug Trübsal.\nZeit, Gas zu geben.{05}{05}{05}"
+  },
+  {
+   "i": 328,
+   "src": "8e4688c5",
+   "de": "Bis später!{05}{05}{05}"
+  },
+  {
+   "i": 329,
+   "src": "6fd7f2b8",
+   "de": "Mit Leo ging es voran.\nHerrendaten aktualisiert.{05}{05}{05}"
+  },
+  {
+   "i": 330,
+   "src": "b219dd40",
+   "de": "Charme plus 5!{05}{05}{05}"
+  },
+  {
+   "i": 331,
+   "src": "feb7427e",
+   "de": "Das Telefon klingelt{05}{05}{05}"
+  },
+  {
+   "i": 332,
+   "src": "3dd8d250",
+   "de": "%s!\nDu bist echt toll.{05}{05}{05}"
+  },
+  {
+   "i": 333,
+   "src": "b456a125",
+   "de": "Stand jetzt bist du\nNr. 1 der Award-\nRangliste!{05}{05}{05}"
+  },
+  {
+   "i": 334,
+   "src": "52f93c85",
+   "de": "... Hast du Zeit?\nEin Spaziergang\nam Strand?{05}{05}{05}"
+  },
+  {
+   "i": 335,
+   "src": "e0481841",
+   "de": "Klar!{05}{05}{05}"
+  },
+  {
+   "i": 336,
+   "src": "41754d24",
+   "de": "Bis am Strand!\nIch freu mich!{05}{05}{05}"
+  },
+  {
+   "i": 337,
+   "src": "dbb8adb6",
+   "de": "Ich machte mich fertig\nund ging zum Strand,\nwo Leo wartete.{05}{05}{05}"
+  },
+  {
+   "i": 338,
+   "src": "ccdf35dd",
+   "de": "Heute keine Zeit{05}{05}{05}"
+  },
+  {
+   "i": 339,
+   "src": "e887dc8b",
+   "de": "Es muss heute\nsein. Bitte, nur\neine Stunde!{05}{05}{05}"
+  },
+  {
+   "i": 340,
+   "src": "8a4c104d",
+   "de": "Ich nahm mir Zeit\nund ging zum Strand,\nwo Leo wartete.{05}{05}{05}"
+  },
+  {
+   "i": 341,
+   "src": "05ffeb05",
+   "de": "Wow, was für ein Rot!\nMein Lieblingsort\nist der Strand.{05}{05}{05}"
+  },
+  {
+   "i": 342,
+   "src": "06a72fe7",
+   "de": "Spanien hat\nüberall Meer,\nich freu mich.{05}{05}{05}"
+  },
+  {
+   "i": 343,
+   "src": "5f576178",
+   "de": "Kaum hatte ich mich an die\n{1B}C9Harbor City{1B}C1{1B}h0273 gewöhnt...\nAlles zurückzulassen...{05}{05}{05}"
+  },
+  {
+   "i": 344,
+   "src": "5fb5df5c",
+   "de": "Das Beste hier bist aber du{05}{05}{05}"
+  },
+  {
+   "i": 345,
+   "src": "fc1ed5f6",
+   "de": "Du hast mich mit Kaffee\nbegossen, und ich seh dich...{05}{05}{05}"
+  },
+  {
+   "i": 346,
+   "src": "c1655a99",
+   "de": "... %s,\nich bin echt dankbar\nfür das Geld.{05}{05}{05}"
+  },
+  {
+   "i": 347,
+   "src": "46c5fbe9",
+   "de": "Du hast das alles für mich\ngetan, und ich...{05}{05}{05}"
+  },
+  {
+   "i": 348,
+   "src": "026577bd",
+   "de": "Nein, ich kann's nicht\nsagen... Vergiss es.{05}{05}{05}"
+  },
+  {
+   "i": 349,
+   "src": "28e32d6b",
+   "de": "Schau, %s. Zwei\nMöwen fliegen\nzusammen.{05}{05}{05}"
+  },
+  {
+   "i": 350,
+   "src": "e1b48503",
+   "de": "Süß. Vielleicht warten\nKüken auf sie.{05}{05}{05}"
+  },
+  {
+   "i": 351,
+   "src": "7f038419",
+   "de": "Auch daheim ist der\nStrand schön.{05}{05}{05}"
+  },
+  {
+   "i": 352,
+   "src": "5544a3ac",
+   "de": "Im Sommer sah ich Glühwürmchen\nund vom Boot den Himmel.\nSternsagen sind so romantisch.{05}{05}{05}"
+  },
+  {
+   "i": 353,
+   "src": "fc945470",
+   "de": "Ich will hin{05}{05}{05}"
+  },
+  {
+   "i": 354,
+   "src": "46b0686f",
+   "de": "Komm mich mal besuchen.\nIch will dir so\nvieles zeigen.{05}{05}{05}"
+  },
+  {
+   "i": 356,
+   "src": "acfa3e1a",
+   "de": "Ich wollt's dir zeigen{05}{05}{05}"
+  },
+  {
+   "i": 357,
+   "src": "0f0b7c69",
+   "de": "Als ich Geld hatte, hätte\nich dich einladen können,\naber jetzt ist es ungünstig.{05}{05}{05}"
+  },
+  {
+   "i": 358,
+   "src": "7b1afb3d",
+   "de": "... Hätte ich\ndich doch früher\ngetroffen.{05}{05}{05}"
+  },
+  {
+   "i": 359,
+   "src": "4c090d66",
+   "de": "Es wird kalt.\nGehen wir rein?{05}{05}{05}"
+  },
+  {
+   "i": 360,
+   "src": "6fd7f2b8",
+   "de": "Mit Leo ging es voran.\nHerrendaten aktualisiert.{05}{05}{05}"
+  },
+  {
+   "i": 361,
+   "src": "b219dd40",
+   "de": "Charme um 5 gestiegen{05}{05}{05}"
+  },
+  {
+   "i": 362,
+   "src": "4f664f4a",
+   "de": "Ein Brief aus Spanien kam{05}{05}{05}"
+  },
+  {
+   "i": 363,
+   "src": "5cf42f20",
+   "de": "Darin ein Foto von Leo,\nlächelnd vor einer\nschönen Altstadt.{05}{05}{05}"
+  },
+  {
+   "i": 364,
+   "src": "8e5d7c40",
+   "de": "\"Glückwunsch! {1B}C9Silver Award{1B}C1{1B}h0022,\nriesig! Sogar {1B}C9Shinji{1B}C1{1B}h0059 hat\nmir gemailt.\"{05}{05}{05}"
+  },
+  {
+   "i": 365,
+   "src": "0ddb8e57",
+   "de": "\"Aber ich selbst bin\ngerade etwas mies drauf.\"{05}{05}{05}"
+  },
+  {
+   "i": 366,
+   "src": "ec16b370",
+   "de": "\"Ich war an der {1B}C9Costa del Sol{1B}C1{1B}h0078\nund dachte: Perfekt wär's,\nwärst du bei mir...\"{05}{05}{05}"
+  },
+  {
+   "i": 367,
+   "src": "61af2225",
+   "de": "\"Ich schlief ein und wünschte\nmir, dich wenigstens im\nTraum zu sehen. Und da!\"{05}{05}{05}"
+  },
+  {
+   "i": 368,
+   "src": "3e5d290f",
+   "de": "\"Ich wollte rufen, doch ein\nanderer kam, nahm deinen Arm,\nund ihr gingt am Strand.\"{05}{05}{05}"
+  },
+  {
+   "i": 369,
+   "src": "ffe0af60",
+   "de": "\"Mit deinem schönsten\nLächeln. Da wachte ich auf.\"{05}{05}{05}"
+  },
+  {
+   "i": 370,
+   "src": "51af2696",
+   "de": "\"Mann, das hat gesessen.\nKein Witz!\nWarte, bis ich zurück bin!\"{05}{05}{05}"
+  },
+  {
+   "i": 371,
+   "src": "4b0ffbb3",
+   "de": "\"Ich feile an mir,\nalles für dich.\nBis dann, ciao.\"{05}{05}{05}"
+  },
+  {
+   "i": 372,
+   "src": "becea3e5",
+   "de": "Mir fiel die Hausaufgabe ein,\nund ich ging in\nFlemings Büro.{05}{05}{05}"
+  },
+  {
+   "i": 373,
+   "src": "164485ea",
+   "de": "Komm rein{05}{05}{05}"
+  },
+  {
+   "i": 374,
+   "src": "ea479307",
+   "de": "... Da du hier bist,\nhast du sicher eine\nAntwort.{05}{05}{05}"
+  },
+  {
+   "i": 375,
+   "src": "a56342cb",
+   "de": "Nun,\nwas ist dein Konzept?{05}{05}{05}"
+  },
+  {
+   "i": 376,
+   "src": "51af670c",
+   "de": "Ein Laden mit allerlei Kleidung{05}{05}{05}"
+  },
+  {
+   "i": 377,
+   "src": "42275bf4",
+   "de": "Das ist kein {1B}C9Konzept{1B}C1{1B}h0147.\nSo sticht dein Laden nicht\nhervor. Denk neu!{05}{05}{05}"
+  },
+  {
+   "i": 378,
+   "src": "2d6baab8",
+   "de": "Ein Laden, wo man\nsein besseres Ich\nentdeckt.{05}{05}{05}"
+  },
+  {
+   "i": 379,
+   "src": "4ce19751",
+   "de": "Nr. 1 bei Kundenzufriedenheit{05}{05}{05}"
+  },
+  {
+   "i": 380,
+   "src": "e1c3ab2b",
+   "de": "Aha, doch auch mit klarem\n{1B}C9Konzept{1B}C1{1B}h0147 brauchst du\nWirtschaftswissen.{05}{05}{05}"
+  },
+  {
+   "i": 381,
+   "src": "feccdf9d",
+   "de": "Willst du nicht scheitern,\nlerne gut in meinem Kurs.{05}{05}{05}"
+  },
+  {
+   "i": 382,
+   "src": "2430d10d",
+   "de": "Und lerne auch die\nWürde einer Chefin.\nVerstanden?{05}{05}{05}"
+  },
+  {
+   "i": 383,
+   "src": "7767d8be",
+   "de": "Zuerst zählt das Aussehen{05}{05}{05}"
+  },
+  {
+   "i": 384,
+   "src": "6c34a480",
+   "de": "Gerade im Kundendienst ist der\n{1B}C9Erste Eindruck{1B}C1{1B}h0148\nalles.{05}{05}{05}"
+  },
+  {
+   "i": 385,
+   "src": "1e325482",
+   "de": "Verliere nicht durch\nschlechte Manieren.\nMit Übung kann es jede.{05}{05}{05}"
+  },
+  {
+   "i": 386,
+   "src": "2d40e37f",
+   "de": "Bei uns bläuen Eltern uns\nManieren und Haltung ein.\nMerk dir das gut.{05}{05}{05}"
+  },
+  {
+   "i": 387,
+   "src": "0c209427",
+   "de": "Viele in diesem Kurs sind\nschwach in \"Wirtschaft\".{05}{05}{05}"
+  },
+  {
+   "i": 388,
+   "src": "ff7c5c48",
+   "de": "... Nach dem Unterricht gibt\nes Nachhilfe. In mein Büro.{05}{05}{05}"
+  },
+  {
+   "i": 389,
+   "src": "d00e7209",
+   "de": "Uff,\nschluss mit {1B}C9Finanzen{1B}C1{1B}h0152 für mich!\nIch geh heim!{05}{05}{05}"
+  },
+  {
+   "i": 390,
+   "src": "5d943596",
+   "de": "Naomi ging\nfrüher.{05}{05}{05}"
+  },
+  {
+   "i": 391,
+   "src": "7e52ae84",
+   "de": "Die gelben Antworten\nändern dein Liebesglück{05}{05}{05}"
+  },
+  {
+   "i": 392,
+   "src": "39e52b9c",
+   "de": "Gehen wir zu\nMr. Flemings\nNachhilfe.{05}{05}{05}"
+  },
+  {
+   "i": 393,
+   "src": "5299cd7f",
+   "de": "... Offenbar bist du\ndie einzige mit\nLerneifer.{05}{05}{05}"
+  },
+  {
+   "i": 394,
+   "src": "76dff300",
+   "de": "Doch als {1B}C9Inhaberin{1B}C1{1B}h0005 brauchst du\n{1B}C9Finanzwesen{1B}C1{1B}h0152 zum Überleben.\nZum Beispiel...{05}{05}{05}"
+  },
+  {
+   "i": 395,
+   "src": "86689621",
+   "de": "Wie heißt der Gewinn aus dem\nAlltagsgeschäft einer Firma?{05}{05}{05}"
+  },
+  {
+   "i": 396,
+   "src": "eb1e37c2",
+   "de": "Ordentlicher{05}{05}{05}"
+  },
+  {
+   "i": 397,
+   "src": "9e4fd487",
+   "de": "Gut. Steckt im Namen.\nDas muss sofort kommen.{05}{05}{05}"
+  },
+  {
+   "i": 398,
+   "src": "5428ba11",
+   "de": "Ökonomischer{05}{05}{05}"
+  },
+  {
+   "i": 399,
+   "src": "6b75bbf2",
+   "de": "Gibt es nicht.\nPräg dir \"ordentlicher\nGewinn\" ein.{05}{05}{05}"
+  },
+  {
+   "i": 400,
+   "src": "04be8352",
+   "de": "Reingewinn{05}{05}{05}"
+  },
+  {
+   "i": 401,
+   "src": "5b7c5b09",
+   "de": "Schlag erst nach, was\n\"laufende Periode\" heißt. So ist\nder {1B}C9Platinum Award{1B}C1{1B}h0003 fern.{05}{05}{05}"
+  },
+  {
+   "i": 402,
+   "src": "b8988c35",
+   "de": "Schlechte Haltung.\nSteh gerade.{05}{05}{05}"
+  },
+  {
+   "i": 403,
+   "src": "757bf36c",
+   "de": "Brust immer raus und\nKinn rein.{05}{05}{05}"
+  },
+  {
+   "i": 404,
+   "src": "6e62c878",
+   "de": "Ich stand gerade{05}{05}{05}"
+  },
+  {
+   "i": 405,
+   "src": "8f16e1bc",
+   "de": "Nun --\nlos geht's.{05}{05}{05}"
+  },
+  {
+   "i": 406,
+   "src": "af3b9874",
+   "de": "{1B}C9Finanzen{1B}C6{1B}h0152 wiederholt.\nKlugheit um 3 gestiegen!{05}{05}{05}"
+  },
+  {
+   "i": 407,
+   "src": "6abb3c4f",
+   "de": "Ich beschloss, ab\nheute mit geradem\nRücken zu gehen.{05}{05}{05}"
+  },
+  {
+   "i": 408,
+   "src": "cce828c0",
+   "de": "Ich gehe heim{05}{05}{05}"
+  },
+  {
+   "i": 409,
+   "src": "ea843881",
+   "de": "Ich schwänzte\ndie Nachhilfe.{05}{05}{05}"
+  },
+  {
+   "i": 410,
+   "src": "7b5adf0a",
+   "de": "Eine Liebe ist vorbei.{05}{05}{05}"
+  },
+  {
+   "i": 411,
+   "src": "7e52ae84",
+   "de": "Gelbe Antworten ändern\ndein Liebesleben.{05}{05}{05}"
+  },
+  {
+   "i": 412,
+   "src": "96aa5b6c",
+   "de": "Gehen wir in Flemings Labor.{05}{05}{05}"
+  },
+  {
+   "i": 413,
+   "src": "d5d2e1ab",
+   "de": "Du?{05}{05}{05}"
+  },
+  {
+   "i": 414,
+   "src": "4dac517e",
+   "de": "Neulich sah ich dich beim\nFotoshooting posieren.\nDeine Posen saßen!{05}{05}{05}"
+  },
+  {
+   "i": 415,
+   "src": "5cfd8a46",
+   "de": "Und außerdem...\nBessere Haltung.{05}{05}{05}"
+  },
+  {
+   "i": 416,
+   "src": "2803f4bf",
+   "de": "So, wie du stehst,\npasst du auf jedes\nedle Fest.{05}{05}{05}"
+  },
+  {
+   "i": 417,
+   "src": "8d30b6e7",
+   "de": "Dank dir, Sir{05}{05}{05}"
+  },
+  {
+   "i": 418,
+   "src": "8eaa04fe",
+   "de": "Nein, du warst immer\nsorgfältig. Das ist alles\ndeine Arbeit.{05}{05}{05}"
+  },
+  {
+   "i": 419,
+   "src": "3f4dad01",
+   "de": "Warum hast du mich empfohlen?{05}{05}{05}"
+  },
+  {
+   "i": 420,
+   "src": "dab137db",
+   "de": "Du bist fleißig, hast\nStil und Haltung.{05}{05}{05}"
+  },
+  {
+   "i": 421,
+   "src": "f8b58e6d",
+   "de": "Zudem klettert dein\nLaden in der\nRangliste.{05}{05}{05}"
+  },
+  {
+   "i": 422,
+   "src": "b3c8bd6d",
+   "de": "Es läuft wohl gut\nbei dir. Prima!{05}{05}{05}"
+  },
+  {
+   "i": 423,
+   "src": "e883965b",
+   "de": "Nun... ich habe Tee\ngemacht. Eine Tasse?{05}{05}{05}"
+  },
+  {
+   "i": 424,
+   "src": "9aaee771",
+   "de": "Deine Beziehung zu\nFleming ist gewachsen.\nHerrendaten aktualisiert!{05}{05}{05}"
+  },
+  {
+   "i": 425,
+   "src": "b219dd40",
+   "de": "Charme plus 5!{05}{05}{05}"
+  },
+  {
+   "i": 426,
+   "src": "d4b60ea9",
+   "de": "Ich gehe heim{05}{05}{05}"
+  },
+  {
+   "i": 427,
+   "src": "0be683cf",
+   "de": "Ich ging direkt heim{05}{05}{05}"
+  },
+  {
+   "i": 428,
+   "src": "7b5adf0a",
+   "de": "Eine Romanze ist vorbei.{05}{05}{05}"
+  },
+  {
+   "i": 429,
+   "src": "9b91bbc6",
+   "de": "%s, heute bist du\nseine Assistentin?{05}{05}{05}"
+  },
+  {
+   "i": 430,
+   "src": "b0156f3a",
+   "de": "Allein mit dem großen\nMr. Fleming, du Glück.{05}{05}{05}"
+  },
+  {
+   "i": 431,
+   "src": "e1f89246",
+   "de": "Weißt du, ich hab mich über\nEngland schlau gemacht...{05}{05}{05}"
+  },
+  {
+   "i": 432,
+   "src": "0a2a38c5",
+   "de": "Da zählt der Stand so sehr,\nund all die strengen\nBräuche. Echt schwer!{05}{05}{05}"
+  },
+  {
+   "i": 433,
+   "src": "ee43fd3c",
+   "de": "Ich würde da nicht passen...\nSelbst wenn Mr. Fleming\nschön und reich ist...{05}{05}{05}"
+  },
+  {
+   "i": 434,
+   "src": "ed33acf5",
+   "de": "Nach Naomis Sorgen\nverabschiedete ich mich\nund ging zu Flemings Labor.{05}{05}{05}"
+  },
+  {
+   "i": 435,
+   "src": "555ab407",
+   "de": "Hey, danke.\n{1B}C9Pünktlich{1B}C1{1B}h0046 wie immer.\nSortier mir die Post.{05}{05}{05}"
+  },
+  {
+   "i": 436,
+   "src": "06fc1e1f",
+   "de": "Ich öffnete die Post mit dem\nPapiermesser und klammerte\ndie Inhalte zusammen.{05}{05}{05}"
+  },
+  {
+   "i": 437,
+   "src": "93677f90",
+   "de": "Ich fand den\nBrief einer Frau\nin der Post.{05}{05}{05}"
+  },
+  {
+   "i": 438,
+   "src": "21c59e5e",
+   "de": "Von Anne?\nMacht nichts.\nMach ihn auf.{05}{05}{05}"
+  },
+  {
+   "i": 439,
+   "src": "1c6479ad",
+   "de": "Darin ein Foto\neiner schönen\nBlondine.{05}{05}{05}"
+  },
+  {
+   "i": 440,
+   "src": "de745ce0",
+   "de": "Spontan lobte ich die\nFrau auf dem Foto.{05}{05}{05}"
+  },
+  {
+   "i": 441,
+   "src": "ce33af5e",
+   "de": "Echt?\nDu bist viel\nbezaubernder als sie.{05}{05}{05}"
+  },
+  {
+   "i": 442,
+   "src": "518b437f",
+   "de": "Wie steht ihr\nzueinander?{05}{05}{05}"
+  },
+  {
+   "i": 443,
+   "src": "33ee337a",
+   "de": "Neugierig, was?\n{1B}C9Adelsfreunde{1B}C1{1B}h0157.\nViel wichtiger...{05}{05}{05}"
+  },
+  {
+   "i": 444,
+   "src": "ee1cd51c",
+   "de": "Oh... vielen\nDank.{05}{05}{05}"
+  },
+  {
+   "i": 445,
+   "src": "1fe20749",
+   "de": "Du bist fähiger\nals erwartet.{05}{05}{05}"
+  },
+  {
+   "i": 446,
+   "src": "38c3ea8d",
+   "de": "Ehrlich, das hilft.\nJe besser die Hilfe,\ndesto schneller ich.{05}{05}{05}"
+  },
+  {
+   "i": 447,
+   "src": "0eeb2d8a",
+   "de": "Mit deinem Wissen und\nStil ist es nicht fern,\neine große Dame zu werden...{05}{05}{05}"
+  },
+  {
+   "i": 448,
+   "src": "7e52ae84",
+   "de": "Die gelben Antworten\nändern dein Liebesglück{05}{05}{05}"
+  },
+  {
+   "i": 449,
+   "src": "6befb794",
+   "de": "Wenn du willst... soll\nich dich selbst schulen?{05}{05}{05}"
+  },
+  {
+   "i": 450,
+   "src": "812d2fe6",
+   "de": "Ja!\nBitte leite mich.{05}{05}{05}"
+  },
+  {
+   "i": 451,
+   "src": "5452dc07",
+   "de": "Nun gut. Um eine Dame aus\ndir zu machen, musst du\nHürden nehmen.{05}{05}{05}"
+  },
+  {
+   "i": 452,
+   "src": "13393537",
+   "de": "Zuerst schärfe den Geist...\nHol Bestnoten in der\n{1B}C9Akademie{1B}C1{1B}h0001prüfung.{05}{05}{05}"
+  },
+  {
+   "i": 453,
+   "src": "d375ff52",
+   "de": "Okay?{05}{05}{05}"
+  },
+  {
+   "i": 454,
+   "src": "dcafa1de",
+   "de": "Ach ja... neulich kam ich\nan deinem Laden vorbei.\nDa war viel los!{05}{05}{05}"
+  },
+  {
+   "i": 455,
+   "src": "906d4e72",
+   "de": "Kein Wunder bei deinem\nhohen Award-Rang.{05}{05}{05}"
+  },
+  {
+   "i": 456,
+   "src": "92fa8d50",
+   "de": "Ich zeige dir\nden Laden.{05}{05}{05}"
+  },
+  {
+   "i": 457,
+   "src": "d57c213a",
+   "de": "Akten sortiert.\nKlugheit +1!{05}{05}{05}"
+  },
+  {
+   "i": 458,
+   "src": "9aaee771",
+   "de": "Mit Fleming ging\nes voran.\nHerrendaten aktualisiert.{05}{05}{05}"
+  },
+  {
+   "i": 459,
+   "src": "b219dd40",
+   "de": "Charme plus 5!{05}{05}{05}"
+  },
+  {
+   "i": 460,
+   "src": "35460680",
+   "de": "Nein danke{05}{05}{05}"
+  },
+  {
+   "i": 461,
+   "src": "c889888b",
+   "de": "... Gut. Vergiss, was ich\nsagte. Guten Tag.{05}{05}{05}"
+  },
+  {
+   "i": 462,
+   "src": "39d99180",
+   "de": "Ich verließ das Labor\nund ging allein heim.{05}{05}{05}"
+  },
+  {
+   "i": 463,
+   "src": "7b5adf0a",
+   "de": "Romanze ist vorbei{05}{05}{05}"
+  },
+  {
+   "i": 464,
+   "src": "8d5ebce1",
+   "de": "Chefin, Chefin!\nMr. Fleming will\ndich sehen!{05}{05}{05}"
+  },
+  {
+   "i": 465,
+   "src": "815755a6",
+   "de": "Wie man sagt, ein echter\nenglischer Gentleman.\nSo cool!{05}{05}{05}"
+  },
+  {
+   "i": 466,
+   "src": "f6abca5b",
+   "de": "Guten Morgen.\nDarf ich mir den\nLaden ansehen?{05}{05}{05}"
+  },
+  {
+   "i": 467,
+   "src": "444fce6a",
+   "de": "Bei {1B}C9Ladenschluss{1B}C1{1B}h0287, wow!\nGar kein Bestand mehr!{05}{05}{05}"
+  },
+  {
+   "i": 468,
+   "src": "0a0274c4",
+   "de": "Doch nimm nächstes Mal\nFrühjahrs- und Sommerware\nfrüher ins Lager.{05}{05}{05}"
+  },
+  {
+   "i": 469,
+   "src": "ab40300d",
+   "de": "Ah... Der Laden wirkt\neinheitlich. Sehr schön.{05}{05}{05}"
+  },
+  {
+   "i": 470,
+   "src": "a087db11",
+   "de": "Dein {1B}C9Konzept{1B}C1{1B}h0147 kommt\nwirklich durch.{05}{05}{05}"
+  },
+  {
+   "i": 471,
+   "src": "fdac663a",
+   "de": "Jedes Detail ist\ndurchdacht.\nSehr gute Arbeit.{05}{05}{05}"
+  },
+  {
+   "i": 472,
+   "src": "b229f6a9",
+   "de": "Du lernst schnell.\nAb jetzt legst du richtig\nzu. Klingt gut?{05}{05}{05}"
+  },
+  {
+   "i": 473,
+   "src": "71bf1256",
+   "de": "Ja!{05}{05}{05}"
+  },
+  {
+   "i": 474,
+   "src": "fa04e654",
+   "de": "Selbst als Nr. 1 der\n{1B}C9Harbor City{1B}C1{1B}h0273-Liste...{05}{05}{05}"
+  },
+  {
+   "i": 475,
+   "src": "afbf30c4",
+   "de": "Der {1B}C9globale{1B}C1{1B}h0143 Markt\nwartet auf dich.\nDu schaffst das.{05}{05}{05}"
+  },
+  {
+   "i": 476,
+   "src": "214a047a",
+   "de": "... Bitte sei gnädig{05}{05}{05}"
+  },
+  {
+   "i": 477,
+   "src": "c1c3e469",
+   "de": "Nein, ich schone dich nicht.\nDu hast das Zeug zum\nersten Platz.{05}{05}{05}"
+  },
+  {
+   "i": 478,
+   "src": "e5a44d00",
+   "de": "Je mehr du feilst,\ndesto mehr glänzt du.\nWirklich bewundernswert.{05}{05}{05}"
+  },
+  {
+   "i": 479,
+   "src": "34dd6388",
+   "de": "Ich half als\nAssistentin in\nFlemings Labor.{05}{05}{05}"
+  },
+  {
+   "i": 480,
+   "src": "67b944b7",
+   "de": "Ah, ich wartete{05}{05}{05}"
+  },
+  {
+   "i": 481,
+   "src": "c2487945",
+   "de": "Heutige Aufgabe: ...{05}{05}{05}"
+  },
+  {
+   "i": 482,
+   "src": "8865d45c",
+   "de": "Leg all diese Artikel\nunter {1B}C9Ablage{1B}C1{1B}h0300 mit\nrichtigen Titeln ab.{05}{05}{05}"
+  },
+  {
+   "i": 483,
+   "src": "8537ac5a",
+   "de": "... Fast Teezeit.\nTee zu brühen ist eine\nKunst. Schau genau zu.{05}{05}{05}"
+  },
+  {
+   "i": 484,
+   "src": "759a57e1",
+   "de": "Ordne die Unterlagen.\nSei vorsichtig.\nAlle sind wertvoll.{05}{05}{05}"
+  },
+  {
+   "i": 485,
+   "src": "09f876a8",
+   "de": "Was? Warum ich an\nso einem Ort\nunterrichte?{05}{05}{05}"
+  },
+  {
+   "i": 486,
+   "src": "8dc6e25b",
+   "de": "Der Vorsitzende war\nmein Studienfreund.{05}{05}{05}"
+  },
+  {
+   "i": 487,
+   "src": "fe98649d",
+   "de": "Auch für die Forschung\nbleibe ich noch Jahre.{05}{05}{05}"
+  },
+  {
+   "i": 488,
+   "src": "d8c012ad",
+   "de": "Assistiert.\nKlugheit +1{05}{05}{05}"
+  },
+  {
+   "i": 489,
+   "src": "d9bf9982",
+   "de": "Ich habe assistiert{05}{05}{05}"
+  },
+  {
+   "i": 490,
+   "src": "ea720e01",
+   "de": "George ist da!{05}{05}{05}"
+  },
+  {
+   "i": 491,
+   "src": "a6180a2c",
+   "de": "Hey, %s!{05}{05}{05}"
+  },
+  {
+   "i": 492,
+   "src": "d29bd8f3",
+   "de": "Nicht schlecht für Level 3!\nGlückwunsch!{05}{05}{05}"
+  },
+  {
+   "i": 493,
+   "src": "5ef5be78",
+   "de": "Du beeindruckst mich.\nJetzt bin ich neugierig.{05}{05}{05}"
+  },
+  {
+   "i": 494,
+   "src": "07a1d1a0",
+   "de": "%s,\nzur Feier deines Aufstiegs:\nAbendessen?{05}{05}{05}"
+  },
+  {
+   "i": 495,
+   "src": "19b4a2e9",
+   "de": "Ein nettes Angebot,\naber ähm...{05}{05}{05}"
+  },
+  {
+   "i": 496,
+   "src": "d56d5bdc",
+   "de": "Warum? Ich will deine\nGeschichte hören. Ich buche\ndas beste Lokal!{05}{05}{05}"
+  },
+  {
+   "i": 497,
+   "src": "8a4fce04",
+   "de": "Danke!{05}{05}{05}"
+  },
+  {
+   "i": 498,
+   "src": "5726ddb2",
+   "de": "Ich kenne ein tolles Lokal.\nIch reserviere!{05}{05}{05}"
+  },
+  {
+   "i": 499,
+   "src": "0330f569",
+   "de": "Ups, sorry{05}{05}{05}"
+  },
+  {
+   "i": 500,
+   "src": "d0ce3ac3",
+   "de": "Ich bin's.\nAch... so.{05}{05}{05}"
+  },
+  {
+   "i": 501,
+   "src": "df513df1",
+   "de": "Sorry, ich\nmuss los.{05}{05}{05}"
+  },
+  {
+   "i": 502,
+   "src": "3a8e3ed4",
+   "de": "Ich habe eine dringende\nVertragsunterschrift.{05}{05}{05}"
+  },
+  {
+   "i": 503,
+   "src": "4b6ba698",
+   "de": "Freu mich auf das Essen!\nIch melde mich.\nBis dann, %s!{05}{05}{05}"
+  }
+ ]
+}

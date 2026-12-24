@@ -1,0 +1,9704 @@
+{
+ "comment": "Pictures with text: the texture (file, index, hash of its original data) and the German drawn over each box of Japanese.",
+ "textures": [
+  {
+   "file": "/Academy/05_academy_d.arc",
+   "index": "stamp_failure.bclim",
+   "src": "417DFBD652E42EA2",
+   "labels": [
+    {
+     "box": [
+      6,
+      6,
+      54,
+      54
+     ],
+     "circle": [
+      29.5,
+      29.5,
+      19.5
+     ],
+     "span": [
+      12,
+      47
+     ],
+     "scale": 0.5,
+     "de": "NEIN",
+     "glow": null
+    }
+   ]
+  },
+  {
+   "file": "/Academy/05_academy_d.arc",
+   "index": "stamp_pass.bclim",
+   "src": "C2A7888E76195389",
+   "labels": [
+    {
+     "box": [
+      6,
+      6,
+      54,
+      54
+     ],
+     "circle": [
+      29.5,
+      29.5,
+      19.5
+     ],
+     "span": [
+      12,
+      47
+     ],
+     "scale": 0.5,
+     "de": "OK!",
+     "glow": null
+    }
+   ]
+  },
+  {
+   "file": "/Academy/05_academy_d02.arc",
+   "index": "judge_0_0.bclim",
+   "src": "97EB7036B36ED646",
+   "labels": [
+    {
+     "box": [
+      0,
+      6,
+      64,
+      50
+     ],
+     "de": "Rich"
+    }
+   ]
+  },
+  {
+   "file": "/Academy/05_academy_d02.arc",
+   "index": "judge_0_1.bclim",
+   "src": "9313059C417AA8DA",
+   "labels": [
+    {
+     "box": [
+      0,
+      3,
+      64,
+      50
+     ],
+     "de": "tig",
+     "ink": [
+      250,
+      67,
+      112,
+      255
+     ],
+     "glow": [
+      254,
+      252,
+      252,
+      254
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Academy/05_academy_d02.arc",
+   "index": "judge_1_0.bclim",
+   "src": "0EF94CF36B850151",
+   "labels": [
+    {
+     "box": [
+      0,
+      3,
+      64,
+      48
+     ],
+     "de": "Un"
+    }
+   ]
+  },
+  {
+   "file": "/Academy/05_academy_d02.arc",
+   "index": "judge_1_1.bclim",
+   "src": "F0E892F9DDE87D9B",
+   "labels": [
+    {
+     "box": [
+      0,
+      4,
+      64,
+      48
+     ],
+     "de": "rich"
+    }
+   ]
+  },
+  {
+   "file": "/Academy/05_academy_d02.arc",
+   "index": "judge_1_2.bclim",
+   "src": "FDEF2B5387EAB750",
+   "labels": [
+    {
+     "box": [
+      0,
+      1,
+      64,
+      48
+     ],
+     "de": "tig"
+    }
+   ]
+  },
+  {
+   "file": "/Academy/05_academy_d02.arc",
+   "index": "judge_2.bclim",
+   "src": "B714A1E306891822",
+   "labels": [
+    {
+     "box": [
+      0,
+      0,
+      256,
+      48
+     ],
+     "de": "Zeit um"
+    }
+   ]
+  },
+  {
+   "file": "/Academy/05_academy_d02.arc",
+   "index": "txt_start.bclim",
+   "src": "6A8FBA6724876491",
+   "labels": [
+    {
+     "box": [
+      18,
+      1,
+      242,
+      52
+     ],
+     "de": "Teststart"
+    }
+   ]
+  },
+  {
+   "file": "/Academy/05_academy_d02.arc",
+   "index": "txt_start_kimatsu.bclim",
+   "src": "FD85FB896DB761C1",
+   "labels": [
+    {
+     "box": [
+      1,
+      0,
+      257,
+      52
+     ],
+     "de": "Abschlussprüfung!"
+    }
+   ]
+  },
+  {
+   "file": "/Academy/AcademyQuiz.g1t",
+   "index": 4,
+   "src": "9CF06DEB92B27955",
+   "labels": [
+    {
+     "box": [
+      1,
+      0,
+      64,
+      26
+     ],
+     "de": "Unterricht"
+    },
+    {
+     "box": [
+      2,
+      33,
+      63,
+      58
+     ],
+     "de": "Quiz 1"
+    },
+    {
+     "box": [
+      2,
+      65,
+      65,
+      90
+     ],
+     "de": "Quiz 2"
+    },
+    {
+     "box": [
+      2,
+      97,
+      66,
+      122
+     ],
+     "de": "Quiz 3"
+    },
+    {
+     "box": [
+      2,
+      129,
+      67,
+      154
+     ],
+     "de": "Quiz 4"
+    },
+    {
+     "box": [
+      2,
+      161,
+      66,
+      186
+     ],
+     "de": "Quiz 5"
+    },
+    {
+     "box": [
+      2,
+      193,
+      67,
+      218
+     ],
+     "de": "Quiz 6"
+    },
+    {
+     "box": [
+      2,
+      225,
+      66,
+      250
+     ],
+     "de": "Quiz 7"
+    },
+    {
+     "box": [
+      2,
+      257,
+      67,
+      282
+     ],
+     "de": "Quiz 8"
+    },
+    {
+     "box": [
+      2,
+      289,
+      66,
+      314
+     ],
+     "de": "Quiz 9"
+    },
+    {
+     "box": [
+      2,
+      321,
+      76,
+      346
+     ],
+     "de": "Quiz 10"
+    },
+    {
+     "box": [
+      1,
+      353,
+      64,
+      379
+     ],
+     "de": "Erklärung"
+    }
+   ]
+  },
+  {
+   "file": "/Academy/AcademyResult.g1t",
+   "index": 2,
+   "src": "ED304004B855672D",
+   "labels": [
+    {
+     "box": [
+      109,
+      36,
+      211,
+      55
+     ],
+     "de": "Abschluss"
+    }
+   ]
+  },
+  {
+   "file": "/Academy/AcademySelect.g1t",
+   "index": 7,
+   "src": "C4448305B0899A0B",
+   "labels": [
+    {
+     "box": [
+      5,
+      3,
+      75,
+      17
+     ],
+     "de": "Mode"
+    },
+    {
+     "box": [
+      12,
+      22,
+      69,
+      37
+     ],
+     "de": "Business"
+    },
+    {
+     "box": [
+      18,
+      43,
+      62,
+      56
+     ],
+     "de": "Manieren"
+    }
+   ]
+  },
+  {
+   "file": "/Academy/AcademySelect.g1t",
+   "index": 8,
+   "src": "0DC8E6E793B2D574",
+   "labels": [
+    {
+     "box": [
+      33,
+      1,
+      122,
+      15
+     ],
+     "de": "Lernstoff"
+    }
+   ]
+  },
+  {
+   "file": "/Academy/AcademyStill.g1t",
+   "index": 11,
+   "src": "2C263DF0DA280E72",
+   "labels": [
+    {
+     "box": [
+      40,
+      9,
+      77,
+      27
+     ],
+     "de": "Stuhl"
+    }
+   ]
+  },
+  {
+   "file": "/Academy/AcademyStill.g1t",
+   "index": 32,
+   "src": "894175F5BE71A5DB",
+   "labels": [
+    {
+     "box": [
+      44,
+      22,
+      73,
+      35
+     ],
+     "de": "Kredit",
+     "span": [
+      44,
+      74
+     ]
+    },
+    {
+     "box": [
+      8,
+      35,
+      37,
+      47
+     ],
+     "de": "Guthaben",
+     "span": [
+      5,
+      37
+     ]
+    },
+    {
+     "box": [
+      84,
+      34,
+      115,
+      48
+     ],
+     "de": "Hilfe"
+    }
+   ]
+  },
+  {
+   "file": "/Academy/AcademyStill.g1t",
+   "index": 34,
+   "src": "B72429BBFE6F0C5F",
+   "labels": [
+    {
+     "box": [
+      24,
+      5,
+      98,
+      20
+     ],
+     "de": "Bilanz"
+    },
+    {
+     "box": [
+      12,
+      42,
+      51,
+      67
+     ],
+     "de": "Mittelnutzung",
+     "span": [
+      12,
+      51
+     ]
+    },
+    {
+     "box": [
+      68,
+      42,
+      109,
+      67
+     ],
+     "de": "Kapitalzufuhr",
+     "span": [
+      68,
+      111
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Academy/AcademyStill.g1t",
+   "index": 35,
+   "src": "3E90DFDBD85482BF",
+   "labels": [
+    {
+     "box": [
+      24,
+      5,
+      98,
+      33
+     ],
+     "de": "Bilanz"
+    },
+    {
+     "box": [
+      16,
+      39,
+      44,
+      53
+     ],
+     "de": "Aktiva",
+     "span": [
+      5,
+      54
+     ]
+    },
+    {
+     "box": [
+      76,
+      38,
+      104,
+      53
+     ],
+     "de": "Schuld",
+     "span": [
+      65,
+      113
+     ]
+    },
+    {
+     "box": [
+      68,
+      82,
+      112,
+      94
+     ],
+     "de": "Kapital",
+     "span": [
+      67,
+      113
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Academy/AcademyStill.g1t",
+   "index": 36,
+   "src": "32B1D713E5E00E94",
+   "labels": [
+    {
+     "box": [
+      46,
+      11,
+      74,
+      25
+     ],
+     "de": "Schuld",
+     "span": [
+      37,
+      83
+     ]
+    },
+    {
+     "box": [
+      38,
+      63,
+      82,
+      75
+     ],
+     "de": "Kapital",
+     "span": [
+      37,
+      83
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Academy/AcademyStill.g1t",
+   "index": 38,
+   "src": "189A222D6D22F722",
+   "labels": [
+    {
+     "box": [
+      44,
+      25,
+      73,
+      40
+     ],
+     "de": "Aktiva"
+    }
+   ]
+  },
+  {
+   "file": "/Academy/AcademyStill.g1t",
+   "index": 40,
+   "src": "B2DE99416597CFEF",
+   "labels": [
+    {
+     "box": [
+      6,
+      9,
+      49,
+      37
+     ],
+     "de": "Einnahmen",
+     "span": [
+      6,
+      49
+     ]
+    },
+    {
+     "box": [
+      75,
+      9,
+      110,
+      37
+     ],
+     "de": "Ausgaben",
+     "span": [
+      74,
+      112
+     ]
+    },
+    {
+     "box": [
+      24,
+      78,
+      98,
+      91
+     ],
+     "de": "Restgeld",
+     "span": [
+      24,
+      99
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Academy/AcademyStill.g1t",
+   "index": 41,
+   "src": "28BA59983ED1BCC5",
+   "labels": [
+    {
+     "box": [
+      15,
+      32,
+      44,
+      45
+     ],
+     "de": "Waren",
+     "span": [
+      11,
+      48
+     ]
+    },
+    {
+     "box": [
+      75,
+      32,
+      105,
+      46
+     ],
+     "de": "Preis",
+     "span": [
+      70,
+      111
+     ]
+    },
+    {
+     "box": [
+      28,
+      88,
+      102,
+      103
+     ],
+     "de": "Nach dem Verkauf..."
+    }
+   ]
+  },
+  {
+   "file": "/Academy/AcademyStill.g1t",
+   "index": 42,
+   "src": "D91CEE8AA5454C1E",
+   "labels": [
+    {
+     "box": [
+      15,
+      32,
+      44,
+      45
+     ],
+     "de": "Waren",
+     "span": [
+      11,
+      48
+     ]
+    },
+    {
+     "box": [
+      70,
+      32,
+      110,
+      45
+     ],
+     "de": "Umsatz",
+     "span": [
+      70,
+      110
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Academy/AcademyStill.g1t",
+   "index": 43,
+   "src": "4D6ED3A72FC46775",
+   "labels": [
+    {
+     "box": [
+      8,
+      19,
+      111,
+      47
+     ],
+     "de": "Verkaufskosten",
+     "span": [
+      8,
+      112
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Academy/AcademyStill.g1t",
+   "index": 45,
+   "src": "28667A50D5905634",
+   "labels": [
+    {
+     "box": [
+      8,
+      17,
+      47,
+      30
+     ],
+     "de": "Umsatz",
+     "span": [
+      7,
+      48
+     ]
+    },
+    {
+     "box": [
+      78,
+      17,
+      106,
+      30
+     ],
+     "de": "Kosten",
+     "span": [
+      72,
+      114
+     ]
+    },
+    {
+     "box": [
+      47,
+      78,
+      76,
+      91
+     ],
+     "de": "Gewinn",
+     "span": [
+      44,
+      77
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Academy/AcademyStill.g1t",
+   "index": 48,
+   "src": "12F89E203F372CF0",
+   "labels": [
+    {
+     "box": [
+      8,
+      17,
+      47,
+      30
+     ],
+     "de": "Umsatz",
+     "span": [
+      7,
+      48
+     ]
+    },
+    {
+     "box": [
+      71,
+      16,
+      114,
+      31
+     ],
+     "de": "Wareneinsatz",
+     "span": [
+      70,
+      114
+     ]
+    },
+    {
+     "box": [
+      24,
+      82,
+      99,
+      97
+     ],
+     "de": "Rohertrag"
+    }
+   ]
+  },
+  {
+   "file": "/Academy/AcademyStill.g1t",
+   "index": 49,
+   "src": "65BECCB5D8B4F536",
+   "labels": [
+    {
+     "box": [
+      45,
+      8,
+      74,
+      23
+     ],
+     "de": "Kosten"
+    },
+    {
+     "box": [
+      38,
+      90,
+      82,
+      104
+     ],
+     "de": "Verwaltung"
+    }
+   ]
+  },
+  {
+   "file": "/Academy/AcademyStill.g1t",
+   "index": 50,
+   "src": "ACAFC9D880BC08A8",
+   "labels": [
+    {
+     "box": [
+      70,
+      17,
+      114,
+      32
+     ],
+     "de": "Verwaltung"
+    },
+    {
+     "box": [
+      32,
+      91,
+      91,
+      106
+     ],
+     "de": "Betr.-Erg."
+    }
+   ]
+  },
+  {
+   "file": "/Academy/AcademyStill.g1t",
+   "index": 51,
+   "src": "472919511A903D1E",
+   "labels": [
+    {
+     "box": [
+      71,
+      6,
+      114,
+      21
+     ],
+     "de": "Wareneinsatz",
+     "span": [
+      70,
+      114
+     ]
+    },
+    {
+     "box": [
+      8,
+      17,
+      47,
+      30
+     ],
+     "de": "Umsatz",
+     "span": [
+      7,
+      48
+     ]
+    },
+    {
+     "box": [
+      73,
+      27,
+      112,
+      41
+     ],
+     "de": "Verwaltung",
+     "span": [
+      70,
+      115
+     ]
+    },
+    {
+     "box": [
+      32,
+      91,
+      91,
+      106
+     ],
+     "de": "Betr.-Erg."
+    }
+   ]
+  },
+  {
+   "file": "/Academy/AcademyStill.g1t",
+   "index": 52,
+   "src": "7BB296D60DE5E8DE",
+   "labels": [
+    {
+     "box": [
+      21,
+      33,
+      96,
+      48
+     ],
+     "de": "Rohertrag"
+    },
+    {
+     "box": [
+      29,
+      58,
+      89,
+      73
+     ],
+     "de": "Betr.-Erg."
+    }
+   ]
+  },
+  {
+   "file": "/Academy/AcademyStill.g1t",
+   "index": 53,
+   "src": "385DBDB90A2FB3BA",
+   "labels": [
+    {
+     "box": [
+      15,
+      33,
+      105,
+      48
+     ],
+     "de": "Rohmarge"
+    },
+    {
+     "box": [
+      22,
+      58,
+      96,
+      73
+     ],
+     "de": "Betr.-Marge"
+    }
+   ]
+  },
+  {
+   "file": "/Academy/AcademyStill.g1t",
+   "index": 54,
+   "src": "DAD2E0DDF29FAFE2",
+   "labels": [
+    {
+     "box": [
+      8,
+      17,
+      47,
+      30
+     ],
+     "de": "Umsatz",
+     "span": [
+      7,
+      48
+     ]
+    },
+    {
+     "box": [
+      71,
+      16,
+      114,
+      31
+     ],
+     "de": "Wareneinsatz",
+     "span": [
+      70,
+      114
+     ]
+    },
+    {
+     "box": [
+      15,
+      91,
+      105,
+      106
+     ],
+     "de": "Rohmarge"
+    }
+   ]
+  },
+  {
+   "file": "/Academy/AcademyStill.g1t",
+   "index": 56,
+   "src": "711EA373F1127C01",
+   "labels": [
+    {
+     "box": [
+      7,
+      10,
+      47,
+      37
+     ],
+     "de": "Roh-\nertrag",
+     "ink": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "span": [
+      6,
+      47
+     ]
+    },
+    {
+     "box": [
+      72,
+      19,
+      112,
+      30
+     ],
+     "de": "Verwaltung",
+     "span": [
+      72,
+      112
+     ]
+    },
+    {
+     "box": [
+      23,
+      91,
+      97,
+      106
+     ],
+     "de": "Betr.-Marge"
+    }
+   ]
+  },
+  {
+   "file": "/Academy/AcademyStill.g1t",
+   "index": 58,
+   "src": "89A2194A192CE5ED",
+   "labels": [
+    {
+     "box": [
+      72,
+      9,
+      114,
+      37
+     ],
+     "de": "Neutr.\nErg.",
+     "ink": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "span": [
+      72,
+      114
+     ]
+    },
+    {
+     "box": [
+      14,
+      11,
+      41,
+      35
+     ],
+     "de": "Betr.-\nErg.",
+     "ink": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "span": [
+      8,
+      47
+     ]
+    },
+    {
+     "box": [
+      30,
+      91,
+      90,
+      106
+     ],
+     "de": "Ord. Gewinn"
+    }
+   ]
+  },
+  {
+   "file": "/Academy/AcademyStill.g1t",
+   "index": 59,
+   "src": "26EE99E7FC6F7139",
+   "labels": [
+    {
+     "box": [
+      78,
+      10,
+      107,
+      36
+     ],
+     "de": "Sonder-\nposten",
+     "ink": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "span": [
+      74,
+      110
+     ]
+    },
+    {
+     "box": [
+      14,
+      11,
+      41,
+      35
+     ],
+     "de": "Ord.\nGewinn",
+     "ink": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "span": [
+      8,
+      47
+     ]
+    },
+    {
+     "box": [
+      11,
+      91,
+      107,
+      105
+     ],
+     "de": "Gewinn vor Steuern"
+    }
+   ]
+  },
+  {
+   "file": "/Academy/AcademyStill.g1t",
+   "index": 60,
+   "src": "1D01197CEEFFD9DC",
+   "labels": [
+    {
+     "box": [
+      7,
+      9,
+      61,
+      38
+     ],
+     "de": "Gewinn vor\nSteuern",
+     "ink": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "span": [
+      6,
+      61
+     ]
+    },
+    {
+     "box": [
+      85,
+      9,
+      113,
+      34
+     ],
+     "de": "Steuern\nu. Ähnl.",
+     "ink": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "span": [
+      85,
+      113
+     ]
+    },
+    {
+     "box": [
+      22,
+      91,
+      96,
+      105
+     ],
+     "de": "Reingewinn"
+    }
+   ]
+  },
+  {
+   "file": "/Academy/AcademyStill.g1t",
+   "index": 64,
+   "src": "08B3A0A5EEE39889",
+   "labels": [
+    {
+     "box": [
+      10,
+      13,
+      112,
+      27
+     ],
+     "de": "Kapitalflussrechnung"
+    },
+    {
+     "box": [
+      6,
+      71,
+      37,
+      86
+     ],
+     "de": "Betrieb"
+    },
+    {
+     "box": [
+      44,
+      71,
+      76,
+      86
+     ],
+     "de": "Investition"
+    },
+    {
+     "box": [
+      83,
+      71,
+      114,
+      86
+     ],
+     "de": "Finanzen"
+    }
+   ]
+  },
+  {
+   "file": "/Academy/AcademyStill.g1t",
+   "index": 65,
+   "src": "D6BEFECEF100080C",
+   "labels": [
+    {
+     "box": [
+      10,
+      17,
+      41,
+      32
+     ],
+     "de": "Betrieb"
+    },
+    {
+     "box": [
+      65,
+      19,
+      109,
+      46
+     ],
+     "de": "Bargeld",
+     "span": [
+      65,
+      110
+     ]
+    },
+    {
+     "box": [
+      9,
+      52,
+      41,
+      67
+     ],
+     "de": "Investition"
+    },
+    {
+     "box": [
+      9,
+      87,
+      41,
+      102
+     ],
+     "de": "Finanzen"
+    }
+   ]
+  },
+  {
+   "file": "/Academy/AcademyStill.g1t",
+   "index": 66,
+   "src": "97B3851257C3EC16",
+   "labels": [
+    {
+     "box": [
+      8,
+      19,
+      52,
+      47
+     ],
+     "de": "Bargeld",
+     "span": [
+      6,
+      54
+     ]
+    },
+    {
+     "box": [
+      83,
+      24,
+      112,
+      37
+     ],
+     "de": "Gewinn",
+     "span": [
+      83,
+      113
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Academy/AcademyStill.g1t",
+   "index": 76,
+   "src": "5942C787E2A39758",
+   "labels": [
+    {
+     "box": [
+      33,
+      6,
+      91,
+      19
+     ],
+     "de": "Richtung",
+     "span": [
+      32,
+      91
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Academy/AcademyStill.g1t",
+   "index": 79,
+   "src": "90EA778AAF52CE3A",
+   "labels": [
+    {
+     "box": [
+      45,
+      11,
+      75,
+      25
+     ],
+     "de": "Stuhl",
+     "span": [
+      42,
+      76
+     ],
+     "ink": [
+      255,
+      255,
+      255,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Academy/AcademyStill.g1t",
+   "index": 8,
+   "src": "ACC6F5D93DE15E1E",
+   "labels": [
+    {
+     "box": [
+      33,
+      6,
+      91,
+      19
+     ],
+     "de": "Richtung",
+     "span": [
+      32,
+      91
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/BeautySalon/Cosme.g1t",
+   "index": 10,
+   "src": "88FE8AD9DCB963BA",
+   "labels": [
+    {
+     "box": [
+      4,
+      8,
+      55,
+      24
+     ],
+     "de": "Mascara"
+    },
+    {
+     "box": [
+      5,
+      38,
+      57,
+      54
+     ],
+     "de": "Mascara"
+    },
+    {
+     "box": [
+      5,
+      68,
+      55,
+      84
+     ],
+     "de": "Mascara"
+    },
+    {
+     "box": [
+      5,
+      98,
+      57,
+      114
+     ],
+     "de": "Mascara"
+    }
+   ]
+  },
+  {
+   "file": "/BeautySalon/Cosme.g1t",
+   "index": 11,
+   "src": "AD92D9E2A1388329",
+   "labels": [
+    {
+     "box": [
+      14,
+      8,
+      46,
+      24
+     ],
+     "de": "Rouge"
+    },
+    {
+     "box": [
+      14,
+      39,
+      46,
+      53
+     ],
+     "de": "Rouge"
+    },
+    {
+     "box": [
+      14,
+      69,
+      46,
+      83
+     ],
+     "de": "Rouge"
+    },
+    {
+     "box": [
+      14,
+      99,
+      46,
+      113
+     ],
+     "de": "Rouge"
+    }
+   ]
+  },
+  {
+   "file": "/BeautySalon/Cosme.g1t",
+   "index": 7,
+   "src": "F617E6888E3D1332",
+   "labels": [
+    {
+     "box": [
+      7,
+      8,
+      53,
+      24
+     ],
+     "de": "Lidschatten"
+    },
+    {
+     "box": [
+      4,
+      38,
+      53,
+      54
+     ],
+     "de": "Lidschatten"
+    },
+    {
+     "box": [
+      7,
+      68,
+      53,
+      84
+     ],
+     "de": "Lidschatten"
+    },
+    {
+     "box": [
+      4,
+      98,
+      53,
+      113
+     ],
+     "de": "Lidschatten"
+    }
+   ]
+  },
+  {
+   "file": "/BeautySalon/Cosme.g1t",
+   "index": 8,
+   "src": "BC47D653F7DE1D3E",
+   "labels": [
+    {
+     "box": [
+      5,
+      8,
+      56,
+      24
+     ],
+     "de": "Farblinsen"
+    },
+    {
+     "box": [
+      2,
+      38,
+      58,
+      54
+     ],
+     "de": "Farblinsen",
+     "ink": [
+      172,
+      57,
+      74,
+      255
+     ]
+    },
+    {
+     "box": [
+      5,
+      68,
+      56,
+      84
+     ],
+     "de": "Farblinsen"
+    },
+    {
+     "box": [
+      3,
+      98,
+      57,
+      113
+     ],
+     "de": "Farblinsen"
+    }
+   ]
+  },
+  {
+   "file": "/BeautySalon/Cosme.g1t",
+   "index": 9,
+   "src": "9E8D1A57629CFD88",
+   "labels": [
+    {
+     "box": [
+      14,
+      7,
+      49,
+      24
+     ],
+     "de": "Lippen"
+    },
+    {
+     "box": [
+      14,
+      38,
+      49,
+      54
+     ],
+     "de": "Lippen"
+    },
+    {
+     "box": [
+      14,
+      68,
+      49,
+      84
+     ],
+     "de": "Lippen"
+    },
+    {
+     "box": [
+      14,
+      98,
+      49,
+      114
+     ],
+     "de": "Lippen"
+    }
+   ]
+  },
+  {
+   "file": "/BeautySalon/HairMake.g1t",
+   "index": 2,
+   "src": "C71DBAD30A85BC96",
+   "labels": [
+    {
+     "box": [
+      7,
+      8,
+      53,
+      24
+     ],
+     "de": "Kurz"
+    },
+    {
+     "box": [
+      5,
+      38,
+      55,
+      54
+     ],
+     "de": "Kurz",
+     "ink": [
+      172,
+      57,
+      74,
+      255
+     ]
+    },
+    {
+     "box": [
+      7,
+      68,
+      53,
+      84
+     ],
+     "de": "Kurz"
+    },
+    {
+     "box": [
+      7,
+      98,
+      53,
+      114
+     ],
+     "de": "Kurz",
+     "ink": [
+      189,
+      98,
+      106,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/BeautySalon/HairMake.g1t",
+   "index": 3,
+   "src": "7EBDA06F111406D0",
+   "labels": [
+    {
+     "box": [
+      5,
+      8,
+      56,
+      24
+     ],
+     "de": "Mittel"
+    },
+    {
+     "box": [
+      3,
+      38,
+      58,
+      54
+     ],
+     "de": "Mittel",
+     "ink": [
+      175,
+      63,
+      79,
+      255
+     ]
+    },
+    {
+     "box": [
+      4,
+      68,
+      57,
+      84
+     ],
+     "de": "Mittel"
+    },
+    {
+     "box": [
+      5,
+      98,
+      56,
+      113
+     ],
+     "de": "Mittel"
+    }
+   ]
+  },
+  {
+   "file": "/BeautySalon/HairMake.g1t",
+   "index": 4,
+   "src": "4919F3DB4BC16230",
+   "labels": [
+    {
+     "box": [
+      14,
+      8,
+      48,
+      24
+     ],
+     "de": "Lang"
+    },
+    {
+     "box": [
+      13,
+      38,
+      48,
+      54
+     ],
+     "de": "Lang"
+    },
+    {
+     "box": [
+      14,
+      68,
+      48,
+      83
+     ],
+     "de": "Lang"
+    },
+    {
+     "box": [
+      13,
+      98,
+      48,
+      114
+     ],
+     "de": "Lang"
+    }
+   ]
+  },
+  {
+   "file": "/BeautySalon/HairMake.g1t",
+   "index": 5,
+   "src": "CF5C0669AB4ADAE2",
+   "labels": [
+    {
+     "box": [
+      7,
+      8,
+      54,
+      24
+     ],
+     "de": "Frisur"
+    },
+    {
+     "box": [
+      7,
+      38,
+      54,
+      54
+     ],
+     "de": "Frisur",
+     "ink": [
+      173,
+      58,
+      75,
+      255
+     ]
+    },
+    {
+     "box": [
+      7,
+      68,
+      54,
+      83
+     ],
+     "de": "Frisur",
+     "ink": [
+      106,
+      90,
+      90,
+      255
+     ]
+    },
+    {
+     "box": [
+      7,
+      98,
+      54,
+      113
+     ],
+     "de": "Frisur",
+     "ink": [
+      189,
+      98,
+      106,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/BeautySalon/HairMake.g1t",
+   "index": 6,
+   "src": "AA78D9A57554B4B3",
+   "labels": [
+    {
+     "box": [
+      13,
+      8,
+      48,
+      24
+     ],
+     "de": "Farbe"
+    },
+    {
+     "box": [
+      13,
+      38,
+      47,
+      54
+     ],
+     "de": "Farbe"
+    },
+    {
+     "box": [
+      13,
+      68,
+      48,
+      84
+     ],
+     "de": "Farbe"
+    },
+    {
+     "box": [
+      13,
+      98,
+      47,
+      114
+     ],
+     "de": "Farbe"
+    }
+   ]
+  },
+  {
+   "file": "/Event/EventStillB.g1t",
+   "index": 0,
+   "src": "6A4E12A2615D7A6A",
+   "labels": [
+    {
+     "box": [
+      26,
+      99,
+      74,
+      112
+     ],
+     "de": "Schrank"
+    },
+    {
+     "box": [
+      88,
+      100,
+      133,
+      112
+     ],
+     "de": "Schminken"
+    }
+   ]
+  },
+  {
+   "file": "/Event/EventStillB.g1t",
+   "index": 1,
+   "src": "563E1C1A9A45595E",
+   "labels": [
+    {
+     "box": [
+      63,
+      70,
+      96,
+      86
+     ],
+     "de": "Zuhause"
+    }
+   ]
+  },
+  {
+   "file": "/Event/EventStillB.g1t",
+   "index": 10,
+   "src": "D36F4D0B6C3A0231",
+   "labels": [
+    {
+     "box": [
+      53,
+      95,
+      106,
+      112
+     ],
+     "de": "Puppe"
+    }
+   ]
+  },
+  {
+   "file": "/Event/EventStillB.g1t",
+   "index": 11,
+   "src": "FE1B054352A6F6FA",
+   "labels": [
+    {
+     "box": [
+      55,
+      95,
+      105,
+      112
+     ],
+     "de": "Rangliste"
+    }
+   ]
+  },
+  {
+   "file": "/Event/EventStillB.g1t",
+   "index": 12,
+   "src": "DE8A09C9A84C5E12",
+   "labels": [
+    {
+     "box": [
+      50,
+      95,
+      110,
+      112
+     ],
+     "de": "Lagercheck"
+    }
+   ]
+  },
+  {
+   "file": "/Event/EventStillB.g1t",
+   "index": 13,
+   "src": "91ADC829737C108D",
+   "labels": [
+    {
+     "box": [
+      54,
+      57,
+      116,
+      79
+     ],
+     "de": "Laden"
+    }
+   ]
+  },
+  {
+   "file": "/Event/EventStillB.g1t",
+   "index": 14,
+   "src": "D68C12DC262BE9C1",
+   "labels": [
+    {
+     "box": [
+      53,
+      95,
+      106,
+      112
+     ],
+     "de": "Herrendaten"
+    }
+   ]
+  },
+  {
+   "file": "/Event/EventStillB.g1t",
+   "index": 15,
+   "src": "CE312BDAE1A3932B",
+   "labels": [
+    {
+     "box": [
+      56,
+      95,
+      102,
+      112
+     ],
+     "de": "Einkauf"
+    }
+   ]
+  },
+  {
+   "file": "/Event/EventStillB.g1t",
+   "index": 16,
+   "src": "95D8CABBC06BA39D",
+   "labels": [
+    {
+     "box": [
+      47,
+      48,
+      107,
+      70
+     ],
+     "de": "Laden"
+    }
+   ]
+  },
+  {
+   "file": "/Event/EventStillB.g1t",
+   "index": 17,
+   "src": "2BD2D919FFEEBEAF",
+   "labels": [
+    {
+     "box": [
+      44,
+      69,
+      117,
+      87
+     ],
+     "de": "Auto-Kauf"
+    }
+   ]
+  },
+  {
+   "file": "/Event/EventStillB.g1t",
+   "index": 18,
+   "src": "6056CC66B046488B",
+   "labels": [
+    {
+     "box": [
+      43,
+      68,
+      118,
+      89
+     ],
+     "de": "Konzeptkauf"
+    }
+   ]
+  },
+  {
+   "file": "/Event/EventStillB.g1t",
+   "index": 19,
+   "src": "BA64554023E0BDE7",
+   "labels": [
+    {
+     "box": [
+      44,
+      70,
+      115,
+      87
+     ],
+     "de": "Selbstkauf"
+    }
+   ]
+  },
+  {
+   "file": "/Event/EventStillB.g1t",
+   "index": 2,
+   "src": "DE2E3EF8C4192A76",
+   "labels": [
+    {
+     "box": [
+      62,
+      71,
+      96,
+      86
+     ],
+     "de": "Raus"
+    }
+   ]
+  },
+  {
+   "file": "/Event/EventStillB.g1t",
+   "index": 3,
+   "src": "1F768387CC9254C5",
+   "labels": [
+    {
+     "box": [
+      57,
+      58,
+      111,
+      72
+     ],
+     "de": "Akademie"
+    }
+   ]
+  },
+  {
+   "file": "/Event/EventStillB.g1t",
+   "index": 4,
+   "src": "45C7676990E800FE",
+   "labels": [
+    {
+     "box": [
+      50,
+      47,
+      112,
+      69
+     ],
+     "de": "Showroom"
+    }
+   ]
+  },
+  {
+   "file": "/Event/EventStillB.g1t",
+   "index": 5,
+   "src": "AFEACAE3E50143BB",
+   "labels": [
+    {
+     "box": [
+      66,
+      58,
+      91,
+      70
+     ],
+     "de": "Park"
+    }
+   ]
+  },
+  {
+   "file": "/Event/EventStillB.g1t",
+   "index": 6,
+   "src": "6967319DD050CF7E",
+   "labels": [
+    {
+     "box": [
+      60,
+      59,
+      95,
+      70
+     ],
+     "de": "Cafe"
+    }
+   ]
+  },
+  {
+   "file": "/Event/EventStillB.g1t",
+   "index": 7,
+   "src": "F0F78A761986007A",
+   "labels": [
+    {
+     "box": [
+      60,
+      57,
+      96,
+      69
+     ],
+     "de": "Salon"
+    }
+   ]
+  },
+  {
+   "file": "/Event/EventStillB.g1t",
+   "index": 9,
+   "src": "7E1911672170997F",
+   "labels": [
+    {
+     "box": [
+      54,
+      95,
+      105,
+      112
+     ],
+     "de": "Werbung"
+    }
+   ]
+  },
+  {
+   "file": "/Event/EventStillCommon.g1t",
+   "index": 2,
+   "src": "A1955A69246CD51A",
+   "labels": [
+    {
+     "box": [
+      56,
+      94,
+      102,
+      110
+     ],
+     "de": "Telefon"
+    }
+   ]
+  },
+  {
+   "file": "/Event/EventStillCommon.g1t",
+   "index": 3,
+   "src": "C9F8E5F215F08477",
+   "labels": [
+    {
+     "box": [
+      56,
+      95,
+      104,
+      112
+     ],
+     "de": "Pokale"
+    }
+   ]
+  },
+  {
+   "file": "/Exhibition/Automatic.g1t",
+   "index": 1,
+   "src": "8C9B1A6359FD4941",
+   "labels": [
+    {
+     "box": [
+      17,
+      6,
+      120,
+      21
+     ],
+     "de": "Einkaufsplan"
+    }
+   ]
+  },
+  {
+   "file": "/Exhibition/Automatic.g1t",
+   "index": 2,
+   "src": "500D1CFF1A2C0C8C",
+   "labels": [
+    {
+     "box": [
+      83,
+      36,
+      128,
+      46
+     ],
+     "de": "Basic"
+    },
+    {
+     "box": [
+      211,
+      35,
+      279,
+      47
+     ],
+     "de": "Gal"
+    },
+    {
+     "box": [
+      12,
+      35,
+      58,
+      46
+     ],
+     "de": "Casual"
+    },
+    {
+     "box": [
+      151,
+      36,
+      199,
+      46
+     ],
+     "de": "Feminin"
+    },
+    {
+     "box": [
+      7,
+      78,
+      58,
+      94
+     ],
+     "de": "Casual"
+    },
+    {
+     "box": [
+      76,
+      78,
+      128,
+      94
+     ],
+     "de": "Basic"
+    },
+    {
+     "box": [
+      141,
+      84,
+      209,
+      95
+     ],
+     "de": "Feminin"
+    },
+    {
+     "box": [
+      230,
+      83,
+      260,
+      94
+     ],
+     "de": "Gal"
+    },
+    {
+     "box": [
+      5,
+      126,
+      69,
+      143
+     ],
+     "de": "Rich Casual"
+    },
+    {
+     "box": [
+      211,
+      126,
+      279,
+      143
+     ],
+     "de": "Rich Casual"
+    },
+    {
+     "box": [
+      83,
+      132,
+      128,
+      142
+     ],
+     "de": "Basic"
+    },
+    {
+     "box": [
+      151,
+      131,
+      199,
+      142
+     ],
+     "de": "Glamour"
+    },
+    {
+     "box": [
+      1,
+      174,
+      69,
+      191
+     ],
+     "de": "Basic"
+    },
+    {
+     "box": [
+      82,
+      179,
+      130,
+      190
+     ],
+     "de": "Glamour"
+    }
+   ]
+  },
+  {
+   "file": "/Exhibition/BrandLogo.g1t",
+   "index": 0,
+   "src": "099BDE30926D8CF8",
+   "labels": [
+    {
+     "box": [
+      54,
+      68,
+      104,
+      82
+     ],
+     "de": "Panther"
+    },
+    {
+     "box": [
+      33,
+      117,
+      126,
+      131
+     ],
+     "de": "[Casual-Stil]",
+     "span": [
+      29,
+      131
+     ],
+     "ink": [
+      67,
+      67,
+      67,
+      255
+     ]
+    },
+    {
+     "box": [
+      40,
+      134,
+      120,
+      148
+     ],
+     "de": "Alltagsmode,",
+     "span": [
+      29,
+      131
+     ],
+     "ink": [
+      67,
+      67,
+      67,
+      255
+     ]
+    },
+    {
+     "box": [
+      29,
+      152,
+      131,
+      166
+     ],
+     "de": "frisch und bunt",
+     "span": [
+      29,
+      131
+     ],
+     "ink": [
+      67,
+      67,
+      67,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Exhibition/BrandLogo.g1t",
+   "index": 1,
+   "src": "E02C932EA81CB0AB",
+   "labels": [
+    {
+     "box": [
+      60,
+      58,
+      109,
+      70
+     ],
+     "de": "Mode C"
+    },
+    {
+     "box": [
+      17,
+      114,
+      149,
+      132
+     ],
+     "de": "[Basic-Stil]",
+     "span": [
+      17,
+      149
+     ],
+     "ink": [
+      74,
+      71,
+      71,
+      255
+     ]
+    },
+    {
+     "box": [
+      17,
+      132,
+      149,
+      151
+     ],
+     "de": "Schwarz, Grau, Weiß,",
+     "span": [
+      17,
+      149
+     ],
+     "ink": [
+      74,
+      71,
+      71,
+      255
+     ]
+    },
+    {
+     "box": [
+      17,
+      151,
+      149,
+      170
+     ],
+     "de": "Braun und Navy:",
+     "span": [
+      17,
+      149
+     ],
+     "ink": [
+      74,
+      71,
+      71,
+      255
+     ]
+    },
+    {
+     "box": [
+      17,
+      170,
+      149,
+      189
+     ],
+     "de": "smarte, schicke Mode",
+     "span": [
+      17,
+      149
+     ],
+     "ink": [
+      74,
+      71,
+      71,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Exhibition/BrandLogo.g1t",
+   "index": 10,
+   "src": "20CD8A016790B1E7",
+   "labels": [
+    {
+     "box": [
+      52,
+      87,
+      109,
+      101
+     ],
+     "de": "Paradise"
+    },
+    {
+     "box": [
+      39,
+      108,
+      121,
+      121
+     ],
+     "de": "[Gorgeous-Stil]",
+     "span": [
+      34,
+      126
+     ],
+     "ink": [
+      44,
+      8,
+      6,
+      255
+     ]
+    },
+    {
+     "box": [
+      42,
+      123,
+      118,
+      136
+     ],
+     "de": "Glamouröse,",
+     "span": [
+      34,
+      126
+     ],
+     "ink": [
+      44,
+      8,
+      6,
+      255
+     ]
+    },
+    {
+     "box": [
+      34,
+      138,
+      126,
+      155
+     ],
+     "de": "Mode",
+     "span": [
+      34,
+      126
+     ],
+     "ink": [
+      44,
+      8,
+      6,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Exhibition/BrandLogo.g1t",
+   "index": 11,
+   "src": "D09766FF4F1704AD",
+   "labels": [
+    {
+     "box": [
+      55,
+      76,
+      103,
+      89
+     ],
+     "de": "Million"
+    },
+    {
+     "box": [
+      14,
+      109,
+      147,
+      128
+     ],
+     "de": "[Rich-Casual-Stil]",
+     "span": [
+      14,
+      147
+     ],
+     "ink": [
+      246,
+      185,
+      2,
+      255
+     ]
+    },
+    {
+     "box": [
+      14,
+      128,
+      147,
+      147
+     ],
+     "de": "Edle, besondere Mode",
+     "span": [
+      14,
+      147
+     ],
+     "ink": [
+      246,
+      185,
+      2,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Exhibition/BrandLogo.g1t",
+   "index": 12,
+   "src": "DEEB3370AD40803C",
+   "labels": [
+    {
+     "box": [
+      52,
+      70,
+      108,
+      81
+     ],
+     "de": "Eternal"
+    },
+    {
+     "box": [
+      5,
+      111,
+      156,
+      126
+     ],
+     "de": "[Basic-Stil]",
+     "span": [
+      5,
+      156
+     ],
+     "ink": [
+      87,
+      80,
+      75,
+      255
+     ]
+    },
+    {
+     "box": [
+      5,
+      126,
+      156,
+      142
+     ],
+     "de": "Chic, feine Mode",
+     "span": [
+      5,
+      156
+     ],
+     "ink": [
+      87,
+      80,
+      75,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Exhibition/BrandLogo.g1t",
+   "index": 13,
+   "src": "D7D8F2450954E808",
+   "labels": [
+    {
+     "box": [
+      65,
+      76,
+      94,
+      85
+     ],
+     "de": "Rachel"
+    },
+    {
+     "box": [
+      38,
+      107,
+      122,
+      120
+     ],
+     "de": "[Gorgeous-Stil]",
+     "span": [
+      31,
+      129
+     ],
+     "ink": [
+      110,
+      11,
+      11,
+      255
+     ]
+    },
+    {
+     "box": [
+      31,
+      125,
+      129,
+      137
+     ],
+     "de": "Luxuriöse,",
+     "span": [
+      31,
+      129
+     ],
+     "ink": [
+      110,
+      11,
+      11,
+      255
+     ]
+    },
+    {
+     "box": [
+      37,
+      142,
+      124,
+      155
+     ],
+     "de": "prächtige Mode",
+     "span": [
+      31,
+      129
+     ],
+     "ink": [
+      110,
+      11,
+      11,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Exhibition/BrandLogo.g1t",
+   "index": 2,
+   "src": "678EAE383DD8488C",
+   "labels": [
+    {
+     "box": [
+      33,
+      54,
+      111,
+      67
+     ],
+     "de": "Happy Rose"
+    },
+    {
+     "box": [
+      36,
+      143,
+      124,
+      156
+     ],
+     "de": "[Feminin-Stil]",
+     "span": [
+      21,
+      138
+     ],
+     "ink": [
+      217,
+      132,
+      150,
+      255
+     ]
+    },
+    {
+     "box": [
+      21,
+      158,
+      138,
+      171
+     ],
+     "de": "Weiblich, hübsche",
+     "span": [
+      21,
+      138
+     ],
+     "ink": [
+      217,
+      132,
+      150,
+      255
+     ]
+    },
+    {
+     "box": [
+      61,
+      174,
+      99,
+      186
+     ],
+     "de": "Farben",
+     "span": [
+      21,
+      138
+     ],
+     "ink": [
+      217,
+      132,
+      150,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Exhibition/BrandLogo.g1t",
+   "index": 3,
+   "src": "3E71FBD6A1F119D8",
+   "labels": [
+    {
+     "box": [
+      45,
+      80,
+      125,
+      92
+     ],
+     "de": "Cool Step"
+    },
+    {
+     "box": [
+      21,
+      114,
+      143,
+      133
+     ],
+     "de": "[Gal-Stil]",
+     "span": [
+      21,
+      143
+     ],
+     "ink": [
+      49,
+      39,
+      46,
+      255
+     ]
+    },
+    {
+     "box": [
+      24,
+      137,
+      138,
+      150
+     ],
+     "de": "Sexy & coole Mode",
+     "span": [
+      21,
+      143
+     ],
+     "ink": [
+      49,
+      39,
+      46,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Exhibition/BrandLogo.g1t",
+   "index": 4,
+   "src": "EA5C7506F1B94B34",
+   "labels": [
+    {
+     "box": [
+      55,
+      80,
+      104,
+      91
+     ],
+     "de": "Urban"
+    },
+    {
+     "box": [
+      33,
+      122,
+      126,
+      135
+     ],
+     "de": "[Casual-Stil]",
+     "span": [
+      14,
+      145
+     ],
+     "ink": [
+      128,
+      128,
+      128,
+      255
+     ]
+    },
+    {
+     "box": [
+      18,
+      139,
+      142,
+      153
+     ],
+     "de": "Raffinierte",
+     "span": [
+      14,
+      145
+     ],
+     "ink": [
+      128,
+      128,
+      128,
+      255
+     ]
+    },
+    {
+     "box": [
+      14,
+      157,
+      145,
+      173
+     ],
+     "de": "Alltagsmode",
+     "span": [
+      14,
+      145
+     ],
+     "ink": [
+      128,
+      128,
+      128,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Exhibition/BrandLogo.g1t",
+   "index": 5,
+   "src": "DF7AB53E350F4CBB",
+   "labels": [
+    {
+     "box": [
+      43,
+      53,
+      122,
+      67
+     ],
+     "de": "Basic Tone"
+    },
+    {
+     "box": [
+      8,
+      103,
+      152,
+      121
+     ],
+     "de": "[Basic-Stil]",
+     "span": [
+      8,
+      152
+     ],
+     "ink": [
+      100,
+      80,
+      78,
+      255
+     ]
+    },
+    {
+     "box": [
+      8,
+      121,
+      152,
+      139
+     ],
+     "de": "Warme, sanfte",
+     "span": [
+      8,
+      152
+     ],
+     "ink": [
+      100,
+      80,
+      78,
+      255
+     ]
+    },
+    {
+     "box": [
+      8,
+      139,
+      152,
+      158
+     ],
+     "de": "Basisfarben",
+     "span": [
+      8,
+      152
+     ],
+     "ink": [
+      100,
+      80,
+      78,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Exhibition/BrandLogo.g1t",
+   "index": 6,
+   "src": "89211942485FF441",
+   "labels": [
+    {
+     "box": [
+      45,
+      88,
+      115,
+      98
+     ],
+     "de": "Sweet Bell"
+    },
+    {
+     "box": [
+      37,
+      113,
+      123,
+      126
+     ],
+     "de": "[Feminin-Stil]",
+     "span": [
+      18,
+      142
+     ],
+     "ink": [
+      137,
+      145,
+      210,
+      255
+     ]
+    },
+    {
+     "box": [
+      18,
+      130,
+      142,
+      143
+     ],
+     "de": "Erwachsen-süße Mode",
+     "span": [
+      18,
+      142
+     ],
+     "ink": [
+      137,
+      145,
+      210,
+      255
+     ]
+    },
+    {
+     "box": [
+      39,
+      149,
+      121,
+      161
+     ],
+     "de": "in zarten Farben",
+     "span": [
+      18,
+      142
+     ],
+     "ink": [
+      137,
+      145,
+      210,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Exhibition/BrandLogo.g1t",
+   "index": 7,
+   "src": "082E64D8CA65B5E1",
+   "labels": [
+    {
+     "box": [
+      58,
+      86,
+      102,
+      97
+     ],
+     "de": "Lotus"
+    },
+    {
+     "box": [
+      52,
+      115,
+      112,
+      127
+     ],
+     "de": "[Gal-Stil]",
+     "span": [
+      20,
+      120
+     ],
+     "ink": [
+      100,
+      91,
+      128,
+      255
+     ]
+    },
+    {
+     "box": [
+      45,
+      133,
+      119,
+      145
+     ],
+     "de": "Elegante Mode im",
+     "span": [
+      20,
+      120
+     ],
+     "ink": [
+      100,
+      91,
+      128,
+      255
+     ]
+    },
+    {
+     "box": [
+      20,
+      150,
+      120,
+      162
+     ],
+     "de": "Große-Schwester-Look",
+     "span": [
+      20,
+      120
+     ],
+     "ink": [
+      100,
+      91,
+      128,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Exhibition/BrandLogo.g1t",
+   "index": 8,
+   "src": "55B6DE59E0A72C23",
+   "labels": [
+    {
+     "box": [
+      53,
+      71,
+      107,
+      83
+     ],
+     "de": "Ocean"
+    },
+    {
+     "box": [
+      19,
+      111,
+      145,
+      130
+     ],
+     "de": "[Rich-Casual-Stil]",
+     "span": [
+      19,
+      145
+     ],
+     "ink": [
+      75,
+      77,
+      77,
+      255
+     ]
+    },
+    {
+     "box": [
+      19,
+      130,
+      145,
+      150
+     ],
+     "de": "Edle Alltagsmode",
+     "span": [
+      19,
+      145
+     ],
+     "ink": [
+      75,
+      77,
+      77,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Exhibition/BrandLogo.g1t",
+   "index": 9,
+   "src": "9728A4303732CAC7",
+   "labels": [
+    {
+     "box": [
+      61,
+      76,
+      98,
+      88
+     ],
+     "de": "Bird"
+    },
+    {
+     "box": [
+      13,
+      95,
+      141,
+      111
+     ],
+     "de": "[Basic-Stil]",
+     "span": [
+      13,
+      141
+     ],
+     "ink": [
+      194,
+      192,
+      182,
+      255
+     ]
+    },
+    {
+     "box": [
+      13,
+      111,
+      141,
+      127
+     ],
+     "de": "Stylishe Mode auf",
+     "span": [
+      13,
+      141
+     ],
+     "ink": [
+      194,
+      192,
+      182,
+      255
+     ]
+    },
+    {
+     "box": [
+      13,
+      127,
+      141,
+      143
+     ],
+     "de": "Basis-Teilen",
+     "span": [
+      13,
+      141
+     ],
+     "ink": [
+      194,
+      192,
+      182,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Exhibition/SelectItem.g1t",
+   "index": 2,
+   "src": "53B162AFCE5F8D0F",
+   "labels": [
+    {
+     "box": [
+      4,
+      2,
+      87,
+      17
+     ],
+     "de": "Ladenbestand"
+    },
+    {
+     "box": [
+      14,
+      21,
+      75,
+      37
+     ],
+     "de": "Schrank"
+    },
+    {
+     "box": [
+      7,
+      42,
+      13,
+      56
+     ],
+     "de": "1"
+    },
+    {
+     "box": [
+      18,
+      42,
+      32,
+      57
+     ],
+     "de": "Pkt"
+    },
+    {
+     "box": [
+      4,
+      62,
+      36,
+      77
+     ],
+     "de": "10 Pkt"
+    },
+    {
+     "box": [
+      3,
+      82,
+      88,
+      98
+     ],
+     "de": "Im Monat verkauft"
+    },
+    {
+     "box": [
+      7,
+      102,
+      31,
+      117
+     ],
+     "de": "5 Pkt"
+    }
+   ]
+  },
+  {
+   "file": "/Exhibition/SelectItem.g1t",
+   "index": 5,
+   "src": "0F9A6B820F20132F",
+   "labels": [
+    {
+     "box": [
+      0,
+      1,
+      14,
+      14
+     ],
+     "de": "Fr"
+    },
+    {
+     "box": [
+      15,
+      1,
+      29,
+      14
+     ],
+     "de": "So"
+    },
+    {
+     "box": [
+      30,
+      1,
+      44,
+      14
+     ],
+     "de": "He"
+    },
+    {
+     "box": [
+      45,
+      1,
+      59,
+      14
+     ],
+     "de": "Wi"
+    },
+    {
+     "box": [
+      0,
+      16,
+      14,
+      29
+     ],
+     "de": "Fr"
+    },
+    {
+     "box": [
+      15,
+      16,
+      29,
+      29
+     ],
+     "de": "So"
+    },
+    {
+     "box": [
+      30,
+      16,
+      44,
+      29
+     ],
+     "de": "He"
+    },
+    {
+     "box": [
+      45,
+      16,
+      59,
+      29
+     ],
+     "de": "Wi"
+    }
+   ]
+  },
+  {
+   "file": "/Information/Dictionary.g1t",
+   "index": 1,
+   "src": "0282462C786F496D",
+   "labels": [
+    {
+     "box": [
+      6,
+      4,
+      27,
+      25
+     ],
+     "de": "A-B"
+    },
+    {
+     "box": [
+      2,
+      37,
+      27,
+      54
+     ],
+     "de": "A-B",
+     "ink": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "glow": [
+      225,
+      70,
+      105,
+      255
+     ],
+     "dist": 40
+    },
+    {
+     "box": [
+      5,
+      68,
+      22,
+      84
+     ],
+     "de": "A-B"
+    },
+    {
+     "box": [
+      7,
+      98,
+      20,
+      114
+     ],
+     "de": "A-B",
+     "ink": [
+      200,
+      85,
+      115,
+      255
+     ],
+     "dist": 40
+    }
+   ]
+  },
+  {
+   "file": "/Information/Dictionary.g1t",
+   "index": 10,
+   "src": "CD31FA8DF4F51796",
+   "labels": [
+    {
+     "box": [
+      7,
+      4,
+      27,
+      25
+     ],
+     "de": "S"
+    },
+    {
+     "box": [
+      7,
+      37,
+      27,
+      53
+     ],
+     "de": "S",
+     "ink": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "glow": [
+      225,
+      70,
+      105,
+      255
+     ],
+     "dist": 40
+    },
+    {
+     "box": [
+      7,
+      68,
+      20,
+      83
+     ],
+     "de": "S"
+    },
+    {
+     "box": [
+      7,
+      98,
+      21,
+      113
+     ],
+     "de": "S",
+     "ink": [
+      200,
+      85,
+      115,
+      255
+     ],
+     "dist": 40
+    }
+   ]
+  },
+  {
+   "file": "/Information/Dictionary.g1t",
+   "index": 11,
+   "src": "E58617E385538C81",
+   "labels": [
+    {
+     "box": [
+      6,
+      4,
+      27,
+      25
+     ],
+     "de": "T-Z"
+    },
+    {
+     "box": [
+      2,
+      37,
+      27,
+      54
+     ],
+     "de": "T-Z",
+     "ink": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "glow": [
+      225,
+      70,
+      105,
+      255
+     ],
+     "dist": 40
+    },
+    {
+     "box": [
+      5,
+      68,
+      22,
+      84
+     ],
+     "de": "T-Z"
+    },
+    {
+     "box": [
+      7,
+      98,
+      20,
+      114
+     ],
+     "de": "T-Z",
+     "ink": [
+      200,
+      85,
+      115,
+      255
+     ],
+     "dist": 40
+    }
+   ]
+  },
+  {
+   "file": "/Information/Dictionary.g1t",
+   "index": 2,
+   "src": "43ABE9B4695BABE5",
+   "labels": [
+    {
+     "box": [
+      7,
+      4,
+      27,
+      25
+     ],
+     "de": "C"
+    },
+    {
+     "box": [
+      2,
+      37,
+      27,
+      54
+     ],
+     "de": "C",
+     "ink": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "glow": [
+      225,
+      70,
+      105,
+      255
+     ],
+     "dist": 40
+    },
+    {
+     "box": [
+      7,
+      69,
+      20,
+      83
+     ],
+     "de": "C"
+    },
+    {
+     "box": [
+      7,
+      98,
+      20,
+      113
+     ],
+     "de": "C",
+     "ink": [
+      200,
+      85,
+      115,
+      255
+     ],
+     "dist": 40
+    }
+   ]
+  },
+  {
+   "file": "/Information/Dictionary.g1t",
+   "index": 3,
+   "src": "8022CD686517780F",
+   "labels": [
+    {
+     "box": [
+      7,
+      4,
+      27,
+      24
+     ],
+     "de": "D-E"
+    },
+    {
+     "box": [
+      2,
+      37,
+      27,
+      54
+     ],
+     "de": "D-E",
+     "ink": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "glow": [
+      225,
+      70,
+      105,
+      255
+     ],
+     "dist": 40
+    },
+    {
+     "box": [
+      8,
+      68,
+      20,
+      83
+     ],
+     "de": "D-E"
+    },
+    {
+     "box": [
+      7,
+      98,
+      20,
+      114
+     ],
+     "de": "D-E",
+     "ink": [
+      200,
+      85,
+      115,
+      255
+     ],
+     "dist": 40
+    }
+   ]
+  },
+  {
+   "file": "/Information/Dictionary.g1t",
+   "index": 4,
+   "src": "AECBCA5F867E6587",
+   "labels": [
+    {
+     "box": [
+      7,
+      4,
+      27,
+      24
+     ],
+     "de": "F"
+    },
+    {
+     "box": [
+      2,
+      37,
+      27,
+      52
+     ],
+     "de": "F",
+     "ink": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "glow": [
+      225,
+      70,
+      105,
+      255
+     ],
+     "dist": 40
+    },
+    {
+     "box": [
+      7,
+      68,
+      20,
+      82
+     ],
+     "de": "F"
+    },
+    {
+     "box": [
+      7,
+      98,
+      20,
+      112
+     ],
+     "de": "F",
+     "ink": [
+      200,
+      85,
+      115,
+      255
+     ],
+     "dist": 40
+    }
+   ]
+  },
+  {
+   "file": "/Information/Dictionary.g1t",
+   "index": 5,
+   "src": "C9BC12D5839FC9F4",
+   "labels": [
+    {
+     "box": [
+      7,
+      4,
+      27,
+      24
+     ],
+     "de": "G-H"
+    },
+    {
+     "box": [
+      2,
+      37,
+      27,
+      54
+     ],
+     "de": "G-H",
+     "ink": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "glow": [
+      225,
+      70,
+      105,
+      255
+     ],
+     "dist": 40
+    },
+    {
+     "box": [
+      7,
+      69,
+      27,
+      83
+     ],
+     "de": "G-H"
+    },
+    {
+     "box": [
+      7,
+      97,
+      27,
+      114
+     ],
+     "de": "G-H",
+     "ink": [
+      200,
+      85,
+      115,
+      255
+     ],
+     "dist": 40
+    }
+   ]
+  },
+  {
+   "file": "/Information/Dictionary.g1t",
+   "index": 6,
+   "src": "D2353C593A9EB84F",
+   "labels": [
+    {
+     "box": [
+      7,
+      4,
+      27,
+      24
+     ],
+     "de": "I-L"
+    },
+    {
+     "box": [
+      2,
+      37,
+      27,
+      54
+     ],
+     "de": "I-L",
+     "ink": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "glow": [
+      225,
+      70,
+      105,
+      255
+     ],
+     "dist": 40
+    },
+    {
+     "box": [
+      7,
+      68,
+      20,
+      83
+     ],
+     "de": "I-L"
+    },
+    {
+     "box": [
+      8,
+      98,
+      20,
+      113
+     ],
+     "de": "I-L",
+     "ink": [
+      200,
+      85,
+      115,
+      255
+     ],
+     "dist": 40
+    }
+   ]
+  },
+  {
+   "file": "/Information/Dictionary.g1t",
+   "index": 7,
+   "src": "1C3B2E4DF1EBB519",
+   "labels": [
+    {
+     "box": [
+      7,
+      4,
+      27,
+      24
+     ],
+     "de": "M"
+    },
+    {
+     "box": [
+      2,
+      37,
+      27,
+      54
+     ],
+     "de": "M",
+     "ink": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "glow": [
+      225,
+      70,
+      105,
+      255
+     ],
+     "dist": 40
+    },
+    {
+     "box": [
+      8,
+      68,
+      27,
+      83
+     ],
+     "de": "M"
+    },
+    {
+     "box": [
+      2,
+      98,
+      26,
+      114
+     ],
+     "de": "M",
+     "ink": [
+      200,
+      85,
+      115,
+      255
+     ],
+     "dist": 40
+    }
+   ]
+  },
+  {
+   "file": "/Information/Dictionary.g1t",
+   "index": 8,
+   "src": "B8F74A1260941EBD",
+   "labels": [
+    {
+     "box": [
+      6,
+      4,
+      27,
+      25
+     ],
+     "de": "N-P"
+    },
+    {
+     "box": [
+      7,
+      37,
+      27,
+      54
+     ],
+     "de": "N-P",
+     "ink": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "glow": [
+      225,
+      70,
+      105,
+      255
+     ],
+     "dist": 40
+    },
+    {
+     "box": [
+      7,
+      69,
+      27,
+      84
+     ],
+     "de": "N-P"
+    },
+    {
+     "box": [
+      7,
+      97,
+      27,
+      113
+     ],
+     "de": "N-P",
+     "ink": [
+      200,
+      85,
+      115,
+      255
+     ],
+     "dist": 40
+    }
+   ]
+  },
+  {
+   "file": "/Information/Dictionary.g1t",
+   "index": 9,
+   "src": "FF137E84EC59412A",
+   "labels": [
+    {
+     "box": [
+      7,
+      4,
+      27,
+      24
+     ],
+     "de": "Q-R"
+    },
+    {
+     "box": [
+      7,
+      36,
+      27,
+      54
+     ],
+     "de": "Q-R",
+     "ink": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "glow": [
+      225,
+      70,
+      105,
+      255
+     ],
+     "dist": 40
+    },
+    {
+     "box": [
+      8,
+      69,
+      19,
+      83
+     ],
+     "de": "Q-R"
+    },
+    {
+     "box": [
+      8,
+      99,
+      19,
+      114
+     ],
+     "de": "Q-R",
+     "ink": [
+      200,
+      85,
+      115,
+      255
+     ],
+     "dist": 40
+    }
+   ]
+  },
+  {
+   "file": "/Layout/BG/BG_ui_00_title.arc",
+   "index": "credit.bclim",
+   "src": "1229CA5D0195B6BE",
+   "labels": [
+    {
+     "box": [
+      41,
+      1,
+      165,
+      14
+     ],
+     "de": "KOEI TECMO GAMES"
+    }
+   ]
+  },
+  {
+   "file": "/Layout/lyt_03_01map_d.arc",
+   "index": "btn_000_0.bclim",
+   "src": "8DF4E34A8D22A020",
+   "labels": [
+    {
+     "box": [
+      19,
+      8,
+      42,
+      19
+     ],
+     "de": "OK",
+     "span": [
+      8,
+      57
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Layout/lyt_03_01map_d.arc",
+   "index": "btn_000_1.bclim",
+   "src": "2677FD263ADB120F",
+   "labels": [
+    {
+     "box": [
+      21,
+      10,
+      44,
+      21
+     ],
+     "de": "OK",
+     "span": [
+      8,
+      57
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Layout/lyt_03_01map_d.arc",
+   "index": "btn_001_0.bclim",
+   "src": "C8C2EB8563E552BC",
+   "labels": [
+    {
+     "box": [
+      8,
+      6,
+      55,
+      25
+     ],
+     "de": "In mein\nZimmer",
+     "span": [
+      8,
+      57
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Layout/lyt_03_01map_d.arc",
+   "index": "btn_001_1.bclim",
+   "src": "9349B6054F7DEC12",
+   "labels": [
+    {
+     "box": [
+      8,
+      7,
+      57,
+      26
+     ],
+     "de": "In mein\nZimmer",
+     "span": [
+      8,
+      57
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Layout/lyt_03_01map_d.arc",
+   "index": "building_name_01.bclim",
+   "src": "DF388C58E970AB9E",
+   "labels": [
+    {
+     "box": [
+      5,
+      3,
+      59,
+      13
+     ],
+     "de": "Laden",
+     "span": [
+      4,
+      60
+     ],
+     "ink": [
+      77,
+      29,
+      10,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Layout/lyt_03_01map_d.arc",
+   "index": "building_name_02.bclim",
+   "src": "044BD5C3F035A763",
+   "labels": [
+    {
+     "box": [
+      12,
+      3,
+      51,
+      13
+     ],
+     "de": "Messehalle",
+     "span": [
+      4,
+      60
+     ],
+     "ink": [
+      77,
+      29,
+      10,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Layout/lyt_03_01map_d.arc",
+   "index": "building_name_03.bclim",
+   "src": "1862A111D6E21A23",
+   "labels": [
+    {
+     "box": [
+      17,
+      3,
+      46,
+      13
+     ],
+     "de": "Salon",
+     "span": [
+      4,
+      60
+     ],
+     "ink": [
+      77,
+      29,
+      10,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Layout/lyt_03_01map_d.arc",
+   "index": "building_name_04.bclim",
+   "src": "C4FA560C15B3F557",
+   "labels": [
+    {
+     "box": [
+      7,
+      3,
+      56,
+      13
+     ],
+     "de": "Akademie",
+     "span": [
+      4,
+      60
+     ],
+     "ink": [
+      77,
+      29,
+      10,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Layout/lyt_03_01map_d.arc",
+   "index": "building_name_05.bclim",
+   "src": "6B85DBC8A117E27C",
+   "labels": [
+    {
+     "box": [
+      17,
+      4,
+      45,
+      13
+     ],
+     "de": "Cafe",
+     "span": [
+      4,
+      60
+     ],
+     "ink": [
+      77,
+      29,
+      10,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Layout/lyt_03_01map_d.arc",
+   "index": "building_name_06.bclim",
+   "src": "2E8218102126C851",
+   "labels": [
+    {
+     "box": [
+      6,
+      3,
+      57,
+      13
+     ],
+     "de": "Fotostudio",
+     "span": [
+      4,
+      60
+     ],
+     "ink": [
+      77,
+      29,
+      10,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Layout/lyt_03_01map_d.arc",
+   "index": "building_name_07.bclim",
+   "src": "C84517122662C832",
+   "labels": [
+    {
+     "box": [
+      27,
+      3,
+      36,
+      13
+     ],
+     "de": "Bahnhof",
+     "span": [
+      4,
+      60
+     ],
+     "ink": [
+      77,
+      29,
+      10,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Layout/lyt_03_01map_d.arc",
+   "index": "building_name_08.bclim",
+   "src": "71E7A6B4EF001D3C",
+   "labels": [
+    {
+     "box": [
+      21,
+      3,
+      42,
+      13
+     ],
+     "de": "Park",
+     "span": [
+      4,
+      60
+     ],
+     "ink": [
+      77,
+      29,
+      10,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Layout/lyt_03_01map_d.arc",
+   "index": "building_name_09.bclim",
+   "src": "66E429082B8E0F1D",
+   "labels": [
+    {
+     "box": [
+      18,
+      3,
+      46,
+      13
+     ],
+     "de": "Strand",
+     "span": [
+      4,
+      60
+     ],
+     "ink": [
+      77,
+      29,
+      10,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Layout/lyt_03_01map_d.arc",
+   "index": "building_name_10.bclim",
+   "src": "7FB597C1BC98C2EB",
+   "labels": [
+    {
+     "box": [
+      22,
+      3,
+      41,
+      13
+     ],
+     "de": "Klinik",
+     "span": [
+      4,
+      60
+     ],
+     "ink": [
+      77,
+      29,
+      10,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Layout/lyt_03_01map_d.arc",
+   "index": "building_name_11.bclim",
+   "src": "10C93F8EB3C20DD2",
+   "labels": [
+    {
+     "box": [
+      17,
+      4,
+      46,
+      13
+     ],
+     "de": "Hotel",
+     "span": [
+      4,
+      60
+     ],
+     "ink": [
+      77,
+      29,
+      10,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Layout/lyt_03_01map_d.arc",
+   "index": "building_name_12.bclim",
+   "src": "6F64C7A8AD9097F5",
+   "labels": [
+    {
+     "box": [
+      8,
+      4,
+      56,
+      13
+     ],
+     "de": "Restaurant",
+     "span": [
+      4,
+      60
+     ],
+     "ink": [
+      77,
+      29,
+      10,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Layout/lyt_03_01map_d.arc",
+   "index": "building_name_13.bclim",
+   "src": "2D7037D4BAFD7695",
+   "labels": [
+    {
+     "box": [
+      12,
+      3,
+      51,
+      13
+     ],
+     "de": "Bei Jin",
+     "span": [
+      4,
+      60
+     ],
+     "ink": [
+      77,
+      29,
+      10,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Layout/lyt_03_01map_d.arc",
+   "index": "building_name_14.bclim",
+   "src": "A38CD59A5D68C4EE",
+   "labels": [
+    {
+     "box": [
+      7,
+      3,
+      56,
+      13
+     ],
+     "de": "Bei Akira",
+     "span": [
+      4,
+      60
+     ],
+     "ink": [
+      77,
+      29,
+      10,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Layout/lyt_03_01map_d.arc",
+   "index": "building_name_15.bclim",
+   "src": "6A1EFEEFA238F221",
+   "labels": [
+    {
+     "box": [
+      7,
+      3,
+      56,
+      13
+     ],
+     "de": "Bei Allen",
+     "span": [
+      4,
+      60
+     ],
+     "ink": [
+      77,
+      29,
+      10,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Layout/lyt_03_01map_d.arc",
+   "index": "building_name_16.bclim",
+   "src": "EEE4150237F06110",
+   "labels": [
+    {
+     "box": [
+      5,
+      4,
+      58,
+      13
+     ],
+     "de": "McDonald's",
+     "span": [
+      4,
+      60
+     ],
+     "ink": [
+      77,
+      29,
+      10,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Layout/lyt_03_01map_d.arc",
+   "index": "building_name_17.bclim",
+   "src": "AE53A093683141AE",
+   "labels": [
+    {
+     "box": [
+      13,
+      3,
+      51,
+      13
+     ],
+     "de": "Bei Leo",
+     "span": [
+      4,
+      60
+     ],
+     "ink": [
+      77,
+      29,
+      10,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Layout/lyt_03_01map_d.arc",
+   "index": "building_name_18.bclim",
+   "src": "FC866EBA965A7BB1",
+   "labels": [
+    {
+     "box": [
+      12,
+      3,
+      51,
+      13
+     ],
+     "de": "Bei Yves",
+     "span": [
+      4,
+      60
+     ],
+     "ink": [
+      77,
+      29,
+      10,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Layout/lyt_03_01map_d.arc",
+   "index": "building_name_19.bclim",
+   "src": "AEB35F2F8BBE63C0",
+   "labels": [
+    {
+     "box": [
+      4,
+      3,
+      59,
+      13
+     ],
+     "de": "Businesshotel",
+     "span": [
+      4,
+      60
+     ],
+     "ink": [
+      77,
+      29,
+      10,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/MoveMap/MoveMap.g1t",
+   "index": 2,
+   "src": "2A5DBF704107C064",
+   "labels": [
+    {
+     "box": [
+      6,
+      11,
+      58,
+      23
+     ],
+     "de": "Laden"
+    },
+    {
+     "box": [
+      6,
+      56,
+      58,
+      68
+     ],
+     "de": "Laden"
+    }
+   ]
+  },
+  {
+   "file": "/MoveMap/MoveMap.g1t",
+   "index": 3,
+   "src": "1ECB5D465B391F3D",
+   "labels": [
+    {
+     "box": [
+      5,
+      11,
+      58,
+      24
+     ],
+     "de": "Showroom"
+    },
+    {
+     "box": [
+      5,
+      56,
+      58,
+      69
+     ],
+     "de": "Showroom"
+    }
+   ]
+  },
+  {
+   "file": "/MoveMap/MoveMap.g1t",
+   "index": 4,
+   "src": "8FC03CE0C9F84840",
+   "labels": [
+    {
+     "box": [
+      13,
+      11,
+      49,
+      23
+     ],
+     "de": "Salon"
+    },
+    {
+     "box": [
+      13,
+      56,
+      49,
+      68
+     ],
+     "de": "Salon"
+    }
+   ]
+  },
+  {
+   "file": "/MoveMap/MoveMap.g1t",
+   "index": 5,
+   "src": "490863174D623FF0",
+   "labels": [
+    {
+     "box": [
+      7,
+      11,
+      55,
+      23
+     ],
+     "de": "Akademie"
+    },
+    {
+     "box": [
+      7,
+      56,
+      55,
+      68
+     ],
+     "de": "Akademie"
+    }
+   ]
+  },
+  {
+   "file": "/MoveMap/MoveMap.g1t",
+   "index": 6,
+   "src": "DC162302446A65A7",
+   "labels": [
+    {
+     "box": [
+      13,
+      12,
+      48,
+      23
+     ],
+     "de": "Cafe"
+    },
+    {
+     "box": [
+      13,
+      57,
+      48,
+      68
+     ],
+     "de": "Cafe"
+    }
+   ]
+  },
+  {
+   "file": "/MoveMap/MoveMap.g1t",
+   "index": 7,
+   "src": "C7042A43BE9E44E9",
+   "labels": [
+    {
+     "box": [
+      19,
+      11,
+      44,
+      23
+     ],
+     "de": "Park"
+    },
+    {
+     "box": [
+      19,
+      56,
+      44,
+      68
+     ],
+     "de": "Park"
+    }
+   ]
+  },
+  {
+   "file": "/Movie/Movie.g1t",
+   "index": 0,
+   "src": "1AE8AAFA32A4575B",
+   "labels": [
+    {
+     "box": [
+      30,
+      42,
+      150,
+      74
+     ],
+     "de": "Film",
+     "dist": 8
+    }
+   ]
+  },
+  {
+   "file": "/MyRoom/Closet.g1t",
+   "index": 1,
+   "src": "D18311923F3C8BCB",
+   "labels": [
+    {
+     "box": [
+      13,
+      28,
+      58,
+      41
+     ],
+     "de": "Panther",
+     "span": [
+      2,
+      68
+     ]
+    },
+    {
+     "box": [
+      79,
+      27,
+      134,
+      41
+     ],
+     "de": "Mode C",
+     "span": [
+      72,
+      138
+     ]
+    },
+    {
+     "box": [
+      141,
+      27,
+      210,
+      41
+     ],
+     "de": "Happy Rose",
+     "span": [
+      142,
+      208
+     ]
+    },
+    {
+     "box": [
+      211,
+      27,
+      278,
+      41
+     ],
+     "de": "Cool Step",
+     "span": [
+      212,
+      278
+     ]
+    },
+    {
+     "box": [
+      12,
+      69,
+      54,
+      80
+     ],
+     "de": "Urban",
+     "span": [
+      2,
+      68
+     ]
+    },
+    {
+     "box": [
+      73,
+      67,
+      137,
+      80
+     ],
+     "de": "Basic Tone",
+     "span": [
+      72,
+      138
+     ]
+    },
+    {
+     "box": [
+      145,
+      67,
+      207,
+      80
+     ],
+     "de": "Sweet Bell",
+     "span": [
+      142,
+      208
+     ]
+    },
+    {
+     "box": [
+      225,
+      69,
+      267,
+      80
+     ],
+     "de": "Lotus",
+     "span": [
+      212,
+      278
+     ]
+    },
+    {
+     "box": [
+      9,
+      109,
+      62,
+      121
+     ],
+     "de": "Ocean",
+     "span": [
+      2,
+      68
+     ]
+    },
+    {
+     "box": [
+      88,
+      109,
+      122,
+      121
+     ],
+     "de": "Bird",
+     "span": [
+      72,
+      138
+     ]
+    },
+    {
+     "box": [
+      147,
+      108,
+      203,
+      120
+     ],
+     "de": "Paradise",
+     "span": [
+      142,
+      208
+     ]
+    },
+    {
+     "box": [
+      223,
+      109,
+      266,
+      120
+     ],
+     "de": "Million",
+     "span": [
+      212,
+      278
+     ]
+    },
+    {
+     "box": [
+      9,
+      147,
+      63,
+      160
+     ],
+     "de": "Eternal",
+     "span": [
+      2,
+      68
+     ]
+    },
+    {
+     "box": [
+      89,
+      149,
+      123,
+      160
+     ],
+     "de": "Rachel",
+     "span": [
+      72,
+      138
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/MyRoom/Closet.g1t",
+   "index": 2,
+   "src": "7607C22987FD84A4",
+   "labels": [
+    {
+     "box": [
+      0,
+      2,
+      14,
+      13
+     ],
+     "de": "Fr"
+    },
+    {
+     "box": [
+      15,
+      2,
+      29,
+      13
+     ],
+     "de": "So"
+    },
+    {
+     "box": [
+      30,
+      1,
+      44,
+      13
+     ],
+     "de": "He"
+    },
+    {
+     "box": [
+      45,
+      2,
+      59,
+      14
+     ],
+     "de": "Wi"
+    },
+    {
+     "box": [
+      0,
+      17,
+      14,
+      28
+     ],
+     "de": "Fr"
+    },
+    {
+     "box": [
+      15,
+      17,
+      29,
+      28
+     ],
+     "de": "So"
+    },
+    {
+     "box": [
+      30,
+      16,
+      44,
+      28
+     ],
+     "de": "He"
+    },
+    {
+     "box": [
+      45,
+      17,
+      59,
+      29
+     ],
+     "de": "Wi"
+    }
+   ]
+  },
+  {
+   "file": "/MyRoom/Dresser/Dresser.g1t",
+   "index": 62,
+   "src": "F617E6888E3D1332",
+   "labels": [
+    {
+     "box": [
+      7,
+      8,
+      53,
+      24
+     ],
+     "de": "Lidschatten"
+    },
+    {
+     "box": [
+      4,
+      38,
+      53,
+      54
+     ],
+     "de": "Lidschatten"
+    },
+    {
+     "box": [
+      7,
+      68,
+      53,
+      84
+     ],
+     "de": "Lidschatten"
+    },
+    {
+     "box": [
+      4,
+      98,
+      53,
+      113
+     ],
+     "de": "Lidschatten"
+    }
+   ]
+  },
+  {
+   "file": "/MyRoom/Dresser/Dresser.g1t",
+   "index": 63,
+   "src": "BC47D653F7DE1D3E",
+   "labels": [
+    {
+     "box": [
+      5,
+      8,
+      56,
+      24
+     ],
+     "de": "Farblinsen"
+    },
+    {
+     "box": [
+      2,
+      38,
+      58,
+      54
+     ],
+     "de": "Farblinsen",
+     "ink": [
+      172,
+      57,
+      74,
+      255
+     ]
+    },
+    {
+     "box": [
+      5,
+      68,
+      56,
+      84
+     ],
+     "de": "Farblinsen"
+    },
+    {
+     "box": [
+      3,
+      98,
+      57,
+      113
+     ],
+     "de": "Farblinsen"
+    }
+   ]
+  },
+  {
+   "file": "/MyRoom/Dresser/Dresser.g1t",
+   "index": 64,
+   "src": "9E8D1A57629CFD88",
+   "labels": [
+    {
+     "box": [
+      14,
+      7,
+      49,
+      24
+     ],
+     "de": "Lippen"
+    },
+    {
+     "box": [
+      14,
+      38,
+      49,
+      54
+     ],
+     "de": "Lippen"
+    },
+    {
+     "box": [
+      14,
+      68,
+      49,
+      84
+     ],
+     "de": "Lippen"
+    },
+    {
+     "box": [
+      14,
+      98,
+      49,
+      114
+     ],
+     "de": "Lippen"
+    }
+   ]
+  },
+  {
+   "file": "/MyRoom/Dresser/Dresser.g1t",
+   "index": 65,
+   "src": "88FE8AD9DCB963BA",
+   "labels": [
+    {
+     "box": [
+      4,
+      8,
+      55,
+      24
+     ],
+     "de": "Mascara"
+    },
+    {
+     "box": [
+      5,
+      38,
+      57,
+      54
+     ],
+     "de": "Mascara"
+    },
+    {
+     "box": [
+      5,
+      68,
+      55,
+      84
+     ],
+     "de": "Mascara"
+    },
+    {
+     "box": [
+      5,
+      98,
+      57,
+      114
+     ],
+     "de": "Mascara"
+    }
+   ]
+  },
+  {
+   "file": "/MyRoom/Dresser/Dresser.g1t",
+   "index": 66,
+   "src": "AD92D9E2A1388329",
+   "labels": [
+    {
+     "box": [
+      14,
+      8,
+      46,
+      24
+     ],
+     "de": "Rouge"
+    },
+    {
+     "box": [
+      14,
+      39,
+      46,
+      53
+     ],
+     "de": "Rouge"
+    },
+    {
+     "box": [
+      14,
+      69,
+      46,
+      83
+     ],
+     "de": "Rouge"
+    },
+    {
+     "box": [
+      14,
+      99,
+      46,
+      113
+     ],
+     "de": "Rouge"
+    }
+   ]
+  },
+  {
+   "file": "/MyRoom/GetTrophy.g1t",
+   "index": 0,
+   "src": "B844C6EECEF8C1F8",
+   "labels": [
+    {
+     "box": [
+      21,
+      15,
+      299,
+      67
+     ],
+     "de": "Neuer Pokal!"
+    }
+   ]
+  },
+  {
+   "file": "/MyRoom/MyRoom.g1t",
+   "index": 22,
+   "src": "337DAA85392287F5",
+   "labels": [
+    {
+     "box": [
+      6,
+      1,
+      44,
+      14
+     ],
+     "de": "Telefon"
+    },
+    {
+     "box": [
+      2,
+      16,
+      49,
+      29
+     ],
+     "de": "Rangliste"
+    },
+    {
+     "box": [
+      1,
+      31,
+      49,
+      44
+     ],
+     "de": "Schrank"
+    },
+    {
+     "box": [
+      3,
+      47,
+      48,
+      59
+     ],
+     "de": "Schminken"
+    },
+    {
+     "box": [
+      3,
+      62,
+      48,
+      74
+     ],
+     "de": "Pokale"
+    },
+    {
+     "box": [
+      0,
+      76,
+      50,
+      90
+     ],
+     "de": "Speichern"
+    },
+    {
+     "box": [
+      0,
+      92,
+      50,
+      103
+     ],
+     "de": "Inventar"
+    },
+    {
+     "box": [
+      2,
+      107,
+      48,
+      119
+     ],
+     "de": "Ton"
+    },
+    {
+     "box": [
+      1,
+      121,
+      48,
+      134
+     ],
+     "de": "Werbung"
+    },
+    {
+     "box": [
+      0,
+      136,
+      50,
+      148
+     ],
+     "de": "Puppe"
+    },
+    {
+     "box": [
+      10,
+      151,
+      41,
+      164
+     ],
+     "de": "Einkauf"
+    },
+    {
+     "box": [
+      0,
+      166,
+      50,
+      179
+     ],
+     "de": "Herrendaten"
+    },
+    {
+     "box": [
+      9,
+      181,
+      42,
+      194
+     ],
+     "de": "Hilfe"
+    },
+    {
+     "box": [
+      3,
+      196,
+      48,
+      209
+     ],
+     "de": "Profil"
+    },
+    {
+     "box": [
+      0,
+      212,
+      50,
+      223
+     ],
+     "de": "Credits"
+    },
+    {
+     "box": [
+      0,
+      227,
+      50,
+      238
+     ],
+     "de": "Glossar"
+    },
+    {
+     "box": [
+      0,
+      242,
+      50,
+      253
+     ],
+     "de": "Finanzen"
+    },
+    {
+     "box": [
+      8,
+      256,
+      43,
+      269
+     ],
+     "de": "Speichern"
+    },
+    {
+     "box": [
+      8,
+      272,
+      42,
+      283
+     ],
+     "de": "Laden"
+    },
+    {
+     "box": [
+      0,
+      286,
+      50,
+      298
+     ],
+     "de": "Zum Titel"
+    }
+   ]
+  },
+  {
+   "file": "/MyRoom/MyRoom.g1t",
+   "index": 26,
+   "src": "47EB432B6F28DBE6",
+   "labels": [
+    {
+     "box": [
+      71,
+      4,
+      147,
+      20
+     ],
+     "de": "Dein Geld",
+     "ink": [
+      90,
+      90,
+      90,
+      255
+     ],
+     "glow": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "align": "right"
+    }
+   ]
+  },
+  {
+   "file": "/MyRoom/MyRoom.g1t",
+   "index": 27,
+   "src": "FD3709D00B7CF081",
+   "labels": [
+    {
+     "box": [
+      70,
+      4,
+      147,
+      20
+     ],
+     "de": "Guthaben",
+     "ink": [
+      90,
+      90,
+      90,
+      255
+     ],
+     "glow": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "align": "right"
+    }
+   ]
+  },
+  {
+   "file": "/MyRoom/Ranking.g1t",
+   "index": 0,
+   "src": "C69E85A96348E9EC",
+   "labels": [
+    {
+     "box": [
+      13,
+      33,
+      72,
+      46
+     ],
+     "de": "Inhaberin"
+    },
+    {
+     "box": [
+      19,
+      54,
+      45,
+      66
+     ],
+     "de": "Umsatz"
+    },
+    {
+     "box": [
+      20,
+      72,
+      45,
+      84
+     ],
+     "de": "Klugheit"
+    },
+    {
+     "box": [
+      20,
+      90,
+      45,
+      102
+     ],
+     "de": "Charme"
+    },
+    {
+     "box": [
+      12,
+      111,
+      73,
+      126
+     ],
+     "de": "Umsatz/Monat"
+    },
+    {
+     "box": [
+      11,
+      165,
+      73,
+      180
+     ],
+     "de": "Umsatz/Jahr"
+    }
+   ]
+  },
+  {
+   "file": "/MyRoom/Ranking.g1t",
+   "index": 1,
+   "src": "8BA0300335BC44C9",
+   "labels": [
+    {
+     "box": [
+      13,
+      33,
+      72,
+      46
+     ],
+     "de": "Inhaberin"
+    },
+    {
+     "box": [
+      19,
+      54,
+      45,
+      66
+     ],
+     "de": "Umsatz"
+    },
+    {
+     "box": [
+      20,
+      72,
+      45,
+      84
+     ],
+     "de": "Klugheit"
+    },
+    {
+     "box": [
+      20,
+      90,
+      45,
+      102
+     ],
+     "de": "Charme"
+    }
+   ]
+  },
+  {
+   "file": "/MyRoom/Ranking.g1t",
+   "index": 11,
+   "src": "A65A440F85D73101",
+   "labels": [
+    {
+     "box": [
+      3,
+      1,
+      28,
+      15
+     ],
+     "de": "4."
+    }
+   ]
+  },
+  {
+   "file": "/MyRoom/Ranking.g1t",
+   "index": 12,
+   "src": "90EAB0550F966144",
+   "labels": [
+    {
+     "box": [
+      4,
+      1,
+      28,
+      15
+     ],
+     "de": "5."
+    }
+   ]
+  },
+  {
+   "file": "/MyRoom/Ranking.g1t",
+   "index": 13,
+   "src": "3E8BA6F5B600F6A2",
+   "labels": [
+    {
+     "box": [
+      4,
+      1,
+      28,
+      15
+     ],
+     "de": "6."
+    }
+   ]
+  },
+  {
+   "file": "/MyRoom/Ranking.g1t",
+   "index": 14,
+   "src": "B87B963F0AFCD1D4",
+   "labels": [
+    {
+     "box": [
+      4,
+      1,
+      28,
+      15
+     ],
+     "de": "7."
+    }
+   ]
+  },
+  {
+   "file": "/MyRoom/Ranking.g1t",
+   "index": 15,
+   "src": "42032CFCF23C1F32",
+   "labels": [
+    {
+     "box": [
+      4,
+      1,
+      29,
+      15
+     ],
+     "de": "8."
+    }
+   ]
+  },
+  {
+   "file": "/MyRoom/Ranking.g1t",
+   "index": 16,
+   "src": "1CDDC3E01A09F6A2",
+   "labels": [
+    {
+     "box": [
+      4,
+      1,
+      29,
+      15
+     ],
+     "de": "9."
+    }
+   ]
+  },
+  {
+   "file": "/MyRoom/Ranking.g1t",
+   "index": 17,
+   "src": "B21C5AF469E8648E",
+   "labels": [
+    {
+     "box": [
+      1,
+      1,
+      31,
+      15
+     ],
+     "de": "10."
+    }
+   ]
+  },
+  {
+   "file": "/MyRoom/StartMonth.g1t",
+   "index": 0,
+   "src": "3923940AD3269417",
+   "labels": [
+    {
+     "box": [
+      83,
+      17,
+      134,
+      43
+     ],
+     "de": "Jahr"
+    },
+    {
+     "box": [
+      210,
+      18,
+      233,
+      43
+     ],
+     "de": ""
+    }
+   ]
+  },
+  {
+   "file": "/MyRoom/StartMonth.g1t",
+   "index": 11,
+   "src": "09D6D8C2F1F8093B",
+   "labels": [
+    {
+     "box": [
+      6,
+      8,
+      35,
+      37
+     ],
+     "de": "Frü."
+    }
+   ]
+  },
+  {
+   "file": "/MyRoom/StartMonth.g1t",
+   "index": 12,
+   "src": "CAFD5C635CEACC72",
+   "labels": [
+    {
+     "box": [
+      6,
+      9,
+      35,
+      37
+     ],
+     "de": "Som."
+    }
+   ]
+  },
+  {
+   "file": "/MyRoom/StartMonth.g1t",
+   "index": 13,
+   "src": "CB68ED851A53CE55",
+   "labels": [
+    {
+     "box": [
+      6,
+      8,
+      35,
+      37
+     ],
+     "de": "Herbst"
+    }
+   ]
+  },
+  {
+   "file": "/MyRoom/StartMonth.g1t",
+   "index": 14,
+   "src": "4C8E186CB2C2AA96",
+   "labels": [
+    {
+     "box": [
+      6,
+      9,
+      34,
+      37
+     ],
+     "de": "Wint."
+    }
+   ]
+  },
+  {
+   "file": "/NewGame/Avatar.g1t",
+   "index": 10,
+   "src": "91F97CC2784AC970",
+   "labels": [
+    {
+     "box": [
+      23,
+      9,
+      38,
+      23
+     ],
+     "de": "Lippen"
+    },
+    {
+     "box": [
+      23,
+      39,
+      38,
+      54
+     ],
+     "de": "Lippen",
+     "ink": [
+      173,
+      60,
+      76,
+      255
+     ]
+    },
+    {
+     "box": [
+      24,
+      69,
+      37,
+      83
+     ],
+     "de": "Lippen",
+     "ink": [
+      106,
+      90,
+      90,
+      255
+     ],
+     "glow": null
+    },
+    {
+     "box": [
+      23,
+      99,
+      37,
+      114
+     ],
+     "de": "Lippen",
+     "ink": [
+      184,
+      96,
+      110,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/NewGame/Avatar.g1t",
+   "index": 11,
+   "src": "22158CCA8EBF3B98",
+   "labels": [
+    {
+     "box": [
+      16,
+      8,
+      45,
+      24
+     ],
+     "de": "Wäsche"
+    },
+    {
+     "box": [
+      16,
+      38,
+      45,
+      54
+     ],
+     "de": "Wäsche"
+    },
+    {
+     "box": [
+      16,
+      68,
+      45,
+      83
+     ],
+     "de": "Wäsche"
+    },
+    {
+     "box": [
+      16,
+      98,
+      45,
+      114
+     ],
+     "de": "Wäsche"
+    }
+   ]
+  },
+  {
+   "file": "/NewGame/Avatar.g1t",
+   "index": 7,
+   "src": "14D5C5D06391846D",
+   "labels": [
+    {
+     "box": [
+      16,
+      8,
+      45,
+      24
+     ],
+     "de": "Kontur"
+    },
+    {
+     "box": [
+      15,
+      38,
+      46,
+      54
+     ],
+     "de": "Kontur"
+    },
+    {
+     "box": [
+      16,
+      68,
+      45,
+      84
+     ],
+     "de": "Kontur"
+    },
+    {
+     "box": [
+      16,
+      98,
+      46,
+      114
+     ],
+     "de": "Kontur"
+    }
+   ]
+  },
+  {
+   "file": "/NewGame/Avatar.g1t",
+   "index": 8,
+   "src": "FE5F0602DCEAF6F9",
+   "labels": [
+    {
+     "box": [
+      11,
+      8,
+      50,
+      24
+     ],
+     "de": "Brauen/Haar"
+    },
+    {
+     "box": [
+      5,
+      38,
+      55,
+      54
+     ],
+     "de": "Brauen/Haar",
+     "ink": [
+      173,
+      58,
+      75,
+      255
+     ],
+     "glow": null
+    },
+    {
+     "box": [
+      5,
+      69,
+      55,
+      83
+     ],
+     "de": "Brauen/Haar"
+    },
+    {
+     "box": [
+      11,
+      99,
+      49,
+      114
+     ],
+     "de": "Brauen/Haar"
+    }
+   ]
+  },
+  {
+   "file": "/NewGame/Avatar.g1t",
+   "index": 9,
+   "src": "576E28EC9E24A39C",
+   "labels": [
+    {
+     "box": [
+      25,
+      9,
+      36,
+      23
+     ],
+     "de": "Augen"
+    },
+    {
+     "box": [
+      24,
+      39,
+      37,
+      54
+     ],
+     "de": "Augen",
+     "ink": [
+      173,
+      60,
+      76,
+      255
+     ]
+    },
+    {
+     "box": [
+      25,
+      69,
+      36,
+      83
+     ],
+     "de": "Augen"
+    },
+    {
+     "box": [
+      24,
+      99,
+      37,
+      114
+     ],
+     "de": "Augen",
+     "ink": [
+      184,
+      96,
+      110,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/NewGame/Name.g1t",
+   "index": 1,
+   "src": "B68F7D3FE4D11ADF",
+   "labels": [
+    {
+     "box": [
+      4,
+      2,
+      40,
+      17
+     ],
+     "de": "Nachname"
+    },
+    {
+     "box": [
+      49,
+      3,
+      85,
+      16
+     ],
+     "de": "Nachname"
+    },
+    {
+     "box": [
+      7,
+      22,
+      38,
+      37
+     ],
+     "de": "Name"
+    },
+    {
+     "box": [
+      52,
+      22,
+      83,
+      36
+     ],
+     "de": "Name"
+    },
+    {
+     "box": [
+      3,
+      42,
+      41,
+      57
+     ],
+     "de": "Spitzname"
+    },
+    {
+     "box": [
+      48,
+      42,
+      86,
+      56
+     ],
+     "de": "Spitzname"
+    },
+    {
+     "box": [
+      7,
+      62,
+      37,
+      76
+     ],
+     "de": "Laden"
+    },
+    {
+     "box": [
+      52,
+      63,
+      82,
+      76
+     ],
+     "de": "Laden"
+    },
+    {
+     "box": [
+      4,
+      82,
+      41,
+      97
+     ],
+     "de": "Raumdeko"
+    },
+    {
+     "box": [
+      49,
+      82,
+      86,
+      96
+     ],
+     "de": "Raumdeko"
+    }
+   ]
+  },
+  {
+   "file": "/NewGame/Name.g1t",
+   "index": 10,
+   "src": "1D09652C549A0B83",
+   "labels": [
+    {
+     "box": [
+      13,
+      8,
+      57,
+      24
+     ],
+     "de": "Sonst.",
+     "span": [
+      3,
+      67
+     ]
+    },
+    {
+     "box": [
+      13,
+      38,
+      57,
+      54
+     ],
+     "de": "Sonst.",
+     "span": [
+      3,
+      67
+     ],
+     "ink": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "glow": [
+      225,
+      70,
+      105,
+      255
+     ],
+     "dist": 40
+    },
+    {
+     "box": [
+      13,
+      68,
+      56,
+      84
+     ],
+     "de": "Sonst.",
+     "span": [
+      3,
+      67
+     ]
+    },
+    {
+     "box": [
+      13,
+      98,
+      57,
+      114
+     ],
+     "de": "Sonst.",
+     "span": [
+      3,
+      67
+     ],
+     "ink": [
+      200,
+      85,
+      115,
+      255
+     ],
+     "dist": 40
+    }
+   ]
+  },
+  {
+   "file": "/NewGame/Name.g1t",
+   "index": 7,
+   "src": "66B404D6708A0908",
+   "labels": [
+    {
+     "box": [
+      5,
+      8,
+      64,
+      24
+     ],
+     "de": "Hiragana",
+     "span": [
+      3,
+      67
+     ]
+    },
+    {
+     "box": [
+      4,
+      38,
+      66,
+      54
+     ],
+     "de": "Hiragana",
+     "span": [
+      3,
+      67
+     ],
+     "ink": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "glow": [
+      225,
+      70,
+      105,
+      255
+     ],
+     "dist": 40
+    },
+    {
+     "box": [
+      5,
+      68,
+      64,
+      83
+     ],
+     "de": "Hiragana",
+     "span": [
+      3,
+      67
+     ]
+    },
+    {
+     "box": [
+      5,
+      98,
+      66,
+      113
+     ],
+     "de": "Hiragana",
+     "span": [
+      3,
+      67
+     ],
+     "ink": [
+      200,
+      85,
+      115,
+      255
+     ],
+     "dist": 40
+    }
+   ]
+  },
+  {
+   "file": "/NewGame/Name.g1t",
+   "index": 8,
+   "src": "67069CD2F0917940",
+   "labels": [
+    {
+     "box": [
+      5,
+      8,
+      64,
+      24
+     ],
+     "de": "Katakana",
+     "span": [
+      3,
+      67
+     ]
+    },
+    {
+     "box": [
+      4,
+      38,
+      66,
+      54
+     ],
+     "de": "Katakana",
+     "span": [
+      3,
+      67
+     ],
+     "ink": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "glow": [
+      225,
+      70,
+      105,
+      255
+     ],
+     "dist": 40
+    },
+    {
+     "box": [
+      4,
+      68,
+      66,
+      84
+     ],
+     "de": "Katakana",
+     "span": [
+      3,
+      67
+     ]
+    },
+    {
+     "box": [
+      6,
+      98,
+      63,
+      113
+     ],
+     "de": "Katakana",
+     "span": [
+      3,
+      67
+     ],
+     "ink": [
+      200,
+      85,
+      115,
+      255
+     ],
+     "dist": 40
+    }
+   ]
+  },
+  {
+   "file": "/NewGame/Name.g1t",
+   "index": 9,
+   "src": "846D6F141DB9E1D9",
+   "labels": [
+    {
+     "box": [
+      20,
+      8,
+      50,
+      24
+     ],
+     "de": "Kanji",
+     "span": [
+      3,
+      67
+     ]
+    },
+    {
+     "box": [
+      20,
+      38,
+      49,
+      54
+     ],
+     "de": "Kanji",
+     "span": [
+      3,
+      67
+     ],
+     "ink": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "glow": [
+      225,
+      70,
+      105,
+      255
+     ],
+     "dist": 40
+    },
+    {
+     "box": [
+      20,
+      68,
+      49,
+      84
+     ],
+     "de": "Kanji",
+     "span": [
+      3,
+      67
+     ]
+    },
+    {
+     "box": [
+      20,
+      98,
+      49,
+      113
+     ],
+     "de": "Kanji",
+     "span": [
+      3,
+      67
+     ],
+     "ink": [
+      200,
+      85,
+      115,
+      255
+     ],
+     "dist": 40
+    }
+   ]
+  },
+  {
+   "file": "/PlayConfig/PlayConfig.g1t",
+   "index": 2,
+   "src": "DDDCE47BB185F573",
+   "labels": [
+    {
+     "box": [
+      4,
+      4,
+      17,
+      18
+     ],
+     "de": "Tief"
+    },
+    {
+     "box": [
+      20,
+      4,
+      40,
+      17
+     ],
+     "de": "Hoch"
+    }
+   ]
+  },
+  {
+   "file": "/PlayConfig/PlayConfig.g1t",
+   "index": 4,
+   "src": "25412E87A6C8FF1F",
+   "labels": [
+    {
+     "box": [
+      6,
+      3,
+      68,
+      19
+     ],
+     "de": "Texttempo"
+    },
+    {
+     "box": [
+      6,
+      43,
+      68,
+      59
+     ],
+     "de": "Effekte"
+    },
+    {
+     "box": [
+      6,
+      63,
+      68,
+      79
+     ],
+     "de": "Stimme"
+    },
+    {
+     "box": [
+      6,
+      83,
+      68,
+      99
+     ],
+     "de": "Filme"
+    }
+   ]
+  },
+  {
+   "file": "/Profile/Profile.g1t",
+   "index": 1,
+   "src": "A3C6AE78C7D8357E",
+   "labels": [
+    {
+     "box": [
+      2,
+      2,
+      37,
+      17
+     ],
+     "de": "Debüt"
+    }
+   ]
+  },
+  {
+   "file": "/Promotion/PromotionDirect.g1t",
+   "index": 0,
+   "src": "222937953F17B73E",
+   "labels": [
+    {
+     "box": [
+      15,
+      1,
+      299,
+      40
+     ],
+     "de": "Aktion starten!"
+    }
+   ]
+  },
+  {
+   "file": "/Promotion/PromotionDirect.g1t",
+   "index": 1,
+   "src": "AA6308D41E579B96",
+   "labels": [
+    {
+     "box": [
+      15,
+      1,
+      299,
+      40
+     ],
+     "de": "Aktion starten!"
+    }
+   ]
+  },
+  {
+   "file": "/Promotion/PromotionDirect.g1t",
+   "index": 10,
+   "src": "00805E75EC330C35",
+   "labels": [
+    {
+     "box": [
+      15,
+      5,
+      72,
+      39
+     ],
+     "de": "Umsatz"
+    }
+   ]
+  },
+  {
+   "file": "/Promotion/PromotionDirect.g1t",
+   "index": 11,
+   "src": "37E54F6E93D07D71",
+   "labels": [
+    {
+     "box": [
+      15,
+      5,
+      72,
+      39
+     ],
+     "de": "Umsatz"
+    }
+   ]
+  },
+  {
+   "file": "/Promotion/PromotionDirect.g1t",
+   "index": 2,
+   "src": "9D04595A9DA83BE3",
+   "labels": [
+    {
+     "box": [
+      15,
+      1,
+      299,
+      40
+     ],
+     "de": "Aktion starten!"
+    }
+   ]
+  },
+  {
+   "file": "/Promotion/PromotionDirect.g1t",
+   "index": 3,
+   "src": "C38E0D0C64AE8A5F",
+   "labels": [
+    {
+     "box": [
+      69,
+      1,
+      243,
+      40
+     ],
+     "de": "Sale starten!"
+    }
+   ]
+  },
+  {
+   "file": "/Promotion/PromotionDirect.g1t",
+   "index": 4,
+   "src": "BD9F709BEF260328",
+   "labels": [
+    {
+     "box": [
+      69,
+      1,
+      243,
+      40
+     ],
+     "de": "Sale starten!"
+    }
+   ]
+  },
+  {
+   "file": "/Promotion/PromotionDirect.g1t",
+   "index": 5,
+   "src": "3C02D76A6C03EDB9",
+   "labels": [
+    {
+     "box": [
+      69,
+      1,
+      243,
+      40
+     ],
+     "de": "Sale starten!"
+    }
+   ]
+  },
+  {
+   "file": "/Promotion/PromotionDirect.g1t",
+   "index": 6,
+   "src": "C7CE4B5118EBDA88",
+   "labels": [
+    {
+     "box": [
+      27,
+      1,
+      287,
+      40
+     ],
+     "de": "Marken-Deal!"
+    }
+   ]
+  },
+  {
+   "file": "/Promotion/PromotionDirect.g1t",
+   "index": 7,
+   "src": "2C12C39E7662D8FC",
+   "labels": [
+    {
+     "box": [
+      27,
+      1,
+      287,
+      40
+     ],
+     "de": "Marken-Deal!"
+    }
+   ]
+  },
+  {
+   "file": "/Promotion/PromotionDirect.g1t",
+   "index": 8,
+   "src": "EF216AF38A90D11F",
+   "labels": [
+    {
+     "box": [
+      27,
+      1,
+      287,
+      40
+     ],
+     "de": "Marken-Deal!"
+    }
+   ]
+  },
+  {
+   "file": "/Promotion/PromotionDirect.g1t",
+   "index": 9,
+   "src": "B6C46C6A1A6FAE86",
+   "labels": [
+    {
+     "box": [
+      15,
+      5,
+      72,
+      39
+     ],
+     "de": "Umsatz"
+    }
+   ]
+  },
+  {
+   "file": "/Promotion/PromotionSelect.g1t",
+   "index": 4,
+   "src": "87C6DBE7EF61F2FE",
+   "labels": [
+    {
+     "box": [
+      3,
+      1,
+      37,
+      15
+     ],
+     "de": "Kosten"
+    }
+   ]
+  },
+  {
+   "file": "/Promotion/PromotionSelect.g1t",
+   "index": 5,
+   "src": "FD294A60E7763DD3",
+   "labels": [
+    {
+     "box": [
+      4,
+      0,
+      66,
+      15
+     ],
+     "de": "Mehr Umsatz"
+    }
+   ]
+  },
+  {
+   "file": "/Remodeling/Remodeling.g1t",
+   "index": 3,
+   "src": "06A66B0A5B2ABE76",
+   "labels": [
+    {
+     "box": [
+      2,
+      3,
+      78,
+      19
+     ],
+     "de": "Klassik"
+    },
+    {
+     "box": [
+      2,
+      23,
+      49,
+      39
+     ],
+     "de": "Modern"
+    }
+   ]
+  },
+  {
+   "file": "/Result/AccountResult.g1t",
+   "index": 1,
+   "src": "FFCC78A6D784B3A0",
+   "labels": [
+    {
+     "box": [
+      17,
+      8,
+      92,
+      23
+     ],
+     "de": "Monatslohn"
+    }
+   ]
+  },
+  {
+   "file": "/Result/AccountResult.g1t",
+   "index": 2,
+   "src": "14BC5EFFF6BE64AA",
+   "labels": [
+    {
+     "box": [
+      11,
+      2,
+      100,
+      17
+     ],
+     "de": "Rechnungen Monatsende"
+    },
+    {
+     "box": [
+      11,
+      22,
+      115,
+      37
+     ],
+     "de": "Offene Kosten"
+    }
+   ]
+  },
+  {
+   "file": "/Result/AccountResult.g1t",
+   "index": 3,
+   "src": "D995029F03BE0B54",
+   "labels": [
+    {
+     "box": [
+      3,
+      2,
+      93,
+      24
+     ],
+     "de": "Im Minus"
+    }
+   ]
+  },
+  {
+   "file": "/Result/BSResult.g1t",
+   "index": 0,
+   "src": "93F4C0CDFABC899F",
+   "labels": [
+    {
+     "box": [
+      23,
+      39,
+      52,
+      53
+     ],
+     "de": "Aktiva"
+    },
+    {
+     "box": [
+      23,
+      102,
+      52,
+      116
+     ],
+     "de": "Kredite"
+    },
+    {
+     "box": [
+      16,
+      131,
+      60,
+      145
+     ],
+     "de": "Kapital"
+    }
+   ]
+  },
+  {
+   "file": "/Result/BSResult.g1t",
+   "index": 1,
+   "src": "E3BD06E35F699819",
+   "labels": [
+    {
+     "box": [
+      20,
+      8,
+      94,
+      23
+     ],
+     "de": "Bilanz"
+    },
+    {
+     "box": [
+      247,
+      116,
+      276,
+      130
+     ],
+     "de": "Aktiva"
+    },
+    {
+     "box": [
+      247,
+      136,
+      276,
+      150
+     ],
+     "de": "Kredite"
+    },
+    {
+     "box": [
+      240,
+      156,
+      284,
+      170
+     ],
+     "de": "Kapital"
+    }
+   ]
+  },
+  {
+   "file": "/Result/PLResult.g1t",
+   "index": 1,
+   "src": "0E4D083CC2E916B1",
+   "labels": [
+    {
+     "box": [
+      62,
+      2,
+      107,
+      17
+     ],
+     "de": "Umsatz"
+    },
+    {
+     "box": [
+      55,
+      22,
+      114,
+      37
+     ],
+     "de": "Wareneinsatz"
+    },
+    {
+     "box": [
+      47,
+      42,
+      122,
+      57
+     ],
+     "de": "Rohertrag"
+    },
+    {
+     "box": [
+      9,
+      62,
+      161,
+      77
+     ],
+     "de": "Verwaltung"
+    },
+    {
+     "box": [
+      55,
+      82,
+      115,
+      97
+     ],
+     "de": "Betr.-Erg."
+    },
+    {
+     "box": [
+      48,
+      102,
+      122,
+      117
+     ],
+     "de": "Sonst. GuV"
+    },
+    {
+     "box": [
+      55,
+      122,
+      115,
+      137
+     ],
+     "de": "Ord. Gewinn"
+    },
+    {
+     "box": [
+      55,
+      142,
+      115,
+      157
+     ],
+     "de": "Körp.-St."
+    },
+    {
+     "box": [
+      48,
+      162,
+      122,
+      177
+     ],
+     "de": "Reingewinn"
+    }
+   ]
+  },
+  {
+   "file": "/Result/PLResult.g1t",
+   "index": 2,
+   "src": "030E5DA2C2E558DA",
+   "labels": [
+    {
+     "box": [
+      13,
+      8,
+      101,
+      23
+     ],
+     "de": "GuV-Bericht"
+    }
+   ]
+  },
+  {
+   "file": "/Result/ProceedsResult.g1t",
+   "index": 4,
+   "src": "72C8B35B5D771ECE",
+   "labels": [
+    {
+     "box": [
+      17,
+      8,
+      124,
+      23
+     ],
+     "de": "Im Monat verkauft"
+    }
+   ]
+  },
+  {
+   "file": "/Result/ProceedsResult.g1t",
+   "index": 5,
+   "src": "912374FC89A07561",
+   "labels": [
+    {
+     "box": [
+      1,
+      1,
+      28,
+      14
+     ],
+     "de": "Ausverkauft"
+    }
+   ]
+  },
+  {
+   "file": "/Result/ShareResult.g1t",
+   "index": 0,
+   "src": "72694E7460BDCE05",
+   "labels": [
+    {
+     "box": [
+      165,
+      10,
+      189,
+      24
+     ],
+     "de": "6."
+    },
+    {
+     "box": [
+      165,
+      51,
+      189,
+      65
+     ],
+     "de": "7."
+    },
+    {
+     "box": [
+      165,
+      92,
+      190,
+      106
+     ],
+     "de": "8."
+    },
+    {
+     "box": [
+      10,
+      133,
+      35,
+      147
+     ],
+     "de": "4."
+    },
+    {
+     "box": [
+      165,
+      133,
+      190,
+      147
+     ],
+     "de": "9."
+    },
+    {
+     "box": [
+      11,
+      174,
+      35,
+      188
+     ],
+     "de": "5."
+    },
+    {
+     "box": [
+      162,
+      174,
+      192,
+      188
+     ],
+     "de": "10."
+    }
+   ]
+  },
+  {
+   "file": "/Result/ShareResult.g1t",
+   "index": 1,
+   "src": "9CC034BC57F10581",
+   "labels": [
+    {
+     "box": [
+      1,
+      0,
+      71,
+      15
+     ],
+     "de": "Fabulous"
+    },
+    {
+     "box": [
+      2,
+      22,
+      48,
+      35
+     ],
+     "de": "Gemini"
+    },
+    {
+     "box": [
+      2,
+      42,
+      38,
+      55
+     ],
+     "de": "Mimosa"
+    },
+    {
+     "box": [
+      4,
+      62,
+      48,
+      75
+     ],
+     "de": "Tonton"
+    },
+    {
+     "box": [
+      1,
+      80,
+      49,
+      95
+     ],
+     "de": "Parpera"
+    },
+    {
+     "box": [
+      1,
+      102,
+      60,
+      115
+     ],
+     "de": "Sunset"
+    },
+    {
+     "box": [
+      1,
+      122,
+      48,
+      135
+     ],
+     "de": "Magnolia"
+    },
+    {
+     "box": [
+      1,
+      141,
+      16,
+      156
+     ],
+     "de": "Purple",
+     "span": [
+      1,
+      61
+     ],
+     "align": "left"
+    },
+    {
+     "box": [
+      2,
+      162,
+      48,
+      175
+     ],
+     "de": "Sirius"
+    },
+    {
+     "box": [
+      1,
+      202,
+      49,
+      215
+     ],
+     "de": "Smofura"
+    },
+    {
+     "box": [
+      2,
+      221,
+      49,
+      236
+     ],
+     "de": "Suzukiya"
+    },
+    {
+     "box": [
+      2,
+      241,
+      48,
+      255
+     ],
+     "de": "Chikita"
+    },
+    {
+     "box": [
+      1,
+      262,
+      36,
+      275
+     ],
+     "de": "Lunar"
+    },
+    {
+     "box": [
+      1,
+      282,
+      60,
+      295
+     ],
+     "de": "Siphon"
+    },
+    {
+     "box": [
+      2,
+      303,
+      49,
+      315
+     ],
+     "de": "Maronier"
+    },
+    {
+     "box": [
+      2,
+      322,
+      37,
+      335
+     ],
+     "de": "Pepel"
+    },
+    {
+     "box": [
+      2,
+      341,
+      48,
+      355
+     ],
+     "de": "Gelpin"
+    },
+    {
+     "box": [
+      2,
+      382,
+      48,
+      395
+     ],
+     "de": "Amber"
+    },
+    {
+     "box": [
+      2,
+      401,
+      72,
+      415
+     ],
+     "de": "Bluegrass"
+    },
+    {
+     "box": [
+      1,
+      422,
+      37,
+      435
+     ],
+     "de": "Souffle"
+    },
+    {
+     "box": [
+      1,
+      442,
+      48,
+      455
+     ],
+     "de": "Ox"
+    },
+    {
+     "box": [
+      3,
+      461,
+      61,
+      475
+     ],
+     "de": "Ladybug"
+    },
+    {
+     "box": [
+      3,
+      481,
+      74,
+      495
+     ],
+     "de": "Beautias"
+    },
+    {
+     "box": [
+      1,
+      502,
+      74,
+      515
+     ],
+     "de": "All Spice"
+    },
+    {
+     "box": [
+      2,
+      521,
+      16,
+      535
+     ],
+     "de": "Hikari",
+     "span": [
+      2,
+      62
+     ],
+     "align": "left"
+    },
+    {
+     "box": [
+      1,
+      541,
+      73,
+      555
+     ],
+     "de": "G-Fashion"
+    },
+    {
+     "box": [
+      2,
+      563,
+      37,
+      575
+     ],
+     "de": "Cosmo"
+    },
+    {
+     "box": [
+      1,
+      582,
+      60,
+      595
+     ],
+     "de": "Sidecar"
+    },
+    {
+     "box": [
+      2,
+      601,
+      73,
+      615
+     ],
+     "de": "Ara Brave"
+    },
+    {
+     "box": [
+      1,
+      622,
+      23,
+      635
+     ],
+     "de": "Tari"
+    },
+    {
+     "box": [
+      1,
+      642,
+      74,
+      655
+     ],
+     "de": "Chiharu Yoshimura"
+    },
+    {
+     "box": [
+      1,
+      661,
+      48,
+      675
+     ],
+     "de": "Tangoo"
+    },
+    {
+     "box": [
+      2,
+      682,
+      49,
+      695
+     ],
+     "de": "Jikante"
+    },
+    {
+     "box": [
+      1,
+      701,
+      37,
+      715
+     ],
+     "de": "Saida"
+    },
+    {
+     "box": [
+      1,
+      722,
+      61,
+      735
+     ],
+     "de": "Belfam"
+    }
+   ]
+  },
+  {
+   "file": "/Result/ShareResult.g1t",
+   "index": 5,
+   "src": "2D747648BCB8C29B",
+   "labels": [
+    {
+     "box": [
+      20,
+      4,
+      129,
+      21
+     ],
+     "de": "Gesamtumsatzanteil"
+    }
+   ]
+  },
+  {
+   "file": "/Result/TargetResult.arc",
+   "index": "txt_win.bclim",
+   "src": "AB7C214C66C0BE2A",
+   "labels": [
+    {
+     "box": [
+      0,
+      0,
+      159,
+      40
+     ],
+     "de": "Geschafft!"
+    }
+   ]
+  },
+  {
+   "file": "/Result/TargetResult.g1t",
+   "index": 1,
+   "src": "4E843B6F789C6210",
+   "labels": [
+    {
+     "box": [
+      5,
+      2,
+      116,
+      17
+     ],
+     "de": "Monats-Umsatzbericht"
+    },
+    {
+     "box": [
+      5,
+      22,
+      65,
+      37
+     ],
+     "de": "Umsatz/Monat"
+    },
+    {
+     "box": [
+      3,
+      42,
+      66,
+      57
+     ],
+     "de": "Umsatz/Jahr"
+    }
+   ]
+  },
+  {
+   "file": "/SalonMenu/SalonMenu.g1t",
+   "index": 4,
+   "src": "F6FAEE6BA67F820E",
+   "labels": [
+    {
+     "box": [
+      0,
+      1,
+      50,
+      13
+     ],
+     "de": "Kosmetik"
+    },
+    {
+     "box": [
+      0,
+      16,
+      50,
+      29
+     ],
+     "de": "Frisur"
+    }
+   ]
+  },
+  {
+   "file": "/SalonMenu/SalonMenu.g1t",
+   "index": 5,
+   "src": "F98882CF5781E46D",
+   "labels": [
+    {
+     "box": [
+      75,
+      13,
+      166,
+      28
+     ],
+     "de": "Salon Maco"
+    },
+    {
+     "box": [
+      98,
+      34,
+      142,
+      48
+     ],
+     "de": "Quittung"
+    },
+    {
+     "box": [
+      29,
+      64,
+      84,
+      78
+     ],
+     "de": "Summe"
+    },
+    {
+     "box": [
+      54,
+      99,
+      185,
+      111
+     ],
+     "de": "Danke"
+    },
+    {
+     "box": [
+      37,
+      116,
+      203,
+      129
+     ],
+     "de": "Bis bald!"
+    }
+   ]
+  },
+  {
+   "file": "/SaveLoad/SaveLoad.g1t",
+   "index": 1,
+   "src": "BE38ED27D7C6C29B",
+   "labels": [
+    {
+     "box": [
+      13,
+      2,
+      52,
+      17
+     ],
+     "de": "Laden"
+    },
+    {
+     "box": [
+      12,
+      22,
+      53,
+      37
+     ],
+     "de": "Speichern"
+    },
+    {
+     "box": [
+      7,
+      43,
+      65,
+      59
+     ],
+     "de": "Datum"
+    }
+   ]
+  },
+  {
+   "file": "/SaveLoad/SaveLoad.g1t",
+   "index": 11,
+   "src": "616712BFD8499DA7",
+   "labels": [
+    {
+     "box": [
+      8,
+      30,
+      73,
+      41
+     ],
+     "de": "Vor Prüfung"
+    },
+    {
+     "box": [
+      6,
+      44,
+      44,
+      55
+     ],
+     "de": "Level 1"
+    },
+    {
+     "box": [
+      52,
+      44,
+      75,
+      55
+     ],
+     "de": "Start"
+    },
+    {
+     "box": [
+      6,
+      58,
+      75,
+      69
+     ],
+     "de": "Level 2 Start"
+    },
+    {
+     "box": [
+      6,
+      72,
+      75,
+      83
+     ],
+     "de": "Level 3 Start"
+    },
+    {
+     "box": [
+      6,
+      86,
+      75,
+      97
+     ],
+     "de": "Level 4 Start"
+    },
+    {
+     "box": [
+      5,
+      100,
+      76,
+      111
+     ],
+     "de": "Geschafft!"
+    }
+   ]
+  },
+  {
+   "file": "/SaveLoad/SaveLoad.g1t",
+   "index": 12,
+   "src": "09658B33F733129F",
+   "labels": [
+    {
+     "box": [
+      3,
+      5,
+      13,
+      15
+     ],
+     "de": "Mon."
+    }
+   ]
+  },
+  {
+   "file": "/SaveLoad/SaveLoad.g1t",
+   "index": 13,
+   "src": "B857BB8E8A7CD5E1",
+   "labels": [
+    {
+     "box": [
+      2,
+      5,
+      25,
+      15
+     ],
+     "de": "Jahr"
+    }
+   ]
+  },
+  {
+   "file": "/SaveLoad/SaveLoad.g1t",
+   "index": 8,
+   "src": "1C2425E18008F96E",
+   "labels": [
+    {
+     "box": [
+      3,
+      1,
+      28,
+      15
+     ],
+     "de": "4.",
+     "ink": [
+      80,
+      45,
+      40,
+      255
+     ],
+     "glow": null,
+     "scale": 1.25,
+     "span": [
+      0,
+      32
+     ]
+    },
+    {
+     "box": [
+      4,
+      16,
+      28,
+      30
+     ],
+     "de": "5.",
+     "ink": [
+      80,
+      45,
+      40,
+      255
+     ],
+     "glow": null,
+     "scale": 1.25,
+     "span": [
+      0,
+      32
+     ]
+    },
+    {
+     "box": [
+      4,
+      31,
+      28,
+      45
+     ],
+     "de": "6.",
+     "ink": [
+      80,
+      45,
+      40,
+      255
+     ],
+     "glow": null,
+     "scale": 1.25,
+     "span": [
+      0,
+      32
+     ]
+    },
+    {
+     "box": [
+      4,
+      46,
+      28,
+      60
+     ],
+     "de": "7.",
+     "ink": [
+      80,
+      45,
+      40,
+      255
+     ],
+     "glow": null,
+     "scale": 1.25,
+     "span": [
+      0,
+      32
+     ]
+    },
+    {
+     "box": [
+      4,
+      61,
+      29,
+      75
+     ],
+     "de": "8.",
+     "ink": [
+      80,
+      45,
+      40,
+      255
+     ],
+     "glow": null,
+     "scale": 1.25,
+     "span": [
+      0,
+      32
+     ]
+    },
+    {
+     "box": [
+      0,
+      76,
+      32,
+      90
+     ],
+     "de": "9.",
+     "ink": [
+      80,
+      45,
+      40,
+      255
+     ],
+     "glow": null,
+     "scale": 1.25,
+     "span": [
+      0,
+      32
+     ]
+    },
+    {
+     "box": [
+      0,
+      91,
+      32,
+      105
+     ],
+     "de": "10.",
+     "ink": [
+      80,
+      45,
+      40,
+      255
+     ],
+     "glow": null,
+     "scale": 1.25,
+     "span": [
+      0,
+      32
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Shop/ShopBusiness.g1t",
+   "index": 1,
+   "src": "F2806C34228B38F9",
+   "labels": [
+    {
+     "box": [
+      19,
+      2,
+      49,
+      17
+     ],
+     "de": "Diesmal",
+     "span": [
+      2,
+      66
+     ]
+    },
+    {
+     "box": [
+      4,
+      22,
+      66,
+      37
+     ],
+     "de": "Bestwert"
+    }
+   ]
+  },
+  {
+   "file": "/Shop/ShopBusiness.g1t",
+   "index": 2,
+   "src": "B0CE660980ACBE62",
+   "labels": [
+    {
+     "box": [
+      7,
+      2,
+      82,
+      17
+     ],
+     "de": "Monatslohn"
+    }
+   ]
+  },
+  {
+   "file": "/Shop/ShopService.g1t",
+   "index": 3,
+   "src": "7607C22987FD84A4",
+   "labels": [
+    {
+     "box": [
+      0,
+      2,
+      14,
+      13
+     ],
+     "de": "Fr"
+    },
+    {
+     "box": [
+      15,
+      2,
+      29,
+      13
+     ],
+     "de": "So"
+    },
+    {
+     "box": [
+      30,
+      1,
+      44,
+      13
+     ],
+     "de": "He"
+    },
+    {
+     "box": [
+      45,
+      2,
+      59,
+      14
+     ],
+     "de": "Wi"
+    },
+    {
+     "box": [
+      0,
+      17,
+      14,
+      28
+     ],
+     "de": "Fr"
+    },
+    {
+     "box": [
+      15,
+      17,
+      29,
+      28
+     ],
+     "de": "So"
+    },
+    {
+     "box": [
+      30,
+      16,
+      44,
+      28
+     ],
+     "de": "He"
+    },
+    {
+     "box": [
+      45,
+      17,
+      59,
+      29
+     ],
+     "de": "Wi"
+    }
+   ]
+  },
+  {
+   "file": "/Title/Collection.g1t",
+   "index": 0,
+   "src": "788B8F785031EB2D",
+   "labels": [
+    {
+     "box": [
+      10,
+      7,
+      56,
+      22
+     ],
+     "de": "Gesammelt"
+    }
+   ]
+  },
+  {
+   "file": "/Title/Collection.g1t",
+   "index": 2,
+   "src": "BD11956BE90C6A70",
+   "labels": [
+    {
+     "box": [
+      9,
+      9,
+      33,
+      24
+     ],
+     "de": "Jin"
+    },
+    {
+     "box": [
+      9,
+      39,
+      33,
+      53
+     ],
+     "de": "Jin",
+     "ink": [
+      173,
+      54,
+      71,
+      255
+     ]
+    },
+    {
+     "box": [
+      9,
+      69,
+      33,
+      83
+     ],
+     "de": "Jin"
+    },
+    {
+     "box": [
+      9,
+      99,
+      33,
+      113
+     ],
+     "de": "Jin",
+     "ink": [
+      187,
+      95,
+      106,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Title/Collection.g1t",
+   "index": 3,
+   "src": "92CB7E9DB3B4B962",
+   "labels": [
+    {
+     "box": [
+      10,
+      9,
+      34,
+      24
+     ],
+     "de": "Leo"
+    },
+    {
+     "box": [
+      11,
+      40,
+      34,
+      54
+     ],
+     "de": "Leo"
+    },
+    {
+     "box": [
+      11,
+      70,
+      34,
+      83
+     ],
+     "de": "Leo"
+    },
+    {
+     "box": [
+      11,
+      100,
+      34,
+      113
+     ],
+     "de": "Leo"
+    }
+   ]
+  },
+  {
+   "file": "/Title/Collection.g1t",
+   "index": 4,
+   "src": "646B196D9BEE9663",
+   "labels": [
+    {
+     "box": [
+      10,
+      9,
+      33,
+      24
+     ],
+     "de": "Yves"
+    },
+    {
+     "box": [
+      10,
+      39,
+      33,
+      53
+     ],
+     "de": "Yves"
+    },
+    {
+     "box": [
+      10,
+      69,
+      33,
+      83
+     ],
+     "de": "Yves"
+    },
+    {
+     "box": [
+      10,
+      99,
+      33,
+      113
+     ],
+     "de": "Yves"
+    }
+   ]
+  },
+  {
+   "file": "/Title/Collection.g1t",
+   "index": 5,
+   "src": "B9BDC07F8679159B",
+   "labels": [
+    {
+     "box": [
+      5,
+      9,
+      37,
+      24
+     ],
+     "de": "Akira"
+    },
+    {
+     "box": [
+      4,
+      40,
+      39,
+      54
+     ],
+     "de": "Akira",
+     "ink": [
+      170,
+      51,
+      68,
+      255
+     ]
+    },
+    {
+     "box": [
+      5,
+      70,
+      37,
+      83
+     ],
+     "de": "Akira"
+    },
+    {
+     "box": [
+      5,
+      100,
+      38,
+      113
+     ],
+     "de": "Akira",
+     "ink": [
+      187,
+      86,
+      102,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Title/Collection.g1t",
+   "index": 6,
+   "src": "C08DBCC7CAA1FA43",
+   "labels": [
+    {
+     "box": [
+      4,
+      9,
+      40,
+      24
+     ],
+     "de": "Fleming"
+    },
+    {
+     "box": [
+      4,
+      39,
+      40,
+      53
+     ],
+     "de": "Fleming"
+    },
+    {
+     "box": [
+      4,
+      69,
+      40,
+      83
+     ],
+     "de": "Fleming"
+    },
+    {
+     "box": [
+      3,
+      99,
+      40,
+      113
+     ],
+     "de": "Fleming"
+    }
+   ]
+  },
+  {
+   "file": "/Title/Collection.g1t",
+   "index": 7,
+   "src": "1DAAB0DEFBF093D5",
+   "labels": [
+    {
+     "box": [
+      4,
+      9,
+      38,
+      24
+     ],
+     "de": "George"
+    },
+    {
+     "box": [
+      3,
+      39,
+      40,
+      54
+     ],
+     "de": "George",
+     "ink": [
+      170,
+      51,
+      68,
+      255
+     ]
+    },
+    {
+     "box": [
+      4,
+      69,
+      38,
+      83
+     ],
+     "de": "George"
+    },
+    {
+     "box": [
+      5,
+      99,
+      38,
+      114
+     ],
+     "de": "George",
+     "ink": [
+      187,
+      94,
+      104,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/Title/Collection.g1t",
+   "index": 8,
+   "src": "988A1ACD73578EEE",
+   "labels": [
+    {
+     "box": [
+      6,
+      10,
+      37,
+      24
+     ],
+     "de": "Rick"
+    },
+    {
+     "box": [
+      7,
+      40,
+      36,
+      53
+     ],
+     "de": "Rick"
+    },
+    {
+     "box": [
+      7,
+      70,
+      36,
+      83
+     ],
+     "de": "Rick"
+    },
+    {
+     "box": [
+      7,
+      100,
+      36,
+      113
+     ],
+     "de": "Rick"
+    }
+   ]
+  },
+  {
+   "file": "/Title/Logo.g1t",
+   "index": 0,
+   "src": "8451E057CDD473A4",
+   "labels": [
+    {
+     "box": [
+      128,
+      166,
+      277,
+      182
+     ],
+     "de": "Koei Tecmo Games"
+    }
+   ]
+  },
+  {
+   "file": "/UI/DateWindow.g1t",
+   "index": 0,
+   "src": "2240BFCFB211999E",
+   "labels": [
+    {
+     "box": [
+      32,
+      16,
+      55,
+      27
+     ],
+     "de": "Jahr"
+    },
+    {
+     "box": [
+      88,
+      16,
+      98,
+      26
+     ],
+     "de": ""
+    }
+   ]
+  },
+  {
+   "file": "/UI/DateWindow.g1t",
+   "index": 1,
+   "src": "6BD017D90835FBBA",
+   "labels": [
+    {
+     "box": [
+      32,
+      16,
+      55,
+      27
+     ],
+     "de": "Jahr"
+    },
+    {
+     "box": [
+      86,
+      16,
+      95,
+      26
+     ],
+     "de": ""
+    }
+   ]
+  },
+  {
+   "file": "/UI/FashionItem/FashionItemList.g1t",
+   "index": 15,
+   "src": "9C714E4B22EBF1C5",
+   "labels": [
+    {
+     "box": [
+      15,
+      8,
+      45,
+      24
+     ],
+     "de": "Typ"
+    },
+    {
+     "box": [
+      15,
+      38,
+      45,
+      54
+     ],
+     "de": "Typ"
+    },
+    {
+     "box": [
+      16,
+      68,
+      45,
+      84
+     ],
+     "de": "Typ"
+    },
+    {
+     "box": [
+      16,
+      98,
+      45,
+      114
+     ],
+     "de": "Typ"
+    }
+   ]
+  },
+  {
+   "file": "/UI/FashionItem/FashionItemList.g1t",
+   "index": 16,
+   "src": "33062D1C7E33B476",
+   "labels": [
+    {
+     "box": [
+      24,
+      8,
+      38,
+      23
+     ],
+     "de": "Farbe"
+    },
+    {
+     "box": [
+      24,
+      38,
+      38,
+      54
+     ],
+     "de": "Farbe"
+    },
+    {
+     "box": [
+      24,
+      68,
+      37,
+      83
+     ],
+     "de": "Farbe"
+    },
+    {
+     "box": [
+      24,
+      98,
+      37,
+      114
+     ],
+     "de": "Farbe"
+    }
+   ]
+  },
+  {
+   "file": "/UI/FashionItem/FashionItemList.g1t",
+   "index": 17,
+   "src": "E1E2EBD9B16CDB47",
+   "labels": [
+    {
+     "box": [
+      16,
+      8,
+      45,
+      24
+     ],
+     "de": "Saison"
+    },
+    {
+     "box": [
+      16,
+      38,
+      46,
+      54
+     ],
+     "de": "Saison"
+    },
+    {
+     "box": [
+      16,
+      68,
+      45,
+      84
+     ],
+     "de": "Saison"
+    },
+    {
+     "box": [
+      17,
+      98,
+      45,
+      114
+     ],
+     "de": "Saison"
+    }
+   ]
+  },
+  {
+   "file": "/UI/FashionItem/FashionItemList.g1t",
+   "index": 2,
+   "src": "0C7662B313A930D9",
+   "labels": [
+    {
+     "box": [
+      3,
+      2,
+      51,
+      14
+     ],
+     "de": "Basics",
+     "ink": [
+      80,
+      60,
+      60,
+      255
+     ]
+    },
+    {
+     "box": [
+      7,
+      17,
+      52,
+      30
+     ],
+     "de": "Tops",
+     "ink": [
+      80,
+      60,
+      60,
+      255
+     ]
+    },
+    {
+     "box": [
+      3,
+      32,
+      51,
+      44
+     ],
+     "de": "Jacken",
+     "ink": [
+      80,
+      60,
+      60,
+      255
+     ]
+    },
+    {
+     "box": [
+      3,
+      48,
+      39,
+      59
+     ],
+     "de": "Hosen",
+     "ink": [
+      80,
+      60,
+      60,
+      255
+     ]
+    },
+    {
+     "box": [
+      3,
+      62,
+      60,
+      74
+     ],
+     "de": "Rock",
+     "ink": [
+      80,
+      60,
+      60,
+      255
+     ]
+    },
+    {
+     "box": [
+      4,
+      77,
+      65,
+      89
+     ],
+     "de": "Einteiler",
+     "ink": [
+      80,
+      60,
+      60,
+      255
+     ]
+    },
+    {
+     "box": [
+      7,
+      92,
+      40,
+      105
+     ],
+     "de": "Kleid",
+     "ink": [
+      80,
+      60,
+      60,
+      255
+     ]
+    },
+    {
+     "box": [
+      3,
+      106,
+      32,
+      120
+     ],
+     "de": "Acc.",
+     "ink": [
+      80,
+      60,
+      60,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "file": "/UI/ParameterWindow.g1t",
+   "index": 0,
+   "src": "F23F449485B811E8",
+   "labels": [
+    {
+     "box": [
+      3,
+      6,
+      34,
+      19
+     ],
+     "de": "Umsatz"
+    },
+    {
+     "box": [
+      7,
+      22,
+      32,
+      35
+     ],
+     "de": "Klugheit"
+    },
+    {
+     "box": [
+      3,
+      38,
+      33,
+      50
+     ],
+     "de": "Charme"
+    }
+   ]
+  },
+  {
+   "file": "/UI/ParameterWindow.g1t",
+   "index": 1,
+   "src": "35EE2CE1623C63C0",
+   "labels": [
+    {
+     "box": [
+      7,
+      5,
+      45,
+      17
+     ],
+     "de": "Aktion"
+    },
+    {
+     "box": [
+      3,
+      21,
+      34,
+      34
+     ],
+     "de": "Umsatz"
+    },
+    {
+     "box": [
+      7,
+      37,
+      32,
+      50
+     ],
+     "de": "Klugheit"
+    },
+    {
+     "box": [
+      3,
+      53,
+      33,
+      65
+     ],
+     "de": "Charme"
+    }
+   ]
+  },
+  {
+   "file": "/UI/RankingWindow.g1t",
+   "index": 1,
+   "src": "40FE16FD159B0786",
+   "labels": [
+    {
+     "box": [
+      7,
+      0,
+      28,
+      14
+     ],
+     "de": "1."
+    }
+   ]
+  },
+  {
+   "file": "/UI/RankingWindow.g1t",
+   "index": 10,
+   "src": "B02EE8A8EE5BB9E6",
+   "labels": [
+    {
+     "box": [
+      1,
+      0,
+      28,
+      14
+     ],
+     "de": "10."
+    }
+   ]
+  },
+  {
+   "file": "/UI/RankingWindow.g1t",
+   "index": 11,
+   "src": "E9159CA7B1870CA4",
+   "labels": [
+    {
+     "box": [
+      1,
+      0,
+      83,
+      14
+     ],
+     "de": "Fabulous"
+    }
+   ]
+  },
+  {
+   "file": "/UI/RankingWindow.g1t",
+   "index": 12,
+   "src": "08B0C5A200DC3B64",
+   "labels": [
+    {
+     "box": [
+      1,
+      0,
+      55,
+      13
+     ],
+     "de": "Gemini"
+    }
+   ]
+  },
+  {
+   "file": "/UI/RankingWindow.g1t",
+   "index": 13,
+   "src": "D7DDC59FED73B5B2",
+   "labels": [
+    {
+     "box": [
+      1,
+      0,
+      42,
+      14
+     ],
+     "de": "Mimosa"
+    }
+   ]
+  },
+  {
+   "file": "/UI/RankingWindow.g1t",
+   "index": 14,
+   "src": "4407FE5F9030F3C5",
+   "labels": [
+    {
+     "box": [
+      3,
+      0,
+      55,
+      14
+     ],
+     "de": "Tonton"
+    }
+   ]
+  },
+  {
+   "file": "/UI/RankingWindow.g1t",
+   "index": 15,
+   "src": "26936B37541F836D",
+   "labels": [
+    {
+     "box": [
+      1,
+      0,
+      55,
+      13
+     ],
+     "de": "Palpara"
+    }
+   ]
+  },
+  {
+   "file": "/UI/RankingWindow.g1t",
+   "index": 16,
+   "src": "01054A872DE3EB28",
+   "labels": [
+    {
+     "box": [
+      0,
+      0,
+      68,
+      14
+     ],
+     "de": "Sunset"
+    }
+   ]
+  },
+  {
+   "file": "/UI/RankingWindow.g1t",
+   "index": 17,
+   "src": "0BCC202874521E35",
+   "labels": [
+    {
+     "box": [
+      1,
+      0,
+      55,
+      13
+     ],
+     "de": "Mokuren"
+    }
+   ]
+  },
+  {
+   "file": "/UI/RankingWindow.g1t",
+   "index": 18,
+   "src": "BEABBD414DA7E58F",
+   "labels": [
+    {
+     "box": [
+      0,
+      0,
+      14,
+      14
+     ],
+     "de": "Purple",
+     "span": [
+      0,
+      60
+     ],
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "file": "/UI/RankingWindow.g1t",
+   "index": 19,
+   "src": "DAF9511AD47218E2",
+   "labels": [
+    {
+     "box": [
+      1,
+      1,
+      55,
+      14
+     ],
+     "de": "Sirius"
+    }
+   ]
+  },
+  {
+   "file": "/UI/RankingWindow.g1t",
+   "index": 2,
+   "src": "F6D55A2053875055",
+   "labels": [
+    {
+     "box": [
+      6,
+      0,
+      28,
+      14
+     ],
+     "de": "2."
+    }
+   ]
+  },
+  {
+   "file": "/UI/RankingWindow.g1t",
+   "index": 21,
+   "src": "1F168C21324854C4",
+   "labels": [
+    {
+     "box": [
+      1,
+      1,
+      55,
+      13
+     ],
+     "de": "Smofra"
+    }
+   ]
+  },
+  {
+   "file": "/UI/RankingWindow.g1t",
+   "index": 22,
+   "src": "DE7B066424AE590E",
+   "labels": [
+    {
+     "box": [
+      1,
+      0,
+      56,
+      14
+     ],
+     "de": "Suzukiya"
+    }
+   ]
+  },
+  {
+   "file": "/UI/RankingWindow.g1t",
+   "index": 23,
+   "src": "FDD3E9D8F80A233F",
+   "labels": [
+    {
+     "box": [
+      1,
+      0,
+      55,
+      14
+     ],
+     "de": "Chikita"
+    }
+   ]
+  },
+  {
+   "file": "/UI/RankingWindow.g1t",
+   "index": 24,
+   "src": "05E55ECF74E1A3FE",
+   "labels": [
+    {
+     "box": [
+      1,
+      0,
+      42,
+      13
+     ],
+     "de": "Lunar"
+    }
+   ]
+  },
+  {
+   "file": "/UI/RankingWindow.g1t",
+   "index": 25,
+   "src": "A6B0A54445DE3D9C",
+   "labels": [
+    {
+     "box": [
+      0,
+      1,
+      69,
+      14
+     ],
+     "de": "Siphon"
+    }
+   ]
+  },
+  {
+   "file": "/UI/RankingWindow.g1t",
+   "index": 26,
+   "src": "748543C864B600E6",
+   "labels": [
+    {
+     "box": [
+      1,
+      1,
+      55,
+      13
+     ],
+     "de": "Maronie"
+    }
+   ]
+  },
+  {
+   "file": "/UI/RankingWindow.g1t",
+   "index": 27,
+   "src": "624B67C705D81E7D",
+   "labels": [
+    {
+     "box": [
+      0,
+      1,
+      41,
+      13
+     ],
+     "de": "Pepel"
+    }
+   ]
+  },
+  {
+   "file": "/UI/RankingWindow.g1t",
+   "index": 28,
+   "src": "01555A3B327128D0",
+   "labels": [
+    {
+     "box": [
+      1,
+      0,
+      55,
+      13
+     ],
+     "de": "Gelpin"
+    }
+   ]
+  },
+  {
+   "file": "/UI/RankingWindow.g1t",
+   "index": 3,
+   "src": "14FD400670D78E96",
+   "labels": [
+    {
+     "box": [
+      6,
+      0,
+      28,
+      14
+     ],
+     "de": "3."
+    }
+   ]
+  },
+  {
+   "file": "/UI/RankingWindow.g1t",
+   "index": 30,
+   "src": "0BCF510FE5FA5B02",
+   "labels": [
+    {
+     "box": [
+      1,
+      0,
+      56,
+      13
+     ],
+     "de": "Amber"
+    }
+   ]
+  },
+  {
+   "file": "/UI/RankingWindow.g1t",
+   "index": 31,
+   "src": "E6F5D503DBD422A8",
+   "labels": [
+    {
+     "box": [
+      1,
+      0,
+      83,
+      13
+     ],
+     "de": "Bluegrass"
+    }
+   ]
+  },
+  {
+   "file": "/UI/RankingWindow.g1t",
+   "index": 32,
+   "src": "164BCE00C976E064",
+   "labels": [
+    {
+     "box": [
+      1,
+      1,
+      41,
+      13
+     ],
+     "de": "Souffle"
+    }
+   ]
+  },
+  {
+   "file": "/UI/RankingWindow.g1t",
+   "index": 33,
+   "src": "BCDB2BA0D866B7F3",
+   "labels": [
+    {
+     "box": [
+      1,
+      0,
+      55,
+      13
+     ],
+     "de": "Ox"
+    }
+   ]
+  },
+  {
+   "file": "/UI/RankingWindow.g1t",
+   "index": 34,
+   "src": "E237C7DA40C4E2A1",
+   "labels": [
+    {
+     "box": [
+      2,
+      0,
+      70,
+      14
+     ],
+     "de": "Ladybug"
+    }
+   ]
+  },
+  {
+   "file": "/UI/RankingWindow.g1t",
+   "index": 35,
+   "src": "4B83A9AC03596343",
+   "labels": [
+    {
+     "box": [
+      2,
+      0,
+      97,
+      14
+     ],
+     "de": "Beautias"
+    }
+   ]
+  },
+  {
+   "file": "/UI/RankingWindow.g1t",
+   "index": 36,
+   "src": "16706EE4D57B0EDB",
+   "labels": [
+    {
+     "box": [
+      1,
+      0,
+      97,
+      13
+     ],
+     "de": "All Spice"
+    }
+   ]
+  },
+  {
+   "file": "/UI/RankingWindow.g1t",
+   "index": 37,
+   "src": "F008DE4959640AC6",
+   "labels": [
+    {
+     "box": [
+      0,
+      0,
+      14,
+      14
+     ],
+     "de": "Hikari",
+     "span": [
+      0,
+      60
+     ],
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "file": "/UI/RankingWindow.g1t",
+   "index": 38,
+   "src": "51E58A9501D3B291",
+   "labels": [
+    {
+     "box": [
+      1,
+      0,
+      111,
+      13
+     ],
+     "de": "G-Fashion"
+    }
+   ]
+  },
+  {
+   "file": "/UI/RankingWindow.g1t",
+   "index": 39,
+   "src": "024D223868D610D7",
+   "labels": [
+    {
+     "box": [
+      2,
+      1,
+      41,
+      13
+     ],
+     "de": "Cosmo"
+    }
+   ]
+  },
+  {
+   "file": "/UI/RankingWindow.g1t",
+   "index": 4,
+   "src": "CEE8C46E17FFDB4D",
+   "labels": [
+    {
+     "box": [
+      6,
+      0,
+      28,
+      14
+     ],
+     "de": "4."
+    }
+   ]
+  },
+  {
+   "file": "/UI/RankingWindow.g1t",
+   "index": 40,
+   "src": "838BEA2C2139E862",
+   "labels": [
+    {
+     "box": [
+      0,
+      0,
+      70,
+      14
+     ],
+     "de": "Sidecar"
+    }
+   ]
+  },
+  {
+   "file": "/UI/RankingWindow.g1t",
+   "index": 41,
+   "src": "2E2128B3F2E7D758",
+   "labels": [
+    {
+     "box": [
+      1,
+      0,
+      97,
+      13
+     ],
+     "de": "Ara Brave"
+    }
+   ]
+  },
+  {
+   "file": "/UI/RankingWindow.g1t",
+   "index": 42,
+   "src": "6AA5FE14222B173D",
+   "labels": [
+    {
+     "box": [
+      1,
+      0,
+      26,
+      14
+     ],
+     "de": "Tari"
+    }
+   ]
+  },
+  {
+   "file": "/UI/RankingWindow.g1t",
+   "index": 43,
+   "src": "58AE834358A26A8E",
+   "labels": [
+    {
+     "box": [
+      1,
+      0,
+      97,
+      13
+     ],
+     "de": "Chiharu Yoshimura"
+    }
+   ]
+  },
+  {
+   "file": "/UI/RankingWindow.g1t",
+   "index": 44,
+   "src": "9374A883FF1F25C8",
+   "labels": [
+    {
+     "box": [
+      1,
+      0,
+      56,
+      13
+     ],
+     "de": "Tangoo"
+    }
+   ]
+  },
+  {
+   "file": "/UI/RankingWindow.g1t",
+   "index": 45,
+   "src": "A32EFE0AEFA184D4",
+   "labels": [
+    {
+     "box": [
+      1,
+      0,
+      55,
+      14
+     ],
+     "de": "Jikante"
+    }
+   ]
+  },
+  {
+   "file": "/UI/RankingWindow.g1t",
+   "index": 46,
+   "src": "166BD201218CD954",
+   "labels": [
+    {
+     "box": [
+      0,
+      0,
+      42,
+      14
+     ],
+     "de": "Saida"
+    }
+   ]
+  },
+  {
+   "file": "/UI/RankingWindow.g1t",
+   "index": 47,
+   "src": "DDDDBA8AF21C3D31",
+   "labels": [
+    {
+     "box": [
+      1,
+      0,
+      69,
+      13
+     ],
+     "de": "Belfam"
+    }
+   ]
+  },
+  {
+   "file": "/UI/RankingWindow.g1t",
+   "index": 5,
+   "src": "5141287374A85E52",
+   "labels": [
+    {
+     "box": [
+      7,
+      0,
+      28,
+      14
+     ],
+     "de": "5."
+    }
+   ]
+  },
+  {
+   "file": "/UI/RankingWindow.g1t",
+   "index": 6,
+   "src": "EE02420B0AABF908",
+   "labels": [
+    {
+     "box": [
+      7,
+      0,
+      28,
+      14
+     ],
+     "de": "6."
+    }
+   ]
+  },
+  {
+   "file": "/UI/RankingWindow.g1t",
+   "index": 7,
+   "src": "2A727592857F4BB9",
+   "labels": [
+    {
+     "box": [
+      6,
+      0,
+      28,
+      14
+     ],
+     "de": "7."
+    }
+   ]
+  },
+  {
+   "file": "/UI/RankingWindow.g1t",
+   "index": 8,
+   "src": "B963612BD9F7EFAE",
+   "labels": [
+    {
+     "box": [
+      6,
+      0,
+      28,
+      14
+     ],
+     "de": "8."
+    }
+   ]
+  },
+  {
+   "file": "/UI/RankingWindow.g1t",
+   "index": 9,
+   "src": "B373203D702C57BD",
+   "labels": [
+    {
+     "box": [
+      7,
+      0,
+      28,
+      14
+     ],
+     "de": "9."
+    }
+   ]
+  }
+ ]
+}

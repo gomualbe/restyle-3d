@@ -1,0 +1,660 @@
+{
+ "file": "msgsec030.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "9237ceb7",
+   "pt": "■Panfleto (NV1)\nPanfletos que convencem\ne trazem clientes{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "ff4ba312",
+   "pt": "■Panfleto (NV2)\nPanfletos chiques\nque atraem gente{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "f3f9abdd",
+   "pt": "■Panfleto (NV3)\nPanfletos irresistíveis\nque fisgam clientes{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "9c4ceafe",
+   "pt": "■Liquidação (NV1)\nPreços camaradas\ndão vida à loja{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "007a8624",
+   "pt": "■Liquidação (NV2)\nPreços tentadores\nfazem a loja bombar{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "b4526096",
+   "pt": "■Liquidação (NV3)\nPreços incríveis\natraem multidões!{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "e052c2c8",
+   "pt": "■Anúncio (NV1)\nAnúncios de ofertas\nmelhoram sua fama{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "26f2c568",
+   "pt": "■Anúncio (NV2)\nAnúncios estilosos\nelevam sua fama{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "3ed68c3d",
+   "pt": "■Anúncio (NV3)\nAnúncios inéditos\nfazem sua fama voar!{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "2d6892b5",
+   "pt": "■Boca a boca (NV1)\nDicas confiáveis\natraem os fiéis{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "f69277e2",
+   "pt": "■Boca a boca (NV2)\nDicas exclusivas\nanimam os fiéis{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "bfb66fea",
+   "pt": "■Boca a boca (NV3)\nPalavras fortes\nconquistam os fiéis{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "61fd6925",
+   "pt": "■Reforma\nRenove sua loja\ncom nova decoração{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "ffd1d6d1",
+   "pt": "- Abre mais tempo\n- Confiança KP +\n- Lojas: Vendas -{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "45f8e165",
+   "pt": "- Belfam: Vendas +\n- Abre menos tempo\n- Confiança KP -{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "c12d9f50",
+   "pt": "- Abre mais tempo\n- Confiança KP +\n- Lojas: Vendas --{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "13aca0ba",
+   "pt": "- Belfam: Vendas ++\n- Abre menos tempo\n- Confiança KP -{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "d0f287b2",
+   "pt": "- Abre mais tempo\n- Confiança KP +\n- Lojas: Vendas ---{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "b41429a6",
+   "pt": "- Belfam: Vendas +++\n- Abre menos tempo\n- Confiança KP -{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "af74c1bc",
+   "pt": "- Giro +\n- Desejo +\n- Lojas: Vend.-{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "9d87c517",
+   "pt": "-Belfam: Vendas +\n-Vontade compra -\n-Movimento -{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "a7d83f12",
+   "pt": "Giro em alta\nDesejo em alta\nOutras: Vend.↓↓{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "85438cad",
+   "pt": "-Belfam: Vendas ++\n-Vontade compra -\n-Movimento --{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "a99f7956",
+   "pt": "Giro em alta\nDesejo em alta\nOutras: Vendas↓↓↓{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "8fccbdd0",
+   "pt": "-Belfam: Vendas +++\n-Vontade de compra -\n-Movimento ---{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "4aa9e34f",
+   "pt": "-Desejo +\n-Gente +\n{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "17d8e2b5",
+   "pt": "-Belfam: Vendas +\n-Movimento -\n{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "f2712c41",
+   "pt": "-Desejo ++\n-Gente ++\n{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "49deb25a",
+   "pt": "-Belfam: Vendas ++\n-Movimento --\n{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "e7209ed9",
+   "pt": "-Desejo +++\n-Movimento +++\n{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "a03854f6",
+   "pt": "-Belfam: Vendas +++\n-Movimento ---\n{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "2268e3b7",
+   "pt": "Mais fiéis\nOutras: Vend.↓\n{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "17d8e2b5",
+   "pt": "-Belfam: Vendas +\n-Movimento -\n{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "d8e5efe9",
+   "pt": "Mais fiéis\nOutras: Vend.↓↓\n{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "49deb25a",
+   "pt": "-Belfam: Vendas ++\n-Movimento --\n{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "6dd8bc88",
+   "pt": "Mais fiéis\nOutras: Vendas↓↓↓\n{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "a03854f6",
+   "pt": "-Belfam: Vendas +++\n-Movimento ---\n{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "cdc99d7a",
+   "pt": "-Sua loja subiu de\nnível!  {05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "f3e72e5b",
+   "pt": "Pedir a %s uma\nmala direta para\nclientes de luxo{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "8ba78bb6",
+   "pt": "Vamos pedir a %s\numa mala direta\ndas novidades{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "a1a9f01c",
+   "pt": "Contate %s.\nPeça para fazer\numa mala direta.{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "48d4329b",
+   "pt": "Bom, %s vai\nanunciar a liquida.\nCapriche no serviço!{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "6f6206da",
+   "pt": "Ah, %s! Queria que\nvocê anunciasse a\nliquidação de amanhã...{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "cb80c13c",
+   "pt": "Usar %s no\nanúncio...\nNada mau.{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "ce816ea7",
+   "pt": "Vamos usar %s\nno anúncio.\nMal posso ver!{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "df3a5c0c",
+   "pt": "%s? Deixo o\nanúncio com você.\nMostre seu estilo!{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "148a8977",
+   "pt": "Já sei! Vamos pôr\n%s no anúncio...\nPra impactar!{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "3ea36ec8",
+   "pt": "Contate %s.\nEspalhe o nome\nda Belfam!{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "3700c537",
+   "pt": "Pois é... Vamos chamar\n%s. Essa influência\nnão se desperdiça.{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "120c8c3f",
+   "pt": "Chamar %s?\nUma %s influente\nviria a calhar.{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "746a12da",
+   "pt": "Dona! Parece que a\nBelfam está mandando\nmala direta!{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "1225ad9c",
+   "pt": "A gente não\ndevia fazer\nalgo também?{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "746a12da",
+   "pt": "Dona! Parece que a\nBelfam está mandando\nmala direta!{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "1225ad9c",
+   "pt": "A gente não\ndevia fazer\nalgo também?{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "746a12da",
+   "pt": "Dona! Parece que a\nBelfam está mandando\nmala direta!{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "1225ad9c",
+   "pt": "A gente não\ndevia fazer\nalgo também?{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "fab9b456",
+   "pt": "Dona! Parece que a\nliquidação da Belfam\nvai começar!{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "4565fdb2",
+   "pt": "Vão levar todos os\nnossos clientes!\nFaça algo!{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "fab9b456",
+   "pt": "Dona! Parece que a\nliquidação da Belfam\nvai começar!{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "4565fdb2",
+   "pt": "Vão levar todos os\nnossos clientes!\nFaça algo!{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "fab9b456",
+   "pt": "Dona! A liquidação\nda Belfam parece\nestar chegando{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "4565fdb2",
+   "pt": "Assim você vai\nperder os clientes!\nFaça alguma coisa!{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "c2879a06",
+   "pt": "Parece que a Belfam\nvai soltar\num anúncio{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "e6c5224f",
+   "pt": "Vamos anunciar\ntambém?{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "c2879a06",
+   "pt": "Parece que a Belfam\nvai soltar\num anúncio{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "e6c5224f",
+   "pt": "Vamos anunciar\ntambém?{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "c2879a06",
+   "pt": "Parece que a Belfam\nvai soltar\num anúncio{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "e6c5224f",
+   "pt": "Vamos anunciar\ntambém?{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "73acda94",
+   "pt": "A Belfam parece\nquerer puxar\nclientes{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "76de29f6",
+   "pt": "Não é ruim ficar só\nolhando sem fazer nada?{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "73acda94",
+   "pt": "A Belfam parece\nquerer puxar\nclientes{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "76de29f6",
+   "pt": "Não é ruim ficar só\nolhando sem fazer nada?{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "73acda94",
+   "pt": "A Belfam parece\nquerer puxar\nclientes{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "76de29f6",
+   "pt": "Não é ruim ficar só\nolhando sem fazer nada?{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "49167c41",
+   "pt": "A Belfam parece estar\naprontando alguma!{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "b9b1afe2",
+   "pt": "Pode afetar a\nnossa loja...{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "8c207fd1",
+   "pt": "Hum, não acho\nninguém pra pedir\najuda...{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "8c207fd1",
+   "pt": "Hum, não acho\nninguém pra pedir\najuda...{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "8bf1f921",
+   "pt": "Não acho ninguém pra ajudar\na reagir... A gente\ndevia fazer algo?{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "36365144",
+   "pt": "Hum... o ótimo serviço\ndeles está me\nbalançando{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "3283cc31",
+   "pt": "Uma atendente da Belfam ouviu\nmeu desabafo. Já me\nsinto melhor!{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "36365144",
+   "pt": "Hum... um atendimento tão\natencioso está me\nbalançando...{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "3283cc31",
+   "pt": "Uma atendente da Belfam ouviu\nmeu desabafo. Já me\nsinto melhor!{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "36365144",
+   "pt": "Hum... um atendimento tão\natencioso está me\nbalançando...{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "3283cc31",
+   "pt": "Uma atendente da Belfam ouviu\nmeu desabafo. Já me\nsinto melhor!{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "36365144",
+   "pt": "Hum... um atendimento tão\natencioso está me\nbalançando...{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "3283cc31",
+   "pt": "Uma atendente da Belfam ouviu\nmeu desabafo. Já me\nsinto melhor!{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "36365144",
+   "pt": "Hum... um atendimento tão\natencioso está me\nbalançando...{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "3283cc31",
+   "pt": "Uma atendente da Belfam ouviu\nmeu desabafo. Já me\nsinto melhor!{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "36365144",
+   "pt": "Hum... um atendimento tão\natencioso está me\nbalançando...{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "3283cc31",
+   "pt": "Uma atendente da Belfam ouviu\nmeu desabafo. Já me\nsinto melhor!{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "36365144",
+   "pt": "Hum... um atendimento tão\natencioso está me\nbalançando...{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "3283cc31",
+   "pt": "Uma atendente da Belfam ouviu\nmeu desabafo. Já me\nsinto melhor!{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "36365144",
+   "pt": "Hum... um atendimento tão\natencioso está me\nbalançando...{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "3283cc31",
+   "pt": "Uma atendente da Belfam ouviu\nmeu desabafo. Já me\nsinto melhor!{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "36365144",
+   "pt": "Hum... um atendimento tão\natencioso está me\nbalançando...{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "3283cc31",
+   "pt": "Uma atendente da Belfam ouviu\nmeu desabafo. Já me\nsinto melhor!{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "36365144",
+   "pt": "Hum... um atendimento tão\natencioso está me\nbalançando...{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "3283cc31",
+   "pt": "Uma atendente da Belfam ouviu\nmeu desabafo. Já me\nsinto melhor!{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "36365144",
+   "pt": "Hum... um atendimento tão\natencioso está me\nbalançando...{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "3283cc31",
+   "pt": "Uma atendente da Belfam\nouviu minhas queixas.\nQue alívio!{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "3cd4fb05",
+   "pt": "Hahaha! Ainda vejo aquela\nmenininha chorando quando\n%s foi embora...{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "ea80c34a",
+   "pt": "Parece que %s\nestá balançando...\nAh, os laços...{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "a56f5457",
+   "pt": "Vou tirar %s\nda Fabulous\nà força!{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "028f6130",
+   "pt": "Dona!\nA confiança de\n%s vacila!{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "35d5f908",
+   "pt": "Assim, meus fãs podem\ndeixar de me seguir...\nTenho que procurá-los...!{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "028f6130",
+   "pt": "Dona!\nA confiança de\n%s vacila!{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "bae60679",
+   "pt": "Assim, meus fãs podem\ndeixar de me seguir...\nPreciso de um plano...!{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "028f6130",
+   "pt": "Dona!\nA confiança de\n%s vacila!{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "bae60679",
+   "pt": "Assim, meus fãs podem\ndeixar de me seguir...\nPreciso de um plano...!{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "36f5efbc",
+   "pt": "Hehe, pedi a %s\numa mala direta. Como\nserá que foi...{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "734153a8",
+   "pt": "Humpf, pedi a %s\npra anunciar a liquida.\nComo será que foi...{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "918b0eca",
+   "pt": "Então, será que o\nanúncio que pedimos\na %s deu resultado?{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "2877d861",
+   "pt": "Ah, chegou o relatório do\nboca a boca feito\npor %s...{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "0041b663",
+   "pt": "Pedi a %s que\nmandasse mala direta!{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "4ca7d1f7",
+   "pt": "O efeito é...{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "da34ecff",
+   "pt": "Pedi a %s para\nfazer liquidação também!{05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "4ca7d1f7",
+   "pt": "O efeito é...{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "d9b720e7",
+   "pt": "Pedi a %s\num anúncio também!{05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "4ca7d1f7",
+   "pt": "O efeito é...{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "656b924d",
+   "pt": "Pedi a %s um\nboca a boca também!{05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "4ca7d1f7",
+   "pt": "Vejamos...{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "437301d8",
+   "pt": "Nossa promoção\nlevou a melhor!\nBom trabalho!{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "0ad2dccb",
+   "pt": "Anulamos o plano\nda Belfam!{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "fbc17468",
+   "pt": "Ah, não...\nA promoção deles\nfuncionou melhor!{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "1c5b79dd",
+   "pt": "Nossa promoção não\ndeu em nada...\nQue pena!{05}{05}{05}"
+  },
+  {
+   "i": 126,
+   "src": "bec66447",
+   "pt": "Hum...\nUma anulou\na outra!{05}{05}{05}"
+  },
+  {
+   "i": 127,
+   "src": "929c6b72",
+   "pt": "Da próxima, vamos\nprecisar de uma\npromoção melhor!{05}{05}{05}"
+  },
+  {
+   "i": 128,
+   "src": "c43a0d0c",
+   "pt": "...Você sabe\ndar um show,\nhein?{05}{05}{05}"
+  },
+  {
+   "i": 129,
+   "src": "b395e199",
+   "pt": "Fácil demais.\nAinda crua, Meg{05}{05}{05}"
+  },
+  {
+   "i": 130,
+   "src": "db661c94",
+   "pt": "Entendo...\nMas tudo bem.\nTenho um plano.{05}{05}{05}"
+  }
+ ]
+}

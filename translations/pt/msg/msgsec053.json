@@ -1,0 +1,25 @@
+{
+ "file": "msgsec053.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "64ee076e",
+   "pt": "Pouco estoque para a meta.\nRepor?{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "d356d618",
+   "pt": "Acabou o estoque.\nRepor agora?{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "49e1f751",
+   "pt": "Você já bateu a meta de vendas,\nmas quer repor agora?{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "6bb0f251",
+   "pt": "O dinheiro no canto superior\ndireito no HORÁRIO DE TRABALHO\né o caixa da loja para gastos{05}{05}{05}"
+  }
+ ]
+}

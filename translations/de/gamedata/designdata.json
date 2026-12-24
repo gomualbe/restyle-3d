@@ -1,0 +1,3365 @@
+{
+ "file": "designdata.bin",
+ "fields": [
+  {
+   "off": 4,
+   "len": 25,
+   "src": "0e79f061",
+   "de": "U-Langarmshirt"
+  },
+  {
+   "off": 48,
+   "len": 25,
+   "src": "4a7540a4",
+   "de": "Langarmshirt Kettenprint"
+  },
+  {
+   "off": 92,
+   "len": 25,
+   "src": "faae0168",
+   "de": "Langarmshirt Schrift"
+  },
+  {
+   "off": 136,
+   "len": 25,
+   "src": "fcb4b377",
+   "de": "Langarmshirt Blumen"
+  },
+  {
+   "off": 180,
+   "len": 25,
+   "src": "8013a6db",
+   "de": "Schlichtes U-Shirt"
+  },
+  {
+   "off": 224,
+   "len": 25,
+   "src": "7bc07b0f",
+   "de": "Sterneshirt"
+  },
+  {
+   "off": 268,
+   "len": 25,
+   "src": "1e8f438f",
+   "de": "Figurenshirt"
+  },
+  {
+   "off": 312,
+   "len": 25,
+   "src": "a49cd4c8",
+   "de": "Bemaltes T-Shirt"
+  },
+  {
+   "off": 356,
+   "len": 25,
+   "src": "e932481d",
+   "de": "Paillettenshirt"
+  },
+  {
+   "off": 400,
+   "len": 25,
+   "src": "2309775d",
+   "de": "Angora-Top"
+  },
+  {
+   "off": 444,
+   "len": 25,
+   "src": "f0c6685e",
+   "de": "Shirt Riesenblume"
+  },
+  {
+   "off": 488,
+   "len": 25,
+   "src": "bc990a3a",
+   "de": "Schlichtes V-Shirt"
+  },
+  {
+   "off": 532,
+   "len": 25,
+   "src": "99563627",
+   "de": "Aquarellshirt"
+  },
+  {
+   "off": 576,
+   "len": 25,
+   "src": "03323fc6",
+   "de": "Ringelshirt mit Schleife"
+  },
+  {
+   "off": 620,
+   "len": 25,
+   "src": "27c7e8cb",
+   "de": "Ärmelloser Rolli"
+  },
+  {
+   "off": 664,
+   "len": 25,
+   "src": "f6d03b58",
+   "de": "Ärmelloser Strickrolli"
+  },
+  {
+   "off": 708,
+   "len": 25,
+   "src": "1e6d0c32",
+   "de": "Perlenrolli"
+  },
+  {
+   "off": 752,
+   "len": 25,
+   "src": "8da67149",
+   "de": "Ethnorolli"
+  },
+  {
+   "off": 796,
+   "len": 25,
+   "src": "2e88b75f",
+   "de": "Stehkragen-Basicshirt"
+  },
+  {
+   "off": 840,
+   "len": 25,
+   "src": "2004bf10",
+   "de": "U-Boot-Langarmshirt"
+  },
+  {
+   "off": 884,
+   "len": 25,
+   "src": "2623cd25",
+   "de": "U-Boot-Shirt Ethno"
+  },
+  {
+   "off": 928,
+   "len": 25,
+   "src": "1a0ccf30",
+   "de": "U-Boot-Shirt"
+  },
+  {
+   "off": 972,
+   "len": 25,
+   "src": "ebdc670f",
+   "de": "Streifenshirt 3/4-Arm"
+  },
+  {
+   "off": 1016,
+   "len": 25,
+   "src": "a16b439c",
+   "de": "Schriftshirt 3/4-Arm"
+  },
+  {
+   "off": 1060,
+   "len": 25,
+   "src": "a6367d23",
+   "de": "Langarmshirt tiefes U"
+  },
+  {
+   "off": 1104,
+   "len": 25,
+   "src": "e2ad578e",
+   "de": "Feinstreifen-Langarm"
+  },
+  {
+   "off": 1148,
+   "len": 25,
+   "src": "e1b78465",
+   "de": "Vintage-Printshirt"
+  },
+  {
+   "off": 1192,
+   "len": 25,
+   "src": "2b68cf7a",
+   "de": "Leo-Shirt"
+  },
+  {
+   "off": 1236,
+   "len": 25,
+   "src": "04dc7703",
+   "de": "Basic-Trägertop"
+  },
+  {
+   "off": 1280,
+   "len": 25,
+   "src": "f2ac9875",
+   "de": "Spitzentop"
+  },
+  {
+   "off": 1324,
+   "len": 25,
+   "src": "bb53d1d2",
+   "de": "Streublumen-Top"
+  },
+  {
+   "off": 1368,
+   "len": 25,
+   "src": "fb3aabad",
+   "de": "Netztop"
+  },
+  {
+   "off": 1412,
+   "len": 25,
+   "src": "27a35646",
+   "de": "Paillettentop"
+  },
+  {
+   "off": 1456,
+   "len": 25,
+   "src": "45286afb",
+   "de": "V-Trägertop"
+  },
+  {
+   "off": 1500,
+   "len": 25,
+   "src": "007272cc",
+   "de": "Strasstop"
+  },
+  {
+   "off": 1544,
+   "len": 25,
+   "src": "605057ee",
+   "de": "Buntes Paisleytop"
+  },
+  {
+   "off": 1588,
+   "len": 25,
+   "src": "77466146",
+   "de": "Denimtop zum Schnüren"
+  },
+  {
+   "off": 1632,
+   "len": 25,
+   "src": "9bbe91d6",
+   "de": "Chiffontop mit Rüschen"
+  },
+  {
+   "off": 1676,
+   "len": 25,
+   "src": "95ead4c1",
+   "de": "Korsagentop"
+  },
+  {
+   "off": 1720,
+   "len": 25,
+   "src": "c3c9f463",
+   "de": "Neckholder-Top"
+  },
+  {
+   "off": 1764,
+   "len": 25,
+   "src": "200952c5",
+   "de": "Neckholder Grafik"
+  },
+  {
+   "off": 1808,
+   "len": 25,
+   "src": "71d864a8",
+   "de": "Top mit Metallperlen"
+  },
+  {
+   "off": 1852,
+   "len": 25,
+   "src": "087e7978",
+   "de": "Ethno-Neckholder"
+  },
+  {
+   "off": 1896,
+   "len": 25,
+   "src": "be87ba82",
+   "de": "Tierprint-Neckholder"
+  },
+  {
+   "off": 1940,
+   "len": 25,
+   "src": "c7d8e81e",
+   "de": "Basic-Hemd"
+  },
+  {
+   "off": 1984,
+   "len": 25,
+   "src": "7c733b0c",
+   "de": "Streifenhemd"
+  },
+  {
+   "off": 2028,
+   "len": 25,
+   "src": "3a770da8",
+   "de": "Rüschenhemd gestreift"
+  },
+  {
+   "off": 2072,
+   "len": 25,
+   "src": "8de187e9",
+   "de": "Karohemd"
+  },
+  {
+   "off": 2116,
+   "len": 25,
+   "src": "dfeaf440",
+   "de": "Schlichtes Kurzarmhemd"
+  },
+  {
+   "off": 2160,
+   "len": 25,
+   "src": "cb494f78",
+   "de": "Kurzarmhemd mit Rüschen"
+  },
+  {
+   "off": 2204,
+   "len": 25,
+   "src": "39a81c70",
+   "de": "Resort-Kurzarmhemd"
+  },
+  {
+   "off": 2248,
+   "len": 25,
+   "src": "e29a2ace",
+   "de": "Schlichtes Poloshirt"
+  },
+  {
+   "off": 2292,
+   "len": 25,
+   "src": "642779b7",
+   "de": "Schlichtes Tanktop"
+  },
+  {
+   "off": 2336,
+   "len": 25,
+   "src": "130155d5",
+   "de": "Gestreiftes Tanktop"
+  },
+  {
+   "off": 2380,
+   "len": 25,
+   "src": "c2fec52e",
+   "de": "Spitzen-Streifentop"
+  },
+  {
+   "off": 2424,
+   "len": 25,
+   "src": "71663fbd",
+   "de": "Volles Paillettentop"
+  },
+  {
+   "off": 2468,
+   "len": 25,
+   "src": "1f1e3f35",
+   "de": "Schlichte Langarmbluse"
+  },
+  {
+   "off": 2512,
+   "len": 25,
+   "src": "911f2271",
+   "de": "Tupfenbluse mit Rüschen"
+  },
+  {
+   "off": 2556,
+   "len": 25,
+   "src": "22d5e319",
+   "de": "Lange Puffärmel"
+  },
+  {
+   "off": 2600,
+   "len": 25,
+   "src": "9129b19f",
+   "de": "Mode-Puffärmel lang"
+  },
+  {
+   "off": 2644,
+   "len": 25,
+   "src": "ab91ac6d",
+   "de": "Puffärmelbluse"
+  },
+  {
+   "off": 2688,
+   "len": 25,
+   "src": "ba6a3a96",
+   "de": "Puffärmel mit Schleife"
+  },
+  {
+   "off": 2732,
+   "len": 25,
+   "src": "98fde3b9",
+   "de": "Puffärmel Streublumen"
+  },
+  {
+   "off": 2776,
+   "len": 25,
+   "src": "f3b78d24",
+   "de": "Puffärmel mit Spitze"
+  },
+  {
+   "off": 2820,
+   "len": 25,
+   "src": "f9a359a4",
+   "de": "Chiffon-Puffärmeltop"
+  },
+  {
+   "off": 2864,
+   "len": 25,
+   "src": "f856cad3",
+   "de": "Schlichtes Bandeau"
+  },
+  {
+   "off": 2908,
+   "len": 25,
+   "src": "6ca3d5bd",
+   "de": "Spitzenbandeau"
+  },
+  {
+   "off": 2952,
+   "len": 25,
+   "src": "6bee786f",
+   "de": "Folien-Bandeau"
+  },
+  {
+   "off": 2996,
+   "len": 25,
+   "src": "da9b5ff3",
+   "de": "Feminines Bandeau"
+  },
+  {
+   "off": 3040,
+   "len": 25,
+   "src": "19048b68",
+   "de": "Zweifarb-Spitzenbandeau"
+  },
+  {
+   "off": 3084,
+   "len": 25,
+   "src": "9b37e05d",
+   "de": "Spitzenbandeau Blumen"
+  },
+  {
+   "off": 3128,
+   "len": 25,
+   "src": "0a4c44f5",
+   "de": "Paillettenbandeau"
+  },
+  {
+   "off": 3172,
+   "len": 25,
+   "src": "317a2cbb",
+   "de": "Off-Shoulder-Top"
+  },
+  {
+   "off": 3216,
+   "len": 25,
+   "src": "546a8f19",
+   "de": "Printshirt"
+  },
+  {
+   "off": 3260,
+   "len": 25,
+   "src": "b8b36347",
+   "de": "Off-Shoulder mit Schrift"
+  },
+  {
+   "off": 3304,
+   "len": 25,
+   "src": "44038232",
+   "de": "Off-Shoulder-Pulli"
+  },
+  {
+   "off": 3348,
+   "len": 25,
+   "src": "4db2202d",
+   "de": "Perlentop"
+  },
+  {
+   "off": 3392,
+   "len": 25,
+   "src": "6ffd4a48",
+   "de": "Perlenstickerei-Top"
+  },
+  {
+   "off": 3436,
+   "len": 25,
+   "src": "7553595e",
+   "de": "Schlichtes Wickeltop"
+  },
+  {
+   "off": 3480,
+   "len": 25,
+   "src": "b03b02e6",
+   "de": "Ethno-Wickeltop"
+  },
+  {
+   "off": 3524,
+   "len": 25,
+   "src": "b613dc49",
+   "de": "Edles Wickeltop"
+  },
+  {
+   "off": 3568,
+   "len": 25,
+   "src": "7026ccbf",
+   "de": "Kurzarmtop tiefes U"
+  },
+  {
+   "off": 3612,
+   "len": 25,
+   "src": "a172f109",
+   "de": "Streifentop U-Ausschnitt"
+  },
+  {
+   "off": 3656,
+   "len": 25,
+   "src": "5d8fdc3b",
+   "de": "Kurzarmtop mit Schleife"
+  },
+  {
+   "off": 3700,
+   "len": 25,
+   "src": "f445c241",
+   "de": "Spitzentop U-Ausschnitt"
+  },
+  {
+   "off": 3744,
+   "len": 25,
+   "src": "aa45aa4c",
+   "de": "Langer Cardigan"
+  },
+  {
+   "off": 3788,
+   "len": 25,
+   "src": "b2c5b2c7",
+   "de": "Asymmetrie-Cardigan"
+  },
+  {
+   "off": 3832,
+   "len": 25,
+   "src": "4ee70799",
+   "de": "Langer Spitzencardigan"
+  },
+  {
+   "off": 3876,
+   "len": 25,
+   "src": "8cb7e2d2",
+   "de": "Bestickter Langcardigan"
+  },
+  {
+   "off": 3920,
+   "len": 25,
+   "src": "80c5a7b8",
+   "de": "Grafik-Cardigan"
+  },
+  {
+   "off": 3964,
+   "len": 25,
+   "src": "9cd67690",
+   "de": "Rundhals-Cardigan"
+  },
+  {
+   "off": 4008,
+   "len": 25,
+   "src": "3d82d8c2",
+   "de": "Cardigan mit Paspel"
+  },
+  {
+   "off": 4052,
+   "len": 25,
+   "src": "23e10e05",
+   "de": "Perlencardigan"
+  },
+  {
+   "off": 4096,
+   "len": 25,
+   "src": "887c60d3",
+   "de": "Paillettenstrickjacke"
+  },
+  {
+   "off": 4140,
+   "len": 25,
+   "src": "63d60ad9",
+   "de": "V-Cardigan"
+  },
+  {
+   "off": 4184,
+   "len": 25,
+   "src": "a5df52b5",
+   "de": "V-Cardigan gestreift"
+  },
+  {
+   "off": 4228,
+   "len": 25,
+   "src": "b79538f3",
+   "de": "Strasscardigan"
+  },
+  {
+   "off": 4272,
+   "len": 25,
+   "src": "9b9c63e9",
+   "de": "V-Cardigan mit Rüschen"
+  },
+  {
+   "off": 4316,
+   "len": 25,
+   "src": "6cdfb5c6",
+   "de": "Print-Rüschencardigan"
+  },
+  {
+   "off": 4360,
+   "len": 25,
+   "src": "d5721ce7",
+   "de": "Spitzencardigan Schleife"
+  },
+  {
+   "off": 4404,
+   "len": 25,
+   "src": "679a6533",
+   "de": "Drapiertes Top"
+  },
+  {
+   "off": 4448,
+   "len": 25,
+   "src": "768e7194",
+   "de": "Seidentop mit Spitze"
+  },
+  {
+   "off": 4492,
+   "len": 25,
+   "src": "c54becd9",
+   "de": "Langes Neckholder-Top"
+  },
+  {
+   "off": 4536,
+   "len": 25,
+   "src": "ce482c2e",
+   "de": "Top mit Schrägstreifen"
+  },
+  {
+   "off": 4580,
+   "len": 25,
+   "src": "0f4a4150",
+   "de": "Jacke Kläppchenkragen"
+  },
+  {
+   "off": 4624,
+   "len": 25,
+   "src": "adca6095",
+   "de": "Jacke mit Leder"
+  },
+  {
+   "off": 4668,
+   "len": 25,
+   "src": "b0371005",
+   "de": "Strassjacke"
+  },
+  {
+   "off": 4712,
+   "len": 25,
+   "src": "e2e85640",
+   "de": "Samtjacke mit Lamé"
+  },
+  {
+   "off": 4756,
+   "len": 25,
+   "src": "6b7adde4",
+   "de": "Kurzjacke"
+  },
+  {
+   "off": 4800,
+   "len": 25,
+   "src": "e5b926bb",
+   "de": "Bijou-Jacke"
+  },
+  {
+   "off": 4844,
+   "len": 25,
+   "src": "cff267d6",
+   "de": "Paspeljacke"
+  },
+  {
+   "off": 4888,
+   "len": 25,
+   "src": "c15f6188",
+   "de": "Spitzenjacke"
+  },
+  {
+   "off": 4932,
+   "len": 25,
+   "src": "7ecfb1f3",
+   "de": "Schalkragenjacke"
+  },
+  {
+   "off": 4976,
+   "len": 25,
+   "src": "1f182db0",
+   "de": "Rüschenkragenjacke"
+  },
+  {
+   "off": 5020,
+   "len": 25,
+   "src": "5b90a2f4",
+   "de": "Stehkragenjacke"
+  },
+  {
+   "off": 5064,
+   "len": 25,
+   "src": "fb5810b4",
+   "de": "Hahnentrittjacke"
+  },
+  {
+   "off": 5108,
+   "len": 25,
+   "src": "bc2cd3e3",
+   "de": "Tweedjacke mit Glanz"
+  },
+  {
+   "off": 5152,
+   "len": 25,
+   "src": "5ebd5e97",
+   "de": "Blazer"
+  },
+  {
+   "off": 5196,
+   "len": 25,
+   "src": "2b58bfcb",
+   "de": "Denimblazer"
+  },
+  {
+   "off": 5240,
+   "len": 25,
+   "src": "d5f59ea7",
+   "de": "Streifenblazer"
+  },
+  {
+   "off": 5284,
+   "len": 25,
+   "src": "f0621d3b",
+   "de": "Pythonblazer"
+  },
+  {
+   "off": 5328,
+   "len": 25,
+   "src": "4fd953df",
+   "de": "Basic-Jacke"
+  },
+  {
+   "off": 5372,
+   "len": 25,
+   "src": "a7278a8f",
+   "de": "Wolljacke"
+  },
+  {
+   "off": 5416,
+   "len": 25,
+   "src": "ae0012c7",
+   "de": "Lammlederjacke gelocht"
+  },
+  {
+   "off": 5460,
+   "len": 25,
+   "src": "375a5dec",
+   "de": "Kragenlose Jacke"
+  },
+  {
+   "off": 5504,
+   "len": 25,
+   "src": "1e197e7f",
+   "de": "Jeansjacke"
+  },
+  {
+   "off": 5548,
+   "len": 25,
+   "src": "11b131d3",
+   "de": "Jacke aus Spitze"
+  },
+  {
+   "off": 5592,
+   "len": 25,
+   "src": "c837bbb1",
+   "de": "Marinejacke"
+  },
+  {
+   "off": 5636,
+   "len": 25,
+   "src": "455fc4f1",
+   "de": "Tweedjacke"
+  },
+  {
+   "off": 5680,
+   "len": 25,
+   "src": "1dde6c3e",
+   "de": "Jacke mit Strickmuster"
+  },
+  {
+   "off": 5724,
+   "len": 25,
+   "src": "f45957b0",
+   "de": "V-Strickpulli"
+  },
+  {
+   "off": 5768,
+   "len": 25,
+   "src": "a329060b",
+   "de": "V-Strick gestreift"
+  },
+  {
+   "off": 5812,
+   "len": 25,
+   "src": "a3b7ee2e",
+   "de": "V-Strick im Mix"
+  },
+  {
+   "off": 5856,
+   "len": 25,
+   "src": "669e0ed6",
+   "de": "Rollkragenpulli"
+  },
+  {
+   "off": 5900,
+   "len": 25,
+   "src": "e1db86d8",
+   "de": "Shirt mit Brosche"
+  },
+  {
+   "off": 5944,
+   "len": 25,
+   "src": "fe8e6798",
+   "de": "U-Boot-Strick"
+  },
+  {
+   "off": 5988,
+   "len": 25,
+   "src": "c8fcdf67",
+   "de": "U-Boot-Netzstrick"
+  },
+  {
+   "off": 6032,
+   "len": 25,
+   "src": "560cfc3a",
+   "de": "Bunter Ringelpulli"
+  },
+  {
+   "off": 6076,
+   "len": 25,
+   "src": "4f4b91ca",
+   "de": "Lässiger U-Pulli"
+  },
+  {
+   "off": 6120,
+   "len": 25,
+   "src": "333eb93b",
+   "de": "Grafikpulli"
+  },
+  {
+   "off": 6164,
+   "len": 25,
+   "src": "e3410794",
+   "de": "Ballonärmel-Tunika"
+  },
+  {
+   "off": 6208,
+   "len": 25,
+   "src": "7bd7d909",
+   "de": "Schleifentunika"
+  },
+  {
+   "off": 6252,
+   "len": 25,
+   "src": "49af0e73",
+   "de": "Rosentunika"
+  },
+  {
+   "off": 6296,
+   "len": 25,
+   "src": "802ac781",
+   "de": "Spitzentunika"
+  },
+  {
+   "off": 6340,
+   "len": 25,
+   "src": "bebf3071",
+   "de": "Ethnotunika"
+  },
+  {
+   "off": 6384,
+   "len": 25,
+   "src": "30a01763",
+   "de": "Kurzarmtunika U"
+  },
+  {
+   "off": 6428,
+   "len": 25,
+   "src": "791bed55",
+   "de": "Streublumentunika U"
+  },
+  {
+   "off": 6472,
+   "len": 25,
+   "src": "201037bf",
+   "de": "Blockstreifentunika"
+  },
+  {
+   "off": 6516,
+   "len": 25,
+   "src": "e683531b",
+   "de": "Blumentunika kurzarm"
+  },
+  {
+   "off": 6560,
+   "len": 25,
+   "src": "9c41155b",
+   "de": "Ärmellose Tunika"
+  },
+  {
+   "off": 6604,
+   "len": 25,
+   "src": "20317cf3",
+   "de": "Vintage-Printtunika"
+  },
+  {
+   "off": 6648,
+   "len": 25,
+   "src": "ad75d1b8",
+   "de": "Feminine Tunika"
+  },
+  {
+   "off": 6692,
+   "len": 25,
+   "src": "7fb1c773",
+   "de": "V-Tunika"
+  },
+  {
+   "off": 6736,
+   "len": 25,
+   "src": "66db97e9",
+   "de": "Tierprint-Tunika"
+  },
+  {
+   "off": 6780,
+   "len": 25,
+   "src": "aaea825c",
+   "de": "Paisleytunika"
+  },
+  {
+   "off": 6824,
+   "len": 25,
+   "src": "dec43e06",
+   "de": "Perlenstickerei-Tunika"
+  },
+  {
+   "off": 6868,
+   "len": 25,
+   "src": "98a13edc",
+   "de": "Hüftlanger Strickparka"
+  },
+  {
+   "off": 6912,
+   "len": 25,
+   "src": "07d9460d",
+   "de": "Kurzer Nietenhoodie"
+  },
+  {
+   "off": 6956,
+   "len": 25,
+   "src": "d6c73d6f",
+   "de": "Basic-Hoodie"
+  },
+  {
+   "off": 7000,
+   "len": 25,
+   "src": "3214abd0",
+   "de": "Zweifarbiger Hoodie"
+  },
+  {
+   "off": 7044,
+   "len": 25,
+   "src": "1c90d091",
+   "de": "Tupfen-Hoodie"
+  },
+  {
+   "off": 7088,
+   "len": 25,
+   "src": "18174fbd",
+   "de": "Parka mit Pelzkapuze"
+  },
+  {
+   "off": 7132,
+   "len": 25,
+   "src": "4675f0e6",
+   "de": "Spitzenparka"
+  },
+  {
+   "off": 7176,
+   "len": 25,
+   "src": "45b84a19",
+   "de": "Schlichte Weste"
+  },
+  {
+   "off": 7220,
+   "len": 25,
+   "src": "4f5d24e9",
+   "de": "Spitzenweste"
+  },
+  {
+   "off": 7264,
+   "len": 25,
+   "src": "03552dff",
+   "de": "Schalkragenweste"
+  },
+  {
+   "off": 7308,
+   "len": 25,
+   "src": "0e0ebfac",
+   "de": "Jeansweste"
+  },
+  {
+   "off": 7352,
+   "len": 25,
+   "src": "6a867036",
+   "de": "Nietenweste"
+  },
+  {
+   "off": 7396,
+   "len": 25,
+   "src": "97c2f457",
+   "de": "Rüschenweste"
+  },
+  {
+   "off": 7440,
+   "len": 25,
+   "src": "27f5c6c5",
+   "de": "Baumwollbolero"
+  },
+  {
+   "off": 7484,
+   "len": 25,
+   "src": "de075b15",
+   "de": "Chiffonbolero"
+  },
+  {
+   "off": 7528,
+   "len": 25,
+   "src": "6e152160",
+   "de": "Spitzenbolero"
+  },
+  {
+   "off": 7572,
+   "len": 25,
+   "src": "35f9f5a4",
+   "de": "Bijou-Bolero"
+  },
+  {
+   "off": 7616,
+   "len": 25,
+   "src": "f7fdefaa",
+   "de": "Perlenbolero mit Rüschen"
+  },
+  {
+   "off": 7660,
+   "len": 25,
+   "src": "bae74e8e",
+   "de": "Perlenstickerei-Bolero"
+  },
+  {
+   "off": 7704,
+   "len": 25,
+   "src": "3b535aeb",
+   "de": "Paillettenbolero"
+  },
+  {
+   "off": 7748,
+   "len": 25,
+   "src": "f8ab3a6c",
+   "de": "Bolero mit Blüte"
+  },
+  {
+   "off": 7792,
+   "len": 25,
+   "src": "770af6ff",
+   "de": "Blazer 3/4-Arm"
+  },
+  {
+   "off": 7836,
+   "len": 25,
+   "src": "52f5c05e",
+   "de": "Vintage-Blazer"
+  },
+  {
+   "off": 7880,
+   "len": 25,
+   "src": "5c226169",
+   "de": "Jacke 3/4-Arm"
+  },
+  {
+   "off": 7924,
+   "len": 25,
+   "src": "f6c5a464",
+   "de": "Paillettenjacke"
+  },
+  {
+   "off": 7968,
+   "len": 25,
+   "src": "7eab357d",
+   "de": "Cardigan 3/4-Arm"
+  },
+  {
+   "off": 8012,
+   "len": 25,
+   "src": "f6936b7d",
+   "de": "3/4-Cardigan Schleife"
+  },
+  {
+   "off": 8056,
+   "len": 25,
+   "src": "1ebbb6d6",
+   "de": "Jacke mit Umschlag"
+  },
+  {
+   "off": 8100,
+   "len": 25,
+   "src": "da34e283",
+   "de": "Oversize-Streifenshirt"
+  },
+  {
+   "off": 8144,
+   "len": 25,
+   "src": "f2afaa6e",
+   "de": "Kurzmantel"
+  },
+  {
+   "off": 8188,
+   "len": 25,
+   "src": "8d0deecb",
+   "de": "Mantel mit Spitzenpaspel"
+  },
+  {
+   "off": 8232,
+   "len": 25,
+   "src": "d6768b39",
+   "de": "Kurzer Wollmantel"
+  },
+  {
+   "off": 8276,
+   "len": 25,
+   "src": "34d75686",
+   "de": "Kurzer Trenchcoat"
+  },
+  {
+   "off": 8320,
+   "len": 25,
+   "src": "20e07201",
+   "de": "Kurztrench Hahnentritt"
+  },
+  {
+   "off": 8364,
+   "len": 25,
+   "src": "9c4daf16",
+   "de": "Woll-Trench Spitzenprint"
+  },
+  {
+   "off": 8408,
+   "len": 25,
+   "src": "99e7b0eb",
+   "de": "Kniemantel Stehkragen"
+  },
+  {
+   "off": 8452,
+   "len": 25,
+   "src": "d35a432c",
+   "de": "Wollmantel Spitzenprint"
+  },
+  {
+   "off": 8496,
+   "len": 25,
+   "src": "35df890a",
+   "de": "Basic-Dufflecoat"
+  },
+  {
+   "off": 8540,
+   "len": 25,
+   "src": "7c22abfd",
+   "de": "Dufflecoat mit Pelz"
+  },
+  {
+   "off": 8584,
+   "len": 25,
+   "src": "55ff82a7",
+   "de": "Strick-Dufflecoat"
+  },
+  {
+   "off": 8628,
+   "len": 25,
+   "src": "b010083b",
+   "de": "Kragenloser Mantel"
+  },
+  {
+   "off": 8672,
+   "len": 25,
+   "src": "65848910",
+   "de": "Kunstpelzmantel"
+  },
+  {
+   "off": 8716,
+   "len": 25,
+   "src": "d20e8365",
+   "de": "Mantel mit Bijouknöpfen"
+  },
+  {
+   "off": 8760,
+   "len": 25,
+   "src": "c6145ad5",
+   "de": "Tweedmantel mit Wolle"
+  },
+  {
+   "off": 8804,
+   "len": 25,
+   "src": "f07ef53a",
+   "de": "Tweedmantel kragenlos"
+  },
+  {
+   "off": 8848,
+   "len": 25,
+   "src": "62dd5757",
+   "de": "Basic-Caban"
+  },
+  {
+   "off": 8892,
+   "len": 25,
+   "src": "bc58dbdc",
+   "de": "Woll-Caban"
+  },
+  {
+   "off": 8936,
+   "len": 25,
+   "src": "4f77c66f",
+   "de": "Tweedmantel mit Spitze"
+  },
+  {
+   "off": 8980,
+   "len": 25,
+   "src": "8917eaae",
+   "de": "Knielanger Trenchcoat"
+  },
+  {
+   "off": 9024,
+   "len": 25,
+   "src": "7d8b39df",
+   "de": "Woll-Trenchcoat"
+  },
+  {
+   "off": 9068,
+   "len": 25,
+   "src": "7dfb8af9",
+   "de": "Edler knielanger Trench"
+  },
+  {
+   "off": 9112,
+   "len": 25,
+   "src": "2d3fc28c",
+   "de": "Femininer Trenchcoat"
+  },
+  {
+   "off": 9156,
+   "len": 25,
+   "src": "11515bca",
+   "de": "Mantel mit Pelzkragen"
+  },
+  {
+   "off": 9200,
+   "len": 25,
+   "src": "91107d8a",
+   "de": "Pelzmantel mit Gürtel"
+  },
+  {
+   "off": 9244,
+   "len": 25,
+   "src": "d28189ff",
+   "de": "Mantel im Leo-Ton"
+  },
+  {
+   "off": 9288,
+   "len": 25,
+   "src": "dc0d70f6",
+   "de": "Lammfellmantel"
+  },
+  {
+   "off": 9332,
+   "len": 25,
+   "src": "c4ef6478",
+   "de": "Zebra-Lammfellmantel"
+  },
+  {
+   "off": 9376,
+   "len": 25,
+   "src": "812e28ea",
+   "de": "Parkamantel"
+  },
+  {
+   "off": 9420,
+   "len": 25,
+   "src": "102f58fe",
+   "de": "Schlichter Parkamantel"
+  },
+  {
+   "off": 9464,
+   "len": 25,
+   "src": "7cd3077b",
+   "de": "Natur-Parkamantel"
+  },
+  {
+   "off": 9508,
+   "len": 25,
+   "src": "427407ef",
+   "de": "Basic-Daunenjacke"
+  },
+  {
+   "off": 9552,
+   "len": 25,
+   "src": "bb077881",
+   "de": "Feminine Daunenjacke"
+  },
+  {
+   "off": 9596,
+   "len": 25,
+   "src": "bb582bb7",
+   "de": "Daunenweste mit Kapuze"
+  },
+  {
+   "off": 9640,
+   "len": 25,
+   "src": "1878112c",
+   "de": "Basic-Lederblouson"
+  },
+  {
+   "off": 9684,
+   "len": 25,
+   "src": "b6caa573",
+   "de": "Kunstlederblouson"
+  },
+  {
+   "off": 9728,
+   "len": 25,
+   "src": "a39622bd",
+   "de": "Schlichter Lederblouson"
+  },
+  {
+   "off": 9772,
+   "len": 25,
+   "src": "0e7d0fcd",
+   "de": "Bikerjacke"
+  },
+  {
+   "off": 9816,
+   "len": 25,
+   "src": "81e2c214",
+   "de": "Denim-Bikerjacke"
+  },
+  {
+   "off": 9860,
+   "len": 25,
+   "src": "4a5c2f8d",
+   "de": "Skinny-Jeans"
+  },
+  {
+   "off": 9904,
+   "len": 25,
+   "src": "df54a96f",
+   "de": "Skinny-Jeans Used"
+  },
+  {
+   "off": 9948,
+   "len": 25,
+   "src": "1742e07a",
+   "de": "Lange Straight-Jeans"
+  },
+  {
+   "off": 9992,
+   "len": 25,
+   "src": "ecf89eec",
+   "de": "Lange Destroyed-Jeans"
+  },
+  {
+   "off": 10036,
+   "len": 25,
+   "src": "d39fea50",
+   "de": "Perlenstickerei-Jeans"
+  },
+  {
+   "off": 10080,
+   "len": 25,
+   "src": "efcd7a7e",
+   "de": "Vintage-Jeans"
+  },
+  {
+   "off": 10124,
+   "len": 25,
+   "src": "a2072cde",
+   "de": "Bootcut-Jeans"
+  },
+  {
+   "off": 10168,
+   "len": 25,
+   "src": "d5c0abc9",
+   "de": "Schlichter Hosenrock"
+  },
+  {
+   "off": 10212,
+   "len": 25,
+   "src": "423f5d2b",
+   "de": "Hosenrock mit Knöpfen"
+  },
+  {
+   "off": 10256,
+   "len": 25,
+   "src": "ce942fee",
+   "de": "Hosenrock aus Spitze"
+  },
+  {
+   "off": 10300,
+   "len": 25,
+   "src": "fcc8c381",
+   "de": "Gestreifter Hosenrock"
+  },
+  {
+   "off": 10344,
+   "len": 25,
+   "src": "5fc83cdd",
+   "de": "Natur-Shorts"
+  },
+  {
+   "off": 10388,
+   "len": 25,
+   "src": "20e16f32",
+   "de": "Jeansshorts"
+  },
+  {
+   "off": 10432,
+   "len": 25,
+   "src": "75774373",
+   "de": "Schlichte Shorts"
+  },
+  {
+   "off": 10476,
+   "len": 25,
+   "src": "b70a6e9b",
+   "de": "Gewaschene Denimhose"
+  },
+  {
+   "off": 10520,
+   "len": 25,
+   "src": "59fcb9b3",
+   "de": "Seidenshorts"
+  },
+  {
+   "off": 10564,
+   "len": 25,
+   "src": "650de39c",
+   "de": "3/4-Cargohose"
+  },
+  {
+   "off": 10608,
+   "len": 25,
+   "src": "adc24aaf",
+   "de": "Cargohose mit Zipptasche"
+  },
+  {
+   "off": 10652,
+   "len": 25,
+   "src": "2018d6cf",
+   "de": "Cargohose Blattmuster"
+  },
+  {
+   "off": 10696,
+   "len": 25,
+   "src": "9fd5b19c",
+   "de": "3/4-Sarouelhose"
+  },
+  {
+   "off": 10740,
+   "len": 25,
+   "src": "828d1426",
+   "de": "Schlichte Haremshose"
+  },
+  {
+   "off": 10784,
+   "len": 25,
+   "src": "31bf237a",
+   "de": "Lockere Haremshose"
+  },
+  {
+   "off": 10828,
+   "len": 25,
+   "src": "de9912eb",
+   "de": "Seiden-Haremshose"
+  },
+  {
+   "off": 10872,
+   "len": 25,
+   "src": "0ae27528",
+   "de": "Schlichte Hotpants"
+  },
+  {
+   "off": 10916,
+   "len": 25,
+   "src": "ea9a84ee",
+   "de": "Nieten-Hotpants"
+  },
+  {
+   "off": 10960,
+   "len": 25,
+   "src": "da65a237",
+   "de": "Leder-Hotpants"
+  },
+  {
+   "off": 11004,
+   "len": 25,
+   "src": "66893331",
+   "de": "3/4-Hose gerade"
+  },
+  {
+   "off": 11048,
+   "len": 25,
+   "src": "43057cc8",
+   "de": "3/4-Karohose"
+  },
+  {
+   "off": 11092,
+   "len": 25,
+   "src": "c63c5cab",
+   "de": "3/4-Hose mit Gürtel"
+  },
+  {
+   "off": 11136,
+   "len": 25,
+   "src": "516654ab",
+   "de": "3/4-Hose mit Perlensaum"
+  },
+  {
+   "off": 11180,
+   "len": 25,
+   "src": "c0a05cbb",
+   "de": "Bemalte 3/4-Hose"
+  },
+  {
+   "off": 11224,
+   "len": 25,
+   "src": "1ea9258f",
+   "de": "Umgeschlagene Hose"
+  },
+  {
+   "off": 11268,
+   "len": 25,
+   "src": "4184f02c",
+   "de": "3/4-Hose mit Wollstreif"
+  },
+  {
+   "off": 11312,
+   "len": 25,
+   "src": "b576fa64",
+   "de": "Schlichte Skinny-Hose"
+  },
+  {
+   "off": 11356,
+   "len": 25,
+   "src": "608cedcd",
+   "de": "Skinny-Lederhose"
+  },
+  {
+   "off": 11400,
+   "len": 25,
+   "src": "d75700f8",
+   "de": "Skinny-Hose mit Bijou"
+  },
+  {
+   "off": 11444,
+   "len": 25,
+   "src": "f1ec8898",
+   "de": "Perlen-Lederhose"
+  },
+  {
+   "off": 11488,
+   "len": 25,
+   "src": "9611f926",
+   "de": "Seidenhose Pailletten"
+  },
+  {
+   "off": 11532,
+   "len": 25,
+   "src": "1f186d18",
+   "de": "Lange weite Hose"
+  },
+  {
+   "off": 11576,
+   "len": 25,
+   "src": "1492e223",
+   "de": "Weite Satinhose"
+  },
+  {
+   "off": 11620,
+   "len": 25,
+   "src": "a3c62f0a",
+   "de": "Bestickte weite Hose"
+  },
+  {
+   "off": 11664,
+   "len": 25,
+   "src": "f2a18cc9",
+   "de": "Lange gerade Hose"
+  },
+  {
+   "off": 11708,
+   "len": 25,
+   "src": "9bb0625e",
+   "de": "Streifenhose"
+  },
+  {
+   "off": 11752,
+   "len": 25,
+   "src": "62b38daf",
+   "de": "Hose mit Strickgürtel"
+  },
+  {
+   "off": 11796,
+   "len": 25,
+   "src": "6e1ba4f0",
+   "de": "Gerade Wollhose"
+  },
+  {
+   "off": 11840,
+   "len": 25,
+   "src": "67af104f",
+   "de": "Seidenhose mit Perlen"
+  },
+  {
+   "off": 11884,
+   "len": 25,
+   "src": "014fa8c2",
+   "de": "Hüfthose"
+  },
+  {
+   "off": 11928,
+   "len": 25,
+   "src": "0b588d24",
+   "de": "Lockere Hose"
+  },
+  {
+   "off": 11972,
+   "len": 25,
+   "src": "aca1a1f9",
+   "de": "Hose mit Tuchgürtel"
+  },
+  {
+   "off": 12016,
+   "len": 25,
+   "src": "0808a341",
+   "de": "Bedruckte Hüfthose"
+  },
+  {
+   "off": 12060,
+   "len": 25,
+   "src": "d335a8f8",
+   "de": "3/4-Jeans gerade"
+  },
+  {
+   "off": 12104,
+   "len": 25,
+   "src": "441686dc",
+   "de": "Schlichter Tulpenrock"
+  },
+  {
+   "off": 12148,
+   "len": 25,
+   "src": "92889e6e",
+   "de": "Seiden-Tulpenrock"
+  },
+  {
+   "off": 12192,
+   "len": 25,
+   "src": "63441ab7",
+   "de": "Tulpenrock mit Rüschen"
+  },
+  {
+   "off": 12236,
+   "len": 25,
+   "src": "16de3b94",
+   "de": "Tulpenrock aus Spitze"
+  },
+  {
+   "off": 12280,
+   "len": 25,
+   "src": "45c48b81",
+   "de": "Tulpenrock Hahnentritt"
+  },
+  {
+   "off": 12324,
+   "len": 25,
+   "src": "b13ba11a",
+   "de": "Wildleder-Tulpenrock"
+  },
+  {
+   "off": 12368,
+   "len": 25,
+   "src": "f7c311c5",
+   "de": "Seiden-Tulpenrock Gürtel"
+  },
+  {
+   "off": 12412,
+   "len": 25,
+   "src": "cf9e6389",
+   "de": "Ethno-Tulpenrock"
+  },
+  {
+   "off": 12456,
+   "len": 25,
+   "src": "1155e9ce",
+   "de": "Glanz-Tulpenrock Gürtel"
+  },
+  {
+   "off": 12500,
+   "len": 25,
+   "src": "317e2e95",
+   "de": "Vintage-Tulpenrock"
+  },
+  {
+   "off": 12544,
+   "len": 25,
+   "src": "f1e376da",
+   "de": "Schlichter Ballonrock"
+  },
+  {
+   "off": 12588,
+   "len": 25,
+   "src": "cbc50db4",
+   "de": "Chiffon-Ballonrock"
+  },
+  {
+   "off": 12632,
+   "len": 25,
+   "src": "d97dbf54",
+   "de": "Blumen-Ballonrock"
+  },
+  {
+   "off": 12676,
+   "len": 25,
+   "src": "e3b89a0e",
+   "de": "Aquarell-Ballonrock"
+  },
+  {
+   "off": 12720,
+   "len": 25,
+   "src": "cc87dfe9",
+   "de": "Schlichter Glockenrock"
+  },
+  {
+   "off": 12764,
+   "len": 25,
+   "src": "910a8c05",
+   "de": "Rock mit Mittelraffung"
+  },
+  {
+   "off": 12808,
+   "len": 25,
+   "src": "2565a510",
+   "de": "Spitzen-Glockenrock"
+  },
+  {
+   "off": 12852,
+   "len": 25,
+   "src": "65b73a87",
+   "de": "Aquarell-Blumenrock"
+  },
+  {
+   "off": 12896,
+   "len": 25,
+   "src": "9545a22a",
+   "de": "Rock mit Taillenschleife"
+  },
+  {
+   "off": 12940,
+   "len": 25,
+   "src": "adaeba69",
+   "de": "Streublumen-Glockenrock"
+  },
+  {
+   "off": 12984,
+   "len": 25,
+   "src": "5eaf52c7",
+   "de": "Blumen-Glockenrock"
+  },
+  {
+   "off": 13028,
+   "len": 25,
+   "src": "23de3080",
+   "de": "Seidenrock mit Lamé"
+  },
+  {
+   "off": 13072,
+   "len": 25,
+   "src": "1696c902",
+   "de": "Schlichter Bleistiftrock"
+  },
+  {
+   "off": 13116,
+   "len": 25,
+   "src": "ea558f73",
+   "de": "Drapierter Bleistiftrock"
+  },
+  {
+   "off": 13160,
+   "len": 25,
+   "src": "b3397b8b",
+   "de": "Raffrock mit Gürtel"
+  },
+  {
+   "off": 13204,
+   "len": 25,
+   "src": "7212b53b",
+   "de": "Nieten-Bleistiftrock"
+  },
+  {
+   "off": 13248,
+   "len": 25,
+   "src": "bbc4057f",
+   "de": "Drapierter Seidenrock"
+  },
+  {
+   "off": 13292,
+   "len": 25,
+   "src": "f4a79433",
+   "de": "Spitzen-Bleistiftrock"
+  },
+  {
+   "off": 13336,
+   "len": 25,
+   "src": "12ebd101",
+   "de": "Paillettenrock eng"
+  },
+  {
+   "off": 13380,
+   "len": 25,
+   "src": "f0f7a712",
+   "de": "Schlichter enger Mini"
+  },
+  {
+   "off": 13424,
+   "len": 25,
+   "src": "763254f2",
+   "de": "Enger Mini mit Gürtel"
+  },
+  {
+   "off": 13468,
+   "len": 25,
+   "src": "5b243c36",
+   "de": "Dreifarbiger enger Mini"
+  },
+  {
+   "off": 13512,
+   "len": 25,
+   "src": "a75aafd8",
+   "de": "Cargo-Minirock"
+  },
+  {
+   "off": 13556,
+   "len": 25,
+   "src": "48d4b509",
+   "de": "Enger Tweedmini"
+  },
+  {
+   "off": 13600,
+   "len": 25,
+   "src": "8492811c",
+   "de": "Enger Jeansrock"
+  },
+  {
+   "off": 13644,
+   "len": 25,
+   "src": "843db80e",
+   "de": "Enger Satin-Minirock"
+  },
+  {
+   "off": 13688,
+   "len": 25,
+   "src": "0d0ecb45",
+   "de": "Enger Blumen-Minirock"
+  },
+  {
+   "off": 13732,
+   "len": 25,
+   "src": "71000dd2",
+   "de": "Seidenmini geblümt"
+  },
+  {
+   "off": 13776,
+   "len": 25,
+   "src": "e2af86c4",
+   "de": "Farbverlauf-Mini"
+  },
+  {
+   "off": 13820,
+   "len": 25,
+   "src": "394be12b",
+   "de": "Enger Spitzen-Minirock"
+  },
+  {
+   "off": 13864,
+   "len": 25,
+   "src": "ade8b8e9",
+   "de": "Stufen-Minirock"
+  },
+  {
+   "off": 13908,
+   "len": 25,
+   "src": "2d3bb919",
+   "de": "Stufenmini mit Gürtel"
+  },
+  {
+   "off": 13952,
+   "len": 25,
+   "src": "4ff87a11",
+   "de": "Stufenmini geblümt"
+  },
+  {
+   "off": 13996,
+   "len": 25,
+   "src": "2ea65190",
+   "de": "Leo-Stufenmini"
+  },
+  {
+   "off": 14040,
+   "len": 25,
+   "src": "2ede963f",
+   "de": "Tupfen-Stufenmini"
+  },
+  {
+   "off": 14084,
+   "len": 25,
+   "src": "ba73ea73",
+   "de": "Tweed-Stufenmini"
+  },
+  {
+   "off": 14128,
+   "len": 25,
+   "src": "611ac924",
+   "de": "Streublumen-Stufenmini"
+  },
+  {
+   "off": 14172,
+   "len": 25,
+   "src": "aa86631d",
+   "de": "Spitzen-Stufenmini"
+  },
+  {
+   "off": 14216,
+   "len": 25,
+   "src": "d04fac90",
+   "de": "Rüschen-Stufenmini"
+  },
+  {
+   "off": 14260,
+   "len": 25,
+   "src": "e37b8b5e",
+   "de": "Spitzen-Stufenrock"
+  },
+  {
+   "off": 14304,
+   "len": 25,
+   "src": "e8c828ef",
+   "de": "Stufenmini Spitzensaum"
+  },
+  {
+   "off": 14348,
+   "len": 25,
+   "src": "586764b3",
+   "de": "Rosenspitze-Stufenrock"
+  },
+  {
+   "off": 14392,
+   "len": 25,
+   "src": "0cc2754c",
+   "de": "Ultraminirock"
+  },
+  {
+   "off": 14436,
+   "len": 25,
+   "src": "a7d50a85",
+   "de": "Ultramini mit Perlen"
+  },
+  {
+   "off": 14480,
+   "len": 25,
+   "src": "898494b1",
+   "de": "Lamé-Streifen-Ultramini"
+  },
+  {
+   "off": 14524,
+   "len": 25,
+   "src": "ce88c801",
+   "de": "Destroyed-Jeansmini"
+  },
+  {
+   "off": 14568,
+   "len": 25,
+   "src": "734c8a67",
+   "de": "Zebra-Ultramini"
+  },
+  {
+   "off": 14612,
+   "len": 25,
+   "src": "658880e3",
+   "de": "Blumen-Ultramini"
+  },
+  {
+   "off": 14656,
+   "len": 25,
+   "src": "a297468d",
+   "de": "Schlichter Minirock"
+  },
+  {
+   "off": 14700,
+   "len": 25,
+   "src": "21b5a385",
+   "de": "Weiter Glitzermini"
+  },
+  {
+   "off": 14744,
+   "len": 25,
+   "src": "ce88c801",
+   "de": "Destroyed-Jeansmini"
+  },
+  {
+   "off": 14788,
+   "len": 25,
+   "src": "4c2f1c68",
+   "de": "A-Linien-Mini Spitze"
+  },
+  {
+   "off": 14832,
+   "len": 25,
+   "src": "87170969",
+   "de": "Rüschenmini mit Gürtel"
+  },
+  {
+   "off": 14876,
+   "len": 25,
+   "src": "a64e16c5",
+   "de": "Tweed-Minirock"
+  },
+  {
+   "off": 14920,
+   "len": 25,
+   "src": "64829f27",
+   "de": "A-Mini mit Spitzensaum"
+  },
+  {
+   "off": 14964,
+   "len": 25,
+   "src": "d3095e83",
+   "de": "Zebra-A-Linien-Mini"
+  },
+  {
+   "off": 15008,
+   "len": 25,
+   "src": "c6afd4d6",
+   "de": "Leo-Minirock"
+  },
+  {
+   "off": 15052,
+   "len": 25,
+   "src": "90c21f2a",
+   "de": "Chiffon-Rüschenmini"
+  },
+  {
+   "off": 15096,
+   "len": 25,
+   "src": "e0f468d0",
+   "de": "Sommertweed-Mini"
+  },
+  {
+   "off": 15140,
+   "len": 25,
+   "src": "2bc325f6",
+   "de": "Tweed-Faltenmini"
+  },
+  {
+   "off": 15184,
+   "len": 25,
+   "src": "6a3d6354",
+   "de": "Schlichter langer Rock"
+  },
+  {
+   "off": 15228,
+   "len": 25,
+   "src": "1266f150",
+   "de": "Langes Verlaufkleid"
+  },
+  {
+   "off": 15272,
+   "len": 25,
+   "src": "9ecaaad0",
+   "de": "Maxikleid mit Spitze"
+  },
+  {
+   "off": 15316,
+   "len": 25,
+   "src": "ec1c8a60",
+   "de": "Maxikleid mit Strick"
+  },
+  {
+   "off": 15360,
+   "len": 25,
+   "src": "12acfffa",
+   "de": "Maxikleid mit Seide"
+  },
+  {
+   "off": 15404,
+   "len": 25,
+   "src": "0b405a4b",
+   "de": "Socken"
+  },
+  {
+   "off": 15448,
+   "len": 25,
+   "src": "0711ff32",
+   "de": "Rippsocken"
+  },
+  {
+   "off": 15492,
+   "len": 25,
+   "src": "5e0f31ce",
+   "de": "Farbige Strumpfhose"
+  },
+  {
+   "off": 15536,
+   "len": 25,
+   "src": "9a74bb37",
+   "de": "Netzstrumpfhose"
+  },
+  {
+   "off": 15580,
+   "len": 25,
+   "src": "452672a1",
+   "de": "Farbige Leggings"
+  },
+  {
+   "off": 15624,
+   "len": 25,
+   "src": "f0734ec1",
+   "de": "Nieten-Leggings"
+  },
+  {
+   "off": 15668,
+   "len": 25,
+   "src": "8733165f",
+   "de": "Leggings 4/5-Länge"
+  },
+  {
+   "off": 15712,
+   "len": 25,
+   "src": "39ec3daa",
+   "de": "Bemalte Leggings"
+  },
+  {
+   "off": 15756,
+   "len": 25,
+   "src": "d5a4cf11",
+   "de": "Kniestrümpfe"
+  },
+  {
+   "off": 15800,
+   "len": 25,
+   "src": "a2d28cbd",
+   "de": "Schlichte Sandalen"
+  },
+  {
+   "off": 15844,
+   "len": 25,
+   "src": "ad78a57e",
+   "de": "Lackpumps"
+  },
+  {
+   "off": 15888,
+   "len": 25,
+   "src": "8072893f",
+   "de": "Pumps mit Riemchen"
+  },
+  {
+   "off": 15932,
+   "len": 25,
+   "src": "f6e9bc68",
+   "de": "Spitzenpumps"
+  },
+  {
+   "off": 15976,
+   "len": 25,
+   "src": "ccc0a6fe",
+   "de": "Bijou-Pumps"
+  },
+  {
+   "off": 16020,
+   "len": 25,
+   "src": "38128356",
+   "de": "Tierprint-Pumps"
+  },
+  {
+   "off": 16064,
+   "len": 25,
+   "src": "890dcfa5",
+   "de": "Satinpumps"
+  },
+  {
+   "off": 16108,
+   "len": 25,
+   "src": "310c21f2",
+   "de": "Flache Schuhe"
+  },
+  {
+   "off": 16152,
+   "len": 25,
+   "src": "31d39101",
+   "de": "Ballerinas mit Schleife"
+  },
+  {
+   "off": 16196,
+   "len": 25,
+   "src": "017134d2",
+   "de": "Nieten-Ballerinas"
+  },
+  {
+   "off": 16240,
+   "len": 25,
+   "src": "79d1b121",
+   "de": "Schlichte Stiefeletten"
+  },
+  {
+   "off": 16284,
+   "len": 25,
+   "src": "c254a22d",
+   "de": "Riemen-Stiefeletten"
+  },
+  {
+   "off": 16328,
+   "len": 25,
+   "src": "ed8976bf",
+   "de": "Zweifarb-Stiefeletten"
+  },
+  {
+   "off": 16372,
+   "len": 25,
+   "src": "12cbc333",
+   "de": "Schlichte Mules"
+  },
+  {
+   "off": 16416,
+   "len": 25,
+   "src": "20007e84",
+   "de": "Strass-Mules"
+  },
+  {
+   "off": 16460,
+   "len": 25,
+   "src": "760a8303",
+   "de": "Westernstiefel"
+  },
+  {
+   "off": 16504,
+   "len": 25,
+   "src": "d8697572",
+   "de": "Kniestiefel"
+  },
+  {
+   "off": 16548,
+   "len": 25,
+   "src": "569f1276",
+   "de": "Schlichte lange Stiefel"
+  },
+  {
+   "off": 16592,
+   "len": 25,
+   "src": "e2631af8",
+   "de": "Plateau-Schnürstiefel"
+  },
+  {
+   "off": 16636,
+   "len": 25,
+   "src": "22326922",
+   "de": "Flache Boa-Stiefel"
+  },
+  {
+   "off": 16680,
+   "len": 25,
+   "src": "8cf79c1d",
+   "de": "Fransenstiefel"
+  },
+  {
+   "off": 16724,
+   "len": 25,
+   "src": "0f4eb719",
+   "de": "Kreuzriemen-Sandalen"
+  },
+  {
+   "off": 16768,
+   "len": 25,
+   "src": "faf14909",
+   "de": "Python-Sandalen"
+  },
+  {
+   "off": 16812,
+   "len": 25,
+   "src": "1576e56a",
+   "de": "Partysandalen"
+  },
+  {
+   "off": 16856,
+   "len": 25,
+   "src": "b89ee117",
+   "de": "Lamé-Sandalen"
+  },
+  {
+   "off": 16900,
+   "len": 25,
+   "src": "ca234fc6",
+   "de": "Keilsandalen"
+  },
+  {
+   "off": 16944,
+   "len": 25,
+   "src": "6eca86b9",
+   "de": "Rüschen-Partysandalen"
+  },
+  {
+   "off": 16988,
+   "len": 25,
+   "src": "9568c9ab",
+   "de": "Seitlich offene Pumps"
+  },
+  {
+   "off": 17032,
+   "len": 25,
+   "src": "8b43b9bf",
+   "de": "Farbverlauf-Pumps"
+  },
+  {
+   "off": 17076,
+   "len": 25,
+   "src": "901783bf",
+   "de": "Lamé-Pumps"
+  },
+  {
+   "off": 17120,
+   "len": 25,
+   "src": "a61ab0bf",
+   "de": "Schwesternschuhe"
+  },
+  {
+   "off": 17164,
+   "len": 25,
+   "src": "7df5d913",
+   "de": "Schlichtes Stirnband"
+  },
+  {
+   "off": 17208,
+   "len": 25,
+   "src": "23d49e0d",
+   "de": "Strass-Haarreif"
+  },
+  {
+   "off": 17252,
+   "len": 25,
+   "src": "0c56de0c",
+   "de": "Satinschleifen-Stirnband"
+  },
+  {
+   "off": 17296,
+   "len": 25,
+   "src": "dde3e4da",
+   "de": "Feder-Kopfschmuck"
+  },
+  {
+   "off": 17340,
+   "len": 25,
+   "src": "4720b0f7",
+   "de": "Blumen-Kopfschmuck"
+  },
+  {
+   "off": 17384,
+   "len": 25,
+   "src": "b2fb0ab3",
+   "de": "Eleganter Kopfschmuck"
+  },
+  {
+   "off": 17428,
+   "len": 25,
+   "src": "419252af",
+   "de": "Braut-Kopfschmuck"
+  },
+  {
+   "off": 17472,
+   "len": 25,
+   "src": "47183ced",
+   "de": "Strohhut mit Schleife"
+  },
+  {
+   "off": 17516,
+   "len": 25,
+   "src": "b522fa58",
+   "de": "Basic-Schiebermütze"
+  },
+  {
+   "off": 17560,
+   "len": 25,
+   "src": "2651bb83",
+   "de": "Marine-Schiebermütze"
+  },
+  {
+   "off": 17604,
+   "len": 25,
+   "src": "94b9ebe1",
+   "de": "Basic-Strickmütze"
+  },
+  {
+   "off": 17648,
+   "len": 25,
+   "src": "339f399a",
+   "de": "Basic-Hut"
+  },
+  {
+   "off": 17692,
+   "len": 25,
+   "src": "6136e767",
+   "de": "Hut mit großer Blüte"
+  },
+  {
+   "off": 17736,
+   "len": 25,
+   "src": "722db6cc",
+   "de": "Schlichte Baskenmütze"
+  },
+  {
+   "off": 17780,
+   "len": 25,
+   "src": "15ce0a99",
+   "de": "Filzbaske mit Schleife"
+  },
+  {
+   "off": 17824,
+   "len": 25,
+   "src": "e2833526",
+   "de": "Schwesternhaube"
+  },
+  {
+   "off": 17868,
+   "len": 25,
+   "src": "80675d08",
+   "de": "Lange Bettelkette"
+  },
+  {
+   "off": 17912,
+   "len": 25,
+   "src": "c4b858f5",
+   "de": "Farbstein-Anhänger"
+  },
+  {
+   "off": 17956,
+   "len": 25,
+   "src": "3f8e6a85",
+   "de": "Kette mit großem Motiv"
+  },
+  {
+   "off": 18000,
+   "len": 25,
+   "src": "d59b91c4",
+   "de": "Sternkette"
+  },
+  {
+   "off": 18044,
+   "len": 25,
+   "src": "55604b61",
+   "de": "Federanhänger"
+  },
+  {
+   "off": 18088,
+   "len": 25,
+   "src": "bea51f46",
+   "de": "Perlenkette 4-reihig"
+  },
+  {
+   "off": 18132,
+   "len": 25,
+   "src": "aa3376ae",
+   "de": "Feminine Kette 3-reihig"
+  },
+  {
+   "off": 18176,
+   "len": 25,
+   "src": "10e56462",
+   "de": "Kette mit Einzelstein"
+  },
+  {
+   "off": 18220,
+   "len": 25,
+   "src": "ed70583e",
+   "de": "Perlenchoker"
+  },
+  {
+   "off": 18264,
+   "len": 25,
+   "src": "a963b7d3",
+   "de": "Tropfenkette"
+  },
+  {
+   "off": 18308,
+   "len": 25,
+   "src": "43a61660",
+   "de": "Wappenanhänger"
+  },
+  {
+   "off": 18352,
+   "len": 25,
+   "src": "c1ed4c06",
+   "de": "Lange Perlenkette"
+  },
+  {
+   "off": 18396,
+   "len": 25,
+   "src": "46007b32",
+   "de": "Spitzenhandschuhe"
+  },
+  {
+   "off": 18440,
+   "len": 25,
+   "src": "eb0ff2a9",
+   "de": "Lange Satinhandschuhe"
+  },
+  {
+   "off": 18484,
+   "len": 25,
+   "src": "1d1dd84c",
+   "de": "Schlichtes Trägerkleid"
+  },
+  {
+   "off": 18528,
+   "len": 25,
+   "src": "28f3ce69",
+   "de": "Trägerkleid Streifensaum"
+  },
+  {
+   "off": 18572,
+   "len": 25,
+   "src": "52e6683e",
+   "de": "Trägerkleid geblümt"
+  },
+  {
+   "off": 18616,
+   "len": 25,
+   "src": "9e28c250",
+   "de": "Satin-Trägerkleid"
+  },
+  {
+   "off": 18660,
+   "len": 25,
+   "src": "2ad6413e",
+   "de": "Aquarellblumen-Kleid"
+  },
+  {
+   "off": 18704,
+   "len": 25,
+   "src": "6486bf76",
+   "de": "Ethno-Trägerkleid"
+  },
+  {
+   "off": 18748,
+   "len": 25,
+   "src": "53074fa0",
+   "de": "Träger-Maxikleid"
+  },
+  {
+   "off": 18792,
+   "len": 25,
+   "src": "46e7b430",
+   "de": "Maxikleid Blattprint"
+  },
+  {
+   "off": 18836,
+   "len": 25,
+   "src": "153c9616",
+   "de": "Aquarell-Maxikleid"
+  },
+  {
+   "off": 18880,
+   "len": 25,
+   "src": "52753a69",
+   "de": "Ethno-Maxikleid"
+  },
+  {
+   "off": 18924,
+   "len": 25,
+   "src": "0a190c84",
+   "de": "U-Kleid halbe Ärmel"
+  },
+  {
+   "off": 18968,
+   "len": 25,
+   "src": "0618ad2e",
+   "de": "Spitzenkleid halbarm"
+  },
+  {
+   "off": 19012,
+   "len": 25,
+   "src": "8ad174a4",
+   "de": "Blumenkleid halbarm"
+  },
+  {
+   "off": 19056,
+   "len": 25,
+   "src": "b99a0c15",
+   "de": "Schlichtes Langarmkleid"
+  },
+  {
+   "off": 19100,
+   "len": 25,
+   "src": "99198abe",
+   "de": "U-Strickkleid langarm"
+  },
+  {
+   "off": 19144,
+   "len": 25,
+   "src": "c92e8bb3",
+   "de": "Basic-Hemdblusenkleid"
+  },
+  {
+   "off": 19188,
+   "len": 25,
+   "src": "dda7b7bb",
+   "de": "Karo-Hemdblusenkleid"
+  },
+  {
+   "off": 19232,
+   "len": 25,
+   "src": "7e34c3d5",
+   "de": "Rollkragenkleid"
+  },
+  {
+   "off": 19276,
+   "len": 25,
+   "src": "f14ba4be",
+   "de": "Strickkleid mit Gürtel"
+  },
+  {
+   "off": 19320,
+   "len": 25,
+   "src": "d8b16228",
+   "de": "Gobelinkleid langarm"
+  },
+  {
+   "off": 19364,
+   "len": 25,
+   "src": "3b4123c3",
+   "de": "Schlichtes Etuikleid"
+  },
+  {
+   "off": 19408,
+   "len": 25,
+   "src": "86190b4f",
+   "de": "Etuikleid geblümt"
+  },
+  {
+   "off": 19452,
+   "len": 25,
+   "src": "c64db7e7",
+   "de": "Ärmelloses Kleid"
+  },
+  {
+   "off": 19496,
+   "len": 25,
+   "src": "693f7ab9",
+   "de": "Kleid mit Blumenspitze"
+  },
+  {
+   "off": 19540,
+   "len": 25,
+   "src": "f87c5434",
+   "de": "Aquarell-Trägerkleid"
+  },
+  {
+   "off": 19584,
+   "len": 25,
+   "src": "bd9c340e",
+   "de": "Gestreiftes Stufenkleid"
+  },
+  {
+   "off": 19628,
+   "len": 25,
+   "src": "d0ae2861",
+   "de": "Ärmelloses Rüschenkleid"
+  },
+  {
+   "off": 19672,
+   "len": 25,
+   "src": "cd375995",
+   "de": "Ärmelloses Maxikleid"
+  },
+  {
+   "off": 19716,
+   "len": 25,
+   "src": "8f99db69",
+   "de": "Langes Ethnokleid"
+  },
+  {
+   "off": 19760,
+   "len": 25,
+   "src": "222a9e2a",
+   "de": "Puffärmelkleid"
+  },
+  {
+   "off": 19804,
+   "len": 25,
+   "src": "d059103f",
+   "de": "Spitzenkleid mit Gürtel"
+  },
+  {
+   "off": 19848,
+   "len": 25,
+   "src": "52d914d3",
+   "de": "Lagenlook-Baumwollkleid"
+  },
+  {
+   "off": 19892,
+   "len": 25,
+   "src": "7f09e32d",
+   "de": "Kleid mit Schleife"
+  },
+  {
+   "off": 19936,
+   "len": 25,
+   "src": "eda60c5a",
+   "de": "Puffärmelkleid Blumen"
+  },
+  {
+   "off": 19980,
+   "len": 25,
+   "src": "3e00845d",
+   "de": "Puffärmelkleid Tupfen"
+  },
+  {
+   "off": 20024,
+   "len": 25,
+   "src": "dd627c50",
+   "de": "Puffärmelkleid Rüschen"
+  },
+  {
+   "off": 20068,
+   "len": 25,
+   "src": "e62aa803",
+   "de": "Klassisches Strickkleid"
+  },
+  {
+   "off": 20112,
+   "len": 25,
+   "src": "90169bc1",
+   "de": "Knielanges Trägerkleid"
+  },
+  {
+   "off": 20156,
+   "len": 25,
+   "src": "528ff532",
+   "de": "Knielanges Spitzenkleid"
+  },
+  {
+   "off": 20200,
+   "len": 25,
+   "src": "03c41156",
+   "de": "Langarmkleid tiefes U"
+  },
+  {
+   "off": 20244,
+   "len": 25,
+   "src": "7ce642c3",
+   "de": "Drapiertes Gürtelkleid"
+  },
+  {
+   "off": 20288,
+   "len": 25,
+   "src": "ffd44c74",
+   "de": "Langarmkleid tiefes V"
+  },
+  {
+   "off": 20332,
+   "len": 25,
+   "src": "4b20dad6",
+   "de": "Streublumenkleid langarm"
+  },
+  {
+   "off": 20376,
+   "len": 25,
+   "src": "c44fba4a",
+   "de": "Seiden-Plisseekleid"
+  },
+  {
+   "off": 20420,
+   "len": 25,
+   "src": "615f51cc",
+   "de": "Besticktes Samtkleid"
+  },
+  {
+   "off": 20464,
+   "len": 25,
+   "src": "5a6f7d82",
+   "de": "Kleid mit Flügelärmeln"
+  },
+  {
+   "off": 20508,
+   "len": 25,
+   "src": "9b7080e0",
+   "de": "Besticktes Chiffonkleid"
+  },
+  {
+   "off": 20552,
+   "len": 25,
+   "src": "f9d2fb78",
+   "de": "Streublumen-Kleid"
+  },
+  {
+   "off": 20596,
+   "len": 25,
+   "src": "5455593a",
+   "de": "Grafikprint-Kleid"
+  },
+  {
+   "off": 20640,
+   "len": 25,
+   "src": "ebd5bd8c",
+   "de": "Bandeau-Minikleid"
+  },
+  {
+   "off": 20684,
+   "len": 25,
+   "src": "18634f8f",
+   "de": "Denim-Stufenkleid"
+  },
+  {
+   "off": 20728,
+   "len": 25,
+   "src": "d09b7ce1",
+   "de": "Leo-Minikleid"
+  },
+  {
+   "off": 20772,
+   "len": 25,
+   "src": "35fe2afa",
+   "de": "Bandeaukleid gestreift"
+  },
+  {
+   "off": 20816,
+   "len": 25,
+   "src": "a4380786",
+   "de": "Langes Bandeaukleid"
+  },
+  {
+   "off": 20860,
+   "len": 25,
+   "src": "072dca93",
+   "de": "Baumwoll-Bandeaukleid"
+  },
+  {
+   "off": 20904,
+   "len": 25,
+   "src": "4bca697f",
+   "de": "Bandeau-Maxi mit Rüschen"
+  },
+  {
+   "off": 20948,
+   "len": 25,
+   "src": "9a42a5c8",
+   "de": "Chiffon-Maxi geblümt"
+  },
+  {
+   "off": 20992,
+   "len": 25,
+   "src": "027d9bac",
+   "de": "Neckholder-Minikleid"
+  },
+  {
+   "off": 21036,
+   "len": 25,
+   "src": "238360c8",
+   "de": "Resort-Minikleid"
+  },
+  {
+   "off": 21080,
+   "len": 25,
+   "src": "ac986136",
+   "de": "Chiffonkleid mit Perlen"
+  },
+  {
+   "off": 21124,
+   "len": 25,
+   "src": "2b020fa0",
+   "de": "One-Shoulder-Mini"
+  },
+  {
+   "off": 21168,
+   "len": 25,
+   "src": "ad21a34d",
+   "de": "Arabesken-Minikleid"
+  },
+  {
+   "off": 21212,
+   "len": 25,
+   "src": "23388abf",
+   "de": "One-Shoulder-Kleid"
+  },
+  {
+   "off": 21256,
+   "len": 25,
+   "src": "85ff3157",
+   "de": "One-Shoulder geblümt"
+  },
+  {
+   "off": 21300,
+   "len": 25,
+   "src": "a09100b1",
+   "de": "Metallic-Etuikleid"
+  },
+  {
+   "off": 21344,
+   "len": 25,
+   "src": "1379c6f0",
+   "de": "3/4-Arm-Kleid tiefes U"
+  },
+  {
+   "off": 21388,
+   "len": 25,
+   "src": "f4766181",
+   "de": "3/4-Arm-Kleid Tupfen"
+  },
+  {
+   "off": 21432,
+   "len": 25,
+   "src": "48133d2b",
+   "de": "Dalmatiner-Kleid"
+  },
+  {
+   "off": 21476,
+   "len": 25,
+   "src": "88e119f2",
+   "de": "Minikleid tiefes V"
+  },
+  {
+   "off": 21520,
+   "len": 25,
+   "src": "bc4ee6a9",
+   "de": "Mini mit Schrägstreifen"
+  },
+  {
+   "off": 21564,
+   "len": 25,
+   "src": "897f1497",
+   "de": "Mini mit Schleife vorn"
+  },
+  {
+   "off": 21608,
+   "len": 25,
+   "src": "0d599642",
+   "de": "V-Kurzarmkleid"
+  },
+  {
+   "off": 21652,
+   "len": 25,
+   "src": "cf81dff2",
+   "de": "Kurzarm-Gürtelkleid"
+  },
+  {
+   "off": 21696,
+   "len": 25,
+   "src": "1c2d2fe2",
+   "de": "Kittel der Hori-Klinik"
+  },
+  {
+   "off": 21740,
+   "len": 25,
+   "src": "d17aa34c",
+   "de": "Rundkragen-Hemdkleid"
+  },
+  {
+   "off": 21784,
+   "len": 25,
+   "src": "e09784d3",
+   "de": "Rüschen-Hemdblusenkleid"
+  },
+  {
+   "off": 21828,
+   "len": 25,
+   "src": "2b2ba7af",
+   "de": "Kleid mit Metallic-Büste"
+  },
+  {
+   "off": 21872,
+   "len": 25,
+   "src": "8019c4ac",
+   "de": "Farbkleid mit Blüte"
+  },
+  {
+   "off": 21916,
+   "len": 25,
+   "src": "c4d7eb7e",
+   "de": "Zweifarb-Spitzenkleid"
+  },
+  {
+   "off": 21960,
+   "len": 25,
+   "src": "10d5af62",
+   "de": "Satinkleid mit Trägern"
+  },
+  {
+   "off": 22004,
+   "len": 25,
+   "src": "f5410bc4",
+   "de": "Strasskleid"
+  },
+  {
+   "off": 22048,
+   "len": 25,
+   "src": "fc6aef65",
+   "de": "Seidensatin-Rüschenkleid"
+  },
+  {
+   "off": 22092,
+   "len": 25,
+   "src": "1b3baa58",
+   "de": "Paillettenkleid"
+  },
+  {
+   "off": 22136,
+   "len": 25,
+   "src": "e0695cbf",
+   "de": "Lamé-Fransenkleid lang"
+  },
+  {
+   "off": 22180,
+   "len": 25,
+   "src": "6177dd90",
+   "de": "Schlichtes Prinzesskleid"
+  },
+  {
+   "off": 22224,
+   "len": 25,
+   "src": "fdcd169e",
+   "de": "Bestickte Prinzessrobe"
+  },
+  {
+   "off": 22268,
+   "len": 25,
+   "src": "af31fb47",
+   "de": "Glamourkleid"
+  },
+  {
+   "off": 22312,
+   "len": 25,
+   "src": "2d326cf1",
+   "de": "Hundsrosen-Kleid"
+  },
+  {
+   "off": 22356,
+   "len": 25,
+   "src": "10cd0199",
+   "de": "Stufen-Minikleid"
+  },
+  {
+   "off": 22400,
+   "len": 25,
+   "src": "8c621aea",
+   "de": "Tüll-Minikleid"
+  },
+  {
+   "off": 22444,
+   "len": 25,
+   "src": "b27ada29",
+   "de": "Pailletten-Minikleid"
+  },
+  {
+   "off": 22488,
+   "len": 25,
+   "src": "ed1634ce",
+   "de": "Juwelenkleid Spitzensaum"
+  },
+  {
+   "off": 22532,
+   "len": 25,
+   "src": "0a82e192",
+   "de": "Seiden-Plisseemini"
+  },
+  {
+   "off": 22576,
+   "len": 25,
+   "src": "f3ca84a9",
+   "de": "Seidenkleid mit Juwelen"
+  },
+  {
+   "off": 22620,
+   "len": 25,
+   "src": "7d9947e1",
+   "de": "Langes Perlenkleid"
+  },
+  {
+   "off": 22664,
+   "len": 25,
+   "src": "55071667",
+   "de": "Verziertes Maxikleid"
+  },
+  {
+   "off": 22708,
+   "len": 25,
+   "src": "667ad580",
+   "de": "Meerjungfrau mit Rüschen"
+  },
+  {
+   "off": 22752,
+   "len": 25,
+   "src": "09b50608",
+   "de": "Schmales Blumenkleid"
+  },
+  {
+   "off": 22796,
+   "len": 25,
+   "src": "81780ffd",
+   "de": "Drapiertes Maxikleid"
+  },
+  {
+   "off": 22840,
+   "len": 25,
+   "src": "7c7d2ca4",
+   "de": "Leo-Minikleid"
+  },
+  {
+   "off": 22884,
+   "len": 25,
+   "src": "3f83a7a9",
+   "de": "Kleid mit Blütenschmuck"
+  },
+  {
+   "off": 22928,
+   "len": 25,
+   "src": "c810019e",
+   "de": "Bustier-Chiffonkleid"
+  },
+  {
+   "off": 22972,
+   "len": 25,
+   "src": "94fa1f6b",
+   "de": "Schneeflocken-Minikleid"
+  },
+  {
+   "off": 23016,
+   "len": 25,
+   "src": "e895e051",
+   "de": "Schlichtes Minikleid"
+  },
+  {
+   "off": 23060,
+   "len": 25,
+   "src": "720790c9",
+   "de": "Spitzen-Minikleid"
+  },
+  {
+   "off": 23104,
+   "len": 25,
+   "src": "4c8d756e",
+   "de": "Perlenkleid mit Schleife"
+  },
+  {
+   "off": 23148,
+   "len": 25,
+   "src": "98fbc678",
+   "de": "Gothic-Lolita-Kleid"
+  },
+  {
+   "off": 23192,
+   "len": 25,
+   "src": "0a8c623a",
+   "de": "Kurze Latzhose"
+  },
+  {
+   "off": 23236,
+   "len": 25,
+   "src": "f796c339",
+   "de": "Nadelstreifen-Latzhose"
+  },
+  {
+   "off": 23280,
+   "len": 25,
+   "src": "f420859e",
+   "de": "Rüschen-Latzhose"
+  },
+  {
+   "off": 23324,
+   "len": 25,
+   "src": "4b2006f6",
+   "de": "Asia-Latzhose"
+  },
+  {
+   "off": 23368,
+   "len": 25,
+   "src": "8359cae5",
+   "de": "Seidenweiche Latzhose"
+  },
+  {
+   "off": 23412,
+   "len": 25,
+   "src": "a0d49902",
+   "de": "Schlichte lange Latzhose"
+  },
+  {
+   "off": 23456,
+   "len": 25,
+   "src": "c81c0e19",
+   "de": "Lange Baumwoll-Latzhose"
+  },
+  {
+   "off": 23500,
+   "len": 25,
+   "src": "9bdb87ae",
+   "de": "3/4-Träger-Latzhose"
+  },
+  {
+   "off": 23544,
+   "len": 25,
+   "src": "63da04e6",
+   "de": "Latzhose mit Schleife"
+  },
+  {
+   "off": 23588,
+   "len": 25,
+   "src": "cd9d7893",
+   "de": "3/4-Latzhose aus Seide"
+  },
+  {
+   "off": 23632,
+   "len": 25,
+   "src": "6ee3241f",
+   "de": "Latzhose mit Spitze"
+  },
+  {
+   "off": 23676,
+   "len": 25,
+   "src": "e5165939",
+   "de": "Edle Lamé-Latzhose"
+  },
+  {
+   "off": 23720,
+   "len": 25,
+   "src": "7a958f04",
+   "de": "Kunststoffbrille"
+  },
+  {
+   "off": 23764,
+   "len": 25,
+   "src": "40829c64",
+   "de": "Große Sonnenbrille"
+  },
+  {
+   "off": 23808,
+   "len": 25,
+   "src": "d22ff18a",
+   "de": "Creolen"
+  },
+  {
+   "off": 23852,
+   "len": 25,
+   "src": "2495aa1e",
+   "de": "Diamant-Ohrbogen"
+  },
+  {
+   "off": 23896,
+   "len": 25,
+   "src": "d2125f28",
+   "de": "Elegante Ohrringe"
+  },
+  {
+   "off": 23940,
+   "len": 25,
+   "src": "12ea87e5",
+   "de": "Ohrenschützer"
+  },
+  {
+   "off": 23984,
+   "len": 25,
+   "src": "b90402b9",
+   "de": "Bermudas"
+  },
+  {
+   "off": 24028,
+   "len": 25,
+   "src": "0b541a31",
+   "de": "Rosenkleid"
+  },
+  {
+   "off": 24072,
+   "len": 25,
+   "src": "08599106",
+   "de": "Partyhütchen"
+  },
+  {
+   "off": 24116,
+   "len": 25,
+   "src": "0d0d3664",
+   "de": "Partymaske"
+  },
+  {
+   "off": 24160,
+   "len": 25,
+   "src": "845ebf3e",
+   "de": "Lässige Sneaker"
+  },
+  {
+   "off": 24204,
+   "len": 25,
+   "src": "210101c3",
+   "de": "Einreihiger Choker"
+  },
+  {
+   "off": 24248,
+   "len": 25,
+   "src": "4b01b27e",
+   "de": "Zweireihiger Choker"
+  },
+  {
+   "off": 24292,
+   "len": 25,
+   "src": "694600e9",
+   "de": "Jins T-Shirt"
+  },
+  {
+   "off": 24336,
+   "len": 25,
+   "src": "6f2f92f3",
+   "de": "Perlenohrringe"
+  },
+  {
+   "off": 24380,
+   "len": 25,
+   "src": "d6737e76",
+   "de": "Rosen-Meerjungfraukleid"
+  },
+  {
+   "off": 24424,
+   "len": 25,
+   "src": "e4cc1bc6",
+   "de": "Runde Schleifennadeln"
+  },
+  {
+   "off": 24468,
+   "len": 25,
+   "src": "60b9a168",
+   "de": "Bobbys Bluse"
+  },
+  {
+   "off": 24512,
+   "len": 25,
+   "src": "b1e5afd8",
+   "de": "Bobbys Jacke"
+  },
+  {
+   "off": 24556,
+   "len": 25,
+   "src": "c015e8c8",
+   "de": "Bobbys Hose"
+  },
+  {
+   "off": 24600,
+   "len": 25,
+   "src": "2a4f5cc6",
+   "de": "Bobbys Hut"
+  }
+ ]
+}

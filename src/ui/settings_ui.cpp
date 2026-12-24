@@ -323,10 +323,10 @@ SettingsResult draw_controls_tab(SettingsContext& ctx) {
 }
 
 SettingsResult draw_language_tab(SettingsContext& ctx) {
-    ImGui::TextWrapped("English and Italian are this port's own translations, made from your dump; Japanese is the original game. Changing it sets the game up again in that language.");
+    ImGui::TextWrapped("The translations are this port's own, made from your dump; Japanese is the original game. Changing it sets the game up again in that language.");
 
     int sel = static_cast<int>(ctx.cfg->game.variant);
-    if (ImGui::Combo("Game language", &sel, "English\0Italiano\0Japanese (original)\0"))
+    if (ImGui::Combo("Game language", &sel, [](void*, int i) { return kVariantNames[i].name; }, nullptr, kVariantCount))
         return set_game_variant(ctx, static_cast<GameVariant>(sel));
 
     return SettingsResult::None;
@@ -340,7 +340,7 @@ void draw_system_tab(const SettingsContext& ctx) {
 
 void draw_about_tab(const SettingsContext& ctx) {
     ImGui::TextWrapped("FabStyle port — MIT License. Runs with the Zakuro emulator by fearkov (MIT). Not affiliated with the rights holders. No game data included.");
-    ImGui::TextWrapped("English and Italian translations: this port's own, written for it and built from your dump at setup.");
+    ImGui::TextWrapped("Translations: this port's own, written for it and built from your dump at setup.");
     ImGui::Separator();
     ImGui::TextUnformatted("Third-party notices");
     const std::string notices = third_party_text(ctx.notices_dir);

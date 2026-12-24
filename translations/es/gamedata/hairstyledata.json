@@ -1,0 +1,251 @@
+{
+ "file": "hairstyledata.bin",
+ "fields": [
+  {
+   "off": 4,
+   "len": 25,
+   "src": "8bbaaa73",
+   "es": "Recogido pulido"
+  },
+  {
+   "off": 42,
+   "len": 25,
+   "src": "3c2f5f42",
+   "es": "Liso casual"
+  },
+  {
+   "off": 80,
+   "len": 25,
+   "src": "b8a1ca73",
+   "es": "Muy corto"
+  },
+  {
+   "off": 118,
+   "len": 25,
+   "src": "9ac5ef2c",
+   "es": "Corto ceñido"
+  },
+  {
+   "off": 156,
+   "len": 25,
+   "src": "c57c7780",
+   "es": "Bob suave y mullido"
+  },
+  {
+   "off": 194,
+   "len": 25,
+   "src": "4dc6956a",
+   "es": "Corte champiñón"
+  },
+  {
+   "off": 232,
+   "len": 25,
+   "src": "07a7fe06",
+   "es": "Corto puntas fuera"
+  },
+  {
+   "off": 270,
+   "len": 25,
+   "src": "c809220d",
+   "es": "Corto con aire"
+  },
+  {
+   "off": 308,
+   "len": 25,
+   "src": "cf47498b",
+   "es": "Bob liso en ángulo"
+  },
+  {
+   "off": 346,
+   "len": 25,
+   "src": "a65b9686",
+   "es": "Tupé mono"
+  },
+  {
+   "off": 384,
+   "len": 25,
+   "src": "83ea5340",
+   "es": "Bob casual"
+  },
+  {
+   "off": 422,
+   "len": 25,
+   "src": "99b4971d",
+   "es": "Bob dulce"
+  },
+  {
+   "off": 460,
+   "len": 25,
+   "src": "7426da09",
+   "es": "Corto hacia atrás"
+  },
+  {
+   "off": 498,
+   "len": 25,
+   "src": "e7d2e0d3",
+   "es": "Media melena lisa"
+  },
+  {
+   "off": 536,
+   "len": 25,
+   "src": "8501b29c",
+   "es": "Media melena casual"
+  },
+  {
+   "off": 574,
+   "len": 25,
+   "src": "832f0d63",
+   "es": "Rizos glamurosos"
+  },
+  {
+   "off": 612,
+   "len": 25,
+   "src": "aa59e228",
+   "es": "Liso a capas"
+  },
+  {
+   "off": 650,
+   "len": 25,
+   "src": "7a4e3d57",
+   "es": "Ondas clásicas"
+  },
+  {
+   "off": 688,
+   "len": 25,
+   "src": "360bf62b",
+   "es": "Wolf cut desfilado"
+  },
+  {
+   "off": 726,
+   "len": 25,
+   "src": "51b53a19",
+   "es": "Permanente en espiral"
+  },
+  {
+   "off": 764,
+   "len": 25,
+   "src": "43eb35a8",
+   "es": "Coleta, flequillo trenza"
+  },
+  {
+   "off": 802,
+   "len": 25,
+   "src": "b4f1c766",
+   "es": "Liso sencillo"
+  },
+  {
+   "off": 840,
+   "len": 25,
+   "src": "8711bf17",
+   "es": "Liso asiático"
+  },
+  {
+   "off": 878,
+   "len": 25,
+   "src": "440ef8b5",
+   "es": "Liso pegado"
+  },
+  {
+   "off": 916,
+   "len": 25,
+   "src": "6bbc3f5f",
+   "es": "Liso natural"
+  },
+  {
+   "off": 954,
+   "len": 25,
+   "src": "24935c5b",
+   "es": "Rizos abundantes"
+  },
+  {
+   "off": 992,
+   "len": 25,
+   "src": "c86a5845",
+   "es": "Ondas de muñeca"
+  },
+  {
+   "off": 1030,
+   "len": 25,
+   "src": "675b0da4",
+   "es": "Ondas abundantes"
+  },
+  {
+   "off": 1068,
+   "len": 25,
+   "src": "6e6306d2",
+   "es": "Permanente mixta"
+  },
+  {
+   "off": 1106,
+   "len": 25,
+   "src": "da608aa3",
+   "es": "Moño grande"
+  },
+  {
+   "off": 1144,
+   "len": 25,
+   "src": "227279f8",
+   "es": "Moño lateral"
+  },
+  {
+   "off": 1182,
+   "len": 25,
+   "src": "92187487",
+   "es": "Recogido de noche"
+  },
+  {
+   "off": 1220,
+   "len": 25,
+   "src": "f05e34cc",
+   "es": "Peinado alto"
+  },
+  {
+   "off": 1258,
+   "len": 25,
+   "src": "a2a728d5",
+   "es": "Semirrecogido"
+  },
+  {
+   "off": 1296,
+   "len": 25,
+   "src": "55bf9218",
+   "es": "Recogido lateral suelto"
+  },
+  {
+   "off": 1334,
+   "len": 25,
+   "src": "1050ad14",
+   "es": "Coleta"
+  },
+  {
+   "off": 1372,
+   "len": 25,
+   "src": "145c687d",
+   "es": "Dos coletas sueltas"
+  },
+  {
+   "off": 1410,
+   "len": 25,
+   "src": "2f1c1b7c",
+   "es": "Coleta lateral"
+  },
+  {
+   "off": 1448,
+   "len": 25,
+   "src": "0491b5ef",
+   "es": "Afro"
+  },
+  {
+   "off": 1486,
+   "len": 25,
+   "src": "8992b704",
+   "es": "Coleta trenzada"
+  },
+  {
+   "off": 1524,
+   "len": 25,
+   "src": "5897ff5d",
+   "es": "Solo Midori"
+  }
+ ]
+}

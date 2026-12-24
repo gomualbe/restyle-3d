@@ -1,0 +1,53 @@
+{
+ "file": "skincolordata.bin",
+ "fields": [
+  {
+   "off": 4,
+   "len": 25,
+   "src": "1f37320f",
+   "pt": "Bege claro"
+  },
+  {
+   "off": 42,
+   "len": 25,
+   "src": "050f11b8",
+   "pt": "Bege natural"
+  },
+  {
+   "off": 80,
+   "len": 25,
+   "src": "17c77428",
+   "pt": "Bege"
+  },
+  {
+   "off": 118,
+   "len": 25,
+   "src": "159f80c4",
+   "pt": "Ocre quente"
+  },
+  {
+   "off": 156,
+   "len": 25,
+   "src": "a3a5c4d1",
+   "pt": "Ocre médio"
+  },
+  {
+   "off": 194,
+   "len": 25,
+   "src": "24227d73",
+   "pt": "Ocre escuro"
+  },
+  {
+   "off": 232,
+   "len": 25,
+   "src": "5a3e65bd",
+   "pt": "Rosa natural"
+  },
+  {
+   "off": 270,
+   "len": 25,
+   "src": "f56e4d4d",
+   "pt": "Verde quente"
+  }
+ ]
+}

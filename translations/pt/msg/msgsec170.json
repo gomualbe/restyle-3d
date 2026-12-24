@@ -1,0 +1,465 @@
+{
+ "file": "msgsec170.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "93a271c1",
+   "pt": "Special Service Lv4_Ellie 1st{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "07fc768d",
+   "pt": "Valeu, eu volto!{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "ef58b0e7",
+   "pt": "Não preciso do\nque já tenho...{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "9138e126",
+   "pt": "Não é bem a\nminha cara...{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "923f657c",
+   "pt": "Special Service Lv4_Ellie 2nd{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "1df01336",
+   "pt": "Amei.{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "0f5ee1f5",
+   "pt": "Já tenho um...\nVou passar.{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "18c3a648",
+   "pt": "Hum... Esse não é\npra mim, vou passar.{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "a57f0c44",
+   "pt": "Special Service Lv4_Ellie 3rd{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "1d12edf8",
+   "pt": "É, seu gosto é\nmesmo o melhor.{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "ef58b0e7",
+   "pt": "Não preciso do\nque já tenho...{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "36c57513",
+   "pt": "Não é a minha...{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "013d99a5",
+   "pt": "Special Service Lv4_Sonia 1st{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "86976527",
+   "pt": "Vai ser um encontrão!{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "16d2e096",
+   "pt": "...Igual ao meu, né?\nHoje vou passar.{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "f8dc7be5",
+   "pt": "...Não me cai bem, né?\nHoje vou passar.{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "ee6fb09c",
+   "pt": "Special Service Lv4_Sonia 2nd{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "cd28458c",
+   "pt": "Ooh, que visual\nlindo.{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "d9c0d514",
+   "pt": "...Igual ao meu, né?\nVou ver em outro lugar.{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "9672d3ad",
+   "pt": "Não é ruim, mas...\nVou ver em outro lugar.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "f97091b3",
+   "pt": "Special Service Lv4_Maria 1st{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "e0bd3128",
+   "pt": "Então vou levar.{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "dcafa17c",
+   "pt": "Hum, eu queria\nlevar, mas já tenho\neste...{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "d809377c",
+   "pt": "Hum, eu queria\nlevar, mas não\né pra mim...{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "cfeaa244",
+   "pt": "Papai disse pra eu\nlevar só uma coisa...{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "ea180c80",
+   "pt": "A esposa vem de\nKyoto, então ele\nme deu uma grana...{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "aa6f6710",
+   "pt": "Papai me pôs numa\nsuíte de hotel até\na oficial ir embora.{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "e9240947",
+   "pt": "Eu volto!{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "63d1029c",
+   "pt": "Special Service Lv4_Maria 2nd{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "01ffff68",
+   "pt": "Papai vai\nadorar!{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "dcafa17c",
+   "pt": "Hum, eu queria\nlevar, mas já tenho\neste...{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "87bc828d",
+   "pt": "Vou passar...{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "485e5a36",
+   "pt": "Special Service Lv4_Cathy 1st{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "a3ebbcbb",
+   "pt": "Que lindo!{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "6052e789",
+   "pt": "Já tenho esse.{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "ab2c71e2",
+   "pt": "Hã... Isso é meio\nincômodo.{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "0d7d158c",
+   "pt": "Special Service Lv4_Cathy 2nd{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "2044bad3",
+   "pt": "Que mudança!\nVocê é demais!{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "6052e789",
+   "pt": "Já tenho esse.{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "6b58bb1b",
+   "pt": "Nada a ver\ncomigo!{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "844d60bd",
+   "pt": "Special Service Lv4_Rei 1st{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "fc4edef4",
+   "pt": "Hum, é chato dizer...\nficou apertado.{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "7fb4b612",
+   "pt": "Vou pegar outro número.{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "cad1bf84",
+   "pt": "Sim, por favor.{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "cb0b6ef0",
+   "pt": "Um número maior serve?{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "828052f3",
+   "pt": "Aff...\nTô gorda, né?{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "929098c4",
+   "pt": "A cliente vestiu\numa peça de outro\ntamanho.{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "1f6efac9",
+   "pt": "Sim, este tamanho ficou\nperfeito, vou levar.{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "b551c4ef",
+   "pt": "Este... é igual\na um que tenho.\nVou passar.{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "910d10f1",
+   "pt": "Sei não,\nvou passar.{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "fa780aef",
+   "pt": "Special Service Lv4_Rei 2nd{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "28564211",
+   "pt": "Obrigada,\ngostei deste!{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "4ab407cf",
+   "pt": "Este... é igual\na um que tenho?\nVou passar.{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "d8fed282",
+   "pt": "Não quero.{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "889f27f4",
+   "pt": "Special Service Lv4_Haruka 1st{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "a7f1f9b6",
+   "pt": "Ah, que lindo!{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "d4428cea",
+   "pt": "Boa, acho que dá\npra chegar às 4.\nEu volto.{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "5c31c807",
+   "pt": "Igual ao meu.{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "b5a077e2",
+   "pt": "Esse não.{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "7a0f6233",
+   "pt": "Special Service Lv4_Haruka 2nd{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "81fbf70f",
+   "pt": "Legal.\nLevo.{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "5c31c807",
+   "pt": "Igual ao meu.{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "aec73fdf",
+   "pt": "Sem ganho hoje,\nvolto ao trampo.{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "435d6350",
+   "pt": "Special Service Lv4_Kyoko 1st{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "5b475a01",
+   "pt": "Ótimo!\nAnsiosa pela viagem!{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "289abc11",
+   "pt": "Já tenho esse,\nentão vou passar.{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "694dac52",
+   "pt": "Vou passar...{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "1c7a0b03",
+   "pt": "Special Service Lv4_Kyoko 2nd{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "0526cba9",
+   "pt": "Agora tá tudo pronto!{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "c3abb735",
+   "pt": "Já tenho esse, então\nvou ver em outro lugar.{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "5d2c6002",
+   "pt": "Melhor eu ver mais\nlojas, acho...{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "711194df",
+   "pt": "Special Service Lv4_Sachiko 1st{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "94ca1101",
+   "pt": "Loja bem sortida.{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "aa1d6f91",
+   "pt": "Já tenho...\nVou ter que passar.{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "e4431d10",
+   "pt": "Vou passar.{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "4b0b5959",
+   "pt": "Então até mais.\nFoi bom ver %s\ntrabalhando.{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "c74b0fa1",
+   "pt": "Special Service Lv4_Sachiko 2nd{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "bb24f0d2",
+   "pt": "Só a sua loja acha\nalgo que me deixa\nsatisfeita.{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "aa1d6f91",
+   "pt": "Já tenho...\nVou ter que passar.{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "e4431d10",
+   "pt": "Vou passar.{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "ed64f0a1",
+   "pt": "Special Service Lv4_Lisa 1st{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "cb371e43",
+   "pt": "Ótimo pra\ntorcer!{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "bc61b545",
+   "pt": "Já tenho um assim?\nNão preciso.{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "f19301ab",
+   "pt": "Não preciso.{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "55a8fd65",
+   "pt": "Special Service Lv4_Lisa 2nd{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "c4e8e6e6",
+   "pt": "Sim, escolheu\num bom.\nObrigada.{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "bc61b545",
+   "pt": "Já tenho um assim?\nNão preciso.{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "0a7cf925",
+   "pt": "Parece cafona.{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "9af3d9f3",
+   "pt": "Special Service Lv4_Akiho 2nd{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "61d65163",
+   "pt": "Que lindo,\nmuito obrigada.{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "16b1f15f",
+   "pt": "Hum... Igual ao meu,\nentão vou ver em\noutras lojas.{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "570086bf",
+   "pt": "Hum...\nVou ver em\noutras lojas.{05}{05}{05}"
+  }
+ ]
+}

@@ -1,0 +1,3365 @@
+{
+ "file": "designdata.bin",
+ "fields": [
+  {
+   "off": 4,
+   "len": 25,
+   "src": "0e79f061",
+   "pt": "Manga longa gola U"
+  },
+  {
+   "off": 48,
+   "len": 25,
+   "src": "4a7540a4",
+   "pt": "Manga longa com colar"
+  },
+  {
+   "off": 92,
+   "len": 25,
+   "src": "faae0168",
+   "pt": "Manga longa com letras"
+  },
+  {
+   "off": 136,
+   "len": 25,
+   "src": "fcb4b377",
+   "pt": "Manga longa floral"
+  },
+  {
+   "off": 180,
+   "len": 25,
+   "src": "8013a6db",
+   "pt": "Camiseta gola U simples"
+  },
+  {
+   "off": 224,
+   "len": 25,
+   "src": "7bc07b0f",
+   "pt": "Camiseta de estrelas"
+  },
+  {
+   "off": 268,
+   "len": 25,
+   "src": "1e8f438f",
+   "pt": "Camiseta de personagem"
+  },
+  {
+   "off": 312,
+   "len": 25,
+   "src": "a49cd4c8",
+   "pt": "Camiseta pintada"
+  },
+  {
+   "off": 356,
+   "len": 25,
+   "src": "e932481d",
+   "pt": "Camiseta de paetê"
+  },
+  {
+   "off": 400,
+   "len": 25,
+   "src": "2309775d",
+   "pt": "Blusa de angorá"
+  },
+  {
+   "off": 444,
+   "len": 25,
+   "src": "f0c6685e",
+   "pt": "Camiseta flor grande"
+  },
+  {
+   "off": 488,
+   "len": 25,
+   "src": "bc990a3a",
+   "pt": "Camiseta gola V simples"
+  },
+  {
+   "off": 532,
+   "len": 25,
+   "src": "99563627",
+   "pt": "Camiseta aquarela"
+  },
+  {
+   "off": 576,
+   "len": 25,
+   "src": "03323fc6",
+   "pt": "Camiseta laço listrada"
+  },
+  {
+   "off": 620,
+   "len": 25,
+   "src": "27c7e8cb",
+   "pt": "Gola alta sem mangas"
+  },
+  {
+   "off": 664,
+   "len": 25,
+   "src": "f6d03b58",
+   "pt": "Tricô alto sem mangas"
+  },
+  {
+   "off": 708,
+   "len": 25,
+   "src": "1e6d0c32",
+   "pt": "Gola alta com miçangas"
+  },
+  {
+   "off": 752,
+   "len": 25,
+   "src": "8da67149",
+   "pt": "Gola alta étnica"
+  },
+  {
+   "off": 796,
+   "len": 25,
+   "src": "2e88b75f",
+   "pt": "Segunda pele gola alta"
+  },
+  {
+   "off": 840,
+   "len": 25,
+   "src": "2004bf10",
+   "pt": "Manga longa gola canoa"
+  },
+  {
+   "off": 884,
+   "len": 25,
+   "src": "2623cd25",
+   "pt": "Gola canoa étnica"
+  },
+  {
+   "off": 928,
+   "len": 25,
+   "src": "1a0ccf30",
+   "pt": "Camiseta gola canoa"
+  },
+  {
+   "off": 972,
+   "len": 25,
+   "src": "ebdc670f",
+   "pt": "Listrada manga 3/4"
+  },
+  {
+   "off": 1016,
+   "len": 25,
+   "src": "a16b439c",
+   "pt": "Camiseta logo manga 3/4"
+  },
+  {
+   "off": 1060,
+   "len": 25,
+   "src": "a6367d23",
+   "pt": "Manga longa U profundo"
+  },
+  {
+   "off": 1104,
+   "len": 25,
+   "src": "e2ad578e",
+   "pt": "Manga longa listra fina"
+  },
+  {
+   "off": 1148,
+   "len": 25,
+   "src": "e1b78465",
+   "pt": "Blusa estampa vintage"
+  },
+  {
+   "off": 1192,
+   "len": 25,
+   "src": "2b68cf7a",
+   "pt": "Malha de oncinha"
+  },
+  {
+   "off": 1236,
+   "len": 25,
+   "src": "04dc7703",
+   "pt": "Regata de alcinha básica"
+  },
+  {
+   "off": 1280,
+   "len": 25,
+   "src": "f2ac9875",
+   "pt": "Regata alcinha de renda"
+  },
+  {
+   "off": 1324,
+   "len": 25,
+   "src": "bb53d1d2",
+   "pt": "Alcinha floral miúdo"
+  },
+  {
+   "off": 1368,
+   "len": 25,
+   "src": "fb3aabad",
+   "pt": "Regata alcinha de tela"
+  },
+  {
+   "off": 1412,
+   "len": 25,
+   "src": "27a35646",
+   "pt": "Alcinha de paetê"
+  },
+  {
+   "off": 1456,
+   "len": 25,
+   "src": "45286afb",
+   "pt": "Regata alcinha gola V"
+  },
+  {
+   "off": 1500,
+   "len": 25,
+   "src": "007272cc",
+   "pt": "Alcinha de strass"
+  },
+  {
+   "off": 1544,
+   "len": 25,
+   "src": "605057ee",
+   "pt": "Alcinha paisley colorida"
+  },
+  {
+   "off": 1588,
+   "len": 25,
+   "src": "77466146",
+   "pt": "Alcinha jeans amarrada"
+  },
+  {
+   "off": 1632,
+   "len": 25,
+   "src": "9bbe91d6",
+   "pt": "Alcinha chiffon babados"
+  },
+  {
+   "off": 1676,
+   "len": 25,
+   "src": "95ead4c1",
+   "pt": "Alcinha estilo corselet"
+  },
+  {
+   "off": 1720,
+   "len": 25,
+   "src": "c3c9f463",
+   "pt": "Alcinha frente única"
+  },
+  {
+   "off": 1764,
+   "len": 25,
+   "src": "200952c5",
+   "pt": "Frente única geométrica"
+  },
+  {
+   "off": 1808,
+   "len": 25,
+   "src": "71d864a8",
+   "pt": "Alcinha miçanga metálica"
+  },
+  {
+   "off": 1852,
+   "len": 25,
+   "src": "087e7978",
+   "pt": "Frente única étnica"
+  },
+  {
+   "off": 1896,
+   "len": 25,
+   "src": "be87ba82",
+   "pt": "Alcinha animal print"
+  },
+  {
+   "off": 1940,
+   "len": 25,
+   "src": "c7d8e81e",
+   "pt": "Camisa de colarinho"
+  },
+  {
+   "off": 1984,
+   "len": 25,
+   "src": "7c733b0c",
+   "pt": "Camisa listrada"
+  },
+  {
+   "off": 2028,
+   "len": 25,
+   "src": "3a770da8",
+   "pt": "Camisa listrada babados"
+  },
+  {
+   "off": 2072,
+   "len": 25,
+   "src": "8de187e9",
+   "pt": "Camisa xadrez"
+  },
+  {
+   "off": 2116,
+   "len": 25,
+   "src": "dfeaf440",
+   "pt": "Camisa simples curta"
+  },
+  {
+   "off": 2160,
+   "len": 25,
+   "src": "cb494f78",
+   "pt": "Camisa curta de babados"
+  },
+  {
+   "off": 2204,
+   "len": 25,
+   "src": "39a81c70",
+   "pt": "Camisa curta de resort"
+  },
+  {
+   "off": 2248,
+   "len": 25,
+   "src": "e29a2ace",
+   "pt": "Polo simples"
+  },
+  {
+   "off": 2292,
+   "len": 25,
+   "src": "642779b7",
+   "pt": "Regata simples"
+  },
+  {
+   "off": 2336,
+   "len": 25,
+   "src": "130155d5",
+   "pt": "Regata listrada"
+  },
+  {
+   "off": 2380,
+   "len": 25,
+   "src": "c2fec52e",
+   "pt": "Regata listrada renda"
+  },
+  {
+   "off": 2424,
+   "len": 25,
+   "src": "71663fbd",
+   "pt": "Regata toda de paetê"
+  },
+  {
+   "off": 2468,
+   "len": 25,
+   "src": "1f1e3f35",
+   "pt": "Blusa lisa manga longa"
+  },
+  {
+   "off": 2512,
+   "len": 25,
+   "src": "911f2271",
+   "pt": "Blusa de poá com babados"
+  },
+  {
+   "off": 2556,
+   "len": 25,
+   "src": "22d5e319",
+   "pt": "Manga bufante longa"
+  },
+  {
+   "off": 2600,
+   "len": 25,
+   "src": "9129b19f",
+   "pt": "Mode manga bufante longa"
+  },
+  {
+   "off": 2644,
+   "len": 25,
+   "src": "ab91ac6d",
+   "pt": "Blusa manga bufante"
+  },
+  {
+   "off": 2688,
+   "len": 25,
+   "src": "ba6a3a96",
+   "pt": "Bufante com fitinha"
+  },
+  {
+   "off": 2732,
+   "len": 25,
+   "src": "98fde3b9",
+   "pt": "Bufante floral miúdo"
+  },
+  {
+   "off": 2776,
+   "len": 25,
+   "src": "f3b78d24",
+   "pt": "Bufante rendada"
+  },
+  {
+   "off": 2820,
+   "len": 25,
+   "src": "f9a359a4",
+   "pt": "Bufante de chiffon"
+  },
+  {
+   "off": 2864,
+   "len": 25,
+   "src": "f856cad3",
+   "pt": "Bustiê simples"
+  },
+  {
+   "off": 2908,
+   "len": 25,
+   "src": "6ca3d5bd",
+   "pt": "Bustiê de renda"
+  },
+  {
+   "off": 2952,
+   "len": 25,
+   "src": "6bee786f",
+   "pt": "Bustiê metalizado"
+  },
+  {
+   "off": 2996,
+   "len": 25,
+   "src": "da9b5ff3",
+   "pt": "Bustiê feminino"
+  },
+  {
+   "off": 3040,
+   "len": 25,
+   "src": "19048b68",
+   "pt": "Bustiê renda bicolor"
+  },
+  {
+   "off": 3084,
+   "len": 25,
+   "src": "9b37e05d",
+   "pt": "Bustiê de renda floral"
+  },
+  {
+   "off": 3128,
+   "len": 25,
+   "src": "0a4c44f5",
+   "pt": "Bustiê de paetê"
+  },
+  {
+   "off": 3172,
+   "len": 25,
+   "src": "317a2cbb",
+   "pt": "Blusa ombro a ombro"
+  },
+  {
+   "off": 3216,
+   "len": 25,
+   "src": "546a8f19",
+   "pt": "Blusa de malha estampada"
+  },
+  {
+   "off": 3260,
+   "len": 25,
+   "src": "b8b36347",
+   "pt": "Ombro a ombro com letras"
+  },
+  {
+   "off": 3304,
+   "len": 25,
+   "src": "44038232",
+   "pt": "Suéter ombro a ombro"
+  },
+  {
+   "off": 3348,
+   "len": 25,
+   "src": "4db2202d",
+   "pt": "Blusa de miçangas"
+  },
+  {
+   "off": 3392,
+   "len": 25,
+   "src": "6ffd4a48",
+   "pt": "Blusa bordada miçangas"
+  },
+  {
+   "off": 3436,
+   "len": 25,
+   "src": "7553595e",
+   "pt": "Blusa transpassada"
+  },
+  {
+   "off": 3480,
+   "len": 25,
+   "src": "b03b02e6",
+   "pt": "Transpassada étnica"
+  },
+  {
+   "off": 3524,
+   "len": 25,
+   "src": "b613dc49",
+   "pt": "Transpassada de luxo"
+  },
+  {
+   "off": 3568,
+   "len": 25,
+   "src": "7026ccbf",
+   "pt": "Manga curta U profundo"
+  },
+  {
+   "off": 3612,
+   "len": 25,
+   "src": "a172f109",
+   "pt": "Blusa gola U listrada"
+  },
+  {
+   "off": 3656,
+   "len": 25,
+   "src": "5d8fdc3b",
+   "pt": "Manga curta com laço"
+  },
+  {
+   "off": 3700,
+   "len": 25,
+   "src": "f445c241",
+   "pt": "Blusa gola U de renda"
+  },
+  {
+   "off": 3744,
+   "len": 25,
+   "src": "aa45aa4c",
+   "pt": "Cardigã longo aberto"
+  },
+  {
+   "off": 3788,
+   "len": 25,
+   "src": "b2c5b2c7",
+   "pt": "Cardigã assimétrico"
+  },
+  {
+   "off": 3832,
+   "len": 25,
+   "src": "4ee70799",
+   "pt": "Cardigã aberto de renda"
+  },
+  {
+   "off": 3876,
+   "len": 25,
+   "src": "8cb7e2d2",
+   "pt": "Cardigã aberto bordado"
+  },
+  {
+   "off": 3920,
+   "len": 25,
+   "src": "80c5a7b8",
+   "pt": "Cardigã geométrico"
+  },
+  {
+   "off": 3964,
+   "len": 25,
+   "src": "9cd67690",
+   "pt": "Cardigã gola redonda"
+  },
+  {
+   "off": 4008,
+   "len": 25,
+   "src": "3d82d8c2",
+   "pt": "Cardigã redondo listrado"
+  },
+  {
+   "off": 4052,
+   "len": 25,
+   "src": "23e10e05",
+   "pt": "Cardigã com miçangas"
+  },
+  {
+   "off": 4096,
+   "len": 25,
+   "src": "887c60d3",
+   "pt": "Cardigã tricô com paetê"
+  },
+  {
+   "off": 4140,
+   "len": 25,
+   "src": "63d60ad9",
+   "pt": "Cardigã gola V"
+  },
+  {
+   "off": 4184,
+   "len": 25,
+   "src": "a5df52b5",
+   "pt": "Cardigã gola V listrado"
+  },
+  {
+   "off": 4228,
+   "len": 25,
+   "src": "b79538f3",
+   "pt": "Cardigã de strass"
+  },
+  {
+   "off": 4272,
+   "len": 25,
+   "src": "9b9c63e9",
+   "pt": "Cardigã gola V babados"
+  },
+  {
+   "off": 4316,
+   "len": 25,
+   "src": "6cdfb5c6",
+   "pt": "Cardigã estampa babados"
+  },
+  {
+   "off": 4360,
+   "len": 25,
+   "src": "d5721ce7",
+   "pt": "Cardigã de renda e laço"
+  },
+  {
+   "off": 4404,
+   "len": 25,
+   "src": "679a6533",
+   "pt": "Regata alcinha drapeada"
+  },
+  {
+   "off": 4448,
+   "len": 25,
+   "src": "768e7194",
+   "pt": "Alcinha de seda e renda"
+  },
+  {
+   "off": 4492,
+   "len": 25,
+   "src": "c54becd9",
+   "pt": "Alcinha longa sem costas"
+  },
+  {
+   "off": 4536,
+   "len": 25,
+   "src": "ce482c2e",
+   "pt": "Alcinha listra diagonal"
+  },
+  {
+   "off": 4580,
+   "len": 25,
+   "src": "0f4a4150",
+   "pt": "Jaqueta gola asa"
+  },
+  {
+   "off": 4624,
+   "len": 25,
+   "src": "adca6095",
+   "pt": "Jaqueta recorte couro"
+  },
+  {
+   "off": 4668,
+   "len": 25,
+   "src": "b0371005",
+   "pt": "Jaqueta de strass"
+  },
+  {
+   "off": 4712,
+   "len": 25,
+   "src": "e2e85640",
+   "pt": "Jaqueta veludo com lamê"
+  },
+  {
+   "off": 4756,
+   "len": 25,
+   "src": "6b7adde4",
+   "pt": "Jaqueta curta"
+  },
+  {
+   "off": 4800,
+   "len": 25,
+   "src": "e5b926bb",
+   "pt": "Jaqueta com pedrarias"
+  },
+  {
+   "off": 4844,
+   "len": 25,
+   "src": "cff267d6",
+   "pt": "Jaqueta com vivos"
+  },
+  {
+   "off": 4888,
+   "len": 25,
+   "src": "c15f6188",
+   "pt": "Jaqueta toda de renda"
+  },
+  {
+   "off": 4932,
+   "len": 25,
+   "src": "7ecfb1f3",
+   "pt": "Jaqueta gola xale"
+  },
+  {
+   "off": 4976,
+   "len": 25,
+   "src": "1f182db0",
+   "pt": "Jaqueta gola de babados"
+  },
+  {
+   "off": 5020,
+   "len": 25,
+   "src": "5b90a2f4",
+   "pt": "Jaqueta gola alta"
+  },
+  {
+   "off": 5064,
+   "len": 25,
+   "src": "fb5810b4",
+   "pt": "Jaqueta pied-de-poule"
+  },
+  {
+   "off": 5108,
+   "len": 25,
+   "src": "bc2cd3e3",
+   "pt": "Jaqueta tweed metalizado"
+  },
+  {
+   "off": 5152,
+   "len": 25,
+   "src": "5ebd5e97",
+   "pt": "Blazer"
+  },
+  {
+   "off": 5196,
+   "len": 25,
+   "src": "2b58bfcb",
+   "pt": "Blazer jeans"
+  },
+  {
+   "off": 5240,
+   "len": 25,
+   "src": "d5f59ea7",
+   "pt": "Blazer listrado"
+  },
+  {
+   "off": 5284,
+   "len": 25,
+   "src": "f0621d3b",
+   "pt": "Blazer píton"
+  },
+  {
+   "off": 5328,
+   "len": 25,
+   "src": "4fd953df",
+   "pt": "Jaqueta básica"
+  },
+  {
+   "off": 5372,
+   "len": 25,
+   "src": "a7278a8f",
+   "pt": "Jaqueta de lã"
+  },
+  {
+   "off": 5416,
+   "len": 25,
+   "src": "ae0012c7",
+   "pt": "Jaqueta carneiro furado"
+  },
+  {
+   "off": 5460,
+   "len": 25,
+   "src": "375a5dec",
+   "pt": "Jaqueta sem gola"
+  },
+  {
+   "off": 5504,
+   "len": 25,
+   "src": "1e197e7f",
+   "pt": "Jaqueta jeans"
+  },
+  {
+   "off": 5548,
+   "len": 25,
+   "src": "11b131d3",
+   "pt": "Jaqueta de renda"
+  },
+  {
+   "off": 5592,
+   "len": 25,
+   "src": "c837bbb1",
+   "pt": "Jaqueta marinheiro"
+  },
+  {
+   "off": 5636,
+   "len": 25,
+   "src": "455fc4f1",
+   "pt": "Jaqueta de tweed"
+  },
+  {
+   "off": 5680,
+   "len": 25,
+   "src": "1dde6c3e",
+   "pt": "Jaqueta padrão tricô"
+  },
+  {
+   "off": 5724,
+   "len": 25,
+   "src": "f45957b0",
+   "pt": "Tricô gola V manga longa"
+  },
+  {
+   "off": 5768,
+   "len": 25,
+   "src": "a329060b",
+   "pt": "Tricô gola V listrado"
+  },
+  {
+   "off": 5812,
+   "len": 25,
+   "src": "a3b7ee2e",
+   "pt": "Tricô gola V mesclado"
+  },
+  {
+   "off": 5856,
+   "len": 25,
+   "src": "669e0ed6",
+   "pt": "Suéter gola alta"
+  },
+  {
+   "off": 5900,
+   "len": 25,
+   "src": "e1db86d8",
+   "pt": "Malha com broche"
+  },
+  {
+   "off": 5944,
+   "len": 25,
+   "src": "fe8e6798",
+   "pt": "Tricô gola canoa"
+  },
+  {
+   "off": 5988,
+   "len": 25,
+   "src": "c8fcdf67",
+   "pt": "Gola canoa vazado"
+  },
+  {
+   "off": 6032,
+   "len": 25,
+   "src": "560cfc3a",
+   "pt": "Suéter listras coloridas"
+  },
+  {
+   "off": 6076,
+   "len": 25,
+   "src": "4f4b91ca",
+   "pt": "Suéter folgado gola U"
+  },
+  {
+   "off": 6120,
+   "len": 25,
+   "src": "333eb93b",
+   "pt": "Suéter geométrico"
+  },
+  {
+   "off": 6164,
+   "len": 25,
+   "src": "e3410794",
+   "pt": "Túnica manga balão"
+  },
+  {
+   "off": 6208,
+   "len": 25,
+   "src": "7bd7d909",
+   "pt": "Túnica com laço"
+  },
+  {
+   "off": 6252,
+   "len": 25,
+   "src": "49af0e73",
+   "pt": "Túnica de rosas"
+  },
+  {
+   "off": 6296,
+   "len": 25,
+   "src": "802ac781",
+   "pt": "Túnica rendada"
+  },
+  {
+   "off": 6340,
+   "len": 25,
+   "src": "bebf3071",
+   "pt": "Túnica étnica"
+  },
+  {
+   "off": 6384,
+   "len": 25,
+   "src": "30a01763",
+   "pt": "Túnica gola U curta"
+  },
+  {
+   "off": 6428,
+   "len": 25,
+   "src": "791bed55",
+   "pt": "Túnica gola U floral"
+  },
+  {
+   "off": 6472,
+   "len": 25,
+   "src": "201037bf",
+   "pt": "Túnica listras largas"
+  },
+  {
+   "off": 6516,
+   "len": 25,
+   "src": "e683531b",
+   "pt": "Túnica floral curta"
+  },
+  {
+   "off": 6560,
+   "len": 25,
+   "src": "9c41155b",
+   "pt": "Túnica sem mangas"
+  },
+  {
+   "off": 6604,
+   "len": 25,
+   "src": "20317cf3",
+   "pt": "Túnica estampa vintage"
+  },
+  {
+   "off": 6648,
+   "len": 25,
+   "src": "ad75d1b8",
+   "pt": "Túnica feminina"
+  },
+  {
+   "off": 6692,
+   "len": 25,
+   "src": "7fb1c773",
+   "pt": "Túnica gola V"
+  },
+  {
+   "off": 6736,
+   "len": 25,
+   "src": "66db97e9",
+   "pt": "Túnica animal print"
+  },
+  {
+   "off": 6780,
+   "len": 25,
+   "src": "aaea825c",
+   "pt": "Túnica paisley"
+  },
+  {
+   "off": 6824,
+   "len": 25,
+   "src": "dec43e06",
+   "pt": "Túnica bordada miçangas"
+  },
+  {
+   "off": 6868,
+   "len": 25,
+   "src": "98a13edc",
+   "pt": "Parca tricô no quadril"
+  },
+  {
+   "off": 6912,
+   "len": 25,
+   "src": "07d9460d",
+   "pt": "Moletom curto com tachas"
+  },
+  {
+   "off": 6956,
+   "len": 25,
+   "src": "d6c73d6f",
+   "pt": "Moletom com capuz"
+  },
+  {
+   "off": 7000,
+   "len": 25,
+   "src": "3214abd0",
+   "pt": "Moletom bicolor"
+  },
+  {
+   "off": 7044,
+   "len": 25,
+   "src": "1c90d091",
+   "pt": "Moletom de poá"
+  },
+  {
+   "off": 7088,
+   "len": 25,
+   "src": "18174fbd",
+   "pt": "Parca com capuz de pele"
+  },
+  {
+   "off": 7132,
+   "len": 25,
+   "src": "4675f0e6",
+   "pt": "Parca toda de renda"
+  },
+  {
+   "off": 7176,
+   "len": 25,
+   "src": "45b84a19",
+   "pt": "Colete simples"
+  },
+  {
+   "off": 7220,
+   "len": 25,
+   "src": "4f5d24e9",
+   "pt": "Colete de renda"
+  },
+  {
+   "off": 7264,
+   "len": 25,
+   "src": "03552dff",
+   "pt": "Colete gola xale"
+  },
+  {
+   "off": 7308,
+   "len": 25,
+   "src": "0e0ebfac",
+   "pt": "Colete jeans"
+  },
+  {
+   "off": 7352,
+   "len": 25,
+   "src": "6a867036",
+   "pt": "Colete com tachas"
+  },
+  {
+   "off": 7396,
+   "len": 25,
+   "src": "97c2f457",
+   "pt": "Colete de babados"
+  },
+  {
+   "off": 7440,
+   "len": 25,
+   "src": "27f5c6c5",
+   "pt": "Bolero de algodão"
+  },
+  {
+   "off": 7484,
+   "len": 25,
+   "src": "de075b15",
+   "pt": "Bolero chiffon simples"
+  },
+  {
+   "off": 7528,
+   "len": 25,
+   "src": "6e152160",
+   "pt": "Bolero de renda"
+  },
+  {
+   "off": 7572,
+   "len": 25,
+   "src": "35f9f5a4",
+   "pt": "Bolero com pedrarias"
+  },
+  {
+   "off": 7616,
+   "len": 25,
+   "src": "f7fdefaa",
+   "pt": "Bolero babado e miçanga"
+  },
+  {
+   "off": 7660,
+   "len": 25,
+   "src": "bae74e8e",
+   "pt": "Bolero bordado miçangas"
+  },
+  {
+   "off": 7704,
+   "len": 25,
+   "src": "3b535aeb",
+   "pt": "Bolero de paetê"
+  },
+  {
+   "off": 7748,
+   "len": 25,
+   "src": "f8ab3a6c",
+   "pt": "Bolero com corsage"
+  },
+  {
+   "off": 7792,
+   "len": 25,
+   "src": "770af6ff",
+   "pt": "Blazer manga 3/4"
+  },
+  {
+   "off": 7836,
+   "len": 25,
+   "src": "52f5c05e",
+   "pt": "Blazer estilo vintage"
+  },
+  {
+   "off": 7880,
+   "len": 25,
+   "src": "5c226169",
+   "pt": "Jaqueta manga 3/4"
+  },
+  {
+   "off": 7924,
+   "len": 25,
+   "src": "f6c5a464",
+   "pt": "Jaqueta de paetê"
+  },
+  {
+   "off": 7968,
+   "len": 25,
+   "src": "7eab357d",
+   "pt": "Cardigã manga 3/4"
+  },
+  {
+   "off": 8012,
+   "len": 25,
+   "src": "f6936b7d",
+   "pt": "Cardigã 3/4 com laço"
+  },
+  {
+   "off": 8056,
+   "len": 25,
+   "src": "1ebbb6d6",
+   "pt": "Jaqueta punho dobrado"
+  },
+  {
+   "off": 8100,
+   "len": 25,
+   "src": "da34e283",
+   "pt": "Camisetão listrado"
+  },
+  {
+   "off": 8144,
+   "len": 25,
+   "src": "f2afaa6e",
+   "pt": "Casaco curto"
+  },
+  {
+   "off": 8188,
+   "len": 25,
+   "src": "8d0deecb",
+   "pt": "Casaco com vivos renda"
+  },
+  {
+   "off": 8232,
+   "len": 25,
+   "src": "d6768b39",
+   "pt": "Casaco curto de lã"
+  },
+  {
+   "off": 8276,
+   "len": 25,
+   "src": "34d75686",
+   "pt": "Trench coat curto"
+  },
+  {
+   "off": 8320,
+   "len": 25,
+   "src": "20e07201",
+   "pt": "Trench pied-de-poule"
+  },
+  {
+   "off": 8364,
+   "len": 25,
+   "src": "9c4daf16",
+   "pt": "Trench de lã rendado"
+  },
+  {
+   "off": 8408,
+   "len": 25,
+   "src": "99e7b0eb",
+   "pt": "Casaco 7/8 gola alta"
+  },
+  {
+   "off": 8452,
+   "len": 25,
+   "src": "d35a432c",
+   "pt": "Casaco de lã rendado"
+  },
+  {
+   "off": 8496,
+   "len": 25,
+   "src": "35df890a",
+   "pt": "Montgomery básico"
+  },
+  {
+   "off": 8540,
+   "len": 25,
+   "src": "7c22abfd",
+   "pt": "Montgomery com pelo"
+  },
+  {
+   "off": 8584,
+   "len": 25,
+   "src": "55ff82a7",
+   "pt": "Montgomery de tricô"
+  },
+  {
+   "off": 8628,
+   "len": 25,
+   "src": "b010083b",
+   "pt": "Casaco simples sem gola"
+  },
+  {
+   "off": 8672,
+   "len": 25,
+   "src": "65848910",
+   "pt": "Casaco de pele sintética"
+  },
+  {
+   "off": 8716,
+   "len": 25,
+   "src": "d20e8365",
+   "pt": "Casaco botões de joia"
+  },
+  {
+   "off": 8760,
+   "len": 25,
+   "src": "c6145ad5",
+   "pt": "Casaco tweed com lã"
+  },
+  {
+   "off": 8804,
+   "len": 25,
+   "src": "f07ef53a",
+   "pt": "Casaco tweed sem gola"
+  },
+  {
+   "off": 8848,
+   "len": 25,
+   "src": "62dd5757",
+   "pt": "Peacoat básico"
+  },
+  {
+   "off": 8892,
+   "len": 25,
+   "src": "bc58dbdc",
+   "pt": "Peacoat de lã"
+  },
+  {
+   "off": 8936,
+   "len": 25,
+   "src": "4f77c66f",
+   "pt": "Casaco tweed com renda"
+  },
+  {
+   "off": 8980,
+   "len": 25,
+   "src": "8917eaae",
+   "pt": "Trench coat no joelho"
+  },
+  {
+   "off": 9024,
+   "len": 25,
+   "src": "7d8b39df",
+   "pt": "Trench coat de lã"
+  },
+  {
+   "off": 9068,
+   "len": 25,
+   "src": "7dfb8af9",
+   "pt": "Trench de luxo no joelho"
+  },
+  {
+   "off": 9112,
+   "len": 25,
+   "src": "2d3fc28c",
+   "pt": "Trench coat feminino"
+  },
+  {
+   "off": 9156,
+   "len": 25,
+   "src": "11515bca",
+   "pt": "Casaco gola de pele"
+  },
+  {
+   "off": 9200,
+   "len": 25,
+   "src": "91107d8a",
+   "pt": "Casaco de pele com cinto"
+  },
+  {
+   "off": 9244,
+   "len": 25,
+   "src": "d28189ff",
+   "pt": "Casaco cor de oncinha"
+  },
+  {
+   "off": 9288,
+   "len": 25,
+   "src": "dc0d70f6",
+   "pt": "Casaco de pelego"
+  },
+  {
+   "off": 9332,
+   "len": 25,
+   "src": "c4ef6478",
+   "pt": "Casaco carneiro zebra"
+  },
+  {
+   "off": 9376,
+   "len": 25,
+   "src": "812e28ea",
+   "pt": "Parca mod"
+  },
+  {
+   "off": 9420,
+   "len": 25,
+   "src": "102f58fe",
+   "pt": "Parca mod simples"
+  },
+  {
+   "off": 9464,
+   "len": 25,
+   "src": "7cd3077b",
+   "pt": "Parca mod natural"
+  },
+  {
+   "off": 9508,
+   "len": 25,
+   "src": "427407ef",
+   "pt": "Puffer básica"
+  },
+  {
+   "off": 9552,
+   "len": 25,
+   "src": "bb077881",
+   "pt": "Puffer feminina"
+  },
+  {
+   "off": 9596,
+   "len": 25,
+   "src": "bb582bb7",
+   "pt": "Colete puffer com capuz"
+  },
+  {
+   "off": 9640,
+   "len": 25,
+   "src": "1878112c",
+   "pt": "Bomber de couro básica"
+  },
+  {
+   "off": 9684,
+   "len": 25,
+   "src": "b6caa573",
+   "pt": "Bomber couro sintético"
+  },
+  {
+   "off": 9728,
+   "len": 25,
+   "src": "a39622bd",
+   "pt": "Bomber de couro simples"
+  },
+  {
+   "off": 9772,
+   "len": 25,
+   "src": "0e7d0fcd",
+   "pt": "Jaqueta motoqueira"
+  },
+  {
+   "off": 9816,
+   "len": 25,
+   "src": "81e2c214",
+   "pt": "Motoqueira jeans"
+  },
+  {
+   "off": 9860,
+   "len": 25,
+   "src": "4a5c2f8d",
+   "pt": "Jeans skinny"
+  },
+  {
+   "off": 9904,
+   "len": 25,
+   "src": "df54a96f",
+   "pt": "Jeans skinny desgastado"
+  },
+  {
+   "off": 9948,
+   "len": 25,
+   "src": "1742e07a",
+   "pt": "Jeans reto longo"
+  },
+  {
+   "off": 9992,
+   "len": 25,
+   "src": "ecf89eec",
+   "pt": "Jeans longo rasgado"
+  },
+  {
+   "off": 10036,
+   "len": 25,
+   "src": "d39fea50",
+   "pt": "Jeans bordado miçangas"
+  },
+  {
+   "off": 10080,
+   "len": 25,
+   "src": "efcd7a7e",
+   "pt": "Jeans vintage"
+  },
+  {
+   "off": 10124,
+   "len": 25,
+   "src": "a2072cde",
+   "pt": "Jeans boca de sino"
+  },
+  {
+   "off": 10168,
+   "len": 25,
+   "src": "d5c0abc9",
+   "pt": "Pantacourt simples"
+  },
+  {
+   "off": 10212,
+   "len": 25,
+   "src": "423f5d2b",
+   "pt": "Pantacourt de botões"
+  },
+  {
+   "off": 10256,
+   "len": 25,
+   "src": "ce942fee",
+   "pt": "Pantacourt toda de renda"
+  },
+  {
+   "off": 10300,
+   "len": 25,
+   "src": "fcc8c381",
+   "pt": "Pantacourt listrada"
+  },
+  {
+   "off": 10344,
+   "len": 25,
+   "src": "5fc83cdd",
+   "pt": "Short natural"
+  },
+  {
+   "off": 10388,
+   "len": 25,
+   "src": "20e16f32",
+   "pt": "Short jeans"
+  },
+  {
+   "off": 10432,
+   "len": 25,
+   "src": "75774373",
+   "pt": "Short simples"
+  },
+  {
+   "off": 10476,
+   "len": 25,
+   "src": "b70a6e9b",
+   "pt": "Calça jeans lavada"
+  },
+  {
+   "off": 10520,
+   "len": 25,
+   "src": "59fcb9b3",
+   "pt": "Short de seda"
+  },
+  {
+   "off": 10564,
+   "len": 25,
+   "src": "650de39c",
+   "pt": "Calça cargo 3/4"
+  },
+  {
+   "off": 10608,
+   "len": 25,
+   "src": "adc24aaf",
+   "pt": "Cargo com bolso de zíper"
+  },
+  {
+   "off": 10652,
+   "len": 25,
+   "src": "2018d6cf",
+   "pt": "Cargo estampa de folhas"
+  },
+  {
+   "off": 10696,
+   "len": 25,
+   "src": "9fd5b19c",
+   "pt": "Saruel 3/4"
+  },
+  {
+   "off": 10740,
+   "len": 25,
+   "src": "828d1426",
+   "pt": "Calça saruel simples"
+  },
+  {
+   "off": 10784,
+   "len": 25,
+   "src": "31bf237a",
+   "pt": "Calça saruel folgada"
+  },
+  {
+   "off": 10828,
+   "len": 25,
+   "src": "de9912eb",
+   "pt": "Calça saruel de seda"
+  },
+  {
+   "off": 10872,
+   "len": 25,
+   "src": "0ae27528",
+   "pt": "Hot pants simples"
+  },
+  {
+   "off": 10916,
+   "len": 25,
+   "src": "ea9a84ee",
+   "pt": "Hot pants com tachas"
+  },
+  {
+   "off": 10960,
+   "len": 25,
+   "src": "da65a237",
+   "pt": "Hot pants de couro"
+  },
+  {
+   "off": 11004,
+   "len": 25,
+   "src": "66893331",
+   "pt": "Calça reta 3/4"
+  },
+  {
+   "off": 11048,
+   "len": 25,
+   "src": "43057cc8",
+   "pt": "Calça xadrez 3/4"
+  },
+  {
+   "off": 11092,
+   "len": 25,
+   "src": "c63c5cab",
+   "pt": "Calça 3/4 com cinto"
+  },
+  {
+   "off": 11136,
+   "len": 25,
+   "src": "516654ab",
+   "pt": "3/4 barra de miçangas"
+  },
+  {
+   "off": 11180,
+   "len": 25,
+   "src": "c0a05cbb",
+   "pt": "Calça 3/4 pintada"
+  },
+  {
+   "off": 11224,
+   "len": 25,
+   "src": "1ea9258f",
+   "pt": "Calça com barra dobrada"
+  },
+  {
+   "off": 11268,
+   "len": 25,
+   "src": "4184f02c",
+   "pt": "Calça 3/4 linha de lã"
+  },
+  {
+   "off": 11312,
+   "len": 25,
+   "src": "b576fa64",
+   "pt": "Calça skinny simples"
+  },
+  {
+   "off": 11356,
+   "len": 25,
+   "src": "608cedcd",
+   "pt": "Calça skinny de couro"
+  },
+  {
+   "off": 11400,
+   "len": 25,
+   "src": "d75700f8",
+   "pt": "Skinny com pedrarias"
+  },
+  {
+   "off": 11444,
+   "len": 25,
+   "src": "f1ec8898",
+   "pt": "Couro com miçangas"
+  },
+  {
+   "off": 11488,
+   "len": 25,
+   "src": "9611f926",
+   "pt": "Calça seda com paetê"
+  },
+  {
+   "off": 11532,
+   "len": 25,
+   "src": "1f186d18",
+   "pt": "Pantalona longa"
+  },
+  {
+   "off": 11576,
+   "len": 25,
+   "src": "1492e223",
+   "pt": "Pantalona de cetim"
+  },
+  {
+   "off": 11620,
+   "len": 25,
+   "src": "a3c62f0a",
+   "pt": "Pantalona bordada"
+  },
+  {
+   "off": 11664,
+   "len": 25,
+   "src": "f2a18cc9",
+   "pt": "Calça reta longa"
+  },
+  {
+   "off": 11708,
+   "len": 25,
+   "src": "9bb0625e",
+   "pt": "Calça listrada"
+  },
+  {
+   "off": 11752,
+   "len": 25,
+   "src": "62b38daf",
+   "pt": "Calça cinto de tricô"
+  },
+  {
+   "off": 11796,
+   "len": 25,
+   "src": "6e1ba4f0",
+   "pt": "Calça reta de lã"
+  },
+  {
+   "off": 11840,
+   "len": 25,
+   "src": "67af104f",
+   "pt": "Calça seda com miçangas"
+  },
+  {
+   "off": 11884,
+   "len": 25,
+   "src": "014fa8c2",
+   "pt": "Calça cintura baixa"
+  },
+  {
+   "off": 11928,
+   "len": 25,
+   "src": "0b588d24",
+   "pt": "Calça folgada"
+  },
+  {
+   "off": 11972,
+   "len": 25,
+   "src": "aca1a1f9",
+   "pt": "Calça com cinto lenço"
+  },
+  {
+   "off": 12016,
+   "len": 25,
+   "src": "0808a341",
+   "pt": "Cintura baixa estampada"
+  },
+  {
+   "off": 12060,
+   "len": 25,
+   "src": "d335a8f8",
+   "pt": "Jeans reto 3/4"
+  },
+  {
+   "off": 12104,
+   "len": 25,
+   "src": "441686dc",
+   "pt": "Saia tulipa simples"
+  },
+  {
+   "off": 12148,
+   "len": 25,
+   "src": "92889e6e",
+   "pt": "Saia tulipa de seda"
+  },
+  {
+   "off": 12192,
+   "len": 25,
+   "src": "63441ab7",
+   "pt": "Saia tulipa de babados"
+  },
+  {
+   "off": 12236,
+   "len": 25,
+   "src": "16de3b94",
+   "pt": "Saia tulipa de renda"
+  },
+  {
+   "off": 12280,
+   "len": 25,
+   "src": "45c48b81",
+   "pt": "Tulipa pied-de-poule"
+  },
+  {
+   "off": 12324,
+   "len": 25,
+   "src": "b13ba11a",
+   "pt": "Saia tulipa de camurça"
+  },
+  {
+   "off": 12368,
+   "len": 25,
+   "src": "f7c311c5",
+   "pt": "Tulipa de seda com cinto"
+  },
+  {
+   "off": 12412,
+   "len": 25,
+   "src": "cf9e6389",
+   "pt": "Saia tulipa étnica"
+  },
+  {
+   "off": 12456,
+   "len": 25,
+   "src": "1155e9ce",
+   "pt": "Tulipa metálica e cinto"
+  },
+  {
+   "off": 12500,
+   "len": 25,
+   "src": "317e2e95",
+   "pt": "Saia tulipa vintage"
+  },
+  {
+   "off": 12544,
+   "len": 25,
+   "src": "f1e376da",
+   "pt": "Saia balonê simples"
+  },
+  {
+   "off": 12588,
+   "len": 25,
+   "src": "cbc50db4",
+   "pt": "Saia balonê de chiffon"
+  },
+  {
+   "off": 12632,
+   "len": 25,
+   "src": "d97dbf54",
+   "pt": "Saia balonê floral"
+  },
+  {
+   "off": 12676,
+   "len": 25,
+   "src": "e3b89a0e",
+   "pt": "Saia balonê aquarela"
+  },
+  {
+   "off": 12720,
+   "len": 25,
+   "src": "cc87dfe9",
+   "pt": "Saia evasê simples"
+  },
+  {
+   "off": 12764,
+   "len": 25,
+   "src": "910a8c05",
+   "pt": "Saia franzida na frente"
+  },
+  {
+   "off": 12808,
+   "len": 25,
+   "src": "2565a510",
+   "pt": "Saia evasê de renda"
+  },
+  {
+   "off": 12852,
+   "len": 25,
+   "src": "65b73a87",
+   "pt": "Saia floral aquarela"
+  },
+  {
+   "off": 12896,
+   "len": 25,
+   "src": "9545a22a",
+   "pt": "Saia laço na cintura"
+  },
+  {
+   "off": 12940,
+   "len": 25,
+   "src": "adaeba69",
+   "pt": "Evasê floral miúdo"
+  },
+  {
+   "off": 12984,
+   "len": 25,
+   "src": "5eaf52c7",
+   "pt": "Saia evasê floral"
+  },
+  {
+   "off": 13028,
+   "len": 25,
+   "src": "23de3080",
+   "pt": "Saia de seda com lamê"
+  },
+  {
+   "off": 13072,
+   "len": 25,
+   "src": "1696c902",
+   "pt": "Saia justa simples"
+  },
+  {
+   "off": 13116,
+   "len": 25,
+   "src": "ea558f73",
+   "pt": "Saia justa drapeada"
+  },
+  {
+   "off": 13160,
+   "len": 25,
+   "src": "b3397b8b",
+   "pt": "Justa franzida com cinto"
+  },
+  {
+   "off": 13204,
+   "len": 25,
+   "src": "7212b53b",
+   "pt": "Saia justa com tachas"
+  },
+  {
+   "off": 13248,
+   "len": 25,
+   "src": "bbc4057f",
+   "pt": "Justa de seda drapeada"
+  },
+  {
+   "off": 13292,
+   "len": 25,
+   "src": "f4a79433",
+   "pt": "Saia justa de renda"
+  },
+  {
+   "off": 13336,
+   "len": 25,
+   "src": "12ebd101",
+   "pt": "Saia justa de paetê"
+  },
+  {
+   "off": 13380,
+   "len": 25,
+   "src": "f0f7a712",
+   "pt": "Mini justa simples"
+  },
+  {
+   "off": 13424,
+   "len": 25,
+   "src": "763254f2",
+   "pt": "Mini justa com cinto"
+  },
+  {
+   "off": 13468,
+   "len": 25,
+   "src": "5b243c36",
+   "pt": "Mini justa tricolor"
+  },
+  {
+   "off": 13512,
+   "len": 25,
+   "src": "a75aafd8",
+   "pt": "Minissaia justa cargo"
+  },
+  {
+   "off": 13556,
+   "len": 25,
+   "src": "48d4b509",
+   "pt": "Mini justa de tweed"
+  },
+  {
+   "off": 13600,
+   "len": 25,
+   "src": "8492811c",
+   "pt": "Saia justa jeans lavada"
+  },
+  {
+   "off": 13644,
+   "len": 25,
+   "src": "843db80e",
+   "pt": "Mini justa de cetim"
+  },
+  {
+   "off": 13688,
+   "len": 25,
+   "src": "0d0ecb45",
+   "pt": "Mini justa floral"
+  },
+  {
+   "off": 13732,
+   "len": 25,
+   "src": "71000dd2",
+   "pt": "Mini justa floral seda"
+  },
+  {
+   "off": 13776,
+   "len": 25,
+   "src": "e2af86c4",
+   "pt": "Mini justa degradê"
+  },
+  {
+   "off": 13820,
+   "len": 25,
+   "src": "394be12b",
+   "pt": "Mini justa de renda"
+  },
+  {
+   "off": 13864,
+   "len": 25,
+   "src": "ade8b8e9",
+   "pt": "Minissaia em camadas"
+  },
+  {
+   "off": 13908,
+   "len": 25,
+   "src": "2d3bb919",
+   "pt": "Mini camadas com cinto"
+  },
+  {
+   "off": 13952,
+   "len": 25,
+   "src": "4ff87a11",
+   "pt": "Mini camadas floral"
+  },
+  {
+   "off": 13996,
+   "len": 25,
+   "src": "2ea65190",
+   "pt": "Mini camadas oncinha"
+  },
+  {
+   "off": 14040,
+   "len": 25,
+   "src": "2ede963f",
+   "pt": "Mini camadas de poá"
+  },
+  {
+   "off": 14084,
+   "len": 25,
+   "src": "ba73ea73",
+   "pt": "Mini camadas de tweed"
+  },
+  {
+   "off": 14128,
+   "len": 25,
+   "src": "611ac924",
+   "pt": "Mini camadas floral leve"
+  },
+  {
+   "off": 14172,
+   "len": 25,
+   "src": "aa86631d",
+   "pt": "Mini camadas de renda"
+  },
+  {
+   "off": 14216,
+   "len": 25,
+   "src": "d04fac90",
+   "pt": "Mini camadas de babados"
+  },
+  {
+   "off": 14260,
+   "len": 25,
+   "src": "e37b8b5e",
+   "pt": "Camadas algodão e renda"
+  },
+  {
+   "off": 14304,
+   "len": 25,
+   "src": "e8c828ef",
+   "pt": "Camadas barra de renda"
+  },
+  {
+   "off": 14348,
+   "len": 25,
+   "src": "586764b3",
+   "pt": "Camadas renda de rosas"
+  },
+  {
+   "off": 14392,
+   "len": 25,
+   "src": "0cc2754c",
+   "pt": "Microssaia"
+  },
+  {
+   "off": 14436,
+   "len": 25,
+   "src": "a7d50a85",
+   "pt": "Microssaia com miçangas"
+  },
+  {
+   "off": 14480,
+   "len": 25,
+   "src": "898494b1",
+   "pt": "Micro listrada com lamê"
+  },
+  {
+   "off": 14524,
+   "len": 25,
+   "src": "ce88c801",
+   "pt": "Mini jeans rasgada"
+  },
+  {
+   "off": 14568,
+   "len": 25,
+   "src": "734c8a67",
+   "pt": "Micro mini zebra"
+  },
+  {
+   "off": 14612,
+   "len": 25,
+   "src": "658880e3",
+   "pt": "Microssaia floral"
+  },
+  {
+   "off": 14656,
+   "len": 25,
+   "src": "a297468d",
+   "pt": "Minissaia simples"
+  },
+  {
+   "off": 14700,
+   "len": 25,
+   "src": "21b5a385",
+   "pt": "Mini evasê de paetê"
+  },
+  {
+   "off": 14744,
+   "len": 25,
+   "src": "ce88c801",
+   "pt": "Mini jeans rasgada"
+  },
+  {
+   "off": 14788,
+   "len": 25,
+   "src": "4c2f1c68",
+   "pt": "Mini evasê de renda"
+  },
+  {
+   "off": 14832,
+   "len": 25,
+   "src": "87170969",
+   "pt": "Mini babados com cinto"
+  },
+  {
+   "off": 14876,
+   "len": 25,
+   "src": "a64e16c5",
+   "pt": "Minissaia de tweed"
+  },
+  {
+   "off": 14920,
+   "len": 25,
+   "src": "64829f27",
+   "pt": "Mini evasê barra renda"
+  },
+  {
+   "off": 14964,
+   "len": 25,
+   "src": "d3095e83",
+   "pt": "Mini evasê zebra"
+  },
+  {
+   "off": 15008,
+   "len": 25,
+   "src": "c6afd4d6",
+   "pt": "Minissaia de oncinha"
+  },
+  {
+   "off": 15052,
+   "len": 25,
+   "src": "90c21f2a",
+   "pt": "Mini chiffon babados"
+  },
+  {
+   "off": 15096,
+   "len": 25,
+   "src": "e0f468d0",
+   "pt": "Mini evasê tweed verão"
+  },
+  {
+   "off": 15140,
+   "len": 25,
+   "src": "2bc325f6",
+   "pt": "Mini plissada de tweed"
+  },
+  {
+   "off": 15184,
+   "len": 25,
+   "src": "6a3d6354",
+   "pt": "Saia longa simples"
+  },
+  {
+   "off": 15228,
+   "len": 25,
+   "src": "1266f150",
+   "pt": "Vestido longo degradê"
+  },
+  {
+   "off": 15272,
+   "len": 25,
+   "src": "9ecaaad0",
+   "pt": "Longo recorte de renda"
+  },
+  {
+   "off": 15316,
+   "len": 25,
+   "src": "ec1c8a60",
+   "pt": "Longo recorte de tricô"
+  },
+  {
+   "off": 15360,
+   "len": 25,
+   "src": "12acfffa",
+   "pt": "Longo recorte de seda"
+  },
+  {
+   "off": 15404,
+   "len": 25,
+   "src": "0b405a4b",
+   "pt": "Meias"
+  },
+  {
+   "off": 15448,
+   "len": 25,
+   "src": "0711ff32",
+   "pt": "Meias caneladas"
+  },
+  {
+   "off": 15492,
+   "len": 25,
+   "src": "5e0f31ce",
+   "pt": "Meia-calça colorida"
+  },
+  {
+   "off": 15536,
+   "len": 25,
+   "src": "9a74bb37",
+   "pt": "Meia-calça arrastão"
+  },
+  {
+   "off": 15580,
+   "len": 25,
+   "src": "452672a1",
+   "pt": "Legging colorida"
+  },
+  {
+   "off": 15624,
+   "len": 25,
+   "src": "f0734ec1",
+   "pt": "Legging com tachas"
+  },
+  {
+   "off": 15668,
+   "len": 25,
+   "src": "8733165f",
+   "pt": "Legging 4/5"
+  },
+  {
+   "off": 15712,
+   "len": 25,
+   "src": "39ec3daa",
+   "pt": "Legging pintada"
+  },
+  {
+   "off": 15756,
+   "len": 25,
+   "src": "d5a4cf11",
+   "pt": "Meião até o joelho"
+  },
+  {
+   "off": 15800,
+   "len": 25,
+   "src": "a2d28cbd",
+   "pt": "Sandália lisa"
+  },
+  {
+   "off": 15844,
+   "len": 25,
+   "src": "ad78a57e",
+   "pt": "Scarpin de verniz"
+  },
+  {
+   "off": 15888,
+   "len": 25,
+   "src": "8072893f",
+   "pt": "Scarpin com fivela"
+  },
+  {
+   "off": 15932,
+   "len": 25,
+   "src": "f6e9bc68",
+   "pt": "Scarpin de renda"
+  },
+  {
+   "off": 15976,
+   "len": 25,
+   "src": "ccc0a6fe",
+   "pt": "Scarpin com pedrarias"
+  },
+  {
+   "off": 16020,
+   "len": 25,
+   "src": "38128356",
+   "pt": "Scarpin animal print"
+  },
+  {
+   "off": 16064,
+   "len": 25,
+   "src": "890dcfa5",
+   "pt": "Scarpin de cetim"
+  },
+  {
+   "off": 16108,
+   "len": 25,
+   "src": "310c21f2",
+   "pt": "Sapatilha"
+  },
+  {
+   "off": 16152,
+   "len": 25,
+   "src": "31d39101",
+   "pt": "Sapatilha com laço"
+  },
+  {
+   "off": 16196,
+   "len": 25,
+   "src": "017134d2",
+   "pt": "Sapatilha com tachas"
+  },
+  {
+   "off": 16240,
+   "len": 25,
+   "src": "79d1b121",
+   "pt": "Bota curta simples"
+  },
+  {
+   "off": 16284,
+   "len": 25,
+   "src": "c254a22d",
+   "pt": "Bota curta com cinto"
+  },
+  {
+   "off": 16328,
+   "len": 25,
+   "src": "ed8976bf",
+   "pt": "Bota curta bicolor"
+  },
+  {
+   "off": 16372,
+   "len": 25,
+   "src": "12cbc333",
+   "pt": "Mule lisa"
+  },
+  {
+   "off": 16416,
+   "len": 25,
+   "src": "20007e84",
+   "pt": "Mule de strass"
+  },
+  {
+   "off": 16460,
+   "len": 25,
+   "src": "760a8303",
+   "pt": "Bota country"
+  },
+  {
+   "off": 16504,
+   "len": 25,
+   "src": "d8697572",
+   "pt": "Botas até o joelho"
+  },
+  {
+   "off": 16548,
+   "len": 25,
+   "src": "569f1276",
+   "pt": "Bota longa simples"
+  },
+  {
+   "off": 16592,
+   "len": 25,
+   "src": "e2631af8",
+   "pt": "Bota plataforma amarrada"
+  },
+  {
+   "off": 16636,
+   "len": 25,
+   "src": "22326922",
+   "pt": "Bota baixa com plumas"
+  },
+  {
+   "off": 16680,
+   "len": 25,
+   "src": "8cf79c1d",
+   "pt": "Bota de franjas"
+  },
+  {
+   "off": 16724,
+   "len": 25,
+   "src": "0f4eb719",
+   "pt": "Sandália tiras cruzadas"
+  },
+  {
+   "off": 16768,
+   "len": 25,
+   "src": "faf14909",
+   "pt": "Sandália píton"
+  },
+  {
+   "off": 16812,
+   "len": 25,
+   "src": "1576e56a",
+   "pt": "Sandália de festa"
+  },
+  {
+   "off": 16856,
+   "len": 25,
+   "src": "b89ee117",
+   "pt": "Sandália com lamê"
+  },
+  {
+   "off": 16900,
+   "len": 25,
+   "src": "ca234fc6",
+   "pt": "Sandália anabela"
+  },
+  {
+   "off": 16944,
+   "len": 25,
+   "src": "6eca86b9",
+   "pt": "Sandália festa babados"
+  },
+  {
+   "off": 16988,
+   "len": 25,
+   "src": "9568c9ab",
+   "pt": "Scarpin lateral aberta"
+  },
+  {
+   "off": 17032,
+   "len": 25,
+   "src": "8b43b9bf",
+   "pt": "Scarpin degradê"
+  },
+  {
+   "off": 17076,
+   "len": 25,
+   "src": "901783bf",
+   "pt": "Scarpin com lamê"
+  },
+  {
+   "off": 17120,
+   "len": 25,
+   "src": "a61ab0bf",
+   "pt": "Sapato de enfermeira"
+  },
+  {
+   "off": 17164,
+   "len": 25,
+   "src": "7df5d913",
+   "pt": "Tiara simples"
+  },
+  {
+   "off": 17208,
+   "len": 25,
+   "src": "23d49e0d",
+   "pt": "Tiara de strass"
+  },
+  {
+   "off": 17252,
+   "len": 25,
+   "src": "0c56de0c",
+   "pt": "Tiara laço de cetim"
+  },
+  {
+   "off": 17296,
+   "len": 25,
+   "src": "dde3e4da",
+   "pt": "Arranjo de plumas"
+  },
+  {
+   "off": 17340,
+   "len": 25,
+   "src": "4720b0f7",
+   "pt": "Arranjo de flores"
+  },
+  {
+   "off": 17384,
+   "len": 25,
+   "src": "b2fb0ab3",
+   "pt": "Arranjo elegante"
+  },
+  {
+   "off": 17428,
+   "len": 25,
+   "src": "419252af",
+   "pt": "Arranjo de noiva"
+  },
+  {
+   "off": 17472,
+   "len": 25,
+   "src": "47183ced",
+   "pt": "Chapéu palha com laço"
+  },
+  {
+   "off": 17516,
+   "len": 25,
+   "src": "b522fa58",
+   "pt": "Boina jornaleiro básica"
+  },
+  {
+   "off": 17560,
+   "len": 25,
+   "src": "2651bb83",
+   "pt": "Jornaleiro marinheiro"
+  },
+  {
+   "off": 17604,
+   "len": 25,
+   "src": "94b9ebe1",
+   "pt": "Gorro de tricô básico"
+  },
+  {
+   "off": 17648,
+   "len": 25,
+   "src": "339f399a",
+   "pt": "Chapéu básico"
+  },
+  {
+   "off": 17692,
+   "len": 25,
+   "src": "6136e767",
+   "pt": "Chapéu corsage grande"
+  },
+  {
+   "off": 17736,
+   "len": 25,
+   "src": "722db6cc",
+   "pt": "Boina simples"
+  },
+  {
+   "off": 17780,
+   "len": 25,
+   "src": "15ce0a99",
+   "pt": "Boina de feltro com laço"
+  },
+  {
+   "off": 17824,
+   "len": 25,
+   "src": "e2833526",
+   "pt": "Touca de enfermeira"
+  },
+  {
+   "off": 17868,
+   "len": 25,
+   "src": "80675d08",
+   "pt": "Colar longo com pingente"
+  },
+  {
+   "off": 17912,
+   "len": 25,
+   "src": "c4b858f5",
+   "pt": "Pingente pedra colorida"
+  },
+  {
+   "off": 17956,
+   "len": 25,
+   "src": "3f8e6a85",
+   "pt": "Colar maxi"
+  },
+  {
+   "off": 18000,
+   "len": 25,
+   "src": "d59b91c4",
+   "pt": "Colar de estrela"
+  },
+  {
+   "off": 18044,
+   "len": 25,
+   "src": "55604b61",
+   "pt": "Pingente de pena"
+  },
+  {
+   "off": 18088,
+   "len": 25,
+   "src": "bea51f46",
+   "pt": "Colar 4 voltas pérolas"
+  },
+  {
+   "off": 18132,
+   "len": 25,
+   "src": "aa3376ae",
+   "pt": "Colar feminino 3 voltas"
+  },
+  {
+   "off": 18176,
+   "len": 25,
+   "src": "10e56462",
+   "pt": "Colar de uma pedra"
+  },
+  {
+   "off": 18220,
+   "len": 25,
+   "src": "ed70583e",
+   "pt": "Gargantilha de pérolas"
+  },
+  {
+   "off": 18264,
+   "len": 25,
+   "src": "a963b7d3",
+   "pt": "Colar gota"
+  },
+  {
+   "off": 18308,
+   "len": 25,
+   "src": "43a61660",
+   "pt": "Pingente brasão"
+  },
+  {
+   "off": 18352,
+   "len": 25,
+   "src": "c1ed4c06",
+   "pt": "Colar longo de pérolas"
+  },
+  {
+   "off": 18396,
+   "len": 25,
+   "src": "46007b32",
+   "pt": "Luvas de renda"
+  },
+  {
+   "off": 18440,
+   "len": 25,
+   "src": "eb0ff2a9",
+   "pt": "Luvas longas de cetim"
+  },
+  {
+   "off": 18484,
+   "len": 25,
+   "src": "1d1dd84c",
+   "pt": "Vestido alcinha simples"
+  },
+  {
+   "off": 18528,
+   "len": 25,
+   "src": "28f3ce69",
+   "pt": "Alcinha barra listrada"
+  },
+  {
+   "off": 18572,
+   "len": 25,
+   "src": "52e6683e",
+   "pt": "Vestido alcinha floral"
+  },
+  {
+   "off": 18616,
+   "len": 25,
+   "src": "9e28c250",
+   "pt": "Vestido alcinha cetim"
+  },
+  {
+   "off": 18660,
+   "len": 25,
+   "src": "2ad6413e",
+   "pt": "Alcinha floral aquarela"
+  },
+  {
+   "off": 18704,
+   "len": 25,
+   "src": "6486bf76",
+   "pt": "Vestido alcinha étnico"
+  },
+  {
+   "off": 18748,
+   "len": 25,
+   "src": "53074fa0",
+   "pt": "Longo de alcinha"
+  },
+  {
+   "off": 18792,
+   "len": 25,
+   "src": "46e7b430",
+   "pt": "Longo estampa de folhas"
+  },
+  {
+   "off": 18836,
+   "len": 25,
+   "src": "153c9616",
+   "pt": "Longo aquarela"
+  },
+  {
+   "off": 18880,
+   "len": 25,
+   "src": "52753a69",
+   "pt": "Longo étnico"
+  },
+  {
+   "off": 18924,
+   "len": 25,
+   "src": "0a190c84",
+   "pt": "Vestido gola U manga 1/2"
+  },
+  {
+   "off": 18968,
+   "len": 25,
+   "src": "0618ad2e",
+   "pt": "Vestido renda manga 1/2"
+  },
+  {
+   "off": 19012,
+   "len": 25,
+   "src": "8ad174a4",
+   "pt": "Vestido floral manga 1/2"
+  },
+  {
+   "off": 19056,
+   "len": 25,
+   "src": "b99a0c15",
+   "pt": "Vestido liso manga longa"
+  },
+  {
+   "off": 19100,
+   "len": 25,
+   "src": "99198abe",
+   "pt": "Vestido de tricô gola U"
+  },
+  {
+   "off": 19144,
+   "len": 25,
+   "src": "c92e8bb3",
+   "pt": "Vestido camisa básico"
+  },
+  {
+   "off": 19188,
+   "len": 25,
+   "src": "dda7b7bb",
+   "pt": "Vestido camisa xadrez"
+  },
+  {
+   "off": 19232,
+   "len": 25,
+   "src": "7e34c3d5",
+   "pt": "Vestido gola alta"
+  },
+  {
+   "off": 19276,
+   "len": 25,
+   "src": "f14ba4be",
+   "pt": "Vestido tricô com cinto"
+  },
+  {
+   "off": 19320,
+   "len": 25,
+   "src": "d8b16228",
+   "pt": "Vestido gobelim"
+  },
+  {
+   "off": 19364,
+   "len": 25,
+   "src": "3b4123c3",
+   "pt": "Vestido justo simples"
+  },
+  {
+   "off": 19408,
+   "len": 25,
+   "src": "86190b4f",
+   "pt": "Vestido justo floral"
+  },
+  {
+   "off": 19452,
+   "len": 25,
+   "src": "c64db7e7",
+   "pt": "Vestido sem mangas"
+  },
+  {
+   "off": 19496,
+   "len": 25,
+   "src": "693f7ab9",
+   "pt": "Vestido renda floral"
+  },
+  {
+   "off": 19540,
+   "len": 25,
+   "src": "f87c5434",
+   "pt": "Vestido regata aquarela"
+  },
+  {
+   "off": 19584,
+   "len": 25,
+   "src": "bd9c340e",
+   "pt": "Vestido listrado camadas"
+  },
+  {
+   "off": 19628,
+   "len": 25,
+   "src": "d0ae2861",
+   "pt": "Vestido babado sem manga"
+  },
+  {
+   "off": 19672,
+   "len": 25,
+   "src": "cd375995",
+   "pt": "Longo sem mangas"
+  },
+  {
+   "off": 19716,
+   "len": 25,
+   "src": "8f99db69",
+   "pt": "Longo estampa étnica"
+  },
+  {
+   "off": 19760,
+   "len": 25,
+   "src": "222a9e2a",
+   "pt": "Vestido manga bufante"
+  },
+  {
+   "off": 19804,
+   "len": 25,
+   "src": "d059103f",
+   "pt": "Vestido renda com cinto"
+  },
+  {
+   "off": 19848,
+   "len": 25,
+   "src": "52d914d3",
+   "pt": "Vestido algodão camadas"
+  },
+  {
+   "off": 19892,
+   "len": 25,
+   "src": "7f09e32d",
+   "pt": "Vestido cinto de laço"
+  },
+  {
+   "off": 19936,
+   "len": 25,
+   "src": "eda60c5a",
+   "pt": "Vestido bufante floral"
+  },
+  {
+   "off": 19980,
+   "len": 25,
+   "src": "3e00845d",
+   "pt": "Vestido bufante de poá"
+  },
+  {
+   "off": 20024,
+   "len": 25,
+   "src": "dd627c50",
+   "pt": "Vestido bufante babados"
+  },
+  {
+   "off": 20068,
+   "len": 25,
+   "src": "e62aa803",
+   "pt": "Vestido tricô clássico"
+  },
+  {
+   "off": 20112,
+   "len": 25,
+   "src": "90169bc1",
+   "pt": "Alcinha até o joelho"
+  },
+  {
+   "off": 20156,
+   "len": 25,
+   "src": "528ff532",
+   "pt": "Alcinha joelho de renda"
+  },
+  {
+   "off": 20200,
+   "len": 25,
+   "src": "03c41156",
+   "pt": "Vestido U profundo"
+  },
+  {
+   "off": 20244,
+   "len": 25,
+   "src": "7ce642c3",
+   "pt": "Drapeado com cinto"
+  },
+  {
+   "off": 20288,
+   "len": 25,
+   "src": "ffd44c74",
+   "pt": "Vestido V profundo"
+  },
+  {
+   "off": 20332,
+   "len": 25,
+   "src": "4b20dad6",
+   "pt": "Vestido floral miúdo"
+  },
+  {
+   "off": 20376,
+   "len": 25,
+   "src": "c44fba4a",
+   "pt": "Vestido seda plissada"
+  },
+  {
+   "off": 20420,
+   "len": 25,
+   "src": "615f51cc",
+   "pt": "Veludo bordado"
+  },
+  {
+   "off": 20464,
+   "len": 25,
+   "src": "5a6f7d82",
+   "pt": "Vestido manga francesa"
+  },
+  {
+   "off": 20508,
+   "len": 25,
+   "src": "9b7080e0",
+   "pt": "Vestido chiffon bordado"
+  },
+  {
+   "off": 20552,
+   "len": 25,
+   "src": "f9d2fb78",
+   "pt": "Vestido algodão floral"
+  },
+  {
+   "off": 20596,
+   "len": 25,
+   "src": "5455593a",
+   "pt": "Vestido geométrico"
+  },
+  {
+   "off": 20640,
+   "len": 25,
+   "src": "ebd5bd8c",
+   "pt": "Curto tomara que caia"
+  },
+  {
+   "off": 20684,
+   "len": 25,
+   "src": "18634f8f",
+   "pt": "Vestido jeans em camadas"
+  },
+  {
+   "off": 20728,
+   "len": 25,
+   "src": "d09b7ce1",
+   "pt": "Vestido curto de oncinha"
+  },
+  {
+   "off": 20772,
+   "len": 25,
+   "src": "35fe2afa",
+   "pt": "Tomara que caia listrado"
+  },
+  {
+   "off": 20816,
+   "len": 25,
+   "src": "a4380786",
+   "pt": "Longo tomara que caia"
+  },
+  {
+   "off": 20860,
+   "len": 25,
+   "src": "072dca93",
+   "pt": "Tomara que caia algodão"
+  },
+  {
+   "off": 20904,
+   "len": 25,
+   "src": "4bca697f",
+   "pt": "Longo bustiê de babados"
+  },
+  {
+   "off": 20948,
+   "len": 25,
+   "src": "9a42a5c8",
+   "pt": "Longo floral de chiffon"
+  },
+  {
+   "off": 20992,
+   "len": 25,
+   "src": "027d9bac",
+   "pt": "Curto frente única"
+  },
+  {
+   "off": 21036,
+   "len": 25,
+   "src": "238360c8",
+   "pt": "Vestido curto de resort"
+  },
+  {
+   "off": 21080,
+   "len": 25,
+   "src": "ac986136",
+   "pt": "Chiffon com miçangas"
+  },
+  {
+   "off": 21124,
+   "len": 25,
+   "src": "2b020fa0",
+   "pt": "Curto de um ombro só"
+  },
+  {
+   "off": 21168,
+   "len": 25,
+   "src": "ad21a34d",
+   "pt": "Vestido curto arabesco"
+  },
+  {
+   "off": 21212,
+   "len": 25,
+   "src": "23388abf",
+   "pt": "Vestido de um ombro só"
+  },
+  {
+   "off": 21256,
+   "len": 25,
+   "src": "85ff3157",
+   "pt": "Floral de um ombro só"
+  },
+  {
+   "off": 21300,
+   "len": 25,
+   "src": "a09100b1",
+   "pt": "Vestido justo metálico"
+  },
+  {
+   "off": 21344,
+   "len": 25,
+   "src": "1379c6f0",
+   "pt": "U profundo manga 3/4"
+  },
+  {
+   "off": 21388,
+   "len": 25,
+   "src": "f4766181",
+   "pt": "Vestido de poá manga 3/4"
+  },
+  {
+   "off": 21432,
+   "len": 25,
+   "src": "48133d2b",
+   "pt": "Vestido dálmata"
+  },
+  {
+   "off": 21476,
+   "len": 25,
+   "src": "88e119f2",
+   "pt": "Curto V profundo"
+  },
+  {
+   "off": 21520,
+   "len": 25,
+   "src": "bc4ee6a9",
+   "pt": "Curto listra diagonal"
+  },
+  {
+   "off": 21564,
+   "len": 25,
+   "src": "897f1497",
+   "pt": "Curto laço na frente"
+  },
+  {
+   "off": 21608,
+   "len": 25,
+   "src": "0d599642",
+   "pt": "Vestido gola V curto"
+  },
+  {
+   "off": 21652,
+   "len": 25,
+   "src": "cf81dff2",
+   "pt": "Vestido curto com cinto"
+  },
+  {
+   "off": 21696,
+   "len": 25,
+   "src": "1c2d2fe2",
+   "pt": "Uniforme da Clínica Hori"
+  },
+  {
+   "off": 21740,
+   "len": 25,
+   "src": "d17aa34c",
+   "pt": "Chemise gola redonda"
+  },
+  {
+   "off": 21784,
+   "len": 25,
+   "src": "e09784d3",
+   "pt": "Chemise com babados"
+  },
+  {
+   "off": 21828,
+   "len": 25,
+   "src": "2b2ba7af",
+   "pt": "Vestido busto metálico"
+  },
+  {
+   "off": 21872,
+   "len": 25,
+   "src": "8019c4ac",
+   "pt": "Vestido cor com corsage"
+  },
+  {
+   "off": 21916,
+   "len": 25,
+   "src": "c4d7eb7e",
+   "pt": "Vestido rendado bicolor"
+  },
+  {
+   "off": 21960,
+   "len": 25,
+   "src": "10d5af62",
+   "pt": "Vestido de alça de cetim"
+  },
+  {
+   "off": 22004,
+   "len": 25,
+   "src": "f5410bc4",
+   "pt": "Vestido de strass"
+  },
+  {
+   "off": 22048,
+   "len": 25,
+   "src": "fc6aef65",
+   "pt": "Vestido cetim e babados"
+  },
+  {
+   "off": 22092,
+   "len": 25,
+   "src": "1b3baa58",
+   "pt": "Vestido de paetê"
+  },
+  {
+   "off": 22136,
+   "len": 25,
+   "src": "e0695cbf",
+   "pt": "Longo franjas com lamê"
+  },
+  {
+   "off": 22180,
+   "len": 25,
+   "src": "6177dd90",
+   "pt": "Vestido princesa simples"
+  },
+  {
+   "off": 22224,
+   "len": 25,
+   "src": "fdcd169e",
+   "pt": "Gala princesa bordado"
+  },
+  {
+   "off": 22268,
+   "len": 25,
+   "src": "af31fb47",
+   "pt": "Vestido de luxo"
+  },
+  {
+   "off": 22312,
+   "len": 25,
+   "src": "2d326cf1",
+   "pt": "Vestido roseira brava"
+  },
+  {
+   "off": 22356,
+   "len": 25,
+   "src": "10cd0199",
+   "pt": "Vestido curto camadas"
+  },
+  {
+   "off": 22400,
+   "len": 25,
+   "src": "8c621aea",
+   "pt": "Vestido curto de tule"
+  },
+  {
+   "off": 22444,
+   "len": 25,
+   "src": "b27ada29",
+   "pt": "Curto todo de paetê"
+  },
+  {
+   "off": 22488,
+   "len": 25,
+   "src": "ed1634ce",
+   "pt": "Joias com barra de renda"
+  },
+  {
+   "off": 22532,
+   "len": 25,
+   "src": "0a82e192",
+   "pt": "Curto de seda plissada"
+  },
+  {
+   "off": 22576,
+   "len": 25,
+   "src": "f3ca84a9",
+   "pt": "Vestido seda com joias"
+  },
+  {
+   "off": 22620,
+   "len": 25,
+   "src": "7d9947e1",
+   "pt": "Longo com miçangas"
+  },
+  {
+   "off": 22664,
+   "len": 25,
+   "src": "55071667",
+   "pt": "Longo enfeitado"
+  },
+  {
+   "off": 22708,
+   "len": 25,
+   "src": "667ad580",
+   "pt": "Vestido sereia babados"
+  },
+  {
+   "off": 22752,
+   "len": 25,
+   "src": "09b50608",
+   "pt": "Vestido floral esguio"
+  },
+  {
+   "off": 22796,
+   "len": 25,
+   "src": "81780ffd",
+   "pt": "Longo drapeado"
+  },
+  {
+   "off": 22840,
+   "len": 25,
+   "src": "7c7d2ca4",
+   "pt": "Curto de oncinha"
+  },
+  {
+   "off": 22884,
+   "len": 25,
+   "src": "3f83a7a9",
+   "pt": "Vestido com corsage"
+  },
+  {
+   "off": 22928,
+   "len": 25,
+   "src": "c810019e",
+   "pt": "Chiffon com top sutiã"
+  },
+  {
+   "off": 22972,
+   "len": 25,
+   "src": "94fa1f6b",
+   "pt": "Curto floco de neve"
+  },
+  {
+   "off": 23016,
+   "len": 25,
+   "src": "e895e051",
+   "pt": "Vestido curto simples"
+  },
+  {
+   "off": 23060,
+   "len": 25,
+   "src": "720790c9",
+   "pt": "Vestido curto de renda"
+  },
+  {
+   "off": 23104,
+   "len": 25,
+   "src": "4c8d756e",
+   "pt": "Miçangas com laço atrás"
+  },
+  {
+   "off": 23148,
+   "len": 25,
+   "src": "98fbc678",
+   "pt": "Vestido Gothic Lolita"
+  },
+  {
+   "off": 23192,
+   "len": 25,
+   "src": "0a8c623a",
+   "pt": "Macaquinho"
+  },
+  {
+   "off": 23236,
+   "len": 25,
+   "src": "f796c339",
+   "pt": "Jardineira risca de giz"
+  },
+  {
+   "off": 23280,
+   "len": 25,
+   "src": "f420859e",
+   "pt": "Jardineira de babados"
+  },
+  {
+   "off": 23324,
+   "len": 25,
+   "src": "4b2006f6",
+   "pt": "Jardineira asiática"
+  },
+  {
+   "off": 23368,
+   "len": 25,
+   "src": "8359cae5",
+   "pt": "Jardineira de seda macia"
+  },
+  {
+   "off": 23412,
+   "len": 25,
+   "src": "a0d49902",
+   "pt": "Macacão longo simples"
+  },
+  {
+   "off": 23456,
+   "len": 25,
+   "src": "c81c0e19",
+   "pt": "Macacão longo de algodão"
+  },
+  {
+   "off": 23500,
+   "len": 25,
+   "src": "9bdb87ae",
+   "pt": "Jardineira alcinha 3/4"
+  },
+  {
+   "off": 23544,
+   "len": 25,
+   "src": "63da04e6",
+   "pt": "Jardineira com laço"
+  },
+  {
+   "off": 23588,
+   "len": 25,
+   "src": "cd9d7893",
+   "pt": "Jardineira de seda 3/4"
+  },
+  {
+   "off": 23632,
+   "len": 25,
+   "src": "6ee3241f",
+   "pt": "Jardineira com renda"
+  },
+  {
+   "off": 23676,
+   "len": 25,
+   "src": "e5165939",
+   "pt": "Jardineira de lamê luxo"
+  },
+  {
+   "off": 23720,
+   "len": 25,
+   "src": "7a958f04",
+   "pt": "Óculos armação plástica"
+  },
+  {
+   "off": 23764,
+   "len": 25,
+   "src": "40829c64",
+   "pt": "Óculos de sol grandes"
+  },
+  {
+   "off": 23808,
+   "len": 25,
+   "src": "d22ff18a",
+   "pt": "Brincos de argola"
+  },
+  {
+   "off": 23852,
+   "len": 25,
+   "src": "2495aa1e",
+   "pt": "Brinco curvo de diamante"
+  },
+  {
+   "off": 23896,
+   "len": 25,
+   "src": "d2125f28",
+   "pt": "Brincos elegantes"
+  },
+  {
+   "off": 23940,
+   "len": 25,
+   "src": "12ea87e5",
+   "pt": "Protetor de orelhas"
+  },
+  {
+   "off": 23984,
+   "len": 25,
+   "src": "b90402b9",
+   "pt": "Bermuda"
+  },
+  {
+   "off": 24028,
+   "len": 25,
+   "src": "0b541a31",
+   "pt": "Vestido de rosas"
+  },
+  {
+   "off": 24072,
+   "len": 25,
+   "src": "08599106",
+   "pt": "Chapéu de festa"
+  },
+  {
+   "off": 24116,
+   "len": 25,
+   "src": "0d0d3664",
+   "pt": "Máscara de festa"
+  },
+  {
+   "off": 24160,
+   "len": 25,
+   "src": "845ebf3e",
+   "pt": "Tênis casual"
+  },
+  {
+   "off": 24204,
+   "len": 25,
+   "src": "210101c3",
+   "pt": "Gargantilha de um fio"
+  },
+  {
+   "off": 24248,
+   "len": 25,
+   "src": "4b01b27e",
+   "pt": "Gargantilha de dois fios"
+  },
+  {
+   "off": 24292,
+   "len": 25,
+   "src": "694600e9",
+   "pt": "Camiseta do Jin"
+  },
+  {
+   "off": 24336,
+   "len": 25,
+   "src": "6f2f92f3",
+   "pt": "Brincos de pérola"
+  },
+  {
+   "off": 24380,
+   "len": 25,
+   "src": "d6737e76",
+   "pt": "Sereia de rosas"
+  },
+  {
+   "off": 24424,
+   "len": 25,
+   "src": "e4cc1bc6",
+   "pt": "Broches de laço"
+  },
+  {
+   "off": 24468,
+   "len": 25,
+   "src": "60b9a168",
+   "pt": "Blusa do Bobby"
+  },
+  {
+   "off": 24512,
+   "len": 25,
+   "src": "b1e5afd8",
+   "pt": "Jaqueta do Bobby"
+  },
+  {
+   "off": 24556,
+   "len": 25,
+   "src": "c015e8c8",
+   "pt": "Calça do Bobby"
+  },
+  {
+   "off": 24600,
+   "len": 25,
+   "src": "2a4f5cc6",
+   "pt": "Chapéu do Bobby"
+  }
+ ]
+}

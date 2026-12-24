@@ -1,0 +1,25 @@
+{
+ "file": "msgsec047.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "8556afda",
+   "fr": "Fonds insuffisants pour\nlancer cette promo.{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "1f336596",
+   "fr": "Ce n'est pas la saison\npour cette promo.{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "560bad31",
+   "fr": "Promo\nimpossible.{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "9c8b60cd",
+   "fr": "Déjà lancée cette année :\npromo impossible.{05}{05}{05}"
+  }
+ ]
+}

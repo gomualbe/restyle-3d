@@ -435,12 +435,12 @@ def test_package_linux_layout(tmp_path):
     (tmp_path / "README.txt").write_text("FabStyle\n", encoding="utf-8")
     tr = make_tree(tmp_path / "tr", {"it/persondata.json": b"{}", "it/guide.md": b"g", "en/glossary.json": b"{}"})
 
-    pkg = pk.assemble_linux(build, tmp_path / "out", "0.4.1", pk.Sources(
+    pkg = pk.assemble_linux(build, tmp_path / "out", "0.4.5", pk.Sources(
         third_party=tp, tools=tools / "fabstyle_tools", versions=versions,
         license=tmp_path / "LICENSE", readme=tmp_path / "README.txt", translations=tr,
         manifest=REPO / "recomplauncher.json"))
 
-    assert pkg.name == "FabStyle-v0.4.1-Linux-x64"
+    assert pkg.name == "FabStyle-v0.4.5-Linux-x64"
     site = "python/lib/python3.13/site-packages/"
     for rel in ("FabStyle", "zakuro/zakuro", "zakuro/LICENSE", "python/bin/python3.13", "recomp/3dsrecomp",
                 site + "fabstyle_tools/translations/it/persondata.json", site + "capstone/__init__.py",
@@ -453,7 +453,7 @@ def test_package_linux_layout(tmp_path):
         assert (pkg / manifest[step]["program"][-1]).exists(), step
     notices = (pkg / "THIRD_PARTY_NOTICES.txt").read_text(encoding="utf-8")
     assert "ZAKURO MIT" in notices and "PSF LINUX" in notices
-    assert (tmp_path / "out" / "FabStyle-v0.4.1-Linux-x64.zip").exists()
+    assert (tmp_path / "out" / "FabStyle-v0.4.5-Linux-x64.zip").exists()
     assert load_check().main([str(pkg), "--repo-root", str(tmp_path / "empty")]) == 0
 
 
