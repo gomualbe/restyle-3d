@@ -46,13 +46,15 @@ fn bring_settings(config: &Ini, settings: &mut Settings) {
 
 fn main() {
     let program = std::env::current_exe().ok().and_then(|exe| Some(exe.parent()?.to_owned())).unwrap_or_default();
+    // inside a Mac app the rest is in Resources, next to the program's own folder
+    let resources = if cfg!(target_os = "macos") { program.join("../Resources") } else { program.clone() };
     let data = flag("--data").unwrap_or_else(|| data::folder(&program));
-    let font = flag("--font").unwrap_or_else(|| program.join("fonts").join("MPLUSRounded1c-Medium.ttf"));
+    let font = flag("--font").unwrap_or_else(|| resources.join("fonts").join("MPLUSRounded1c-Medium.ttf"));
     let python = if cfg!(windows) { "python/python.exe" } else { "python/bin/python3" };
     let tools = Tools {
-        python: flag("--python").unwrap_or_else(|| program.join(python)),
-        recomp: flag("--recomp").unwrap_or_else(|| program.join("recomp").join(if cfg!(windows) { "3dsrecomp.exe" } else { "3dsrecomp" })),
-        compiler: flag("--cc-bin").unwrap_or_else(|| program.join("recomp/llvm-mingw/bin")),
+        python: flag("--python").unwrap_or_else(|| resources.join(python)),
+        recomp: flag("--recomp").unwrap_or_else(|| resources.join("recomp").join(if cfg!(windows) { "3dsrecomp.exe" } else { "3dsrecomp" })),
+        compiler: flag("--cc-bin").unwrap_or_else(|| resources.join("recomp/llvm-mingw/bin")),
     };
     let mut config = match Ini::load(&data.join("config.ini")) {
         Ok(config) => config,
@@ -78,7 +80,7 @@ fn main() {
         start.play = data::ready(&data, &config).map(|rom| (rom, data::recompiled(&data)));
     }
     start.data = data.clone();
-    zakuro::run_shell(Box::new(launcher::Launcher::new(data, tools, config, std::fs::read(font).ok())), start);
+    zakuro::run_shell(Box::new(launcher::Launcher::new(data, resources.join("THIRD_PARTY_NOTICES.txt"), tools, config, std::fs::read(font).ok())), start);
 }
 
 #[cfg(test)]

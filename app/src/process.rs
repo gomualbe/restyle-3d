@@ -16,6 +16,21 @@ pub struct Running {
     group: Group,
 }
 
+/// Opens a file or folder with the program the system has for it.
+pub fn open(path: &std::path::Path) -> std::io::Result<()> {
+    let with = if cfg!(windows) {
+        "explorer"
+    } else if cfg!(target_os = "macos") {
+        "open"
+    } else {
+        "xdg-open"
+    };
+    let mut opener = Command::new(with).arg(path).spawn()?;
+    // waited for, so it leaves nothing behind
+    std::thread::spawn(move || opener.wait());
+    Ok(())
+}
+
 fn read(from: impl Read + Send + 'static, to: Sender<String>) {
     std::thread::spawn(move || {
         let mut from = BufReader::new(from);

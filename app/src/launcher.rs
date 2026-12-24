@@ -4,16 +4,23 @@ use std::path::{Path, PathBuf};
 use std::time::SystemTime;
 
 use zakuro::egui::{self, Ui};
-use zakuro::settings::{Filter, Screens, Settings};
-use zakuro::{Shell, ShellAction, ShellState};
+use zakuro::gilrs::Button;
+use zakuro::settings::{Filter, Keys, PadButtons, Screens, Settings};
+use zakuro::{Notice, Shell, ShellAction, ShellState};
 
 use crate::data;
 use crate::ini::Ini;
-use crate::menu::{self, Hit, Moves, Page, Reader, Row};
+use crate::menu::{self, Family, Hit, Moves, Page, Reader, Row};
+use crate::process;
 use crate::setup::{Problem, Setup, Step, Tools};
 use crate::text::{Lang, Text, LANGUAGES};
 
 const MOST_DETAIL: u32 = 8;
+/// The bindings shown, the first ones of Keys::all_mut and PadButtons::all_mut: the rest came with later consoles, the game has no use for them.
+const KEYS: usize = 16;
+const BUTTONS: usize = 12;
+/// Zakuro's own keys while a game runs.
+const TAKEN: [&str; 7] = ["F1", "F5", "F8", "F9", "F10", "F11", "Tab"];
 
 #[derive(Clone, Copy, PartialEq, Eq, Debug)]
 enum Place {
@@ -22,6 +29,10 @@ enum Place {
     Screen,
     Sound,
     Language,
+    Controls,
+    Keys,
+    Buttons,
+    About,
 }
 
 /// What a row stands for.
@@ -50,10 +61,19 @@ enum Item {
     Cancel,
     InstallCompiler,
     CheckCompiler,
+    /// A binding, by its place in Keys::all_mut or PadButtons::all_mut.
+    Key(usize),
+    Button(usize),
+    ResetKeys,
+    ResetButtons,
+    Notices,
+    Folder,
 }
 
 pub struct Launcher {
     data: PathBuf,
+    /// The file with everyone's licenses.
+    notices: PathBuf,
     config: Ini,
     setup: Setup,
     /// The setup's step last frame.
@@ -69,7 +89,10 @@ pub struct Launcher {
     open: bool,
     /// A binding was waiting last frame, its key isn't a move.
     was_rebinding: bool,
-    error: Option<String>,
+    /// The binding that waits, and the ones before it.
+    waiting: Option<(Item, Keys, PadButtons)>,
+    /// What went wrong with the game, and whether it was running.
+    error: Option<(String, bool)>,
 }
 
 fn items(step: Step, place: Place, paused: bool) -> Vec<Item> {
@@ -85,7 +108,7 @@ fn items(step: Step, place: Place, paused: bool) -> Vec<Item> {
         }
     }
     match (place, paused) {
-        (Place::Top, false) => vec![Item::Play, Item::Open(Place::Screen), Item::Open(Place::Sound), Item::Open(Place::Language), Item::Quit],
+        (Place::Top, false) => vec![Item::Play, Item::Open(Place::Screen), Item::Open(Place::Sound), Item::Open(Place::Controls), Item::Open(Place::Language), Item::Open(Place::About), Item::Quit],
         (Place::Top, true) => vec![
             Item::Resume,
             Item::SaveState,
@@ -93,18 +116,57 @@ fn items(step: Step, place: Place, paused: bool) -> Vec<Item> {
             Item::Slot,
             Item::Open(Place::Screen),
             Item::Open(Place::Sound),
+            Item::Open(Place::Controls),
             Item::ToMenu,
         ],
         (Place::Screen, _) => vec![Item::Layout, Item::Detail, Item::Filter, Item::FullScreen, Item::FrameRate, Item::Back],
         (Place::Sound, _) => vec![Item::Volume, Item::Mute, Item::Back],
         (Place::Language, _) => languages.chain([Item::Back]).collect(),
+        (Place::Controls, _) => vec![Item::Open(Place::Keys), Item::Open(Place::Buttons), Item::Back],
+        (Place::Keys, _) => (0..KEYS).map(Item::Key).chain([Item::ResetKeys, Item::Back]).collect(),
+        (Place::Buttons, _) => (0..BUTTONS).map(Item::Button).chain([Item::ResetButtons, Item::Back]).collect(),
+        (Place::About, _) => vec![Item::Notices, Item::Folder, Item::Back],
     }
+}
+
+/// Gives what a binding just took from another one the place it left, or puts it back when it isn't ours to take.
+fn swap<T: PartialEq + Copy, const N: usize>(now: [(&'static str, &mut T); N], before: [(&'static str, &mut T); N], index: usize, free: impl Fn(T) -> bool) -> bool {
+    let left = *before[index].1;
+    let taken = *now[index].1;
+    if taken == left {
+        return false;
+    }
+    let back = !free(taken);
+    for (at, (_, one)) in now.into_iter().enumerate() {
+        if (at == index && back) || (at != index && !back && *one == taken) {
+            *one = left;
+        }
+    }
+    true
 }
 
 /// The one after (or before) value in all, going round.
 fn next<T: Copy + PartialEq>(all: &[T], value: T, by: i32) -> T {
     let at = all.iter().position(|&one| one == value).unwrap_or(0);
     all[menu::step(at, by, all.len())]
+}
+
+/// A key as its cap says it.
+fn key_name(name: &str) -> String {
+    let short = match name {
+        "Up" => "\u{2191}",
+        "Down" => "\u{2193}",
+        "Left" => "\u{2190}",
+        "Right" => "\u{2192}",
+        "ShiftLeft" => "Shift \u{2190}",
+        "ShiftRight" => "Shift \u{2192}",
+        "ControlLeft" => "Ctrl \u{2190}",
+        "ControlRight" => "Ctrl \u{2192}",
+        "AltLeft" => "Alt",
+        "AltRight" => "Alt Gr",
+        other => other,
+    };
+    short.to_owned()
 }
 
 fn ago(time: SystemTime) -> String {
@@ -117,11 +179,12 @@ fn ago(time: SystemTime) -> String {
 }
 
 impl Launcher {
-    pub fn new(data: PathBuf, tools: Tools, config: Ini, font: Option<Vec<u8>>) -> Launcher {
+    pub fn new(data: PathBuf, notices: PathBuf, tools: Tools, config: Ini, font: Option<Vec<u8>>) -> Launcher {
         let lang = Lang::of(config.get("game", "variant").unwrap_or_default());
         let setup = Setup::new(data.clone(), tools, &config);
         let mut launcher = Launcher {
             data,
+            notices,
             config,
             step: setup.step,
             setup,
@@ -133,6 +196,7 @@ impl Launcher {
             reader: Reader::default(),
             open: false,
             was_rebinding: false,
+            waiting: None,
             error: None,
         };
         launcher.at = launcher.first_row();
@@ -186,9 +250,27 @@ impl Launcher {
             Item::Slot => (Text::Slot, Some(format!("{} - {}", state.slot, state.saved.map_or_else(|| say(Text::Empty).to_owned(), ago)))),
             Item::Open(Place::Sound) => (Text::Sound, None),
             Item::Open(Place::Language) => (Text::Language, None),
+            Item::Open(Place::Controls) => (Text::Controls, None),
+            Item::Open(Place::Keys) => (Text::Keyboard, None),
+            Item::Open(Place::Buttons) => (Text::Controller, None),
+            Item::Open(Place::About) => (Text::About, None),
+            Item::Key(index) | Item::Button(index) => {
+                let key = item == Item::Key(index);
+                let value = if state.rebinding && self.waiting.as_ref().is_some_and(|(waiting, ..)| *waiting == item) {
+                    say(if key { Text::PressKey } else { Text::PressButton }).to_owned()
+                } else if key {
+                    key_name(&zakuro::key_name(*settings.keys.clone().all_mut()[index].1))
+                } else {
+                    self.family(state).name(*settings.pad.clone().all_mut()[index].1).to_owned()
+                };
+                return Row { label: self.console_button(index), value: Some(value), turns: false };
+            }
+            Item::ResetKeys | Item::ResetButtons => (Text::AsBefore, None),
+            Item::Notices => (Text::Notices, None),
+            Item::Folder => (Text::Folder, None),
             Item::Speak(index) => {
                 let label = LANGUAGES.get(index).map_or_else(|| say(Text::Original), |(_, name)| name);
-                return Row { label, value: None };
+                return Row { label: label.to_owned(), value: None, turns: false };
             }
             Item::PickDump if self.step == Step::Dump => (Text::PickDump, None),
             Item::PickDump => (Text::PickOther, None),
@@ -224,7 +306,27 @@ impl Launcher {
             Item::Volume => (Text::Volume, Some(format!("{:.0}%", settings.volume * 100.0))),
             Item::Mute => (Text::Mute, switch(settings.mute)),
         };
-        Row { label: say(label), value }
+        let turns = value.is_some();
+        Row { label: say(label).to_owned(), value, turns }
+    }
+
+    /// A button of the console, by its place in the bindings.
+    fn console_button(&self, index: usize) -> String {
+        const PLAIN: [&str; 8] = ["A", "B", "X", "Y", "L", "R", "Start", "Select"];
+        const WAYS: [&str; 4] = ["\u{2191}", "\u{2193}", "\u{2190}", "\u{2192}"];
+        match PLAIN.get(index) {
+            Some(name) => (*name).to_owned(),
+            None => format!("{} {}", self.lang.say(if index < 12 { Text::CrossPad } else { Text::CirclePad }), WAYS[index % 4]),
+        }
+    }
+
+    fn family(&self, state: &ShellState) -> Family {
+        Family::of(state.pad.as_deref().unwrap_or_default())
+    }
+
+    /// The page behind this one.
+    fn behind(&self) -> Place {
+        if matches!(self.place, Place::Keys | Place::Buttons) { Place::Controls } else { Place::Top }
     }
 
     fn go(&mut self, place: Place) {
@@ -234,6 +336,7 @@ impl Launcher {
         self.at = match place {
             Place::Top => self.top_at,
             Place::Language => self.language_row(),
+            Place::Controls if self.place == Place::Buttons => 1,
             _ => 0,
         };
         self.setup.problem = None;
@@ -293,7 +396,20 @@ impl Launcher {
                 return None;
             }
             Item::Back => {
-                self.go(Place::Top);
+                self.go(self.behind());
+                return None;
+            }
+            Item::Key(index) | Item::Button(index) => {
+                self.waiting = Some((item, settings.keys.clone(), settings.pad.clone()));
+                return Some(if item == Item::Key(index) { ShellAction::RebindKey(index) } else { ShellAction::RebindPad(index) });
+            }
+            Item::ResetKeys => settings.keys = Keys::default(),
+            Item::ResetButtons => settings.pad = PadButtons::default(),
+            Item::Notices | Item::Folder => {
+                let path = if item == Item::Folder { &self.data } else { &self.notices };
+                if let Err(error) = process::open(path) {
+                    log::warn!("{} can't be opened, {error}", path.display());
+                }
                 return None;
             }
             Item::Layout => settings.layout = next(&Screens::ALL, settings.layout, by),
@@ -308,7 +424,10 @@ impl Launcher {
 
     fn panel(&self, item: Item, state: &ShellState) -> (&'static str, String) {
         let say = |text| self.lang.say(text);
-        if let Some(error) = &self.error {
+        if let Some((error, ran)) = &self.error {
+            if *ran {
+                return (say(Text::Stopped), format!("{}\n\n{}: {error}", say(Text::StoppedNote), say(Text::Details)));
+            }
             return (say(Text::Failed), error.clone());
         }
         let logged = |log: &Path| format!("{}: {}", say(Text::Log), log.display());
@@ -335,6 +454,10 @@ impl Launcher {
             (Step::Preparing, ..) => (Text::Preparing, Text::PreparingNote),
             (Step::Movies, ..) => (Text::Movies, Text::MoviesNote),
             (Step::NoCompiler, ..) => (Text::Movies, Text::CompilerNote),
+            (_, Place::Controls, _) => (Text::Controls, Text::ControlsNote),
+            (_, Place::Keys, _) => (Text::Keyboard, Text::KeysNote),
+            (_, Place::Buttons, _) => (Text::Controller, Text::PadNote),
+            (_, Place::About, _) => (Text::About, Text::AboutNote),
             (Step::Ready, Place::Top, _) if !state.paused => (Text::Ready, Text::ReadyNote),
             _ => return ("", String::new()),
         };
@@ -386,10 +509,20 @@ impl Shell for Launcher {
             moves = Moves::default();
         }
         self.open = state.paused;
+        let mut actions = Vec::new();
+        if !state.rebinding {
+            if let Some((item, mut keys, mut pad)) = self.waiting.take_if(|_| self.was_rebinding) {
+                let changed = match item {
+                    Item::Key(index) => swap(settings.keys.all_mut(), keys.all_mut(), index, |key| !TAKEN.contains(&zakuro::key_name(key).as_str())),
+                    Item::Button(index) => swap(settings.pad.all_mut(), pad.all_mut(), index, |button| button != Button::Mode),
+                    _ => false,
+                };
+                actions.extend(changed.then_some(ShellAction::Settings));
+            }
+        }
         self.was_rebinding = state.rebinding;
 
         self.setup.poll(&mut self.config);
-        let mut actions = Vec::new();
         if moves.back {
             if let (_, Some(item)) = self.way_back(state.paused) {
                 actions.extend(self.act(item, 1, state, settings));
@@ -424,9 +557,14 @@ impl Shell for Launcher {
             Place::Language => say(Text::Language),
             Place::Screen => say(Text::Screen),
             Place::Sound => say(Text::Sound),
+            Place::Controls => say(Text::Controls),
+            Place::Keys => say(Text::Keyboard),
+            Place::Buttons => say(Text::Controller),
+            Place::About => say(Text::About),
         };
         let pad = self.reader.on_pad;
-        let (ok, back) = if pad { ("A", "B") } else { ("Enter", "Esc") };
+        let family = self.family(state);
+        let (ok, back) = if pad { (family.name(family.yes_no().0), family.name(family.yes_no().1)) } else { ("Enter", "Esc") };
         let does = if rows[self.at].value.is_some() { Text::Change } else { Text::Select };
         let (leave, _) = self.way_back(state.paused);
         let (panel_title, panel) = self.panel(items[self.at], state);
@@ -449,7 +587,10 @@ impl Shell for Launcher {
             Some(Hit::Change(index, by)) => Some((index, by)),
             None => None,
         };
-        if let Some((index, by)) = picked {
+        if state.rebinding {
+            // a click or a finger anywhere on the list gives up the change
+            actions.extend(picked.map(|_| ShellAction::KeepBinding));
+        } else if let Some((index, by)) = picked {
             actions.extend(self.act(items[index], by, state, settings));
         }
         // the pause opens anew next time
@@ -459,8 +600,20 @@ impl Shell for Launcher {
         actions
     }
 
-    fn failed(&mut self, error: String) {
-        self.error = Some(error);
+    fn failed(&mut self, error: String, ran: bool) {
+        self.error = Some((error, ran));
+    }
+
+    fn words(&self, notice: Notice) -> String {
+        let say = |text| self.lang.say(text);
+        match notice {
+            Notice::Saved(slot) => format!("{} {slot}", say(Text::Saved)),
+            Notice::Loaded(slot) => format!("{} {slot}", say(Text::Loaded)),
+            Notice::Empty(slot) => format!("{} {slot}", say(Text::NothingSaved)),
+            Notice::NotSaved(error) => format!("{}\n{error}", say(Text::NotSaved)),
+            Notice::NotLoaded(error) => format!("{}\n{error}", say(Text::NotLoaded)),
+            Notice::Slow => say(Text::Slow).to_owned(),
+        }
     }
 
     fn closing(&mut self, state: &ShellState) {
@@ -496,7 +649,7 @@ mod tests {
     fn launcher() -> Launcher {
         let mut config = Ini::load(Path::new("nowhere/config.ini")).unwrap();
         config.set("game", "variant", "en");
-        let mut launcher = Launcher::new(PathBuf::from("nowhere"), Tools::default(), config, None);
+        let mut launcher = Launcher::new(PathBuf::from("nowhere"), PathBuf::from("nowhere"), Tools::default(), config, None);
         at_step(&mut launcher, Step::Ready);
         launcher
     }
@@ -545,7 +698,7 @@ mod tests {
         for size in [[200.0, 120.0], [400.0, 480.0], [600.0, 1400.0], [3840.0, 1080.0], [1.0, 1.0]] {
             for paused in [false, true] {
                 for step in [Step::Dump, Step::Language, Step::Preparing, Step::Movies, Step::NoCompiler, Step::Ready] {
-                    for place in [Place::Top, Place::Screen, Place::Sound, Place::Language] {
+                    for place in [Place::Top, Place::Screen, Place::Sound, Place::Language, Place::Controls, Place::Keys, Place::Buttons, Place::About] {
                         at_step(&mut launcher, step);
                         launcher.open = paused;
                         launcher.place = place;
@@ -580,6 +733,66 @@ mod tests {
         assert!(frame(&mut launcher, &ctx, &state(false), &mut settings, &[egui::Key::Enter], [1000.0, 700.0]).is_empty());
         assert_eq!((launcher.step, launcher.place, launcher.at), (Step::Dump, Place::Top, 0));
         assert!(matches!(frame(&mut launcher, &ctx, &state(false), &mut settings, &[egui::Key::Escape], [1000.0, 700.0])[..], [ShellAction::Quit]));
+    }
+
+    /// Asks for a binding from its row and gives it that key, as Zakuro would.
+    fn bind(launcher: &mut Launcher, settings: &mut Settings, index: usize, key: impl FnOnce(&mut Keys)) -> Vec<ShellAction> {
+        let ctx = egui::Context::default();
+        launcher.place = Place::Keys;
+        launcher.at = index;
+        let mut state = state(false);
+        let asked = frame(launcher, &ctx, &state, settings, &[egui::Key::Enter], [1000.0, 700.0]);
+        assert!(matches!(asked[..], [ShellAction::RebindKey(row)] if row == index));
+        state.rebinding = true;
+        assert!(frame(launcher, &ctx, &state, settings, &[], [1000.0, 700.0]).is_empty());
+        key(&mut settings.keys);
+        state.rebinding = false;
+        frame(launcher, &ctx, &state, settings, &[egui::Key::Escape], [1000.0, 700.0])
+    }
+
+    #[test]
+    fn a_key_in_use_swaps_and_the_emulators_own_stay() {
+        let (mut launcher, mut settings) = (launcher(), Settings::default());
+        let usual = Keys::default();
+        // B's key on A: B gets A's
+        assert!(matches!(bind(&mut launcher, &mut settings, 0, |keys| keys.a = keys.b)[..], [ShellAction::Settings]));
+        assert_eq!((settings.keys.a, settings.keys.b), (usual.b, usual.a));
+        // the key that was taken is not a move of the menu
+        assert_eq!(launcher.place, Place::Keys);
+        // left as it was with Escape
+        let before = settings.keys.clone();
+        assert!(bind(&mut launcher, &mut settings, 3, |_| {}).is_empty());
+        assert_eq!(settings.keys, before);
+        launcher.act(Item::ResetKeys, 1, &state(false), &mut settings);
+        assert_eq!(settings.keys, usual);
+        // Zakuro's own keys, and a controller's Home, can't be taken
+        let (mut pad, mut old) = (PadButtons { a: Button::Mode, ..PadButtons::default() }, PadButtons::default());
+        assert!(swap(pad.all_mut(), old.all_mut(), 0, |button| button != Button::Mode));
+        assert_eq!(pad, PadButtons::default());
+    }
+
+    #[test]
+    fn pages_go_back_one_at_a_time() {
+        let (mut launcher, ctx, mut settings) = (launcher(), egui::Context::default(), Settings::default());
+        let size = [1000.0, 700.0];
+        launcher.place = Place::Controls;
+        launcher.act(Item::Open(Place::Buttons), 1, &state(false), &mut settings);
+        frame(&mut launcher, &ctx, &state(false), &mut settings, &[egui::Key::Escape], size);
+        assert_eq!((launcher.place, launcher.at), (Place::Controls, 1));
+        frame(&mut launcher, &ctx, &state(false), &mut settings, &[egui::Key::Escape], size);
+        assert_eq!(launcher.place, Place::Top);
+    }
+
+    #[test]
+    fn a_long_list_follows_the_selection() {
+        let (mut launcher, ctx, mut settings) = (launcher(), egui::Context::default(), Settings::default());
+        launcher.place = Place::Keys;
+        for _ in 0..KEYS + 1 {
+            frame(&mut launcher, &ctx, &state(false), &mut settings, &[egui::Key::ArrowDown], [600.0, 300.0]);
+        }
+        assert_eq!(launcher.at, KEYS + 1);
+        frame(&mut launcher, &ctx, &state(false), &mut settings, &[egui::Key::Enter], [600.0, 300.0]);
+        assert_eq!(launcher.place, Place::Controls);
     }
 
     #[test]

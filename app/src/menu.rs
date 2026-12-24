@@ -34,6 +34,63 @@ pub struct Reader {
     pub on_pad: bool,
 }
 
+/// Whose names a controller's buttons go by.
+#[derive(Clone, Copy, PartialEq, Eq, Debug)]
+pub enum Family {
+    Xbox,
+    PlayStation,
+    Nintendo,
+}
+
+impl Family {
+    pub fn of(name: &str) -> Family {
+        let name = name.to_lowercase();
+        let any = |words: &[&str]| words.iter().any(|word| name.contains(word));
+        if any(&["xbox", "x-box", "xinput"]) {
+            Family::Xbox
+        } else if any(&["playstation", "dualsense", "dualshock", "sony", "ps3", "ps4", "ps5"]) || name == "wireless controller" {
+            Family::PlayStation
+        } else if any(&["nintendo", "switch", "joy-con", "pro controller"]) {
+            Family::Nintendo
+        } else {
+            Family::Xbox
+        }
+    }
+
+    /// Buttons that say yes and no: Nintendo's A is on the right, the others' yes is at the bottom.
+    pub fn yes_no(self) -> (Button, Button) {
+        if self == Family::Nintendo { (Button::East, Button::South) } else { (Button::South, Button::East) }
+    }
+
+    pub fn name(self, button: Button) -> &'static str {
+        let [xbox, playstation, nintendo] = match button {
+            Button::South => ["A", "\u{d7}", "B"],
+            Button::East => ["B", "\u{25cb}", "A"],
+            Button::North => ["Y", "\u{25b3}", "X"],
+            Button::West => ["X", "\u{25a1}", "Y"],
+            Button::LeftTrigger => ["LB", "L1", "L"],
+            Button::RightTrigger => ["RB", "R1", "R"],
+            Button::LeftTrigger2 => ["LT", "L2", "ZL"],
+            Button::RightTrigger2 => ["RT", "R2", "ZR"],
+            Button::Select => ["View", "Create", "-"],
+            Button::Start => ["Menu", "Options", "+"],
+            Button::LeftThumb => ["LS", "L3", "LS"],
+            Button::RightThumb => ["RS", "R3", "RS"],
+            Button::Mode => ["Home", "PS", "Home"],
+            Button::DPadUp => ["\u{2191}"; 3],
+            Button::DPadDown => ["\u{2193}"; 3],
+            Button::DPadLeft => ["\u{2190}"; 3],
+            Button::DPadRight => ["\u{2192}"; 3],
+            other => [zakuro::button_name(other); 3],
+        };
+        match self {
+            Family::Xbox => xbox,
+            Family::PlayStation => playstation,
+            Family::Nintendo => nintendo,
+        }
+    }
+}
+
 impl Reader {
     pub fn read(&mut self, ui: &Ui, state: &ShellState) -> Moves {
         let mut moves = Moves::default();
@@ -52,6 +109,7 @@ impl Reader {
                 }
             }
         });
+        let (yes, no) = Family::of(state.pad.as_deref().unwrap_or_default()).yes_no();
         for button in &state.pressed {
             self.on_pad = true;
             match button {
@@ -59,8 +117,10 @@ impl Reader {
                 Button::DPadDown => moves.vertical += 1,
                 Button::DPadLeft => moves.change -= 1,
                 Button::DPadRight => moves.change += 1,
-                Button::South | Button::Start => moves.ok = true,
-                Button::East | Button::Mode => moves.back = true,
+                Button::Start => moves.ok = true,
+                Button::Mode => moves.back = true,
+                button if *button == yes => moves.ok = true,
+                button if *button == no => moves.back = true,
                 _ => {}
             }
         }
@@ -102,8 +162,10 @@ pub fn step(at: usize, by: i32, count: usize) -> usize {
 
 /// A row: its words, and its value when it holds one.
 pub struct Row {
-    pub label: &'static str,
+    pub label: String,
     pub value: Option<String>,
+    /// Left and right change the value; otherwise the row is picked to change it.
+    pub turns: bool,
 }
 
 pub enum Hit {
@@ -157,7 +219,12 @@ pub fn show(ui: &mut Ui, page: &Page, at: &mut usize, moves: Moves) -> Option<Hi
 
     let menu_width = if wide { all.width() * 0.46 - margin } else { all.width() - margin * 2.0 };
     let bottom = all.bottom() - 84.0 * s;
-    let row_height = (52.0 * s).min((bottom - y) / page.rows.len().max(1) as f32);
+    // rows shrink a little to fit, past that the list scrolls
+    let row_height = (52.0 * s).min((bottom - y) / page.rows.len().max(1) as f32).max(38.0 * s);
+    let shown = (((bottom - y) / row_height + 0.01) as usize).clamp(1, page.rows.len().max(1));
+    let last_first = page.rows.len() - shown.min(page.rows.len());
+    let place = ui.id().with(("first row", page.title));
+    let (mut first, mut slid) = ui.data(|data| data.get_temp::<(usize, f32)>(place)).unwrap_or_default();
 
     if moves.vertical != 0 {
         *at = step(*at, moves.vertical, page.rows.len());
@@ -165,8 +232,29 @@ pub fn show(ui: &mut Ui, page: &Page, at: &mut usize, moves: Moves) -> Option<Hi
     *at = (*at).min(page.rows.len().saturating_sub(1));
     let mut hit = None;
     let moved = ui.input(|input| input.pointer.delta() != egui::Vec2::ZERO || input.pointer.any_pressed());
-    for (index, row) in page.rows.iter().enumerate() {
-        let rect = Rect::from_min_size(pos2(left - 10.0 * s, y + row_height * index as f32), vec2(menu_width + 10.0 * s, row_height * 0.88));
+    if last_first > 0 {
+        // the wheel, or a finger dragging the list
+        let list = Rect::from_min_size(pos2(left - 10.0 * s, y), vec2(menu_width + 10.0 * s, row_height * shown as f32));
+        let dragged = ui.interact(list, ui.id().with("list"), Sense::DRAG).drag_delta().y;
+        slid += dragged + if ui.rect_contains_pointer(list) { ui.input(|input| input.smooth_scroll_delta().y) } else { 0.0 };
+        let by = (slid / row_height) as i64;
+        if by != 0 {
+            slid -= by as f32 * row_height;
+            first = (first as i64 - by).clamp(0, last_first as i64) as usize;
+            *at = (*at).clamp(first, first + shown - 1);
+        }
+        let middle = left - 24.0 * s;
+        if first > 0 {
+            arrow(&painter, pos2(middle, y + row_height * 0.44), -7.0 * s);
+        }
+        if first < last_first {
+            arrow(&painter, pos2(middle, y + row_height * (shown as f32 - 0.56)), 7.0 * s);
+        }
+    }
+    first = first.max((*at + 1).saturating_sub(shown)).min(*at).min(last_first);
+    ui.data_mut(|data| data.insert_temp(place, (first, slid)));
+    for (index, row) in page.rows.iter().enumerate().skip(first).take(shown) {
+        let rect = Rect::from_min_size(pos2(left - 10.0 * s, y + row_height * (index - first) as f32), vec2(menu_width + 10.0 * s, row_height * 0.88));
         let response = ui.interact(rect, ui.id().with(("row", index)), Sense::CLICK);
         if moved && response.contains_pointer() {
             *at = index;
@@ -176,32 +264,32 @@ pub fn show(ui: &mut Ui, page: &Page, at: &mut usize, moves: Moves) -> Option<Hi
             painter.rect_filled(rect, 8.0 * s, ACCENT);
         }
         let color = if chosen { Color32::WHITE } else { TEXT };
-        painter.text(pos2(left + 12.0 * s, rect.center().y), Align2::LEFT_CENTER, row.label, font(22.0), color);
+        painter.text(pos2(left + 12.0 * s, rect.center().y), Align2::LEFT_CENTER, &row.label, font(22.0), color);
         let arrows = rect.right() - 210.0 * s;
         if let Some(value) = &row.value {
             let middle = (arrows + rect.right()) / 2.0;
             fit(&painter, pos2(middle, rect.center().y), value, 19.0 * s, 156.0 * s, if chosen { Color32::WHITE } else { DIM });
-            if chosen {
+            if chosen && row.turns {
                 triangle(&painter, pos2(arrows + 14.0 * s, rect.center().y), -6.0 * s);
                 triangle(&painter, pos2(rect.right() - 14.0 * s, rect.center().y), 6.0 * s);
             }
         }
         if response.clicked() {
             let click = response.interact_pointer_pos().unwrap_or(rect.center());
-            hit = Some(match row.value {
-                Some(_) if click.x > arrows && click.x < arrows + 60.0 * s => Hit::Change(index, -1),
-                Some(_) => Hit::Change(index, 1),
-                None => Hit::Pick(index),
+            hit = Some(match row.turns {
+                true if click.x > arrows && click.x < arrows + 60.0 * s => Hit::Change(index, -1),
+                true => Hit::Change(index, 1),
+                false => Hit::Pick(index),
             });
-        } else if chosen && row.value.is_some() && (moves.change != 0 || moves.ok) {
+        } else if chosen && row.turns && (moves.change != 0 || moves.ok) {
             hit = Some(Hit::Change(index, if moves.change < 0 { -1 } else { 1 }));
-        } else if chosen && row.value.is_none() && moves.ok {
+        } else if chosen && !row.turns && moves.ok {
             hit = Some(Hit::Pick(index));
         }
     }
 
     if !(page.panel_title.is_empty() && page.panel.is_empty()) {
-        let after = y + row_height * page.rows.len() as f32 + 12.0 * s;
+        let after = y + row_height * shown as f32 + 12.0 * s;
         let card = if wide {
             Rect::from_min_max(pos2(all.left() + all.width() * 0.52, y), pos2(all.right() - margin, bottom - 12.0 * s))
         } else {
@@ -268,6 +356,13 @@ fn bar(painter: &egui::Painter, room: Rect, progress: Option<f32>, time: f64) {
     }
 }
 
+/// Up or down: there's more that way.
+fn arrow(painter: &egui::Painter, center: Pos2, reach: f32) {
+    let half = reach.abs();
+    let points = vec![center + vec2(0.0, reach), center + vec2(half, -reach * 0.6), center + vec2(-half, -reach * 0.6)];
+    painter.add(egui::Shape::convex_polygon(points, PINK, Stroke::NONE));
+}
+
 fn triangle(painter: &egui::Painter, center: Pos2, reach: f32) {
     let half = reach.abs();
     let points = vec![center + vec2(reach, 0.0), center + vec2(-reach * 0.6, half), center + vec2(-reach * 0.6, -half)];
@@ -284,6 +379,20 @@ mod tests {
         assert_eq!(step(3, 1, 4), 0);
         assert_eq!(step(1, 1, 4), 2);
         assert_eq!(step(0, 1, 0), 0);
+    }
+
+    #[test]
+    fn controllers_go_by_their_own_names() {
+        let named = |name| Family::of(name).name(Button::South);
+        assert_eq!(named("Xbox Wireless Controller"), "A");
+        assert_eq!(named("Microsoft X-Box 360 pad 0"), "A");
+        assert_eq!(named("Sony Interactive Entertainment DualSense Wireless Controller"), "\u{d7}");
+        assert_eq!(named("Wireless Controller"), "\u{d7}");
+        assert_eq!(named("Pro Controller"), "B");
+        assert_eq!(named(""), "A");
+        // yes is what says A on every pad that has one
+        assert_eq!(Family::Nintendo.name(Family::Nintendo.yes_no().0), "A");
+        assert_eq!(Family::Xbox.name(Family::Xbox.yes_no().0), "A");
     }
 
     #[test]

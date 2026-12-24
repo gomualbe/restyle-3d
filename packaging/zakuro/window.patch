@@ -73,7 +73,7 @@ index 8547446..e54201e 100644
          self.pro_held = held;
          pressed
 diff --git a/crates/zakuro/src/lib.rs b/crates/zakuro/src/lib.rs
-index 54d3b1a..3e93485 100644
+index 54d3b1a..33ad109 100644
 --- a/crates/zakuro/src/lib.rs
 +++ b/crates/zakuro/src/lib.rs
 @@ -14,7 +14,8 @@ mod present;
@@ -86,18 +86,20 @@ index 54d3b1a..3e93485 100644
  mod subtitles;
  mod zig;
  
-@@ -27,6 +28,10 @@ use winit::event_loop::{ActiveEventLoop, ControlFlow, EventLoop};
+@@ -27,6 +28,12 @@ use winit::event_loop::{ActiveEventLoop, ControlFlow, EventLoop};
  use winit::keyboard::{KeyCode, PhysicalKey};
  use winit::window::{Fullscreen, Window, WindowId};
  
 +pub use egui;
 +pub use gilrs;
-+pub use shell::{Shell, ShellAction, ShellOptions, ShellState};
++pub use gamepad::button_name;
++pub use menus::key_name;
++pub use shell::{Notice, Shell, ShellAction, ShellOptions, ShellState};
 +
  use zakuro_common::Screen;
  use zakuro_core::{loader, Config, FrameOutcome, System};
  use zakuro_gpu::{layout, GpuScreen, Overlay, PresentError, RendererKind, ScreenImage};
-@@ -77,6 +82,38 @@ pub fn run_with(linked: Option<Linked>, overlay: Option<Box<dyn GameOverlay>>) {
+@@ -77,6 +84,38 @@ pub fn run_with(linked: Option<Linked>, overlay: Option<Box<dyn GameOverlay>>) {
              std::process::exit(2);
          }
      };
@@ -136,7 +138,7 @@ index 54d3b1a..3e93485 100644
      let mut settings = Settings::load();
      // the console's own number, made the first time and kept, it tells this one apart from others over local wireless
      if settings.console_id == 0 {
-@@ -87,12 +124,14 @@ pub fn run_with(linked: Option<Linked>, overlay: Option<Box<dyn GameOverlay>>) {
+@@ -87,12 +126,14 @@ pub fn run_with(linked: Option<Linked>, overlay: Option<Box<dyn GameOverlay>>) {
          settings.save();
      }
  
@@ -152,7 +154,7 @@ index 54d3b1a..3e93485 100644
      let mut app = App {
          keyboard: Keyboard::new(settings.keys.clone()),
          gamepads: gamepad::Gamepads::new(settings.pad.clone()),
-@@ -104,6 +143,7 @@ pub fn run_with(linked: Option<Linked>, overlay: Option<Box<dyn GameOverlay>>) {
+@@ -104,6 +145,7 @@ pub fn run_with(linked: Option<Linked>, overlay: Option<Box<dyn GameOverlay>>) {
          active: settings.clone(),
          settings,
          linked,
@@ -160,7 +162,7 @@ index 54d3b1a..3e93485 100644
          overlay,
          overlay_corner: None,
          library: Library::new(data_dir.clone()),
-@@ -112,6 +152,7 @@ pub fn run_with(linked: Option<Linked>, overlay: Option<Box<dyn GameOverlay>>) {
+@@ -112,6 +154,7 @@ pub fn run_with(linked: Option<Linked>, overlay: Option<Box<dyn GameOverlay>>) {
          menus: {
              let mut menus = Menus::default();
              menus.slot = 1;
@@ -168,7 +170,15 @@ index 54d3b1a..3e93485 100644
              menus
          },
          jobs: Vec::new(),
-@@ -401,6 +442,8 @@ struct App {
+@@ -122,6 +165,7 @@ pub fn run_with(linked: Option<Linked>, overlay: Option<Box<dyn GameOverlay>>) {
+         window: None,
+         audio: None,
+         mouse_down: false,
++        finger: None,
+         tilting_from: None,
+         cursor: (0.0, 0.0),
+         last_title_update: Instant::now(),
+@@ -401,6 +445,8 @@ struct App {
      /// the settings in force, what the running game has of its own over the general ones, which is all there is w/o a game
      active: Settings,
      linked: Option<Linked>,
@@ -177,7 +187,16 @@ index 54d3b1a..3e93485 100644
      /// what the program built on Zakuro shows over the game, and the line it keeps in the corner now
      overlay: Option<Box<dyn GameOverlay>>,
      overlay_corner: Option<String>,
-@@ -527,6 +570,15 @@ Games run much slower that way, and texture packs are left out. Updating the gra
+@@ -431,6 +477,8 @@ struct App {
+     top_shape: settings::TopShape,
+     /// the left button is down, and where the pointer is, in window pixels
+     mouse_down: bool,
++    /// the finger on the screen, the first one down plays the pointer
++    finger: Option<u64>,
+     /// where the pointer was when the right button went down, it tilts the console while held
+     tilting_from: Option<(f32, f32)>,
+     cursor: (f32, f32),
+@@ -527,6 +575,15 @@ Games run much slower that way, and texture packs are left out. Updating the gra
  what went wrong. To draw in software without this message, turn off \"Draw the 3D on the GPU\" in Settings, Graphics.";
  
  impl ApplicationHandler for App {
@@ -193,7 +212,7 @@ index 54d3b1a..3e93485 100644
      fn resumed(&mut self, event_loop: &ActiveEventLoop) {
          if self.window.is_some() {
              return;
-@@ -537,6 +589,10 @@ impl ApplicationHandler for App {
+@@ -537,6 +594,10 @@ impl ApplicationHandler for App {
          if let Some((x, y)) = self.options.at {
              attributes = attributes.with_position(winit::dpi::PhysicalPosition::new(x, y));
          }
@@ -204,7 +223,7 @@ index 54d3b1a..3e93485 100644
          let renderer = self.options.renderer.unwrap_or(match self.settings.renderer {
              Renderer::Vulkan => RendererKind::Vulkan,
              Renderer::OpenGl => RendererKind::OpenGl,
-@@ -558,7 +614,11 @@ impl ApplicationHandler for App {
+@@ -558,7 +619,11 @@ impl ApplicationHandler for App {
                  backend.set_top_width(self.active.top_shape.width());
                  backend.set_scaling(self.active.filter.screens(), self.active.integer_scale);
                  backend.set_stereo(self.active.stereo());
@@ -217,7 +236,7 @@ index 54d3b1a..3e93485 100644
                  self.window = Some(window);
                  self.backend = Some(backend);
                  if self.options.fullscreen {
-@@ -566,6 +626,9 @@ impl ApplicationHandler for App {
+@@ -566,6 +631,9 @@ impl ApplicationHandler for App {
                  }
                  // the game the command line names starts on the device the presenter may lend the renderer, once there's one
                  self.start();
@@ -227,7 +246,7 @@ index 54d3b1a..3e93485 100644
              }
              Err(error) => {
                  eprintln!("zakuro: could not start the {renderer:?} backend: {error}");
-@@ -594,6 +657,9 @@ impl ApplicationHandler for App {
+@@ -594,6 +662,9 @@ impl ApplicationHandler for App {
              WindowEvent::Focused(true) => self.focused = true,
              WindowEvent::Focused(false) => {
                  self.focused = false;
@@ -237,7 +256,53 @@ index 54d3b1a..3e93485 100644
                  self.fast_forward_key = false;
                  self.blow(false);
                  self.keyboard.release();
-@@ -855,6 +921,8 @@ impl App {
+@@ -620,6 +691,22 @@ impl ApplicationHandler for App {
+                 self.touch();
+                 self.tilt();
+             }
++            WindowEvent::Touch(touch) if self.finger.is_none_or(|finger| finger == touch.id) => {
++                use winit::event::TouchPhase;
++                self.cursor = (touch.location.x as f32, touch.location.y as f32);
++                match touch.phase {
++                    TouchPhase::Started => {
++                        self.finger = Some(touch.id);
++                        self.mouse_down = !self.pointer_taken(consumed);
++                    }
++                    TouchPhase::Moved => {}
++                    TouchPhase::Ended | TouchPhase::Cancelled => {
++                        self.finger = None;
++                        self.mouse_down = false;
++                    }
++                }
++                self.touch();
++            }
+             WindowEvent::RedrawRequested => self.step(event_loop),
+             _ => {}
+         }
+@@ -770,6 +857,11 @@ impl App {
+                 Err(error) => log::warn!("could not record to {}, {error}", record.display()),
+             }
+         }
++        if let Some(hosted) = &self.hosted {
++            // there for longer than the others, it's long
++            self.menus.toast = in_software.then(|| (hosted.shell.words(Notice::Slow), Instant::now() + Duration::from_secs(8)));
++        }
++        let (in_software, outdated) = (in_software && self.hosted.is_none(), outdated && self.hosted.is_none());
+         // both can be true, and the GPU's is what explains a slow game
+         let notes: Vec<String> = [
+             in_software.then(|| GPU_FALLBACK.to_owned()),
+@@ -838,6 +930,10 @@ impl App {
+         if pressed && code == KeyCode::Escape && self.menus.rebinding_pad.take().is_some() {
+             return;
+         }
++        // the key that asked for the binding may still be held
++        if self.hosted.is_some() && event.repeat && self.menus.rebinding.is_some() {
++            return;
++        }
+         // a binding waiting for a key takes it, Escape leaves it as it was
+         if let (true, Some(index)) = (pressed, self.menus.rebinding) {
+             self.menus.rebinding = None;
+@@ -855,6 +951,8 @@ impl App {
          }
          if pressed && !event.repeat {
              match code {
@@ -246,10 +311,14 @@ index 54d3b1a..3e93485 100644
                  KeyCode::Escape if self.game.is_some() => {
                      self.menus.menu_open = !self.menus.menu_open;
                      self.keyboard.release();
-@@ -889,12 +957,15 @@ impl App {
+@@ -889,12 +987,19 @@ impl App {
      /// takes in the controllers' buttons, a binding waiting for one takes it, and Home opens and closes the menu over the game
      fn poll_gamepads(&mut self) {
          for button in self.gamepads.poll() {
++            // in a shell there may be no keyboard for Escape, any button leaves a binding waiting for a key as it was
++            if self.hosted.is_some() && self.menus.rebinding.take().is_some() {
++                continue;
++            }
 +            if let Some(hosted) = self.hosted.as_mut().filter(|_| self.focused && self.menus.rebinding_pad.is_none()) {
 +                hosted.pressed.push(button);
 +            }
@@ -263,7 +332,7 @@ index 54d3b1a..3e93485 100644
                  self.menus.menu_open = !self.menus.menu_open;
                  self.keyboard.release();
              }
-@@ -1061,6 +1132,8 @@ impl App {
+@@ -1061,6 +1166,8 @@ impl App {
              }
              // a full screen or maximized window keeps its size, resizing it would take it out of that, full screen fits it on leaving
              match &self.window {
@@ -272,7 +341,7 @@ index 54d3b1a..3e93485 100644
                  Some(window) if window.fullscreen().is_some() => self.resize_after_full_screen = true,
                  Some(window) if !window.is_maximized() => {
                      let _ = window.request_inner_size(self.window_size());
-@@ -1072,6 +1145,9 @@ impl App {
+@@ -1072,6 +1179,9 @@ impl App {
  
      /// the window size that fits the screens at the chosen scale
      fn window_size(&self) -> winit::dpi::Size {
@@ -282,7 +351,7 @@ index 54d3b1a..3e93485 100644
          let (width, height) = self.layout.screens().size(self.top_shape.width());
          let (width, height) = match self.orientation.screen_orientation().is_portrait() {
              true => (height, width),
-@@ -1430,6 +1506,7 @@ impl App {
+@@ -1430,6 +1540,7 @@ impl App {
              }
              if let Some(window) = &self.window {
                  let title = match &self.game {
@@ -290,7 +359,65 @@ index 54d3b1a..3e93485 100644
                      Some(game) => format!("Zakuro - {} - {}", game.name, game.system.status_line()),
                      None => "Zakuro".to_owned(),
                  };
-@@ -1692,7 +1769,50 @@ impl App {
+@@ -1503,8 +1614,13 @@ impl App {
+                     log::error!("{errors}");
+                 }
+                 let message = format!("The game stopped on a fault. {errors}");
+-                self.menus.report = Some((message.clone(), report::text(&game.name, &game.system)));
+-                self.menus.message = Some(message);
++                if let Some(hosted) = &mut self.hosted {
++                    log::error!("{message}");
++                    hosted.shell.failed(message, true);
++                } else {
++                    self.menus.report = Some((message.clone(), report::text(&game.name, &game.system)));
++                    self.menus.message = Some(message);
++                }
+                 self.back_to_library();
+             }
+         }
+@@ -1627,6 +1743,12 @@ impl App {
+     }
+ 
+     /// saves the running game's state to the slot chosen
++    /// shows a notice for a moment, in the shell's words when there's one
++    fn tell(&mut self, notice: Notice, usual: String) {
++        let text = self.hosted.as_ref().map_or(usual, |hosted| hosted.shell.words(notice));
++        self.menus.toast = Some((text, Instant::now()));
++    }
++
+     fn save_state(&mut self) {
+         let slot = self.menus.slot;
+         let Some(path) = self.state_path(slot) else { return };
+@@ -1642,8 +1764,9 @@ impl App {
+         match saved {
+             Ok(()) => {
+                 log::info!("saved the state to {} in {:?}", path.display(), started.elapsed());
+-                self.menus.toast = Some((format!("Saved to slot {slot}"), Instant::now()));
++                self.tell(Notice::Saved(slot), format!("Saved to slot {slot}"));
+             }
++            Err(error) if self.hosted.is_some() => self.tell(Notice::NotSaved(error), String::new()),
+             Err(error) => self.menus.message = Some(format!("The state could not be saved, {error}")),
+         }
+         // the time it took isn't the game's to make up
+@@ -1664,7 +1787,7 @@ impl App {
+         match loaded {
+             Ok(()) => {
+                 log::info!("loaded the state from {}", path.display());
+-                self.menus.toast = Some((format!("Loaded slot {slot}"), Instant::now()));
++                self.tell(Notice::Loaded(slot), format!("Loaded slot {slot}"));
+                 self.menus.menu_open = false;
+                 // the overlay's line was about the memory b4, the next frame gives the one about the state
+                 self.overlay_corner = None;
+@@ -1672,6 +1795,8 @@ impl App {
+                     audio.clear();
+                 }
+             }
++            Err(_) if self.hosted.is_some() && !path.exists() => self.tell(Notice::Empty(slot), String::new()),
++            Err(error) if self.hosted.is_some() => self.tell(Notice::NotLoaded(error), String::new()),
+             Err(error) => self.menus.message = Some(error),
+         }
+         self.next_frame = Instant::now();
+@@ -1692,7 +1817,51 @@ impl App {
      }
  
      /// the menus, and the actions they asked for, done
@@ -301,7 +428,7 @@ index 54d3b1a..3e93485 100644
 +                self.options.recompiled = recompiled.map(|path| path.to_string_lossy().into_owned());
 +                if let (Err(error), Some(hosted)) = (self.play(&path), &mut self.hosted) {
 +                    log::error!("{error}");
-+                    hosted.shell.failed(error);
++                    hosted.shell.failed(error, false);
 +                }
 +            }
 +            ShellAction::Resume => self.act(Action::Resume, event_loop),
@@ -311,8 +438,9 @@ index 54d3b1a..3e93485 100644
 +            ShellAction::Slot(slot) => self.menus.slot = slot.clamp(1, 9),
 +            ShellAction::Fullscreen => self.toggle_fullscreen(),
 +            ShellAction::Settings => self.apply_settings(),
-+            ShellAction::RebindKey(index) => self.menus.rebinding = Some(index),
-+            ShellAction::RebindPad(index) => self.menus.rebinding_pad = Some(index),
++            ShellAction::RebindKey(index) => (self.menus.rebinding, self.menus.rebinding_pad) = (Some(index), None),
++            ShellAction::RebindPad(index) => (self.menus.rebinding, self.menus.rebinding_pad) = (None, Some(index)),
++            ShellAction::KeepBinding => (self.menus.rebinding, self.menus.rebinding_pad) = (None, None),
 +            ShellAction::Quit => event_loop.exit(),
 +        }
 +    }
@@ -341,7 +469,7 @@ index 54d3b1a..3e93485 100644
          // when the chosen slot was saved to, while the menu shows it
          let saved = self
              .menus
-@@ -1730,7 +1850,14 @@ impl App {
+@@ -1730,7 +1899,14 @@ impl App {
          });
          let (menus, library, settings, jobs, waiting) = (&mut self.menus, &self.library, &mut self.settings, &self.jobs, &self.waiting);
          let mut actions = Vec::new();
@@ -356,7 +484,7 @@ index 54d3b1a..3e93485 100644
              match &game {
                  Some((name, fps, recompiled)) => {
                      actions.extend(menus.game(ui, name, program_id, show_fps.then_some(*fps), *recompiled, fast, jobs, waiting.len(), saved.as_deref()));
-@@ -1741,6 +1868,7 @@ impl App {
+@@ -1741,6 +1917,7 @@ impl App {
                          subtitles::show(ui.ctx(), top, text);
                      }
                  }
@@ -364,7 +492,7 @@ index 54d3b1a..3e93485 100644
                  None => actions.extend(menus.library(ui, library, settings, jobs, waiting)),
              }
              let own = program_id.is_some_and(|id| settings.has_own(id));
-@@ -1762,6 +1890,9 @@ impl App {
+@@ -1762,6 +1939,9 @@ impl App {
          for action in actions {
              self.act(action, event_loop);
          }
@@ -375,7 +503,7 @@ index 54d3b1a..3e93485 100644
      }
  
 diff --git a/crates/zakuro/src/menus.rs b/crates/zakuro/src/menus.rs
-index d3478f8..406a29e 100644
+index d3478f8..f8ce297 100644
 --- a/crates/zakuro/src/menus.rs
 +++ b/crates/zakuro/src/menus.rs
 @@ -67,6 +67,8 @@ pub enum Action {
@@ -387,6 +515,24 @@ index d3478f8..406a29e 100644
      /// the menu over a running game
      pub menu_open: bool,
      /// the cheats window, and the cheat being written in it
+@@ -406,7 +408,7 @@ impl Menus {
+                     .interactable(false)
+                     .show(&ctx, |ui| {
+                         egui::Frame::popup(ui.style()).show(ui, |ui| {
+-                            ui.label(text);
++                            ui.label(RichText::new(text).size(if self.shell { 18.0 } else { 14.0 }));
+                         });
+                     });
+                 ctx.request_repaint();
+@@ -420,7 +422,7 @@ impl Menus {
+                 .interactable(false)
+                 .show(&ctx, |ui| {
+                     egui::Frame::popup(ui.style()).show(ui, |ui| {
+-                        ui.label(RichText::new("» fast forward").monospace());
++                        ui.label(RichText::new(if self.shell { "»»" } else { "» fast forward" }).monospace());
+                     });
+                 });
+         }
 @@ -432,7 +434,7 @@ impl Menus {
                  });
              });
@@ -396,6 +542,35 @@ index d3478f8..406a29e 100644
              return actions;
          }
          egui::Window::new("Paused")
+@@ -845,7 +847,8 @@ impl Menus {
+                 }
+             });
+         self.settings_open = open;
+-        if !open {
++        // a shell asks for bindings from its own menu, w/ this window closed
++        if !open && !self.shell {
+             self.rebinding = None;
+             self.rebinding_pad = None;
+         }
+@@ -920,7 +923,8 @@ impl Menus {
+         let (_, text) = self.typing.as_mut()?;
+         let confirm = request.buttons.len() - 1;
+         let mut action = None;
+-        egui::Window::new("Keyboard")
++        egui::Window::new(if self.shell { "" } else { "Keyboard" })
++            .id(egui::Id::new("keyboard"))
+             .collapsible(false)
+             .resizable(false)
+             .anchor(egui::Align2::CENTER_CENTER, Vec2::ZERO)
+@@ -983,7 +987,7 @@ impl Menus {
+         let Some(text) = self.message.clone() else { return };
+         // a line of recompiles that all fail makes it long, and it scrolls to keep the OK that closes it on the screen
+         let room = (ctx.content_rect().height() - 120.0).max(60.0);
+-        egui::Window::new("Zakuro")
++        egui::Window::new(if self.shell { "" } else { "Zakuro" })
+             .id(egui::Id::new("message"))
+             .collapsible(false)
+             .resizable(false)
 diff --git a/crates/zakuro/src/settings.rs b/crates/zakuro/src/settings.rs
 index 5f8d429..9bd8a8c 100644
 --- a/crates/zakuro/src/settings.rs
@@ -417,10 +592,10 @@ index 5f8d429..9bd8a8c 100644
          var("APPDATA")
 diff --git a/crates/zakuro/src/shell.rs b/crates/zakuro/src/shell.rs
 new file mode 100644
-index 0000000..e42358d
+index 0000000..0a1e6fa
 --- /dev/null
 +++ b/crates/zakuro/src/shell.rs
-@@ -0,0 +1,78 @@
+@@ -0,0 +1,95 @@
 +//! a program built on Zakuro that brings its own menus, drawn in Zakuro's window in place of the library and the pause menu
 +
 +use std::path::PathBuf;
@@ -461,6 +636,8 @@ index 0000000..e42358d
 +    /// the next key goes to this binding, by its place in Keys::all_mut, or the next button in PadButtons::all_mut
 +    RebindKey(usize),
 +    RebindPad(usize),
++    /// the binding waiting for its key or button stays as it was
++    KeepBinding,
 +    Quit,
 +}
 +
@@ -483,6 +660,19 @@ index 0000000..e42358d
 +    pub size: (f64, f64),
 +}
 +
++/// what Zakuro has to tell the player for a moment, a shell says it its own way
++pub enum Notice {
++    /// the state is saved in, or loaded from, this slot
++    Saved(u8),
++    Loaded(u8),
++    /// nothing is saved in this slot
++    Empty(u8),
++    NotSaved(String),
++    NotLoaded(String),
++    /// Vulkan isn't working, the 3D is drawn in software
++    Slow,
++}
++
 +pub trait Shell {
 +    /// the window's title
 +    fn title(&self) -> String;
@@ -494,8 +684,10 @@ index 0000000..e42358d
 +    fn setup(&mut self, ctx: &egui::Context);
 +    /// draws the menu, called while no game runs or the menu is open over one
 +    fn frame(&mut self, ui: &mut egui::Ui, state: &ShellState, settings: &mut Settings) -> Vec<ShellAction>;
-+    /// a game didn't start
-+    fn failed(&mut self, error: String);
++    /// a game didn't start, or stopped on a fault while it ran
++    fn failed(&mut self, error: String, ran: bool);
++    /// the words for a notice over the game
++    fn words(&self, notice: Notice) -> String;
 +    /// the window is closing
 +    fn closing(&mut self, _state: &ShellState) {}
 +}
