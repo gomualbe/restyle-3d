@@ -90,7 +90,7 @@ All downloads: https://github.com/gomualbe/restyle-3d/releases
   the game's audio with whisper.cpp and translated the same way.
 - **The Italian text** was machine-translated with a local Qwen model, then corrected with Claude and by
   hand. It has not been read in full by a person: if you find a mistake, please open an issue.
-- **The German, Spanish, French and Portuguese texts** were translated from our English with Claude, by meaning
+- **The German, Spanish, French and Portuguese texts** were translated from our English with Claude and, in part, a local Qwen model corrected with Claude, by meaning
   and within the space on the screen. They have not been read in full by a person either: corrections are welcome.
 - **Thanks to No-Check9467**, whose [English patch](https://github.com/No-Check9467/FabStyle-English)
   served as a checklist of what needed translating. None of its text or pictures is used.

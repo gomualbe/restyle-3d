@@ -82,7 +82,7 @@ jobs:
           with Claude; mistakes are possible, please report them.
 
           German, Spanish, French and Brazilian Portuguese: the same texts, included too. Translated from our
-          English with Claude, by meaning and within the space on the screen; not read in full by a person,
+          English with Claude and, in part, a local Qwen model corrected with Claude, by meaning and within the space on the screen; not read in full by a person,
           so please report mistakes.
 
           Thanks to No-Check9467, whose English patch served as a checklist of what needed translating
