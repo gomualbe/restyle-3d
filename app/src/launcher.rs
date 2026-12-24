@@ -1,6 +1,6 @@
 //! The launcher's pages, over nothing or over the game.
 
-use std::path::PathBuf;
+use std::path::{Path, PathBuf};
 use std::time::SystemTime;
 
 use zakuro::egui::{self, Ui};
@@ -10,7 +10,8 @@ use zakuro::{Shell, ShellAction, ShellState};
 use crate::data;
 use crate::ini::Ini;
 use crate::menu::{self, Hit, Moves, Page, Reader, Row};
-use crate::text::{Lang, Text};
+use crate::setup::{Problem, Setup, Step, Tools};
+use crate::text::{Lang, Text, LANGUAGES};
 
 const MOST_DETAIL: u32 = 8;
 
@@ -20,6 +21,7 @@ enum Place {
     Top,
     Screen,
     Sound,
+    Language,
 }
 
 /// What a row stands for.
@@ -41,11 +43,21 @@ enum Item {
     FrameRate,
     Volume,
     Mute,
+    PickDump,
+    /// A language, by its place in LANGUAGES, or past them the Japanese original.
+    Speak(usize),
+    /// Stops the setup's work, or goes on without the smooth movies.
+    Cancel,
+    InstallCompiler,
+    CheckCompiler,
 }
 
 pub struct Launcher {
     data: PathBuf,
     config: Ini,
+    setup: Setup,
+    /// The setup's step last frame.
+    step: Step,
     lang: Lang,
     font: Option<Vec<u8>>,
     place: Place,
@@ -60,10 +72,21 @@ pub struct Launcher {
     error: Option<String>,
 }
 
-fn items(place: Place, paused: bool) -> &'static [Item] {
+fn items(step: Step, place: Place, paused: bool) -> Vec<Item> {
+    let languages = (0..=LANGUAGES.len()).map(Item::Speak).chain([Item::PickDump]);
+    if !paused {
+        match step {
+            Step::Dump => return vec![Item::PickDump, Item::Quit],
+            Step::Language => return languages.collect(),
+            Step::Preparing | Step::Movies => return vec![Item::Cancel],
+            Step::NoCompiler if cfg!(target_os = "macos") => return vec![Item::InstallCompiler, Item::CheckCompiler, Item::Cancel],
+            Step::NoCompiler => return vec![Item::CheckCompiler, Item::Cancel],
+            Step::Ready => {}
+        }
+    }
     match (place, paused) {
-        (Place::Top, false) => &[Item::Play, Item::Open(Place::Screen), Item::Open(Place::Sound), Item::Quit],
-        (Place::Top, true) => &[
+        (Place::Top, false) => vec![Item::Play, Item::Open(Place::Screen), Item::Open(Place::Sound), Item::Open(Place::Language), Item::Quit],
+        (Place::Top, true) => vec![
             Item::Resume,
             Item::SaveState,
             Item::LoadState,
@@ -72,8 +95,9 @@ fn items(place: Place, paused: bool) -> &'static [Item] {
             Item::Open(Place::Sound),
             Item::ToMenu,
         ],
-        (Place::Screen, _) => &[Item::Layout, Item::Detail, Item::Filter, Item::FullScreen, Item::FrameRate, Item::Back],
-        (Place::Sound, _) => &[Item::Volume, Item::Mute, Item::Back],
+        (Place::Screen, _) => vec![Item::Layout, Item::Detail, Item::Filter, Item::FullScreen, Item::FrameRate, Item::Back],
+        (Place::Sound, _) => vec![Item::Volume, Item::Mute, Item::Back],
+        (Place::Language, _) => languages.chain([Item::Back]).collect(),
     }
 }
 
@@ -93,11 +117,14 @@ fn ago(time: SystemTime) -> String {
 }
 
 impl Launcher {
-    pub fn new(data: PathBuf, config: Ini, font: Option<Vec<u8>>) -> Launcher {
-        let lang = Lang::of(config.get("game", "variant").unwrap_or("en"));
-        Launcher {
+    pub fn new(data: PathBuf, tools: Tools, config: Ini, font: Option<Vec<u8>>) -> Launcher {
+        let lang = Lang::of(config.get("game", "variant").unwrap_or_default());
+        let setup = Setup::new(data.clone(), tools, &config);
+        let mut launcher = Launcher {
             data,
             config,
+            step: setup.step,
+            setup,
             lang,
             font,
             place: Place::Top,
@@ -107,6 +134,44 @@ impl Launcher {
             open: false,
             was_rebinding: false,
             error: None,
+        };
+        launcher.at = launcher.first_row();
+        launcher
+    }
+
+    /// The row to start from: the language in use on their page, or the first.
+    fn first_row(&self) -> usize {
+        match self.step {
+            Step::Language => self.language_row(),
+            _ => 0,
+        }
+    }
+
+    fn language_row(&self) -> usize {
+        match self.config.get("game", "variant") {
+            Some("jp") => LANGUAGES.len(),
+            code => Lang::of(code.unwrap_or_default()).index(),
+        }
+    }
+
+    /// Words follow the language in use, or the one under the selection while choosing.
+    fn follow_language(&mut self, item: Item) {
+        self.lang = match item {
+            Item::Speak(index) => LANGUAGES.get(index).map_or_else(Lang::system, |(code, _)| Lang::of(code)),
+            // the rows after the languages keep the last one's
+            _ if self.step == Step::Language || self.place == Place::Language => self.lang,
+            _ => Lang::of(self.config.get("game", "variant").unwrap_or_default()),
+        };
+    }
+
+    /// Asks for the dump; the window waits meanwhile.
+    fn pick_dump(&mut self) {
+        let mut dialog = rfd::FileDialog::new().set_title(self.lang.say(Text::DumpTitle)).add_filter(self.lang.say(Text::GameFile), &["3ds", "cci"]);
+        if let Some(folder) = data::rom(&self.config).and_then(|rom| Some(rom.parent()?.to_owned())) {
+            dialog = dialog.set_directory(folder);
+        }
+        if let Some(file) = dialog.pick_file() {
+            self.setup.dump(&file, &mut self.config);
         }
     }
 
@@ -120,6 +185,17 @@ impl Launcher {
             Item::LoadState => (Text::LoadState, None),
             Item::Slot => (Text::Slot, Some(format!("{} - {}", state.slot, state.saved.map_or_else(|| say(Text::Empty).to_owned(), ago)))),
             Item::Open(Place::Sound) => (Text::Sound, None),
+            Item::Open(Place::Language) => (Text::Language, None),
+            Item::Speak(index) => {
+                let label = LANGUAGES.get(index).map_or_else(|| say(Text::Original), |(_, name)| name);
+                return Row { label, value: None };
+            }
+            Item::PickDump if self.step == Step::Dump => (Text::PickDump, None),
+            Item::PickDump => (Text::PickOther, None),
+            Item::Cancel if self.step == Step::Preparing => (Text::Cancel, None),
+            Item::Cancel => (Text::Skip, None),
+            Item::InstallCompiler => (Text::InstallTools, None),
+            Item::CheckCompiler => (Text::CheckAgain, None),
             Item::Open(_) => (Text::Screen, None),
             Item::ToMenu => (Text::ToMenu, None),
             Item::Quit => (Text::Quit, None),
@@ -155,7 +231,12 @@ impl Launcher {
         if self.place == Place::Top {
             self.top_at = self.at;
         }
-        self.at = if place == Place::Top { self.top_at } else { 0 };
+        self.at = match place {
+            Place::Top => self.top_at,
+            Place::Language => self.language_row(),
+            _ => 0,
+        };
+        self.setup.problem = None;
         self.place = place;
     }
 
@@ -164,6 +245,10 @@ impl Launcher {
         match item {
             Item::Play => {
                 self.error = None;
+                self.setup.problem = None;
+                if !self.setup.check(&self.config) {
+                    return None;
+                }
                 let path = data::ready(&self.data, &self.config)?;
                 return Some(ShellAction::Play { path, recompiled: data::recompiled(&self.data) });
             }
@@ -177,6 +262,31 @@ impl Launcher {
                 return Some(ShellAction::Stop);
             }
             Item::Quit => return Some(ShellAction::Quit),
+            Item::PickDump => {
+                self.pick_dump();
+                return None;
+            }
+            Item::Speak(index) => {
+                self.setup.language(LANGUAGES.get(index).map_or("jp", |(code, _)| code), &mut self.config);
+                // the same one as before: nothing to do, back to the menu
+                if self.setup.step == Step::Ready {
+                    self.go(Place::Top);
+                }
+                return None;
+            }
+            Item::Cancel => {
+                self.setup.cancel(&self.config);
+                return None;
+            }
+            Item::CheckCompiler => {
+                self.setup.look_for_compiler(&self.config);
+                return None;
+            }
+            Item::InstallCompiler => {
+                // Apple's own installer opens, it goes on by itself
+                let _ = std::process::Command::new("xcode-select").arg("--install").spawn();
+                return None;
+            }
             Item::FullScreen => return Some(ShellAction::Fullscreen),
             Item::Open(place) => {
                 self.go(place);
@@ -196,18 +306,49 @@ impl Launcher {
         Some(ShellAction::Settings)
     }
 
-    fn panel(&self, item: Item, state: &ShellState) -> (&str, &str) {
+    fn panel(&self, item: Item, state: &ShellState) -> (&'static str, String) {
         let say = |text| self.lang.say(text);
         if let Some(error) = &self.error {
-            return (say(Text::Failed), error);
+            return (say(Text::Failed), error.clone());
         }
-        match (self.place, item) {
-            (_, Item::Detail) => (say(Text::Detail), say(Text::DetailNote)),
-            (_, Item::SaveState | Item::LoadState | Item::Slot) => (say(Text::SaveState), say(Text::StateNote)),
-            (_, Item::ToMenu) => (say(Text::ToMenu), say(Text::ToMenuNote)),
-            (Place::Top, _) if !state.paused && data::ready(&self.data, &self.config).is_some() => (say(Text::Ready), say(Text::ReadyNote)),
-            (Place::Top, _) if !state.paused => (say(Text::NotReady), say(Text::NotReadyNote)),
-            _ => ("", ""),
+        let logged = |log: &Path| format!("{}: {}", say(Text::Log), log.display());
+        match &self.setup.problem {
+            Some(Problem::WrongDump(words)) => {
+                return (say(Text::WrongDump), format!("{}\n\n{}: {words}", say(Text::WrongDumpNote), say(Text::Details)));
+            }
+            Some(Problem::DumpGone) => return (say(Text::DumpGone), say(Text::DumpGoneNote).to_owned()),
+            Some(Problem::Prepare(words, log)) => {
+                let log = log.as_deref().map(|log| format!("\n\n{}", logged(log))).unwrap_or_default();
+                return (say(Text::PrepareFailed), format!("{words}{log}"));
+            }
+            Some(Problem::Movies(log)) => return (say(Text::Movies), format!("{}\n\n{}", say(Text::MoviesFailedNote), logged(log))),
+            None => {}
+        }
+        let (title, note) = match (self.step, self.place, item) {
+            (_, _, Item::Detail) => (Text::Detail, Text::DetailNote),
+            (_, _, Item::SaveState | Item::LoadState | Item::Slot) => (Text::SaveState, Text::StateNote),
+            (_, _, Item::ToMenu) => (Text::ToMenu, Text::ToMenuNote),
+            (Step::Dump, ..) => (Text::DumpTitle, Text::DumpNote),
+            (_, _, Item::PickDump) => (Text::DumpTitle, Text::DumpNote),
+            (_, _, Item::Speak(index)) if index == LANGUAGES.len() => (Text::Original, Text::OriginalNote),
+            (Step::Language, ..) | (_, Place::Language, _) => (Text::Language, Text::LanguageNote),
+            (Step::Preparing, ..) => (Text::Preparing, Text::PreparingNote),
+            (Step::Movies, ..) => (Text::Movies, Text::MoviesNote),
+            (Step::NoCompiler, ..) => (Text::Movies, Text::CompilerNote),
+            (Step::Ready, Place::Top, _) if !state.paused => (Text::Ready, Text::ReadyNote),
+            _ => return ("", String::new()),
+        };
+        (say(title), say(note).to_owned())
+    }
+
+    /// What going back does here: its word, and the action it is.
+    fn way_back(&self, paused: bool) -> (Text, Option<Item>) {
+        match (self.step, self.place) {
+            _ if paused && self.place == Place::Top => (Text::Resume, Some(Item::Resume)),
+            (Step::Preparing, _) if !paused => (Text::Cancel, Some(Item::Cancel)),
+            (Step::Movies | Step::NoCompiler, _) if !paused => (Text::Skip, Some(Item::Cancel)),
+            (Step::Dump | Step::Language, _) | (_, Place::Top) => (Text::Quit, Some(Item::Quit)),
+            _ => (Text::Back, Some(Item::Back)),
         }
     }
 }
@@ -247,42 +388,55 @@ impl Shell for Launcher {
         self.open = state.paused;
         self.was_rebinding = state.rebinding;
 
+        self.setup.poll(&mut self.config);
         let mut actions = Vec::new();
         if moves.back {
-            match self.place {
-                Place::Top if state.paused => actions.push(ShellAction::Resume),
-                Place::Top => actions.push(ShellAction::Quit),
-                _ => self.go(Place::Top),
+            if let (_, Some(item)) = self.way_back(state.paused) {
+                actions.extend(self.act(item, 1, state, settings));
             }
             (moves.ok, moves.change, moves.vertical) = (false, 0, 0);
         }
+        // the setup went on: its page, from the top, and a key meant for the last one doesn't count
+        if self.setup.step != self.step {
+            self.step = self.setup.step;
+            (self.place, self.top_at) = (Place::Top, 0);
+            self.at = self.first_row();
+            moves = Moves::default();
+        }
 
-        let items = items(self.place, state.paused);
+        let items = items(self.step, self.place, state.paused);
         self.at = menu::step(self.at.min(items.len() - 1), moves.vertical, items.len());
         moves.vertical = 0;
+        if !state.paused {
+            self.follow_language(items[self.at]);
+        }
         let rows: Vec<Row> = items.iter().map(|&item| self.row(item, state, settings)).collect();
         let say = |text| self.lang.say(text);
         let title = match self.place {
             Place::Top if state.paused => say(Text::Paused),
-            Place::Top => "FabStyle",
+            Place::Top => match self.step {
+                Step::Dump => say(Text::Welcome),
+                Step::Language => say(Text::Language),
+                Step::Preparing => say(Text::Preparing),
+                Step::Movies | Step::NoCompiler => say(Text::Movies),
+                Step::Ready => "FabStyle",
+            },
+            Place::Language => say(Text::Language),
             Place::Screen => say(Text::Screen),
             Place::Sound => say(Text::Sound),
         };
         let pad = self.reader.on_pad;
         let (ok, back) = if pad { ("A", "B") } else { ("Enter", "Esc") };
         let does = if rows[self.at].value.is_some() { Text::Change } else { Text::Select };
-        let leave = match self.place {
-            Place::Top if state.paused => Text::Resume,
-            Place::Top => Text::Quit,
-            _ => Text::Back,
-        };
+        let (leave, _) = self.way_back(state.paused);
         let (panel_title, panel) = self.panel(items[self.at], state);
         let page = Page {
             over: format!("FabStyle v{}", env!("CARGO_PKG_VERSION")),
             title,
             rows: &rows,
             panel_title,
-            panel,
+            panel: &panel,
+            progress: (!state.paused && matches!(self.step, Step::Preparing | Step::Movies)).then_some(self.setup.progress),
             prompts: &[(ok, say(does)), (back, say(leave))],
             device: if pad { state.pad.as_deref().unwrap_or("") } else { say(Text::Keyboard) },
             over_game: state.paused,
@@ -340,7 +494,15 @@ mod tests {
     }
 
     fn launcher() -> Launcher {
-        Launcher::new(PathBuf::from("nowhere"), Ini::load(std::path::Path::new("nowhere/config.ini")).unwrap(), None)
+        let mut config = Ini::load(Path::new("nowhere/config.ini")).unwrap();
+        config.set("game", "variant", "en");
+        let mut launcher = Launcher::new(PathBuf::from("nowhere"), Tools::default(), config, None);
+        at_step(&mut launcher, Step::Ready);
+        launcher
+    }
+
+    fn at_step(launcher: &mut Launcher, step: Step) {
+        (launcher.setup.step, launcher.step, launcher.at) = (step, step, 0);
     }
 
     /// One frame of the menu with these keys pressed, in a window of this size.
@@ -382,13 +544,42 @@ mod tests {
         let (mut launcher, ctx, mut settings) = (launcher(), egui::Context::default(), Settings::default());
         for size in [[200.0, 120.0], [400.0, 480.0], [600.0, 1400.0], [3840.0, 1080.0], [1.0, 1.0]] {
             for paused in [false, true] {
-                for place in [Place::Top, Place::Screen, Place::Sound] {
-                    launcher.open = paused;
-                    launcher.place = place;
-                    frame(&mut launcher, &ctx, &state(paused), &mut settings, &[], size);
+                for step in [Step::Dump, Step::Language, Step::Preparing, Step::Movies, Step::NoCompiler, Step::Ready] {
+                    for place in [Place::Top, Place::Screen, Place::Sound, Place::Language] {
+                        at_step(&mut launcher, step);
+                        launcher.open = paused;
+                        launcher.place = place;
+                        frame(&mut launcher, &ctx, &state(paused), &mut settings, &[], size);
+                    }
                 }
             }
         }
+    }
+
+    #[test]
+    fn the_menu_speaks_the_language_under_the_selection() {
+        let (mut launcher, ctx, mut settings) = (launcher(), egui::Context::default(), Settings::default());
+        at_step(&mut launcher, Step::Language);
+        for (index, (code, _)) in LANGUAGES.iter().enumerate() {
+            launcher.at = index;
+            frame(&mut launcher, &ctx, &state(false), &mut settings, &[], [1000.0, 700.0]);
+            assert_eq!(launcher.lang, Lang::of(code));
+        }
+        // the row for another file keeps the last one
+        launcher.at = LANGUAGES.len() + 1;
+        frame(&mut launcher, &ctx, &state(false), &mut settings, &[], [1000.0, 700.0]);
+        assert_eq!(launcher.lang, Lang::of("pt"));
+    }
+
+    #[test]
+    fn a_step_that_changes_shows_its_page_and_drops_the_key() {
+        let (mut launcher, ctx, mut settings) = (launcher(), egui::Context::default(), Settings::default());
+        launcher.place = Place::Sound;
+        launcher.setup.step = Step::Dump;
+        // Enter here would open the file dialog
+        assert!(frame(&mut launcher, &ctx, &state(false), &mut settings, &[egui::Key::Enter], [1000.0, 700.0]).is_empty());
+        assert_eq!((launcher.step, launcher.place, launcher.at), (Step::Dump, Place::Top, 0));
+        assert!(matches!(frame(&mut launcher, &ctx, &state(false), &mut settings, &[egui::Key::Escape], [1000.0, 700.0])[..], [ShellAction::Quit]));
     }
 
     #[test]

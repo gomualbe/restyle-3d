@@ -119,6 +119,8 @@ pub struct Page<'a> {
     pub rows: &'a [Row],
     pub panel_title: &'a str,
     pub panel: &'a str,
+    /// Work going on: how far it is, or nothing known yet.
+    pub progress: Option<Option<f32>>,
     /// Key and what it does.
     pub prompts: &'a [(&'a str, &'a str)],
     pub device: &'a str,
@@ -214,6 +216,12 @@ pub fn show(ui: &mut Ui, page: &Page, at: &mut usize, moves: Moves) -> Option<Hi
             clipped.galley(inside.min, title, PINK);
             let body = clipped.layout(page.panel.to_owned(), font(17.0), TEXT, inside.width());
             clipped.galley(pos2(inside.left(), under), body, TEXT);
+            if let Some(progress) = page.progress {
+                bar(&painter, Rect::from_min_max(pos2(inside.left(), card.bottom() - 40.0 * s), pos2(inside.right(), card.bottom() - 24.0 * s)), progress, ui.input(|input| input.time));
+                if let Some(part) = progress {
+                    painter.text(pos2(inside.right(), card.bottom() - 46.0 * s), Align2::RIGHT_BOTTOM, format!("{:.0}%", part * 100.0), font(15.0), PINK);
+                }
+            }
         }
     }
 
@@ -240,6 +248,24 @@ fn fit(painter: &egui::Painter, center: Pos2, text: &str, size: f32, width: f32,
         galley = painter.layout_no_wrap(text.to_owned(), FontId::proportional(size * width / galley.size().x), color);
     }
     painter.galley(center - galley.size() / 2.0, galley, color);
+}
+
+/// How far the work is; a piece going back and forth while that's unknown.
+fn bar(painter: &egui::Painter, room: Rect, progress: Option<f32>, time: f64) {
+    let round = room.height() / 2.0;
+    painter.rect_filled(room, round, KEYCAP);
+    let (from, to) = match progress {
+        Some(part) => (0.0, part.clamp(0.0, 1.0)),
+        None => {
+            let at = (time * 0.6).rem_euclid(2.0) as f32;
+            let at = 0.8 * if at > 1.0 { 2.0 - at } else { at };
+            (at, at + 0.2)
+        }
+    };
+    let filled = Rect::from_min_max(pos2(room.left() + room.width() * from, room.top()), pos2(room.left() + room.width() * to, room.bottom()));
+    if filled.width() >= room.height() {
+        painter.rect_filled(filled, round, PINK);
+    }
 }
 
 fn triangle(painter: &egui::Painter, center: Pos2, reach: f32) {

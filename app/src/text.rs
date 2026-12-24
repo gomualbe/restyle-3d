@@ -8,14 +8,48 @@ pub const LANGUAGES: [(&str, &str); 6] =
 pub struct Lang(usize);
 
 impl Lang {
-    /// The game's language; English for the Japanese original and for anything unknown.
+    /// The game's language; the system's for the Japanese original and for anything unknown, or else English.
     pub fn of(code: &str) -> Lang {
-        Lang(LANGUAGES.iter().position(|(name, _)| *name == code).unwrap_or(0))
+        Lang::known(code).unwrap_or_else(Lang::system)
+    }
+
+    fn known(code: &str) -> Option<Lang> {
+        LANGUAGES.iter().position(|(name, _)| *name == code).map(Lang)
+    }
+
+    pub fn system() -> Lang {
+        static SYSTEM: std::sync::OnceLock<Lang> = std::sync::OnceLock::new();
+        *SYSTEM.get_or_init(|| locale().and_then(|name| Lang::known(&name.get(..2)?.to_lowercase())).unwrap_or(Lang(0)))
+    }
+
+    /// Its place in LANGUAGES.
+    pub fn index(self) -> usize {
+        self.0
     }
 
     pub fn say(self, text: Text) -> &'static str {
         text.words()[self.0]
     }
+}
+
+/// The system's language, like "it-IT" or "it_IT.UTF-8".
+#[cfg(windows)]
+fn locale() -> Option<String> {
+    let mut name = [0u16; 85];
+    // SAFETY: the buffer is as long as said
+    let length = unsafe { windows_sys::Win32::Globalization::GetUserDefaultLocaleName(name.as_mut_ptr(), name.len() as i32) };
+    (length > 1).then(|| String::from_utf16_lossy(&name[..length as usize - 1]))
+}
+
+#[cfg(target_os = "macos")]
+fn locale() -> Option<String> {
+    let asked = std::process::Command::new("defaults").args(["read", "-g", "AppleLocale"]).output().ok()?;
+    String::from_utf8(asked.stdout).ok()
+}
+
+#[cfg(all(unix, not(target_os = "macos")))]
+fn locale() -> Option<String> {
+    ["LC_ALL", "LC_MESSAGES", "LANG"].iter().find_map(|name| std::env::var(name).ok().filter(|value| !value.is_empty()))
 }
 
 macro_rules! texts {
@@ -49,15 +83,96 @@ texts! {
         "Il gioco parte in questa finestra.\nPremi Esc o Home per andare in pausa.",
         "O jogo abre nesta janela.\nAperte Esc ou Home para pausar.",
     ],
-    NotReady: ["Not set up yet", "Noch nicht eingerichtet", "Falta la preparación", "Pas encore prêt", "Da preparare", "Falta preparar"],
-    NotReadyNote: [
-        "Set the game up with FabStyle 0.4.5 first.",
-        "Richte das Spiel zuerst mit FabStyle 0.4.5 ein.",
-        "Prepara antes el juego con FabStyle 0.4.5.",
-        "Prépare d'abord le jeu avec FabStyle 0.4.5.",
-        "Prepara prima il gioco con FabStyle 0.4.5.",
-        "Prepare antes o jogo com o FabStyle 0.4.5.",
+    Welcome: ["Welcome", "Willkommen", "¡Hola!", "Bienvenue", "Ciao!", "Olá!"],
+    PickDump: ["Choose the game...", "Spiel wählen...", "Elegir el juego...", "Choisir le jeu...", "Scegli il gioco...", "Escolher o jogo..."],
+    PickOther: ["Another game file...", "Andere Spieldatei...", "Otro archivo...", "Autre fichier...", "Un altro file...", "Outro arquivo..."],
+    DumpTitle: ["Your copy of the game", "Deine Kopie des Spiels", "Tu copia del juego", "Ta copie du jeu", "La tua copia del gioco", "Sua cópia do jogo"],
+    DumpNote: [
+        "Choose your own dump of FabStyle for Nintendo 3DS (Japan, CTR-P-AFVJ): a decrypted .3ds or .cci file.\n\nIt stays where it is. Nothing is sent anywhere.",
+        "Wähle deinen eigenen Dump von FabStyle für Nintendo 3DS (Japan, CTR-P-AFVJ): eine entschlüsselte .3ds- oder .cci-Datei.\n\nSie bleibt, wo sie ist. Nichts wird verschickt.",
+        "Elige tu propia copia de FabStyle para Nintendo 3DS (Japón, CTR-P-AFVJ): un archivo .3ds o .cci descifrado.\n\nSe queda donde está. No se envía nada.",
+        "Choisis ta propre copie de FabStyle pour Nintendo 3DS (Japon, CTR-P-AFVJ) : un fichier .3ds ou .cci déchiffré.\n\nIl reste où il est. Rien n'est envoyé.",
+        "Scegli la tua copia di FabStyle per Nintendo 3DS (Giappone, CTR-P-AFVJ): un file .3ds o .cci decifrato.\n\nResta dov'è. Non viene inviato nulla.",
+        "Escolha a sua cópia de FabStyle para Nintendo 3DS (Japão, CTR-P-AFVJ): um arquivo .3ds ou .cci descriptografado.\n\nEle fica onde está. Nada é enviado.",
     ],
+    GameFile: ["Nintendo 3DS game", "Nintendo-3DS-Spiel", "Juego de Nintendo 3DS", "Jeu Nintendo 3DS", "Gioco Nintendo 3DS", "Jogo de Nintendo 3DS"],
+    WrongDump: ["Not the right file", "Nicht die richtige Datei", "No es el archivo correcto", "Ce n'est pas le bon fichier", "Non è il file giusto", "Não é o arquivo certo"],
+    WrongDumpNote: [
+        "It must be the Japanese FabStyle, complete and decrypted. Choose another file.",
+        "Es muss das japanische FabStyle sein, vollständig und entschlüsselt. Wähle eine andere Datei.",
+        "Tiene que ser el FabStyle japonés, completo y descifrado. Elige otro archivo.",
+        "Il faut le FabStyle japonais, complet et déchiffré. Choisis un autre fichier.",
+        "Dev'essere il FabStyle giapponese, completo e decifrato. Scegli un altro file.",
+        "Precisa ser o FabStyle japonês, completo e descriptografado. Escolha outro arquivo.",
+    ],
+    DumpGone: ["The game file is gone", "Die Spieldatei fehlt", "Falta el archivo del juego", "Le fichier du jeu a disparu", "Il file del gioco non c'è più", "O arquivo do jogo sumiu"],
+    DumpGoneNote: [
+        "It was moved or deleted. Choose it again.",
+        "Sie wurde verschoben oder gelöscht. Wähle sie noch einmal.",
+        "Se ha movido o borrado. Elígelo otra vez.",
+        "Il a été déplacé ou supprimé. Choisis-le à nouveau.",
+        "È stato spostato o eliminato. Sceglilo di nuovo.",
+        "Ele foi movido ou apagado. Escolha de novo.",
+    ],
+    Language: ["Language", "Sprache", "Idioma", "Langue", "Lingua", "Idioma"],
+    LanguageNote: [
+        "The language of the game and of this menu. Getting the game ready takes a moment. You can change it later.",
+        "Die Sprache des Spiels und dieses Menüs. Das Vorbereiten dauert einen Moment. Du kannst sie später ändern.",
+        "El idioma del juego y de este menú. Preparar el juego lleva un momento. Puedes cambiarlo después.",
+        "La langue du jeu et de ce menu. La préparation prend un instant. Tu pourras en changer plus tard.",
+        "La lingua del gioco e di questo menu. La preparazione richiede un momento. Puoi cambiarla dopo.",
+        "O idioma do jogo e deste menu. Preparar o jogo leva um momento. Você pode mudar depois.",
+    ],
+    Original: ["Japanese (original)", "Japanisch (Original)", "Japonés (original)", "Japonais (original)", "Giapponese (originale)", "Japonês (original)"],
+    OriginalNote: [
+        "The game as it came out, without a translation.",
+        "Das Spiel, wie es erschienen ist, ohne Übersetzung.",
+        "El juego tal como salió, sin traducir.",
+        "Le jeu tel qu'il est sorti, sans traduction.",
+        "Il gioco com'è uscito, senza traduzione.",
+        "O jogo como foi lançado, sem tradução.",
+    ],
+    Preparing: ["Getting ready", "Wird vorbereitet", "Preparando", "Préparation", "Preparazione", "Preparando"],
+    PreparingNote: [
+        "FabStyle checks your copy and writes the texts in your language.",
+        "FabStyle prüft deine Kopie und schreibt die Texte in deiner Sprache.",
+        "FabStyle comprueba tu copia y escribe los textos en tu idioma.",
+        "FabStyle vérifie ta copie et écrit les textes dans ta langue.",
+        "FabStyle controlla la tua copia e scrive i testi nella tua lingua.",
+        "O FabStyle confere a sua cópia e escreve os textos no seu idioma.",
+    ],
+    PrepareFailed: ["Something went wrong", "Etwas ist schiefgegangen", "Algo ha fallado", "Un problème est survenu", "Qualcosa è andato storto", "Algo deu errado"],
+    Movies: ["Smooth movies", "Flüssige Filme", "Vídeos fluidos", "Vidéos fluides", "Filmati fluidi", "Vídeos fluidos"],
+    MoviesNote: [
+        "FabStyle builds the game's code for this computer, so the movies run smoothly. It takes a few minutes, only once.\n\nYou can skip it: the game works anyway, with slower movies. FabStyle asks again next time.",
+        "FabStyle baut den Code des Spiels für diesen Computer, damit die Filme flüssig laufen. Das dauert ein paar Minuten, nur einmal.\n\nDu kannst es überspringen: Das Spiel läuft auch so, nur mit langsameren Filmen. FabStyle fragt beim nächsten Mal wieder.",
+        "FabStyle compila el código del juego para este ordenador y así los vídeos van fluidos. Tarda unos minutos, solo una vez.\n\nPuedes saltarlo: el juego funciona igual, con vídeos más lentos. FabStyle volverá a preguntar la próxima vez.",
+        "FabStyle compile le code du jeu pour cet ordinateur, pour des vidéos fluides. Cela prend quelques minutes, une seule fois.\n\nTu peux passer : le jeu marche quand même, avec des vidéos plus lentes. FabStyle redemandera la prochaine fois.",
+        "FabStyle compila il codice del gioco per questo computer, così i filmati sono fluidi. Ci vuole qualche minuto, una volta sola.\n\nPuoi saltare: il gioco va lo stesso, con filmati più lenti. FabStyle lo richiede la prossima volta.",
+        "O FabStyle compila o código do jogo para este computador, e assim os vídeos ficam fluidos. Leva alguns minutos, só uma vez.\n\nVocê pode pular: o jogo funciona mesmo assim, com vídeos mais lentos. O FabStyle pergunta de novo na próxima vez.",
+    ],
+    MoviesFailedNote: [
+        "The code for smooth movies wasn't built. The game works anyway, with slower movies.",
+        "Der Code für flüssige Filme wurde nicht gebaut. Das Spiel läuft trotzdem, mit langsameren Filmen.",
+        "No se ha podido compilar el código de los vídeos fluidos. El juego funciona igual, con vídeos más lentos.",
+        "Le code des vidéos fluides n'a pas pu être compilé. Le jeu marche quand même, avec des vidéos plus lentes.",
+        "Il codice per i filmati fluidi non è stato compilato. Il gioco va lo stesso, con filmati più lenti.",
+        "O código dos vídeos fluidos não foi compilado. O jogo funciona mesmo assim, com vídeos mais lentos.",
+    ],
+    CompilerNote: [
+        "Smooth movies need a C compiler, and this computer has none.\n\nMac: install Apple's free tools from here. Linux: install gcc or clang (Debian, Ubuntu: sudo apt install gcc). Then check again.\n\nOr skip: the game works anyway, with slower movies.",
+        "Flüssige Filme brauchen einen C-Compiler, und dieser Computer hat keinen.\n\nMac: Installiere Apples kostenlose Werkzeuge von hier aus. Linux: Installiere gcc oder clang (Debian, Ubuntu: sudo apt install gcc). Prüfe dann noch einmal.\n\nOder überspringe es: Das Spiel läuft auch so, mit langsameren Filmen.",
+        "Los vídeos fluidos necesitan un compilador de C y este ordenador no tiene ninguno.\n\nMac: instala desde aquí las herramientas gratuitas de Apple. Linux: instala gcc o clang (Debian, Ubuntu: sudo apt install gcc). Luego comprueba otra vez.\n\nO sáltalo: el juego funciona igual, con vídeos más lentos.",
+        "Les vidéos fluides demandent un compilateur C, et cet ordinateur n'en a pas.\n\nMac : installe d'ici les outils gratuits d'Apple. Linux : installe gcc ou clang (Debian, Ubuntu : sudo apt install gcc). Puis vérifie à nouveau.\n\nOu passe : le jeu marche quand même, avec des vidéos plus lentes.",
+        "I filmati fluidi richiedono un compilatore C, e su questo computer non c'è.\n\nMac: installa da qui gli strumenti gratuiti di Apple. Linux: installa gcc o clang (Debian, Ubuntu: sudo apt install gcc). Poi ricontrolla.\n\nOppure salta: il gioco va lo stesso, con filmati più lenti.",
+        "Os vídeos fluidos precisam de um compilador C, e este computador não tem nenhum.\n\nMac: instale daqui as ferramentas gratuitas da Apple. Linux: instale gcc ou clang (Debian, Ubuntu: sudo apt install gcc). Depois verifique de novo.\n\nOu pule: o jogo funciona mesmo assim, com vídeos mais lentos.",
+    ],
+    InstallTools: ["Install Apple's tools", "Apples Werkzeuge installieren", "Instalar herramientas", "Installer les outils", "Installa gli strumenti", "Instalar ferramentas"],
+    CheckAgain: ["Check again", "Noch einmal prüfen", "Comprobar otra vez", "Vérifier à nouveau", "Ricontrolla", "Verificar de novo"],
+    Cancel: ["Cancel", "Abbrechen", "Cancelar", "Annuler", "Annulla", "Cancelar"],
+    Skip: ["Skip", "Überspringen", "Saltar", "Passer", "Salta", "Pular"],
+    Details: ["Details", "Details", "Detalles", "Détails", "Dettagli", "Detalhes"],
+    Log: ["Log", "Protokoll", "Registro", "Journal", "Registro", "Registro"],
     Failed: ["The game didn't start", "Das Spiel startet nicht", "El juego no se abre", "Le jeu ne démarre pas", "Il gioco non è partito", "O jogo não abriu"],
     Paused: ["Paused", "Pause", "Pausa", "Pause", "Pausa", "Pausa"],
     Resume: ["Resume", "Weiter", "Continuar", "Reprendre", "Riprendi", "Continuar"],
@@ -120,6 +235,6 @@ mod tests {
             assert!(text.words().iter().all(|words| !words.trim().is_empty()), "{text:?}");
         }
         assert_eq!(Lang::of("it").say(Text::Play), "Gioca");
-        assert_eq!(Lang::of("jp"), Lang::of("en"));
+        assert_eq!(Lang::of("jp"), Lang::system());
     }
 }

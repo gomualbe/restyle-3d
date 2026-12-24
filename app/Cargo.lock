@@ -1319,7 +1319,11 @@ name = "fabstyle"
 version = "0.5.0"
 dependencies = [
  "image",
+ "libc",
  "log",
+ "rfd",
+ "serde_json",
+ "windows-sys 0.61.2",
  "zakuro",
 ]
 

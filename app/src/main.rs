@@ -5,11 +5,14 @@ mod data;
 mod ini;
 mod launcher;
 mod menu;
+mod process;
+mod setup;
 mod text;
 
 use std::path::PathBuf;
 
 use ini::Ini;
+use setup::Tools;
 use zakuro::settings::{Filter, Screens, Settings};
 use zakuro::ShellOptions;
 
@@ -27,7 +30,8 @@ fn bring_settings(config: &Ini, settings: &mut Settings) {
         Some("side") => settings.layout = Screens::SideBySide,
         Some("large_small") => settings.layout = Screens::LargeTop,
         Some("top_only") => settings.layout = Screens::TopOnly,
-        _ => {}
+        // a new player: what fills the window, which is wider than it's tall
+        _ => settings.layout = Screens::SideBySide,
     }
     match config.get("video", "filter") {
         Some("nearest") => settings.filter = Filter::Pixels,
@@ -44,6 +48,12 @@ fn main() {
     let program = std::env::current_exe().ok().and_then(|exe| Some(exe.parent()?.to_owned())).unwrap_or_default();
     let data = flag("--data").unwrap_or_else(|| data::folder(&program));
     let font = flag("--font").unwrap_or_else(|| program.join("fonts").join("MPLUSRounded1c-Medium.ttf"));
+    let python = if cfg!(windows) { "python/python.exe" } else { "python/bin/python3" };
+    let tools = Tools {
+        python: flag("--python").unwrap_or_else(|| program.join(python)),
+        recomp: flag("--recomp").unwrap_or_else(|| program.join("recomp").join(if cfg!(windows) { "3dsrecomp.exe" } else { "3dsrecomp" })),
+        compiler: flag("--cc-bin").unwrap_or_else(|| program.join("recomp/llvm-mingw/bin")),
+    };
     let mut config = match Ini::load(&data.join("config.ini")) {
         Ok(config) => config,
         Err(error) => {
@@ -68,7 +78,7 @@ fn main() {
         start.play = data::ready(&data, &config).map(|rom| (rom, data::recompiled(&data)));
     }
     start.data = data.clone();
-    zakuro::run_shell(Box::new(launcher::Launcher::new(data, config, std::fs::read(font).ok())), start);
+    zakuro::run_shell(Box::new(launcher::Launcher::new(data, tools, config, std::fs::read(font).ok())), start);
 }
 
 #[cfg(test)]
@@ -80,12 +90,12 @@ mod tests {
         let mut config = Ini::load(std::path::Path::new("nowhere/config.ini")).unwrap();
         let mut settings = Settings::default();
         bring_settings(&config, &mut settings);
-        assert_eq!(settings, Settings::default());
-        config.set("video", "layout", "side");
+        assert_eq!(settings, Settings { layout: Screens::SideBySide, ..Settings::default() });
+        config.set("video", "layout", "vertical");
         config.set("video", "filter", "nearest");
         config.set("audio", "master", "80");
         bring_settings(&config, &mut settings);
-        assert_eq!((settings.layout, settings.filter, settings.mute), (Screens::SideBySide, Filter::Pixels, false));
+        assert_eq!((settings.layout, settings.filter, settings.mute), (Screens::Stacked, Filter::Pixels, false));
         assert!((settings.volume - 0.8).abs() < 1e-6);
     }
 }

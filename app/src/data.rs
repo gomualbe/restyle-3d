@@ -5,7 +5,7 @@ use std::path::{Path, PathBuf};
 use crate::ini::Ini;
 
 /// The setup's done marker, it holds the language's code.
-const PREPARED: &str = "prepared-0.4.5";
+pub const PREPARED: &str = "prepared-0.4.5";
 
 /// The folder of the older launchers: portable next to the program, or the user's own.
 pub fn folder(program: &Path) -> PathBuf {
@@ -29,12 +29,17 @@ pub fn settings_file(data: &Path) -> PathBuf {
     data.join(base).join("zakuro").join("settings.toml")
 }
 
+/// The dump the player chose, when it's still there.
+pub fn rom(config: &Ini) -> Option<PathBuf> {
+    config.get("game", "rom").filter(|rom| !rom.is_empty()).map(PathBuf::from).filter(|rom| rom.is_file())
+}
+
 /// The dump, when it's there and set up in the language config.ini names.
 pub fn ready(data: &Path, config: &Ini) -> Option<PathBuf> {
-    let rom = PathBuf::from(config.get("game", "rom").filter(|rom| !rom.is_empty())?);
+    let rom = rom(config)?;
     let done = std::fs::read_to_string(data.join(PREPARED)).ok()?;
     let language = config.get("game", "variant").unwrap_or("en");
-    (rom.is_file() && done.split_whitespace().next() == Some(language)).then_some(rom)
+    (done.split_whitespace().next() == Some(language)).then_some(rom)
 }
 
 /// The folder of the smooth movies' code, when a library is in it.
