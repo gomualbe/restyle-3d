@@ -1,0 +1,945 @@
+{
+ "file": "msgsec122.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "b273e12f",
+   "it": "È apparsa Ichiko{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "10d42a35",
+   "it": "In bocca al lupo per il\n{1B}C9Business Award{1B}C1{1B}h0002!\nTifo per te.{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "279e97a2",
+   "it": "Ehm, se ti va... è roba\nper le gambe, scusa,\nma prendila!{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "9b9757d8",
+   "it": "Ho preso i leggings a\nstampa a pennellate (blu).{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "be49e8ea",
+   "it": "Puoi indossarli\ndall'{1B}C9Armadio{1B}C6{1B}h0288\ndella Toeletta.{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "e0ea65d7",
+   "it": "È arrivata Junko{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "2b36b37d",
+   "it": "Oh, sorellona, in bocca al lupo\nper il Premio!\nQuesto è da me!{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "362824b9",
+   "it": "Ricevute calze a rete\n(beige).{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "be49e8ea",
+   "it": "Puoi indossarli\ndall'{1B}C9Armadio{1B}C6{1B}h0288\ndella Toeletta.{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "f0738e9f",
+   "it": "È arrivata Noel{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "701dae82",
+   "it": "Il portafortuna della\ntitolare: le calze a rete!{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "49260e3d",
+   "it": "Per il tuo duro\nlavoro!{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "0d2171bd",
+   "it": "Ricevute calze\na rete (blu).{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "be49e8ea",
+   "it": "Puoi indossarli\ndall'{1B}C9Armadio{1B}C6{1B}h0288\ndella Toeletta.{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "d2009ec5",
+   "it": "Arriva Saki!{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "d1e7cc62",
+   "it": "Ehi, la titolare! Comprarsi\ndei vestiti nuovi dà la carica!{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "66dff383",
+   "it": "Vuoi che ne dia\nun po' anche a te?{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "574468f1",
+   "it": "Ricevute calze a\nrete (gialle).{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "be49e8ea",
+   "it": "Puoi indossarli\ndall'{1B}C9Armadio{1B}C6{1B}h0288\ndella Toeletta.{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "3d264603",
+   "it": "È apparsa Masako{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "173f4d8b",
+   "it": "Buongiorno!\nPer ringraziarti di tutto,\nquesto te lo offro.{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "81726207",
+   "it": "Ricevuti occhiali da sole\ncon montatura grande (bianchi).{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "be49e8ea",
+   "it": "Puoi indossarli\ndall'{1B}C9Armadio{1B}C6{1B}h0288\ndella Toeletta.{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "5319ce77",
+   "it": "È arrivata Yulia!{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "367ad2a2",
+   "it": "Ehi, titolare, vai\nforte? Se ti va, ti\nregalo questo!{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "899ab908",
+   "it": "Ho comprato tutto in blocco.\nTienili, ok?{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "6c594ebf",
+   "it": "Ricevuti leggings\nstampa a pennello (grigio).{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "be49e8ea",
+   "it": "Puoi indossarli\ndall'{1B}C9Armadio{1B}C6{1B}h0288\ndella Toeletta.{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "6291b47d",
+   "it": "È arrivata Ellie!{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "3bc188c9",
+   "it": "Punti al Premio?\nDevi dare il massimo\nsenza rimpianti.{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "19bb06ee",
+   "it": "Tieni, ti regalo questo!\nÈ solo un pensiero, ma\ntienilo. In bocca al lupo!{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "1c99d4b8",
+   "it": "Ricevuti leggings\nstampa a pennello (nero).{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "be49e8ea",
+   "it": "Puoi indossarli\ndall'{1B}C9Armadio{1B}C6{1B}h0288\ndella Toeletta.{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "be3330f4",
+   "it": "È arrivata Chloe{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "dc76ee70",
+   "it": "Oh, titolare,\naccetteresti questo?{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "72a9b501",
+   "it": "Non fare complimenti.\nIn bocca al lupo per il Premio!{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "1bf9aab9",
+   "it": "Ricevuti occhiali con\nmontatura in tinta (rossi).{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "be49e8ea",
+   "it": "Puoi indossarli\ndall'{1B}C9Armadio{1B}C6{1B}h0288\ndella Toeletta.{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "5937ec08",
+   "it": "È arrivata Rei{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "0cf333a4",
+   "it": "Tieni, prendi questo.\nSecondo me ti sta bene!\nIn bocca al lupo per il Premio!{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "ed5f1428",
+   "it": "Ricevuti occhiali da sole\nmontatura grande (gialli).{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "be49e8ea",
+   "it": "Puoi indossarli\ndall'{1B}C9Armadio{1B}C6{1B}h0288\ndella Toeletta.{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "223d6561",
+   "it": "È arrivata Kumi{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "49786165",
+   "it": "Ehm... non sarà chissà cosa,\nma è un grazie per tutto.\nLo accetti?{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "68bf66b7",
+   "it": "Ricevuti uniforme, scarpe e\ncuffia da infermiera della\n{1B}C9Clinica Hori{1B}C6{1B}h0127.{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "be49e8ea",
+   "it": "Puoi indossarli\ndall'{1B}C9Armadio{1B}C6{1B}h0288\ndella Toeletta.{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "ea1c986f",
+   "it": "È arrivata Naomi!{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "7986fa60",
+   "it": "Leo, eh~\nÈ esattamente il mio tipo.{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "135b6681",
+   "it": "E se facessi\nio il primo passo?{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "68830045",
+   "it": "Ascolta, %s!\nL'altro giorno Leo\nmi ha parlato davvero!{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "25f495e7",
+   "it": "La mia strategia\nha funzionato?{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "1f2220f7",
+   "it": "%s, non sei così\nintima con Leo,\nvero?{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "897c5872",
+   "it": "Niente~\nFufufu~{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "75f965df",
+   "it": "Io e Leo ci sediamo\nspesso vicini.{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "400ebce8",
+   "it": "Il dio dell'amore\ndev'essere con me, no?{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "22adbee2",
+   "it": "Leo ha un gusto pazzesco,\nspicca davvero\nanche al Design!{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "0a60db82",
+   "it": "Ma non ha soldi,\nlo invito io.{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "945446d7",
+   "it": "Sai in che club è Leo?\nForse mi iscrivo\nanch'io...{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "e66b90c4",
+   "it": "Ultimamente Leo è freddo\ncon me... ma guarda %s\nin un altro modo, eh?{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "50e95ca3",
+   "it": "Cose mie!\nNiente di niente, ok~!{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "e176339d",
+   "it": "Ci rinuncio, Leo\nnon faceva proprio\nper me...{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "78354ad5",
+   "it": "Uh, che pena\nd'amore... Il dott.\nAkira la curerà?{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "a8b1cea8",
+   "it": "Leo ride sempre\nquando sta con te.{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "5a75b60f",
+   "it": "Uff, che rabbia, ma\ninsieme fate\nuna bella coppia.{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "c389375d",
+   "it": "Ehi, %s,\nti piace Leo,\nvero?{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "021c7e99",
+   "it": "Io ho mollato, tocca\na te coccolarlo!{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "ea1c986f",
+   "it": "È arrivata Naomi!{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "24c9b40d",
+   "it": "Porto dei biscotti buonissimi\nalla {1B}C9Accademia{1B}C1{1B}h0001.{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "32225390",
+   "it": "Mica per %s!\nOvvio, sono per il\nprof Fleming.{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "7a39b9ff",
+   "it": "Il dott. Fleming\nè gentilissimo!{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "d3fdd06b",
+   "it": "Il dott. Fleming è\ngentile, un vero\ninglese.{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "568ba5d9",
+   "it": "Il prof mi nota\ne i voti salgono!{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "163ad6da",
+   "it": "Piano riuscito!\nIl prof ha lodato\ni miei biscotti!{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "133c769d",
+   "it": "Ultimamente, quando gli porto\ni biscotti, il prof dice:\n\"Non posso prenderne tanti...\"{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "60afef47",
+   "it": "Prossima volta fiori!{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "c4e6205f",
+   "it": "Il prof Fleming non\nloda spesso %s?\nChe invidia!{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "f75d423f",
+   "it": "Un'assistente\nsoltanto, eh...{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "0d6be30b",
+   "it": "Chissà, secondo me\nsono all'altezza\ndei criteri del dott. Fleming!{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "bf12d957",
+   "it": "Convincere il dott.\nFleming, %s? Wow,\nsei formidabile!{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "fd9d179f",
+   "it": "È arrivata Yumiko{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "a011ccee",
+   "it": "Jin è fantastico...\nVoi due siete solo\namici d'infanzia?{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "c8f96a20",
+   "it": "Allora posso\ninnamorarmi io\ndi lui, no?{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "0301c087",
+   "it": "Ho presentato a Jin\ndei bravi clienti,\ne mi è stato grato.{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "658a6122",
+   "it": "Eheh, per lui è\nfacilissimo.{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "04e531fc",
+   "it": "Qualche giorno fa sono andata\nin banca. Jin ha davvero\nmaniere da alta società.{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "0e7a97da",
+   "it": "Il suo modo di parlare e\ndi comportarsi è splendido.{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "0d07f7cc",
+   "it": "Sembra che io sia simile\nad Arisa. È quello che\nmi ha detto Jin.{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "7e93c9a2",
+   "it": "Ma dimostrerò subito\nche sono migliore\ndi Arisa.{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "f8601f04",
+   "it": "Vinci il {1B}C9Premio Platino{1B}C1{1B}h0003!{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "410ddf15",
+   "it": "Jin è gentile con te solo\nperché siete amici d'infanzia,\nvero?{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "adba65c2",
+   "it": "Più che una sorellina\ncarina, lui merita\nqualcuna più adatta.{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "7001fbf1",
+   "it": "Jin ci tiene\ndavvero molto a\nte, vero?{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "c6129d6a",
+   "it": "Non è solo\nun amico...{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "7ad161c4",
+   "it": "Anche davanti a me,\nJin parla solo di te.{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "51c774d0",
+   "it": "Non hai mentito, vero?\nDicevi che Jin non era\nil tuo ragazzo...{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "fc982177",
+   "it": "...Scusa, è stata\nun'accusa strana,\nda parte mia.{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "eef16eaa",
+   "it": "Devo desistere da\nJin...{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "ee16d249",
+   "it": "Troverò uno\nmeglio di lui.{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "fd9d179f",
+   "it": "È arrivata Yumiko{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "ee3002f6",
+   "it": "L'altro giorno, a una\nfesta, ho conosciuto\nGeorge Rogers.{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "0dc79951",
+   "it": "Gli uomini\nmisteriosi così\nsono affascinanti.{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "f2a99311",
+   "it": "George è così figo.{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "c2b120a9",
+   "it": "...Ah, da quella festa,\nho cenato con lui\nalcune volte.{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "82e53c75",
+   "it": "I suoi racconti\nsono utilissimi.{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "05101f6f",
+   "it": "Grazie a George ho\nparlato con la\ndiva Mayu.{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "6ea8ab72",
+   "it": "È famosa,\nma è così gentile!{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "fc4876ff",
+   "it": "Il gusto di George\nè un'altra cosa...{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "f487b041",
+   "it": "Basta un suo consiglio\nper dare al negozio\nun tocco più raffinato.{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "0c0f2a85",
+   "it": "George Rogers...{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "aed4e78f",
+   "it": "Mai più incontrerò\nun uomo con un\ntalento simile.{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "e5ba407f",
+   "it": "Non è vero?{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "b9f753bb",
+   "it": "George Rogers è sempre\ncircondato da donne\nbellissime.{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "7613f1b4",
+   "it": "Però lo capisco.\nAccanto a lui si\nfanno bei sogni.{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "81bf99eb",
+   "it": "Ti presenta anche {1B}C9VIP{1B}C1{1B}h0168.{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "b22bfda2",
+   "it": "Tu stai cercando\ndi avvicinarti\na George, vero?{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "bd8811ca",
+   "it": "Sta' al tuo posto.\nPersino modelle e attrici,\nMayu in testa, lo stimano.{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "c3ba6d2b",
+   "it": "George ti sta\nnotando...\nchissà perché.{05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "42782709",
+   "it": "George trova\nche tu abbia\ngran talento.{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "825d84e1",
+   "it": "Fargli dire\naddirittura tanto...{05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "fe0af968",
+   "it": "Ma come hai fatto a\ncatturare George?{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "ca50563e",
+   "it": "Hai fatto cedere\nGeorge Rogers...{05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "2f762f6e",
+   "it": "Se hai un segreto\ncosì, dimmelo.{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "ea1c986f",
+   "it": "È arrivata Naomi!{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "1a70e85e",
+   "it": "Leo starà dando il\nmassimo in Spagna...{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "78354ad5",
+   "it": "Uh, che pena\nd'amore... Il dott.\nAkira la curerà?{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "402b5581",
+   "it": "Ehi, %s,\nLeo non ti ha scritto?{05}{05}{05}"
+  },
+  {
+   "i": 126,
+   "src": "9fd5175e",
+   "it": "Un anno già in\nSpagna... Quando\ntornerà?{05}{05}{05}"
+  },
+  {
+   "i": 127,
+   "src": "ea1c986f",
+   "it": "È arrivata Naomi!{05}{05}{05}"
+  },
+  {
+   "i": 128,
+   "src": "ef144222",
+   "it": "Hai visto il film di Yves?\nÈ fantastico!\nLo rivedo sempre.{05}{05}{05}"
+  },
+  {
+   "i": 129,
+   "src": "c260a045",
+   "it": "Yves... stai diventando\nfamoso a Hollywood.{05}{05}{05}"
+  },
+  {
+   "i": 130,
+   "src": "8f05bb53",
+   "it": "Dovrei esserne felice, ma\nmi sento un po' sola.\nNon diventare irraggiungibile!{05}{05}{05}"
+  },
+  {
+   "i": 131,
+   "src": "d30488ac",
+   "it": "Ho parlato\ndel negozio.{05}{05}{05}"
+  },
+  {
+   "i": 132,
+   "src": "a9f99d8d",
+   "it": "Devi migliorare nelle\nvendite. Magari sta' un po'\ndi più nel tuo negozio?{05}{05}{05}"
+  },
+  {
+   "i": 133,
+   "src": "756bfc05",
+   "it": "Potresti usare più\nconoscenza. Studia alla\n{1B}C9Accademia{1B}C1{1B}h0001.{05}{05}{05}"
+  },
+  {
+   "i": 134,
+   "src": "c8d7f979",
+   "it": "Serve anche il fascino di\nuna {1B}C9Titolare{1B}C1{1B}h0005.\nStile, amore e crescita!{05}{05}{05}"
+  },
+  {
+   "i": 135,
+   "src": "78c63fc3",
+   "it": "Ora %s ha già\nle doti che servono a una\n{1B}C9titolare{1B}C1{1B}h0005.{05}{05}{05}"
+  },
+  {
+   "i": 136,
+   "src": "54987b32",
+   "it": "Punta in alto:\nosserva il negozio e\nmiglioralo.{05}{05}{05}"
+  },
+  {
+   "i": 137,
+   "src": "89e42345",
+   "it": "C'è qualcosa che non\nhai capito?{05}{05}{05}"
+  },
+  {
+   "i": 138,
+   "src": "f1d1a99a",
+   "it": "Vendere di più?{05}{05}{05}"
+  },
+  {
+   "i": 139,
+   "src": "0fbb6987",
+   "it": "Non basta vendere.\nDevi vendere pensando\ncome le clienti.{05}{05}{05}"
+  },
+  {
+   "i": 140,
+   "src": "2717b3b0",
+   "it": "E le vendite\nverranno da sé.{05}{05}{05}"
+  },
+  {
+   "i": 141,
+   "src": "0c2104a2",
+   "it": "Lavora anche sulle\n{1B}C9Promozioni{1B}C1{1B}h0071.{05}{05}{05}"
+  },
+  {
+   "i": 142,
+   "src": "cabf192a",
+   "it": "Studia e aumenta le tue\nabilità di {1B}C9Titolare{1B}C1{1B}h0005.{05}{05}{05}"
+  },
+  {
+   "i": 143,
+   "src": "c986ebfc",
+   "it": "Come diventare\nuna brava\ntitolare? {05}{05}{05}"
+  },
+  {
+   "i": 144,
+   "src": "a1b28562",
+   "it": "Con l'impegno\nogni giorno!{05}{05}{05}"
+  },
+  {
+   "i": 145,
+   "src": "80c00fff",
+   "it": "Frequenta l'{1B}C9Accademia{1B}C1{1B}h0001\no lavora in un negozio:\nacquisterai le competenze.{05}{05}{05}"
+  },
+  {
+   "i": 146,
+   "src": "12622ebb",
+   "it": "E per superare i negozi rivali...\npunta tutto sulla\n{1B}C9Promozione{1B}C1{1B}h0071!{05}{05}{05}"
+  },
+  {
+   "i": 147,
+   "src": "2f2799a3",
+   "it": "Se migliori te stessa e\nallarghi le tue conoscenze,\npotrai usare {1B}C9Promozione{1B}C1{1B}h0071.{05}{05}{05}"
+  },
+  {
+   "i": 148,
+   "src": "9dcc4946",
+   "it": "Ti consiglio di frequentare\ngente di altri settori,\nè utile sempre.{05}{05}{05}"
+  },
+  {
+   "i": 149,
+   "src": "c5e935b3",
+   "it": "Idee per il\nnegozio? Cosa\nfunziona?{05}{05}{05}"
+  },
+  {
+   "i": 150,
+   "src": "8076efce",
+   "it": "La tua {1B}C9Promozione{1B}C1{1B}h0071\nsta funzionando bene, giusto?\nE poi...{05}{05}{05}"
+  },
+  {
+   "i": 151,
+   "src": "36da533f",
+   "it": "I manichini...\nPunti molto sulla\n{1B}C9Esposizione{1B}C1{1B}h0027?{05}{05}{05}"
+  },
+  {
+   "i": 152,
+   "src": "51a78f25",
+   "it": "Tieni i manichini vestiti,\nattira i clienti. E poi...{05}{05}{05}"
+  },
+  {
+   "i": 153,
+   "src": "a446b41b",
+   "it": "Negli acquisti, scegli\ni capi trendy. E poi...\nancora...{05}{05}{05}"
+  },
+  {
+   "i": 154,
+   "src": "58c0396a",
+   "it": "È basilare, ma cerca di non\nrestare senza scorte nel\ntuo assortimento.{05}{05}{05}"
+  },
+  {
+   "i": 155,
+   "src": "8827ada7",
+   "it": "Restare senza merce è\nun'occasione persa... Può\nessere un colpo fatale.{05}{05}{05}"
+  },
+  {
+   "i": 156,
+   "src": "052c8b01",
+   "it": "Ho parlato\ndi Jin.{05}{05}{05}"
+  },
+  {
+   "i": 157,
+   "src": "c534db21",
+   "it": "Aspetta, Morimiya è\nl'{1B}C9erede{1B}C1{1B}h0241 del {1B}C9gruppo{1B}C1{1B}h0240?{05}{05}{05}"
+  },
+  {
+   "i": 158,
+   "src": "5a1215c3",
+   "it": "Oh... Me l'ha detto Arisa.\nDa piccole le vostre case\nerano vicine... amici d'infanzia?{05}{05}{05}"
+  },
+  {
+   "i": 159,
+   "src": "dca8f5f8",
+   "it": "Morimiya, eh...{05}{05}{05}"
+  },
+  {
+   "i": 160,
+   "src": "8dc47e00",
+   "it": "Oh... Me l'ha detto Arisa.\nDa piccoli abitavate vicini,\nvero? Amici d'infanzia?{05}{05}{05}"
+  },
+  {
+   "i": 161,
+   "src": "f79b30eb",
+   "it": "Se amarlo porta solo dolore,\nuna bella amicizia non è\ncosa male, secondo me.{05}{05}{05}"
+  },
+  {
+   "i": 162,
+   "src": "908e67c0",
+   "it": "Ma %s,\ndevi salire un po' nella\nClassifica Award...{05}{05}{05}"
+  },
+  {
+   "i": 163,
+   "src": "9f7a05bc",
+   "it": "Perso il Premio,\nperso l'amore?{05}{05}{05}"
+  },
+  {
+   "i": 164,
+   "src": "0d378133",
+   "it": "Ehi, quest'anno decide il tuo\ndestino. Con %s com'è ora,\npuoi conquistarlo.{05}{05}{05}"
+  },
+  {
+   "i": 165,
+   "src": "b0baced6",
+   "it": "Vinci il {1B}C9Premio Platino{1B}C1{1B}h0003,\ne alla fine conquista\nun amore da film.{05}{05}{05}"
+  },
+  {
+   "i": 166,
+   "src": "a6d2c746",
+   "it": "Per ora ti vede ancora\ncome una sorellina, no?\nAllora...{05}{05}{05}"
+  },
+  {
+   "i": 167,
+   "src": "b00fe0e5",
+   "it": "E se provassi a battere\nArisa? Nel negozio\ne anche a scuola.{05}{05}{05}"
+  },
+  {
+   "i": 168,
+   "src": "6b257ea4",
+   "it": "Ora ti vedrà\ncon altri occhi!{05}{05}{05}"
+  },
+  {
+   "i": 169,
+   "src": "919e7c8a",
+   "it": "Sarà solo un contatto\ndi lavoro. Puoi fare di più,\nforza, %s!{05}{05}{05}"
+  },
+  {
+   "i": 170,
+   "src": "ab0dbf4e",
+   "it": "Non succederà tutto insieme,\nma piano piano potreste\navvicinarvi.{05}{05}{05}"
+  },
+  {
+   "i": 171,
+   "src": "dfd1775e",
+   "it": "Se %s cresce, di sicuro\nun giorno il sig. Morimiya\nsi volterà a guardarti!{05}{05}{05}"
+  },
+  {
+   "i": 172,
+   "src": "231caa2d",
+   "it": "Ho parlato\ndi Leo.{05}{05}{05}"
+  },
+  {
+   "i": 173,
+   "src": "15e1af22",
+   "it": "Un compagno di {1B}C9Accademia{1B}C1{1B}h0001...\nVuole fare lo stilista?{05}{05}{05}"
+  },
+  {
+   "i": 174,
+   "src": "cbe22de3",
+   "it": "È bello condividere i\nsogni, vero?{05}{05}{05}"
+  },
+  {
+   "i": 175,
+   "src": "6d4186c2",
+   "it": "Mh, Leo, eh.{05}{05}{05}"
+  },
+  {
+   "i": 176,
+   "src": "e2f30085",
+   "it": "...Da quello che sento,\ndovrai forse rinunciare\na Leo...{05}{05}{05}"
+  },
+  {
+   "i": 177,
+   "src": "66957434",
+   "it": "Serata pazza?\nVengo con te!{05}{05}{05}"
+  },
+  {
+   "i": 178,
+   "src": "20ca80d2",
+   "it": "Allora vi siete\navvicinati?{05}{05}{05}"
+  },
+  {
+   "i": 179,
+   "src": "39d87e9c",
+   "it": "Niente di nuovo, ma\nè chiaro che tra voi\nc'è un bel legame.{05}{05}{05}"
+  },
+  {
+   "i": 180,
+   "src": "6f745bf8",
+   "it": "...Mh, sembra che tu\nabbia perso l'attacco\ngiusto con lui, eh?{05}{05}{05}"
+  },
+  {
+   "i": 181,
+   "src": "75c4c418",
+   "it": "Vederlo più spesso\navrebbe aiutato...{05}{05}{05}"
+  },
+  {
+   "i": 182,
+   "src": "908e67c0",
+   "it": "Ma %s,\ndevi salire un po' nella\nClassifica Award...{05}{05}{05}"
+  },
+  {
+   "i": 183,
+   "src": "9f7a05bc",
+   "it": "Perso il Premio,\nperso l'amore?{05}{05}{05}"
+  },
+  {
+   "i": 184,
+   "src": "8f1b26d1",
+   "it": "Allora conquistalo subito!\nNon lasciare sfuggire\nl'attimo giusto.{05}{05}{05}"
+  },
+  {
+   "i": 185,
+   "src": "66452a4a",
+   "it": "Finché siete vicini,\nvedetevi spesso.\nNon fa certo male.{05}{05}{05}"
+  },
+  {
+   "i": 186,
+   "src": "0a864ba7",
+   "it": "Siete ben assortiti.\nQuando lo vedi, non\nsbagliare scelta.{05}{05}{05}"
+  },
+  {
+   "i": 187,
+   "src": "01859936",
+   "it": "Sembra che con lui vada\ntutto bene. Godervi quel\ntempo farà crescere entrambi.{05}{05}{05}"
+  }
+ ]
+}

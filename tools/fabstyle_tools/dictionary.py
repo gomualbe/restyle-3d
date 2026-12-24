@@ -4,6 +4,9 @@ Entries are STRIDE bytes apart from the start. Each holds a Shift-JIS string ("T
 lines split by \\n), a 0 byte, 0xFD filling and two 0 bytes at the end.
 """
 import hashlib
+import unicodedata
+
+from . import lang
 
 PATH = "/GameData/dictionarystrdata.bin"
 STRIDE = 200
@@ -38,9 +41,11 @@ def apply(raw: bytes, entries: list[dict]) -> bytes:
         i = e["i"]
         if src_hash(entry_text(raw, i)) != e["src"]:
             raise DictionaryError(f"entry {i} differs from the text it was translated from")
-        en = e["en"]
-        if not en.isascii():
-            raise DictionaryError(f"entry {i} is not plain ASCII")
+        try:
+            en = lang.narrow(e["en"])
+            en.encode("ascii")
+        except ValueError as err:
+            raise DictionaryError(f"entry {i} is not plain ASCII: {err}") from err
         lines = en.split("\n")
         if len(lines) > MAX_LINES or any(len(line) > MAX_COLS for line in lines):
             raise DictionaryError(f"entry {i} is over {MAX_LINES} lines of {MAX_COLS} characters")
@@ -52,14 +57,15 @@ def apply(raw: bytes, entries: list[dict]) -> bytes:
 
 
 INDEX_PATH = "/GameData/dictionarydata.bin"
-# The phone's eleven glossary tabs, by the first letter of the English title. Tab n shows the
+# The phone's eleven glossary tabs, by the first letter of the title. Tab n shows the
 # entries whose index word has group n; the tab pictures (Dictionary.g1t #1-#11) carry these ranges.
 TABS = ("AB", "C", "DE", "F", "GH", "IJKL", "M", "NOP", "QR", "S", "TUVWXYZ")
 
 
 def sort_key(title: str) -> str:
-    """Alphabetical key of a title: case and leading quotes or brackets ignored."""
-    return title.lstrip("\"'(").lower()
+    """Alphabetical key of a title: case, accents and leading quotes or brackets ignored."""
+    plain = unicodedata.normalize("NFD", title).encode("ascii", "ignore").decode("ascii")
+    return plain.lstrip("\"'(").lower()
 
 
 def tab_of(title: str) -> int:
@@ -71,17 +77,16 @@ def tab_of(title: str) -> int:
 
 
 def order(index: bytes, entries: list[dict]) -> bytes:
-    """dictionarydata.bin with the entries in English alphabetical order and grouped by TABS.
+    """dictionarydata.bin with the entries in alphabetical order and grouped by TABS.
 
-    The file is one little-endian word per entry: bit 15 a flag kept with its entry, bits 10-14 the
-    tab, bits 0-9 the entry number. Unchanged when some entry has no English.
+    Word i of the file belongs to entry i: bit 15 a flag that is kept, bits 10-14 the tab it is
+    listed under, bits 0-9 its place in the whole order. Unchanged when some entry has no text.
     """
     words = [int.from_bytes(index[k:k + 2], "little") for k in range(0, len(index), 2)]
     titles = {e["i"]: e["en"].split("\n")[0] for e in entries}
-    if any((w & 0x3FF) not in titles for w in words):
+    if any(i not in titles for i in range(len(words))):
         return index
-    words.sort(key=lambda w: (sort_key(titles[w & 0x3FF]), w & 0x3FF))
-    out = bytearray()
-    for w in words:
-        out += ((w & 0x8000) | tab_of(titles[w & 0x3FF]) << 10 | (w & 0x3FF)).to_bytes(2, "little")
-    return bytes(out)
+    ranked = sorted(range(len(words)), key=lambda i: (sort_key(titles[i]), i))
+    for place, i in enumerate(ranked):
+        words[i] = words[i] & 0x8000 | tab_of(titles[i]) << 10 | place
+    return b"".join(w.to_bytes(2, "little") for w in words)

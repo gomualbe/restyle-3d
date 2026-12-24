@@ -16,7 +16,7 @@ def test_packaging_readme_has_credits_and_requirements():
     text = (REPO / "packaging" / "README.txt").read_text(encoding="utf-8")
 
     required = (
-        "English translation by the restyle-3d project, MIT license — https://github.com/gomualbe/restyle-3d",
+        "English and Italian translations by the restyle-3d project, MIT license — https://github.com/gomualbe/restyle-3d",
         "decrypted",
         "No game data is included",
         "CTR-P-AFVJ",
@@ -91,14 +91,15 @@ def test_workflow_yaml_valid():
     assert windows["permissions"]["contents"] == "write", "windows job needs contents: write"
     assert windows["defaults"]["run"]["shell"] == "bash", "windows job should default to bash shell"
 
-    assert jobs["linux"]["if"] is False, "linux job must be disabled (if: false)"
-    mac = jobs["macos"]
-    assert mac["runs-on"] == "macos-latest" and "if" not in mac
-    # The Windows job creates the release; the macOS job uploads to it, only for a tag.
-    assert mac["needs"] == "windows" and mac["permissions"]["contents"] == "write"
-    upload = [s for s in mac["steps"] if "gh release upload" in s.get("run", "")]
-    assert len(upload) == 1 and "refs/tags/v" in upload[0]["if"]
-    assert "macOS-arm64.zip" in upload[0]["run"]
+    # The Windows job creates the release; the others upload to it, only for a tag.
+    for name, runner, zip_end in (("macos", "macos-latest", "macOS-arm64.zip"),
+                                  ("linux", "ubuntu-22.04", "Linux-x64.zip")):
+        job = jobs[name]
+        assert job["runs-on"] == runner and "if" not in job
+        assert job["needs"] == "windows" and job["permissions"]["contents"] == "write"
+        upload = [s for s in job["steps"] if "gh release upload" in s.get("run", "")]
+        assert len(upload) == 1 and "refs/tags/v" in upload[0]["if"]
+        assert zip_end in upload[0]["run"]
 
     runs = [s.get("run", "") for s in windows["steps"]]
 
@@ -173,7 +174,7 @@ def test_placeholder_presets_are_hidden_and_windows_presets_list():
     data = json.loads((REPO / "CMakePresets.json").read_text(encoding="utf-8"))
     by_name = {p["name"]: p for p in data["configurePresets"]}
 
-    for name in ("linux-x64", "macos-x64"):
+    for name in ("macos-x64",):
         assert name in by_name, f"missing preset {name}"
         assert by_name[name].get("hidden") is True, f"{name} should be hidden"
         desc = str(by_name[name].get("description", "")).lower()
@@ -188,6 +189,11 @@ def test_placeholder_presets_are_hidden_and_windows_presets_list():
     assert mac["condition"]["rhs"] == "Darwin"
     assert mac["cacheVariables"]["CMAKE_OSX_ARCHITECTURES"] == "arm64"
     assert mac["cacheVariables"]["FAB_LAUNCHER_ONLY"] == "ON"
+
+    linux = by_name["linux-x64"]  # real preset, only offered on a Linux host
+    assert linux.get("hidden", False) is False
+    assert linux["condition"]["rhs"] == "Linux"
+    assert linux["cacheVariables"]["FAB_LAUNCHER_ONLY"] == "ON"
 
     cmake = shutil.which("cmake")
     if cmake is None:
@@ -204,7 +210,7 @@ def test_placeholder_presets_are_hidden_and_windows_presets_list():
     assert proc.returncode == 0, f"cmake --list-presets failed: {proc.stderr}"
     assert "win-clang" in proc.stdout, "win-clang not listed"
     assert "win-mingw" in proc.stdout, "win-mingw not listed"
-    assert "linux-x64" not in proc.stdout, "hidden linux-x64 was listed"
+    assert "macos-x64" not in proc.stdout, "hidden macos-x64 was listed"
 
 
 def _acceptance():
@@ -229,6 +235,6 @@ def test_acceptance_checks_english_text(tmp_path):
 
 
 def test_readmes_no_longer_mention_the_patch():
-    for name in ("README.txt", "README-macOS.txt"):
+    for name in ("README.txt", "README-macOS.txt", "README-Linux.txt"):
         text = (REPO / "packaging" / name).read_text(encoding="utf-8")
         assert "No-Check9467" not in text and "338 MB" not in text, name

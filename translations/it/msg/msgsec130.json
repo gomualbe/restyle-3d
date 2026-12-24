@@ -1,0 +1,275 @@
+{
+ "file": "msgsec130.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "75341e49",
+   "it": "Info Accademia 1{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "97fb1563",
+   "it": "Eh? Non ci siamo\ngià viste\na \"%s\"...?{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "87b23a9e",
+   "it": "Presentazione{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "0854b488",
+   "it": "Quindi studi qui!\nComplimenti, gestire un negozio\ne studiare, è fantastico.{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "c512a2d4",
+   "it": "Sono nel reparto vendite,\nsettore {1B}C9Promozione{1B}C1{1B}h0071.\nPiacere, %s.{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "1825f629",
+   "it": "Dopo Premio Accademia{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "38ed3306",
+   "it": "Ho sentito che sei\nbravissima! Complimenti!\nDiventiamo amiche?{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "1825f629",
+   "it": "Dopo Premio Accademia{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "e1ea6094",
+   "it": "Il {1B}C9Gufo Bronzo{1B}C1{1B}h0136, eh?\nHo sentito che l'hai preso!\nTi ammiro davvero!{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "1825f629",
+   "it": "Dopo Premio Accademia{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "09c7533f",
+   "it": "Ho sentito che ti sei\ndistinta in classe.\nFantastico!{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "1825f629",
+   "it": "Dopo Premio Accademia{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "c34ad464",
+   "it": "Hai preso il {1B}C9Gufo Argento{1B}C1{1B}h0183?\n{1B}C9Buyer{1B}C1{1B}h0220~!{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "1825f629",
+   "it": "Dopo Premio Accademia{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "21b37d97",
+   "it": "Ottimi voti agli esami?\nDa te, %s!\nContinua così!{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "1825f629",
+   "it": "Dopo Premio Accademia{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "b775767a",
+   "it": "Ho sentito che hai preso\nil {1B}C9Gufo Oro{1B}C1{1B}h0214.\nStupendo...{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "1825f629",
+   "it": "Dopo Premio Accademia{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "86b69a10",
+   "it": "Sei sempre più vicina\nal {1B}C9Gufo Oro{1B}C1{1B}h0214.\nContinua così!{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "1825f629",
+   "it": "Dopo Premio Accademia{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "5c6a159e",
+   "it": "Lo scorso trimestre i voti sono\nscesi, ma il {1B}C9Gufo Diamante{1B}C1{1B}h0216\nè mio! Non perderò, vedrai!{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "1825f629",
+   "it": "Dopo Premio Accademia{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "affb33d8",
+   "it": "Ho sentito che i tuoi voti\nsalgono? Arrivata fin qui,\npunta al {1B}C9Gufo Diamante{1B}C1{1B}h0216!{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "c290fba9",
+   "it": "Tutti fanno il tifo!{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "1825f629",
+   "it": "Dopo Premio Accademia{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "98b144d0",
+   "it": "Mi sa che il {1B}C9Gufo Diamante{1B}C1{1B}h0216\nse l'è preso %s~{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "6289b542",
+   "it": "Eh, non mi lascerò\nbuttare giù per questo!{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "91366dc6",
+   "it": "Ehi, studiamo insieme!\nAllenami così l'anno\nprossimo prendo il trofeo!{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "1825f629",
+   "it": "Dopo Premio Accademia{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "d3d62323",
+   "it": "...Studi ancora anche\ndopo il {1B}C9Gufo Diamante{1B}C1{1B}h0216,\nvedo.{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "bcfbead3",
+   "it": "Meraviglioso. Sarai\nil vanto dell'{1B}C9Accademia{1B}C1{1B}h0001.{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "aaa90266",
+   "it": "Vari Accademia 1{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "12014943",
+   "it": "Per pranzo, compriamo\npanini e mangiamo\ninsieme in cortile?{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "3343ab85",
+   "it": "La prossima lezione\nè con Leo! Evviva,\neheh.{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "97dfd80f",
+   "it": "Le lezioni che hai perso\npuoi rifarle,\nlo sapevi?{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "8bd1230b",
+   "it": "Ehi, %s\nBuongiorno!\nAndiamo a lezione insieme!{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "4a7ae66a",
+   "it": "Accademia Vari 2{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "82624f56",
+   "it": "Appena in tempo!\nFiù, non è tardi!{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "68b5194a",
+   "it": "Sgridata: niente\ncapricci a tavola,\npoi a lezione!{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "35ad799a",
+   "it": "Dicono che così cresci\npiù in fretta. Sarà vero?{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "fe7c7f97",
+   "it": "Buongiorno, %s.\nStai studiando per l'esame?{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "614e0667",
+   "it": "Oh, %s\nvieni al concerto\ndella mia band?{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "c64784ee",
+   "it": "Farai tardi,\nsu, a lezione!{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "2f249a3a",
+   "it": "Accademia Vari 3{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "b98761f1",
+   "it": "Ciao, sei sempre\nsplendida.{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "dc4ea716",
+   "it": "Se ti va,\nstudiamo insieme?\nTi ammiro tanto.{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "0f1b2286",
+   "it": "Il professor Fleming mi ha\nlodata a lezione di buone\nmaniere! Evviva!{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "622e1e77",
+   "it": "Ho studiato il galateo a\ntavola e uso meglio le\nbacchette. Continuerò!{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "e3acb491",
+   "it": "Com'è il negozio ultimamente?\nDobbiamo impegnarci per il\n{1B}C9Business Award{1B}C1{1B}h0002, giusto?{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "6e574010",
+   "it": "Vari Accademia 4{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "b45d86b2",
+   "it": "Puntiamo al {1B}C9Gufo Diamante{1B}C1{1B}h0216...\nContinuiamo a studiare sodo.{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "57e99f84",
+   "it": "Oggi c'era moda, no?\nAffinerò il mio\nbuon gusto!{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "7c4433af",
+   "it": "Studiare\nbusiness è\ndivertente!{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "904729d3",
+   "it": "Con le lezioni\nsarò più vicina\nall'eleganza?{05}{05}{05}"
+  }
+ ]
+}

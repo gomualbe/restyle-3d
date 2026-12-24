@@ -439,7 +439,7 @@ int main(int argc, char** argv) {
 namespace {
 
 void write_marker(const DataDirs& d, const std::string& lang) {
-    std::ofstream out(d.root / "prepared-0.4.0", std::ios::binary | std::ios::trunc);
+    std::ofstream out(d.root / "prepared-0.4.1", std::ios::binary | std::ios::trunc);
     out << lang << "\n";
 }
 
@@ -512,6 +512,23 @@ TEST_CASE("wizard_japanese_choice_prepares_jp") {
     Command c = w.on_language_choice(Language::Japanese);
     CHECK(c.variant == "jp");
     CHECK(w.config().game.variant == GameVariant::Jp);
+}
+
+TEST_CASE("Italian is prepared as its own language") {
+    auto d = fresh_dirs("wizard-it-choice");
+    Wizard w(config_with(GameVariant::En), d);
+
+    std::filesystem::path rom = d.root / "game.3ds";
+    touch(rom);
+    w.on_dump_chosen(rom);
+
+    Command c = w.on_language_choice(Language::Italian);
+    CHECK(c.variant == "it");
+    CHECK(w.config().game.variant == GameVariant::It);
+    const auto argv = command_argv(c, {});
+    const auto at = std::find(argv.begin(), argv.end(), "--language");
+    REQUIRE(at != argv.end());
+    CHECK(*(at + 1) == "it");
 }
 
 TEST_CASE("wizard_prepare_wrong_input_returns_to_dump") {
@@ -638,13 +655,13 @@ TEST_CASE("argv_prepare_and_launch") {
                                           "fabstyle_tools.build",     "prepare",
                                           "--rom",                    rom_path,
                                           "--data",                   data,
-                                          "--english",                "--cancel-on-stdin-eof"};
+                                          "--language", "en",         "--cancel-on-stdin-eof"};
         CHECK(a == expected);
     }
 
     {
         auto j = command_argv(Command{CommandKind::Prepare, rom, "jp", {}, {}}, lp);
-        CHECK(std::find(j.begin(), j.end(), "--english") == j.end());
+        CHECK(std::find(j.begin(), j.end(), "--language") == j.end());
         REQUIRE_FALSE(j.empty());
         CHECK(j.back() == "--cancel-on-stdin-eof");
     }
@@ -733,7 +750,7 @@ TEST_CASE("wizard_new_dump_drops_old_marker") {
 
     w.on_dump_chosen(other);
     CHECK(w.state() == LauncherState::ChooseLanguage);
-    CHECK_FALSE(std::filesystem::exists(d.root / "prepared-0.4.0"));
+    CHECK_FALSE(std::filesystem::exists(d.root / "prepared-0.4.1"));
 
     Wizard w2(w.config(), d);
     w2.start();
@@ -1019,7 +1036,11 @@ TEST_CASE("zakuro_env_points_at_our_folder") {
     CHECK_EQ(env.second, path_to_utf8(data / "zakuro-home"));
     CHECK_EQ(zakuro_appdata_dir(data), data / "zakuro-home" / "Library" / "Application Support");
 #else
+#ifdef _WIN32
     CHECK_EQ(env.first, "APPDATA");
+#else
+    CHECK_EQ(env.first, "XDG_CONFIG_HOME");
+#endif
     CHECK_EQ(env.second, path_to_utf8(data / "zakuro-appdata"));
     CHECK_EQ(zakuro_appdata_dir(data), data / "zakuro-appdata");
 #endif

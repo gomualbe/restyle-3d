@@ -27,7 +27,7 @@ def test_wrong_source_fails():
 
 
 @pytest.mark.parametrize("en, why", [
-    ("café", "ASCII"),
+    ("cafñ", "ASCII"),
     ("x" * (d.MAX_COLS + 1), "lines"),
     ("\n".join(["x"] * (d.MAX_LINES + 1)), "lines"),
     ("\n".join(["x" * d.MAX_COLS] * 6), "bytes"),
@@ -43,10 +43,11 @@ def test_entry_past_the_end_fails():
 
 
 def test_order_sorts_and_groups_by_english_title():
-    index = b"".join(w.to_bytes(2, "little") for w in (0x8000 | 0 << 10 | 0, 1 << 10 | 1, 0x8000 | 3 << 10 | 2))
+    # word i is entry i: flag, tab, place in the order
+    index = b"".join(w.to_bytes(2, "little") for w in (0x8000 | 5 << 10 | 1, 1 << 10 | 2, 0x8000 | 3 << 10 | 0))
     entries = [{"i": 0, "en": "Zebra\nx"}, {"i": 1, "en": "\"Apple\"\ny"}, {"i": 2, "en": "cat"}]
     out = [int.from_bytes(d.order(index, entries)[k:k + 2], "little") for k in (0, 2, 4)]
-    assert out == [0 << 10 | 1, 0x8000 | 1 << 10 | 2, 0x8000 | 10 << 10 | 0]
+    assert out == [0x8000 | 10 << 10 | 2, 0 << 10 | 0, 0x8000 | 1 << 10 | 1]
 
 
 def test_order_keeps_the_file_when_an_entry_has_no_english():

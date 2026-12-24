@@ -1,7 +1,7 @@
 """Build orchestrator.
 
     python -I -m fabstyle_tools.build import --rom <file> --data <dir>
-    python -I -m fabstyle_tools.build prepare --rom <file> --data <dir> [--english]
+    python -I -m fabstyle_tools.build prepare --rom <file> --data <dir> [--language en|it]
     python -I -m fabstyle_tools.build game --variant {jp,en} --data <dir> --sdk <dir> --toolchain <dir> [--jobs N]
 
 stdout is one JSON object per line: {"phase", "progress", "message", "log"?}.
@@ -21,7 +21,7 @@ import threading
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
-from . import english, extract
+from . import english, extract, lang
 from .recomp.__main__ import main as recomp_main
 from .variants import build_variant, write_atomic
 
@@ -336,7 +336,7 @@ def run_game(variant: str, data: Path, sdk_dir: Path, toolchain: Path, jobs: int
     return 0
 
 
-PREPARED = "prepared-0.4.0"
+PREPARED = "prepared-0.4.1"
 TITLE = "0004000000071D00"
 
 
@@ -344,8 +344,8 @@ class WrongInput(Exception):
     """The player's dump cannot be used."""
 
 
-def run_prepare(rom: Path, data: Path, english_text: bool) -> int:
-    """Validate a dump and prepare the Zakuro data folder for it (English or Japanese)."""
+def run_prepare(rom: Path, data: Path, language: str | None) -> int:
+    """Validate a dump and prepare the Zakuro data folder for it: in a language of lang.LANGUAGES, or Japanese (None)."""
     global _phase
     data.mkdir(parents=True, exist_ok=True)
     marker = data / PREPARED
@@ -355,14 +355,14 @@ def run_prepare(rom: Path, data: Path, english_text: bool) -> int:
         extract.check_dump(rom)
     except ValueError as e:
         raise WrongInput(str(e)) from e
-    if english_text:
+    if language:
         _phase = "english"
         try:
-            english.build(rom, english.default_translations(), data / "mods",
-                          lambda f, m: emit("english", f, m))
+            english.build(rom, english.default_translations(language), data / "mods",
+                          lambda f, m: emit("english", f, m), language)
         except (english.EnglishError, OSError) as e:
             raise BuildError("english", str(e)) from e
-        variant = "en"
+        variant = language
     else:
         shutil.rmtree(data / "mods" / TITLE, ignore_errors=True)
         variant = "jp"
@@ -377,7 +377,7 @@ def _dispatch(args) -> int:
     _DATA = args.data
     if args.cmd == "prepare":
         _phase = "check"
-        return run_prepare(args.rom, args.data, args.english)
+        return run_prepare(args.rom, args.data, args.language)
     if args.cmd == "import":
         _phase = "import"
         import_rom(args.rom, args.data)
@@ -445,7 +445,8 @@ def main(argv: list[str] | None = None) -> int:
     p_prep = sub.add_parser("prepare")
     p_prep.add_argument("--rom", required=True, type=Path)
     p_prep.add_argument("--data", required=True, type=Path)
-    p_prep.add_argument("--english", action="store_true")
+    p_prep.add_argument("--language", choices=list(lang.LANGUAGES))
+    p_prep.add_argument("--english", dest="language", action="store_const", const="en")
     p_prep.add_argument("--cancel-on-stdin-eof", action="store_true")
 
     p_game = sub.add_parser("game")

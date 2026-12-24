@@ -1,0 +1,735 @@
+{
+ "file": "msgsec128.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "9238b1a0",
+   "it": "Il cuore di Jin{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "8c35349b",
+   "it": "Incontra Jin{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "b8720782",
+   "it": "Al Caffè{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "b974de48",
+   "it": "Top model{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "c43aac36",
+   "it": "Sangue di Rick{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "3dd6a62c",
+   "it": "Rick e mercanti{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "4547fb32",
+   "it": "Rick soffre{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "a75aaef6",
+   "it": "Promo di Jin{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "3ffb0ed3",
+   "it": "%s\nChe bello vederti qui!{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "e778af4d",
+   "it": "Ehi,\nsei in forma oggi.\nAnch'io sono felice di vederti.{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "d7b14754",
+   "it": "Ciao,\nChe bel sorriso.{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "288e9c12",
+   "it": "Ho chiesto a Jin\nun consiglio.{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "4ce54486",
+   "it": "A dopo, allora.{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "855d9316",
+   "it": "Promo di Leo{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "f0f78418",
+   "it": "%s\nChe fortuna\nincontrarmi qui, eh!{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "d40425b5",
+   "it": "Ehi, %s!\nCome stai?{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "18392e17",
+   "it": "Ehi! Bella\ngiornata{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "db576b35",
+   "it": "Ho chiesto a Leo\nun consiglio.{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "ea5c8935",
+   "it": "...È ora.\nCi sentiamo!{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "af2230a4",
+   "it": "Promo di Yves 1{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "e94c6dca",
+   "it": "Oh, sei venuta\nper vedermi? Eheh,\nscherzo.{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "22626242",
+   "it": "{1B}C9Bonjour{1B}C1{1B}h0111, sorellona.\nChe coincidenza qui!{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "06cbedb0",
+   "it": "Sorellona,\nciao.{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "5c4dbda2",
+   "it": "Ho chiesto a Yves\nun consiglio.{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "0bdfbbb2",
+   "it": "Vado in una scuola internazionale.\nTutti fanno shopping su\n{1B}C9e-commerce{1B}C1{1B}h0301, sai.{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "fe2116eb",
+   "it": "Perché non crei un\nsito per il negozio?{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "18de2a37",
+   "it": "E apri anche un {1B}C9Blog{1B}C1{1B}h0251...\nLo leggerei ogni giorno!{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "eccdaf73",
+   "it": "In {1B}C9Promozione{1B}C6{1B}h0071\nora puoi scegliere\n\"Annunci Online\".{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "25c4d38a",
+   "it": "Intelligenza +2{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "3c316705",
+   "it": "È stato bello.\nCi rivediamo?{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "208fd85d",
+   "it": "Promo di Akira 1{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "c5af0e51",
+   "it": "Oh, sei %s?\nPiacere di\nconoscerti.{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "79110b42",
+   "it": "Ciao,\nsapevo che ti avrei incontrata qui.\nNon so spiegare perché...{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "d6ac001c",
+   "it": "%s,\nche bello vederti in forma.{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "eb249382",
+   "it": "Ho chiesto ad Akira\nun consiglio.{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "4adb051b",
+   "it": "Anche in campo medico l'invio\ndi {1B}C9DM{1B}C1{1B}h0075 per settore, con\ninfo e servizi, è molto attivo.{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "a48e39e7",
+   "it": "Un {1B}C9DM{1B}C1{1B}h0075 scritto a mano, con\nla cura tipica delle donne,\nfunzionerebbe bene.{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "74616910",
+   "it": "In {1B}C9Promozione{1B}C6{1B}h0071\nora puoi scegliere\n\"{1B}C9DM{1B}C6{1B}h0075\".{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "25c4d38a",
+   "it": "Intelligenza +2{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "0763d141",
+   "it": "Mi piacerebbe continuare,\nma sembra che il tempo sia scaduto.\nAlla prossima, allora.{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "563b2101",
+   "it": "Promo di Fleming ottenuta 1{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "eb7c8331",
+   "it": "Tu qui?\nAncora!{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "7f8b6ed4",
+   "it": "Ehi, ultimamente ti\nimpegni.{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "4cb29da2",
+   "it": "Salve,\nbel tempo.{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "7c406f1d",
+   "it": "Viene voglia\ndi un picnic.{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "b1d522dc",
+   "it": "Ho chiesto a Fleming\nun consiglio.{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "4adc10ca",
+   "it": "Non è quasi ora?\nOggi è stato piacevole.\nCi rivediamo.{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "41174542",
+   "it": "Promo di George 1{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "5538076c",
+   "it": "È arrivata Mayu!{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "9b79b660",
+   "it": "Oh, che fortuna!\nVolevo parlarti.{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "1715f7f4",
+   "it": "Fammi aiutare\nnel tuo negozio?{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "162692b0",
+   "it": "Ho appena chiuso l'esclusiva\ncon \"Belle Fam\".\nLe esclusive non mi piacciono.{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "8ef76565",
+   "it": "Non ho ancora\nfirmato niente.{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "2bd7938c",
+   "it": "Che ne dici di una sfilata\nnel tuo negozio? Farò\nio la modella!{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "4fc97d4e",
+   "it": "In {1B}C9Promozione{1B}C6{1B}h0071\nora puoi scegliere\n\"{1B}C9Sfilata in negozio{1B}C6{1B}h0249\".{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "21f838cd",
+   "it": "La \"{1B}C9Sfilata in negozio{1B}C6{1B}h0249\"\nsi può fare una volta l'anno.{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "25c4d38a",
+   "it": "Intelligenza +2{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "dde1e398",
+   "it": "Ehi,\nbella %s{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "9027d83f",
+   "it": "%s, quel sorriso...\nContenta di vedermi, eh?{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "3d2d3498",
+   "it": "Oh, la famosa {1B}C9Titolare{1B}C1{1B}h0005!\nCome stai?{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "5f5664d1",
+   "it": "Ho chiesto a George\nconsigli sul negozio.{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "dfadc923",
+   "it": "È ora... devo andare.\nCi rivedremo presto.\nChiamami quando vuoi.{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "a55e41dc",
+   "it": "Promo di Rick ottenuta 1{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "a6180a2c",
+   "it": "Ehi, %s{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "85eaeac7",
+   "it": "Ciao, che bella giornata.{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "77f221c9",
+   "it": "Oh, %s?\nChe caso!{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "2d64582d",
+   "it": "Ho chiesto a Rick\nun consiglio.{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "eac48486",
+   "it": "Un'idea: pubblicità\nsu riviste di moda.{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "b3220986",
+   "it": "Raggiunge gli appassionati di moda,\ncosì le pubblicità fanno effetto!{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "3e924b7d",
+   "it": "In {1B}C9Promozione{1B}C6{1B}h0071\nora puoi scegliere\n\"Annunci su rivista\".{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "25c4d38a",
+   "it": "Intelligenza +2{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "c5b1458f",
+   "it": "Ci\nvediamo!{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "9199c174",
+   "it": "Primo Caffè{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "dc9e10b9",
+   "it": "Benvenuta!\nBenvenuta al Caffè Pumera!{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "99ff771e",
+   "it": "Assaggia i nostri\ncocktail e piatti!\nRilassati.{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "8e82a62c",
+   "it": "I caffè servono per\nsentire pettegolezzi e\naumentare le statistiche.{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "87b23a9e",
+   "it": "Presentazione{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "8567d3f8",
+   "it": "Oh... sei %s?\nForse sei la\nsorella di Arisa?{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "74bb038f",
+   "it": "Capisco, anche tu sei\ndiventata {1B}C9Titolare{1B}C1{1B}h0005.{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "156ab17e",
+   "it": "Arisa era una cliente\nfissa qui... Non è in America?{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "fae7a7b1",
+   "it": "Ho sentito che in America le\ntitolari sono rispettate e\nhanno molti sostenitori.{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "7f1c2c90",
+   "it": "Rispetto per il\nlavoro femminile.{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "9a3fd30c",
+   "it": "Qui a {1B}C9Harbor City{1B}C1{1B}h0273,\nsono Kei e ti sosterrò.{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "dc36686c",
+   "it": "Da amica più grande,\ndimmi i tuoi problemi.\nPiacere, %s.{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "e1f7b2ee",
+   "it": "Beviamo qualcosa insieme?{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "b258703c",
+   "it": "Vorrei un consiglio di lavoro.{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "c9005c31",
+   "it": "Grazie!\nAllora, è tutto\nper oggi.{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "23dbbfca",
+   "it": "Ciao, %s!\nTorna!{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "ca23baaf",
+   "it": "Dammi un consiglio di business!{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "645ef99a",
+   "it": "Intelligenza +1{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "1fc2a28b",
+   "it": "Un consiglio in amore, per favore?{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "b6a825ab",
+   "it": "%s, che tipo di\nragazzo ti piace?{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "0e3999e2",
+   "it": "Fascino +1{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "5bafd8fd",
+   "it": "Hai qualche consiglio dal menù?{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "645ef99a",
+   "it": "Intelligenza +1{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "53267f49",
+   "it": "A presto, %s.\nIl lavoro conta,\nl'amore di più!{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "4465faf9",
+   "it": "Goditi la vita!{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "68e9b614",
+   "it": "Controlla i \"Dati Uomini\"\nper vedere come procedono\nle tue storie con loro.{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "5554dea3",
+   "it": "Cafe Varie 1{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "e1f7b2ee",
+   "it": "Beviamo qualcosa insieme?{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "b258703c",
+   "it": "Vorrei un consiglio di lavoro.{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "c9005c31",
+   "it": "Grazie!\nAllora, è tutto\nper oggi.{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "23dbbfca",
+   "it": "Ciao, %s!\nTorna!{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "ca23baaf",
+   "it": "Dammi un consiglio di business!{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "645ef99a",
+   "it": "Intelligenza +1{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "1fc2a28b",
+   "it": "Un consiglio in amore, per favore?{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "b6a825ab",
+   "it": "%s, che tipo di\nragazzo ti piace?{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "0e3999e2",
+   "it": "Fascino +1{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "5bafd8fd",
+   "it": "Hai qualche consiglio dal menù?{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "645ef99a",
+   "it": "Intelligenza +1{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "0feadf7a",
+   "it": "Cafe Varie 2{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "e1f7b2ee",
+   "it": "Beviamo qualcosa insieme?{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "b258703c",
+   "it": "Vorrei un consiglio di lavoro.{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "c9005c31",
+   "it": "Grazie!\nAllora, è tutto\nper oggi.{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "23dbbfca",
+   "it": "Ciao, %s!\nTorna!{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "ca23baaf",
+   "it": "Dammi un consiglio di business!{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "645ef99a",
+   "it": "Intelligenza +1{05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "1fc2a28b",
+   "it": "Un consiglio in amore, per favore?{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "b6a825ab",
+   "it": "%s, che tipo di\nragazzo ti piace?{05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "0e3999e2",
+   "it": "Fascino +1{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "5bafd8fd",
+   "it": "Hai qualche consiglio dal menù?{05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "645ef99a",
+   "it": "Intelligenza +1{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "b12df155",
+   "it": "Cafe Varie 3{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "e1f7b2ee",
+   "it": "Beviamo qualcosa insieme?{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "b258703c",
+   "it": "Vorrei un consiglio di lavoro.{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "c9005c31",
+   "it": "Grazie!\nAllora, è tutto\nper oggi.{05}{05}{05}"
+  },
+  {
+   "i": 126,
+   "src": "23dbbfca",
+   "it": "Ciao, %s!\nTorna!{05}{05}{05}"
+  },
+  {
+   "i": 127,
+   "src": "ca23baaf",
+   "it": "Dammi un consiglio di business!{05}{05}{05}"
+  },
+  {
+   "i": 128,
+   "src": "645ef99a",
+   "it": "Intelligenza +1{05}{05}{05}"
+  },
+  {
+   "i": 129,
+   "src": "1fc2a28b",
+   "it": "Un consiglio in amore, per favore?{05}{05}{05}"
+  },
+  {
+   "i": 130,
+   "src": "b6a825ab",
+   "it": "%s, che tipo di\nragazzo ti piace?{05}{05}{05}"
+  },
+  {
+   "i": 131,
+   "src": "0e3999e2",
+   "it": "Fascino +1{05}{05}{05}"
+  },
+  {
+   "i": 132,
+   "src": "5bafd8fd",
+   "it": "Hai qualche consiglio dal menù?{05}{05}{05}"
+  },
+  {
+   "i": 133,
+   "src": "645ef99a",
+   "it": "Intelligenza +1{05}{05}{05}"
+  },
+  {
+   "i": 134,
+   "src": "5d4783a6",
+   "it": "Cafe Varie 4{05}{05}{05}"
+  },
+  {
+   "i": 135,
+   "src": "e1f7b2ee",
+   "it": "Beviamo qualcosa insieme?{05}{05}{05}"
+  },
+  {
+   "i": 136,
+   "src": "b258703c",
+   "it": "Vorrei un consiglio di lavoro.{05}{05}{05}"
+  },
+  {
+   "i": 137,
+   "src": "c9005c31",
+   "it": "Grazie!\nAllora, è tutto\nper oggi.{05}{05}{05}"
+  },
+  {
+   "i": 138,
+   "src": "23dbbfca",
+   "it": "Ciao, %s!\nTorna!{05}{05}{05}"
+  },
+  {
+   "i": 139,
+   "src": "ca23baaf",
+   "it": "Dammi un consiglio di business!{05}{05}{05}"
+  },
+  {
+   "i": 140,
+   "src": "645ef99a",
+   "it": "Intelligenza +1{05}{05}{05}"
+  },
+  {
+   "i": 141,
+   "src": "1fc2a28b",
+   "it": "Un consiglio in amore, per favore?{05}{05}{05}"
+  },
+  {
+   "i": 142,
+   "src": "b6a825ab",
+   "it": "%s, che tipo di\nragazzo ti piace?{05}{05}{05}"
+  },
+  {
+   "i": 143,
+   "src": "0e3999e2",
+   "it": "Fascino +1{05}{05}{05}"
+  },
+  {
+   "i": 144,
+   "src": "5bafd8fd",
+   "it": "Hai qualche consiglio dal menù?{05}{05}{05}"
+  },
+  {
+   "i": 145,
+   "src": "645ef99a",
+   "it": "Intelligenza +1{05}{05}{05}"
+  }
+ ]
+}

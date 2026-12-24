@@ -1,0 +1,1275 @@
+{
+ "file": "msgsec028.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "ed3656e9",
+   "it": "Come si chiama il\ncosto delle cose?{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "ad7a1cbf",
+   "it": "Prezzo{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "f8c41e98",
+   "it": "Somma{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "a29d1ee9",
+   "it": "Denaro{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "0fa82bb9",
+   "it": "In economia, il prezzo delle cose si\nchiama prezzo.{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "36eb2e67",
+   "it": "Sai cosa significa domanda?{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "429e21ae",
+   "it": "Altro{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "5fa38ff6",
+   "it": "Da vendere{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "500d7529",
+   "it": "Da comprare{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "5d03747e",
+   "it": "La domanda è il totale che si\nvuole comprare. L'offerta è il\ntotale che si vuole vendere.{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "113d94aa",
+   "it": "Quando l'offerta supera la\ndomanda, si accumulano merci\ninvendute. E i prezzi?{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "05132d70",
+   "it": "I prezzi salgono{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "18926218",
+   "it": "Il prezzo cala{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "b25b5cf1",
+   "it": "Non cambia{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "4beb9d2d",
+   "it": "Le merci invendute perdono\nvalore, così i prezzi scendono.\nSi chiama eccesso di offerta.{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "772468fd",
+   "it": "Quando la domanda supera\nl'offerta, i prezzi salgono.\nCome si chiama questo rialzo?{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "98623cee",
+   "it": "Inflazione{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "26ef5fa9",
+   "it": "Recita{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "7e887d09",
+   "it": "Minflazione{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "fab1b382",
+   "it": "L'aumento continuo dei prezzi\nsi chiama inflazione. La diminuzione\ncontinua si chiama deflazione.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "5cba1d5e",
+   "it": "Come si chiama quando c'è\nun solo fornitore? È vietato\nperché è concorrenza sleale...{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "b7bd099b",
+   "it": "Dominio{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "13b6b4db",
+   "it": "Monopolio{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "bc8bbcb2",
+   "it": "Totale{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "581c5cc2",
+   "it": "Se un'azienda controlla il\nmercato, è un monopolio. Può\nportare a manipolare i prezzi.\nSe sono poche aziende, si parla\ndi oligopolio.{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "9f54a2cd",
+   "it": "I soldi nell'economia fluiscono\nattraverso alcuni centri chiave.\nQuale gruppo è corretto?{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "d4f8bf4e",
+   "it": "Impr/Stato/Fam{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "96f180f3",
+   "it": "Giud/Legis/Esec{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "91efd99c",
+   "it": "Media, RBI, HR{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "a7b3afea",
+   "it": "I protagonisti dell'economia sono\nimprese, Stato e famiglie. Le loro\nspese e la produzione fanno\ncircolare il denaro.{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "4b95e9ea",
+   "it": "Come si chiama quando\nlo yen vale più\ndelle valute straniere?{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "c0c53f18",
+   "it": "Crollo{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "639abeea",
+   "it": "Yen forte{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "2518ee60",
+   "it": "Successo{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "5df514f8",
+   "it": "Se lo yen sale rispetto alle\nvalute estere, è uno yen forte:\nimportare costa meno. Se scende,\nè uno yen debole.{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "b0bd0f4b",
+   "it": "Le azioni sono un termine\ncomune in economia.\nSai cosa sono?{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "733f8744",
+   "it": "Radici{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "705f1c53",
+   "it": "Fama aziendale{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "e50bb630",
+   "it": "Raccolta fondi{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "e1a09644",
+   "it": "Le azioni sono un modo chiave per\nraccogliere fondi. Chi le compra\nriceve dividendi dagli utili.\nSi possono scambiare in Borsa.{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "2d25d538",
+   "it": "Quale NON è una spesa\nmensile del negozio? {05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "81f5215e",
+   "it": "Personale{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "17280be6",
+   "it": "Spese mediche{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "ce2675dc",
+   "it": "Utenze{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "ba21a613",
+   "it": "I negozi hanno spese mensili\ncome stipendi e utenze.\nBisogna tenere d'occhio\nquesti costi in anticipo{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "dfd880ab",
+   "it": "Cosa significa l'\"utile\"\nper un negozio?{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "938cab5d",
+   "it": "Fondi per il negozio{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "2c7c2b50",
+   "it": "Tanti contanti{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "b54e36d2",
+   "it": "Nessun significato{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "a89c74fe",
+   "it": "Per un negozio, l'utile sono i\nfondi per andare avanti. Senza\nutili costanti, il negozio non\nsopravvive.{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "0ca9740f",
+   "it": "Quale di queste è un'imposta\nper aziende o negozi?{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "c43d2c78",
+   "it": "Sul tabacco{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "05bad104",
+   "it": "Sulle società{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "34041b82",
+   "it": "Sulla benzina{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "8af051e8",
+   "it": "Le imposte su aziende e altre\norganizzazioni si chiamano imposte\nsulle società. Ce ne sono altre,\ncome l'IVA: gestire i fondi è\nfondamentale.{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "fb650fc9",
+   "it": "Come si chiama la gestione\ndel flusso di denaro?{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "78e1ec34",
+   "it": "Debito{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "4296c535",
+   "it": "Tournée{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "a88e8726",
+   "it": "Finanza{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "5d28395c",
+   "it": "Gestire il flusso di denaro\nsi chiama finanza. È uno dei\npilastri del business{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "6c37d49f",
+   "it": "\"Finanza\" in inglese?{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "d22b90e5",
+   "it": "Fire{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "45b4581a",
+   "it": "Finance{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "cb5da733",
+   "it": "Thermidor{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "ecf9b64a",
+   "it": "In inglese la finanza si dice\nfinance.{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "4ba712d9",
+   "it": "A cosa serve\nla finanza?{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "e36f6944",
+   "it": "Gestire ditte{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "c081f40f",
+   "it": "Soddisfare l'ego{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "ab31b727",
+   "it": "Fare soldi{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "3cf379f6",
+   "it": "La finanza è fondamentale per\ngestire un'attività. Alcune\naziende hanno perfino un CFO\n(Direttore Finanziario).{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "b61d9ca9",
+   "it": "Qual è il modo migliore\nper gestire le finanze?{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "9ae16bb7",
+   "it": "Gestire con un PC{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "a6c25660",
+   "it": "Prendere appunti{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "0caaa9a5",
+   "it": "A memoria{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "bfafdb8b",
+   "it": "Le finanze riguardano dati vasti e\ncomplessi, quindi servono persone\ncon competenze specifiche.{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "78f172a9",
+   "it": "Tra le somme gestite in\nfinanza, qual è di solito\nla più alta?{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "45d233ab",
+   "it": "Cene aziendali{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "5fa3fe91",
+   "it": "Vendite{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "c899595c",
+   "it": "Quote{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "a6dbc1ff",
+   "it": "La voce più grossa in finanza\nè il fatturato. Ogni attività\naziendale porta a quello.{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "2471c9bf",
+   "it": "Cosa conta di più per fissare il\nbudget del negozio?{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "b3a6c588",
+   "it": "Stima delle entrate{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "d59c1892",
+   "it": "Intuito{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "c03d6cd1",
+   "it": "Consigli amici{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "3610af55",
+   "it": "La guida migliore per il budget è\nstimare entrate e uscite dai dati.\nUn budget a intuito rende difficile\ngestire il negozio a lungo.{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "6c53f87c",
+   "it": "Quali documenti sono un po' la\npagella di un'azienda?{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "3849c860",
+   "it": "Tabella conti{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "c00fcb88",
+   "it": "Pagella{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "ce8a1059",
+   "it": "Bilancio{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "4276b512",
+   "it": "I documenti che riassumono i{0D}\nrisultati e le finanze di{0D}\nun'azienda sono i \"bilanci\". Sono{0D}\nuna pagella, ma non chiamarli così.{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "80647156",
+   "it": "È un termine importante:\nvediamo, come si legge?{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "fcfe2b36",
+   "it": "kessansho{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "3a40ea78",
+   "it": "kanjousho{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "cc999583",
+   "it": "kenzansho{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "bd25e794",
+   "it": "Si legge \"kessansho\". È il\ndocumento che riassume attività e\nfinanze di un'azienda, detto\nanche bilancio.{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "33e0bbcb",
+   "it": "Quale NON è incluso in un bilancio?{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "4b93e894",
+   "it": "Stato patrim.{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "2956de7c",
+   "it": "Prospetto patr.{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "3b8e142b",
+   "it": "Conto econ.{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "f0f76375",
+   "it": "I principali documenti sono lo stato\npatrimoniale, il conto economico e\nil rendiconto finanziario. Si\nconfondono facilmente, ripeti spesso\ni nomi!{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "33e0bbcb",
+   "it": "Quale NON è incluso in un bilancio?{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "2956de7c",
+   "it": "Stato patrim.{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "3b8e142b",
+   "it": "Conto economico{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "8c99f4e0",
+   "it": "Rendiconto finanziario{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "bbeed489",
+   "it": "I documenti principali sono Stato\npatrimoniale, Conto economico e\nRendiconto finanziario. Uno è uno\n\"Stato\", uno un \"Conto\", uno un\n\"Rendiconto\": ci si confonde.{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "4d8a5c56",
+   "it": "Qual è un sinonimo corretto di\n\"documento contabile\"?{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "45cede06",
+   "it": "Bilanci{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "37222099",
+   "it": "Indici fin.{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "ba8c18b9",
+   "it": "Finanzieri{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "7d70a02a",
+   "it": "I bilanci riassumono la gestione\ne la situazione finanziaria\ndi un'azienda.{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "567fd683",
+   "it": "Forse è troppo facile per te...\nCome si leggono i primi due kanji\ndi \"Stato patrimoniale\"?{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "9fce4ec6",
+   "it": "taishaku{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "a3e163c6",
+   "it": "taikari{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "c2ca61d3",
+   "it": "kashikari{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "139f5e37",
+   "it": "\"Stato patrimoniale\" in giapponese{0D}\nè \"taishaku taisho hyo\". Ripeti ad{0D}\nalta voce le parole nuove per{0D}\nimpararle.{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "724fe721",
+   "it": "Cosa c'è sul lato sinistro dello\nStato patrimoniale?{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "5befcb03",
+   "it": "Attività{05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "f0e090f8",
+   "it": "Patrimonio{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "77c168d0",
+   "it": "Passività{05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "99b287f5",
+   "it": "Lo Stato Patrimoniale è diviso in\ndue lati. Il lato sinistro mostra le\n\"Attività\".{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "d9909935",
+   "it": "Cosa si trova sul lato destro\ndi un bilancio? {05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "5befcb03",
+   "it": "Attività{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "a6a30a2a",
+   "it": "Utile{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "f0e090f8",
+   "it": "Patrimonio{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "5faf9d54",
+   "it": "Lo Stato patrimoniale ha due lati.\nA destra ci sono le \"Passività\"\ne il \"Patrimonio netto\".{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "358e67ce",
+   "it": "Qual è la sigla\ncorretta?{05}{05}{05}"
+  },
+  {
+   "i": 129,
+   "src": "3e343670",
+   "it": "In inglese si dice\n\"Balance sheet\". La sigla è\n\"B/S\", da Balance e Sheet.{05}{05}{05}"
+  },
+  {
+   "i": 130,
+   "src": "96fdda3f",
+   "it": "Come si legge \"passività\" in\ngiapponese?{05}{05}{05}"
+  },
+  {
+   "i": 131,
+   "src": "ce224b16",
+   "it": "fuseki{05}{05}{05}"
+  },
+  {
+   "i": 132,
+   "src": "f9288162",
+   "it": "fusai{05}{05}{05}"
+  },
+  {
+   "i": 133,
+   "src": "68f21cb3",
+   "it": "furyou{05}{05}{05}"
+  },
+  {
+   "i": 134,
+   "src": "8ed218c0",
+   "it": "Le passività sono denaro che\nl'azienda ha raccolto e che\ndeve restituire.{05}{05}{05}"
+  },
+  {
+   "i": 135,
+   "src": "33dc4912",
+   "it": "Qual è la formula corretta\ndi uno Stato patrimoniale?\nPensaci con calma.{05}{05}{05}"
+  },
+  {
+   "i": 136,
+   "src": "92134f24",
+   "it": "Att.=Debiti+Cap.{05}{05}{05}"
+  },
+  {
+   "i": 137,
+   "src": "53bbbcf7",
+   "it": "Att.+Cap.=Debiti{05}{05}{05}"
+  },
+  {
+   "i": 138,
+   "src": "8100c3a6",
+   "it": "Att.+Debiti=Cap.{05}{05}{05}"
+  },
+  {
+   "i": 139,
+   "src": "00432885",
+   "it": "Un bilancio ha due lati: a sinistra{0D}\ncome si è usato il denaro (Attività),{0D}\na destra come lo si è raccolto{0D}\n(Passività + Patrimonio).{0D}\nI due lati coincidono sempre.{05}{05}{05}"
+  },
+  {
+   "i": 140,
+   "src": "2901dd7f",
+   "it": "Cosa è corretto riguardo\nalle passività? {05}{05}{05}"
+  },
+  {
+   "i": 141,
+   "src": "15eb7766",
+   "it": "Guadagni{05}{05}{05}"
+  },
+  {
+   "i": 142,
+   "src": "f53a5557",
+   "it": "Soldi persi{05}{05}{05}"
+  },
+  {
+   "i": 143,
+   "src": "88069383",
+   "it": "Denaro da restituire{05}{05}{05}"
+  },
+  {
+   "i": 144,
+   "src": "157c73a8",
+   "it": "Il debito è il denaro che\nva restituito{05}{05}{05}"
+  },
+  {
+   "i": 145,
+   "src": "fe312865",
+   "it": "Cosa descrive meglio le \"attività\"\ndi uno Stato patrimoniale?{05}{05}{05}"
+  },
+  {
+   "i": 146,
+   "src": "27451a6d",
+   "it": "Vendite{05}{05}{05}"
+  },
+  {
+   "i": 147,
+   "src": "d895018f",
+   "it": "Utile{05}{05}{05}"
+  },
+  {
+   "i": 148,
+   "src": "c6783eb8",
+   "it": "Dimensione{05}{05}{05}"
+  },
+  {
+   "i": 149,
+   "src": "704976f0",
+   "it": "Più attività ha un'azienda, più\ndenaro maneggia. Non dice nulla su\nvendite o utili: si può avere tante\nattività ed essere in perdita.{05}{05}{05}"
+  },
+  {
+   "i": 150,
+   "src": "4117b719",
+   "it": "Che altro nome ha lo\nStato patrimoniale?{05}{05}{05}"
+  },
+  {
+   "i": 151,
+   "src": "02e610fe",
+   "it": "Bilancio{05}{05}{05}"
+  },
+  {
+   "i": 152,
+   "src": "2302da1a",
+   "it": "Quota parte{05}{05}{05}"
+  },
+  {
+   "i": 153,
+   "src": "d1ea048c",
+   "it": "Broadcast{05}{05}{05}"
+  },
+  {
+   "i": 154,
+   "src": "a1390707",
+   "it": "In inglese lo Stato patrimoniale\nè il \"Balance Sheet\".{05}{05}{05}"
+  },
+  {
+   "i": 155,
+   "src": "cfd7c785",
+   "it": "Come si dice quando le passività\nsuperano le attività?{05}{05}{05}"
+  },
+  {
+   "i": 156,
+   "src": "13529c93",
+   "it": "Perdita{05}{05}{05}"
+  },
+  {
+   "i": 157,
+   "src": "548c823b",
+   "it": "Fallim. in utile{05}{05}{05}"
+  },
+  {
+   "i": 158,
+   "src": "71b8a974",
+   "it": "Insolvenza{05}{05}{05}"
+  },
+  {
+   "i": 159,
+   "src": "0b06a846",
+   "it": "Se i debiti superano le attività, il\npatrimonio netto va in negativo. Si\nchiama insolvenza. Il denaro che si\ndeve è maggiore di quello che si ha:\nsituazione molto pericolosa.{05}{05}{05}"
+  },
+  {
+   "i": 160,
+   "src": "aa622f34",
+   "it": "Come si chiamava il \"libretto\ndei conti\" dell'azienda?\nPensaci con calma.{05}{05}{05}"
+  },
+  {
+   "i": 161,
+   "src": "5923f934",
+   "it": "Conto ricavi{05}{05}{05}"
+  },
+  {
+   "i": 162,
+   "src": "cb950814",
+   "it": "Conto profitti{05}{05}{05}"
+  },
+  {
+   "i": 163,
+   "src": "3b8e142b",
+   "it": "Conto economico{05}{05}{05}"
+  },
+  {
+   "i": 164,
+   "src": "e1f705e7",
+   "it": "Il Conto economico è il libretto{0D}\ndei conti dell'azienda. Mostra{0D}\nRicavi, Costi e Utile.{05}{05}{05}"
+  },
+  {
+   "i": 165,
+   "src": "8fed28bb",
+   "it": "Qual è la sigla del Conto\neconomico?{05}{05}{05}"
+  },
+  {
+   "i": 169,
+   "src": "c99d765f",
+   "it": "La sigla del Conto economico,\n\"P/L\", viene dalle iniziali di\nProfit and Loss Statement.{05}{05}{05}"
+  },
+  {
+   "i": 170,
+   "src": "0be2727e",
+   "it": "Come chiamiamo i \"soldi spesi per\ngenerare ricavi\" nel Conto\nEconomico?{05}{05}{05}"
+  },
+  {
+   "i": 171,
+   "src": "5fa3fe91",
+   "it": "Vendite{05}{05}{05}"
+  },
+  {
+   "i": 172,
+   "src": "b5376181",
+   "it": "Costo{05}{05}{05}"
+  },
+  {
+   "i": 173,
+   "src": "a6a30a2a",
+   "it": "Utile{05}{05}{05}"
+  },
+  {
+   "i": 174,
+   "src": "e3cdb09d",
+   "it": "Nel Conto economico, i soldi spesi\nper vendere sono i \"Costi\"{05}{05}{05}"
+  },
+  {
+   "i": 175,
+   "src": "31626061",
+   "it": "Nel Conto Economico, come si chiama\nRicavi meno Costi?{05}{05}{05}"
+  },
+  {
+   "i": 176,
+   "src": "f0ee2fdd",
+   "it": "Vendite{05}{05}{05}"
+  },
+  {
+   "i": 177,
+   "src": "7943e8f9",
+   "it": "Attivo{05}{05}{05}"
+  },
+  {
+   "i": 178,
+   "src": "a6a30a2a",
+   "it": "Utile{05}{05}{05}"
+  },
+  {
+   "i": 179,
+   "src": "2cffc3d1",
+   "it": "Nel Conto Economico, Ricavi meno\nCosti danno l'\"Utile\"{05}{05}{05}"
+  },
+  {
+   "i": 180,
+   "src": "e159d7d3",
+   "it": "Quale mostra correttamente il\nlegame tra le voci del Conto\neconomico?{05}{05}{05}"
+  },
+  {
+   "i": 181,
+   "src": "f59d9289",
+   "it": "Ricavi-Costi=Utile{05}{05}{05}"
+  },
+  {
+   "i": 182,
+   "src": "b2d9b8fc",
+   "it": "Ricavi+Costi=Utile{05}{05}{05}"
+  },
+  {
+   "i": 183,
+   "src": "3e93e6a7",
+   "it": "Ricavi+Utile=Costi{05}{05}{05}"
+  },
+  {
+   "i": 184,
+   "src": "140c8f8f",
+   "it": "Il Conto Economico mostra Ricavi,\nCosti e Utile di un'azienda. Ricavi\nmeno Costi danno l'Utile{05}{05}{05}"
+  },
+  {
+   "i": 185,
+   "src": "427b6297",
+   "it": "Come si chiama Ricavi meno costo\ndel venduto?{05}{05}{05}"
+  },
+  {
+   "i": 186,
+   "src": "04c20bc5",
+   "it": "Utile op.{05}{05}{05}"
+  },
+  {
+   "i": 187,
+   "src": "b1e9f728",
+   "it": "Utile lordo{05}{05}{05}"
+  },
+  {
+   "i": 188,
+   "src": "4b03696d",
+   "it": "Ricavo lordo{05}{05}{05}"
+  },
+  {
+   "i": 189,
+   "src": "d828a795",
+   "it": "Vendite meno costo del venduto.{0D}\nMostra quanto attirano i tuoi capi.{0D}\nÈ la base di tutto.{05}{05}{05}"
+  },
+  {
+   "i": 190,
+   "src": "13c782a1",
+   "it": "A lezione ti ho insegnato:\nquanti tipi di utile ci sono\nnel Conto economico?{05}{05}{05}"
+  },
+  {
+   "i": 191,
+   "src": "1c6849a9",
+   "it": "3{05}{05}{05}"
+  },
+  {
+   "i": 192,
+   "src": "6dd85e8c",
+   "it": "4{05}{05}{05}"
+  },
+  {
+   "i": 193,
+   "src": "3101f87d",
+   "it": "5{05}{05}{05}"
+  },
+  {
+   "i": 194,
+   "src": "013dd4ef",
+   "it": "I principali utili del Conto\neconomico sono:\n 1. Utile lordo\n 2. Utile operativo\n 3. Utile ordinario\n 4. Utile ante imposte\n 5. Utile netto{05}{05}{05}"
+  },
+  {
+   "i": 195,
+   "src": "db395f0d",
+   "it": "Qual è un altro nome\ndell'utile lordo?{05}{05}{05}"
+  },
+  {
+   "i": 196,
+   "src": "f8b65b0f",
+   "it": "Margine lordo{05}{05}{05}"
+  },
+  {
+   "i": 197,
+   "src": "db4900a7",
+   "it": "Netto{05}{05}{05}"
+  },
+  {
+   "i": 198,
+   "src": "1d762a71",
+   "it": "Extra{05}{05}{05}"
+  },
+  {
+   "i": 199,
+   "src": "3428050e",
+   "it": "L'utile lordo è ricavi meno costo\ndel venduto. Si chiama anche\n\"margine lordo\".{05}{05}{05}"
+  },
+  {
+   "i": 200,
+   "src": "289d5522",
+   "it": "Quale NON compare nel Conto\neconomico?{05}{05}{05}"
+  },
+  {
+   "i": 201,
+   "src": "b1e9f728",
+   "it": "Utile lordo{05}{05}{05}"
+  },
+  {
+   "i": 202,
+   "src": "eb1e37c2",
+   "it": "Utile ord.{05}{05}{05}"
+  },
+  {
+   "i": 203,
+   "src": "ae5128ec",
+   "it": "Utile totale{05}{05}{05}"
+  },
+  {
+   "i": 204,
+   "src": "77756367",
+   "it": "Nel Conto economico non esiste\nl'\"Utile totale\". Ricorda i 5 tipi:\nlordo, operativo, ordinario,\nante imposte e netto.{05}{05}{05}"
+  },
+  {
+   "i": 205,
+   "src": "4e43d850",
+   "it": "Quale compare nel Conto\neconomico?{05}{05}{05}"
+  },
+  {
+   "i": 206,
+   "src": "d5ee2d75",
+   "it": "Utile opinario{05}{05}{05}"
+  },
+  {
+   "i": 207,
+   "src": "eb1e37c2",
+   "it": "Utile ord.{05}{05}{05}"
+  },
+  {
+   "i": 208,
+   "src": "9a90c077",
+   "it": "Utile usuale{05}{05}{05}"
+  },
+  {
+   "i": 209,
+   "src": "72686c90",
+   "it": "Nel Conto economico non esistono\n\"Utile comune\" né \"Utile normale\".\nRicorda i 5 tipi: lordo, operativo,\nordinario, ante imposte, netto.{05}{05}{05}"
+  },
+  {
+   "i": 210,
+   "src": "22370833",
+   "it": "Quale di queste NON rientra nelle\nspese generali (SG&A)?{05}{05}{05}"
+  },
+  {
+   "i": 211,
+   "src": "88a7b205",
+   "it": "Stipendi{05}{05}{05}"
+  },
+  {
+   "i": 212,
+   "src": "2c25293c",
+   "it": "Costo merci{05}{05}{05}"
+  },
+  {
+   "i": 213,
+   "src": "94a018a1",
+   "it": "Affitto{05}{05}{05}"
+  },
+  {
+   "i": 214,
+   "src": "2c273603",
+   "it": "Il costo delle merci sta nel costo{0D}\ndel venduto, non in SG&A.{05}{05}{05}"
+  },
+  {
+   "i": 215,
+   "src": "7ff509ba",
+   "it": "Come si chiama l'utile lordo meno\nle spese generali (SG&A)?{05}{05}{05}"
+  },
+  {
+   "i": 216,
+   "src": "04c20bc5",
+   "it": "Utile op.{05}{05}{05}"
+  },
+  {
+   "i": 217,
+   "src": "eb1e37c2",
+   "it": "Utile ord.{05}{05}{05}"
+  },
+  {
+   "i": 218,
+   "src": "f8b65b0f",
+   "it": "Margine lordo{05}{05}{05}"
+  },
+  {
+   "i": 219,
+   "src": "e1743aed",
+   "it": "Utile lordo meno SG&A dà l'\"Utile\noperativo\". Mostra quanto rende\nl'attività principale.{05}{05}{05}"
+  },
+  {
+   "i": 220,
+   "src": "b4a754bc",
+   "it": "Cosa significa \"SG&A\"?{05}{05}{05}"
+  },
+  {
+   "i": 221,
+   "src": "4b9d1012",
+   "it": "Spese di gestione e generali{05}{05}{05}"
+  },
+  {
+   "i": 222,
+   "src": "16db3dc7",
+   "it": "Spese promozionali e generali{05}{05}{05}"
+  },
+  {
+   "i": 223,
+   "src": "ca4b0358",
+   "it": "Spese di vendita e generali{05}{05}{05}"
+  },
+  {
+   "i": 224,
+   "src": "d892637f",
+   "it": "Il nome completo è\n\"spese di vendita e generali\"{05}{05}{05}"
+  },
+  {
+   "i": 225,
+   "src": "e055c6c2",
+   "it": "Utile operativo = ricavi meno\nSG&A e che altro?{05}{05}{05}"
+  },
+  {
+   "i": 226,
+   "src": "592f39b8",
+   "it": "COGS{05}{05}{05}"
+  },
+  {
+   "i": 227,
+   "src": "81f5215e",
+   "it": "Personale{05}{05}{05}"
+  },
+  {
+   "i": 228,
+   "src": "14b3caf9",
+   "it": "SG&A{05}{05}{05}"
+  },
+  {
+   "i": 229,
+   "src": "a5ee9844",
+   "it": "L'utile operativo è utile lordo\nmeno SG&A. L'utile lordo è ricavi\nmeno costo del venduto, quindi è\nricavi meno costo del venduto\ne meno SG&A.{05}{05}{05}"
+  },
+  {
+   "i": 230,
+   "src": "c140b4d0",
+   "it": "Sai leggere \"SG&A\", vero? Certo\nche sì!{05}{05}{05}"
+  },
+  {
+   "i": 231,
+   "src": "4de86cb9",
+   "it": "S-P-and-A{05}{05}{05}"
+  },
+  {
+   "i": 232,
+   "src": "4ec6901c",
+   "it": "S-G-and-A{05}{05}{05}"
+  },
+  {
+   "i": 233,
+   "src": "9431ae5f",
+   "it": "S-C-and-A{05}{05}{05}"
+  },
+  {
+   "i": 234,
+   "src": "83d43ae6",
+   "it": "La sigla SG&A si legge \"S-G-and-A\"{05}{05}{05}"
+  },
+  {
+   "i": 235,
+   "src": "76b8e416",
+   "it": "Quale di questi serve ad\naumentare l'utile lordo?{05}{05}{05}"
+  },
+  {
+   "i": 236,
+   "src": "8529a46f",
+   "it": "Abbassare il costo dei capi{05}{05}{05}"
+  },
+  {
+   "i": 237,
+   "src": "b0111d71",
+   "it": "Abbassare l'affitto{05}{05}{05}"
+  },
+  {
+   "i": 238,
+   "src": "35f93769",
+   "it": "Abbassare gli stipendi{05}{05}{05}"
+  },
+  {
+   "i": 239,
+   "src": "31d9297f",
+   "it": "L'utile lordo è ricavi meno costo{0D}\ndel venduto: abbassando il costo{0D}\ndei capi aumenta. Affitto e{0D}\nstipendi sono spese operative:{0D}\ntagliarli non cambia l'utile lordo.{05}{05}{05}"
+  },
+  {
+   "i": 240,
+   "src": "ebe06905",
+   "it": "Quale di questi NON serve ad\naumentare l'utile operativo?{05}{05}{05}"
+  },
+  {
+   "i": 241,
+   "src": "7d577ac1",
+   "it": "Più utile lordo{05}{05}{05}"
+  },
+  {
+   "i": 242,
+   "src": "a044cf1a",
+   "it": "Aumentare SG&A{05}{05}{05}"
+  },
+  {
+   "i": 243,
+   "src": "3300ebce",
+   "it": "Ridurre SG&A{05}{05}{05}"
+  },
+  {
+   "i": 244,
+   "src": "844410b2",
+   "it": "L'utile operativo è utile lordo\nmeno SG&A, quindi aumentare le\nSG&A lo riduce.{05}{05}{05}"
+  },
+  {
+   "i": 245,
+   "src": "3d449373",
+   "it": "Se il margine lordo è alto\nma quello operativo è basso,\nqual è la causa?{05}{05}{05}"
+  },
+  {
+   "i": 246,
+   "src": "5c6858a5",
+   "it": "Vendite basse{05}{05}{05}"
+  },
+  {
+   "i": 247,
+   "src": "3025c3b4",
+   "it": "Costi merce alti{05}{05}{05}"
+  },
+  {
+   "i": 248,
+   "src": "d929f72e",
+   "it": "Troppe spese generali{05}{05}{05}"
+  },
+  {
+   "i": 249,
+   "src": "d434ef7b",
+   "it": "Troppe spese generali abbassano\nil margine operativo rispetto a\nquello lordo. Taglia i costi\nper migliorare{05}{05}{05}"
+  },
+  {
+   "i": 250,
+   "src": "a89aefda",
+   "it": "Cosa NON è una soluzione\nper un utile lordo basso?{05}{05}{05}"
+  },
+  {
+   "i": 251,
+   "src": "f3b7d63a",
+   "it": "Prendere capi belli{05}{05}{05}"
+  },
+  {
+   "i": 252,
+   "src": "667aedee",
+   "it": "Ridurre il costo merci{05}{05}{05}"
+  },
+  {
+   "i": 253,
+   "src": "9b30b0cb",
+   "it": "Tagliare la pubblicità{05}{05}{05}"
+  },
+  {
+   "i": 254,
+   "src": "578bb831",
+   "it": "L'utile lordo è ricavi meno costo\ndel venduto. Per alzarlo, compra\ncapi che attirano per vendere di\npiù, o capi economici per ridurre\nil costo del venduto.{05}{05}{05}"
+  },
+  {
+   "i": 255,
+   "src": "ab63ba17",
+   "it": "Qual è un altro nome per il margine\nlordo?{05}{05}{05}"
+  },
+  {
+   "i": 256,
+   "src": "ba58b5de",
+   "it": "Marg. lordo{05}{05}{05}"
+  },
+  {
+   "i": 257,
+   "src": "4f468340",
+   "it": "Margine utile{05}{05}{05}"
+  },
+  {
+   "i": 258,
+   "src": "0a23462a",
+   "it": "Quota vendite{05}{05}{05}"
+  },
+  {
+   "i": 259,
+   "src": "a45a61f5",
+   "it": "L'utile lordo si dice anche\nmargine lordo, quindi il suo\nrapporto si chiama \"margine\".{05}{05}{05}"
+  }
+ ]
+}

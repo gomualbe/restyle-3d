@@ -1,0 +1,3365 @@
+{
+ "file": "designdata.bin",
+ "fields": [
+  {
+   "off": 4,
+   "len": 25,
+   "src": "0e79f061",
+   "it": "Maglia M/L scollo a U"
+  },
+  {
+   "off": 48,
+   "len": 25,
+   "src": "4a7540a4",
+   "it": "Maglia M/L con collana"
+  },
+  {
+   "off": 92,
+   "len": 25,
+   "src": "faae0168",
+   "it": "Maglia M/L con scritta"
+  },
+  {
+   "off": 136,
+   "len": 25,
+   "src": "fcb4b377",
+   "it": "Maglia a fiori scollo U"
+  },
+  {
+   "off": 180,
+   "len": 25,
+   "src": "8013a6db",
+   "it": "T-shirt scollo a U"
+  },
+  {
+   "off": 224,
+   "len": 25,
+   "src": "7bc07b0f",
+   "it": "T-shirt con stelle"
+  },
+  {
+   "off": 268,
+   "len": 25,
+   "src": "1e8f438f",
+   "it": "T-shirt con personaggio"
+  },
+  {
+   "off": 312,
+   "len": 25,
+   "src": "a49cd4c8",
+   "it": "T-shirt dipinta"
+  },
+  {
+   "off": 356,
+   "len": 25,
+   "src": "e932481d",
+   "it": "T-shirt con paillettes"
+  },
+  {
+   "off": 400,
+   "len": 25,
+   "src": "2309775d",
+   "it": "Top in angora"
+  },
+  {
+   "off": 444,
+   "len": 25,
+   "src": "f0c6685e",
+   "it": "T-shirt con maxi fiore"
+  },
+  {
+   "off": 488,
+   "len": 25,
+   "src": "bc990a3a",
+   "it": "T-shirt scollo a V"
+  },
+  {
+   "off": 532,
+   "len": 25,
+   "src": "99563627",
+   "it": "T-shirt ad acquerello"
+  },
+  {
+   "off": 576,
+   "len": 25,
+   "src": "03323fc6",
+   "it": "T-shirt righe e fiocco"
+  },
+  {
+   "off": 620,
+   "len": 25,
+   "src": "27c7e8cb",
+   "it": "Dolcevita smanicato"
+  },
+  {
+   "off": 664,
+   "len": 25,
+   "src": "f6d03b58",
+   "it": "Dolcevita smanicato maxi"
+  },
+  {
+   "off": 708,
+   "len": 25,
+   "src": "1e6d0c32",
+   "it": "Dolcevita con perline"
+  },
+  {
+   "off": 752,
+   "len": 25,
+   "src": "8da67149",
+   "it": "Dolcevita etnico"
+  },
+  {
+   "off": 796,
+   "len": 25,
+   "src": "2e88b75f",
+   "it": "Intimo a collo alto"
+  },
+  {
+   "off": 840,
+   "len": 25,
+   "src": "2004bf10",
+   "it": "Maglia M/L a barchetta"
+  },
+  {
+   "off": 884,
+   "len": 25,
+   "src": "2623cd25",
+   "it": "Scollo a barca etnico"
+  },
+  {
+   "off": 928,
+   "len": 25,
+   "src": "1a0ccf30",
+   "it": "T-shirt scollo a barca"
+  },
+  {
+   "off": 972,
+   "len": 25,
+   "src": "ebdc670f",
+   "it": "T-shirt a righe M/3/4"
+  },
+  {
+   "off": 1016,
+   "len": 25,
+   "src": "a16b439c",
+   "it": "T-shirt 3/4 con logo"
+  },
+  {
+   "off": 1060,
+   "len": 25,
+   "src": "a6367d23",
+   "it": "Maglia M/L scollo ampio"
+  },
+  {
+   "off": 1104,
+   "len": 25,
+   "src": "e2ad578e",
+   "it": "Maglia M/L a righine"
+  },
+  {
+   "off": 1148,
+   "len": 25,
+   "src": "e1b78465",
+   "it": "Maglia stampa vintage"
+  },
+  {
+   "off": 1192,
+   "len": 25,
+   "src": "2b68cf7a",
+   "it": "Maglia leopardata"
+  },
+  {
+   "off": 1236,
+   "len": 25,
+   "src": "04dc7703",
+   "it": "Canotta classica"
+  },
+  {
+   "off": 1280,
+   "len": 25,
+   "src": "f2ac9875",
+   "it": "Canotta in pizzo"
+  },
+  {
+   "off": 1324,
+   "len": 25,
+   "src": "bb53d1d2",
+   "it": "Canotta a fiorellini"
+  },
+  {
+   "off": 1368,
+   "len": 25,
+   "src": "fb3aabad",
+   "it": "Canotta a rete"
+  },
+  {
+   "off": 1412,
+   "len": 25,
+   "src": "27a35646",
+   "it": "Canotta con paillettes"
+  },
+  {
+   "off": 1456,
+   "len": 25,
+   "src": "45286afb",
+   "it": "Canotta scollo a V"
+  },
+  {
+   "off": 1500,
+   "len": 25,
+   "src": "007272cc",
+   "it": "Canotta con strass"
+  },
+  {
+   "off": 1544,
+   "len": 25,
+   "src": "605057ee",
+   "it": "Canotta paisley a colori"
+  },
+  {
+   "off": 1588,
+   "len": 25,
+   "src": "77466146",
+   "it": "Canotta jeans con lacci"
+  },
+  {
+   "off": 1632,
+   "len": 25,
+   "src": "9bbe91d6",
+   "it": "Canotta chiffon e volant"
+  },
+  {
+   "off": 1676,
+   "len": 25,
+   "src": "95ead4c1",
+   "it": "Canotta a corsetto"
+  },
+  {
+   "off": 1720,
+   "len": 25,
+   "src": "c3c9f463",
+   "it": "Canotta all'americana"
+  },
+  {
+   "off": 1764,
+   "len": 25,
+   "src": "200952c5",
+   "it": "Americana geometrica"
+  },
+  {
+   "off": 1808,
+   "len": 25,
+   "src": "71d864a8",
+   "it": "Canotta con borchiette"
+  },
+  {
+   "off": 1852,
+   "len": 25,
+   "src": "087e7978",
+   "it": "Top all'americana etnico"
+  },
+  {
+   "off": 1896,
+   "len": 25,
+   "src": "be87ba82",
+   "it": "Americana animalier"
+  },
+  {
+   "off": 1940,
+   "len": 25,
+   "src": "c7d8e81e",
+   "it": "Camicia classica"
+  },
+  {
+   "off": 1984,
+   "len": 25,
+   "src": "7c733b0c",
+   "it": "Camicia a righe"
+  },
+  {
+   "off": 2028,
+   "len": 25,
+   "src": "3a770da8",
+   "it": "Camicia righe e volant"
+  },
+  {
+   "off": 2072,
+   "len": 25,
+   "src": "8de187e9",
+   "it": "Camicia a quadri"
+  },
+  {
+   "off": 2116,
+   "len": 25,
+   "src": "dfeaf440",
+   "it": "Camicia M/C semplice"
+  },
+  {
+   "off": 2160,
+   "len": 25,
+   "src": "cb494f78",
+   "it": "Camicia M/C con volant"
+  },
+  {
+   "off": 2204,
+   "len": 25,
+   "src": "39a81c70",
+   "it": "Camicia M/C stile resort"
+  },
+  {
+   "off": 2248,
+   "len": 25,
+   "src": "e29a2ace",
+   "it": "Polo M/C semplice"
+  },
+  {
+   "off": 2292,
+   "len": 25,
+   "src": "642779b7",
+   "it": "Canottiera semplice"
+  },
+  {
+   "off": 2336,
+   "len": 25,
+   "src": "130155d5",
+   "it": "Canottiera a righe"
+  },
+  {
+   "off": 2380,
+   "len": 25,
+   "src": "c2fec52e",
+   "it": "Canottiera righe e pizzo"
+  },
+  {
+   "off": 2424,
+   "len": 25,
+   "src": "71663fbd",
+   "it": "Canottiera di paillettes"
+  },
+  {
+   "off": 2468,
+   "len": 25,
+   "src": "1f1e3f35",
+   "it": "Camicetta M/L semplice"
+  },
+  {
+   "off": 2512,
+   "len": 25,
+   "src": "911f2271",
+   "it": "Camicetta pois e volant"
+  },
+  {
+   "off": 2556,
+   "len": 25,
+   "src": "22d5e319",
+   "it": "Maniche lunghe a sbuffo"
+  },
+  {
+   "off": 2600,
+   "len": 25,
+   "src": "9129b19f",
+   "it": "Sbuffo lungo alla moda"
+  },
+  {
+   "off": 2644,
+   "len": 25,
+   "src": "ab91ac6d",
+   "it": "Camicetta a sbuffo"
+  },
+  {
+   "off": 2688,
+   "len": 25,
+   "src": "ba6a3a96",
+   "it": "Sbuffo con nastrino"
+  },
+  {
+   "off": 2732,
+   "len": 25,
+   "src": "98fde3b9",
+   "it": "Sbuffo a fiorellini"
+  },
+  {
+   "off": 2776,
+   "len": 25,
+   "src": "f3b78d24",
+   "it": "Sbuffo in pizzo"
+  },
+  {
+   "off": 2820,
+   "len": 25,
+   "src": "f9a359a4",
+   "it": "Top chiffon a sbuffo"
+  },
+  {
+   "off": 2864,
+   "len": 25,
+   "src": "f856cad3",
+   "it": "Top a fascia semplice"
+  },
+  {
+   "off": 2908,
+   "len": 25,
+   "src": "6ca3d5bd",
+   "it": "Top a fascia in pizzo"
+  },
+  {
+   "off": 2952,
+   "len": 25,
+   "src": "6bee786f",
+   "it": "Top a fascia laminato"
+  },
+  {
+   "off": 2996,
+   "len": 25,
+   "src": "da9b5ff3",
+   "it": "Top a fascia femminile"
+  },
+  {
+   "off": 3040,
+   "len": 25,
+   "src": "19048b68",
+   "it": "Fascia pizzo bicolore"
+  },
+  {
+   "off": 3084,
+   "len": 25,
+   "src": "9b37e05d",
+   "it": "Fascia in pizzo a fiori"
+  },
+  {
+   "off": 3128,
+   "len": 25,
+   "src": "0a4c44f5",
+   "it": "Top a fascia paillettes"
+  },
+  {
+   "off": 3172,
+   "len": 25,
+   "src": "317a2cbb",
+   "it": "Top a spalle scoperte"
+  },
+  {
+   "off": 3216,
+   "len": 25,
+   "src": "546a8f19",
+   "it": "Maglia stampata"
+  },
+  {
+   "off": 3260,
+   "len": 25,
+   "src": "b8b36347",
+   "it": "Top spalle nude, scritta"
+  },
+  {
+   "off": 3304,
+   "len": 25,
+   "src": "44038232",
+   "it": "Maglione spalle scoperte"
+  },
+  {
+   "off": 3348,
+   "len": 25,
+   "src": "4db2202d",
+   "it": "Top con perline"
+  },
+  {
+   "off": 3392,
+   "len": 25,
+   "src": "6ffd4a48",
+   "it": "Top ricamato a perline"
+  },
+  {
+   "off": 3436,
+   "len": 25,
+   "src": "7553595e",
+   "it": "Top incrociato semplice"
+  },
+  {
+   "off": 3480,
+   "len": 25,
+   "src": "b03b02e6",
+   "it": "Top incrociato etnico"
+  },
+  {
+   "off": 3524,
+   "len": 25,
+   "src": "b613dc49",
+   "it": "Top incrociato Gorgeous"
+  },
+  {
+   "off": 3568,
+   "len": 25,
+   "src": "7026ccbf",
+   "it": "Top M/C scollo ampio"
+  },
+  {
+   "off": 3612,
+   "len": 25,
+   "src": "a172f109",
+   "it": "Top a righe scollo a U"
+  },
+  {
+   "off": 3656,
+   "len": 25,
+   "src": "5d8fdc3b",
+   "it": "Top M/C con fiocco"
+  },
+  {
+   "off": 3700,
+   "len": 25,
+   "src": "f445c241",
+   "it": "Top in pizzo scollo a U"
+  },
+  {
+   "off": 3744,
+   "len": 25,
+   "src": "aa45aa4c",
+   "it": "Cardigan lungo"
+  },
+  {
+   "off": 3788,
+   "len": 25,
+   "src": "b2c5b2c7",
+   "it": "Cardigan asimmetrico"
+  },
+  {
+   "off": 3832,
+   "len": 25,
+   "src": "4ee70799",
+   "it": "Cardigan lungo in pizzo"
+  },
+  {
+   "off": 3876,
+   "len": 25,
+   "src": "8cb7e2d2",
+   "it": "Cardigan lungo ricamato"
+  },
+  {
+   "off": 3920,
+   "len": 25,
+   "src": "80c5a7b8",
+   "it": "Cardigan geometrico"
+  },
+  {
+   "off": 3964,
+   "len": 25,
+   "src": "9cd67690",
+   "it": "Cardigan girocollo"
+  },
+  {
+   "off": 4008,
+   "len": 25,
+   "src": "3d82d8c2",
+   "it": "Cardigan foderato"
+  },
+  {
+   "off": 4052,
+   "len": 25,
+   "src": "23e10e05",
+   "it": "Cardigan con perline"
+  },
+  {
+   "off": 4096,
+   "len": 25,
+   "src": "887c60d3",
+   "it": "Cardigan con paillettes"
+  },
+  {
+   "off": 4140,
+   "len": 25,
+   "src": "63d60ad9",
+   "it": "Cardigan scollo a V"
+  },
+  {
+   "off": 4184,
+   "len": 25,
+   "src": "a5df52b5",
+   "it": "Cardigan a V a righe"
+  },
+  {
+   "off": 4228,
+   "len": 25,
+   "src": "b79538f3",
+   "it": "Cardigan con strass"
+  },
+  {
+   "off": 4272,
+   "len": 25,
+   "src": "9b9c63e9",
+   "it": "Cardigan a V con volant"
+  },
+  {
+   "off": 4316,
+   "len": 25,
+   "src": "6cdfb5c6",
+   "it": "Cardigan volant stampato"
+  },
+  {
+   "off": 4360,
+   "len": 25,
+   "src": "d5721ce7",
+   "it": "Cardigan pizzo e fiocco"
+  },
+  {
+   "off": 4404,
+   "len": 25,
+   "src": "679a6533",
+   "it": "Canotta drappeggiata"
+  },
+  {
+   "off": 4448,
+   "len": 25,
+   "src": "768e7194",
+   "it": "Canotta seta e pizzo"
+  },
+  {
+   "off": 4492,
+   "len": 25,
+   "src": "c54becd9",
+   "it": "Canotta lunga americana"
+  },
+  {
+   "off": 4536,
+   "len": 25,
+   "src": "ce482c2e",
+   "it": "Canotta righe diagonali"
+  },
+  {
+   "off": 4580,
+   "len": 25,
+   "src": "0f4a4150",
+   "it": "Giacca collo a punte"
+  },
+  {
+   "off": 4624,
+   "len": 25,
+   "src": "adca6095",
+   "it": "Giacca inserti in pelle"
+  },
+  {
+   "off": 4668,
+   "len": 25,
+   "src": "b0371005",
+   "it": "Giacca con strass"
+  },
+  {
+   "off": 4712,
+   "len": 25,
+   "src": "e2e85640",
+   "it": "Giacca velluto e lamé"
+  },
+  {
+   "off": 4756,
+   "len": 25,
+   "src": "6b7adde4",
+   "it": "Giacca corta"
+  },
+  {
+   "off": 4800,
+   "len": 25,
+   "src": "e5b926bb",
+   "it": "Giacca bijou"
+  },
+  {
+   "off": 4844,
+   "len": 25,
+   "src": "cff267d6",
+   "it": "Giacca con profili"
+  },
+  {
+   "off": 4888,
+   "len": 25,
+   "src": "c15f6188",
+   "it": "Giacca in pizzo"
+  },
+  {
+   "off": 4932,
+   "len": 25,
+   "src": "7ecfb1f3",
+   "it": "Giacca collo a scialle"
+  },
+  {
+   "off": 4976,
+   "len": 25,
+   "src": "1f182db0",
+   "it": "Giacca collo con volant"
+  },
+  {
+   "off": 5020,
+   "len": 25,
+   "src": "5b90a2f4",
+   "it": "Giacca collo alto"
+  },
+  {
+   "off": 5064,
+   "len": 25,
+   "src": "fb5810b4",
+   "it": "Giacca pied-de-poule"
+  },
+  {
+   "off": 5108,
+   "len": 25,
+   "src": "bc2cd3e3",
+   "it": "Giacca tweed laminato"
+  },
+  {
+   "off": 5152,
+   "len": 25,
+   "src": "5ebd5e97",
+   "it": "Giacca sartoriale"
+  },
+  {
+   "off": 5196,
+   "len": 25,
+   "src": "2b58bfcb",
+   "it": "Blazer di jeans"
+  },
+  {
+   "off": 5240,
+   "len": 25,
+   "src": "d5f59ea7",
+   "it": "Blazer a righe"
+  },
+  {
+   "off": 5284,
+   "len": 25,
+   "src": "f0621d3b",
+   "it": "Blazer pitonato"
+  },
+  {
+   "off": 5328,
+   "len": 25,
+   "src": "4fd953df",
+   "it": "Giacca classica"
+  },
+  {
+   "off": 5372,
+   "len": 25,
+   "src": "a7278a8f",
+   "it": "Giacca di lana"
+  },
+  {
+   "off": 5416,
+   "len": 25,
+   "src": "ae0012c7",
+   "it": "Giacca agnello traforato"
+  },
+  {
+   "off": 5460,
+   "len": 25,
+   "src": "375a5dec",
+   "it": "Giacca senza collo"
+  },
+  {
+   "off": 5504,
+   "len": 25,
+   "src": "1e197e7f",
+   "it": "Giacca di jeans"
+  },
+  {
+   "off": 5548,
+   "len": 25,
+   "src": "11b131d3",
+   "it": "Giacca di pizzo"
+  },
+  {
+   "off": 5592,
+   "len": 25,
+   "src": "c837bbb1",
+   "it": "Giacca alla marinara"
+  },
+  {
+   "off": 5636,
+   "len": 25,
+   "src": "455fc4f1",
+   "it": "Giacca di tweed"
+  },
+  {
+   "off": 5680,
+   "len": 25,
+   "src": "1dde6c3e",
+   "it": "Giacca maglia fantasia"
+  },
+  {
+   "off": 5724,
+   "len": 25,
+   "src": "f45957b0",
+   "it": "Maglia M/L scollo a V"
+  },
+  {
+   "off": 5768,
+   "len": 25,
+   "src": "a329060b",
+   "it": "Maglia righe scollo a V"
+  },
+  {
+   "off": 5812,
+   "len": 25,
+   "src": "a3b7ee2e",
+   "it": "Maglia mista scollo a V"
+  },
+  {
+   "off": 5856,
+   "len": 25,
+   "src": "669e0ed6",
+   "it": "Maglione a collo alto"
+  },
+  {
+   "off": 5900,
+   "len": 25,
+   "src": "e1db86d8",
+   "it": "Maglia con spilla"
+  },
+  {
+   "off": 5944,
+   "len": 25,
+   "src": "fe8e6798",
+   "it": "Maglia scollo a barca"
+  },
+  {
+   "off": 5988,
+   "len": 25,
+   "src": "c8fcdf67",
+   "it": "Maglia rete a barchetta"
+  },
+  {
+   "off": 6032,
+   "len": 25,
+   "src": "560cfc3a",
+   "it": "Maglione bordi colorati"
+  },
+  {
+   "off": 6076,
+   "len": 25,
+   "src": "4f4b91ca",
+   "it": "Maglione comodo a U"
+  },
+  {
+   "off": 6120,
+   "len": 25,
+   "src": "333eb93b",
+   "it": "Maglione geometrico"
+  },
+  {
+   "off": 6164,
+   "len": 25,
+   "src": "e3410794",
+   "it": "Tunica maniche a sbuffo"
+  },
+  {
+   "off": 6208,
+   "len": 25,
+   "src": "7bd7d909",
+   "it": "Tunica con fiocco"
+  },
+  {
+   "off": 6252,
+   "len": 25,
+   "src": "49af0e73",
+   "it": "Tunica a rose"
+  },
+  {
+   "off": 6296,
+   "len": 25,
+   "src": "802ac781",
+   "it": "Tunica in pizzo"
+  },
+  {
+   "off": 6340,
+   "len": 25,
+   "src": "bebf3071",
+   "it": "Tunica etnica"
+  },
+  {
+   "off": 6384,
+   "len": 25,
+   "src": "30a01763",
+   "it": "Tunica M/C scollo a U"
+  },
+  {
+   "off": 6428,
+   "len": 25,
+   "src": "791bed55",
+   "it": "Tunica a fiorellini"
+  },
+  {
+   "off": 6472,
+   "len": 25,
+   "src": "201037bf",
+   "it": "Tunica a righe larghe"
+  },
+  {
+   "off": 6516,
+   "len": 25,
+   "src": "e683531b",
+   "it": "Tunica M/C a fiori"
+  },
+  {
+   "off": 6560,
+   "len": 25,
+   "src": "9c41155b",
+   "it": "Tunica smanicata"
+  },
+  {
+   "off": 6604,
+   "len": 25,
+   "src": "20317cf3",
+   "it": "Tunica stampa vintage"
+  },
+  {
+   "off": 6648,
+   "len": 25,
+   "src": "ad75d1b8",
+   "it": "Tunica femminile"
+  },
+  {
+   "off": 6692,
+   "len": 25,
+   "src": "7fb1c773",
+   "it": "Tunica scollo a V"
+  },
+  {
+   "off": 6736,
+   "len": 25,
+   "src": "66db97e9",
+   "it": "Tunica animalier"
+  },
+  {
+   "off": 6780,
+   "len": 25,
+   "src": "aaea825c",
+   "it": "Tunica paisley"
+  },
+  {
+   "off": 6824,
+   "len": 25,
+   "src": "dec43e06",
+   "it": "Tunica ricamo di perline"
+  },
+  {
+   "off": 6868,
+   "len": 25,
+   "src": "98a13edc",
+   "it": "Parka lungo in maglia"
+  },
+  {
+   "off": 6912,
+   "len": 25,
+   "src": "07d9460d",
+   "it": "Felpa corta con borchie"
+  },
+  {
+   "off": 6956,
+   "len": 25,
+   "src": "d6c73d6f",
+   "it": "Felpa classica"
+  },
+  {
+   "off": 7000,
+   "len": 25,
+   "src": "3214abd0",
+   "it": "Felpa bicolore"
+  },
+  {
+   "off": 7044,
+   "len": 25,
+   "src": "1c90d091",
+   "it": "Felpa a pois"
+  },
+  {
+   "off": 7088,
+   "len": 25,
+   "src": "18174fbd",
+   "it": "Parka col pelo"
+  },
+  {
+   "off": 7132,
+   "len": 25,
+   "src": "4675f0e6",
+   "it": "Parka in pizzo"
+  },
+  {
+   "off": 7176,
+   "len": 25,
+   "src": "45b84a19",
+   "it": "Gilet semplice"
+  },
+  {
+   "off": 7220,
+   "len": 25,
+   "src": "4f5d24e9",
+   "it": "Gilet in pizzo"
+  },
+  {
+   "off": 7264,
+   "len": 25,
+   "src": "03552dff",
+   "it": "Gilet collo a scialle"
+  },
+  {
+   "off": 7308,
+   "len": 25,
+   "src": "0e0ebfac",
+   "it": "Gilet di jeans"
+  },
+  {
+   "off": 7352,
+   "len": 25,
+   "src": "6a867036",
+   "it": "Gilet con borchie"
+  },
+  {
+   "off": 7396,
+   "len": 25,
+   "src": "97c2f457",
+   "it": "Gilet con volant"
+  },
+  {
+   "off": 7440,
+   "len": 25,
+   "src": "27f5c6c5",
+   "it": "Bolero di cotone"
+  },
+  {
+   "off": 7484,
+   "len": 25,
+   "src": "de075b15",
+   "it": "Bolero in chiffon"
+  },
+  {
+   "off": 7528,
+   "len": 25,
+   "src": "6e152160",
+   "it": "Bolero in pizzo"
+  },
+  {
+   "off": 7572,
+   "len": 25,
+   "src": "35f9f5a4",
+   "it": "Bolero bijou"
+  },
+  {
+   "off": 7616,
+   "len": 25,
+   "src": "f7fdefaa",
+   "it": "Bolero perline e volant"
+  },
+  {
+   "off": 7660,
+   "len": 25,
+   "src": "bae74e8e",
+   "it": "Bolero ricamo di perline"
+  },
+  {
+   "off": 7704,
+   "len": 25,
+   "src": "3b535aeb",
+   "it": "Bolero di paillettes"
+  },
+  {
+   "off": 7748,
+   "len": 25,
+   "src": "f8ab3a6c",
+   "it": "Bolero con corsage"
+  },
+  {
+   "off": 7792,
+   "len": 25,
+   "src": "770af6ff",
+   "it": "Blazer maniche 3/4"
+  },
+  {
+   "off": 7836,
+   "len": 25,
+   "src": "52f5c05e",
+   "it": "Blazer vintage"
+  },
+  {
+   "off": 7880,
+   "len": 25,
+   "src": "5c226169",
+   "it": "Giacca maniche 3/4"
+  },
+  {
+   "off": 7924,
+   "len": 25,
+   "src": "f6c5a464",
+   "it": "Giacca di paillettes"
+  },
+  {
+   "off": 7968,
+   "len": 25,
+   "src": "7eab357d",
+   "it": "Cardigan maniche 3/4"
+  },
+  {
+   "off": 8012,
+   "len": 25,
+   "src": "f6936b7d",
+   "it": "Cardigan 3/4 con fiocco"
+  },
+  {
+   "off": 8056,
+   "len": 25,
+   "src": "1ebbb6d6",
+   "it": "Giacca risvolti ai polsi"
+  },
+  {
+   "off": 8100,
+   "len": 25,
+   "src": "da34e283",
+   "it": "T-shirt oversize a righe"
+  },
+  {
+   "off": 8144,
+   "len": 25,
+   "src": "f2afaa6e",
+   "it": "Cappotto corto"
+  },
+  {
+   "off": 8188,
+   "len": 25,
+   "src": "8d0deecb",
+   "it": "Cappotto orlato in pizzo"
+  },
+  {
+   "off": 8232,
+   "len": 25,
+   "src": "d6768b39",
+   "it": "Cappotto corto di lana"
+  },
+  {
+   "off": 8276,
+   "len": 25,
+   "src": "34d75686",
+   "it": "Trench corto"
+  },
+  {
+   "off": 8320,
+   "len": 25,
+   "src": "20e07201",
+   "it": "Trench pied-de-poule"
+  },
+  {
+   "off": 8364,
+   "len": 25,
+   "src": "9c4daf16",
+   "it": "Trench lana stampa pizzo"
+  },
+  {
+   "off": 8408,
+   "len": 25,
+   "src": "99e7b0eb",
+   "it": "Cappotto collo alto"
+  },
+  {
+   "off": 8452,
+   "len": 25,
+   "src": "d35a432c",
+   "it": "Cappotto lana stampato"
+  },
+  {
+   "off": 8496,
+   "len": 25,
+   "src": "35df890a",
+   "it": "Montgomery classico"
+  },
+  {
+   "off": 8540,
+   "len": 25,
+   "src": "7c22abfd",
+   "it": "Montgomery con pelliccia"
+  },
+  {
+   "off": 8584,
+   "len": 25,
+   "src": "55ff82a7",
+   "it": "Montgomery in maglia"
+  },
+  {
+   "off": 8628,
+   "len": 25,
+   "src": "b010083b",
+   "it": "Cappotto senza collo"
+  },
+  {
+   "off": 8672,
+   "len": 25,
+   "src": "65848910",
+   "it": "Cappotto in ecopelliccia"
+  },
+  {
+   "off": 8716,
+   "len": 25,
+   "src": "d20e8365",
+   "it": "Cappotto bottoni bijou"
+  },
+  {
+   "off": 8760,
+   "len": 25,
+   "src": "c6145ad5",
+   "it": "Cappotto tweed di lana"
+  },
+  {
+   "off": 8804,
+   "len": 25,
+   "src": "f07ef53a",
+   "it": "Tweed senza collo"
+  },
+  {
+   "off": 8848,
+   "len": 25,
+   "src": "62dd5757",
+   "it": "Caban classico"
+  },
+  {
+   "off": 8892,
+   "len": 25,
+   "src": "bc58dbdc",
+   "it": "Caban di lana"
+  },
+  {
+   "off": 8936,
+   "len": 25,
+   "src": "4f77c66f",
+   "it": "Cappotto tweed e pizzo"
+  },
+  {
+   "off": 8980,
+   "len": 25,
+   "src": "8917eaae",
+   "it": "Trench al ginocchio"
+  },
+  {
+   "off": 9024,
+   "len": 25,
+   "src": "7d8b39df",
+   "it": "Trench di lana"
+  },
+  {
+   "off": 9068,
+   "len": 25,
+   "src": "7dfb8af9",
+   "it": "Trench lungo Gorgeous"
+  },
+  {
+   "off": 9112,
+   "len": 25,
+   "src": "2d3fc28c",
+   "it": "Trench femminile"
+  },
+  {
+   "off": 9156,
+   "len": 25,
+   "src": "11515bca",
+   "it": "Cappotto collo pelliccia"
+  },
+  {
+   "off": 9200,
+   "len": 25,
+   "src": "91107d8a",
+   "it": "Pelliccia con cintura"
+  },
+  {
+   "off": 9244,
+   "len": 25,
+   "src": "d28189ff",
+   "it": "Cappotto leopardato"
+  },
+  {
+   "off": 9288,
+   "len": 25,
+   "src": "dc0d70f6",
+   "it": "Cappotto in shearling"
+  },
+  {
+   "off": 9332,
+   "len": 25,
+   "src": "c4ef6478",
+   "it": "Montone zebrato"
+  },
+  {
+   "off": 9376,
+   "len": 25,
+   "src": "812e28ea",
+   "it": "Parka mod"
+  },
+  {
+   "off": 9420,
+   "len": 25,
+   "src": "102f58fe",
+   "it": "Parka mod semplice"
+  },
+  {
+   "off": 9464,
+   "len": 25,
+   "src": "7cd3077b",
+   "it": "Parka mod naturale"
+  },
+  {
+   "off": 9508,
+   "len": 25,
+   "src": "427407ef",
+   "it": "Piumino basic"
+  },
+  {
+   "off": 9552,
+   "len": 25,
+   "src": "bb077881",
+   "it": "Piumino femminile"
+  },
+  {
+   "off": 9596,
+   "len": 25,
+   "src": "bb582bb7",
+   "it": "Smanicato con cappuccio"
+  },
+  {
+   "off": 9640,
+   "len": 25,
+   "src": "1878112c",
+   "it": "Giubbotto in pelle basic"
+  },
+  {
+   "off": 9684,
+   "len": 25,
+   "src": "b6caa573",
+   "it": "Giubbotto in ecopelle"
+  },
+  {
+   "off": 9728,
+   "len": 25,
+   "src": "a39622bd",
+   "it": "Giubbotto pelle semplice"
+  },
+  {
+   "off": 9772,
+   "len": 25,
+   "src": "0e7d0fcd",
+   "it": "Chiodo"
+  },
+  {
+   "off": 9816,
+   "len": 25,
+   "src": "81e2c214",
+   "it": "Chiodo di jeans"
+  },
+  {
+   "off": 9860,
+   "len": 25,
+   "src": "4a5c2f8d",
+   "it": "Jeans skinny"
+  },
+  {
+   "off": 9904,
+   "len": 25,
+   "src": "df54a96f",
+   "it": "Jeans skinny consumati"
+  },
+  {
+   "off": 9948,
+   "len": 25,
+   "src": "1742e07a",
+   "it": "Jeans dritti lunghi"
+  },
+  {
+   "off": 9992,
+   "len": 25,
+   "src": "ecf89eec",
+   "it": "Jeans lunghi strappati"
+  },
+  {
+   "off": 10036,
+   "len": 25,
+   "src": "d39fea50",
+   "it": "Jeans ricamo di perline"
+  },
+  {
+   "off": 10080,
+   "len": 25,
+   "src": "efcd7a7e",
+   "it": "Jeans vintage"
+  },
+  {
+   "off": 10124,
+   "len": 25,
+   "src": "a2072cde",
+   "it": "Jeans bootcut"
+  },
+  {
+   "off": 10168,
+   "len": 25,
+   "src": "d5c0abc9",
+   "it": "Culotte semplici"
+  },
+  {
+   "off": 10212,
+   "len": 25,
+   "src": "423f5d2b",
+   "it": "Culotte con bottoncini"
+  },
+  {
+   "off": 10256,
+   "len": 25,
+   "src": "ce942fee",
+   "it": "Culotte in pizzo"
+  },
+  {
+   "off": 10300,
+   "len": 25,
+   "src": "fcc8c381",
+   "it": "Culotte a righe"
+  },
+  {
+   "off": 10344,
+   "len": 25,
+   "src": "5fc83cdd",
+   "it": "Pantaloncini naturali"
+  },
+  {
+   "off": 10388,
+   "len": 25,
+   "src": "20e16f32",
+   "it": "Pantaloncini di jeans"
+  },
+  {
+   "off": 10432,
+   "len": 25,
+   "src": "75774373",
+   "it": "Pantaloncini semplici"
+  },
+  {
+   "off": 10476,
+   "len": 25,
+   "src": "b70a6e9b",
+   "it": "Pantaloni jeans délavé"
+  },
+  {
+   "off": 10520,
+   "len": 25,
+   "src": "59fcb9b3",
+   "it": "Pantaloncini di seta"
+  },
+  {
+   "off": 10564,
+   "len": 25,
+   "src": "650de39c",
+   "it": "Pantaloni cargo 3/4"
+  },
+  {
+   "off": 10608,
+   "len": 25,
+   "src": "adc24aaf",
+   "it": "Cargo con tasche a zip"
+  },
+  {
+   "off": 10652,
+   "len": 25,
+   "src": "2018d6cf",
+   "it": "Cargo fantasia foglie"
+  },
+  {
+   "off": 10696,
+   "len": 25,
+   "src": "9fd5b19c",
+   "it": "Pantaloni sarouel 3/4"
+  },
+  {
+   "off": 10740,
+   "len": 25,
+   "src": "828d1426",
+   "it": "Pantaloni harem semplici"
+  },
+  {
+   "off": 10784,
+   "len": 25,
+   "src": "31bf237a",
+   "it": "Pantaloni harem morbidi"
+  },
+  {
+   "off": 10828,
+   "len": 25,
+   "src": "de9912eb",
+   "it": "Pantaloni harem di seta"
+  },
+  {
+   "off": 10872,
+   "len": 25,
+   "src": "0ae27528",
+   "it": "Shorts semplici"
+  },
+  {
+   "off": 10916,
+   "len": 25,
+   "src": "ea9a84ee",
+   "it": "Shorts con borchie"
+  },
+  {
+   "off": 10960,
+   "len": 25,
+   "src": "da65a237",
+   "it": "Shorts di pelle"
+  },
+  {
+   "off": 11004,
+   "len": 25,
+   "src": "66893331",
+   "it": "Pantaloni dritti 3/4"
+  },
+  {
+   "off": 11048,
+   "len": 25,
+   "src": "43057cc8",
+   "it": "Pantaloni 3/4 a quadri"
+  },
+  {
+   "off": 11092,
+   "len": 25,
+   "src": "c63c5cab",
+   "it": "Pantaloni 3/4 e cintura"
+  },
+  {
+   "off": 11136,
+   "len": 25,
+   "src": "516654ab",
+   "it": "Pantaloni 3/4 e perline"
+  },
+  {
+   "off": 11180,
+   "len": 25,
+   "src": "c0a05cbb",
+   "it": "Pantaloni 3/4 dipinti"
+  },
+  {
+   "off": 11224,
+   "len": 25,
+   "src": "1ea9258f",
+   "it": "Pantaloni con risvolto"
+  },
+  {
+   "off": 11268,
+   "len": 25,
+   "src": "4184f02c",
+   "it": "Pantaloni 3/4 in lana"
+  },
+  {
+   "off": 11312,
+   "len": 25,
+   "src": "b576fa64",
+   "it": "Pantaloni skinny"
+  },
+  {
+   "off": 11356,
+   "len": 25,
+   "src": "608cedcd",
+   "it": "Skinny in pelle"
+  },
+  {
+   "off": 11400,
+   "len": 25,
+   "src": "d75700f8",
+   "it": "Pantaloni skinny bijou"
+  },
+  {
+   "off": 11444,
+   "len": 25,
+   "src": "f1ec8898",
+   "it": "Pantaloni pelle, perline"
+  },
+  {
+   "off": 11488,
+   "len": 25,
+   "src": "9611f926",
+   "it": "Pantaloni di seta lurex"
+  },
+  {
+   "off": 11532,
+   "len": 25,
+   "src": "1f186d18",
+   "it": "Pantaloni extra larghi"
+  },
+  {
+   "off": 11576,
+   "len": 25,
+   "src": "1492e223",
+   "it": "Pantaloni larghi in raso"
+  },
+  {
+   "off": 11620,
+   "len": 25,
+   "src": "a3c62f0a",
+   "it": "Pantaloni ampi ricamati"
+  },
+  {
+   "off": 11664,
+   "len": 25,
+   "src": "f2a18cc9",
+   "it": "Pantaloni dritti lunghi"
+  },
+  {
+   "off": 11708,
+   "len": 25,
+   "src": "9bb0625e",
+   "it": "Pantaloni a righe"
+  },
+  {
+   "off": 11752,
+   "len": 25,
+   "src": "62b38daf",
+   "it": "Pantaloni maglia e cinta"
+  },
+  {
+   "off": 11796,
+   "len": 25,
+   "src": "6e1ba4f0",
+   "it": "Pantaloni dritti in lana"
+  },
+  {
+   "off": 11840,
+   "len": 25,
+   "src": "67af104f",
+   "it": "Pantaloni seta e perline"
+  },
+  {
+   "off": 11884,
+   "len": 25,
+   "src": "014fa8c2",
+   "it": "Pantaloni a vita bassa"
+  },
+  {
+   "off": 11928,
+   "len": 25,
+   "src": "0b588d24",
+   "it": "Pantaloni comodi"
+  },
+  {
+   "off": 11972,
+   "len": 25,
+   "src": "aca1a1f9",
+   "it": "Pantaloni con foulard"
+  },
+  {
+   "off": 12016,
+   "len": 25,
+   "src": "0808a341",
+   "it": "Vita bassa stampati"
+  },
+  {
+   "off": 12060,
+   "len": 25,
+   "src": "d335a8f8",
+   "it": "Jeans dritti 3/4"
+  },
+  {
+   "off": 12104,
+   "len": 25,
+   "src": "441686dc",
+   "it": "Gonna a uovo semplice"
+  },
+  {
+   "off": 12148,
+   "len": 25,
+   "src": "92889e6e",
+   "it": "Gonna a uovo di seta"
+  },
+  {
+   "off": 12192,
+   "len": 25,
+   "src": "63441ab7",
+   "it": "Gonna a uovo con volant"
+  },
+  {
+   "off": 12236,
+   "len": 25,
+   "src": "16de3b94",
+   "it": "Gonna a uovo in pizzo"
+  },
+  {
+   "off": 12280,
+   "len": 25,
+   "src": "45c48b81",
+   "it": "Gonna uovo pied-de-poule"
+  },
+  {
+   "off": 12324,
+   "len": 25,
+   "src": "b13ba11a",
+   "it": "Gonna a uovo scamosciata"
+  },
+  {
+   "off": 12368,
+   "len": 25,
+   "src": "f7c311c5",
+   "it": "Uovo di seta con cintura"
+  },
+  {
+   "off": 12412,
+   "len": 25,
+   "src": "cf9e6389",
+   "it": "Gonna a uovo etnica"
+  },
+  {
+   "off": 12456,
+   "len": 25,
+   "src": "1155e9ce",
+   "it": "Uovo laminata con cinta"
+  },
+  {
+   "off": 12500,
+   "len": 25,
+   "src": "317e2e95",
+   "it": "Gonna a uovo vintage"
+  },
+  {
+   "off": 12544,
+   "len": 25,
+   "src": "f1e376da",
+   "it": "Gonna a palloncino"
+  },
+  {
+   "off": 12588,
+   "len": 25,
+   "src": "cbc50db4",
+   "it": "Palloncino in chiffon"
+  },
+  {
+   "off": 12632,
+   "len": 25,
+   "src": "d97dbf54",
+   "it": "Palloncino a fiori"
+  },
+  {
+   "off": 12676,
+   "len": 25,
+   "src": "e3b89a0e",
+   "it": "Palloncino acquerello"
+  },
+  {
+   "off": 12720,
+   "len": 25,
+   "src": "cc87dfe9",
+   "it": "Gonna svasata semplice"
+  },
+  {
+   "off": 12764,
+   "len": 25,
+   "src": "910a8c05",
+   "it": "Gonna arricciata davanti"
+  },
+  {
+   "off": 12808,
+   "len": 25,
+   "src": "2565a510",
+   "it": "Gonna svasata in pizzo"
+  },
+  {
+   "off": 12852,
+   "len": 25,
+   "src": "65b73a87",
+   "it": "Gonna fiori acquerello"
+  },
+  {
+   "off": 12896,
+   "len": 25,
+   "src": "9545a22a",
+   "it": "Gonna con fiocco in vita"
+  },
+  {
+   "off": 12940,
+   "len": 25,
+   "src": "adaeba69",
+   "it": "Svasata a fiorellini"
+  },
+  {
+   "off": 12984,
+   "len": 25,
+   "src": "5eaf52c7",
+   "it": "Gonna svasata a fiori"
+  },
+  {
+   "off": 13028,
+   "len": 25,
+   "src": "23de3080",
+   "it": "Gonna di seta e lamé"
+  },
+  {
+   "off": 13072,
+   "len": 25,
+   "src": "1696c902",
+   "it": "Tubino semplice"
+  },
+  {
+   "off": 13116,
+   "len": 25,
+   "src": "ea558f73",
+   "it": "Tubino drappeggiato"
+  },
+  {
+   "off": 13160,
+   "len": 25,
+   "src": "b3397b8b",
+   "it": "Tubino arricciato, cinta"
+  },
+  {
+   "off": 13204,
+   "len": 25,
+   "src": "7212b53b",
+   "it": "Tubino con borchie"
+  },
+  {
+   "off": 13248,
+   "len": 25,
+   "src": "bbc4057f",
+   "it": "Tubino seta drappeggiato"
+  },
+  {
+   "off": 13292,
+   "len": 25,
+   "src": "f4a79433",
+   "it": "Tubino in pizzo"
+  },
+  {
+   "off": 13336,
+   "len": 25,
+   "src": "12ebd101",
+   "it": "Tubino di paillettes"
+  },
+  {
+   "off": 13380,
+   "len": 25,
+   "src": "f0f7a712",
+   "it": "Mini aderente semplice"
+  },
+  {
+   "off": 13424,
+   "len": 25,
+   "src": "763254f2",
+   "it": "Mini aderente con cinta"
+  },
+  {
+   "off": 13468,
+   "len": 25,
+   "src": "5b243c36",
+   "it": "Mini aderente tricolore"
+  },
+  {
+   "off": 13512,
+   "len": 25,
+   "src": "a75aafd8",
+   "it": "Mini cargo aderente"
+  },
+  {
+   "off": 13556,
+   "len": 25,
+   "src": "48d4b509",
+   "it": "Mini aderente in tweed"
+  },
+  {
+   "off": 13600,
+   "len": 25,
+   "src": "8492811c",
+   "it": "Tubino di jeans délavé"
+  },
+  {
+   "off": 13644,
+   "len": 25,
+   "src": "843db80e",
+   "it": "Mini aderente in raso"
+  },
+  {
+   "off": 13688,
+   "len": 25,
+   "src": "0d0ecb45",
+   "it": "Mini aderente a fiori"
+  },
+  {
+   "off": 13732,
+   "len": 25,
+   "src": "71000dd2",
+   "it": "Mini di seta a fiori"
+  },
+  {
+   "off": 13776,
+   "len": 25,
+   "src": "e2af86c4",
+   "it": "Mini aderente sfumata"
+  },
+  {
+   "off": 13820,
+   "len": 25,
+   "src": "394be12b",
+   "it": "Mini aderente in pizzo"
+  },
+  {
+   "off": 13864,
+   "len": 25,
+   "src": "ade8b8e9",
+   "it": "Minigonna a balze"
+  },
+  {
+   "off": 13908,
+   "len": 25,
+   "src": "2d3bb919",
+   "it": "Mini a balze con cintura"
+  },
+  {
+   "off": 13952,
+   "len": 25,
+   "src": "4ff87a11",
+   "it": "Mini a balze a fiori"
+  },
+  {
+   "off": 13996,
+   "len": 25,
+   "src": "2ea65190",
+   "it": "Mini a balze leopardata"
+  },
+  {
+   "off": 14040,
+   "len": 25,
+   "src": "2ede963f",
+   "it": "Mini a balze a pois"
+  },
+  {
+   "off": 14084,
+   "len": 25,
+   "src": "ba73ea73",
+   "it": "Mini a balze in tweed"
+  },
+  {
+   "off": 14128,
+   "len": 25,
+   "src": "611ac924",
+   "it": "Mini balze a fiorellini"
+  },
+  {
+   "off": 14172,
+   "len": 25,
+   "src": "aa86631d",
+   "it": "Mini a balze in pizzo"
+  },
+  {
+   "off": 14216,
+   "len": 25,
+   "src": "d04fac90",
+   "it": "Mini a balze con volant"
+  },
+  {
+   "off": 14260,
+   "len": 25,
+   "src": "e37b8b5e",
+   "it": "Balze in pizzo di cotone"
+  },
+  {
+   "off": 14304,
+   "len": 25,
+   "src": "e8c828ef",
+   "it": "Mini balze orlo in pizzo"
+  },
+  {
+   "off": 14348,
+   "len": 25,
+   "src": "586764b3",
+   "it": "Balze in pizzo a rose"
+  },
+  {
+   "off": 14392,
+   "len": 25,
+   "src": "0cc2754c",
+   "it": "Microgonna"
+  },
+  {
+   "off": 14436,
+   "len": 25,
+   "src": "a7d50a85",
+   "it": "Microgonna con perline"
+  },
+  {
+   "off": 14480,
+   "len": 25,
+   "src": "898494b1",
+   "it": "Microgonna righe e lamé"
+  },
+  {
+   "off": 14524,
+   "len": 25,
+   "src": "ce88c801",
+   "it": "Mini di jeans strappata"
+  },
+  {
+   "off": 14568,
+   "len": 25,
+   "src": "734c8a67",
+   "it": "Microgonna zebrata"
+  },
+  {
+   "off": 14612,
+   "len": 25,
+   "src": "658880e3",
+   "it": "Microgonna a fiori"
+  },
+  {
+   "off": 14656,
+   "len": 25,
+   "src": "a297468d",
+   "it": "Minigonna semplice"
+  },
+  {
+   "off": 14700,
+   "len": 25,
+   "src": "21b5a385",
+   "it": "Mini svasata paillettes"
+  },
+  {
+   "off": 14744,
+   "len": 25,
+   "src": "ce88c801",
+   "it": "Mini di jeans strappata"
+  },
+  {
+   "off": 14788,
+   "len": 25,
+   "src": "4c2f1c68",
+   "it": "Mini a trapezio in pizzo"
+  },
+  {
+   "off": 14832,
+   "len": 25,
+   "src": "87170969",
+   "it": "Mini volant con cintura"
+  },
+  {
+   "off": 14876,
+   "len": 25,
+   "src": "a64e16c5",
+   "it": "Minigonna in tweed"
+  },
+  {
+   "off": 14920,
+   "len": 25,
+   "src": "64829f27",
+   "it": "Mini trapezio orlo pizzo"
+  },
+  {
+   "off": 14964,
+   "len": 25,
+   "src": "d3095e83",
+   "it": "Mini a trapezio zebrata"
+  },
+  {
+   "off": 15008,
+   "len": 25,
+   "src": "c6afd4d6",
+   "it": "Minigonna leopardata"
+  },
+  {
+   "off": 15052,
+   "len": 25,
+   "src": "90c21f2a",
+   "it": "Mini in chiffon e volant"
+  },
+  {
+   "off": 15096,
+   "len": 25,
+   "src": "e0f468d0",
+   "it": "Mini trapezio di tweed"
+  },
+  {
+   "off": 15140,
+   "len": 25,
+   "src": "2bc325f6",
+   "it": "Mini a pieghe in tweed"
+  },
+  {
+   "off": 15184,
+   "len": 25,
+   "src": "6a3d6354",
+   "it": "Gonna lunga semplice"
+  },
+  {
+   "off": 15228,
+   "len": 25,
+   "src": "1266f150",
+   "it": "Vestito lungo sfumato"
+  },
+  {
+   "off": 15272,
+   "len": 25,
+   "src": "9ecaaad0",
+   "it": "Vestito lungo con pizzo"
+  },
+  {
+   "off": 15316,
+   "len": 25,
+   "src": "ec1c8a60",
+   "it": "Vestito lungo e maglia"
+  },
+  {
+   "off": 15360,
+   "len": 25,
+   "src": "12acfffa",
+   "it": "Vestito lungo con seta"
+  },
+  {
+   "off": 15404,
+   "len": 25,
+   "src": "0b405a4b",
+   "it": "Calzini"
+  },
+  {
+   "off": 15448,
+   "len": 25,
+   "src": "0711ff32",
+   "it": "Calzini a costine"
+  },
+  {
+   "off": 15492,
+   "len": 25,
+   "src": "5e0f31ce",
+   "it": "Collant colorati"
+  },
+  {
+   "off": 15536,
+   "len": 25,
+   "src": "9a74bb37",
+   "it": "Collant a rete"
+  },
+  {
+   "off": 15580,
+   "len": 25,
+   "src": "452672a1",
+   "it": "Leggings colorati"
+  },
+  {
+   "off": 15624,
+   "len": 25,
+   "src": "f0734ec1",
+   "it": "Leggings con borchie"
+  },
+  {
+   "off": 15668,
+   "len": 25,
+   "src": "8733165f",
+   "it": "Leggings 4/5"
+  },
+  {
+   "off": 15712,
+   "len": 25,
+   "src": "39ec3daa",
+   "it": "Leggings dipinti"
+  },
+  {
+   "off": 15756,
+   "len": 25,
+   "src": "d5a4cf11",
+   "it": "Calzettoni al ginocchio"
+  },
+  {
+   "off": 15800,
+   "len": 25,
+   "src": "a2d28cbd",
+   "it": "Sandali semplici"
+  },
+  {
+   "off": 15844,
+   "len": 25,
+   "src": "ad78a57e",
+   "it": "Décolleté di vernice"
+  },
+  {
+   "off": 15888,
+   "len": 25,
+   "src": "8072893f",
+   "it": "Décolleté con cinturino"
+  },
+  {
+   "off": 15932,
+   "len": 25,
+   "src": "f6e9bc68",
+   "it": "Décolleté in pizzo"
+  },
+  {
+   "off": 15976,
+   "len": 25,
+   "src": "ccc0a6fe",
+   "it": "Décolleté bijou"
+  },
+  {
+   "off": 16020,
+   "len": 25,
+   "src": "38128356",
+   "it": "Décolleté animalier"
+  },
+  {
+   "off": 16064,
+   "len": 25,
+   "src": "890dcfa5",
+   "it": "Décolleté in raso"
+  },
+  {
+   "off": 16108,
+   "len": 25,
+   "src": "310c21f2",
+   "it": "Ballerine"
+  },
+  {
+   "off": 16152,
+   "len": 25,
+   "src": "31d39101",
+   "it": "Ballerine con fiocco"
+  },
+  {
+   "off": 16196,
+   "len": 25,
+   "src": "017134d2",
+   "it": "Ballerine con borchie"
+  },
+  {
+   "off": 16240,
+   "len": 25,
+   "src": "79d1b121",
+   "it": "Stivaletti semplici"
+  },
+  {
+   "off": 16284,
+   "len": 25,
+   "src": "c254a22d",
+   "it": "Stivaletti con cinturino"
+  },
+  {
+   "off": 16328,
+   "len": 25,
+   "src": "ed8976bf",
+   "it": "Stivaletti bicolore"
+  },
+  {
+   "off": 16372,
+   "len": 25,
+   "src": "12cbc333",
+   "it": "Sabot semplici"
+  },
+  {
+   "off": 16416,
+   "len": 25,
+   "src": "20007e84",
+   "it": "Sabot con strass"
+  },
+  {
+   "off": 16460,
+   "len": 25,
+   "src": "760a8303",
+   "it": "Stivali western"
+  },
+  {
+   "off": 16504,
+   "len": 25,
+   "src": "d8697572",
+   "it": "Stivali al ginocchio"
+  },
+  {
+   "off": 16548,
+   "len": 25,
+   "src": "569f1276",
+   "it": "Stivali alti semplici"
+  },
+  {
+   "off": 16592,
+   "len": 25,
+   "src": "e2631af8",
+   "it": "Stivali lacci e plateau"
+  },
+  {
+   "off": 16636,
+   "len": 25,
+   "src": "22326922",
+   "it": "Stivali bassi con pelo"
+  },
+  {
+   "off": 16680,
+   "len": 25,
+   "src": "8cf79c1d",
+   "it": "Stivali con frange"
+  },
+  {
+   "off": 16724,
+   "len": 25,
+   "src": "0f4eb719",
+   "it": "Sandali a fasce in croce"
+  },
+  {
+   "off": 16768,
+   "len": 25,
+   "src": "faf14909",
+   "it": "Sandali pitonati"
+  },
+  {
+   "off": 16812,
+   "len": 25,
+   "src": "1576e56a",
+   "it": "Sandali da sera"
+  },
+  {
+   "off": 16856,
+   "len": 25,
+   "src": "b89ee117",
+   "it": "Sandali in lamé"
+  },
+  {
+   "off": 16900,
+   "len": 25,
+   "src": "ca234fc6",
+   "it": "Sandali con zeppa"
+  },
+  {
+   "off": 16944,
+   "len": 25,
+   "src": "6eca86b9",
+   "it": "Sandali sera con volant"
+  },
+  {
+   "off": 16988,
+   "len": 25,
+   "src": "9568c9ab",
+   "it": "Décolleté aperte ai lati"
+  },
+  {
+   "off": 17032,
+   "len": 25,
+   "src": "8b43b9bf",
+   "it": "Décolleté sfumate"
+  },
+  {
+   "off": 17076,
+   "len": 25,
+   "src": "901783bf",
+   "it": "Décolleté in lamé"
+  },
+  {
+   "off": 17120,
+   "len": 25,
+   "src": "a61ab0bf",
+   "it": "Scarpe da infermiera"
+  },
+  {
+   "off": 17164,
+   "len": 25,
+   "src": "7df5d913",
+   "it": "Cerchietto semplice"
+  },
+  {
+   "off": 17208,
+   "len": 25,
+   "src": "23d49e0d",
+   "it": "Cerchietto con strass"
+  },
+  {
+   "off": 17252,
+   "len": 25,
+   "src": "0c56de0c",
+   "it": "Cerchietto nastro raso"
+  },
+  {
+   "off": 17296,
+   "len": 25,
+   "src": "dde3e4da",
+   "it": "Acconciatura di piume"
+  },
+  {
+   "off": 17340,
+   "len": 25,
+   "src": "4720b0f7",
+   "it": "Acconciatura di fiori"
+  },
+  {
+   "off": 17384,
+   "len": 25,
+   "src": "b2fb0ab3",
+   "it": "Acconciatura elegante"
+  },
+  {
+   "off": 17428,
+   "len": 25,
+   "src": "419252af",
+   "it": "Acconciatura da sposa"
+  },
+  {
+   "off": 17472,
+   "len": 25,
+   "src": "47183ced",
+   "it": "Paglietta con fiocco"
+  },
+  {
+   "off": 17516,
+   "len": 25,
+   "src": "b522fa58",
+   "it": "Coppola classica"
+  },
+  {
+   "off": 17560,
+   "len": 25,
+   "src": "2651bb83",
+   "it": "Coppola marinara"
+  },
+  {
+   "off": 17604,
+   "len": 25,
+   "src": "94b9ebe1",
+   "it": "Berretto in maglia"
+  },
+  {
+   "off": 17648,
+   "len": 25,
+   "src": "339f399a",
+   "it": "Cappello classico"
+  },
+  {
+   "off": 17692,
+   "len": 25,
+   "src": "6136e767",
+   "it": "Cappello e maxi corsage"
+  },
+  {
+   "off": 17736,
+   "len": 25,
+   "src": "722db6cc",
+   "it": "Basco semplice"
+  },
+  {
+   "off": 17780,
+   "len": 25,
+   "src": "15ce0a99",
+   "it": "Basco in feltro e fiocco"
+  },
+  {
+   "off": 17824,
+   "len": 25,
+   "src": "e2833526",
+   "it": "Cuffia da infermiera"
+  },
+  {
+   "off": 17868,
+   "len": 25,
+   "src": "80675d08",
+   "it": "Collana lunga con charm"
+  },
+  {
+   "off": 17912,
+   "len": 25,
+   "src": "c4b858f5",
+   "it": "Ciondolo pietra colorata"
+  },
+  {
+   "off": 17956,
+   "len": 25,
+   "src": "3f8e6a85",
+   "it": "Collana con maxi motivo"
+  },
+  {
+   "off": 18000,
+   "len": 25,
+   "src": "d59b91c4",
+   "it": "Collana con stella"
+  },
+  {
+   "off": 18044,
+   "len": 25,
+   "src": "55604b61",
+   "it": "Ciondolo con piuma"
+  },
+  {
+   "off": 18088,
+   "len": 25,
+   "src": "bea51f46",
+   "it": "Collana di perle 4 fili"
+  },
+  {
+   "off": 18132,
+   "len": 25,
+   "src": "aa3376ae",
+   "it": "Collana femminile 3 fili"
+  },
+  {
+   "off": 18176,
+   "len": 25,
+   "src": "10e56462",
+   "it": "Collana con una gemma"
+  },
+  {
+   "off": 18220,
+   "len": 25,
+   "src": "ed70583e",
+   "it": "Girocollo di perle"
+  },
+  {
+   "off": 18264,
+   "len": 25,
+   "src": "a963b7d3",
+   "it": "Collana a goccia"
+  },
+  {
+   "off": 18308,
+   "len": 25,
+   "src": "43a61660",
+   "it": "Ciondolo con stemma"
+  },
+  {
+   "off": 18352,
+   "len": 25,
+   "src": "c1ed4c06",
+   "it": "Collana lunga di perle"
+  },
+  {
+   "off": 18396,
+   "len": 25,
+   "src": "46007b32",
+   "it": "Guanti in pizzo"
+  },
+  {
+   "off": 18440,
+   "len": 25,
+   "src": "eb0ff2a9",
+   "it": "Guanti lunghi in raso"
+  },
+  {
+   "off": 18484,
+   "len": 25,
+   "src": "1d1dd84c",
+   "it": "Sottoveste semplice"
+  },
+  {
+   "off": 18528,
+   "len": 25,
+   "src": "28f3ce69",
+   "it": "Sottoveste orlo a righe"
+  },
+  {
+   "off": 18572,
+   "len": 25,
+   "src": "52e6683e",
+   "it": "Sottoveste a fiori"
+  },
+  {
+   "off": 18616,
+   "len": 25,
+   "src": "9e28c250",
+   "it": "Sottoveste in raso"
+  },
+  {
+   "off": 18660,
+   "len": 25,
+   "src": "2ad6413e",
+   "it": "Sottoveste acquerello"
+  },
+  {
+   "off": 18704,
+   "len": 25,
+   "src": "6486bf76",
+   "it": "Sottoveste etnica"
+  },
+  {
+   "off": 18748,
+   "len": 25,
+   "src": "53074fa0",
+   "it": "Sottoveste lunga"
+  },
+  {
+   "off": 18792,
+   "len": 25,
+   "src": "46e7b430",
+   "it": "Vestito lungo a foglie"
+  },
+  {
+   "off": 18836,
+   "len": 25,
+   "src": "153c9616",
+   "it": "Vestito lungo acquerello"
+  },
+  {
+   "off": 18880,
+   "len": 25,
+   "src": "52753a69",
+   "it": "Vestito lungo etnico"
+  },
+  {
+   "off": 18924,
+   "len": 25,
+   "src": "0a190c84",
+   "it": "Vestito M/corte scollo U"
+  },
+  {
+   "off": 18968,
+   "len": 25,
+   "src": "0618ad2e",
+   "it": "Vestito in pizzo M/C"
+  },
+  {
+   "off": 19012,
+   "len": 25,
+   "src": "8ad174a4",
+   "it": "Vestito M/C a fiori"
+  },
+  {
+   "off": 19056,
+   "len": 25,
+   "src": "b99a0c15",
+   "it": "Vestito M/L semplice"
+  },
+  {
+   "off": 19100,
+   "len": 25,
+   "src": "99198abe",
+   "it": "Abito in maglia scollo U"
+  },
+  {
+   "off": 19144,
+   "len": 25,
+   "src": "c92e8bb3",
+   "it": "Chemisier classico"
+  },
+  {
+   "off": 19188,
+   "len": 25,
+   "src": "dda7b7bb",
+   "it": "Chemisier a quadri"
+  },
+  {
+   "off": 19232,
+   "len": 25,
+   "src": "7e34c3d5",
+   "it": "Vestito dolcevita"
+  },
+  {
+   "off": 19276,
+   "len": 25,
+   "src": "f14ba4be",
+   "it": "Abito maglia e cintura"
+  },
+  {
+   "off": 19320,
+   "len": 25,
+   "src": "d8b16228",
+   "it": "Vestito arazzo M/L"
+  },
+  {
+   "off": 19364,
+   "len": 25,
+   "src": "3b4123c3",
+   "it": "Tubino aderente semplice"
+  },
+  {
+   "off": 19408,
+   "len": 25,
+   "src": "86190b4f",
+   "it": "Tubino a fiori"
+  },
+  {
+   "off": 19452,
+   "len": 25,
+   "src": "c64db7e7",
+   "it": "Vestito smanicato"
+  },
+  {
+   "off": 19496,
+   "len": 25,
+   "src": "693f7ab9",
+   "it": "Vestito inserti in pizzo"
+  },
+  {
+   "off": 19540,
+   "len": 25,
+   "src": "f87c5434",
+   "it": "Smanicato acquerello"
+  },
+  {
+   "off": 19584,
+   "len": 25,
+   "src": "bd9c340e",
+   "it": "Vestito a balze a righe"
+  },
+  {
+   "off": 19628,
+   "len": 25,
+   "src": "d0ae2861",
+   "it": "Smanicato con volant"
+  },
+  {
+   "off": 19672,
+   "len": 25,
+   "src": "cd375995",
+   "it": "Vestito lungo smanicato"
+  },
+  {
+   "off": 19716,
+   "len": 25,
+   "src": "8f99db69",
+   "it": "Abito lungo etnico"
+  },
+  {
+   "off": 19760,
+   "len": 25,
+   "src": "222a9e2a",
+   "it": "Vestito maniche a sbuffo"
+  },
+  {
+   "off": 19804,
+   "len": 25,
+   "src": "d059103f",
+   "it": "Vestito pizzo e cintura"
+  },
+  {
+   "off": 19848,
+   "len": 25,
+   "src": "52d914d3",
+   "it": "Abito di cotone a strati"
+  },
+  {
+   "off": 19892,
+   "len": 25,
+   "src": "7f09e32d",
+   "it": "Vestito cintura a fiocco"
+  },
+  {
+   "off": 19936,
+   "len": 25,
+   "src": "eda60c5a",
+   "it": "Vestito sbuffo a fiori"
+  },
+  {
+   "off": 19980,
+   "len": 25,
+   "src": "3e00845d",
+   "it": "Vestito sbuffo a pois"
+  },
+  {
+   "off": 20024,
+   "len": 25,
+   "src": "dd627c50",
+   "it": "Vestito sbuffo e volant"
+  },
+  {
+   "off": 20068,
+   "len": 25,
+   "src": "e62aa803",
+   "it": "Abito in maglia classico"
+  },
+  {
+   "off": 20112,
+   "len": 25,
+   "src": "90169bc1",
+   "it": "Sottoveste al ginocchio"
+  },
+  {
+   "off": 20156,
+   "len": 25,
+   "src": "528ff532",
+   "it": "Sottoveste in pizzo"
+  },
+  {
+   "off": 20200,
+   "len": 25,
+   "src": "03c41156",
+   "it": "Vestito M/L scollo ampio"
+  },
+  {
+   "off": 20244,
+   "len": 25,
+   "src": "7ce642c3",
+   "it": "Vestito drappeggio cinta"
+  },
+  {
+   "off": 20288,
+   "len": 25,
+   "src": "ffd44c74",
+   "it": "Vestito M/L scollo a V"
+  },
+  {
+   "off": 20332,
+   "len": 25,
+   "src": "4b20dad6",
+   "it": "Vestito M/L a fiorellini"
+  },
+  {
+   "off": 20376,
+   "len": 25,
+   "src": "c44fba4a",
+   "it": "Vestito di seta plissé"
+  },
+  {
+   "off": 20420,
+   "len": 25,
+   "src": "615f51cc",
+   "it": "Abito velluto ricamato"
+  },
+  {
+   "off": 20464,
+   "len": 25,
+   "src": "5a6f7d82",
+   "it": "Vestito manica ad aletta"
+  },
+  {
+   "off": 20508,
+   "len": 25,
+   "src": "9b7080e0",
+   "it": "Abito chiffon ricamato"
+  },
+  {
+   "off": 20552,
+   "len": 25,
+   "src": "f9d2fb78",
+   "it": "Abito cotone fiorellini"
+  },
+  {
+   "off": 20596,
+   "len": 25,
+   "src": "5455593a",
+   "it": "Vestito geometrico"
+  },
+  {
+   "off": 20640,
+   "len": 25,
+   "src": "ebd5bd8c",
+   "it": "Miniabito a fascia"
+  },
+  {
+   "off": 20684,
+   "len": 25,
+   "src": "18634f8f",
+   "it": "Vestito a balze di jeans"
+  },
+  {
+   "off": 20728,
+   "len": 25,
+   "src": "d09b7ce1",
+   "it": "Miniabito leopardato"
+  },
+  {
+   "off": 20772,
+   "len": 25,
+   "src": "35fe2afa",
+   "it": "Abito a fascia a righe"
+  },
+  {
+   "off": 20816,
+   "len": 25,
+   "src": "a4380786",
+   "it": "Abito lungo a fascia"
+  },
+  {
+   "off": 20860,
+   "len": 25,
+   "src": "072dca93",
+   "it": "Abito a fascia in cotone"
+  },
+  {
+   "off": 20904,
+   "len": 25,
+   "src": "4bca697f",
+   "it": "Lungo a fascia e volant"
+  },
+  {
+   "off": 20948,
+   "len": 25,
+   "src": "9a42a5c8",
+   "it": "Lungo in chiffon a fiori"
+  },
+  {
+   "off": 20992,
+   "len": 25,
+   "src": "027d9bac",
+   "it": "Miniabito all'americana"
+  },
+  {
+   "off": 21036,
+   "len": 25,
+   "src": "238360c8",
+   "it": "Miniabito resort"
+  },
+  {
+   "off": 21080,
+   "len": 25,
+   "src": "ac986136",
+   "it": "Abito chiffon e perline"
+  },
+  {
+   "off": 21124,
+   "len": 25,
+   "src": "2b020fa0",
+   "it": "Miniabito monospalla"
+  },
+  {
+   "off": 21168,
+   "len": 25,
+   "src": "ad21a34d",
+   "it": "Miniabito arabescato"
+  },
+  {
+   "off": 21212,
+   "len": 25,
+   "src": "23388abf",
+   "it": "Vestito monospalla"
+  },
+  {
+   "off": 21256,
+   "len": 25,
+   "src": "85ff3157",
+   "it": "Monospalla a fiori"
+  },
+  {
+   "off": 21300,
+   "len": 25,
+   "src": "a09100b1",
+   "it": "Tubino metallizzato"
+  },
+  {
+   "off": 21344,
+   "len": 25,
+   "src": "1379c6f0",
+   "it": "Vestito 3/4 scollo ampio"
+  },
+  {
+   "off": 21388,
+   "len": 25,
+   "src": "f4766181",
+   "it": "Vestito 3/4 a pois"
+  },
+  {
+   "off": 21432,
+   "len": 25,
+   "src": "48133d2b",
+   "it": "Vestito dalmata"
+  },
+  {
+   "off": 21476,
+   "len": 25,
+   "src": "88e119f2",
+   "it": "Miniabito scollo a V"
+  },
+  {
+   "off": 21520,
+   "len": 25,
+   "src": "bc4ee6a9",
+   "it": "Miniabito righe oblique"
+  },
+  {
+   "off": 21564,
+   "len": 25,
+   "src": "897f1497",
+   "it": "Miniabito con fiocco"
+  },
+  {
+   "off": 21608,
+   "len": 25,
+   "src": "0d599642",
+   "it": "Vestito M/C scollo a V"
+  },
+  {
+   "off": 21652,
+   "len": 25,
+   "src": "cf81dff2",
+   "it": "Vestito M/C con cintura"
+  },
+  {
+   "off": 21696,
+   "len": 25,
+   "src": "1c2d2fe2",
+   "it": "Divisa clinica Hori"
+  },
+  {
+   "off": 21740,
+   "len": 25,
+   "src": "d17aa34c",
+   "it": "Chemisier collo tondo"
+  },
+  {
+   "off": 21784,
+   "len": 25,
+   "src": "e09784d3",
+   "it": "Chemisier con volant"
+  },
+  {
+   "off": 21828,
+   "len": 25,
+   "src": "2b2ba7af",
+   "it": "Vestito busto metallico"
+  },
+  {
+   "off": 21872,
+   "len": 25,
+   "src": "8019c4ac",
+   "it": "Vestito corsage colorato"
+  },
+  {
+   "off": 21916,
+   "len": 25,
+   "src": "c4d7eb7e",
+   "it": "Vestito pizzo bicolore"
+  },
+  {
+   "off": 21960,
+   "len": 25,
+   "src": "10d5af62",
+   "it": "Vestito spalline in raso"
+  },
+  {
+   "off": 22004,
+   "len": 25,
+   "src": "f5410bc4",
+   "it": "Vestito con strass"
+  },
+  {
+   "off": 22048,
+   "len": 25,
+   "src": "fc6aef65",
+   "it": "Vestito raso e volant"
+  },
+  {
+   "off": 22092,
+   "len": 25,
+   "src": "1b3baa58",
+   "it": "Vestito di paillettes"
+  },
+  {
+   "off": 22136,
+   "len": 25,
+   "src": "e0695cbf",
+   "it": "Lungo lamé con frange"
+  },
+  {
+   "off": 22180,
+   "len": 25,
+   "src": "6177dd90",
+   "it": "Abito da principessa"
+  },
+  {
+   "off": 22224,
+   "len": 25,
+   "src": "fdcd169e",
+   "it": "Abito da sogno ricamato"
+  },
+  {
+   "off": 22268,
+   "len": 25,
+   "src": "af31fb47",
+   "it": "Abito Gorgeous"
+  },
+  {
+   "off": 22312,
+   "len": 25,
+   "src": "2d326cf1",
+   "it": "Abito con motivo rugosa"
+  },
+  {
+   "off": 22356,
+   "len": 25,
+   "src": "10cd0199",
+   "it": "Miniabito a balze"
+  },
+  {
+   "off": 22400,
+   "len": 25,
+   "src": "8c621aea",
+   "it": "Miniabito in tulle"
+  },
+  {
+   "off": 22444,
+   "len": 25,
+   "src": "b27ada29",
+   "it": "Miniabito di paillettes"
+  },
+  {
+   "off": 22488,
+   "len": 25,
+   "src": "ed1634ce",
+   "it": "Abito gioiello con pizzo"
+  },
+  {
+   "off": 22532,
+   "len": 25,
+   "src": "0a82e192",
+   "it": "Miniabito di seta plissé"
+  },
+  {
+   "off": 22576,
+   "len": 25,
+   "src": "f3ca84a9",
+   "it": "Abito seta con gioiello"
+  },
+  {
+   "off": 22620,
+   "len": 25,
+   "src": "7d9947e1",
+   "it": "Abito lungo con perline"
+  },
+  {
+   "off": 22664,
+   "len": 25,
+   "src": "55071667",
+   "it": "Abito lungo decorato"
+  },
+  {
+   "off": 22708,
+   "len": 25,
+   "src": "667ad580",
+   "it": "Sirena con volant"
+  },
+  {
+   "off": 22752,
+   "len": 25,
+   "src": "09b50608",
+   "it": "Vestito sottile a fiori"
+  },
+  {
+   "off": 22796,
+   "len": 25,
+   "src": "81780ffd",
+   "it": "Abito lungo drappeggiato"
+  },
+  {
+   "off": 22840,
+   "len": 25,
+   "src": "7c7d2ca4",
+   "it": "Miniabito leopardato"
+  },
+  {
+   "off": 22884,
+   "len": 25,
+   "src": "3f83a7a9",
+   "it": "Vestito corsage a fiori"
+  },
+  {
+   "off": 22928,
+   "len": 25,
+   "src": "c810019e",
+   "it": "Abito chiffon e bustier"
+  },
+  {
+   "off": 22972,
+   "len": 25,
+   "src": "94fa1f6b",
+   "it": "Miniabito fiocco di neve"
+  },
+  {
+   "off": 23016,
+   "len": 25,
+   "src": "e895e051",
+   "it": "Miniabito semplice"
+  },
+  {
+   "off": 23060,
+   "len": 25,
+   "src": "720790c9",
+   "it": "Miniabito in pizzo"
+  },
+  {
+   "off": 23104,
+   "len": 25,
+   "src": "4c8d756e",
+   "it": "Vestito perline e fiocco"
+  },
+  {
+   "off": 23148,
+   "len": 25,
+   "src": "98fbc678",
+   "it": "Abito gothic lolita"
+  },
+  {
+   "off": 23192,
+   "len": 25,
+   "src": "0a8c623a",
+   "it": "Salopette corta"
+  },
+  {
+   "off": 23236,
+   "len": 25,
+   "src": "f796c339",
+   "it": "Salopette gessata"
+  },
+  {
+   "off": 23280,
+   "len": 25,
+   "src": "f420859e",
+   "it": "Salopette con volant"
+  },
+  {
+   "off": 23324,
+   "len": 25,
+   "src": "4b2006f6",
+   "it": "Salopette orientale"
+  },
+  {
+   "off": 23368,
+   "len": 25,
+   "src": "8359cae5",
+   "it": "Salopette di seta soft"
+  },
+  {
+   "off": 23412,
+   "len": 25,
+   "src": "a0d49902",
+   "it": "Salopette lunga semplice"
+  },
+  {
+   "off": 23456,
+   "len": 25,
+   "src": "c81c0e19",
+   "it": "Salopette lunga cotone"
+  },
+  {
+   "off": 23500,
+   "len": 25,
+   "src": "9bdb87ae",
+   "it": "Salopette 3/4 a canotta"
+  },
+  {
+   "off": 23544,
+   "len": 25,
+   "src": "63da04e6",
+   "it": "Salopette fiocco in vita"
+  },
+  {
+   "off": 23588,
+   "len": 25,
+   "src": "cd9d7893",
+   "it": "Salopette 3/4 in seta"
+  },
+  {
+   "off": 23632,
+   "len": 25,
+   "src": "6ee3241f",
+   "it": "Salopette busto in pizzo"
+  },
+  {
+   "off": 23676,
+   "len": 25,
+   "src": "e5165939",
+   "it": "Salopette Gorgeous lamé"
+  },
+  {
+   "off": 23720,
+   "len": 25,
+   "src": "7a958f04",
+   "it": "Occhiali in plastica"
+  },
+  {
+   "off": 23764,
+   "len": 25,
+   "src": "40829c64",
+   "it": "Maxi occhiali da sole"
+  },
+  {
+   "off": 23808,
+   "len": 25,
+   "src": "d22ff18a",
+   "it": "Orecchini a cerchio"
+  },
+  {
+   "off": 23852,
+   "len": 25,
+   "src": "2495aa1e",
+   "it": "Orecchini curvi"
+  },
+  {
+   "off": 23896,
+   "len": 25,
+   "src": "d2125f28",
+   "it": "Orecchini eleganti"
+  },
+  {
+   "off": 23940,
+   "len": 25,
+   "src": "12ea87e5",
+   "it": "Paraorecchie"
+  },
+  {
+   "off": 23984,
+   "len": 25,
+   "src": "b90402b9",
+   "it": "Bermuda"
+  },
+  {
+   "off": 24028,
+   "len": 25,
+   "src": "0b541a31",
+   "it": "Vestito a rose"
+  },
+  {
+   "off": 24072,
+   "len": 25,
+   "src": "08599106",
+   "it": "Cappellino da festa"
+  },
+  {
+   "off": 24116,
+   "len": 25,
+   "src": "0d0d3664",
+   "it": "Maschera da festa"
+  },
+  {
+   "off": 24160,
+   "len": 25,
+   "src": "845ebf3e",
+   "it": "Sneakers casual"
+  },
+  {
+   "off": 24204,
+   "len": 25,
+   "src": "210101c3",
+   "it": "Girocollo a un filo"
+  },
+  {
+   "off": 24248,
+   "len": 25,
+   "src": "4b01b27e",
+   "it": "Girocollo a due fili"
+  },
+  {
+   "off": 24292,
+   "len": 25,
+   "src": "694600e9",
+   "it": "T-shirt di Jin"
+  },
+  {
+   "off": 24336,
+   "len": 25,
+   "src": "6f2f92f3",
+   "it": "Orecchini di perle"
+  },
+  {
+   "off": 24380,
+   "len": 25,
+   "src": "d6737e76",
+   "it": "Abito a sirena con rose"
+  },
+  {
+   "off": 24424,
+   "len": 25,
+   "src": "e4cc1bc6",
+   "it": "Spille con fiocco"
+  },
+  {
+   "off": 24468,
+   "len": 25,
+   "src": "60b9a168",
+   "it": "Camicetta di Bobby"
+  },
+  {
+   "off": 24512,
+   "len": 25,
+   "src": "b1e5afd8",
+   "it": "Giacca di Bobby"
+  },
+  {
+   "off": 24556,
+   "len": 25,
+   "src": "c015e8c8",
+   "it": "Pantaloni di Bobby"
+  },
+  {
+   "off": 24600,
+   "len": 25,
+   "src": "2a4f5cc6",
+   "it": "Cappello di Bobby"
+  }
+ ]
+}

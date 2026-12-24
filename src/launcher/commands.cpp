@@ -20,7 +20,10 @@ std::vector<std::string> command_argv(const Command& c, const LauncherPaths& p) 
                 "--data", path_to_utf8(p.data),
             };
 
-            if (c.variant == "en") argv.push_back("--english");
+            if (c.variant != "jp") {
+                argv.push_back("--language");
+                argv.push_back(c.variant);
+            }
 
             argv.push_back("--cancel-on-stdin-eof");
             return argv;

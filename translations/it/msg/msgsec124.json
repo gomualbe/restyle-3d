@@ -1,0 +1,505 @@
+{
+ "file": "msgsec124.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "4fd670b1",
+   "it": "Controllo evento romantico_Jin{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "4fd670b1",
+   "it": "Controllo evento romantico_Jin{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "dd5d90b9",
+   "it": "Controllo evento romantico_Eve{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "bd245848",
+   "it": "Controllo evento romantico_Akira{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "4fd670b1",
+   "it": "Controllo evento romantico_Jin{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "4fd670b1",
+   "it": "Controllo evento romantico_Jin{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "4fd670b1",
+   "it": "Controllo evento romantico_Jin{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "ecc26811",
+   "it": "Controllo evento romantico_Promo cafè{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "7650ad6f",
+   "it": "Verifica evento{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "ded442e7",
+   "it": "La versione di prova si ferma\nqui.{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "87f92f48",
+   "it": "Grazie mille per aver\ngiocato fino in fondo.{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "66a9507e",
+   "it": "Cap 2{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "10a9486b",
+   "it": "Buongiorno, %s.\nFelice che ora\nlavori al livello 2!{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "e8e7e021",
+   "it": "Adesso puntiamo dritto\nal {1B}C9Premio Argento{1B}C1{1B}h0022.{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "f73e49d7",
+   "it": "Per arrivare prima devi\nvendere oltre 100 milioni.{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "fbe83162",
+   "it": "Non sarà facile, ma\nsono sicura che ce la fai.{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "2469cc99",
+   "it": "{1B}UObiettivo annuale{1B}u\nfissato a 100 milioni di yen.{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "11172e08",
+   "it": "Inoltre, al livello 2 la\n{1B}C9Promozione{1B}C1{1B}h0071 costa di più.\nFai attenzione quando la usi.{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "53eea53f",
+   "it": "D'ora in poi agisci\ncon attenzione.{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "31f109f8",
+   "it": "Quando il negozio sale di\nlivello, la {1B}C9Promozione{1B}C1{1B}h0071\ncosta di più.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "4f596ccc",
+   "it": "Diamo il massimo anche in\nquesto periodo. A presto!{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "9671b4ee",
+   "it": "Cap 3{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "5c4dd5f5",
+   "it": "Oh, davvero?\nYumiko è venuta in negozio?{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "3c13080d",
+   "it": "Forse ha finalmente\nriconosciuto %s?{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "d25f19c8",
+   "it": "Ehi, %s.\nBrava, sei al livello 3.{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "059a43a0",
+   "it": "Arisa era così impegnata\nche a volte non dormiva.\nOra le rivali saranno più dure.{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "05150ad7",
+   "it": "E al Livello 3 l'obiettivo\ndi vendite è di 150 milioni di yen.{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "a6971997",
+   "it": "Sarà una sfida {1B}C9feroce{1B}C1{1B}h0290\ncome non se ne sono viste...{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "93ac86ca",
+   "it": "Sei cresciuta molto,\nandrà tutto bene.\nAnche io tiferò per te.{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "ad33415d",
+   "it": "{1B}UObiettivo\nannuo{1B}u impostato\na {1B}U150 milioni{1B}u.{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "07f33ae5",
+   "it": "Sì, salendo di livello anche\nla {1B}C9Promozione{1B}C1{1B}h0071\ndiventa più difficile.{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "953703a6",
+   "it": "D'ora in poi pensa bene\nagli effetti prima di agire.{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "fcea0eb6",
+   "it": "Alcune {1B}C9Promozioni{1B}C6{1B}h0071\nora hanno effetti variabili.{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "e95866e7",
+   "it": "Cap 4{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "60264d6f",
+   "it": "Buongiorno, %s{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "85ac3b5b",
+   "it": "Ora sfiderai il Livello 4,\nche tutti nel mondo della moda\nsognano di raggiungere.{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "7b4187c6",
+   "it": "...Mi sto agitando\nanch'io per te...{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "4f4083c4",
+   "it": "Come sei cresciuta,\nche stupore... Ti sei\nimpegnata tanto, %s.{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "c306c4b5",
+   "it": "Quest'anno è il livello 4,\nma le rivali sono forti.{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "ab2ef3aa",
+   "it": "Obiettivo: 200\nmilioni. È alto, ma\nvale la sfida.{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "b966abf0",
+   "it": "Perciò rendiamo quest'anno\nun anno indimenticabile...\nFacciamo del nostro meglio!{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "13d68e5e",
+   "it": "{1B}UObiettivo annuale{1B}u\nfissato a 200 milioni di yen.{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "dfeddbab",
+   "it": "Lezione 1{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "b0f5c860",
+   "it": "Sedetevi. Si\ninizia la lezione.{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "c721d115",
+   "it": "Buongiorno\na tutti.{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "e23f462e",
+   "it": "Sono David Fleming,\ninsegno questa materia.{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "5c47f10c",
+   "it": "Un prof straniero!{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "979a3673",
+   "it": "Con l'inglese sono\nnegata. Spiega in\ngiapponese?{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "78374daa",
+   "it": "Fate silenzio.\nVoi avete tempo da perdere,\nio no.{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "bca7b02a",
+   "it": "Per prima cosa:\nnel business di oggi...{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "3b1cae3c",
+   "it": "Senza una {1B}C9visione{1B}C1{1B}h0143\nglobale, non c'è crescita.{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "3f11c5ba",
+   "it": "Se non padroneggiate\nl'inglese, farete fatica\nanche a cercare online.{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "9b09e307",
+   "it": "Il mondo vi lascerà\nindietro.{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "dfe9dabe",
+   "it": "Spero che da oggi\namerete l'inglese\ncome me.{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "e080697f",
+   "it": "Buona fortuna!{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "c2b6153b",
+   "it": "Obiettivi e tempo\nsono sempre collegati.{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "7841a98d",
+   "it": "Per raggiungere i tuoi\nobiettivi, non puoi\nperdere un secondo.{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "1d49eeef",
+   "it": "Capito?{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "d30416fd",
+   "it": "La classe\nsi zittì.{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "de2dfa19",
+   "it": "Bene. Sei una\nstudentessa attenta.\nMeno male.{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "88545ea1",
+   "it": "...Anche se non credo\nche gestirete presto\nun'attività.{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "299e95df",
+   "it": "Ho sentito che una di voi\ngestisce un negozio. Chi è?{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "520fa185",
+   "it": "Sono io.{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "34c1a532",
+   "it": "Meglio tacere...{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "bd33221d",
+   "it": "Nessuna alzò la mano.\nDopo aver fissato a lungo\nla classe in silenzio...{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "8c0a6d5f",
+   "it": "Fleming lesse piano\nil registro.{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "28014fd1",
+   "it": "Alzai lo sguardo senza\npensare e incrociai Fleming.{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "c5c3306a",
+   "it": "Tu?{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "99b11ee8",
+   "it": "Oh, se conosci bene la\n{1B}C9Gestione{1B}C1{1B}h0144,{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "a9c5ef95",
+   "it": "non serve sprecare qui\ntempo e retta.{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "5fd0cc18",
+   "it": "Allora, l'inglese\ncome lingua mondiale?{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "57f2ad27",
+   "it": "Sto studiando.{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "3823ce24",
+   "it": "Bene. {1B}C9Roma non fu fatta{1B}C1{1B}h0145\nin un giorno.{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "c78e2053",
+   "it": "Voglio studiare.{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "69ee79db",
+   "it": "Per quanto ancora ci pensi?\nMettiti subito al lavoro.\n{1B}C9Non sprecare un attimo{1B}C1{1B}h0146{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "629025ea",
+   "it": "La luce è sole, l'ombra è luna.\nIl tempo non ti aspetta.{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "4351fa88",
+   "it": "Parlo già inglese.{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "f960c915",
+   "it": "Allora dedica quel tempo\nal lavoro, punta sui tuoi\npunti forti e arriverai in cima.{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "f377b3d9",
+   "it": "Allora, titolare,\nho una domanda.{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "ab091a59",
+   "it": "Qual è il {1B}C9concept{1B}C1{1B}h0147\ndel tuo negozio?{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "9b9a18b6",
+   "it": "Quella domanda mi spiazzò\ne inclinai la testa.{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "4da47e00",
+   "it": "{1B}C9Concept{1B}C1{1B}h0147?\nNon sai rispondere?{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "b8b3ecc3",
+   "it": "Senza {1B}C9Concept{1B}C1{1B}h0147,\nil negozio non regge.{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "5c6d6e38",
+   "it": "Se non sai rispondere ora,\nsarà il compito per\nla prossima lezione.{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "7040a415",
+   "it": "Iniziamo la lezione.{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "4e7d0dac",
+   "it": "{1B}C9Concetto{1B}C1{1B}h0147?\nCos'è un concetto?{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "5fbfede1",
+   "it": "Il prof è figo,\nma questa lezione\nsembra dura, eh?{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "327d7a0a",
+   "it": "Sono Naomi\nYamashita!{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "c6d10eb2",
+   "it": "Fine dell'amore di Rick 1{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "d6d8e340",
+   "it": "Sede del {1B}C9Business Award{1B}C6{1B}h0002--{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "91abcd30",
+   "it": "Fine dell'amore di Jin{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "d6d8e340",
+   "it": "Sede del {1B}C9Business Award{1B}C6{1B}h0002--{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "6811ffa7",
+   "it": "Fine dell'amore di Leo 1{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "d6d8e340",
+   "it": "Sede del {1B}C9Business Award{1B}C6{1B}h0002--{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "2171110b",
+   "it": "Fine dell'amore di Leo 2{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "d6d8e340",
+   "it": "Sede del {1B}C9Business Award{1B}C6{1B}h0002--{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "0550a206",
+   "it": "Fine dell'amore di Yves 1{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "d6d8e340",
+   "it": "Sede del {1B}C9Business Award{1B}C6{1B}h0002--{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "731bdf61",
+   "it": "Fine dell'amore di Yves 2{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "d6d8e340",
+   "it": "Sede del {1B}C9Business Award{1B}C6{1B}h0002--{05}{05}{05}"
+  }
+ ]
+}

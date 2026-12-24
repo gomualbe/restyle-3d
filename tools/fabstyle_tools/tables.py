@@ -5,6 +5,8 @@ translation names each field by its offset and size; the English replaces the te
 """
 import hashlib
 
+from . import lang
+
 FILL = 0xFD
 
 
@@ -26,6 +28,14 @@ def src_hash(text: bytes) -> str:
     return hashlib.sha1(text).hexdigest()[:8]
 
 
+def narrow(text: str, off: int) -> bytes:
+    """The bytes of a translated text; TableError when the game's narrow letters cannot show it."""
+    try:
+        return lang.narrow(text).encode("ascii")
+    except ValueError as e:
+        raise TableError(f"field {off:#x} is not plain ASCII: {e}") from e
+
+
 def apply(raw: bytes, fields: list[dict], fill: int = FILL) -> bytes:
     """raw with each {"off", "len", "src", "en"} field written in; TableError when one does not fit."""
     out = bytearray(raw)
@@ -33,9 +43,7 @@ def apply(raw: bytes, fields: list[dict], fill: int = FILL) -> bytes:
         off, size = f["off"], f["len"]
         if src_hash(field_text(raw, off, size)) != f["src"]:
             raise TableError(f"field {off:#x} differs from the text it was translated from")
-        if not f["en"].isascii():
-            raise TableError(f"field {off:#x} is not plain ASCII")
-        data = f["en"].encode("ascii") + b"\0"
+        data = narrow(f["en"], off) + b"\0"
         if len(data) > size:
             raise TableError(f"field {off:#x} is over {size - 1} characters")
         out[off:off + size] = data + bytes([fill]) * (size - len(data))

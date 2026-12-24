@@ -1,0 +1,25 @@
+{
+ "file": "msgsec053.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "64ee076e",
+   "it": "Scorte basse rispetto\nall'obiettivo. Riordinare?{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "d356d618",
+   "it": "Sei senza scorte.\nRiordinare ora?{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "49e1f751",
+   "it": "Hai raggiunto l'obiettivo,\nma riordini adesso?{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "6bb0f251",
+   "it": "I soldi in alto a destra\n durante WORK TIME sono\nil budget del negozio{05}{05}{05}"
+  }
+ ]
+}

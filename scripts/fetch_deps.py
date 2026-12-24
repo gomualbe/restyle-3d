@@ -2,7 +2,7 @@
 
 Usage: .venv/Scripts/python -I scripts/fetch_deps.py [--only name,...] [--platform P] [--dest DIR]
 
-An artifact's "platform" is "windows" (the default), "macos-arm64" or "any"; --platform (default:
+An artifact's "platform" is "windows" (the default), "macos-arm64", "linux-x64" or "any"; --platform (default:
 this machine) fetches that platform's artifacts plus the "any" ones.
 
 Each artifact is downloaded to a .part file, verified against its pinned SHA-256, extracted
@@ -211,7 +211,7 @@ def load_entries() -> list:
 
 
 def host_platform() -> str:
-    return "macos-arm64" if sys.platform == "darwin" else "windows"
+    return {"darwin": "macos-arm64", "linux": "linux-x64"}.get(sys.platform, "windows")
 
 
 def for_platform(entries: list, platform: str) -> list:
@@ -221,7 +221,7 @@ def for_platform(entries: list, platform: str) -> list:
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--only", default="", help="comma-separated artifact names")
-    ap.add_argument("--platform", default=host_platform(), choices=["windows", "macos-arm64"])
+    ap.add_argument("--platform", default=host_platform(), choices=["windows", "macos-arm64", "linux-x64"])
     ap.add_argument("--dest", default=str(REPO / "third_party"))
     args = ap.parse_args(argv)
 

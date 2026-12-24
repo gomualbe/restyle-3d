@@ -17,7 +17,7 @@ def ok_dump(monkeypatch):
     """Accept every dump so tests never touch a real ROM."""
     monkeypatch.setattr(extract, "check_dump", lambda rom: None)
     calls = []
-    monkeypatch.setattr(english, "build", lambda rom, tr, mods, emit: calls.append((rom, tr, mods)))
+    monkeypatch.setattr(english, "build", lambda rom, tr, mods, emit, language: calls.append((rom, tr, mods)))
     return calls
 
 
@@ -94,7 +94,7 @@ def test_prepare_english_mismatch_exits_1_without_marker(tmp_path, ok_dump, caps
     (tmp_path / "d").mkdir(parents=True)
     (tmp_path / "d" / build.PREPARED).write_text("en\n", encoding="utf-8")
 
-    def boom(rom, tr, mods, emit):
+    def boom(rom, tr, mods, emit, language):
         raise english.EnglishError("a.dat string 3 differs from the text it was translated from")
 
     monkeypatch.setattr(english, "build", boom)

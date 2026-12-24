@@ -31,7 +31,7 @@ const EnumName<ScreenLayout> kLayouts[] = {
 const EnumName<Filter> kFilters[] = {{Filter::Nearest, "nearest"}, {Filter::Linear, "linear"}};
 const EnumName<ButtonLayout> kButtonLayouts[] = {
     {ButtonLayout::Positional, "positional"}, {ButtonLayout::ByName, "by_name"}};
-const EnumName<GameVariant> kVariants[] = {{GameVariant::En, "en"}, {GameVariant::Jp, "jp"}};
+const EnumName<GameVariant> kVariants[] = {{GameVariant::En, "en"}, {GameVariant::It, "it"}, {GameVariant::Jp, "jp"}};
 
 template <class E, std::size_t N>
 const char* enum_name(const EnumName<E> (&tab)[N], E v) {

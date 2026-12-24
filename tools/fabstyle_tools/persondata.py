@@ -5,6 +5,8 @@ title field (33 bytes) follows it. Each field holds a Shift-JIS string, a 0 byte
 """
 import hashlib
 
+from . import lang
+
 FIRST = 0x80
 STRIDE = 0xB0
 NAME_LEN = 13
@@ -46,7 +48,10 @@ def apply(raw: bytes, fields: list[dict]) -> bytes:
             raise PersonError(f"{f['off']} is past the end of the file")
         if src_hash(field_text(raw, off)) != f["src"]:
             raise PersonError(f"{f['off']} does not hold the text this translation was made for")
-        en = f["en"].encode("ascii")
+        try:
+            en = lang.narrow(f["en"]).encode("ascii")
+        except ValueError as e:
+            raise PersonError(f"{f['off']} is not plain ASCII: {e}") from e
         if len(en) >= size or b"\0" in en:
             raise PersonError(f"{f['off']}: {f['en']!r} is longer than {size - 1} characters")
         out[off:off + size] = en + b"\0" + bytes([FILL]) * (size - len(en) - 1)

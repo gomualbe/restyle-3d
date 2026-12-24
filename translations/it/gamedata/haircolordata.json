@@ -1,0 +1,239 @@
+{
+ "file": "haircolordata.bin",
+ "fields": [
+  {
+   "off": 4,
+   "len": 25,
+   "src": "13400864",
+   "it": "Beige latte"
+  },
+  {
+   "off": 42,
+   "len": 25,
+   "src": "cc567eef",
+   "it": "Tè al latte"
+  },
+  {
+   "off": 80,
+   "len": 25,
+   "src": "408952c8",
+   "it": "Nocciola"
+  },
+  {
+   "off": 118,
+   "len": 25,
+   "src": "6bdcae5a",
+   "it": "Castano cenere"
+  },
+  {
+   "off": 156,
+   "len": 25,
+   "src": "f51a748d",
+   "it": "Castano moka"
+  },
+  {
+   "off": 194,
+   "len": 25,
+   "src": "6784530b",
+   "it": "Caffè espresso"
+  },
+  {
+   "off": 232,
+   "len": 25,
+   "src": "a7c7a990",
+   "it": "Giallo canarino"
+  },
+  {
+   "off": 270,
+   "len": 25,
+   "src": "664cd89f",
+   "it": "Giallo intenso"
+  },
+  {
+   "off": 308,
+   "len": 25,
+   "src": "36fbfa5d",
+   "it": "Miele"
+  },
+  {
+   "off": 346,
+   "len": 25,
+   "src": "c1d86d71",
+   "it": "Calendula"
+  },
+  {
+   "off": 384,
+   "len": 25,
+   "src": "fa12e7c8",
+   "it": "Castagna"
+  },
+  {
+   "off": 422,
+   "len": 25,
+   "src": "cfea02bf",
+   "it": "Caffellatte"
+  },
+  {
+   "off": 460,
+   "len": 25,
+   "src": "2ecc99ec",
+   "it": "Seppia"
+  },
+  {
+   "off": 498,
+   "len": 25,
+   "src": "6ea85155",
+   "it": "Cioccolato"
+  },
+  {
+   "off": 536,
+   "len": 25,
+   "src": "1754799d",
+   "it": "Castano acero"
+  },
+  {
+   "off": 574,
+   "len": 25,
+   "src": "cf90b633",
+   "it": "Cacao"
+  },
+  {
+   "off": 612,
+   "len": 25,
+   "src": "811d86be",
+   "it": "Castano naturale"
+  },
+  {
+   "off": 650,
+   "len": 25,
+   "src": "537c5c34",
+   "it": "Castano scuro"
+  },
+  {
+   "off": 688,
+   "len": 25,
+   "src": "95886842",
+   "it": "Cannella"
+  },
+  {
+   "off": 726,
+   "len": 25,
+   "src": "74ae97d2",
+   "it": "Latte al caramello"
+  },
+  {
+   "off": 764,
+   "len": 25,
+   "src": "6dd9660e",
+   "it": "Castano aranciato"
+  },
+  {
+   "off": 802,
+   "len": 25,
+   "src": "84e32e23",
+   "it": "Arancio pesca"
+  },
+  {
+   "off": 840,
+   "len": 25,
+   "src": "1f8229e0",
+   "it": "Albicocca"
+  },
+  {
+   "off": 878,
+   "len": 25,
+   "src": "798b5393",
+   "it": "Castano rosato"
+  },
+  {
+   "off": 916,
+   "len": 25,
+   "src": "29ce0e4d",
+   "it": "Rosso passione"
+  },
+  {
+   "off": 954,
+   "len": 25,
+   "src": "7de7e8cb",
+   "it": "Granata"
+  },
+  {
+   "off": 992,
+   "len": 25,
+   "src": "37bc9ee7",
+   "it": "Ciliegia scuro"
+  },
+  {
+   "off": 1030,
+   "len": 25,
+   "src": "539b4b47",
+   "it": "Rosa fata"
+  },
+  {
+   "off": 1068,
+   "len": 25,
+   "src": "980228ad",
+   "it": "Malva sfumato"
+  },
+  {
+   "off": 1106,
+   "len": 25,
+   "src": "3858fe61",
+   "it": "Viola intenso"
+  },
+  {
+   "off": 1144,
+   "len": 25,
+   "src": "f97e73af",
+   "it": "Rosa cenere"
+  },
+  {
+   "off": 1182,
+   "len": 25,
+   "src": "c11571da",
+   "it": "Prugna"
+  },
+  {
+   "off": 1220,
+   "len": 25,
+   "src": "db686b3d",
+   "it": "Nero"
+  },
+  {
+   "off": 1258,
+   "len": 25,
+   "src": "31aa0093",
+   "it": "Nero blu"
+  },
+  {
+   "off": 1296,
+   "len": 25,
+   "src": "c6a782bb",
+   "it": "Azzurro ghiaccio"
+  },
+  {
+   "off": 1334,
+   "len": 25,
+   "src": "32d29116",
+   "it": "Azzurro cielo"
+  },
+  {
+   "off": 1372,
+   "len": 25,
+   "src": "f5e4cbdf",
+   "it": "Blu pavone"
+  },
+  {
+   "off": 1410,
+   "len": 25,
+   "src": "0889d6c5",
+   "it": "Verde chiaro"
+  },
+  {
+   "off": 1448,
+   "len": 25,
+   "src": "e3350dc3",
+   "it": "Verde cenere"
+  }
+ ]
+}

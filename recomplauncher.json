@@ -18,10 +18,10 @@
     }
   ],
   "prepare": {
-    "program": ["python/python.exe", "FabStyle.app/Contents/Resources/python/bin/python3.13"],
+    "program": ["python/python.exe", "FabStyle.app/Contents/Resources/python/bin/python3.13", "python/bin/python3.13"],
     "args": ["-I", "-m", "fabstyle_tools.build", "prepare", "--rom", "{input:game}", "--data", "{data}"],
     "label": "Checking your copy and setting up the game",
-    "done": ["{data}/prepared-0.4.0"],
+    "done": ["{data}/prepared-0.4.1"],
     "options": [
       {
         "id": "english",
@@ -32,11 +32,21 @@
           "name": "restyle-3d English text (MIT)",
           "url": "https://github.com/gomualbe/restyle-3d"
         }
+      },
+      {
+        "id": "italian",
+        "label": "Traduzione italiana (inclusa, niente da scaricare)",
+        "args": ["--language", "it"],
+        "note": "Se scegli anche l'inglese, vale l'italiano. Progetto gratuito: ko-fi.com/gomualbe",
+        "license": {
+          "name": "restyle-3d Italian text (MIT)",
+          "url": "https://github.com/gomualbe/restyle-3d"
+        }
       }
     ]
   },
   "start": {
-    "program": ["zakuro/zakuro.exe", "FabStyle.app/Contents/Resources/zakuro/Zakuro.app"],
+    "program": ["zakuro/zakuro.exe", "FabStyle.app/Contents/Resources/zakuro/Zakuro.app", "zakuro/zakuro"],
     "args": ["{input:game}", "--data", "{data}"]
   },
   "saves": ["{data}/user/savedata"],

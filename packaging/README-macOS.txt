@@ -1,4 +1,4 @@
-FabStyle (macOS, Apple Silicon) v0.4.0
+FabStyle (macOS, Apple Silicon) v0.4.1
 
 Free project, made in spare time. If you enjoy it: https://ko-fi.com/gomualbe
 
@@ -14,12 +14,13 @@ REQUIREMENTS
 - Smooth movies need Apple's free compiler tools (Command Line Tools). If they are missing,
   FabStyle offers to install them, or you can skip.
 
-ENGLISH
+LANGUAGES
 
-The English translation is part of this project and included in the package: no download. At setup
-it is written from your own dump into the data folder. What is in English: all dialogue and menu
-text, character names and titles. Not yet: text drawn as pictures (buttons such as Skip/OK/Yes/No,
-the title menu, some tabs), and cutscenes have no subtitles. These come in later releases.
+English and Italian are part of this project and included in the package: no download. At setup the
+text is written from your own dump into the data folder: dialogue, menus, names, the glossary, text
+in pictures (buttons, labels, the title menu), month names, and subtitles for the movies and voiced
+scenes. Japanese is the original game. The Italian was machine-translated and then corrected:
+if you find a mistake, please report it on the project page.
 
 FIRST OPEN
 
@@ -33,7 +34,7 @@ FIRST RUN
 
 1. Open FabStyle.app.
 2. Choose dump... and pick your .3ds or .cci file. The dump stays where it is: it is only checked.
-3. Language screen: Play in English or Play in Japanese. Setup takes a few seconds.
+3. Language screen: pick English, Italiano or Japanese from the list, then press the button below it. Setup takes a few seconds.
 4. Setup with a progress bar, then "Making movies smooth": FabStyle builds the game's code once
    (about a minute) so cutscene movies play smoothly. You can skip it; the game still runs, and
    FabStyle asks again next time.
@@ -43,7 +44,7 @@ DATA FOLDER
 
 ~/Library/Application Support/FabStyle/ (in Finder: Go > Go to Folder..., paste the path).
   config.ini                 settings and the dump path
-  mods/0004000000071D00/     English text and font, if English is chosen
+  mods/0004000000071D00/     the chosen language's text, pictures and font
   recompiled/                smooth-movies build
   zakuro-home/               Zakuro's own settings for FabStyle (your other Zakuro settings are
                              not touched)
@@ -88,7 +89,7 @@ If you enjoy FabStyle, you can support its development: https://ko-fi.com/gomual
 
 CREDITS AND LEGAL
 
-English translation by the restyle-3d project, MIT license — https://github.com/gomualbe/restyle-3d
+English and Italian translations by the restyle-3d project, MIT license — https://github.com/gomualbe/restyle-3d
 
 Zakuro by fearkov, MIT license (FabStyle.app/Contents/Resources/zakuro/LICENSE); it uses MoltenVK
 (Apache-2.0). 3dsrecomp by fearkov, MIT license. Font M PLUS Rounded 1c, SIL Open Font License 1.1.
@@ -104,5 +105,6 @@ Serve un Mac Apple Silicon con macOS 12 o successivo e il proprio dump giappones
 CTR-P-AFVJ (.3ds o .cci). Al primo avvio togli il blocco di macOS con il comando xattr descritto
 sopra (FIRST OPEN). I filmati fluidi richiedono gli strumenti di compilazione di Apple: FabStyle
 propone di installarli, oppure puoi saltare. Il pacchetto non contiene dati di gioco.
-La traduzione inglese è inclusa, senza download: dialoghi, menu e nomi. Pulsanti disegnati e
-sottotitoli dei filmati arriveranno in seguito.
+Le traduzioni inglese e italiana sono incluse, senza download: dialoghi, menu, nomi, scritte nelle
+immagini e sottotitoli. Per l'italiano scegli Italiano dal menu a tendina e premi il pulsante.
+La traduzione italiana è automatica e poi corretta: se trovi errori, segnalali.

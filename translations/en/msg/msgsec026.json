@@ -719,7 +719,7 @@
   {
    "i": 149,
    "src": "e9f4ea4f",
-   "en": "The retail price is the price{0D}\nthe shop buys items at. In the{0D}\nFashion Business, the maker's{0D}\nprice is the wholesale price,{0D}\nand the middle price is the{0D}\ndistributor's price{05}{05}{05}"
+   "en": "The retail price is the price{0D}\nthe shop sells at; the wholesale{0D}\nprice is what the shop pays. In{0D}\nfashion, the maker's price may{0D}\nbe called the wholesale price,{0D}\nand the distributor's the middle{05}{05}{05}"
   },
   {
    "i": 150,
@@ -809,7 +809,7 @@
   {
    "i": 168,
    "src": "cc999583",
-   "en": "Fin. Report{05}{05}{05}"
+   "en": "kenzansho{05}{05}{05}"
   },
   {
    "i": 169,
@@ -924,12 +924,12 @@
   {
    "i": 191,
    "src": "5db0cc0b",
-   "en": "SG&A{05}{05}{05}"
+   "en": "S&A{05}{05}{05}"
   },
   {
    "i": 192,
    "src": "1ac66253",
-   "en": "SG&A{05}{05}{05}"
+   "en": "G&S{05}{05}{05}"
   },
   {
    "i": 193,
@@ -1099,17 +1099,17 @@
   {
    "i": 226,
    "src": "c2ca61d3",
-   "en": "taishaku{05}{05}{05}"
+   "en": "kashikari{05}{05}{05}"
   },
   {
    "i": 227,
    "src": "9fce4ec6",
-   "en": "Dig{05}{05}{05}"
+   "en": "taishaku{05}{05}{05}"
   },
   {
    "i": 228,
    "src": "a3e163c6",
-   "en": "Mine{05}{05}{05}"
+   "en": "taikari{05}{05}{05}"
   },
   {
    "i": 229,
@@ -1124,7 +1124,7 @@
   {
    "i": 231,
    "src": "ce224b16",
-   "en": "fusai{05}{05}{05}"
+   "en": "fuseki{05}{05}{05}"
   },
   {
    "i": 232,
@@ -1504,17 +1504,17 @@
   {
    "i": 316,
    "src": "5e330fae",
-   "en": "No{05}{05}{05}"
+   "en": "sori{05}{05}{05}"
   },
   {
    "i": 317,
    "src": "98fbdc1f",
-   "en": "Oops!{05}{05}{05}"
+   "en": "arari{05}{05}{05}"
   },
   {
    "i": 318,
    "src": "da574370",
-   "en": "Hmm...{05}{05}{05}"
+   "en": "hobori{05}{05}{05}"
   },
   {
    "i": 319,
@@ -1579,7 +1579,7 @@
   {
    "i": 331,
    "src": "4b9d1012",
-   "en": "SG&A Expenses{05}{05}{05}"
+   "en": "SG&A and General Admin Expenses{05}{05}{05}"
   },
   {
    "i": 332,
@@ -1589,7 +1589,7 @@
   {
    "i": 333,
    "src": "ca4b0358",
-   "en": "SG&A expenses{05}{05}{05}"
+   "en": "Selling, General & Admin Expenses{05}{05}{05}"
   },
   {
    "i": 334,
@@ -1644,7 +1644,7 @@
   {
    "i": 344,
    "src": "8295712e",
-   "en": "There is no \"Net Income\"\nline on the income statement.\nRemember the 5 types: gross\nprofit, operating income, or{\n-dinary income, pre-tax net\nincome, and net income{0D}{0D}{0D}{05}{05}{05}"
+   "en": "There is no \"Total Profit\" line{0D}\non the income statement.{0D}\nRemember the 5 types: gross{0D}\nprofit, operating income,{0D}\nordinary income, pre-tax net{0D}\nincome, and net income{05}{05}{05}"
   },
   {
    "i": 345,
@@ -1754,12 +1754,12 @@
   {
    "i": 366,
    "src": "ba58b5de",
-   "en": "Margin{05}{05}{05}"
+   "en": "Gross margin{05}{05}{05}"
   },
   {
    "i": 367,
    "src": "4f468340",
-   "en": "Margin{05}{05}{05}"
+   "en": "Profit margin{05}{05}{05}"
   },
   {
    "i": 368,

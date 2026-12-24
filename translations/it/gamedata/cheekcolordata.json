@@ -1,0 +1,65 @@
+{
+ "file": "cheekcolordata.bin",
+ "fields": [
+  {
+   "off": 4,
+   "len": 25,
+   "src": "bd9fb01f",
+   "it": "Nessuno"
+  },
+  {
+   "off": 42,
+   "len": 25,
+   "src": "6538497b",
+   "it": "Arancio sole"
+  },
+  {
+   "off": 80,
+   "len": 25,
+   "src": "da611274",
+   "it": "Mandarino"
+  },
+  {
+   "off": 118,
+   "len": 25,
+   "src": "8f0964cd",
+   "it": "Arancio bruciato"
+  },
+  {
+   "off": 156,
+   "len": 25,
+   "src": "76b91c88",
+   "it": "Rosa conchiglia"
+  },
+  {
+   "off": 194,
+   "len": 25,
+   "src": "4fec74e0",
+   "it": "Rosa cosmea"
+  },
+  {
+   "off": 232,
+   "len": 25,
+   "src": "cf148cf4",
+   "it": "Rosa malva"
+  },
+  {
+   "off": 270,
+   "len": 25,
+   "src": "e2c55e27",
+   "it": "Rosso chiaro"
+  },
+  {
+   "off": 308,
+   "len": 25,
+   "src": "5b582d26",
+   "it": "Rosso papavero"
+  },
+  {
+   "off": 346,
+   "len": 25,
+   "src": "6bd71010",
+   "it": "Rosso rubino"
+  }
+ ]
+}

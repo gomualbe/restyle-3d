@@ -1,8 +1,8 @@
 # Release workflow. Runs on pushed tags v* (for example v0.3.0) and on manual
 # workflow_dispatch. The release upload only runs for a tag ref, so a manual run builds,
 # tests and packages without publishing.
-# The Windows job builds and creates the release; the macOS job (Apple Silicon) waits for it and
-# uploads its zip to the same release. The Linux job is a placeholder.
+# The Windows job builds and creates the release; the macOS (Apple Silicon) and Linux x64 jobs wait
+# for it and upload their zips to the same release.
 # Package version: the tag without "v", or CMakeLists.txt's version on a manual run.
 name: release
 
@@ -67,7 +67,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           cat > release-notes.md <<'EOF'
-          FabStyle for Windows x64. The launcher checks your dump, writes the English (or keeps Japanese)
+          FabStyle for Windows x64. The launcher checks your dump, writes the English or Italian (or keeps Japanese)
           and runs the game with the bundled Zakuro emulator (https://github.com/fearkov/zakuro, MIT), v0.2.33
           with our subtitle patch (packaging/zakuro in the repository). Our own static-recompilation runtime
           is still in development.
@@ -77,6 +77,10 @@ jobs:
           English: our own translation, included and written from your dump at setup, no download. Dialogue,
           menus, names, glossary, text in pictures, month names, and subtitles for the movies and voiced scenes.
           Translated with Claude and fixed by hand; subtitles transcribed from the game's audio with whisper.cpp.
+
+          Italian: the same texts, included too. Machine-translated with a local Qwen model, then corrected
+          with Claude; mistakes are possible, please report them.
+
           Thanks to No-Check9467, whose English patch served as a checklist of what needed translating
           (none of its text or pictures is used): https://github.com/No-Check9467/FabStyle-English
 
@@ -90,6 +94,9 @@ jobs:
           The smooth-movies build uses Apple's compiler tools; if they are missing the launcher offers to
           install them, or you can skip.
 
+          Linux (x64, glibc 2.35 or later): FabStyle-v<version>-Linux-x64.zip, also uploaded a few minutes
+          later. Unzip it and run ./FabStyle. The smooth-movies build uses your system's gcc or clang.
+
           No game data included. You need your own decrypted Japanese dump (CTR-P-AFVJ).
 
           Support the project on Ko-fi: https://ko-fi.com/gomualbe
@@ -99,13 +106,72 @@ jobs:
             --title "FabStyle ${GITHUB_REF_NAME}" \
             --notes-file release-notes.md
 
-  # Placeholder: enable when the POSIX ProcessRunner, fault handler and memory sources,
-  # the linux-x64 preset and a Linux packaging step exist.
+  # Linux x64: same as macOS, on an older Ubuntu so the programs also run on older glibc (2.35).
   linux:
-    if: false
-    runs-on: ubuntu-latest
+    needs: windows
+    runs-on: ubuntu-22.04
+    permissions:
+      contents: write
     steps:
-      - run: echo "linux-x64 is not yet supported"
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+
+      # SDL3 loads these at run time; the headers decide what it is built with.
+      - name: Install build packages
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ninja-build pkg-config libasound2-dev libudev-dev libpulse-dev \
+            libpipewire-0.3-dev libx11-dev libxext-dev libxrandr-dev libxcursor-dev libxfixes-dev \
+            libxi-dev libxss-dev libxtst-dev libxkbcommon-dev libwayland-dev libdecor-0-dev \
+            libdrm-dev libgbm-dev libgl1-mesa-dev libgles2-mesa-dev libegl1-mesa-dev libdbus-1-dev
+
+      - name: Fetch dependencies (Linux set; 3dsrecomp built with cargo)
+        run: python scripts/fetch_deps.py --platform linux-x64
+
+      - name: Build our Zakuro (v0.2.33 with packaging/zakuro patches)
+        run: python scripts/build_zakuro.py --platform linux-x64
+
+      - name: Configure, build
+        run: |
+          cmake --preset linux-x64
+          cmake --build --preset linux-x64
+
+      - name: Launcher tests
+        run: ./build/linux-x64/launcher_tests
+
+      - name: Package tests
+        run: |
+          python -m pip install pytest
+          python -m pytest -q tests/tools/test_package.py tests/tools/test_fetch_deps.py
+
+      - name: Package
+        run: |
+          VERSION="$(sed -nE 's/.*project\(fabstyle.*VERSION ([0-9.]+).*/\1/p' CMakeLists.txt | head -1)"
+          if [[ "$GITHUB_REF" == refs/tags/v* ]]; then VERSION="${GITHUB_REF_NAME#v}"; fi
+          echo "VERSION=$VERSION" >> "$GITHUB_ENV"
+          python -I scripts/package.py --platform linux-x64 --build build/linux-x64 --out dist --version "$VERSION"
+
+      - name: Unzipped package runs
+        run: |
+          unzip -q dist/FabStyle-*-Linux-x64.zip -d /tmp/pkg
+          /tmp/pkg/python/bin/python3 -I -c "import fabstyle_tools, capstone; print('ok')"
+          /tmp/pkg/zakuro/zakuro --help | head -3
+          test -x /tmp/pkg/FabStyle && test -x /tmp/pkg/recomp/3dsrecomp
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: FabStyle-Linux-x64
+          path: dist/FabStyle-*-Linux-x64.zip
+          if-no-files-found: error
+
+      - name: Upload to the release
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "$GITHUB_REF_NAME" "dist/FabStyle-v${VERSION}-Linux-x64.zip"
 
   # macOS Apple Silicon: builds, tests and packages FabStyle.app; on a tag it uploads the zip to
   # the release the Windows job created.

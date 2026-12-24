@@ -100,6 +100,33 @@
       "sha256": "fc269c5082e17d7f9f265cd6980e2fdc6ab572df913951d76db0357e06b8001d",
       "license": "BSD-3-Clause",
       "license_file": "capstone-5.0.9.dist-info/LICENSE.TXT"
+    },
+    {
+      "name": "zakuro-linux",
+      "platform": "linux-x64",
+      "version": "0.2.33",
+      "url": "https://github.com/fearkov/zakuro/releases/download/v0.2.33/zakuro-linux-x86_64.tar.gz",
+      "sha256": "4cbe11f85c1d026df1838b6c6ffbeb4d851734b3378342862e60b8459c383aa6",
+      "license": "MIT",
+      "license_file": "LICENSE"
+    },
+    {
+      "name": "cpython-linux",
+      "platform": "linux-x64",
+      "version": "3.13.18 (python-build-standalone 20261215)",
+      "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.13.18%2B20261215-x86_64-unknown-linux-gnu-install_only.tar.gz",
+      "sha256": "f047c0214cc4e037b2189b0d48be9e499bb51d8342fe981d4584b2e1414f9740",
+      "license": "PSF-2.0",
+      "license_file": "lib/python3.13/LICENSE.txt"
+    },
+    {
+      "name": "capstone-linux",
+      "platform": "linux-x64",
+      "version": "5.0.9",
+      "url": "https://files.pythonhosted.org/packages/d1/39/17747862222bb062e86b501f1f148d5ff589b77908b080d30f7f085cbfb7/capstone-5.0.9-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "sha256": "273fd8d747d2e35c88f91450be51a603ecfaafb00d96d9f315dcb8689c86193e",
+      "license": "BSD-3-Clause",
+      "license_file": "capstone-5.0.9.dist-info/LICENSE.TXT"
     }
   ]
 }

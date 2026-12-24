@@ -1,14 +1,15 @@
-"""English game files from the player's own dump: messages, character names and a sharper font.
+"""Translated game files from the player's own dump: messages, character names and a sharper font.
+
+The language is one of lang.LANGUAGES; English came first, hence the name of the module.
 
 Everything goes to <mods>/0004000000071D00/: the message files and persondata.bin under romfs/,
 the font pack under textures/. The folder is emptied first; on any error it is removed again,
-so the game is never left half English.
+so the game is never left half translated.
 """
-import json
 import shutil
 from pathlib import Path
 
-from . import buttons, codetext, dictionary, extract, fontpack, labels as picture_labels, months, msg, ncsd, persondata, romfs, tables
+from . import buttons, codetext, dictionary, extract, fontpack, labels as picture_labels, lang, months, msg, ncsd, persondata, romfs, tables
 
 TITLE = "0004000000071D00"
 PERSONDATA = "/GameData/persondata.bin"
@@ -18,11 +19,11 @@ class EnglishError(ValueError):
     """The dump does not match the translation (another revision, or modified)."""
 
 
-def default_translations() -> Path:
-    """translations/en shipped inside the package, or the repository's own in a dev run."""
+def default_translations(language: str = "en") -> Path:
+    """translations/<language> shipped inside the package, or the repository's own in a dev run."""
     here = Path(__file__).resolve().parent
-    packaged = here / "translations" / "en"
-    return packaged if packaged.is_dir() else here.parents[1] / "translations" / "en"
+    packaged = here / "translations" / language
+    return packaged if packaged.is_dir() else here.parents[1] / "translations" / language
 
 
 def read_romfs(rom: Path, paths: set[str]) -> dict[str, bytes]:
@@ -60,21 +61,22 @@ def english_msg(name: str, raw: bytes, strings: list[dict]) -> bytes:
     return msg.build(parts)
 
 
-def build(rom: Path, translations: Path, mods: Path, emit=lambda fraction, message: None) -> None:
-    """Write the English files for this dump into mods/TITLE; EnglishError when they do not fit."""
-    msgs = [json.loads(p.read_text(encoding="utf-8"))
+def build(rom: Path, translations: Path, mods: Path, emit=lambda fraction, message: None,
+          language: str = "en") -> None:
+    """Write the files in this language for this dump into mods/TITLE; EnglishError when they do not fit."""
+    msgs = [lang.load(p)
             for p in sorted((translations / "msg").glob("*.json"))]
-    people = json.loads((translations / "persondata.json").read_text(encoding="utf-8"))
+    people = lang.load(translations / "persondata.json")
     button_list = translations / "ui" / "buttons.json"
     labels = buttons.load_labels(button_list) if button_list.is_file() else []
     label_list = translations / "ui" / "labels.json"
     pictures = picture_labels.load(label_list) if label_list.is_file() else []
     glossary_file = translations / "dictionary.json"
-    data_tables = [json.loads(p.read_text(encoding="utf-8"))
+    data_tables = [lang.load(p)
                    for p in sorted((translations / "gamedata").glob("*.json"))]
     code_file = translations / "code.json"
-    code_fields = json.loads(code_file.read_text(encoding="utf-8"))["fields"] if code_file.is_file() else []
-    terms = json.loads(glossary_file.read_text(encoding="utf-8"))["entries"] if glossary_file.is_file() else []
+    code_fields = lang.load(code_file)["fields"] if code_file.is_file() else []
+    terms = lang.load(glossary_file)["entries"] if glossary_file.is_file() else []
     month_file = translations / months.FILE
     try:
         month_names = months.load(month_file) if month_file.is_file() else []
@@ -137,7 +139,16 @@ def build(rom: Path, translations: Path, mods: Path, emit=lambda fraction, messa
             except months.MonthError as e:
                 raise EnglishError(f"month names: {e}") from e
         emit(0.75, "sharpening the font")
-        fontpack.write_pack(files[fontpack.FONT_PATH], title / "textures")
+        if lang.is_accented(language):
+            try:
+                font = fontpack.accented(files[fontpack.FONT_PATH])
+            except ValueError as e:
+                raise EnglishError(f"font.g1t: {e}") from e
+            (out / "UI").mkdir(parents=True, exist_ok=True)
+            (out / "UI" / "font.g1t").write_bytes(font)
+            fontpack.write_pack(font, title / "textures", accents=True)
+        else:
+            fontpack.write_pack(files[fontpack.FONT_PATH], title / "textures")
         try:
             buttons.write_pack(files, labels, title / "textures",
                                lambda done, total: emit(0.8 + 0.1 * done / total, "drawing the buttons"))
@@ -151,4 +162,4 @@ def build(rom: Path, translations: Path, mods: Path, emit=lambda fraction, messa
     except BaseException:
         shutil.rmtree(title, ignore_errors=True)
         raise
-    emit(1.0, "English ready")
+    emit(1.0, f"{lang.LANGUAGES[language]} ready")

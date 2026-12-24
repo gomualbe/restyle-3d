@@ -149,3 +149,5 @@ def test_mac_artifacts_are_pinned():
     data = json.loads((REPO / "deps" / "versions.json").read_text(encoding="utf-8"))
     mac = {e["name"] for e in data["artifacts"] if e.get("platform") == "macos-arm64"}
     assert mac == {"zakuro-macos", "cpython-macos", "capstone-macos"}
+    linux = {e["name"] for e in data["artifacts"] if e.get("platform") == "linux-x64"}
+    assert linux == {"zakuro-linux", "cpython-linux", "capstone-linux"}

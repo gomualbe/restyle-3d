@@ -1,0 +1,570 @@
+{
+ "file": "msgsec024.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "e95410f5",
+   "it": "[Moda 1]\nImpara le basi della moda\ne le nozioni fondamentali{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "356dc6a9",
+   "it": "[Moda 2]\nImpara i diversi\nstili della moda{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "110ee027",
+   "it": "[Moda 3]\nImpara tutto sui colori\nnella moda{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "0254469c",
+   "it": "[Industria 1]\nNozioni base sul negozio\ne termini di moda per lavorare\nnel settore fashion{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "d369b57c",
+   "it": "[Industria 2]\nImpara le basi del business\ndella moda per lavorare\nnel settore fashion{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "fe9cb630",
+   "it": "[Industria 3]\nImpara le basi delle tendenze\nper lavorare nel settore\nfashion{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "0f2ff5d8",
+   "it": "[Titolare 1]\nImpara le basi del mestiere\ndi titolare di negozio.{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "caf6e706",
+   "it": "[Titolare 2]\nImpara le mansioni\ngiornaliere del titolare.{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "01671f30",
+   "it": "[Titolare 3]\nLe basi della promozione\nper aumentare le vendite\ndel negozio{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "8fff8889",
+   "it": "[Abbinamento 1]\nImpara le basi dei colori,\nuno degli elementi chiave\ndella moda{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "162d171d",
+   "it": "[Abbinamento 2]\nScopri le tendenze dei colori\nnel mondo della moda e le basi\ndell'abbinamento{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "6f161893",
+   "it": "[Capi fashion 1]\nImpara a conoscere capi come\ngonne e leggings, diffusi\nnel settore moda{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "e1fe7d26",
+   "it": "[Capi fashion 2]\nImpara a conoscere capi come\ntop e vestiti, diffusi\nnel settore moda{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "0991f891",
+   "it": "[Capi fashion 3]\nScopri materiali tipici della moda\ncome la seta e il cachemire{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "b5b0a6a3",
+   "it": "[Curiosità moda 1]\nCuriosità sulla moda, come\nl'origine di parole come\ndress shirt{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "8177505f",
+   "it": "[Curiosità moda 2]\nScopri le origini di termini\nfamosi e altre curiosità\nsul mondo della moda{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "97ba5fcf",
+   "it": "[Economia 1]\nUna spiegazione semplice\ndei concetti economici\nbase per il business{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "6a3e9219",
+   "it": "[Economia 2]\nUna guida semplice alle azioni per\nnon avere problemi in business.{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "b32b5f2b",
+   "it": "[Economia 3]\nScopri come circola il denaro\nnel mondo, una spiegazione\nsemplice per il business{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "d135aa15",
+   "it": "[Finanza facile]\nCos'è la finanza? Una guida\nsemplice e chiara, perfetta\nper i principianti{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "e8c957f8",
+   "it": "[Business 1]\nImpara i termini base del business\nessenziali per avere successo\nnel mondo degli affari{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "42eb027b",
+   "it": "[Business 2]\nScopri le regole del marketing\ne altri termini utili\nper il business{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "d4b7647f",
+   "it": "[Bilancio]\nCos'è un bilancio?\nIl documento chiave\nper le aziende{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "5df7d19a",
+   "it": "[Termini di bilancio]\nImpara i concetti base\ndel bilancio, utili per\nchi lavora nel business{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "33b57bfa",
+   "it": "[Stato patrimoniale 1]\nScopri le basi dello\nstato patrimoniale,\nuno dei documenti chiave{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "9cb3cf02",
+   "it": "[Stato patrimoniale 2]\nDentro lo stato patrimoniale...\nSpiegazione semplice\ndi attività e passività{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "0ed7ec50",
+   "it": "[Conto economico 1]\nSpiegazione semplice del\nconto economico, uno dei\ndocumenti chiave del bilancio{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "81709646",
+   "it": "[Conto economico 2]\nIl significato degli utili\nnel conto economico,\nspiegato in modo semplice{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "5f6af999",
+   "it": "[Conto economico 3]\nImpara l'utile operativo,\nuno dei cinque utili\ndel conto economico{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "7c5510ab",
+   "it": "[Conto economico 4]\nApprofondisci il significato\ndell'utile lordo e\ndell'utile operativo{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "b36f835d",
+   "it": "[Conto economico 5]\nRiepilogo sugli altri tre utili\ndel conto economico{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "119d36f8",
+   "it": "[Rendiconto finanziario]\nImpara il rendiconto\nfinanziario, la tua carta\nvincente contro il fallimento{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "5b581275",
+   "it": "[Etichetta a tavola 1]\nL'uso corretto di coltello\ne forchetta e le regole base\ndi etichetta a tavola{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "3fb13b1d",
+   "it": "[Etichetta a tavola 2]\nImpara buone maniere e\netichetta semplice per\ni pasti al ristorante{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "afe4ad79",
+   "it": "[Etichetta a tavola 3]\nImpara le regole a tavola\ne le curiosità sulla\ncucina occidentale{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "6b9c3804",
+   "it": "[Etichetta a tavola 4]\nImpara i termini sul vino\ne le regole base da\nseguire quando lo bevi{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "473a6e06",
+   "it": "[Galateo 1]\nImpara il galateo di base:\ncome camminare con grazia\ne fare l'inchino nel modo giusto{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "04701af6",
+   "it": "[Galateo 2]\nImpara il galateo nel lavoro:\nscambio di biglietti da\nvisita e uso del linguaggio formale{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "b17a85e3",
+   "it": "[Etichetta giapponese 1]\nImpara le regole base della\ncucina giapponese: come\nusare bacchette e ciotole{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "0be5df80",
+   "it": "[Etichetta giapponese 2]\nScopri gli errori da evitare\nnell'uso delle bacchette\nnella cucina giapponese{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "9ce897c0",
+   "it": "[Etichetta giapponese 3]\nImpara le regole base per\nassaporare al meglio le\nvarie pietanze giapponesi{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "e4783b34",
+   "it": "[Etichetta giapponese 4]\nScopri i piatti tradizionali\ngiapponesi e i termini\nspeciali della cucina{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "552d484e",
+   "it": "[Posti al chiuso]\nImpara le regole per l'ordine\ndei posti negli ambienti interni{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "0cb7743d",
+   "it": "[Posti sui mezzi]\nImpara le regole sui posti\nnei mezzi come treni e aerei{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "b8fe87e3",
+   "it": "[Posti sul lavoro]\nImpara le regole sui posti in\nsalette ospiti, sale riunioni,\nascensori e altro ancora{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "f077d155",
+   "it": "[Etichetta cinese 1]\nImpara le regole base della\ncucina cinese: come usare il\npiatto girevole e il cucchiaio{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "a6693565",
+   "it": "[Etichetta cinese 2]\nScopri i divieti a tavola e le\ncaratteristiche dei piatti\nregionali cinesi{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "62e6da53",
+   "it": "[Etichetta cerimoniale]\nScopri come comportarti a\nmatrimoni, funerali e altre\nricorrenze, incluso l'abbigliamento{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "1a6d1f40",
+   "it": "Non puoi ancora seguire\nquesta lezione{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "23d1af65",
+   "it": "Questa lezione non è in esame\n{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "5b207e5f",
+   "it": "Seguire la\nlezione? {05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "1deaf13f",
+   "it": "Fare la lezione prima dell'esame?{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "1afe037d",
+   "it": "Esatto!{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "e06d12c1",
+   "it": "Eccellente!{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "b020a295",
+   "it": "Splendido...{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "67a95d64",
+   "it": "Continua così{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "c54d0c8f",
+   "it": "Brava!{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "23290c09",
+   "it": "Sono felice di vederti crescere{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "628127aa",
+   "it": "Sì!{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "8efa2035",
+   "it": "OK{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "d829a853",
+   "it": "Sbagliato!{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "e68efbba",
+   "it": "Stavi ascoltando?{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "54277707",
+   "it": "Che delusione.{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "e03c3e52",
+   "it": "Serve un ripasso.{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "9e12e622",
+   "it": "Hm... Sei davvero sicura\nche sia questa la risposta?{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "0b113ae5",
+   "it": "Moda 1{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "6d1394fc",
+   "it": "Moda 2{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "bfdb9669",
+   "it": "Moda 3{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "dee46f11",
+   "it": "Industria 1{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "ff4ebcab",
+   "it": "Industria 2{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "27ddd389",
+   "it": "Industria 3{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "49e0a0d2",
+   "it": "Titolare 1{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "10cdea5c",
+   "it": "Titolare 2{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "a6c6ac86",
+   "it": "Titolare 3{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "1dc3342a",
+   "it": "Abbinamento colori 1{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "6caebd50",
+   "it": "Abbinamento colori 2{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "6db1d858",
+   "it": "Capi fashion 1{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "3b4883dc",
+   "it": "Capi fashion 2{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "8c0be783",
+   "it": "Capi fashion 3{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "7c8c2b80",
+   "it": "Curiosità moda 1{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "4b933483",
+   "it": "Curiosità moda 2{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "6c00d8d6",
+   "it": "Economia 1{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "eb35592f",
+   "it": "Economia 2{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "45579e5a",
+   "it": "Economia 3{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "13916bf0",
+   "it": "Finanza facile{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "30bf3f5a",
+   "it": "Business 1{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "fdd73c88",
+   "it": "Business 2{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "ce8a1059",
+   "it": "Bil.{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "91c648b0",
+   "it": "Termini{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "e36b1a88",
+   "it": "Stato patrim. (B/S) 1{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "a33716a6",
+   "it": "Stato patrim. (B/S) 2{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "5aa4cd33",
+   "it": "Conto econ. (P/L) 1{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "7002620d",
+   "it": "Conto econ. (P/L) 2{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "d8b95ad2",
+   "it": "Conto econ. (P/L) 3{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "3b5c42a6",
+   "it": "Conto econ. (P/L) 4{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "b29d6274",
+   "it": "Conto econ. (P/L) 5{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "8c99f4e0",
+   "it": "Rendiconto finanziario{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "c95282a1",
+   "it": "Etichetta a tavola 1{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "33620fae",
+   "it": "Etichetta a tavola 2{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "837b8c61",
+   "it": "Etichetta a tavola 3{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "3339de5c",
+   "it": "Etichetta a tavola 4{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "2c264501",
+   "it": "Galateo 1{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "32fd6432",
+   "it": "Galateo 2{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "a1ac4061",
+   "it": "Etichetta giapp. 1{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "54580e30",
+   "it": "Etichetta giapp. 2{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "8363b6d6",
+   "it": "Etichetta giapp. 3{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "0a8986ab",
+   "it": "Etichetta giapp. 4{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "b1107a79",
+   "it": "Ordine dei posti{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "4ffed13d",
+   "it": "Posti sui mezzi{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "c1cff0d1",
+   "it": "Posti sul lavoro{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "6fb86f74",
+   "it": "Etichetta cinese 1{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "13576041",
+   "it": "Etichetta cinese 2{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "5ba3355c",
+   "it": "Cerimonie{05}{05}{05}"
+  }
+ ]
+}

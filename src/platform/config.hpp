@@ -11,9 +11,9 @@ enum class WindowMode { Windowed, Borderless, Fullscreen };
 enum class ScreenLayout { Vertical, Side, LargeSmall, TopOnly };
 enum class Filter { Nearest, Linear };
 enum class ButtonLayout { Positional, ByName };
-enum class GameVariant { En, Jp };
+enum class GameVariant { En, It, Jp };
 
-// Both variants report Japanese (0): this is a Japanese-only release and the English patch swaps in translated text.
+// Every variant reports Japanese (0): this is a Japanese-only release and the translations replace its text.
 inline uint8_t system_language_for(GameVariant variant)
 {
     (void)variant;
