@@ -1,0 +1,2280 @@
+{
+ "file": "msgsec027.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "3e7c291a",
+   "es": "En un restaurante occidental,\n¿en qué orden se usan cuchillos\ny tenedores?{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "fdac6572",
+   "es": "De fuera adentro{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "463259b2",
+   "es": "De dentro afuera{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "8326469e",
+   "es": "En cualquier orden{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "4d647955",
+   "es": "Cuchillos y tenedores van por pares,{0D}\nasí que se usan de fuera adentro,{0D}\nsegún cada plato. Pero no hace falta{0D}\nusar todos los que están puestos.{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "db7b2779",
+   "es": "De los cuchillos de arriba,\n¿cuál se usa para\nel pescado?{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "83b38251",
+   "es": "El cuchillo de pescado tiene una{0D}\nforma especial para cortar la carne{0D}\ntierna. Su punta afilada y su diseño{0D}\nlo hacen muy característico.{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "7d1b5652",
+   "es": "¿A qué lado de la mesa se\npone el plato del pan?{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "1bb1bba5",
+   "es": "Arriba{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "0ee1726d",
+   "es": "Izquierda{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "05a35eae",
+   "es": "Derecha{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "b83ec1f4",
+   "es": "El plato del pan va a tu izquierda.{0D}\nSi no lo hay, pon el pan sobre el{0D}\nmantel.{0D}\nParte el pan a bocados con la mano{0D}\ny deja el borde partido{0D}\nhacia ti.{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "a1e72817",
+   "es": "Si no hay plato para el pan\nen la mesa, ¿qué debes\nhacer?{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "cfd652bf",
+   "es": "Usar otro plato para el pan{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "c0537c5b",
+   "es": "Esperar a que pongan uno{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "6402cff0",
+   "es": "Poner el pan sobre el mantel{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "5350c16e",
+   "es": "No siempre hay plato para el pan.{0D}\nSi no lo ponen, deja el pan sobre el{0D}\nmantel, a tu izquierda.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "245d24b3",
+   "es": "Si se te cae el cuchillo en\nun restaurante, ¿qué es\nlo correcto?{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "8f60e237",
+   "es": "Llamar al camarero{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "dbcbb165",
+   "es": "Recogerlo{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "5e4ce778",
+   "es": "Usar otro cuchillo de la mesa{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "6ce78f6a",
+   "es": "Si pasa algo, deja que se ocupe el{0D}\npersonal. Si se cae un cubierto o{0D}\nderramas comida o vino, no intentes{0D}\narreglarlo tú.{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "3ba9022e",
+   "es": "¿Para qué es la cuchara de\narriba, en el centro de la\nmesa?{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "7d61f2b9",
+   "es": "Bollo{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "14c4f9b8",
+   "es": "Sopa{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "101d9e77",
+   "es": "Postre{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "f5bf4772",
+   "es": "La cuchara de arriba es para el{0D}\npostre o el café.{0D}\nOjo: la \"dessert spoon\" es en{0D}\nrealidad para entrantes, no{0D}\npara el postre.{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "2dfa6e03",
+   "es": "¿Para qué es la cuchara del\nextremo derecho de la\nmesa?{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "bde3bceb",
+   "es": "Arroz{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "14c4f9b8",
+   "es": "Sopa{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "101d9e77",
+   "es": "Postre{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "274e6cbe",
+   "es": "La cuchara del extremo derecho es la{0D}\nde la sopa.{0D}\nPara el postre se usa la de arriba.{0D}\nEn la mesa occidental no hay{0D}\ncuchara para el arroz.{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "841f224a",
+   "es": "En la mesa occidental, ¿cómo\nse cogen bien el cuchillo y\nel tenedor?{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "f5507a9a",
+   "es": "Coge el cuchillo con el índice sobre{0D}\nel lomo y agárralo firme. Sujeta el{0D}\ntenedor con pulgar e índice. Lo{0D}\nbásico es cuchillo en la derecha y{0D}\ntenedor en la izquierda, pero se{0D}\npueden cambiar.{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "37c02bd8",
+   "es": "¿Cuál indica que ya has terminado\nde comer?{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "02ba66e4",
+   "es": "Al acabar, deja cuchillo y tenedor{0D}\njuntos abajo a la derecha del plato,{0D}\ncon el filo hacia dentro y las púas{0D}\nhacia arriba.{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "c6790319",
+   "es": "¿Cuál indica que aún sigues\ncomiendo?{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "7ce2138d",
+   "es": "Si haces una pausa, deja el cuchillo{0D}\na la derecha y el tenedor a la{0D}\nizquierda en V invertida. El filo{0D}\nhacia dentro y el tenedor boca{0D}\nabajo.{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "17c0ebc8",
+   "es": "¿Por qué lado hay que sentarse\nen un restaurante?{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "0ee1726d",
+   "es": "Izquierda{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "05a35eae",
+   "es": "Derecha{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "fd2f7cd5",
+   "es": "Lado no hábil{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "f2cb8d3e",
+   "es": "La norma es sentarse por la{0D}\nizquierda. Si hay poco sitio o{0D}\nllevas bolsas, vale cualquiera.{0D}\nAl levantarte, igual: sal por la{0D}\nizquierda de la silla.{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "3ac01950",
+   "es": "En un restaurante, ¿dónde NO\nse debe dejar el bolso?{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "e8c0b747",
+   "es": "En la mesa{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "36349574",
+   "es": "En la espalda{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "6ad4ec01",
+   "es": "A tus pies{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "0a4df9cd",
+   "es": "Los bolsos pequeños, contra el{0D}\nrespaldo. Si es grande y estorba,{0D}\njunto a tu pie derecho. Si hay{0D}\nalguien a la derecha, al izquierdo.{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "5938bd36",
+   "es": "¿Cómo se coloca bien la\nservilleta en un\nrestaurante?{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "8564b6ff",
+   "es": "Metida en el cuello{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "15d4def2",
+   "es": "Doblada sobre el regazo{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "03f2f5db",
+   "es": "Abierta sobre el regazo{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "77cd2326",
+   "es": "Dobla la servilleta por la mitad y{0D}\nponla en el regazo, con el doblez{0D}\nhacia ti.{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "ccf17da6",
+   "es": "¿Cuál es un buen modal en un\nrestaurante?{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "12f33445",
+   "es": "No hablar con la boca llena{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "cbac005d",
+   "es": "Hablar aun con la boca llena{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "d1ff9026",
+   "es": "Apoyar la mano libre en el regazo{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "9ec9cbd9",
+   "es": "Hablar con la boca llena enseña lo{0D}\nque hay dentro y puede salpicar.{0D}\nTraga siempre antes de empezar{0D}\na hablar.{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "090cba8a",
+   "es": "¿Qué es correcto sobre el\nlavafrutas?{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "8cb321ff",
+   "es": "Para lavarse las yemas{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "33a84f7d",
+   "es": "Para beberlo como agua{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "d7174511",
+   "es": "Si lo sirven, hay que usarlo{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "3fcfe9a2",
+   "es": "El lavafrutas es un cuenco de metal{0D}\no cristal con agua para enjuagarse{0D}\nlos dedos. Se sirve con lo que puede{0D}\ncomerse con la mano, como fruta,{0D}\ngambas o cangrejo, pero no es{0D}\nobligatorio usarlo.{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "95214ab2",
+   "es": "¿Cuál es la forma correcta de\nusar el lavafrutas?{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "71429235",
+   "es": "Limpiar con una servilleta húmeda{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "a6110097",
+   "es": "Mojar las yemas, mano a mano{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "a498ea1e",
+   "es": "Meter las dos manos a la vez{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "e828180b",
+   "es": "Lávate los dedos en el cuenco una{0D}\nmano cada vez y sécalos bien con la{0D}\nservilleta.{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "e3b44726",
+   "es": "En un menú francés por platos,\n¿qué se sirve primero?{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "2c35302e",
+   "es": "Ensalada{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "14c4f9b8",
+   "es": "Sopa{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "7d61f2b9",
+   "es": "Bollo{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "d3cf53f1",
+   "es": "En un menú francés los platos van en{0D}\norden. Los principales son:{0D}\n1. Entrante 2. Ensalada 3. Sopa{0D}\n4. Pan 5. Pescado 6. Sorbete{0D}\n7. Carne 8. Queso 9. Postre{0D}\n10. Café 11. Petits fours{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "52c3d602",
+   "es": "Ordena los puntos de la carne de\nmás hecha a menos{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "71e9ccdc",
+   "es": "Poco hecha{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "36d77bf2",
+   "es": "Muy hecha{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "01830021",
+   "es": "Al punto{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "ef5daa05",
+   "es": "Puntos de la carne: poco hecha, por{0D}\nfuera sellada y por dentro cruda.{0D}\nAl punto, bien sellada y rosada en{0D}\nel centro. Muy hecha, cocinada del{0D}\ntodo.{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "4b170ad5",
+   "es": "Al comer un filete con\ncuchillo y tenedor, ¿qué es\nlo correcto?{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "14c1052b",
+   "es": "Cortar por el lado no hábil{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "d5eb2493",
+   "es": "Cortar por el lado hábil{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "067c5362",
+   "es": "Cortar toda la carne antes{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "2ed6c78e",
+   "es": "Si eres diestra, sujeta el extremo{0D}\nizquierdo con el tenedor y corta{0D}\nbocado a bocado. Si cortas todo de{0D}\ngolpe, se sale el jugo y la carne{0D}\nse enfría antes, así que evítalo.{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "e994120e",
+   "es": "Comida la parte de arriba de un\npescado con espina, ¿cómo se\ncome la de abajo?{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "e9d60ff4",
+   "es": "Comer el otro lado entre espinas{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "f5c20f03",
+   "es": "Darle la vuelta y comer igual{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "7d3ac050",
+   "es": "Quitar la espina y comer debajo{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "12b20681",
+   "es": "Para comer la parte de abajo de un{0D}\npescado no le des la vuelta. Quita{0D}\nespina, cabeza y demás y come la{0D}\ncarne de debajo. La regla vale en{0D}\nOccidente y en Japón.{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "4c984965",
+   "es": "Si la sopa quema, ¿qué NO es\napropiado?{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "67bcb755",
+   "es": "Soplar la sopa para enfriarla{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "48221575",
+   "es": "Beber algo frío{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "b0f5049b",
+   "es": "Remover despacio con la cuchara{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "f8505795",
+   "es": "Para enfriar la sopa, remuévela\ndespacio o pasa el dorso de la\ncuchara por la superficie.\nEsos son buenos modales.\nSoplar es un tabú.{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "122de587",
+   "es": "¿Qué NO es correcto al\ncomer pan en la mesa\noccidental?{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "54c3e019",
+   "es": "Recoger tus propias migas{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "00d93955",
+   "es": "Partirlo bocado a bocado{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "4edc8336",
+   "es": "¿Sin plato? Ponlo en el mantel{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "5eb6f8d0",
+   "es": "Recoger las migas del mantel es{0D}\ncosa de quien sirve. No hace falta{0D}\nque lo hagas tú.{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "1ac89e90",
+   "es": "¿Por qué se sirven galletas o\nbarquillos con el helado? ¿Cuál\nes la mejor razón?{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "c8467d6c",
+   "es": "Para disfrutar otra textura{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "3a4b481d",
+   "es": "Para comerlos con el helado{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "da0ef977",
+   "es": "Para recuperar el paladar{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "2ba94c53",
+   "es": "Las galletas o barquillos con el{0D}\nhelado devuelven la sensibilidad a{0D}\nla lengua tras el frío.{0D}\nAlternándolos con el helado,{0D}\ndisfrutas más de su sabor.{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "9d08032c",
+   "es": "Tenedor y cuchillo son clave en\nla cocina occidental. ¿Cuándo\nllegó el tenedor a Francia?{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "cec88264",
+   "es": "Años 1300{05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "813b67b8",
+   "es": "Años 1500{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "fc38c41b",
+   "es": "Años 1700{05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "96038702",
+   "es": "En 1533, al casarse Catalina de los{0D}\nMédici, italiana, con el rey de{0D}\nFrancia, el tenedor llegó a la{0D}\ncorte. Hasta entonces, dicen, hasta{0D}\nla familia real francesa comía con{0D}\nlas manos.{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "feb5e65c",
+   "es": "¿En qué país nació la primera\nguía de modales en la mesa,\n\"50 reglas para comer\"?{05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "67bf1478",
+   "es": "Japón{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "0f17450f",
+   "es": "Francia{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "13ac5080",
+   "es": "Italia{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "25d85a67",
+   "es": "Se dice que la primera guía de{0D}\netiqueta la escribió el jefe de{0D}\ncocina que acompañó a Catalina de{0D}\nMédici cuando se casó con el rey.{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "1b5bb64e",
+   "es": "En Francia, antes de usarse\ncuchillo y tenedor, ¿cómo se\nsolía comer?{05}{05}{05}"
+  },
+  {
+   "i": 126,
+   "src": "a8f78681",
+   "es": "Pellizcando con dos cucharas{05}{05}{05}"
+  },
+  {
+   "i": 127,
+   "src": "d547879a",
+   "es": "Pinchando con palillos de madera{05}{05}{05}"
+  },
+  {
+   "i": 128,
+   "src": "4d5f6048",
+   "es": "Cortar con cuchillo, comer a mano{05}{05}{05}"
+  },
+  {
+   "i": 129,
+   "src": "701d1ee8",
+   "es": "En Francia, antes de llegar de{0D}\nItalia el tenedor, la carne o el{0D}\npescado de las fuentes se cortaban{0D}\ncon cuchillo y se comían a mano.{0D}\nLas sopas y líquidos, dicen, se{0D}\nempapaban con pan.{05}{05}{05}"
+  },
+  {
+   "i": 130,
+   "src": "6571a37c",
+   "es": "¿Cómo se coge correctamente una\ncopa de vino?{05}{05}{05}"
+  },
+  {
+   "i": 134,
+   "src": "db7e4451",
+   "es": "La copa de vino se coge por el pie,{0D}\ncon los dedos juntos. Cogerla por el{0D}\ncáliz calienta el vino, así que no{0D}\nes de buena educación.{05}{05}{05}"
+  },
+  {
+   "i": 135,
+   "src": "856e4d9b",
+   "es": "El vino puede ser tinto,\nblanco o rosé. ¿Qué\nsignifica \"rosé\"?{05}{05}{05}"
+  },
+  {
+   "i": 136,
+   "src": "10996a54",
+   "es": "Mostaza{05}{05}{05}"
+  },
+  {
+   "i": 137,
+   "src": "5c4e0c98",
+   "es": "Rosa{05}{05}{05}"
+  },
+  {
+   "i": 138,
+   "src": "e4111c35",
+   "es": "Verde{05}{05}{05}"
+  },
+  {
+   "i": 139,
+   "src": "e2c7abcd",
+   "es": "\"Rosé\" viene del francés \"rosa\".\nComo dice el nombre, es un vino\nrosado que, según dicen, va bien con\ncualquier plato.{05}{05}{05}"
+  },
+  {
+   "i": 140,
+   "src": "c3824c17",
+   "es": "¿Qué se hace si queda carmín\nen la copa?{05}{05}{05}"
+  },
+  {
+   "i": 141,
+   "src": "78ca74b5",
+   "es": "Limpiar la copa con la servilleta{05}{05}{05}"
+  },
+  {
+   "i": 142,
+   "src": "504313dc",
+   "es": "Limpiarse los dedos en ella{05}{05}{05}"
+  },
+  {
+   "i": 143,
+   "src": "d0289ca5",
+   "es": "Beber por el otro lado{05}{05}{05}"
+  },
+  {
+   "i": 144,
+   "src": "bd02fe44",
+   "es": "Si queda carmín en la copa, quítalo{0D}\ncon la yema del dedo y límpiate el{0D}\ndedo en la servilleta.{0D}\nMejor aún, date toques en los labios{0D}\ncon la servilleta antes de beber,{0D}\nen vez de limpiar cada vez{0D}\nque se marque.{05}{05}{05}"
+  },
+  {
+   "i": 145,
+   "src": "4841f12e",
+   "es": "¿Cuál de estos\nsignifica \"apéritif\"?{05}{05}{05}"
+  },
+  {
+   "i": 146,
+   "src": "5ff1144a",
+   "es": "Digestivo{05}{05}{05}"
+  },
+  {
+   "i": 147,
+   "src": "8f8a00ce",
+   "es": "Armañac{05}{05}{05}"
+  },
+  {
+   "i": 148,
+   "src": "69024537",
+   "es": "Aperitivo{05}{05}{05}"
+  },
+  {
+   "i": 149,
+   "src": "9d1f21a8",
+   "es": "En la mesa francesa, la bebida antes{0D}\nde comer que abre el apetito es el{0D}\n\"apéritif\", o aperitivo.{0D}\nLa de después del café es el{0D}\ndigestivo: suele ser coñac{0D}\no brandy.{05}{05}{05}"
+  },
+  {
+   "i": 150,
+   "src": "dd2759b6",
+   "es": "¿Qué modal con el vino es\n\"inadecuado\"?{05}{05}{05}"
+  },
+  {
+   "i": 151,
+   "src": "47f9aa2a",
+   "es": "Limpiar los labios antes de beber{05}{05}{05}"
+  },
+  {
+   "i": 152,
+   "src": "5b42e19e",
+   "es": "Dejar de comer mientras sirven{05}{05}{05}"
+  },
+  {
+   "i": 153,
+   "src": "b349fac8",
+   "es": "Poner la copa boca abajo{05}{05}{05}"
+  },
+  {
+   "i": 154,
+   "src": "ed6a050b",
+   "es": "Para rechazar vino, basta con poner{0D}\nla mano un momento sobre la copa.{0D}\nTaparla con la mano o darle la{0D}\nvuelta es de mala educación.{05}{05}{05}"
+  },
+  {
+   "i": 155,
+   "src": "3243a1bb",
+   "es": "¿En qué orden se examina el\nvino al catarlo?{05}{05}{05}"
+  },
+  {
+   "i": 156,
+   "src": "59686fc6",
+   "es": "Color{05}{05}{05}"
+  },
+  {
+   "i": 157,
+   "src": "5af2de2e",
+   "es": "Aroma{05}{05}{05}"
+  },
+  {
+   "i": 158,
+   "src": "2b776403",
+   "es": "Sabor{05}{05}{05}"
+  },
+  {
+   "i": 159,
+   "src": "5aa0f8cc",
+   "es": "La cata debe ser ágil. Primero, con{0D}\nla copa en la mesa, mira el color.{0D}\nLuego agítala despacio para sacar el{0D}\naroma y toma un sorbito para{0D}\ncomprobar el sabor.{05}{05}{05}"
+  },
+  {
+   "i": 160,
+   "src": "56ae4767",
+   "es": "El saludo es la base del trato.\n¿Qué reverencia se usa más con\nun superior?{05}{05}{05}"
+  },
+  {
+   "i": 161,
+   "src": "ca74c462",
+   "es": "Leve{05}{05}{05}"
+  },
+  {
+   "i": 162,
+   "src": "5a4950c9",
+   "es": "Normal{05}{05}{05}"
+  },
+  {
+   "i": 163,
+   "src": "58139a8a",
+   "es": "Profunda{05}{05}{05}"
+  },
+  {
+   "i": 164,
+   "src": "f8ffd45a",
+   "es": "Una reverencia leve inclina el\ncuerpo unos 15 grados, al cruzarse\nen un pasillo. La profunda, unos 45,\nes para disculparse. La normal está\nen medio.{05}{05}{05}"
+  },
+  {
+   "i": 165,
+   "src": "e8a7a781",
+   "es": "¿Cuál está \"mal\" para una\nreverencia elegante?{05}{05}{05}"
+  },
+  {
+   "i": 166,
+   "src": "7abf853f",
+   "es": "Mirar a la persona e inclinarse{05}{05}{05}"
+  },
+  {
+   "i": 167,
+   "src": "375e0b1c",
+   "es": "Espalda recta, doblar la cadera{05}{05}{05}"
+  },
+  {
+   "i": 168,
+   "src": "8c520bcb",
+   "es": "Inclinar muchas veces la cabeza{05}{05}{05}"
+  },
+  {
+   "i": 169,
+   "src": "ce4577e0",
+   "es": "Al hacer una reverencia, mira a\nla persona antes y después,\nponte recta y dobla la\ncintura. Con los dedos juntos\nqueda elegante. Repetirla, no.{05}{05}{05}"
+  },
+  {
+   "i": 170,
+   "src": "b90c281b",
+   "es": "¿Qué saludo \"no está\nbien\"?{05}{05}{05}"
+  },
+  {
+   "i": 171,
+   "src": "f3899342",
+   "es": "Saludar mientras andas{05}{05}{05}"
+  },
+  {
+   "i": 172,
+   "src": "0eb86f1c",
+   "es": "Mirar y luego inclinarse{05}{05}{05}"
+  },
+  {
+   "i": 173,
+   "src": "a63e0fb2",
+   "es": "Espalda recta, dobla caderas{05}{05}{05}"
+  },
+  {
+   "i": 174,
+   "src": "476f0928",
+   "es": "Mira siempre a la persona antes de\nla reverencia. No se debe hacer\nandando. Si tienes que saludar al\nandar, que se te oiga bien.{05}{05}{05}"
+  },
+  {
+   "i": 175,
+   "src": "dc114aaf",
+   "es": "¿Cuál es la clave para\ncaminar con elegancia?{05}{05}{05}"
+  },
+  {
+   "i": 176,
+   "src": "1edc5446",
+   "es": "Mantén el torso firme{05}{05}{05}"
+  },
+  {
+   "i": 177,
+   "src": "da2d334a",
+   "es": "Camina con tacones{05}{05}{05}"
+  },
+  {
+   "i": 178,
+   "src": "fc53e939",
+   "es": "Balancea los brazos{05}{05}{05}"
+  },
+  {
+   "i": 179,
+   "src": "ea9ad742",
+   "es": "Para caminar con elegancia, mantén{0D}\nla espalda recta y el torso firme.{0D}\nCamina como sobre una línea, sin{0D}\nlevantar mucho los talones.{05}{05}{05}"
+  },
+  {
+   "i": 180,
+   "src": "dc8ab7fb",
+   "es": "¿Qué postura al sentarse es\n\"incorrecta\"?{05}{05}{05}"
+  },
+  {
+   "i": 181,
+   "src": "7e4b580b",
+   "es": "Apoya los talones en el suelo{05}{05}{05}"
+  },
+  {
+   "i": 182,
+   "src": "64738282",
+   "es": "Siéntate con la espalda recta{05}{05}{05}"
+  },
+  {
+   "i": 183,
+   "src": "1ba5cd8a",
+   "es": "Siéntate al borde e inclínate{05}{05}{05}"
+  },
+  {
+   "i": 184,
+   "src": "deda014c",
+   "es": "Al sentarte, mantén la espalda{0D}\nrecta y siéntate del todo,{0D}\ncontra el respaldo{05}{05}{05}"
+  },
+  {
+   "i": 185,
+   "src": "f559dac9",
+   "es": "¿Cuál es la forma correcta de\nintercambiar tarjetas?{05}{05}{05}"
+  },
+  {
+   "i": 186,
+   "src": "1f21521e",
+   "es": "Ofrece primero al más joven{05}{05}{05}"
+  },
+  {
+   "i": 187,
+   "src": "103a9b28",
+   "es": "Sujeta su tarjeta sobre tu cintura{05}{05}{05}"
+  },
+  {
+   "i": 188,
+   "src": "29625d27",
+   "es": "Guarda la tarjeta enseguida{05}{05}{05}"
+  },
+  {
+   "i": 189,
+   "src": "6e4e14d2",
+   "es": "No guardes su tarjeta enseguida,{0D}\nrevisa su cargo y nombre.{0D}\nSacar una tarjeta ya guardada{0D}\nes descortés. El de menor rango{0D}\nofrece primero, pero en visitas,{0D}\nofrece primero el visitante{05}{05}{05}"
+  },
+  {
+   "i": 190,
+   "src": "5ad32971",
+   "es": "¿Qué es \"indeseable\"\nal gestionar las\ntarjetas recibidas?{05}{05}{05}"
+  },
+  {
+   "i": 191,
+   "src": "6ad7b634",
+   "es": "Ordénalas el mismo día{05}{05}{05}"
+  },
+  {
+   "i": 192,
+   "src": "1364580a",
+   "es": "Anota la fecha y sus datos{05}{05}{05}"
+  },
+  {
+   "i": 193,
+   "src": "ae18329b",
+   "es": "Guárdala en el bolsillo trasero{05}{05}{05}"
+  },
+  {
+   "i": 194,
+   "src": "6c4dbfc1",
+   "es": "Ordena las tarjetas recibidas el{0D}\nmismo día, mientras están frescas.{0D}\nAnota la fecha, el motivo y notas{0D}\npara después. Pero escribir sobre{0D}\nuna tarjeta delante de quien te la{0D}\ndio es una falta de educación{05}{05}{05}"
+  },
+  {
+   "i": 195,
+   "src": "281e3dcc",
+   "es": "Si te quedas sin tarjetas,\n¿qué deberías hacer?{05}{05}{05}"
+  },
+  {
+   "i": 196,
+   "src": "c19dc28f",
+   "es": "Darla otro día{05}{05}{05}"
+  },
+  {
+   "i": 197,
+   "src": "9219ea9d",
+   "es": "Ir a por ellas{05}{05}{05}"
+  },
+  {
+   "i": 198,
+   "src": "9e0abd4f",
+   "es": "Escribir nota{05}{05}{05}"
+  },
+  {
+   "i": 199,
+   "src": "36d54318",
+   "es": "Si te quedas sin tarjetas,{0D}\npide disculpas y preséntate.{0D}\nLleva tarjetas en la próxima{0D}\nvisita con una disculpa{05}{05}{05}"
+  },
+  {
+   "i": 200,
+   "src": "1ff01469",
+   "es": "Hay 3 tipos. ¿Cuál\nhumilla tus propias\nacciones?{05}{05}{05}"
+  },
+  {
+   "i": 201,
+   "src": "da346100",
+   "es": "Cortés{05}{05}{05}"
+  },
+  {
+   "i": 202,
+   "src": "cc36b578",
+   "es": "Respet.{05}{05}{05}"
+  },
+  {
+   "i": 203,
+   "src": "9edaa3de",
+   "es": "Humilde{05}{05}{05}"
+  },
+  {
+   "i": 204,
+   "src": "80f4bc03",
+   "es": "El keigo tiene 3 tipos: el sonkeigo{0D}\nhonra a los demás, el kenjogo te{0D}\nrebaja a ti y el teineigo usa{0D}\npalabras corteses.{05}{05}{05}"
+  },
+  {
+   "i": 205,
+   "src": "5a0f565e",
+   "es": "Los honoríficos importan en\nel trabajo. ¿Qué sigue tras\n\"La clienta...\"?{05}{05}{05}"
+  },
+  {
+   "i": 206,
+   "src": "766f58cf",
+   "es": "ha venido{05}{05}{05}"
+  },
+  {
+   "i": 207,
+   "src": "e290a860",
+   "es": "vino{05}{05}{05}"
+  },
+  {
+   "i": 208,
+   "src": "b7afbf05",
+   "es": "ha llegado{05}{05}{05}"
+  },
+  {
+   "i": 209,
+   "src": "6143d381",
+   "es": "Para honrar a una clienta usa las{0D}\nformas de respeto. \"Mairu\" es{0D}\nhumilde y no encaja.{05}{05}{05}"
+  },
+  {
+   "i": 210,
+   "src": "7e9e309e",
+   "es": "¿Cómo se dicen con cortesía\npalabras como \"coffee\" y \"beer\"?{05}{05}{05}"
+  },
+  {
+   "i": 211,
+   "src": "d6ed808a",
+   "es": "Tal cual{05}{05}{05}"
+  },
+  {
+   "i": 212,
+   "src": "ab60100b",
+   "es": "Añade \"o-\"{05}{05}{05}"
+  },
+  {
+   "i": 213,
+   "src": "75055d73",
+   "es": "Añade \"go-\"{05}{05}{05}"
+  },
+  {
+   "i": 214,
+   "src": "702428bd",
+   "es": "Las palabras extranjeras no suelen{0D}\nllevar \"o-\" ni \"go-\". Demasiada{0D}\ncortesía suena rara.{05}{05}{05}"
+  },
+  {
+   "i": 215,
+   "src": "9d030d8c",
+   "es": "¿Cómo se sujetan\nbien?{05}{05}{05}"
+  },
+  {
+   "i": 219,
+   "src": "8c9bf3a5",
+   "es": "Sujeta el palo bajo entre la base{0D}\ndel pulgar y el anular, el de{0D}\narriba, con pulgar, índice y medio.{0D}\nMueve solo el de arriba para{0D}\ncoger la comida.{05}{05}{05}"
+  },
+  {
+   "i": 220,
+   "src": "1474bb61",
+   "es": "¿Cómo se toman\nbien?{05}{05}{05}"
+  },
+  {
+   "i": 221,
+   "src": "db1d3cd7",
+   "es": "Coge con la izquierda y pásalos{05}{05}{05}"
+  },
+  {
+   "i": 222,
+   "src": "61b19a29",
+   "es": "Con ambas manos, en 3 pasos{05}{05}{05}"
+  },
+  {
+   "i": 223,
+   "src": "ec096885",
+   "es": "Usar solo la mano derecha{05}{05}{05}"
+  },
+  {
+   "i": 224,
+   "src": "39bc0025",
+   "es": "Usa las dos manos: levántalos con la{0D}\nderecha, pon la izquierda debajo,{0D}\ndesliza la derecha, cambia el agarre{0D}\ny suelta la izquierda.{05}{05}{05}"
+  },
+  {
+   "i": 225,
+   "src": "fdb5aa17",
+   "es": "¿Cuál NO es un gesto\ncorrecto con los palillos?{05}{05}{05}"
+  },
+  {
+   "i": 226,
+   "src": "9f4ddd45",
+   "es": "Frota las puntas entre sí{05}{05}{05}"
+  },
+  {
+   "i": 227,
+   "src": "000a4f28",
+   "es": "Quita astillas a mano{05}{05}{05}"
+  },
+  {
+   "i": 228,
+   "src": "3e11dc01",
+   "es": "Devuelve los palillos a su estuche{05}{05}{05}"
+  },
+  {
+   "i": 229,
+   "src": "1f37a107",
+   "es": "Frotar los palillos sugiere que{0D}\nson de mala calidad, así que{0D}\nevítalo. Si las astillas te{0D}\nmolestan, quítalas a mano con{0D}\ndiscreción.{05}{05}{05}"
+  },
+  {
+   "i": 230,
+   "src": "2e0b4cd2",
+   "es": "Al comer con el cuenco en la\nmano, ¿cómo coges los palillos?{05}{05}{05}"
+  },
+  {
+   "i": 231,
+   "src": "94537b8d",
+   "es": "Coge ambos a la vez{05}{05}{05}"
+  },
+  {
+   "i": 232,
+   "src": "72a77a90",
+   "es": "Coge los palillos, luego el cuenco{05}{05}{05}"
+  },
+  {
+   "i": 233,
+   "src": "7fab99d7",
+   "es": "Coge el cuenco, luego los palillos{05}{05}{05}"
+  },
+  {
+   "i": 234,
+   "src": "e95ff47b",
+   "es": "Para comer del cuenco, cógelo{0D}\nprimero con ambas manos, libera{0D}\nla derecha y toma los palillos.{0D}\nNo los uses solo con la derecha:{0D}\nsujeta el cuenco con la izquierda{0D}\npara cambiar el agarre.{05}{05}{05}"
+  },
+  {
+   "i": 235,
+   "src": "ef953f25",
+   "es": "Al terminar de comer, ¿cuál es la\nforma correcta de tratar los\npalillos usados?{05}{05}{05}"
+  },
+  {
+   "i": 236,
+   "src": "c918d290",
+   "es": "En su funda, con la punta doblada{05}{05}{05}"
+  },
+  {
+   "i": 237,
+   "src": "243cfe88",
+   "es": "De lado sobre el cuenco{05}{05}{05}"
+  },
+  {
+   "i": 238,
+   "src": "f16ddeae",
+   "es": "Doblar la funda y apoyarlos{05}{05}{05}"
+  },
+  {
+   "i": 239,
+   "src": "0db487dd",
+   "es": "Al guardar los palillos usados en su{0D}\nfunda, dobla la punta para que se{0D}\nvea que ya están usados.{05}{05}{05}"
+  },
+  {
+   "i": 240,
+   "src": "245d0699",
+   "es": "¿Cómo llamamos en general a las\nmalas costumbres con los palillos?{05}{05}{05}"
+  },
+  {
+   "i": 241,
+   "src": "33a468f2",
+   "es": "Mayoi{05}{05}{05}"
+  },
+  {
+   "i": 242,
+   "src": "b55a4159",
+   "es": "Chigai{05}{05}{05}"
+  },
+  {
+   "i": 243,
+   "src": "5c88c383",
+   "es": "Kirai{05}{05}{05}"
+  },
+  {
+   "i": 244,
+   "src": "0a516ca5",
+   "es": "Los usos incorrectos de los{0D}\npalillos en Japón se llaman{0D}\n\"kirai-bashi\": mayoi-bashi,{0D}\nnamida-bashi, seseri-bashi y más.{05}{05}{05}"
+  },
+  {
+   "i": 245,
+   "src": "d601e574",
+   "es": "¿Cuál de estos significa usar\nlos palillos para buscar entre\nla comida?{05}{05}{05}"
+  },
+  {
+   "i": 246,
+   "src": "d0390ad8",
+   "es": "Lamer{05}{05}{05}"
+  },
+  {
+   "i": 247,
+   "src": "fb5d1fa2",
+   "es": "Rebuscar{05}{05}{05}"
+  },
+  {
+   "i": 248,
+   "src": "eb286dc9",
+   "es": "Señalar{05}{05}{05}"
+  },
+  {
+   "i": 249,
+   "src": "41a354cd",
+   "es": "\"Rebuscar\" es usar los palillos\npara buscar comida en vez de\ncomer de la parte de arriba.\n\"Lamer\" es meter las puntas en\nla boca, y \"Señalar\" es señalar\ncosas con los palillos{05}{05}{05}"
+  },
+  {
+   "i": 250,
+   "src": "16f049ee",
+   "es": "¿Cuál es pasar comida\nde unos palillos a otros,\nuna mala costumbre?{05}{05}{05}"
+  },
+  {
+   "i": 251,
+   "src": "0007b11a",
+   "es": "Watashi{05}{05}{05}"
+  },
+  {
+   "i": 252,
+   "src": "6480df32",
+   "es": "Utsuri{05}{05}{05}"
+  },
+  {
+   "i": 253,
+   "src": "716bede0",
+   "es": "Hiroi{05}{05}{05}"
+  },
+  {
+   "i": 254,
+   "src": "29b05c7e",
+   "es": "\"Hiroi-bashi\" es pasar la comida{0D}\nde unos palillos a otros.{0D}\n\"Watashi-bashi\" es ponerlos{0D}\nsobre el cuenco, \"utsuri-bashi\"{0D}\nes tocar un plato y luego coger{0D}\notro. Todo es mala educación.{05}{05}{05}"
+  },
+  {
+   "i": 255,
+   "src": "120c3d74",
+   "es": "¿Cuál es mantener los palillos\nencima de la comida, sin saber\nqué coger?{05}{05}{05}"
+  },
+  {
+   "i": 256,
+   "src": "33a468f2",
+   "es": "Mayoi{05}{05}{05}"
+  },
+  {
+   "i": 257,
+   "src": "6480df32",
+   "es": "Utsuri{05}{05}{05}"
+  },
+  {
+   "i": 258,
+   "src": "d7322cef",
+   "es": "Mawashi{05}{05}{05}"
+  },
+  {
+   "i": 259,
+   "src": "49891c85",
+   "es": "\"Mayoi-bashi\" es mover los palillos{0D}\nsin saber qué plato coger.{0D}\n\"Utsuri-bashi\" es tocar un plato{0D}\ny luego coger otro, \"mawashi-bashi\"{0D}\nes remover la sopa con palillos.{0D}\nTodo es mala educación.{05}{05}{05}"
+  },
+  {
+   "i": 260,
+   "src": "830082ff",
+   "es": "¿Cómo se llama dejar gotear el\njugo de la comida al comer?{05}{05}{05}"
+  },
+  {
+   "i": 261,
+   "src": "79977929",
+   "es": "Goteo{05}{05}{05}"
+  },
+  {
+   "i": 262,
+   "src": "6480df32",
+   "es": "Utsuri{05}{05}{05}"
+  },
+  {
+   "i": 263,
+   "src": "d0390ad8",
+   "es": "Lamer{05}{05}{05}"
+  },
+  {
+   "i": 264,
+   "src": "a39372b3",
+   "es": "\"Namida-bashi\" es comer dejando{0D}\ncaer salsa por todas partes.{0D}\n\"Utsuri-bashi\" es tocar un plato{0D}\ny luego coger otro, y{0D}\n\"neburi-bashi\" es chupar las puntas.{0D}\nTodo es mala educación.{05}{05}{05}"
+  },
+  {
+   "i": 265,
+   "src": "27ba54ed",
+   "es": "¿Cuál NO es correcto al\ndisponer una bandeja japonesa?{05}{05}{05}"
+  },
+  {
+   "i": 266,
+   "src": "9716e344",
+   "es": "Sopa a la derecha{05}{05}{05}"
+  },
+  {
+   "i": 267,
+   "src": "d27f6697",
+   "es": "Sopa a izquierda{05}{05}{05}"
+  },
+  {
+   "i": 268,
+   "src": "037cf9c1",
+   "es": "Arroz al frente{05}{05}{05}"
+  },
+  {
+   "i": 269,
+   "src": "4fd85e81",
+   "es": "En las comidas japonesas, lo que más{0D}\nusas va más cerca de ti: los{0D}\npalillos delante, arroz delante a la{0D}\nizquierda, sopa a la derecha.{05}{05}{05}"
+  },
+  {
+   "i": 270,
+   "src": "dd6a54ec",
+   "es": "Al servir arroz en un cuenco,\n¿qué cantidad es\nuna buena referencia?{05}{05}{05}"
+  },
+  {
+   "i": 271,
+   "src": "40c633fb",
+   "es": "Unos 70% lleno{05}{05}{05}"
+  },
+  {
+   "i": 272,
+   "src": "f2517959",
+   "es": "Hasta el borde{05}{05}{05}"
+  },
+  {
+   "i": 273,
+   "src": "7c7490fb",
+   "es": "Forma de montículo{05}{05}{05}"
+  },
+  {
+   "i": 274,
+   "src": "67e5ea72",
+   "es": "No aplastes el arroz con la pala,{0D}\nrellena el cuenco al 70-80%, con{0D}\naire dentro. Un cuenco colmado es un{0D}\n\"makura-meshi\", ofrenda a los{0D}\nmuertos, así que ten cuidado.{05}{05}{05}"
+  },
+  {
+   "i": 275,
+   "src": "e0f74bde",
+   "es": "¿Cuál es la norma correcta cuando\nquieres más arroz?{05}{05}{05}"
+  },
+  {
+   "i": 276,
+   "src": "d5e430ed",
+   "es": "Aplaudir dos veces para llamar{05}{05}{05}"
+  },
+  {
+   "i": 277,
+   "src": "e6ec4625",
+   "es": "Esperar con cuenco vacío fuera{05}{05}{05}"
+  },
+  {
+   "i": 278,
+   "src": "519a0b79",
+   "es": "Esperar con un bocado de arroz{05}{05}{05}"
+  },
+  {
+   "i": 279,
+   "src": "55942ba2",
+   "es": "En las comidas japonesas, si quieres{0D}\nmás arroz, deja un bocado y espera,{0D}\nlo que significa \"que nuestros lazos{0D}\nno se corten\". Hoy en día, fuera de{0D}\nun kaiseki formal, casi nadie le da{0D}\nimportancia.{05}{05}{05}"
+  },
+  {
+   "i": 280,
+   "src": "57d03910",
+   "es": "Al comer un pez entero a la\njaponesa, ¿qué haces después\nde acabar el lado de arriba?{05}{05}{05}"
+  },
+  {
+   "i": 281,
+   "src": "7d3ac050",
+   "es": "Quitar la espina y comer debajo{05}{05}{05}"
+  },
+  {
+   "i": 282,
+   "src": "f5c20f03",
+   "es": "Dar la vuelta al pez y comer el otro{05}{05}{05}"
+  },
+  {
+   "i": 283,
+   "src": "e9d60ff4",
+   "es": "Comer lo de abajo entre las espinas{05}{05}{05}"
+  },
+  {
+   "i": 284,
+   "src": "65f34824",
+   "es": "Con un pez entero, empieza por{0D}\ndetrás de la cabeza. Al terminar{0D}\nel lado de arriba, no lo des{0D}\nla vuelta: quita la espina y la{0D}\ncabeza, y come lo de debajo.{05}{05}{05}"
+  },
+  {
+   "i": 285,
+   "src": "e0e0f483",
+   "es": "¿Cuál es la norma correcta para\ncomer sashimi en una comida\njaponesa?{05}{05}{05}"
+  },
+  {
+   "i": 286,
+   "src": "920c627a",
+   "es": "Empezar por los sabores más suaves{05}{05}{05}"
+  },
+  {
+   "i": 287,
+   "src": "eb263420",
+   "es": "Disolver el wasabi en salsa de soja{05}{05}{05}"
+  },
+  {
+   "i": 288,
+   "src": "08830ea1",
+   "es": "La guarnición es solo decoración{05}{05}{05}"
+  },
+  {
+   "i": 289,
+   "src": "591e1f95",
+   "es": "Come el sashimi de más suave{0D}\na más intenso. Las piezas más{0D}\nsuaves van delante, si dudas,{0D}\nempieza por ahí.{0D}\nLa guarnición no es un adorno:{0D}\nquita el olor a pescado y ayuda{0D}\na la digestión.{05}{05}{05}"
+  },
+  {
+   "i": 290,
+   "src": "fe095af4",
+   "es": "Cuando te sirven una tabla\nde tempura, ¿cuál es el orden\ncorrecto para comerla?{05}{05}{05}"
+  },
+  {
+   "i": 291,
+   "src": "70344c76",
+   "es": "Delante{05}{05}{05}"
+  },
+  {
+   "i": 292,
+   "src": "75dd4f3e",
+   "es": "Lo más caliente{05}{05}{05}"
+  },
+  {
+   "i": 293,
+   "src": "e4a888c4",
+   "es": "Los pequeños{05}{05}{05}"
+  },
+  {
+   "i": 294,
+   "src": "5b5ad3ae",
+   "es": "La tempura suave va delante y{0D}\nla más intensa detrás. Para no{0D}\nalterar la presentación, come{0D}\nen orden, de delante hacia atrás.{05}{05}{05}"
+  },
+  {
+   "i": 295,
+   "src": "a7bf8037",
+   "es": "¿Cuál NO es una norma\ncorrecta al comer platos\ncon salsa?{05}{05}{05}"
+  },
+  {
+   "i": 296,
+   "src": "cb8f409e",
+   "es": "Levantar el cuenco{05}{05}{05}"
+  },
+  {
+   "i": 297,
+   "src": "f5a30057",
+   "es": "Usar el papel como platito{05}{05}{05}"
+  },
+  {
+   "i": 298,
+   "src": "65e73ed7",
+   "es": "Poner la mano debajo{05}{05}{05}"
+  },
+  {
+   "i": 299,
+   "src": "c7d5b575",
+   "es": "En Japón, los cuencos que caben{0D}\nen la palma se levantan para{0D}\ncomer. Si no puedes levantar un{0D}\nplato, usa un platito o papel{0D}\npara no ensuciar la bandeja.{05}{05}{05}"
+  },
+  {
+   "i": 300,
+   "src": "1fd58c18",
+   "es": "¿Cuál es una mala manera\nde comer chawanmushi?{05}{05}{05}"
+  },
+  {
+   "i": 301,
+   "src": "1ab6c399",
+   "es": "Pasar los palillos por el borde{05}{05}{05}"
+  },
+  {
+   "i": 302,
+   "src": "ec7820bd",
+   "es": "Rebuscar en la taza buscando trozos{05}{05}{05}"
+  },
+  {
+   "i": 303,
+   "src": "c2314313",
+   "es": "Beber el caldo restante de la taza{05}{05}{05}"
+  },
+  {
+   "i": 304,
+   "src": "c74aa220",
+   "es": "Para el chawanmushi, pasa{0D}\nprimero los palillos o una{0D}\ncuchara por el borde para{0D}\nsoltarlo, así se come mejor.{0D}\nRebuscar con los palillos es{0D}\nmaleducado: se llama \"koji-bashi\".{05}{05}{05}"
+  },
+  {
+   "i": 305,
+   "src": "9ae841a2",
+   "es": "En la comida japonesa,\n¿qué se hace con la tapa\nde un cuenco vacío?{05}{05}{05}"
+  },
+  {
+   "i": 306,
+   "src": "46cb712b",
+   "es": "Volver a poner la tapa{05}{05}{05}"
+  },
+  {
+   "i": 307,
+   "src": "b358c833",
+   "es": "Dejarla un poco torcida{05}{05}{05}"
+  },
+  {
+   "i": 308,
+   "src": "38b3e683",
+   "es": "Ponerla del revés{05}{05}{05}"
+  },
+  {
+   "i": 309,
+   "src": "52e493a7",
+   "es": "Al terminar, pon la tapa como\nestaba. Del revés puede dañar el\nlacado. Al quitarla, se deja a la\nderecha.{05}{05}{05}"
+  },
+  {
+   "i": 310,
+   "src": "2666cf20",
+   "es": "¿Qué cocina tradicional japonesa\nse sirve en una bandeja con pies\nsiguiendo reglas fijas?{05}{05}{05}"
+  },
+  {
+   "i": 311,
+   "src": "7aab6538",
+   "es": "Kaiseki{05}{05}{05}"
+  },
+  {
+   "i": 312,
+   "src": "c7e59b64",
+   "es": "Kai-seki{05}{05}{05}"
+  },
+  {
+   "i": 313,
+   "src": "e1275da5",
+   "es": "Honzen{05}{05}{05}"
+  },
+  {
+   "i": 314,
+   "src": "01acec93",
+   "es": "El honzen es el estilo más formal de{0D}\ncomida japonesa. Nació en la era{0D}\nMuromachi y creció como banquete{0D}\nsamurái hasta la era Edo. Hoy se usa{0D}\ncasi solo en ceremonias como bodas y{0D}\nfunerales.{05}{05}{05}"
+  },
+  {
+   "i": 315,
+   "src": "7fb846fb",
+   "es": "¿Qué cocina japonesa a base\nde verduras sigue las\nenseñanzas budistas?{05}{05}{05}"
+  },
+  {
+   "i": 316,
+   "src": "c7e59b64",
+   "es": "Kaiseki{05}{05}{05}"
+  },
+  {
+   "i": 317,
+   "src": "fac8a678",
+   "es": "Dieta vegetal{05}{05}{05}"
+  },
+  {
+   "i": 318,
+   "src": "0fb480c6",
+   "es": "Shojin{05}{05}{05}"
+  },
+  {
+   "i": 319,
+   "src": "c68b1455",
+   "es": "La cocina shojin nació con los{0D}\nmonjes Zen en la era Kamakura y se{0D}\nextendió entre samuráis y pueblo. La{0D}\ncocina kaiseki, en cambio, surge de{0D}\nla ceremonia del té.{05}{05}{05}"
+  },
+  {
+   "i": 320,
+   "src": "66b3164b",
+   "es": "¿Cuál de estas afirmaciones sobre\nla cocina japonesa es INCORRECTA?{05}{05}{05}"
+  },
+  {
+   "i": 321,
+   "src": "2d3bd13c",
+   "es": "Comida para el sake = Kaiseki{05}{05}{05}"
+  },
+  {
+   "i": 322,
+   "src": "39ae407f",
+   "es": "Comida para el té = Kaiseki{05}{05}{05}"
+  },
+  {
+   "i": 323,
+   "src": "e34d93c8",
+   "es": "Alta cocina = Shojin{05}{05}{05}"
+  },
+  {
+   "i": 324,
+   "src": "e10e7212",
+   "es": "El shojin ryori es cocina vegetal{0D}\nque empezaron los monjes Zen en la{0D}\nera Kamakura. En el kaiseki de{0D}\nbanquete, arroz y sopa van al final{0D}\npara poder disfrutar del sake,{0D}\nen el kaiseki del té, van primero.{05}{05}{05}"
+  },
+  {
+   "i": 325,
+   "src": "7d5dac9a",
+   "es": "¿Cuál es el significado INCORRECTO\nde \"honzen\" en honzen ryori?{05}{05}{05}"
+  },
+  {
+   "i": 326,
+   "src": "e0374b28",
+   "es": "La última bandeja servida{05}{05}{05}"
+  },
+  {
+   "i": 327,
+   "src": "219d89e6",
+   "es": "La primera bandeja servida{05}{05}{05}"
+  },
+  {
+   "i": 328,
+   "src": "c911799e",
+   "es": "La bandeja colocada delante{05}{05}{05}"
+  },
+  {
+   "i": 329,
+   "src": "8e6a1aba",
+   "es": "En el honzen ryori, la primera{0D}\nbandeja se llama honzen. Se coloca{0D}\ndelante y en el centro. La segunda{0D}\nva a la derecha y la tercera{0D}\na la izquierda{05}{05}{05}"
+  },
+  {
+   "i": 330,
+   "src": "0f231203",
+   "es": "¿Cuál NO forma parte\ndel \"ichiju sansai\" en\nla cocina japonesa?{05}{05}{05}"
+  },
+  {
+   "i": 331,
+   "src": "1f08fb06",
+   "es": "Pescado{05}{05}{05}"
+  },
+  {
+   "i": 332,
+   "src": "08f9e1aa",
+   "es": "Salteado{05}{05}{05}"
+  },
+  {
+   "i": 333,
+   "src": "b1c5c082",
+   "es": "Encurt.{05}{05}{05}"
+  },
+  {
+   "i": 334,
+   "src": "da506dc2",
+   "es": "El ichiju sansai es arroz,{0D}\nsopa y tres guarniciones (una{0D}\nprincipal y dos secundarias).{0D}\nLos encurtidos no cuentan{05}{05}{05}"
+  },
+  {
+   "i": 335,
+   "src": "fdb14ace",
+   "es": "¿Cuál de estos es un plato\nde encurtidos japonés?{05}{05}{05}"
+  },
+  {
+   "i": 336,
+   "src": "89a4cd7f",
+   "es": "Miso{05}{05}{05}"
+  },
+  {
+   "i": 337,
+   "src": "af70d7f4",
+   "es": "Encurt.{05}{05}{05}"
+  },
+  {
+   "i": 338,
+   "src": "14df7c82",
+   "es": "Vin.{05}{05}{05}"
+  },
+  {
+   "i": 339,
+   "src": "14d9219f",
+   "es": "\"Kounomono\" significa encurtidos,{0D}\ntambién llamados oshinko. En kaiseki{0D}\nse sirven al final con arroz y sopa.{05}{05}{05}"
+  },
+  {
+   "i": 340,
+   "src": "2b5ddf78",
+   "es": "¿Cuál de estos es un\npostre japonés?{05}{05}{05}"
+  },
+  {
+   "i": 341,
+   "src": "37b6b7ae",
+   "es": "Uvas{05}{05}{05}"
+  },
+  {
+   "i": 342,
+   "src": "5146339a",
+   "es": "Kuzukiri{05}{05}{05}"
+  },
+  {
+   "i": 343,
+   "src": "8b3f71bc",
+   "es": "Mizu yokan{05}{05}{05}"
+  },
+  {
+   "i": 344,
+   "src": "cba5f336",
+   "es": "El postre suele ser fruta.{05}{05}{05}"
+  },
+  {
+   "i": 345,
+   "src": "18abe8ee",
+   "es": "¿Qué significa \"hashi-arai\"\nen la cocina japonesa?{05}{05}{05}"
+  },
+  {
+   "i": 346,
+   "src": "05bd9cca",
+   "es": "Sopa suave que limpia el paladar{05}{05}{05}"
+  },
+  {
+   "i": 347,
+   "src": "5e2f546c",
+   "es": "Agua para lavar los palillos{05}{05}{05}"
+  },
+  {
+   "i": 348,
+   "src": "6646514d",
+   "es": "Un plato lleno de comida{05}{05}{05}"
+  },
+  {
+   "i": 349,
+   "src": "1d7d861a",
+   "es": "Una sopa pequeña del kaiseki{0D}\npara limpiar el paladar entre platos{05}{05}{05}"
+  },
+  {
+   "i": 350,
+   "src": "9783e3c3",
+   "es": "¿Qué se mezcla con\nvinagre para hacer\n\"nibai-zu\"?{05}{05}{05}"
+  },
+  {
+   "i": 351,
+   "src": "361b71b9",
+   "es": "H2O{05}{05}{05}"
+  },
+  {
+   "i": 352,
+   "src": "b476ffdb",
+   "es": "Azúc.{05}{05}{05}"
+  },
+  {
+   "i": 353,
+   "src": "61bea813",
+   "es": "Soja{05}{05}{05}"
+  },
+  {
+   "i": 354,
+   "src": "59b4457a",
+   "es": "El nibai-zu mezcla vinagre y salsa{0D}\nde soja. El sanbai-zu lleva partes{0D}\niguales de vinagre, soja y mirin{0D}\n(azúcar).{05}{05}{05}"
+  },
+  {
+   "i": 355,
+   "src": "2307b2af",
+   "es": "En una sala como la anterior,\n¿cuál es el sitio principal?{05}{05}{05}"
+  },
+  {
+   "i": 359,
+   "src": "98f04f5a",
+   "es": "En habitaciones de estilo{0D}\noccidental, el sitio más lejano{0D}\nde la puerta es el de honor.{0D}\nAunque también puede{0D}\ndepender de la vista o un cuadro.{05}{05}{05}"
+  },
+  {
+   "i": 360,
+   "src": "9b841796",
+   "es": "En una sala occidental con sofás,\nelige los asientos por orden de\nimportancia{05}{05}{05}"
+  },
+  {
+   "i": 364,
+   "src": "c8398eac",
+   "es": "En una habitación occidental, el{0D}\nsitio principal es el del sofá más{0D}\nlejos de la puerta. El orden es:{0D}\nsofá, sillón, silla sin brazos y{0D}\ntaburete.{05}{05}{05}"
+  },
+  {
+   "i": 365,
+   "src": "0adfcd69",
+   "es": "En una habitación con un sofá\ny sillones como se muestra,\n¿cuál es el sitio principal?{05}{05}{05}"
+  },
+  {
+   "i": 369,
+   "src": "c9c49ced",
+   "es": "Entre un sofá y un sillón,{0D}\nel sofá tiene más rango. De{0D}\nlos asientos del sofá, el que está{0D}\nmás lejos de la puerta es el primero{05}{05}{05}"
+  },
+  {
+   "i": 370,
+   "src": "a1f33264",
+   "es": "En la sala japonesa de arriba,\n¿cuál es el sitio principal?{05}{05}{05}"
+  },
+  {
+   "i": 374,
+   "src": "f6b9c4f7",
+   "es": "En una sala japonesa con tokonoma,{0D}\nel sitio que le da la espalda es el{0D}\nprincipal. Sin ella, el más lejos de{0D}\nla puerta.{05}{05}{05}"
+  },
+  {
+   "i": 375,
+   "src": "45c8a582",
+   "es": "Ordena por rango los asientos de\nuna sala de tatami.{05}{05}{05}"
+  },
+  {
+   "i": 376,
+   "src": "e54e2cc1",
+   "es": "Lejos de la puerta{05}{05}{05}"
+  },
+  {
+   "i": 377,
+   "src": "79c0e14b",
+   "es": "Según el tokonoma{05}{05}{05}"
+  },
+  {
+   "i": 378,
+   "src": "c7b1978a",
+   "es": "Según el altar{05}{05}{05}"
+  },
+  {
+   "i": 379,
+   "src": "f48ffff8",
+   "es": "Con tokonoma, el asiento que le da{0D}\nla espalda suele ser el principal.{0D}\nPero si hay un altar budista, el{0D}\nprincipal es el de enfrente.{05}{05}{05}"
+  },
+  {
+   "i": 380,
+   "src": "4650a7e1",
+   "es": "Sobre el rango de los asientos,{0D}\n¿qué es INCORRECTO?{05}{05}{05}"
+  },
+  {
+   "i": 381,
+   "src": "034f8ee4",
+   "es": "El rango es igual en todo el mundo{05}{05}{05}"
+  },
+  {
+   "i": 382,
+   "src": "534ebb10",
+   "es": "El principal es para el superior{05}{05}{05}"
+  },
+  {
+   "i": 383,
+   "src": "9c559175",
+   "es": "Suele estar lejos de la puerta{05}{05}{05}"
+  },
+  {
+   "i": 384,
+   "src": "11bdd1f0",
+   "es": "Los asientos varían según la\ncultura. Incluso en Japón hay\ndiferencias regionales: en Okinawa,\nla jerarquía tras el invitado de\nhonor importa poco. Esta lección\ncubre las normas de etiqueta más\ncomunes en los negocios japoneses.{05}{05}{05}"
+  },
+  {
+   "i": 385,
+   "src": "0e547d42",
+   "es": "En un coche conducido por tu jefe\no un cliente, ¿cuál es el mejor?{05}{05}{05}"
+  },
+  {
+   "i": 389,
+   "src": "29264629",
+   "es": "Si conduce tu jefe o un cliente,{0D}\nel asiento del copiloto es el{0D}\nmejor. Pero con conductor{0D}\nprofesional pasa al revés:{0D}\n¡ten cuidado!{05}{05}{05}"
+  },
+  {
+   "i": 390,
+   "src": "fd2e9db1",
+   "es": "En un tren, si tres personas\nse sientan así frente a frente,\n¿cuál es el sitio de honor?{05}{05}{05}"
+  },
+  {
+   "i": 394,
+   "src": "623eb61d",
+   "es": "En el tren depende de la dirección y{0D}\nla ventana. La mejor es la ventana{0D}\nmirando al frente, el pasillo es{0D}\npeor. Pero deja elegir a tu{0D}\nsuperior.{05}{05}{05}"
+  },
+  {
+   "i": 395,
+   "src": "39e87d37",
+   "es": "Elige asientos en el avión\nempezando por los mejores.{05}{05}{05}"
+  },
+  {
+   "i": 399,
+   "src": "37c70500",
+   "es": "En el avión, la ventana es mejor que{0D}\nel pasillo. Pero a algunos les gusta{0D}\nmás el pasillo, así que deja elegir{0D}\na tus superiores.{05}{05}{05}"
+  },
+  {
+   "i": 400,
+   "src": "6ba3e347",
+   "es": "Al guiar a un invitado,{0D}\n¿qué norma sobre las escaleras{0D}\nes correcta?{05}{05}{05}"
+  },
+  {
+   "i": 401,
+   "src": "fdd34ca5",
+   "es": "Sube 1º, baja 2º{05}{05}{05}"
+  },
+  {
+   "i": 402,
+   "src": "41fd025f",
+   "es": "Detrás siempre{05}{05}{05}"
+  },
+  {
+   "i": 403,
+   "src": "651516ae",
+   "es": "Delante siempre{05}{05}{05}"
+  },
+  {
+   "i": 404,
+   "src": "89a6fc4a",
+   "es": "El superior va siempre en el lado{0D}\nmás alto. Pero al guiar a un{0D}\ninvitado, sueles ir delante para{0D}\nmarcar el camino.{05}{05}{05}"
+  },
+  {
+   "i": 405,
+   "src": "21c19b02",
+   "es": "En un salón de recepción\ncomo el de arriba, ¿qué asiento\nes el de honor?{05}{05}{05}"
+  },
+  {
+   "i": 409,
+   "src": "c97d41fc",
+   "es": "Si un sofá mira a sillas sueltas al{0D}\notro lado de una mesa, el asiento{0D}\ndel sofá más lejos de la puerta es{0D}\nel mejor. En general, el sofá está{0D}\npor encima de las sillas{0D}\nindividuales.{05}{05}{05}"
+  },
+  {
+   "i": 410,
+   "src": "beac7041",
+   "es": "En un salón, la jerarquía\ndepende del tipo de silla.\n¿Cuál es la más distinguida?{05}{05}{05}"
+  },
+  {
+   "i": 411,
+   "src": "aa24a2ee",
+   "es": "Sillón{05}{05}{05}"
+  },
+  {
+   "i": 412,
+   "src": "c92f9be0",
+   "es": "Silla sin brazos{05}{05}{05}"
+  },
+  {
+   "i": 413,
+   "src": "5c0e5297",
+   "es": "Sofá{05}{05}{05}"
+  },
+  {
+   "i": 414,
+   "src": "6f07f219",
+   "es": "En un salón, el cómodo sofá{0D}\ncon brazos y respaldo es{0D}\nel asiento de honor.{0D}\n1. Sofá{0D}\n2. Silla con brazos y respaldo{0D}\n3. Silla con respaldo{0D}\n4. Silla sin brazos ni respaldo{05}{05}{05}"
+  },
+  {
+   "i": 415,
+   "src": "04521c48",
+   "es": "En una sala de reuniones en U\ncomo la de arriba,\n¿cuál es el asiento principal?{05}{05}{05}"
+  },
+  {
+   "i": 419,
+   "src": "e754c026",
+   "es": "En una reunión, cuanto más cerca del{0D}\npresidente, mejor, y cerca de la{0D}\npuerta, peor. Vale para mesas en U y{0D}\nredondas. El de su derecha va antes{0D}\nque el de su izquierda.{05}{05}{05}"
+  },
+  {
+   "i": 420,
+   "src": "5790ceca",
+   "es": "En la sala de arriba recibes a\ninvitados enfrente: ordena los\nasientos por rango{05}{05}{05}"
+  },
+  {
+   "i": 424,
+   "src": "9545f88b",
+   "es": "El mejor sitio suele ser el más{0D}\nlejos de la puerta. Pero con tres o{0D}\nmás por lado en una mesa larga, es{0D}\nel del centro.{05}{05}{05}"
+  },
+  {
+   "i": 425,
+   "src": "b10679f6",
+   "es": "En un ascensor, ¿cuál es el sitio\nde honor?{05}{05}{05}"
+  },
+  {
+   "i": 429,
+   "src": "99abafbc",
+   "es": "En un ascensor, el mejor sitio es el{0D}\nfondo a la izquierda, y el peor,{0D}\njunto a los botones. Sujeta la{0D}\npuerta y deja que los invitados{0D}\nentren primero.{05}{05}{05}"
+  },
+  {
+   "i": 430,
+   "src": "9ebd606f",
+   "es": "En la mesa redonda de arriba,\n¿cuál es el asiento principal?{05}{05}{05}"
+  },
+  {
+   "i": 434,
+   "src": "bf5b2e4e",
+   "es": "En las mesas redondas, como en los{0D}\nrestaurantes chinos, los asientos{0D}\nmás internos, lejos de la puerta,{0D}\nson los mejores.{05}{05}{05}"
+  },
+  {
+   "i": 435,
+   "src": "91a52469",
+   "es": "¿En qué dirección debe girar\nel plato giratorio en un banquete?{05}{05}{05}"
+  },
+  {
+   "i": 436,
+   "src": "9e9b41cc",
+   "es": "Sentido horario{05}{05}{05}"
+  },
+  {
+   "i": 437,
+   "src": "256d89a9",
+   "es": "Antihorario{05}{05}{05}"
+  },
+  {
+   "i": 438,
+   "src": "8d0a4909",
+   "es": "Da igual{05}{05}{05}"
+  },
+  {
+   "i": 439,
+   "src": "47143059",
+   "es": "La comida china tiene pocas reglas{0D}\nformales, pero el plato giratorio{0D}\ngira en sentido horario. Empieza el{0D}\nasiento principal y se sigue por{0D}\nturno. Para repetir, da igual el{0D}\nsentido.{05}{05}{05}"
+  },
+  {
+   "i": 440,
+   "src": "d89f541e",
+   "es": "¿Qué NO se debe poner nunca\nen un plato giratorio?{05}{05}{05}"
+  },
+  {
+   "i": 441,
+   "src": "b3a55b0d",
+   "es": "Salsas{05}{05}{05}"
+  },
+  {
+   "i": 442,
+   "src": "a417f9c7",
+   "es": "Cuchara de servir{05}{05}{05}"
+  },
+  {
+   "i": 443,
+   "src": "7bcff7f0",
+   "es": "Platos usados{05}{05}{05}"
+  },
+  {
+   "i": 444,
+   "src": "b7c1941f",
+   "es": "El plato giratorio es para los{0D}\nplatos compartidos. Poner encima{0D}\nplatitos o vasos usados es muy{0D}\ngrosero.{05}{05}{05}"
+  },
+  {
+   "i": 445,
+   "src": "c6f080c1",
+   "es": "¿Cómo se sujetan los\npalillos al comer\ncomida china?{05}{05}{05}"
+  },
+  {
+   "i": 449,
+   "src": "2a9d886c",
+   "es": "Los palillos chinos son más{0D}\nlargos que los japoneses, pero{0D}\nse agarran y usan igual.{0D}\nSujeta el palillo inferior contra{0D}\nla base del pulgar y el anular.{0D}\nSolo mueves el de arriba{0D}\npara coger los alimentos.{05}{05}{05}"
+  },
+  {
+   "i": 450,
+   "src": "5ac3380e",
+   "es": "¿Cuál es la forma correcta\nde sujetar una cuchara de sopa?{05}{05}{05}"
+  },
+  {
+   "i": 454,
+   "src": "12045bf3",
+   "es": "Apoya el índice en la hendidura{0D}\ndel mango y sujétalo entre{0D}\nel pulgar y el dedo medio.{05}{05}{05}"
+  },
+  {
+   "i": 455,
+   "src": "c224622c",
+   "es": "En un banquete chino, ¿cómo\nse colocan los palillos para\nseñalar que ya has terminado?{05}{05}{05}"
+  },
+  {
+   "i": 456,
+   "src": "009dcecc",
+   "es": "Tumbados de lado{05}{05}{05}"
+  },
+  {
+   "i": 457,
+   "src": "d0289165",
+   "es": "En vertical{05}{05}{05}"
+  },
+  {
+   "i": 458,
+   "src": "bbdef918",
+   "es": "Dejarlos caer{05}{05}{05}"
+  },
+  {
+   "i": 459,
+   "src": "203a2e6e",
+   "es": "En China los palillos se dejan en{0D}\nvertical, y en Japón, tumbados de{0D}\nlado, para indicar que se ha{0D}\nterminado. Pero en los restaurantes{0D}\nchinos de Japón a veces se ponen de{0D}\nlado, al estilo japonés.{05}{05}{05}"
+  },
+  {
+   "i": 460,
+   "src": "bbdec9d2",
+   "es": "¿Qué es lo correcto en un\nbanquete chino?{05}{05}{05}"
+  },
+  {
+   "i": 461,
+   "src": "288a16f4",
+   "es": "Los mayores empiezan primero{05}{05}{05}"
+  },
+  {
+   "i": 462,
+   "src": "31d4fa7c",
+   "es": "Todos empiezan a la vez{05}{05}{05}"
+  },
+  {
+   "i": 463,
+   "src": "323c21ad",
+   "es": "No hay un orden fijo{05}{05}{05}"
+  },
+  {
+   "i": 464,
+   "src": "06082f03",
+   "es": "Cuando todos estén servidos, es\neducado dar el primer bocado a la\nvez. La comida china es informal,\npero siempre muestra consideración\npor los demás.{05}{05}{05}"
+  },
+  {
+   "i": 465,
+   "src": "fc7783b3",
+   "es": "¿Qué es de mala educación\nen un banquete chino?{05}{05}{05}"
+  },
+  {
+   "i": 466,
+   "src": "b5b4fb87",
+   "es": "Comer sin levantar el plato{05}{05}{05}"
+  },
+  {
+   "i": 467,
+   "src": "095ef3e6",
+   "es": "Ponerse de pie para servir{05}{05}{05}"
+  },
+  {
+   "i": 468,
+   "src": "a301fe1e",
+   "es": "Girar la mesa hacia la izquierda{05}{05}{05}"
+  },
+  {
+   "i": 469,
+   "src": "3e6fd085",
+   "es": "Ponerse de pie para servirse es una\nfalta de etiqueta. Si hay plato\ngiratorio, gíralo hasta tener la\ncomida delante.{05}{05}{05}"
+  },
+  {
+   "i": 470,
+   "src": "fc7783b3",
+   "es": "¿Qué es grosero en un\nbanquete chino?{05}{05}{05}"
+  },
+  {
+   "i": 471,
+   "src": "6684cfc3",
+   "es": "Manchar el mantel{05}{05}{05}"
+  },
+  {
+   "i": 472,
+   "src": "6545d198",
+   "es": "Un plato limpio para cada comida{05}{05}{05}"
+  },
+  {
+   "i": 473,
+   "src": "6aaea143",
+   "es": "Levantar el plato para comer{05}{05}{05}"
+  },
+  {
+   "i": 474,
+   "src": "bd5159b4",
+   "es": "A diferencia de la comida japonesa,{0D}\naquí no se levanta el cuenco. Para{0D}\nlos fideos usa un plato pequeño.{0D}\nLimpiarte la boca con el mantel{0D}\nindica que estaba bueno, así que no{0D}\nes descortés.{05}{05}{05}"
+  },
+  {
+   "i": 475,
+   "src": "a40d0748",
+   "es": "¿Cómo se pide correctamente que\nrellenen la tetera?{05}{05}{05}"
+  },
+  {
+   "i": 476,
+   "src": "2ea71db9",
+   "es": "Sin tapa{05}{05}{05}"
+  },
+  {
+   "i": 477,
+   "src": "70b8fe00",
+   "es": "Tapa entreabierta{05}{05}{05}"
+  },
+  {
+   "i": 478,
+   "src": "09b19df3",
+   "es": "Darle la vuelta{05}{05}{05}"
+  },
+  {
+   "i": 479,
+   "src": "00bd7ba1",
+   "es": "El té chino acompaña a\nla comida china. Como se sirve\ntambién durante la comida,\na menudo hay una tetera grande\nen la mesa para rellenar.\nCuando se acaba, dejar la tapa\nentreabierta o ponerla del revés\nindica que quieres más.{05}{05}{05}"
+  },
+  {
+   "i": 480,
+   "src": "30c7a0b9",
+   "es": "La comida china varía por\nregión. ¿Cuál es conocida por sus\nsabores ácidos y picantes?{05}{05}{05}"
+  },
+  {
+   "i": 481,
+   "src": "a2918033",
+   "es": "Sichuan{05}{05}{05}"
+  },
+  {
+   "i": 482,
+   "src": "568a1bed",
+   "es": "Pekín{05}{05}{05}"
+  },
+  {
+   "i": 483,
+   "src": "3dd375dc",
+   "es": "Cantón{05}{05}{05}"
+  },
+  {
+   "i": 484,
+   "src": "84652226",
+   "es": "La cocina de Sichuan es famosa por{0D}\nser picante, con chile y pimienta.{0D}\nEl clima es húmedo y muy variable, y{0D}\npor eso nació una cocina que hace{0D}\nsudar.{05}{05}{05}"
+  },
+  {
+   "i": 485,
+   "src": "de0f27ef",
+   "es": "¿Qué color de corbata es\napropiado para una boda?{05}{05}{05}"
+  },
+  {
+   "i": 486,
+   "src": "780ae58f",
+   "es": "Blanco{05}{05}{05}"
+  },
+  {
+   "i": 487,
+   "src": "fc5170b1",
+   "es": "Negro{05}{05}{05}"
+  },
+  {
+   "i": 488,
+   "src": "38fe7bc2",
+   "es": "Naranja{05}{05}{05}"
+  },
+  {
+   "i": 489,
+   "src": "a0a7fbf8",
+   "es": "Una corbata blanca es apropiada para{0D}\nuna boda. Las corbatas blancas son{0D}\npara eventos felices.{05}{05}{05}"
+  },
+  {
+   "i": 490,
+   "src": "461d94d3",
+   "es": "Recibiste una invitación de\nboda. ¿Cómo se responde bien?{05}{05}{05}"
+  },
+  {
+   "i": 491,
+   "src": "d1f45c41",
+   "es": "Responde en una semana{05}{05}{05}"
+  },
+  {
+   "i": 492,
+   "src": "efa7e249",
+   "es": "A última hora{05}{05}{05}"
+  },
+  {
+   "i": 493,
+   "src": "978aac2e",
+   "es": "Llamar por teléfono{05}{05}{05}"
+  },
+  {
+   "i": 494,
+   "src": "766c66b1",
+   "es": "Responde a una invitación de boda en{0D}\nuna semana. Los novios la necesitan{0D}\npara organizar los asientos. Usa la{0D}\npostal de respuesta: es lo correcto.{05}{05}{05}"
+  },
+  {
+   "i": 495,
+   "src": "caa96cd8",
+   "es": "Si tienes que llegar tarde a\nuna boda, ¿qué debes hacer?{05}{05}{05}"
+  },
+  {
+   "i": 496,
+   "src": "5b49196e",
+   "es": "Mandar mensaje{05}{05}{05}"
+  },
+  {
+   "i": 497,
+   "src": "273eed84",
+   "es": "Llamar a un invitado{05}{05}{05}"
+  },
+  {
+   "i": 498,
+   "src": "b5739e90",
+   "es": "Llamar al salón{05}{05}{05}"
+  },
+  {
+   "i": 499,
+   "src": "2acc9859",
+   "es": "Si vas a llegar tarde, llama{0D}\ndirectamente al salón, no a los{0D}\ninvitados. En una celebración no se{0D}\ndebe llegar tarde.{05}{05}{05}"
+  },
+  {
+   "i": 500,
+   "src": "6ca5ebbc",
+   "es": "¿Cómo se llama el\ndinero de una boda?{05}{05}{05}"
+  },
+  {
+   "i": 501,
+   "src": "f1f09015",
+   "es": "De pésame{05}{05}{05}"
+  },
+  {
+   "i": 502,
+   "src": "a33b99c2",
+   "es": "De enhorabuena{05}{05}{05}"
+  },
+  {
+   "i": 503,
+   "src": "d9a628ba",
+   "es": "Propina{05}{05}{05}"
+  },
+  {
+   "i": 504,
+   "src": "8361e68a",
+   "es": "El dinero que se da en las{0D}\ncelebraciones es de enhorabuena.{05}{05}{05}"
+  },
+  {
+   "i": 505,
+   "src": "9f0b8cab",
+   "es": "¿Cuál es la forma\ncorrecta de brindar?{05}{05}{05}"
+  },
+  {
+   "i": 506,
+   "src": "b378ddb9",
+   "es": "Alzar la copa hasta los ojos{05}{05}{05}"
+  },
+  {
+   "i": 507,
+   "src": "dfdacb31",
+   "es": "Chocar las copas{05}{05}{05}"
+  },
+  {
+   "i": 508,
+   "src": "360b1bbd",
+   "es": "Brindar sentada{05}{05}{05}"
+  },
+  {
+   "i": 509,
+   "src": "13da6a5b",
+   "es": "Al brindar, sujeta la copa por el{0D}\npie y álzala a la altura de los{0D}\nojos. No choques las copas ni{0D}\nbrindes sentada.{05}{05}{05}"
+  },
+  {
+   "i": 510,
+   "src": "540f0f85",
+   "es": "¿Cuál es la ropa adecuada\npara un funeral?{05}{05}{05}"
+  },
+  {
+   "i": 511,
+   "src": "1e1973cc",
+   "es": "Vestido blanco{05}{05}{05}"
+  },
+  {
+   "i": 512,
+   "src": "3ae7f245",
+   "es": "Furisode{05}{05}{05}"
+  },
+  {
+   "i": 513,
+   "src": "e873a6db",
+   "es": "Traje oscuro{05}{05}{05}"
+  },
+  {
+   "i": 514,
+   "src": "b2a4f779",
+   "es": "Las mujeres llevan traje o vestido{0D}\nnegro, los hombres, traje negro u{0D}\noscuro. Evita la ropa atrevida o de{0D}\ncolores vivos.{05}{05}{05}"
+  }
+ ]
+}

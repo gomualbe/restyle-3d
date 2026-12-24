@@ -114,28 +114,25 @@ def from_text(text: str) -> bytes:
     any other char as full-width cp932 (never half-width kana); accented letters as the symbols
     of lang.py; MsgError if not encodable."""
     try:
-        text = lang.narrow(text)
+        parts = lang.pieces(text)
     except ValueError as e:
         raise MsgError(str(e)) from e
     result = bytearray()
-    i = 0
-    while i < len(text):
-        m = _PH.match(text, i)
-        if m:
-            result.extend(bytes.fromhex(m.group()[1:-1]))
-            i = m.end()
-        elif text[i] == "\n":
-            result.append(0x0A)
-            i += 1
-        elif 0x20 <= ord(text[i]) <= 0x7E:
-            result.append(ord(text[i]))
-            i += 1
-        else:
-            try:
-                result.extend(text[i].encode("cp932"))
-            except UnicodeEncodeError:
-                raise MsgError(f"character {text[i]!r} not encodable in cp932") from None
-            i += 1
+    for is_code, part in parts:
+        if is_code:
+            m = _PH.match(part)
+            result += bytes.fromhex(m.group()[1:-1])
+            part = part[m.end():]
+        for ch in part:
+            if ch == "\n":
+                result.append(0x0A)
+            elif 0x20 <= ord(ch) <= 0x7E:
+                result.append(ord(ch))
+            else:
+                try:
+                    result.extend(ch.encode("cp932"))
+                except UnicodeEncodeError:
+                    raise MsgError(f"character {ch!r} not encodable in cp932") from None
     return bytes(result)
 
 

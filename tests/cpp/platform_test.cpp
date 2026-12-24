@@ -142,6 +142,18 @@ TEST_CASE("config_roundtrip_preserves_all_fields") {
     CHECK(out.game.variant == fab::GameVariant::Jp);
 }
 
+TEST_CASE("every language is kept in the config file under its code") {
+    for (int i = 0; i < fab::kVariantCount; ++i) {
+        fab::Config in, out;
+        in.game.variant = static_cast<fab::GameVariant>(i);
+        fs::path p = scratch("language") / "config.ini";
+        REQUIRE(fab::save_config(p, in));
+        CHECK(read_all(p).find(std::string("variant = ") + fab::kVariantNames[i].code) != std::string::npos);
+        REQUIRE(fab::load_config(p, out));
+        CHECK(out.game.variant == in.game.variant);
+    }
+}
+
 TEST_CASE("config_clamps_out_of_range") {
     fs::path p = scratch("clamp") / "config.ini";
     write_all(p,

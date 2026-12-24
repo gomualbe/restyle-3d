@@ -1,0 +1,570 @@
+{
+ "file": "msgsec024.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "e95410f5",
+   "es": "Moda 1\nAprende lo básico de la moda\ny cultura de moda general{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "356dc6a9",
+   "es": "Moda 2\nConoce los distintos\nestilos de moda{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "110ee027",
+   "es": "Moda 3\nTodo sobre los básicos del\ncolor en la moda{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "0254469c",
+   "es": "Sector moda 1\nAprende lo básico de una tienda\ny términos clave para\ntrabajar en el sector.{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "d369b57c",
+   "es": "Sector moda 2\nLo básico del negocio de la\nmoda para trabajar en\nel sector.{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "fe9cb630",
+   "es": "Sector moda 3\nLo básico de las tendencias\npara trabajar en el sector\nde la moda.{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "0f2ff5d8",
+   "es": "Dueña 1\nAprende lo básico para ser\ndueña de una tienda.{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "caf6e706",
+   "es": "Dueña 2\nConoce el día a día de\nla dueña de una tienda.{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "01671f30",
+   "es": "Dueña 3\nIntroducción a la promoción\npara vender más en tu\ntienda.{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "8fff8889",
+   "es": "Combinar colores 1\nLo básico del color, una de\nlas claves de la moda.{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "162d171d",
+   "es": "Combinar colores 2\nTendencias de color en la\nmoda y reglas para\ncombinarlos.{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "6f161893",
+   "es": "Prendas 1\nConoce prendas como faldas\ny leggings que se usan\nen el sector.{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "e1fe7d26",
+   "es": "Prendas 2\nConoce prendas como tops\ny vestidos que se usan\nen el sector.{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "0991f891",
+   "es": "Prendas 3\nConoce tejidos habituales\ncomo la seda o la\ncachemira.{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "b5b0a6a3",
+   "es": "Curiosidades 1\nDatos curiosos de moda,\ncomo el origen de la\npalabra \"dress shirt\".{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "8177505f",
+   "es": "Curiosidades 2\nDatos curiosos de moda,\ncomo el origen de términos\nmuy conocidos.{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "97ba5fcf",
+   "es": "Economía 1\nConceptos básicos de\neconomía, bien explicados,\npara tu negocio.{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "6a3e9219",
+   "es": "Economía 2\nGuía sencilla de la bolsa para\nno perderte en los negocios.{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "b32b5f2b",
+   "es": "Economía 3\nCómo circula el dinero en\nel mundo, explicado claro\npara tu negocio.{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "d135aa15",
+   "es": "Finanzas fáciles\n¿Qué son las finanzas?\nUna guía para quien\nempieza.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "e8c957f8",
+   "es": "Negocios 1\nTérminos básicos para\ntriunfar en el mundo\nempresarial.{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "42eb027b",
+   "es": "Negocios 2\nTérminos básicos, como las\nreglas del marketing,\núltiles para tu negocio.{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "d4b7647f",
+   "es": "Estados financieros\n¿Qué son estos documentos\nclave de una empresa?\nPara principiantes.{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "5df7d19a",
+   "es": "Términos financieros\nLo básico de los estados\nfinancieros que todo\nprofesional debe saber.{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "33b57bfa",
+   "es": "Balance 1\nLo básico del balance, uno\nde los estados financieros\nmás importantes.{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "9cb3cf02",
+   "es": "Balance 2\nPor dentro del balance:\nactivo y pasivo\nexplicados fácil.{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "0ed7ec50",
+   "es": "Cuenta de resultados 1\nLa cuenta de resultados,\nun estado financiero clave,\nexplicada fácil.{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "81709646",
+   "es": "Cuenta de resultados 2\nQué significan los\nbeneficios que aparecen\nen la cuenta.{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "5f6af999",
+   "es": "Cuenta de resultados 3\nEl beneficio de explotación,\nuno de los cinco de la\ncuenta de resultados.{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "7c5510ab",
+   "es": "Cuenta de resultados 4\nProfundiza en el beneficio\nbruto y el beneficio\nde explotación.{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "b36f835d",
+   "es": "Cuenta de resultados 5\nResumen de los otros tres\nbeneficios de la cuenta\nde resultados.{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "119d36f8",
+   "es": "Flujos de efectivo\nLo básico del estado de\nflujos, tu gran baza\ncontra la quiebra.{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "5b581275",
+   "es": "Mesa occidental 1\nAprende a usar cuchillo y\ntenedor y otras normas\nbásicas en la mesa.{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "3fb13b1d",
+   "es": "Mesa occidental 2\nBuenos modales y reglas\nsencillas para comer en\nun restaurante.{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "afe4ad79",
+   "es": "Mesa occidental 3\nProtocolo en la mesa y\ncuriosidades de la cocina\noccidental.{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "6b9c3804",
+   "es": "Mesa occidental 4\nTérminos del vino y\nnormas básicas para\nbeberlo.{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "473a6e06",
+   "es": "Etiqueta 1\nNormas básicas, como andar\ncon elegancia o hacer\nbien una reverencia.{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "04701af6",
+   "es": "Etiqueta 2\nProtocolo de empresa: dar\ntarjetas y usar el\ntratamiento correcto.{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "b17a85e3",
+   "es": "Mesa japonesa 1\nLo básico de la mesa\njaponesa, como usar los\npalillos y los cuencos.{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "0be5df80",
+   "es": "Mesa japonesa 2\nErrores con los palillos\nen la mesa japonesa,\ncon ejemplos.{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "9ce897c0",
+   "es": "Mesa japonesa 3\nNormas básicas para\ndisfrutar de platos\njaponeses variados.{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "e4783b34",
+   "es": "Mesa japonesa 4\nPlatos tradicionales y\ntérminos propios de la\ncocina japonesa.{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "552d484e",
+   "es": "Asientos en casa\nAprende dónde debe sentarse\ncada uno en interiores.{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "0cb7743d",
+   "es": "Asientos en viajes\nDónde sentarse en tren,\navión y demás.{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "b8fe87e3",
+   "es": "Asientos de empresa\nDónde sentarse en sala de\nvisitas, reuniones,\nascensores y más.{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "f077d155",
+   "es": "Mesa china 1\nNormas y términos de la\nmesa china, como usar la\nbandeja giratoria.{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "a6693565",
+   "es": "Mesa china 2\nTabúes en la mesa china y\nrasgos de la cocina de\ncada región.{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "62e6da53",
+   "es": "Ceremonias\nProtocolo en bodas,\nfunerales y otros actos,\nincluida la ropa.{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "1a6d1f40",
+   "es": "Aún no puedes asistir\na esta clase.{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "23d1af65",
+   "es": "Esta clase no entra en el examen.{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "5b207e5f",
+   "es": "¿Vas a clase?{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "1deaf13f",
+   "es": "¿Vas a clase antes del examen?{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "1afe037d",
+   "es": "¡Correcto!{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "e06d12c1",
+   "es": "¡Excelente!{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "b020a295",
+   "es": "Maravilloso...{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "67a95d64",
+   "es": "Sigue así{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "c54d0c8f",
+   "es": "Una buena alumna{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "23290c09",
+   "es": "Qué alegría verte progresar{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "628127aa",
+   "es": "¡Sí!{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "8efa2035",
+   "es": "Bien{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "d829a853",
+   "es": "¡Mal!{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "e68efbba",
+   "es": "¿Me escuchabas?{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "54277707",
+   "es": "Qué pena.{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "e03c3e52",
+   "es": "Toca repasar.{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "9e12e622",
+   "es": "Mmm... ¿Segura de que\nesa es tu respuesta?{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "0b113ae5",
+   "es": "Moda 1{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "6d1394fc",
+   "es": "Moda 2{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "bfdb9669",
+   "es": "Moda 3{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "dee46f11",
+   "es": "Sector moda 1{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "ff4ebcab",
+   "es": "Sector moda 2{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "27ddd389",
+   "es": "Sector moda 3{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "49e0a0d2",
+   "es": "Dueña 1{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "10cdea5c",
+   "es": "Dueña 2{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "a6c6ac86",
+   "es": "Dueña 3{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "1dc3342a",
+   "es": "Combinar colores 1{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "6caebd50",
+   "es": "Combinar colores 2{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "6db1d858",
+   "es": "Prendas 1{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "3b4883dc",
+   "es": "Prendas 2{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "8c0be783",
+   "es": "Prendas 3{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "7c8c2b80",
+   "es": "Curiosidades 1{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "4b933483",
+   "es": "Curiosidades 2{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "6c00d8d6",
+   "es": "Economía 1{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "eb35592f",
+   "es": "Economía 2{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "45579e5a",
+   "es": "Economía 3{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "13916bf0",
+   "es": "Finanzas fáciles{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "30bf3f5a",
+   "es": "Negocios 1{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "fdd73c88",
+   "es": "Negocios 2{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "ce8a1059",
+   "es": "Estados financieros{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "91c648b0",
+   "es": "Términos financieros{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "e36b1a88",
+   "es": "Balance (B/S) 1{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "a33716a6",
+   "es": "Balance (B/S) 2{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "5aa4cd33",
+   "es": "Resultados (P/L) 1{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "7002620d",
+   "es": "Resultados (P/L) 2{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "d8b95ad2",
+   "es": "Resultados (P/L) 3{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "3b5c42a6",
+   "es": "Resultados (P/L) 4{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "b29d6274",
+   "es": "Resultados (P/L) 5{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "8c99f4e0",
+   "es": "Flujos de efectivo{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "c95282a1",
+   "es": "Mesa occidental 1{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "33620fae",
+   "es": "Mesa occidental 2{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "837b8c61",
+   "es": "Mesa occidental 3{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "3339de5c",
+   "es": "Mesa occidental 4{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "2c264501",
+   "es": "Etiqueta 1{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "32fd6432",
+   "es": "Etiqueta 2{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "a1ac4061",
+   "es": "Mesa japonesa 1{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "54580e30",
+   "es": "Mesa japonesa 2{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "8363b6d6",
+   "es": "Mesa japonesa 3{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "0a8986ab",
+   "es": "Mesa japonesa 4{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "b1107a79",
+   "es": "Orden de asientos{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "4ffed13d",
+   "es": "Asientos en el coche{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "c1cff0d1",
+   "es": "Asientos de empresa{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "6fb86f74",
+   "es": "Mesa china 1{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "13576041",
+   "es": "Mesa china 2{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "5ba3355c",
+   "es": "Ceremonias{05}{05}{05}"
+  }
+ ]
+}

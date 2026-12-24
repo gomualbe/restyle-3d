@@ -1,0 +1,1045 @@
+{
+ "file": "msgsec180.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "1db7a6ef",
+   "es": "Yoshikuni{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "6d7a2d51",
+   "es": "Un coche para frente a la\ntienda. Baja un hombre.{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "fafad55f",
+   "es": "Disculpe.{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "2683bee4",
+   "es": "Perdone la molestia, ¿me\ndeja un teléfono? No\nencuentro el móvil.{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "fa6456ba",
+   "es": "Le presté el\nteléfono.{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "b9be584b",
+   "es": "Eh, soy yo.\nEn el 2 no, no.{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "366af3e3",
+   "es": "Asegura ya el local\ndel bloque 6.\n¿Luego, {1B}C9Shirogane{1B}C1{1B}h0057?{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "b63243b3",
+   "es": "Uy, no, perdón,\nno hay chófer,\nera urgente.{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "2dd2984f",
+   "es": "Disculpe.\nSoy Ohtani.{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "a2c9a2cb",
+   "es": "Me dio tarjeta.{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "06a8c40e",
+   "es": "(S.A.) {1B}C9Tanic Innovation{1B}C6{1B}h0053\nDirector general\nYoshikuni Ohtani{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "5374efe8",
+   "es": "Es la jefa, ¿no?{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "238877b8",
+   "es": "Soy la {1B}C9dueña{1B}C1{1B}h0005.{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "87b23a9e",
+   "es": "Me presenté.{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "bfc8a384",
+   "es": "Qué logros para su\nedad. Gracias por\nla ayuda.{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "ac3ecb25",
+   "es": "Bonita tienda.\nBueno, me marcho.{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "6b527d5e",
+   "es": "Miré la tarjeta otra vez.{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "0c5789dd",
+   "es": "Mmm,\nYoshikuni Ohtani, ¿eh?\n¿Es de Tanic?{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "c4ecbb32",
+   "es": "¡Jefa, ese tío\nllevaba un cochazo!{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "08748d74",
+   "es": "Conocí a Yoshikuni.\nDatos chicos, al día.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "5b62f72a",
+   "es": "Llamada de gracias{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "feb7427e",
+   "es": "Suena el teléfono{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "2a954e17",
+   "es": "¿Oiga?\n¿Hablo con la\n{1B}C9dueña{1B}C1{1B}h0005, %s?{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "5d96e4bc",
+   "es": "Encantado.\nSoy Nonaka, de\n{1B}C9Tanic Innovation{1B}C1{1B}h0053.{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "777a012e",
+   "es": "Perdone que llame.{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "2c0e3baa",
+   "es": "%s, nuestro\ndirector Ohtani le\nda las gracias.{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "bf43e935",
+   "es": "Como muestra, le\nhemos enviado un\ndetalle.{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "297df739",
+   "es": "Somos inmobiliaria.{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "0c22b6ac",
+   "es": "También tenemos buenas\n{1B}C9boutiques{1B}C1{1B}h0058.{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "4c77d53a",
+   "es": "Gracias por su\napoyo.\nHasta pronto.{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "ac33b03c",
+   "es": "Llegó una caja mona.{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "6ee48210",
+   "es": "Dentro del regalo\nhabía un set de\njabones y una carta.{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "b93de7b3",
+   "es": "¡Hala, qué set tan mono!\nDa pena usarlo,\nes demasiado bonito.{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "2170a127",
+   "es": "Ah, hay una tarjeta.{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "42d27812",
+   "es": "Gracias por su ayuda\ndel otro día.{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "3a4a4c3e",
+   "es": "Me hizo ilusión topar\ncon una tienda tan\nmona y con usted.{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "b3877450",
+   "es": "Aprovecho para decirle\nque espero serle útil\nen algo.{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "fe2571db",
+   "es": "Ojalá volvamos a vernos\nalgún día.\nYoshikuni Ohtani{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "d63ec89e",
+   "es": "Invitación{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "feb7427e",
+   "es": "Suena el teléfono{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "7bf380c9",
+   "es": "¿Es la señora %s?\nSoy Nonaka, de\n{1B}C9Tanic Innovation{1B}C1{1B}h0053.{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "6edfe689",
+   "es": "Señora %s, ¿cuándo le\nviene bien? El presidente\nOhtani quiere verla.{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "7520e100",
+   "es": "Será breve, pero quiere\nhablar de negocios.{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "fd8d1b33",
+   "es": "¿Le va el salón de\nun hotel cerca de\nla oficina?{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "04120a90",
+   "es": "Iré.{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "c120cf33",
+   "es": "Gracias. Ese día\nla esperaremos\nen el salón.{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "f5f7d68d",
+   "es": "No, gracias.{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "00e52b5a",
+   "es": "Qué pena, era una\nmuy buena oferta.{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "ab7e6aea",
+   "es": "Pues hasta luego.{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "ca4203ba",
+   "es": "Tras invertir 1{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "f789a52c",
+   "es": "Gracias por su apoyo.\nSoy Ohtani, de\n{1B}C9Tanic Innovation{1B}C1{1B}h0053.{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "e2d93af2",
+   "es": "Al día siguiente del pago\nquedó fijado el {1B}C9cierre{1B}C1{1B}h0066.{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "de1f4cc0",
+   "es": "Fue una {1B}C9venta simultánea{1B}C1{1B}h0067,\ny entró pronto un 40 %\nde {1B}C9beneficio{1B}C1{1B}h0068.{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "c9166f9d",
+   "es": "Ya está en su\ncuenta del banco,\ncompruébelo.{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "82a50b92",
+   "es": "Señora %s,\ntiene olfato para\nlos negocios y suerte.{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "6bb21dc7",
+   "es": "Si surge un {1B}C9local de primera{1B}C1{1B}h0069,\nla llamaré\npara verla.{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "ab7e6aea",
+   "es": "Pues hasta luego.{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "15a497eb",
+   "es": "Recibidos\n1,4 M yen.{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "01234ed7",
+   "es": "Recibidos\n4,2 M yen.{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "be51764f",
+   "es": "Recibidos\n7 M yen.{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "ea88f8dc",
+   "es": "Tras invertir 2{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "feb7427e",
+   "es": "Suena el teléfono{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "7bf380c9",
+   "es": "¿Es la señora %s?\nSoy Nonaka, de\n{1B}C9Tanic Innovation{1B}C1{1B}h0053.{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "e7a958c1",
+   "es": "¿Tiene un momento\nahora?{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "b6249e62",
+   "es": "Ohtani está en el\nextranjero, así que\nla llamo yo.{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "b820938b",
+   "es": "Esta vez ha salido un raro\n{1B}C9local de primera{1B}C1{1B}h0069, pero\nse cierra pronto.{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "80303f6a",
+   "es": "Pague en 10 días\ny llegaremos\na tiempo.{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "3037ed33",
+   "es": "Invierto.{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "63572359",
+   "es": "Cuantías de 1 M en 1 M:\n¿cuánto va a invertir?{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "0998feab",
+   "es": "Invierto 5 M.{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "5150ffc3",
+   "es": "Gracias.\nPago de 5 M de yenes,\ngracias de antemano.{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "0c2429d4",
+   "es": "Metí 5 M de yenes en\n{1B}C9Inversión{1B}C6{1B}h0064.{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "edba06c8",
+   "es": "Invierto 10 M.{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "967dc1ca",
+   "es": "Gracias.\nPago de 10 M de yenes,\ngracias de antemano.{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "2d257269",
+   "es": "Metí 10 M de yenes en\n{1B}C9Inversión{1B}C6{1B}h0064.{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "28ba13bb",
+   "es": "Invierto 15 M.{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "48721037",
+   "es": "Gracias.\nPago de 15 M de yenes,\ngracias de antemano.{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "20a5db6b",
+   "es": "Metí 15 M de yenes en\n{1B}C9Inversión{1B}C6{1B}h0064.{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "2282ec5e",
+   "es": "Quiero un préstamo\ndel banco para\ninvertir mucho.{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "c1648f3f",
+   "es": "¿Un {1B}C9préstamo{1B}C1{1B}h0004 del banco?\nQué gran idea.{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "5fa486e6",
+   "es": "Es la mejor oferta que\nverá nunca, no debería\ndejarla pasar.{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "ab7e6aea",
+   "es": "Pues hasta luego.{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "b926dcea",
+   "es": "Llamé a Jin.{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "77cc1a1b",
+   "es": "¿Sí?\n¿%s?\n¿Qué hay?{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "fbc380ee",
+   "es": "¿Un {1B}C9préstamo{1B}C1{1B}h0004?\n¿Y eso tan de repente?\n¿Eh? ¿Para {1B}C9invertir{1B}C1{1B}h0064?{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "3eb86562",
+   "es": "El banco no da {1B}C9préstamos{1B}C1{1B}h0004 para\nalgo ajeno al negocio.{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "a793b4a2",
+   "es": "Y no prestamos para\ninvertir en inmuebles.{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "429b04e2",
+   "es": "Vale, desisto...{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "19642a2a",
+   "es": "Sí, haces bien.\nCuidado con la {1B}C9inversión{1B}C1{1B}h0064\ninmobiliaria.{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "b74396e4",
+   "es": "Para {1B}C9invertir{1B}C1{1B}h0064 no puedo\ndarte un {1B}C9préstamo{1B}C1{1B}h0004, pero{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "2c0c6eae",
+   "es": "si tienes cualquier lío,\nllámame cuando quieras.\nCuídate.{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "b019c3bf",
+   "es": "Pide a otro.{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "8effe5fb",
+   "es": "%s,\n¿me pides un {1B}C9préstamo{1B}C1{1B}h0004?{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "c24690e7",
+   "es": "Paso.{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "a17a03d2",
+   "es": "Así que esta vez\nno invierte.\nEntendido.{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "f0c4a775",
+   "es": "Tras invertir 3{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "feb7427e",
+   "es": "Suena el teléfono{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "111e139a",
+   "es": "¿Es la señora %s?{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "6957c568",
+   "es": "Soy Nonaka, de\n{1B}C9Tanic Innovation{1B}C1{1B}h0053.{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "433ab531",
+   "es": "Gracias por el pago.\nEs un negocio redondo.{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "49c72514",
+   "es": "Creo que también esta vez\nverá un gran {1B}C9retorno{1B}C1{1B}h0065\nen dos semanas.{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "ab7e6aea",
+   "es": "Pues hasta luego.{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "3edb0c6c",
+   "es": "Mala inversión{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "1b419ad6",
+   "es": "¡Jefa,\nes un de-desastre!{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "69e65bfb",
+   "es": "¿Te has enterado?\nDe {1B}C9Tanic Innovation{1B}C1{1B}h0053.{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "b43fc328",
+   "es": "Más de 20.000 millones de\n{1B}C9deudas{1B}C1{1B}h0070, el director huido,\nparece una estafa.{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "ecffd6fe",
+   "es": "La foto de Ohtani\ncomo estafador\nsalió en la tele.{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "37f210f8",
+   "es": "Me han estafado.\n5 M de yenes {1B}C9invertidos{1B}C6{1B}h0064\nno van a volver...{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "e43e576e",
+   "es": "Me han estafado.\n10 M de yenes {1B}C9invertidos{1B}C6{1B}h0064\nno van a volver...{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "c4c90c00",
+   "es": "Me han estafado.\n15 M de yenes {1B}C9invertidos{1B}C6{1B}h0064\nno van a volver...{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "feb7427e",
+   "es": "Suena el teléfono{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "302ffa96",
+   "es": "¿%s? Soy yo.\nMe he enterado.{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "71a04b83",
+   "es": "Te lo dije.\nPrimero tu trabajo.\nOjo al {1B}C9invertir{1B}C1{1B}h0064.{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "45666b89",
+   "es": "A veces pasa,\nasí que ten\ncuidado, ¿eh?{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "ba134e65",
+   "es": "Si fuera tan buen negocio,\nme lo quedaría yo y\nganaría todo.{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "2185dd93",
+   "es": "Hoy cuesta sacar un 1 o 2 %\nde beneficio. Que sirva\nde lección.{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "feb7427e",
+   "es": "Suena el teléfono{05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "5488b7b0",
+   "es": "Vaya, %s,\nparece que ha salido\nmal, ¿eh?{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "fae60908",
+   "es": "Ha sido una lección\nsobre el mundo real.{05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "af6ef2b0",
+   "es": "Siendo esta cantidad,\npodrás devolverla.\nEsperaré.{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "018be60f",
+   "es": "Corrí a devolver\nlos 10 M a\nGeorge...{05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "4330e0f1",
+   "es": "Sin fondos, no\npuedo devolver a\nGeorge 10 M...{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "bdc7973b",
+   "es": "Nuestra relación se agrietó.{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "e9ded87f",
+   "es": "Oh... ¿No {1B}C9invirtió{1B}C1{1B}h0064 también\nel presidente Suezou?{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "f9191d0b",
+   "es": "¡Qué lío!\n¡Presidente!{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "7a95b28c",
+   "es": "En la tele: el director de\n{1B}C9Tanic Innovation{1B}C1{1B}h0053 ha huido y\nlos {1B}C9acreedores{1B}C1{1B}h0054 asedian.{05}{05}{05}"
+  },
+  {
+   "i": 126,
+   "src": "a12e3381",
+   "es": "Parece una estafa.{05}{05}{05}"
+  },
+  {
+   "i": 127,
+   "src": "04112df3",
+   "es": "No puede ser...\n¡Se ha fugado!\n¡Yo metí 100 M!{05}{05}{05}"
+  },
+  {
+   "i": 128,
+   "src": "f4eb38d6",
+   "es": "Tuvimos altibajos,\npero hemos topado con\nla {1B}C9Cuesta Masaka{1B}C1{1B}h0055.{05}{05}{05}"
+  },
+  {
+   "i": 129,
+   "src": "0ff7f44e",
+   "es": "Por favor... Que no se\nsepa hasta que pase.{05}{05}{05}"
+  },
+  {
+   "i": 130,
+   "src": "74e4c812",
+   "es": "Presidente, aunque lo\ndiga, ya está en la red\ny en el extranjero.{05}{05}{05}"
+  },
+  {
+   "i": 131,
+   "src": "daa9c960",
+   "es": "¡Idiota!\nPararlo es tu\ncurro, ¿estamos?{05}{05}{05}"
+  },
+  {
+   "i": 132,
+   "src": "35e7d1ec",
+   "es": "¡Ve ahora mismo,\ncorta el cable o\nlo que haga falta!{05}{05}{05}"
+  },
+  {
+   "i": 133,
+   "src": "fb5a9679",
+   "es": "No hay cable,\nes inalámbrico.{05}{05}{05}"
+  },
+  {
+   "i": 134,
+   "src": "b73ae07e",
+   "es": "¡Ah! ¡Calla!{05}{05}{05}"
+  },
+  {
+   "i": 135,
+   "src": "33d18929",
+   "es": "Que si tal, que si\ncual, ¡estás\ndespedido! ¡Fuera!{05}{05}{05}"
+  },
+  {
+   "i": 136,
+   "src": "10449500",
+   "es": "Y así, \"G-Fashion\" se quedó\nsin {1B}C9flujo de caja{1B}C6{1B}h0056...{05}{05}{05}"
+  },
+  {
+   "i": 137,
+   "src": "16257e39",
+   "es": "El sueño del\n{1B}C9Business Award{1B}C6{1B}h0002 se esfumó.{05}{05}{05}"
+  },
+  {
+   "i": 138,
+   "src": "215cb1a4",
+   "es": "Tutorial_Panel ventas{05}{05}{05}"
+  },
+  {
+   "i": 139,
+   "src": "29091e0c",
+   "es": "¡Jefa!\nPor cierto, ¿miras las\ncifras en la tienda?{05}{05}{05}"
+  },
+  {
+   "i": 140,
+   "src": "4df7d602",
+   "es": "Tu dato de Ventas sube\nal actualizarse las\ncifras y los récords.{05}{05}{05}"
+  },
+  {
+   "i": 141,
+   "src": "da4ae6b2",
+   "es": "No aflojes, claro,\n¡pero si ya vendemos\nbastante, déjamelo a mí!{05}{05}{05}"
+  },
+  {
+   "i": 142,
+   "src": "03633d11",
+   "es": "¡Seguiré vendiendo a\ntope cuando no estés!{05}{05}{05}"
+  },
+  {
+   "i": 143,
+   "src": "4ef0a8d3",
+   "es": "Tutorial_Libertad{05}{05}{05}"
+  },
+  {
+   "i": 144,
+   "src": "a6180a2c",
+   "es": "Hola, %s.{05}{05}{05}"
+  },
+  {
+   "i": 145,
+   "src": "78f38288",
+   "es": "La tienda, la {1B}C9Academia{1B}C1{1B}h0001...\nhay tanto que hacer,\n¿no estás algo perdida?{05}{05}{05}"
+  },
+  {
+   "i": 146,
+   "src": "e2de7e60",
+   "es": "Ya tienes 20,\nelige libremente\nqué hacer.{05}{05}{05}"
+  },
+  {
+   "i": 147,
+   "src": "dcbbedca",
+   "es": "Pero no\nolvides dar\nresultados.{05}{05}{05}"
+  },
+  {
+   "i": 148,
+   "src": "9fc3faba",
+   "es": "Cumple eso y lo\ndemás es cosa\ntuya. Hasta otra.{05}{05}{05}"
+  },
+  {
+   "i": 149,
+   "src": "78c1f56c",
+   "es": "Sin dinero a fin de mes,\nnúmeros rojos:\nquiebra. Ojo.{05}{05}{05}"
+  },
+  {
+   "i": 150,
+   "src": "c06a9fda",
+   "es": "Ahora puedes ver\n\"Finanzas\" en el móvil.{05}{05}{05}"
+  },
+  {
+   "i": 151,
+   "src": "f7c12aab",
+   "es": "Mira los gastos de fin de mes\ny el estado {1B}C9financiero{1B}C6{1B}h0152{05}{05}{05}"
+  },
+  {
+   "i": 152,
+   "src": "2020b438",
+   "es": "Tutorial_Parque rec.{05}{05}{05}"
+  },
+  {
+   "i": 153,
+   "src": "56a243ad",
+   "es": "Para airearte va bien el\nparque. Verás amigos\ny crecerás.{05}{05}{05}"
+  },
+  {
+   "i": 154,
+   "src": "24b2b9a5",
+   "es": "Si quedas con un chico,\nadapta ropa y peinado\na sus gustos.{05}{05}{05}"
+  },
+  {
+   "i": 155,
+   "src": "de33ab2e",
+   "es": "Tutorial_Academia{05}{05}{05}"
+  },
+  {
+   "i": 156,
+   "src": "853afa46",
+   "es": "Hola, %s.\n¿Vas a la\n{1B}C9Academia{1B}C1{1B}h0001, eh?{05}{05}{05}"
+  },
+  {
+   "i": 157,
+   "src": "b27ce110",
+   "es": "Subir las ventas solo\nyendo a la tienda cada\ndía no basta.{05}{05}{05}"
+  },
+  {
+   "i": 158,
+   "src": "c16b12d8",
+   "es": "Estudia bien y\nganarás fuerza. La\ntienda irá rodada.{05}{05}{05}"
+  },
+  {
+   "i": 159,
+   "src": "34eec5a0",
+   "es": "¡Te apoyo!{05}{05}{05}"
+  },
+  {
+   "i": 160,
+   "src": "1cc17a53",
+   "es": "Tutorial_Café{05}{05}{05}"
+  },
+  {
+   "i": 161,
+   "src": "c83e76aa",
+   "es": "Hola, %s.\n¿Qué tal?{05}{05}{05}"
+  },
+  {
+   "i": 162,
+   "src": "8dbddaa8",
+   "es": "¿Ya te haces a la tienda?\nDebe de ser duro.{05}{05}{05}"
+  },
+  {
+   "i": 163,
+   "src": "9a66bc28",
+   "es": "Un café también viene bien.\nHablando con gente se\nsacan cosas inesperadas.{05}{05}{05}"
+  },
+  {
+   "i": 164,
+   "src": "0b9ef852",
+   "es": "Tutorial_Salón rec.{05}{05}{05}"
+  },
+  {
+   "i": 165,
+   "src": "844f6967",
+   "es": "¡Ay, %s!\nPara pulirte,\nvente al salón{05}{05}{05}"
+  },
+  {
+   "i": 166,
+   "src": "ab739557",
+   "es": "Maco sacará\nun encanto nuevo\nde %s{05}{05}{05}"
+  },
+  {
+   "i": 167,
+   "src": "c03cfee7",
+   "es": "Vacaciones: Academia{05}{05}{05}"
+  },
+  {
+   "i": 168,
+   "src": "feb7427e",
+   "es": "Suena el teléfono{05}{05}{05}"
+  },
+  {
+   "i": 169,
+   "src": "c4c31595",
+   "es": "Este mes la\n{1B}C9Academia{1B}C1{1B}h0001 está cerrada.{05}{05}{05}"
+  },
+  {
+   "i": 170,
+   "src": "bbab19fc",
+   "es": "No vayas por\ndespiste, ¡ja! ¡Adiós!{05}{05}{05}"
+  },
+  {
+   "i": 171,
+   "src": "d5ffaeaf",
+   "es": "En agosto no\npuedes ir a la\n{1B}C9Academia{1B}C6{1B}h0001.{05}{05}{05}"
+  },
+  {
+   "i": 172,
+   "src": "c03cfee7",
+   "es": "Vacaciones: Academia{05}{05}{05}"
+  },
+  {
+   "i": 173,
+   "src": "feb7427e",
+   "es": "Suena el teléfono{05}{05}{05}"
+  },
+  {
+   "i": 174,
+   "src": "2b953be2",
+   "es": "Hola, %s.\nLa {1B}C9Academia{1B}C1{1B}h0001 cierra,\n¿cómo estás?{05}{05}{05}"
+  },
+  {
+   "i": 175,
+   "src": "b21fe5df",
+   "es": "Desde mañana me\nplaneo vacaciones.{05}{05}{05}"
+  },
+  {
+   "i": 176,
+   "src": "6a99141e",
+   "es": "Sin clase un mes,\n¡suerte con la tienda!{05}{05}{05}"
+  },
+  {
+   "i": 177,
+   "src": "d5ffaeaf",
+   "es": "En agosto no\npuedes ir a la\n{1B}C9Academia{1B}C6{1B}h0001.{05}{05}{05}"
+  },
+  {
+   "i": 178,
+   "src": "c03cfee7",
+   "es": "Vacaciones: Academia{05}{05}{05}"
+  },
+  {
+   "i": 179,
+   "src": "feb7427e",
+   "es": "Suena el teléfono{05}{05}{05}"
+  },
+  {
+   "i": 180,
+   "src": "5be32e0f",
+   "es": "¡%s, vacaciones!\nPienso divertirme sin\n{1B}C9Academia{1B}C1{1B}h0001.{05}{05}{05}"
+  },
+  {
+   "i": 181,
+   "src": "203d1573",
+   "es": "Quería Hawái, pero no\nquedaban billetes, así que\nestoy en mi casa de Nagano.{05}{05}{05}"
+  },
+  {
+   "i": 182,
+   "src": "aa3146ff",
+   "es": "¡Pásalo\nbien, %s!{05}{05}{05}"
+  },
+  {
+   "i": 183,
+   "src": "d5ffaeaf",
+   "es": "En agosto no\npuedes ir a la\n{1B}C9Academia{1B}C6{1B}h0001.{05}{05}{05}"
+  },
+  {
+   "i": 184,
+   "src": "c03cfee7",
+   "es": "Vacaciones: Academia{05}{05}{05}"
+  },
+  {
+   "i": 185,
+   "src": "feb7427e",
+   "es": "Suena el teléfono{05}{05}{05}"
+  },
+  {
+   "i": 186,
+   "src": "6d4eac39",
+   "es": "%s,\nvacaciones, qué bien.\n{1B}C9Academia{1B}C1{1B}h0001 cerrada...{05}{05}{05}"
+  },
+  {
+   "i": 187,
+   "src": "a79ff483",
+   "es": "¡Ay, %s está currando...!\nYo descansaré en la sierra.{05}{05}{05}"
+  },
+  {
+   "i": 188,
+   "src": "10043aae",
+   "es": "¡Cuando pille un\nchico, te lo\ncuento! ¡Chao!{05}{05}{05}"
+  },
+  {
+   "i": 189,
+   "src": "d5ffaeaf",
+   "es": "En agosto no\npuedes ir a la\n{1B}C9Academia{1B}C6{1B}h0001.{05}{05}{05}"
+  },
+  {
+   "i": 190,
+   "src": "1d133308",
+   "es": "Vacaciones de abril{05}{05}{05}"
+  },
+  {
+   "i": 191,
+   "src": "feb7427e",
+   "es": "Suena el teléfono{05}{05}{05}"
+  },
+  {
+   "i": 192,
+   "src": "e4aff89e",
+   "es": "¡Eh! La {1B}C9Academia{1B}C1{1B}h0001 está\nde vacaciones ya.{05}{05}{05}"
+  },
+  {
+   "i": 193,
+   "src": "707d98cf",
+   "es": "Curro y deberes, durmiendo\n2 o 3 horas.\nSupongo que me llena.{05}{05}{05}"
+  },
+  {
+   "i": 194,
+   "src": "198e37b7",
+   "es": "Tu tienda estará\nen un momento clave,\n¿no? ¡A por ello!{05}{05}{05}"
+  },
+  {
+   "i": 195,
+   "src": "714b1d6c",
+   "es": "De febrero a marzo\nno puedes ir a la\n{1B}C9Academia{1B}C6{1B}h0001.{05}{05}{05}"
+  },
+  {
+   "i": 196,
+   "src": "1d133308",
+   "es": "Vacaciones de abril{05}{05}{05}"
+  },
+  {
+   "i": 197,
+   "src": "feb7427e",
+   "es": "Suena el teléfono{05}{05}{05}"
+  },
+  {
+   "i": 198,
+   "src": "019f5e0d",
+   "es": "Hola, %s.\nLa {1B}C9Academia{1B}C1{1B}h0001 está en vacaciones.{05}{05}{05}"
+  },
+  {
+   "i": 199,
+   "src": "761d646d",
+   "es": "Mmm, ¿adónde voy?\n...Ah, %s,\n¿aún currando?{05}{05}{05}"
+  },
+  {
+   "i": 200,
+   "src": "32d24ce0",
+   "es": "Qué duro.\n¡Nos vemos el curso que viene!{05}{05}{05}"
+  },
+  {
+   "i": 201,
+   "src": "714b1d6c",
+   "es": "De febrero a marzo\nno puedes ir a la\n{1B}C9Academia{1B}C6{1B}h0001.{05}{05}{05}"
+  },
+  {
+   "i": 202,
+   "src": "1d133308",
+   "es": "Vacaciones de abril{05}{05}{05}"
+  },
+  {
+   "i": 203,
+   "src": "feb7427e",
+   "es": "Suena el teléfono{05}{05}{05}"
+  },
+  {
+   "i": 204,
+   "src": "b70c7786",
+   "es": "%s.\nLa {1B}C9Academia{1B}C1{1B}h0001 cierra,\n¿has empezado los deberes?{05}{05}{05}"
+  },
+  {
+   "i": 205,
+   "src": "6db697f2",
+   "es": "Quiero jugar, pero antes\nlos termino rapidito...{05}{05}{05}"
+  },
+  {
+   "i": 206,
+   "src": "09e3c167",
+   "es": "Parece que tienes mucho\nlío en la tienda. ¡Ánimo,\nchao!{05}{05}{05}"
+  },
+  {
+   "i": 207,
+   "src": "714b1d6c",
+   "es": "De febrero a marzo\nno puedes ir a la\n{1B}C9Academia{1B}C6{1B}h0001.{05}{05}{05}"
+  }
+ ]
+}

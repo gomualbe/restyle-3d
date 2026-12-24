@@ -1,0 +1,150 @@
+{
+ "file": "msgsec023.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "f059162c",
+   "fr": "Ton stock est plein !\nTu ne peux plus acheter\nde nouveaux articles.{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "fbd637bc",
+   "fr": "{02}- dépensés :\n{02}( types, {02}) articles.{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "07ce0108",
+   "fr": "Il faut au moins\n{02}- en achat auto.{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "f84ee236",
+   "fr": "Acheter à {02}- l'unité ?\nTu en es sûre ?{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "86d287d4",
+   "fr": "Tu n'as pas assez acheté.\nRentrer quand même ?{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "0c9e7fa2",
+   "fr": "Acheté :\n{02}{14}d{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "a58c9e09",
+   "fr": "L'entrepôt est plein !\nImpossible d'acheter des\narticles pas en stock.{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "4bb93dbc",
+   "fr": "L'entrepôt ne peut plus\nrecevoir de {02}{14}d.{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "af65ac25",
+   "fr": "Fonds manquants{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "05aada17",
+   "fr": "Impossible d'acheter cet\narticle sans de quoi payer\nles factures du mois.{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "e1e5e778",
+   "fr": "Acheter à {02}- l'unité,\nsur les marques choisies ?{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "113bd383",
+   "fr": "Panther présente les articles\ntendance de la saison !\nVenez les découvrir !{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "a0a669b3",
+   "fr": "Les nouveautés Mode C vont\ncartonner !\nNe les manquez pas !{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "2465531c",
+   "fr": "Happy Rose vient de recevoir\nles hits de la saison !\nVenez nous voir !{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "6cf5e728",
+   "fr": "Cool Step a reçu les articles\ntendance de la saison !\nVenez nous voir !{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "84171043",
+   "fr": "Urban a les pièces les plus\nen vogue en ce moment.\nPremiers venus, servis{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "5240b17f",
+   "fr": "Basic Tone annonce les\narticles tendance de la saison !\nVous allez les adorer !{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "600177ea",
+   "fr": "Sweet Bell vient de recevoir\ndes articles très tendance !\nVenez à notre boutique !{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "ea4c2687",
+   "fr": "Des nouvelles de Lotus !\nCes articles font un tabac !\nCommandez-les !{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "9e39256f",
+   "fr": "Ocean vient de recevoir les\nhits de la saison !\nÀ ne pas manquer !{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "c159a2bd",
+   "fr": "Le choix de Black se vend fort,\nles commandes affluent.\nCommandez tôt !{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "582666cc",
+   "fr": "Les hits de la saison sont là !\nParadise en a plein en stock\net vous attend !{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "e70541ae",
+   "fr": "Million vient de recevoir des\nnouveautés très en vogue.\nVenez les voir !{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "8e6cfb42",
+   "fr": "Eternal a choisi pour vous\ndes articles de choix.\nPuissent-ils vous servir !{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "4bdfb40c",
+   "fr": "Rachel vient de recevoir les\nhits de la saison.\nVenez voir !{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "980c4bad",
+   "fr": "Tu as déjà cet article.\nImpossible d'en racheter.{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "ca30d3a9",
+   "fr": "Argent manquant{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "989c72e5",
+   "fr": "Tu as acheté\n{02}{14}d !\nÀ porter dans ton Armoire !{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "f990591c",
+   "fr": "Les articles avec un cintre\nsont déjà dans ton\nArmoire.{05}{05}{05}"
+  }
+ ]
+}

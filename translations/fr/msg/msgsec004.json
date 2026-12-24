@@ -1,0 +1,840 @@
+{
+ "file": "msgsec004.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "3307ee74",
+   "fr": "Gérante de la boutique\nlaissée par sa sœur. 20 ans.{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "16286e99",
+   "fr": "Nom complet : Jin Morimiya.\n26 ans. Majordome parfait et\nton ami d'enfance.{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "1750208c",
+   "fr": "Nom complet : Leo Natsuki.\n19 ans. Un jeune homme gai\nqui rêve d'être styliste.{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "790f9dfe",
+   "fr": "Nom complet : Yves Odier.\n16 ans. L'air posé, mais\nil a un côté taquin.{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "8dabbcac",
+   "fr": "Nom complet : Akira Hori.\n27 ans. Doux et gentil\navec tout le monde.{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "f4d9299a",
+   "fr": "Nom complet : David Fleming.\n32 ans. Raffiné et strict,\nen bon Anglais.{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "ed7b5d8a",
+   "fr": "Nom complet : George Rogers.\n29 ans. Un charisme fou.{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "129869e1",
+   "fr": "Nom complet : Rick Gruber.\n23 ans. Très droit, il\ndéfend toujours les faibles.{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "f878e4f1",
+   "fr": "Ta grande sœur.\n27 ans. Elle t'a confié\nla boutique. Jin est ton\nami d'enfance.{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "e0149742",
+   "fr": "Nom complet : Mari Tachibana.\n25 ans. Vendeuse aguerrie\nde ta boutique.{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "15432b26",
+   "fr": "Naomi Yamashita.\n19 ans. Amoureuse.{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "f655ac3d",
+   "fr": "Nom complet : Yumiko\nShimayumi. 24 ans.\nFière et sûre d'elle.{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "d77ddc6d",
+   "fr": "Nom complet : Suezou Ida.\n67 ans. Un vétéran au flair\nde commerçant rusé.{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "3ddbdf02",
+   "fr": "Nom complet : Yoshikuni Otani.\n37 ans. Président de Tannic\nInnovation, dans l'immobilier.{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "62ea1e04",
+   "fr": "25 ans. Femme d'action\net têtue.{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "66e82a1f",
+   "fr": "20 ans. Vient d'ouvrir ,\ns'accroche malgré les ratés.{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "aa929966",
+   "fr": "31 ans. Très sérieuse,\nparfois un peu étourdie...{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "f4941267",
+   "fr": "28 ans. Son japonais est\nbancal, mais la promo n'a\naucun secret pour elle.{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "a1850718",
+   "fr": "22 ans. Réputée discrète\net impassible. Douée pour\nl'analyse de données.{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "6f436679",
+   "fr": "35 ans. Parle fort, fonce\net décide de tout\nen un éclair.{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "2ba5cbf6",
+   "fr": "Aime le casual chic.\n32 ans. Connaît la star\nGeorge.{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "fd64c682",
+   "fr": "Préfère le style glamour\noccidental. 20 ans. Nièce de\nGeorge, attirée par la mode.{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "28bf9f18",
+   "fr": "Aime le style basic. 24 ans.\nPréfère les hommes plus âgés.{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "bb0feb20",
+   "fr": "Aime le style\nféminin.\n16 ans. Rêve de devenir\nune idole.{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "ff0a39c8",
+   "fr": "Préfère le style glamour\noccidental. 26 ans.\nFonceuse, à son compte\ndepuis l'adolescence.{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "67f6ecb3",
+   "fr": "Aime le style\nglamour.\n26 ans. Bosseuse, ses clients\nlui font toute confiance.{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "047e2871",
+   "fr": "Aime le casual chic.\n24 ans. Un passé\namoureux flamboyant.{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "1703451e",
+   "fr": "Aime le casual chic.\n33 ans. Ne peut s'empêcher\nd'observer les tenues.{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "ce2aaabc",
+   "fr": "Aime le style\nféminin.\n23 ans. Lectrice mannequin\npour un magazine.{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "ad13e3be",
+   "fr": "Aime le style\nféminin.\n27 ans. Collectionne\nles antiquités.{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "6e559077",
+   "fr": "Aime le style\ngal.\n19 ans. Très exigeante\nsur les casques audio.{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "642baf62",
+   "fr": "Aime le casual chic.\n24 ans. Son père dirige une\ngrande chaîne de restaurants.{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "5f485ec4",
+   "fr": "Aime le style\nglamour.\n26 ans. A défilé dans des\nshows de rang mondial.{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "c529ccf2",
+   "fr": "Aime le style\nbasic.\n27 ans. Un goût\ntrès affûté.{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "8b819c52",
+   "fr": "Aime le style\nbasic.\n31 ans. Venue\nd'Angleterre.{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "e324f8cd",
+   "fr": "Aime le style\nglamour.\n34 ans. D'une longue lignée\nde musiciens.{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "be6f77d0",
+   "fr": "Aime le style\nbasic.\n34 ans. En couple\ndepuis 8 ans.{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "8d1d75e5",
+   "fr": "Aime le casual chic.\n23 ans. Préfère\nla guitare\nacoustique.{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "df78e0db",
+   "fr": "Aime le style\nféminin.\n25 ans. Les rendez-vous,\nc'est sa routine.{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "4cc45670",
+   "fr": "Préfère le style casual\noccidental. 31 ans. Toujours\nen pantalon, toute l'année.{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "1aeb8757",
+   "fr": "Préfère le style basic\noccidental.\n28 ans. Vit chez\nses beaux-parents.{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "48a414b4",
+   "fr": "Préfère le style gal.\n23 ans. Craint les coups\nde soleil, à force de\nsortir tous les jours.{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "faf8d30e",
+   "fr": "Préfère le style casual\noccidental.\n27 ans. Fidèle à la\nboutique depuis longtemps.{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "760457bf",
+   "fr": "Préfère le style casual\noccidental.\n25 ans. A un furet\nà la maison.{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "d4e05c64",
+   "fr": "Préfère le style féminin.\n22 ans. Folle de maquillage,\nelle essaie toujours\nles nouveautés.{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "a5ed5ea6",
+   "fr": "Préfère le style gal.\n25 ans. Maman solo,\nelle vit avec\nsa fille.{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "38ead5dd",
+   "fr": "Préfère le style casual\noccidental.\n29 ans. A de nombreuses\nfans fidèles.{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "59462b04",
+   "fr": "Préfère le style féminin\noccidental.\n28 ans. A un nouveau\npetit ami.{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "99a2fe9f",
+   "fr": "Préfère le style féminin\noccidental.\n25 ans. Patronne du salon\nde coiffure Chez Maco.{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "5b416906",
+   "fr": "Préfère le style féminin\noccidental.\n19 ans. En section Commerce\nde la mode.{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "3d855a33",
+   "fr": "Préfère le casual chic.\n33 ans. A une pièce\naudio chez elle.{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "0bce12a5",
+   "fr": "Préfère le style glamour\noccidental. 32 ans. On dit\nson mari milliardaire.{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "06b4182c",
+   "fr": "Préfère le style glamour\noccidental. 22 ans. Dépense\nbeaucoup en salon,\ntous les jours.{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "189506a7",
+   "fr": "Préfère le casual chic.\n19 ans. Star mondiale\nactuellement à Harbor City.{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "3ce84ca6",
+   "fr": "Préfère le style basic.\n40 ans. Son mari vient\nd'avoir une promotion.{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "e01cedb8",
+   "fr": "Préfère le style basic.\n26 ans. Son père est maître\nde la cérémonie du thé.{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "d0290590",
+   "fr": "Préfère le style casual\noccidental.\n29 ans. Porte trois\nassiettes d'une seule main.{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "ab9c85a9",
+   "fr": "Préfère le style basic\noccidental.\n22 ans. Son roman à succès\na été adapté au cinéma.{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "87108b43",
+   "fr": "Préfère le style glamour.\n54 ans. S'habille\nd'ordinaire en tenue\njaponaise.{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "38f34585",
+   "fr": "Préfère le casual chic.\n28 ans. Adore voyager.{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "f6c3780f",
+   "fr": "Préfère le style basic\noccidental.\n28 ans. Aime les habits,\nmais encore plus les livres.{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "cf2534e1",
+   "fr": "Préfère le casual chic.\n27 ans. Hôtesse de l'air\nsur les vols longs.\nAdore la Suisse.{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "2a73546e",
+   "fr": "Préfère le style glamour\noccidental.\n24 ans. Toujours souriante,\nle visage de son entreprise.{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "a14a0ba5",
+   "fr": "Préfère le casual chic.\n27 ans. Se lie vite avec\nles animaux et les enfants.{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "fac774c9",
+   "fr": "Préfère le style gal.\n19 ans. Étudie le stylisme\nà l'Académie.{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "823cdc04",
+   "fr": "Préfère le style casual\noccidental.\n21 ans. Étudie la promo des\nventes à l'Académie.{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "6495ba42",
+   "fr": "Préfère le style casual\noccidental.\n22 ans. Gagne en endurance\nen élevant ses enfants.{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "1f1f38b0",
+   "fr": "Préfère le style féminin\noccidental.\n19 ans. Sœur d'Akira,\nde la clinique Hori.{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "f4859f0d",
+   "fr": "Préfère le style basic\noccidental.\n23 ans. Sa devise :\n\"Carpe diem\".{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "83383a83",
+   "fr": "Préfère le style glamour\noccidental.\n27 ans. Adore le shopping,\nmais a une vie bien remplie.{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "db0edd0f",
+   "fr": "Préfère le style féminin\noccidental.\n27 ans. Réputée pour sa\nbelle voix d'enka.{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "5ab5ca06",
+   "fr": "Préfère le style casual\noccidental.\n19 ans. Étudie le stylisme\nà l'Académie.{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "80974689",
+   "fr": "Préfère le style basic\noccidental.\n19 ans. Cinéphile : 100\nfilms par an.{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "f66afc7f",
+   "fr": "Préfère le style casual\noccidental.\n23 ans. Très bonne entente\nau travail, sort souvent.{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "b3d0e34a",
+   "fr": "Préfère le style basic\noccidental.\n33 ans. Affable, les plus\njeunes l'adorent.{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "6ddec6ab",
+   "fr": "Préfère le style féminin\noccidental.\n24 ans. Ne dort pas sans\nun parfum de lavande.{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "979ee396",
+   "fr": "Préfère le style gal.\n25 ans. Grande fan d'Yves\nOdier, elle achète\nchaque numéro.{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "27677040",
+   "fr": "Préfère le casual chic.\n33 ans. A épousé\nun collègue.{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "fbea0650",
+   "fr": "Préfère le style casual\noccidental.\n31 ans. Veut toujours se\nmarier d'ici 2 ans !{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "4addae35",
+   "fr": "Préfère le style basic\noccidental.\n26 ans. Toujours proche de\nses amis de fac.{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "8503e26a",
+   "fr": "Aime le casual chic.\n31 ans. Chorégraphe\npour la scène\net le cinéma.{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "446be387",
+   "fr": "Aime le style basic.\n34 ans. Voyage souvent\nà l'étranger pour\nacheter des gemmes.{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "4f0f35f4",
+   "fr": "Aime le style glamour.\n35 ans. Surveille la\nBourse chaque matin.{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "eb6f71dd",
+   "fr": "Aime le style casual.\n20 ans. Étudie le commerce\nde la mode à l'Académie.{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "c55b7dca",
+   "fr": "Aime le style basic.\n28 ans. Dessine un manga\nde comédie romantique.{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "ae704206",
+   "fr": "Aime le style basic.\n28 ans. Se passionne\nà fond pour tout.{05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "c02db9cf",
+   "fr": "Aime le style casual.\n26 ans. Cool, avec une\nvision bien à elle.{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "ba7481c2",
+   "fr": "Aime le style casual.\n20 ans. Étudie la promo\ndes ventes à l'Académie.{05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "a8aa0fb2",
+   "fr": "Aime le style basic.\n23 ans. Rêve de vivre\nau milieu des fleurs.{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "90098bbe",
+   "fr": "Aime le style basic.\n26 ans. Jamais plus\nheureuse qu'avec un gâteau.{05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "26a8e57f",
+   "fr": "Aime le style féminin.\n21 ans. Plein de peluches\nchez elle.{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "1c6a1bec",
+   "fr": "Aime le style féminin.\n26 ans. Elle et sa sœur\nsont policières.{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "4c66febe",
+   "fr": "Aime le style gal.\n17 ans. Prend des cours\nde danse de rue.{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "a45a0755",
+   "fr": "Aime le style casual.\n22 ans. Vient d'arriver\nà Harbor City.{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "24932a08",
+   "fr": "Aime le casual chic.\n24 ans. Suit la tech\nde près, chaque jour.{05}{05}{05}"
+  },
+  {
+   "i": 126,
+   "src": "8543b999",
+   "fr": "Aime le style basic.\n33 ans. Va souvent au\njardin botanique.{05}{05}{05}"
+  },
+  {
+   "i": 127,
+   "src": "73b190d7",
+   "fr": "Aime le style féminin.\n29 ans. Peau sensible\nqui lui cause des soucis.{05}{05}{05}"
+  },
+  {
+   "i": 128,
+   "src": "6628bd74",
+   "fr": "Aime le style basic.\n30 ans. Parle couramment\ntrois langues.{05}{05}{05}"
+  },
+  {
+   "i": 129,
+   "src": "d9a20db0",
+   "fr": "Aime le style féminin.\n27 ans. Rêve de dormir\n3 heures.{05}{05}{05}"
+  },
+  {
+   "i": 130,
+   "src": "94069c36",
+   "fr": "Aime le style gal.\n20 ans. Complexée par\nson visage rond.{05}{05}{05}"
+  },
+  {
+   "i": 131,
+   "src": "fc3c652c",
+   "fr": "Préfère le style gal.\n18 ans. Travaille à\n30 secondes de chez elle.{05}{05}{05}"
+  },
+  {
+   "i": 132,
+   "src": "9ce0fa52",
+   "fr": "Préfère le style casual.\n26 ans. Sa devise :\n\"Prendre soin de chacun\".{05}{05}{05}"
+  },
+  {
+   "i": 133,
+   "src": "1cb14326",
+   "fr": "Préfère le style basic.\n28 ans. Adore l'expresso\net rêve d'être\nbarista.{05}{05}{05}"
+  },
+  {
+   "i": 134,
+   "src": "613691eb",
+   "fr": "Aime le style féminin.\n25 ans. Tient beaucoup\naux liens avec les gens.{05}{05}{05}"
+  },
+  {
+   "i": 135,
+   "src": "434323fd",
+   "fr": "Préfère le style gal.\n23 ans. Adore tout ce qui\nest cool et tendance.{05}{05}{05}"
+  },
+  {
+   "i": 136,
+   "src": "c610baa0",
+   "fr": "Préfère le style gal.\n19 ans. Ne résiste pas aux\nlieux interdits.{05}{05}{05}"
+  },
+  {
+   "i": 137,
+   "src": "94e6bc49",
+   "fr": "Préfère le style basic.\n25 ans. Sa clinique est\nprès de la boutique.{05}{05}{05}"
+  },
+  {
+   "i": 138,
+   "src": "4b3cd9c9",
+   "fr": "Préfère le casual chic.\n27 ans. Prof de karaté,\nelle a même fait un DVD.{05}{05}{05}"
+  },
+  {
+   "i": 139,
+   "src": "ea631255",
+   "fr": "Préfère le casual chic.\n25 ans. Étudie sans cesse\nles ouvertures du shogi.{05}{05}{05}"
+  },
+  {
+   "i": 140,
+   "src": "4fd15256",
+   "fr": "Préfère le casual chic.\n26 ans. Élevée à l'étranger,\ny vivre lui est naturel.{05}{05}{05}"
+  },
+  {
+   "i": 141,
+   "src": "073c90db",
+   "fr": "Aime le style glamour.\n24 ans. Une nouvelle tenue\nà chaque concert.{05}{05}{05}"
+  },
+  {
+   "i": 142,
+   "src": "e83de1a2",
+   "fr": "Aime le style glamour.\n34 ans. Préfère le petit\ndéjeuner au lit.{05}{05}{05}"
+  },
+  {
+   "i": 143,
+   "src": "0950a79c",
+   "fr": "Préfère le style basic.\n33 ans. Écrit des billets\nassez osés sur son blog.{05}{05}{05}"
+  },
+  {
+   "i": 144,
+   "src": "4a021450",
+   "fr": "Aime le style féminin.\n27 ans. Dure avec elle-même,\nelle a l'œil affûté.{05}{05}{05}"
+  },
+  {
+   "i": 145,
+   "src": "1bab85b0",
+   "fr": "Préfère le casual chic.\n29 ans. Nouvelle brosse à\ndents chaque 1er du mois.{05}{05}{05}"
+  },
+  {
+   "i": 146,
+   "src": "c9f18cfd",
+   "fr": "Préfère le style basic.\n34 ans. Obsédée par la\nprotection UV et\nles soins.{05}{05}{05}"
+  },
+  {
+   "i": 147,
+   "src": "74704c52",
+   "fr": "Aime le style glamour.\n36 ans. Son livre de cuisine\nest un best-seller.{05}{05}{05}"
+  },
+  {
+   "i": 148,
+   "src": "03ce9176",
+   "fr": "Préfère le style gal.\n25 ans. Son regard neuf est\nréputé dans le métier.{05}{05}{05}"
+  },
+  {
+   "i": 149,
+   "src": "828e6eb8",
+   "fr": "Préfère le style casual.\n28 ans. Patronne du Cafe\nPumera, sur la plage.{05}{05}{05}"
+  },
+  {
+   "i": 150,
+   "src": "417b12f8",
+   "fr": "Préfère le casual chic.\n18 ans. A déjà visité plus\nde 20 pays.{05}{05}{05}"
+  },
+  {
+   "i": 151,
+   "src": "173cac3d",
+   "fr": "Aime le style casual\noccidental.\n25 ans. S'exerce chez elle\ntous les jours.{05}{05}{05}"
+  },
+  {
+   "i": 152,
+   "src": "b94c3357",
+   "fr": "Aime le style basic\noccidental.\n19 ans. Étudie le commerce\nde la mode.{05}{05}{05}"
+  },
+  {
+   "i": 153,
+   "src": "18ffffac",
+   "fr": "Aime le style\ngal.\n25 ans. Très adroite\nen nail art.{05}{05}{05}"
+  },
+  {
+   "i": 154,
+   "src": "1f2af6a7",
+   "fr": "Aime le style glamour\noccidental.\n22 ans. Ex-assistante télé,\nmaintenant au foyer.{05}{05}{05}"
+  },
+  {
+   "i": 155,
+   "src": "d56a031e",
+   "fr": "Aime le style glamour\noccidental.\n26 ans. Pâtissière\nrenommée.{05}{05}{05}"
+  },
+  {
+   "i": 156,
+   "src": "ed76cade",
+   "fr": "Aime le style féminin\noccidental.\n16 ans. A réalisé son\nrêve : devenir idole.{05}{05}{05}"
+  },
+  {
+   "i": 157,
+   "src": "98f959c4",
+   "fr": "Aime le style\ngal.\n19 ans. A changé de métier\npour gagner plus.{05}{05}{05}"
+  },
+  {
+   "i": 158,
+   "src": "03e75dff",
+   "fr": "Aime le style basic\noccidental.\n27 ans. On dit qu'elle\na beaucoup changé.{05}{05}{05}"
+  },
+  {
+   "i": 159,
+   "src": "58f426e6",
+   "fr": "Aime le style glamour\noccidental.\n33 ans. A ouvert la\npharmacie de ses rêves.{05}{05}{05}"
+  },
+  {
+   "i": 160,
+   "src": "26bd18fe",
+   "fr": "Préfère le style basic.\n30 ans. Son talent : la\ntraduction simultanée.{05}{05}{05}"
+  },
+  {
+   "i": 161,
+   "src": "7d581fe8",
+   "fr": "Aime le style glamour\noccidental.\n19 ans. A gagné au\nloto récemment.{05}{05}{05}"
+  },
+  {
+   "i": 162,
+   "src": "ff16eab2",
+   "fr": "Aime le casual\nchic.\n24 ans. A toujours\nson chauffeur.{05}{05}{05}"
+  },
+  {
+   "i": 163,
+   "src": "37a4fc55",
+   "fr": "Aime le style basic\noccidental.\n28 ans. Son style a\nchangé récemment.{05}{05}{05}"
+  },
+  {
+   "i": 164,
+   "src": "9db70687",
+   "fr": "Promo : t'apprend ce que\nsont les \"Salons\"{05}{05}{05}"
+  },
+  {
+   "i": 165,
+   "src": "d0cf8999",
+   "fr": "Promo : t'apprend ce que\nsont les \"Cadeaux promo\"{05}{05}{05}"
+  },
+  {
+   "i": 166,
+   "src": "0fb6fe1d",
+   "fr": "Promo : t'apprend ce qu'est\nla \"Pub en ligne\"{05}{05}{05}"
+  },
+  {
+   "i": 167,
+   "src": "f0f2dd5f",
+   "fr": "Promo : t'apprend ce que\nsont les \"DM\"{05}{05}{05}"
+  },
+  {
+   "i": 168,
+   "src": "ae192416",
+   "fr": "Promo : t'apprend ce qu'est\nle \"Déstockage\"{05}{05}{05}"
+  },
+  {
+   "i": 169,
+   "src": "ff21c354",
+   "fr": "Promo : t'apprend ce que sont\nles \"Défilés en boutique\"{05}{05}{05}"
+  },
+  {
+   "i": 170,
+   "src": "4bc120e9",
+   "fr": "Promo : t'apprend ce qu'est\nla \"Pub magazine\"{05}{05}{05}"
+  },
+  {
+   "i": 171,
+   "src": "49dcef96",
+   "fr": "Nom complet : Jin Morimiya.\n26 ans. Un héritier parfait.\nTon ami d'enfance.\n\nPréfère les tenues féminines.{05}{05}{05}"
+  },
+  {
+   "i": 172,
+   "src": "337267de",
+   "fr": "Nom complet : Jin Morimiya.\n26 ans. Un héritier parfait.\nTon ami d'enfance.\n\nAime les cheveux longs.{05}{05}{05}"
+  },
+  {
+   "i": 173,
+   "src": "0f002071",
+   "fr": "Nom complet : Jin Morimiya.\n26 ans. Un héritier parfait.\nTon ami d'enfance.\n\nPréfère les tenues féminines.\nAime les cheveux longs.{05}{05}{05}"
+  },
+  {
+   "i": 174,
+   "src": "96ac106c",
+   "fr": "Nom complet : Leo Natsuki.\n19 ans. Un jeune homme gai\nqui rêve d'être styliste.\n\nAime le rouge et le bleu.{05}{05}{05}"
+  },
+  {
+   "i": 175,
+   "src": "1944667a",
+   "fr": "Nom complet : Leo Natsuki.\n19 ans. Un jeune homme gai\nqui rêve d'être styliste.\n\nAime les cheveux courts\net mi-longs.{05}{05}{05}"
+  },
+  {
+   "i": 176,
+   "src": "0bcf9e26",
+   "fr": "Nom complet : Leo Natsuki.\n19 ans. Un jeune homme gai\nqui rêve d'être styliste.\n\nAime le rouge et le bleu.\nAime les cheveux courts\net mi-longs.{05}{05}{05}"
+  },
+  {
+   "i": 177,
+   "src": "57ec738a",
+   "fr": "Nom complet : Leo Natsuki.\n19 ans. Un jeune homme gai\nqui rêve d'être styliste.\n\nIl étudie en Espagne\net n'est donc plus\nà Harbor City.{05}{05}{05}"
+  },
+  {
+   "i": 178,
+   "src": "0ecc42d5",
+   "fr": "Nom complet : Leo Natsuki.\n19 ans. Un jeune homme gai\nqui veut créer des tenues.\n\nRentré au pays,\nil n'est plus à\nHarbor City.{05}{05}{05}"
+  },
+  {
+   "i": 179,
+   "src": "8647d0d6",
+   "fr": "Nom complet : Yves Odier.\n16 ans. L'air posé,\nmais il peut être taquin.\n\nAime les tenues bleu clair\net roses.{05}{05}{05}"
+  },
+  {
+   "i": 180,
+   "src": "790f9dfe",
+   "fr": "Nom complet : Yves Odier.\n16 ans. L'air posé,\nmais il peut être taquin.{05}{05}{05}"
+  },
+  {
+   "i": 181,
+   "src": "8647d0d6",
+   "fr": "Nom complet : Yves Odier.\n16 ans. L'air posé,\nmais il peut être taquin.\n\nAime les tenues bleu clair\net roses.{05}{05}{05}"
+  },
+  {
+   "i": 182,
+   "src": "9f0007bb",
+   "fr": "Nom complet : Yves Odier.\n16 ans. L'air posé,\nmais il peut être taquin.\n\nIl tourne un film à\nl'étranger et n'est donc\nplus à Harbor City.{05}{05}{05}"
+  },
+  {
+   "i": 183,
+   "src": "41c6d2c6",
+   "fr": "Nom complet : Akira Hori.\n27 ans. Doux et gentil\navec tout le monde.\n\nAime le look féminin,\nle blanc ou le vert.{05}{05}{05}"
+  },
+  {
+   "i": 184,
+   "src": "8dabbcac",
+   "fr": "Nom complet : Akira Hori.\n27 ans. Doux et gentil\navec tout le monde.{05}{05}{05}"
+  },
+  {
+   "i": 185,
+   "src": "41c6d2c6",
+   "fr": "Nom complet : Akira Hori.\n27 ans. Doux et gentil\navec tout le monde.\n\nAime le look féminin,\nle blanc ou le vert.{05}{05}{05}"
+  },
+  {
+   "i": 186,
+   "src": "595bcba3",
+   "fr": "Nom complet : Akira Hori.\n27 ans. Doux et gentil\navec tout le monde.\n\nParti opérer à Fukuoka,\nil n'est plus à\nHarbor City.{05}{05}{05}"
+  },
+  {
+   "i": 187,
+   "src": "8bcfd623",
+   "fr": "Nom complet : David Fleming.\n32 ans. Raffiné et strict,\nen bon Anglais.\n\nPréfère le style basic.{05}{05}{05}"
+  },
+  {
+   "i": 188,
+   "src": "f4d9299a",
+   "fr": "Nom complet : David Fleming.\n32 ans. Raffiné et strict,\nen bon Anglais.{05}{05}{05}"
+  },
+  {
+   "i": 189,
+   "src": "8bcfd623",
+   "fr": "Nom complet : David Fleming.\n32 ans. Raffiné et strict,\nen bon Anglais.\n\nPréfère le style basic.{05}{05}{05}"
+  },
+  {
+   "i": 190,
+   "src": "000e8a7f",
+   "fr": "Nom complet : George Rogers.\n29 ans. Un charisme fou.\n\nPréfère le casual chic.{05}{05}{05}"
+  },
+  {
+   "i": 191,
+   "src": "ec500788",
+   "fr": "Nom complet : George Rogers.\n29 ans. Un charisme fou.\n\nAime les cheveux longs\net noirs.{05}{05}{05}"
+  },
+  {
+   "i": 192,
+   "src": "17e2e4aa",
+   "fr": "Nom complet : George Rogers.\n29 ans. Un charisme fou.\n\nPréfère le casual chic.\nAime les cheveux longs\net noirs.{05}{05}{05}"
+  },
+  {
+   "i": 193,
+   "src": "358af92f",
+   "fr": "Nom complet : Rick Gruber.\n23 ans. Épris de justice,\nil protège les faibles.\n\nAime les robes.{05}{05}{05}"
+  },
+  {
+   "i": 194,
+   "src": "129869e1",
+   "fr": "Nom complet : Rick Gruber.\n23 ans. Épris de justice,\nil défend les faibles.{05}{05}{05}"
+  },
+  {
+   "i": 195,
+   "src": "358af92f",
+   "fr": "Nom complet : Rick Gruber.\n23 ans. Épris de justice,\nil protège les faibles.\n\nAime les robes.{05}{05}{05}"
+  },
+  {
+   "i": 196,
+   "src": "9a2c16b7",
+   "fr": "Nom complet : Rick Gruber.\n23 ans. Épris de justice,\nil protège les faibles.\n\nEn reportage en Afrique,\nloin de Harbor City.{05}{05}{05}"
+  },
+  {
+   "i": 197,
+   "src": "de54b931",
+   "fr": "Nom complet : Rick Gruber.\n23 ans. Épris de justice,\nil protège les faibles.\n\nIl a perdu la vie lors d'un\nreportage en Afrique.{05}{05}{05}"
+  }
+ ]
+}

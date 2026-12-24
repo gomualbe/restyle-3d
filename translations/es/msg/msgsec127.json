@@ -1,0 +1,510 @@
+{
+ "file": "msgsec127.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "5d1117f3",
+   "es": "Meta de ventas{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "9cab4d0e",
+   "es": "¡Enhorabuena, jefa!\nLograste la meta del 2S.{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "586ec7dd",
+   "es": "¡Vaya, genial!\nAsí podrías ir también\na por el premio.{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "67e14c48",
+   "es": "Contaré a mi director lo que\nte has esforzado, %s.\nQué alegría.{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "5e42f10d",
+   "es": "Que las rivales no te quiten\ncuota. ¡Atenta y sigue así!{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "46bad3ef",
+   "es": "Saludo tienda{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "9d54a62e",
+   "es": "Jefa,\nya es primavera.\n¿Te vistes de ella?{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "e72095f3",
+   "es": "Encanto -1{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "edc2d269",
+   "es": "¡Jefa, hoy...\nvas a la {1B}C9tendencia{1B}C1{1B}h0243!\nTe sienta genial.{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "0e3999e2",
+   "es": "Encanto +1{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "d0baf3de",
+   "es": "¡Ay, tu ropa...\nQué primaveral y\nbonita!{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "a71f3f30",
+   "es": "Y... vas a la\n{1B}C9tendencia{1B}C1{1B}h0243, ¿no?\n¡Cómo se nota!{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "580dd4b3",
+   "es": "Encanto +2{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "0e3999e2",
+   "es": "Encanto +1{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "46bad3ef",
+   "es": "Saludo tienda{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "7d1d310e",
+   "es": "Jefa, la moda también tiene\nestaciones... ¿Y si te pones\nalgo de verano?{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "e72095f3",
+   "es": "Encanto -1{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "5325ec57",
+   "es": "¡Has clavado la moda\ncon ese {1B}C9look{1B}C1{1B}h0244!\nComo era de esperar.{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "0e3999e2",
+   "es": "Encanto +1{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "772eadac",
+   "es": "¡Guau, jefa, hoy\npareces toda una\nchica de verano!{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "8684f08f",
+   "es": "Vas por delante de la\n{1B}C9tendencia{1B}C1{1B}h0243. ¡No te\nalcanzo, jefa!{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "580dd4b3",
+   "es": "Encanto +2{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "0e3999e2",
+   "es": "Encanto +1{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "46bad3ef",
+   "es": "Saludo tienda{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "8ffed705",
+   "es": "Jefa, piensa ya en el\nestilo de otoño...\nLa próxima vez, cámbiate.{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "e72095f3",
+   "es": "Encanto -1{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "a9c4eb28",
+   "es": "¡Qué rápido pillas la\n{1B}C9tendencia{1B}C1{1B}h0243, eh!\n¡Se nota!{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "0e3999e2",
+   "es": "Encanto +1{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "3d89edbf",
+   "es": "¡El otoño también te va,\nme tienes loca!{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "6c2b4234",
+   "es": "Y llevas ropa de\n{1B}C9tendencia{1B}C1{1B}h0243...\n¡Preciosa, de verdad!{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "580dd4b3",
+   "es": "Encanto +2{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "0e3999e2",
+   "es": "Encanto +1{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "46bad3ef",
+   "es": "Saludo tienda{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "3bcdcf3c",
+   "es": "Jefa,\ndeberías pensar en\nla moda de invierno...{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "e72095f3",
+   "es": "Encanto -1{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "89dc83e6",
+   "es": "¡Sigues la {1B}C9tendencia{1B}C1{1B}h0243\nde invierno, qué bien!\n¡Cómo ayuda!{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "0e3999e2",
+   "es": "Encanto +1{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "f415b1b1",
+   "es": "¡Jefa,\nqué {1B}C9look{1B}C1{1B}h0244 tan calentito!\nSabes de invierno.{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "a16c5316",
+   "es": "¿Eh? Y encima...\nSigues la moda,\n¡qué monada!{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "580dd4b3",
+   "es": "Encanto +2{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "0e3999e2",
+   "es": "Encanto +1{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "46bad3ef",
+   "es": "Saludo tienda{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "9d54a62e",
+   "es": "Jefa,\nya es primavera.\n¿Te vistes de ella?{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "e72095f3",
+   "es": "Encanto -1{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "b8d178fd",
+   "es": "La primavera es un comienzo.\nCorazón nuevo, vamos...\n¡Un placer trabajar contigo!{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "d1a58907",
+   "es": "Los días son apacibles.\nOjalá hoy sea bueno...{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "7fd6bc7c",
+   "es": "Ver las flores de colza\nme alegra.\n¡A sonreír y a por todas!{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "0b2a4849",
+   "es": "La brisa primaveral gusta.\nHoy pinta buen día.{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "b1a8e2af",
+   "es": "Cerezos en plena flor.\n¡A darlo todo hoy!{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "ff481f68",
+   "es": "Plácido día de primavera...\nHoy también habrá lío.{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "5b0ca4b6",
+   "es": "Plena primavera.\n¡Ojalá vengan muchas!{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "135b69a2",
+   "es": "Media primavera ya.\nHoy, a darlo todo.{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "906999aa",
+   "es": "La brisa es fresca. Ojalá\nvenga gente de fuera en la\nGolden Week.{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "b29c0641",
+   "es": "¡Hojas verdes!\nQuizá venga algo bueno.{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "ee1fdf5c",
+   "es": "Ya casi toca el cambio de\narmario. ¿Repones lo de\nverano?{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "12c971cb",
+   "es": "El verde fresco relaja.\n¡Creo que atenderé a las\nclientas con alegría!{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "46bad3ef",
+   "es": "Saludo tienda{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "7d1d310e",
+   "es": "Jefa, la moda también tiene\nestaciones... ¿Y si te pones\nalgo de verano?{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "e72095f3",
+   "es": "Encanto -1{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "62cf300c",
+   "es": "La manga corta se ve fresca,\n¡empecemos con frescura!{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "cdb3f9d5",
+   "es": "¿Tienes sombrilla?\nCuidado con quemarte.\n¡Ánimo!{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "9397e56f",
+   "es": "¡Adiós lluvias, hola verano!\nA disfrutarlo frescas.{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "48e78f37",
+   "es": "Se suda un poco.\nHoy deberían venderse bien\nprendas base y vestidos.{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "b0ebca94",
+   "es": "¡Ya es verano!\n¡A vender verano!{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "b6535d54",
+   "es": "Ya cantan las cigarras.\n¡Estamos listas, a triunfar\nen rebajas de verano!{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "eb221a43",
+   "es": "Anoche, cielo estrellado:\nhoy será un buen día.{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "cb19d49f",
+   "es": "¡Cuánto sol!\n¿Trabajamos hoy\ncon alegría?{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "21376809",
+   "es": "Ojo con el bajón estival...\nDisfrutemos el verano.{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "b64355bc",
+   "es": "Pleno verano.\n¡A trabajar tan fuerte\ncomo pega el sol!{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "a3b4227a",
+   "es": "Las mañanas huelen a otoño.\n...¿Viste la {1B}C9tendencia{1B}C1{1B}h0243?{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "7a14b165",
+   "es": "Último día de lo de\nverano en la tienda.\n¡Ojalá se agote!{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "46bad3ef",
+   "es": "Saludo tienda{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "8ffed705",
+   "es": "Jefa, piensa ya en el\nestilo de otoño...\nLa próxima vez, cámbiate.{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "e72095f3",
+   "es": "Encanto -1{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "29c3a824",
+   "es": "Ya llegan las mangas largas.\n¿Un {1B}C9look{1B}C1{1B}h0244 al maniquí?{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "db63543f",
+   "es": "Qué brisa otoñal,\n¡a por todas!{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "33e238c2",
+   "es": "El olivo dulce huele genial.\n¡Atendamos a las clientas\ncon una sonrisa!{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "fda075d5",
+   "es": "Mañanas y noches más\nfrescas. Qué bien.\n¡A atender con ganas!{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "3f16563c",
+   "es": "Cielos de otoño...\nOjalá hoy vengan muchas\nclientas.{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "7869f9c7",
+   "es": "¡Época de ocio!\n¿Cómo pasas tus\ndías libres?{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "c0bc3e0f",
+   "es": "El otoño avanza.\n¿Tenemos abrigos\nsuficientes?{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "ce51f8fa",
+   "es": "¿Viste las hojas de otoño?\nA darlo todo y sonreír.{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "950bc41e",
+   "es": "Veranillo de san\nMartín. Hoy se trabaja\na gusto.{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "37b3faae",
+   "es": "Cada día hace más\nfrío. Punto y pelo se\nvenden bien ahora.{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "0a84067a",
+   "es": "¡Qué ilusión la Navidad!\nVendamos todo antes de las\nrebajas.{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "8487a82c",
+   "es": "Hoy, primera escarcha.\n¿Cambiamos los\nmaniquíes?{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "46bad3ef",
+   "es": "Saludo tienda{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "3bcdcf3c",
+   "es": "Jefa,\ndeberías pensar en\nla moda de invierno...{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "e72095f3",
+   "es": "Encanto -1{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "b305857b",
+   "es": "¡Ofertas navideñas!\n¡A tope para ganar a\ntodas las tiendas!{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "e5cca705",
+   "es": "Ya es fin de año...\nHagamos que la tienda\nbrille hasta el final.{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "8c583b07",
+   "es": "¡La Navidad está al caer!\nNo puedo evitar\nemocionarme...{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "bb970355",
+   "es": "¡Última rebaja del año!\nA venderlo todo.{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "b34dd8ce",
+   "es": "¡Feliz año nuevo!\nJefa, gracias por trabajar\nconmigo otra vez.{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "94b744a4",
+   "es": "La meta de este año es\nganar el premio, ¿no?\n¡A por él!{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "85b4b774",
+   "es": "Hace frío, cuida ese\nresfriado... ¡Yo seguiré\nsonriendo en invierno!{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "84c5ae68",
+   "es": "Qué bellas las estrellas de\ninvierno. Me animan:\n¡a darlo todo hoy!{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "a4db32e8",
+   "es": "Aún hace frío, pero\nya casi está.\n¡A apretar!{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "b8218b83",
+   "es": "¿Vendrán parejas por San\nValentín? Quiero atender a\ntodas con mimo.{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "5bec1130",
+   "es": "Los ciruelos ya brotan.\nQué aroma tan bueno...\n¡Gracias por hoy!{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "efc506df",
+   "es": "Ya huele a primavera.\n¡A ganar el premio\ny darle la bienvenida!{05}{05}{05}"
+  }
+ ]
+}

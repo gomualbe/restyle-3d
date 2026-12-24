@@ -1,0 +1,470 @@
+{
+ "file": "msgsec164.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "8de33d71",
+   "es": "Especial Nv1_Miho result. 1{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "7bb1146b",
+   "es": "¡Hala! Me encanta.\n¡Me lo llevo!{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "964365b1",
+   "es": "Gracias por\ntu compra.{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "a1614ab7",
+   "es": "¡Hala, jefa!\n¡Ya has vendido\nuno!{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "e541bdfb",
+   "es": "Así vamos\nsobradas...{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "8812c39b",
+   "es": "¡Anda! ¡No paran\nde entrar\nclientas...!{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "56b45a58",
+   "es": "Mmm, igual que tu\nropa, ¿eh?\nPaso...{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "d83cfb0e",
+   "es": "Mmm, hoy\npaso...{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "beec1f42",
+   "es": "¡Gracias por\nvenir, vuelve!{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "84bf3a74",
+   "es": "Bueno...\nAl principio\npasa...{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "98a1f156",
+   "es": "Pero no podemos\nquedarnos desanimadas.{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "f0d6799a",
+   "es": "Mira, entran más clientas.\n¡Tengo que atenderlas...!{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "b0cf5cd3",
+   "es": "Especial Nv1_Yuki result. 1{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "81e1aeb8",
+   "es": "Sí, esto es perfecto,\nsin pegas.{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "d2ff6d24",
+   "es": "¡Igual que el\nmío, idéntico!{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "b9cb3876",
+   "es": "¡Se volverán a\nreír de mí!{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "3c0a95c8",
+   "es": "Especial Nv1_Yuki result. 2{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "cb5ae316",
+   "es": "¡Gracias! ¿Se lo\nregalo a Leona?{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "fa9ab143",
+   "es": "Como el mío, así que\npaso.{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "633c8ac6",
+   "es": "No creo que sea mi\nestilo. Paso.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "41924727",
+   "es": "Especial Nv1_Leona result. 1{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "3c7fa5d1",
+   "es": "¡Me encanta!\n¿Me lo llevo?{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "01c23e88",
+   "es": "Como el mío...{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "d1cb1408",
+   "es": "Qué raro...{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "ead01266",
+   "es": "Especial Nv1_Leona result. 2{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "680f6260",
+   "es": "Sí, algo así...\nEs precioso.{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "7429a939",
+   "es": "Eh... Ese ya\nlo tengo...{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "9e6c13ba",
+   "es": "Lo siento, miraré\nen otras tiendas.{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "586da26d",
+   "es": "Especial Nv1_Misao result. 1{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "0a10131c",
+   "es": "¡Ah, este!\n¡Me encanta!{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "5bb090c4",
+   "es": "Ya tengo\nuno igualito...{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "81a87f7c",
+   "es": "No es lo que busco...{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "58e26e91",
+   "es": "Especial Nv1_Misao result. 2{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "74a82d81",
+   "es": "¡Ah, este!\n¡Qué bien!{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "5bb090c4",
+   "es": "Ya tengo\nuno igualito...{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "81a87f7c",
+   "es": "No es lo que busco...{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "7d7e414e",
+   "es": "Especial Nv1_Iri result. 1{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "82aef70b",
+   "es": "Genial.\n¡Me va!{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "a6958110",
+   "es": "Oh... ¡Es como\nel mío!{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "7e2bbb84",
+   "es": "Hoy no veo nada\nbueno, ya\nvolveré.{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "938ac88b",
+   "es": "Especial Nv1_Iri result. 2{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "e8de912d",
+   "es": "¡Qué relax!\n¿Me va?{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "32d1b846",
+   "es": "Uf... Como el mío,\n¡qué estrés!\n¡Adiós!{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "73688f8a",
+   "es": "Hoy nada bueno,\n¡qué estrés!\n¡Adiós!{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "3a25bd63",
+   "es": "Especial Nv1_Chie result. 1{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "78f53d6a",
+   "es": "¡Muy de %s!\nMe ha flechado.{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "afa0bd7a",
+   "es": "¡Muy tuyo!\nMe ha flechado.{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "3e06377d",
+   "es": "¿No es como el mío?\nDe momento paso.{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "9ac0054d",
+   "es": "No es mi estilo...\nDe momento paso.{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "069a4090",
+   "es": "Por cierto, %s,\neres muy conocida en\nla {1B}C9Academia{1B}C1{1B}h0001.{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "4adaa037",
+   "es": "Ser {1B}C9dueña{1B}C1{1B}h0005 a nuestra\nedad es alucinante,\ntodas te admiran.{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "858bdbd9",
+   "es": "¡Gana el {1B}C9Platinum Award{1B}C1{1B}h0003!\n¡Suerte!{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "9df64e0d",
+   "es": "Especial Nv1_Chie result. 2{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "3299d8ae",
+   "es": "¡%s me conoce!\nSabes lo que me va.\nMe encanta.{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "3e06377d",
+   "es": "¿No es como el mío?\nDe momento paso.{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "7cd3fb36",
+   "es": "Estas cosas no me van\nmucho, lo siento.{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "af649efb",
+   "es": "¡Me encantaría charlar,\n%s, de chicas!\n¡Nos vemos en la {1B}C9Academia{1B}C1{1B}h0001!{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "df4cd3f0",
+   "es": "Especial Nv1_Hitomi result. 1{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "2ecc63cd",
+   "es": "¡Ideal para la entrevista!{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "1e6b43ff",
+   "es": "¡Oye, es como el mío!\n¡Elige algo bueno!{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "5f389f0d",
+   "es": "¡Venga ya!\n¡Elige algo mejor!{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "1f55e9a0",
+   "es": "Especial Nv1_Akiho result. 1{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "f2ecf521",
+   "es": "¡Ah, qué bien!{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "64779994",
+   "es": "...No,\nlo tengo.{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "4cb6d629",
+   "es": "...No me va.{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "b91fee58",
+   "es": "Especial Nv1_Miyu result. 1{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "b57bbd34",
+   "es": "¡Mola, pues está\nmuy chulo!{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "700c314f",
+   "es": "¡Venga ya, que ese lo\ntengo, eh!\n¡Jefa, espabila!{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "fa0c8ee2",
+   "es": "¡Venga ya,\njefa, espabila!{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "3790b5fb",
+   "es": "Especial Nv1_Kaoru result. 1{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "11a10e8b",
+   "es": "Ah, bien.\nMe lo llevo.{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "ac87442e",
+   "es": "Eh... Como el mío,\nasí que hoy paso.{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "43af9c1b",
+   "es": "A ver...\nYa volveré.{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "96c18cbc",
+   "es": "Especial Nv1_Kaoru result. 2{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "11a10e8b",
+   "es": "Ah, bien.\nMe lo llevo.{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "ac87442e",
+   "es": "Eh... Como el mío,\nasí que hoy paso.{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "43af9c1b",
+   "es": "A ver...\nYa volveré.{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "24042a2a",
+   "es": "Especial Nv1_Hana result. 1{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "b83522dd",
+   "es": "¡Seguro que cae!{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "c06194b0",
+   "es": "Mono, pero no:\n¡no compro lo\nque ya tengo!{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "e09835c2",
+   "es": "Creo que no me\nqueda bien...{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "11db2555",
+   "es": "Especial Nv1_Hana result. 2{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "9bc04c10",
+   "es": "¡Sí! ¡Con esto seguiré\nmejorando!{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "d5c379fa",
+   "es": "Por mono que sea,\n¡no compro lo que\nya tengo!{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "e09835c2",
+   "es": "Creo que no me\nqueda bien...{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "3dd2a602",
+   "es": "Especial Nv1_Coco result. 1{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "c27fa02d",
+   "es": "¡Ay, qué mono,\nmuchísimas gracias!{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "06cb8bbc",
+   "es": "...Igual que el mío,\nno quiero dos\nlooks iguales.{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "4c384b38",
+   "es": "...Igual queda raro.{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "664f58fd",
+   "es": "Especial Nv1_Holly result. 1{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "f0f5846a",
+   "es": "Uy... Esta falda\nno es muy yo...{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "efa38c67",
+   "es": "Oh... Como el mío...{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "ddbec183",
+   "es": "...Creo que no pega.{05}{05}{05}"
+  }
+ ]
+}

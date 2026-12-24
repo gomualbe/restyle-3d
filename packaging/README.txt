@@ -1,4 +1,4 @@
-FabStyle (Windows) v0.4.1
+FabStyle (Windows) v0.4.5
 
 Free project, made in spare time. If you enjoy it: https://ko-fi.com/gomualbe
 
@@ -17,18 +17,19 @@ REQUIREMENTS
 
 LANGUAGES
 
-English and Italian are part of this project and included in the package: no download. At setup the
-text is written from your own dump into the data folder: dialogue, menus, names, the glossary, text
-in pictures (buttons, labels, the title menu), month names, and subtitles for the movies and voiced
-scenes. Japanese is the original game. The Italian was machine-translated and then corrected:
-if you find a mistake, please report it on the project page.
+English, German, Spanish, French, Italian and Brazilian Portuguese are part of this project and
+included in the package: no download. At setup the text is written from your own dump into the data
+folder: dialogue, menus, names, the glossary, text in pictures (buttons, labels, the title menu),
+month names, and subtitles for the movies and voiced scenes. Japanese is the original
+game. The translations other than English were made by machine and then corrected: if you find a
+mistake, please report it on the project page.
 
 FIRST RUN
 
 1. Start FabStyle.exe.
 2. Choose dump... and pick your .3ds or .cci file. The dump stays where it is: nothing is copied,
    it is only checked.
-3. Language screen: pick English, Italiano or Japanese from the list, then press the button below it.
+3. Language screen: pick a language from the list, then press the button below it.
 4. Setup screen with a progress bar; Cancel is available at any time. It takes a few seconds.
 5. Ready to play screen: Play starts the game in Zakuro, plus Settings, About and Quit. The window
    mode and scale you set in the launcher settings are passed on to Zakuro. The launcher comes back
@@ -38,7 +39,7 @@ FIRST RUN
 RECOMPLAUNCHER
 
 The package contains recomplauncher.json, so RecompLauncher (https://recomplauncher.com) can install
-and run FabStyle for you: it asks for your dump, offers English and Italian, runs the setup and starts Zakuro. In
+and run FabStyle for you: it asks for your dump, offers the languages, runs the setup and starts Zakuro. In
 that case RecompLauncher chooses the data folder.
 
 DATA FOLDER AND PORTABLE MODE
@@ -49,7 +50,7 @@ Portable mode: put a file named portable.txt next to FabStyle.exe and everything
 
 Layout of the data folder:
   config.ini                 settings and the dump path
-  prepared-0.4.1             setup done marker
+  prepared-0.4.5             setup done marker
   mods\0004000000071D00\     the chosen language's text, pictures and font
   user\savedata\             save data
   zakuro.log                 emulator log
@@ -86,7 +87,7 @@ The dump is rejected
 "Your game dump was moved or deleted"
   The path in config.ini no longer points at the file. Choose it again.
 
-English or Italian setup fails ("differs from the text it was translated from")
+Setup of a translation fails ("differs from the text it was translated from")
   Your dump is not the exact revision the translation was made for. Japanese still works.
 
 The game closed with an error
@@ -107,7 +108,7 @@ If you enjoy FabStyle, you can support its development: https://ko-fi.com/gomual
 
 CREDITS AND LEGAL
 
-English and Italian translations by the restyle-3d project, MIT license — https://github.com/gomualbe/restyle-3d
+Translations by the restyle-3d project, MIT license — https://github.com/gomualbe/restyle-3d
 
 Zakuro by fearkov, MIT license, see zakuro\LICENSE.
 Font M PLUS Rounded 1c, SIL Open Font License 1.1, see fonts\OFL.txt.
@@ -120,11 +121,11 @@ affiliated with, endorsed by, or sponsored by the rights holders.
 
 Italiano (riassunto)
 
-La v0.4.1 usa l'emulatore Zakuro incluso nel pacchetto.
+La v0.4.5 usa l'emulatore Zakuro incluso nel pacchetto.
 Filmati fluidi: dopo la preparazione FabStyle compila da solo il codice del gioco, una volta (circa 4 minuti).
 Serve il proprio dump giapponese decrittato di CTR-P-AFVJ (.3ds o .cci).
 Il pacchetto non contiene dati di gioco.
-Le traduzioni inglese e italiana sono incluse, senza download: dialoghi, menu, nomi, scritte nelle
-immagini e sottotitoli. Per l'italiano scegli Italiano dal menu a tendina e premi il pulsante.
-La traduzione italiana è automatica e poi corretta: se trovi errori, segnalali.
+Le traduzioni (italiano, inglese, tedesco, spagnolo, francese e portoghese) sono incluse, senza
+download: dialoghi, menu, nomi, scritte nelle immagini e sottotitoli. Scegli Italiano dal menu a
+tendina e premi il pulsante. La traduzione è automatica e poi corretta: se trovi errori, segnalali.
 La documentazione completa è in inglese qui sopra.

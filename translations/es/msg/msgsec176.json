@@ -1,0 +1,690 @@
+{
+ "file": "msgsec176.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "40e61be3",
+   "es": "Promo_U&A gana gen.{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "df9eb776",
+   "es": "¿Retar a \"U&A\"?\n¡Te faltan 100 años!{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "bf5323d1",
+   "es": "¿Quién osa contra \"U&A\"?\n¿Luchar por lo perdido?{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "ce1975d9",
+   "es": "¡Jefa, las habituales\nse van a U&A una\ntras otra!{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "cb6c250d",
+   "es": "A este paso,\n¡mal vamos!{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "7d66c884",
+   "es": "Promo_Light 1{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "33e4904c",
+   "es": "Jo, jo, las {1B}C9demandas{1B}C1{1B}h0261 de las {1B}C9clientas{1B}C1{1B}h0031\ndel nivel 3 solo las entiende\nuna {1B}C9Celebridad{1B}C1{1B}h0026 como yo.{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "4648bbad",
+   "es": "Lanzaré un plan secreto\npara adelantarlas...\n¿Estáis listas?{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "674c551b",
+   "es": "Luna, de \"Hikari\",\nhizo una feria.{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "9e8011b4",
+   "es": "Promo_Light 2{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "e1d7e37c",
+   "es": "¡La inspiración divina\nllegó en el momento\njusto! ¡Light, jojojo!{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "9bd9217d",
+   "es": "Luna, de \"Hikari\",\nlanza\n{1B}C9publicidad masiva{1B}C6{1B}h0076.{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "544a236e",
+   "es": "Suezou cae{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "1c21d7c7",
+   "es": "Ay, su sueño: le\nquitan la escalera\ny se la pega.{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "93d501e1",
+   "es": "Suezou, de \"G-Fashion\", hizo\ncorrer rumores sobre \"%s\".{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "14ac4f10",
+   "es": "...Pero \"%s\" tenía\nbuena fama, así que no\nsurtió efecto.{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "a1339600",
+   "es": "¡Una cría me la\nha jugado, maldita!{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "1f5912b1",
+   "es": "¿Osas retar a un veterano,\nmocosa? No eres nadie.{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "93d501e1",
+   "es": "Suezou, de \"G-Fashion\", hizo\ncorrer rumores sobre \"%s\".{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "14ac4f10",
+   "es": "...Pero \"%s\" tenía\nbuena fama, así que no\nsurtió efecto.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "a1339600",
+   "es": "¡Una cría me la\nha jugado, maldita!{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "3380b006",
+   "es": "¿Retarme? ¡Anda ya!\nPff, ni me inmuto,\nje.{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "34af42c8",
+   "es": "Suezou, de \"G-Fashion\", lanza\n{1B}C9publicidad masiva{1B}C6{1B}h0076.{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "c78a5cd4",
+   "es": "¡Con una chica mona\nno se pelea!{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "0eb58cff",
+   "es": "Esto es la guerra, maja,\ntu carita mona me parece\nun demonio.{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "34af42c8",
+   "es": "Suezou, de \"G-Fashion\", lanza\n{1B}C9publicidad masiva{1B}C6{1B}h0076.{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "9ac59596",
+   "es": "Retar a alguien como yo,\n¡qué cara!,\n¡{1B}C9pis de grillo{1B}C1{1B}h0270!{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "d5c76bb7",
+   "es": "Suezou, de \"G-Fashion\", ya\nreparte {1B}C9obsequios{1B}C6{1B}h0009.{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "9ac59596",
+   "es": "Retar a alguien como yo,\n¡qué cara!,\n¡{1B}C9pis de grillo{1B}C1{1B}h0270!{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "d5c76bb7",
+   "es": "Suezou, de \"G-Fashion\", ya\nreparte {1B}C9obsequios{1B}C6{1B}h0009.{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "2c6596a4",
+   "es": "Promo_Light Nv1{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "f0ab667b",
+   "es": "¿Los papeles cambiados?\nNo me lo creo. La partida\nsigue.{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "f4e198d0",
+   "es": "Luna, de \"Hikari\",\ncambia el\n{1B}C9expositor{1B}C6{1B}h0027.{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "91d379d3",
+   "es": "Qué simpleza.\n¿No conoces el\npoder de Hikari?{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "d5d1ce6d",
+   "es": "{1B}C9Ver para creer{1B}C1{1B}h0298.\nMás vale un hecho.{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "6a626d1f",
+   "es": "La bisabuela decía:\nvívelo, maja.{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "f4e198d0",
+   "es": "Luna, de \"Hikari\",\ncambia el\n{1B}C9expositor{1B}C6{1B}h0027.{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "9d80a909",
+   "es": "\"Hikari\" es un linaje antiguo\ny noble. No podemos manchar\nel nombre, ¿entiendes?{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "9bd9217d",
+   "es": "Luna, de \"Hikari\",\nlanza\n{1B}C9publicidad masiva{1B}C6{1B}h0076.{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "ff32b134",
+   "es": "Jojo, ¿por encima de\n\"Hikari\"? Ilusa. ¿Qué tal\natacar primero?{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "9bd9217d",
+   "es": "Luna, de \"Hikari\",\nlanza\n{1B}C9publicidad masiva{1B}C6{1B}h0076.{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "4a99f2ae",
+   "es": "Promo_Light gana{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "356e3fbf",
+   "es": "Jo, jo, ¿no te lo\nhabía dicho?{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "472277cc",
+   "es": "El brillo del {1B}C9Gold Award{1B}C1{1B}h0023 es\nsolo de Hikari...{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "65bc1b51",
+   "es": "Es la ley de los astros,\nmaldice tu destino.{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "62b94fb7",
+   "es": "En el nivel 3 manda la\ncalidad de lujo, ¿sabes?{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "6054b2b5",
+   "es": "No hay motivo para que\n\"%s\" gane a \"Hikari\",\nni uno... Jojojo.{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "1ab52330",
+   "es": "La distancia es evidente.\nSeguir es de mala\neducación, ¿no crees?{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "cef7d101",
+   "es": "Suezou manda{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "bfdd6b6a",
+   "es": "Un tipo justo como yo\njamás haría nada turbio,\npero claro, si...{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "5a641075",
+   "es": "Ellas son fieles\ny honradas, así que...{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "f812ae07",
+   "es": "Solo vienen ellas,\nno me engañan,\npero si...{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "824e7c56",
+   "es": "¡Ay, a mi edad y tan\nquerido, qué alegría!\n¡Como pato y canguro!{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "1418e864",
+   "es": "¡Aquí hay un montón de\nbellezas, me forro,\njuajuajua!{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "8bb1eaba",
+   "es": "¡Niña, tengo más años\ny más agallas\nque tú!{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "017e6616",
+   "es": "Por mucho que luches,\nes inútil.{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "35d4e2a0",
+   "es": "Promo_Bellfam pet. 1{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "c78e0302",
+   "es": "\"Conócete y al rival,\ny no perderás\"... Ya.{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "f15dfd24",
+   "es": "La filosofía de gestión de\nmi país es \"Siempre hay\n{1B}C9A Better Way{1B}C1{1B}h0206\".{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "5ceecdc4",
+   "es": "\"Belfam\" les lleva mucha\nventaja a las demás.\nBien... ¿qué harás?{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "0e685647",
+   "es": "George, de \"Belfam\", hizo\nun evento.{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "fd0c16e7",
+   "es": "Promo_Bellfam pet. 2{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "bd90d174",
+   "es": "{1B}C9Fabulous{1B}C1{1B}h0006.\n%s, eres genial.{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "2f471e39",
+   "es": "Pero en los negocios\nmandan los resultados. %s,\n¿podrás con \"Belfam\"...?{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "d6a1f5b3",
+   "es": "George, de \"Belfam\", hizo\n{1B}C9Oferta verano{1B}C6{1B}h0237.{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "fd0c16e7",
+   "es": "Promo_Bellfam pet. 2{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "28bf3a8b",
+   "es": "%s, esto es la guerra.\nSi odias perder,\n¡ven a por mí!{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "3d7208e5",
+   "es": "Quería invitarte a la\nfiesta de \"Belfam\", pero...{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "8b00140b",
+   "es": "Me encantaría que vinieras\na la fiesta de Belfam.{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "bee7c182",
+   "es": "Te enseñaré mis cartas,\nsiempre se me ocurre\nalgo mejor.{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "28bf3a8b",
+   "es": "%s, esto es la guerra.\nSi odias perder,\n¡ven a por mí!{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "24b50fa0",
+   "es": "Y ahora, contemplad el\nservicio de \"Belfam\".\n¡Empieza... el show!{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "ac5c65f0",
+   "es": "George, de \"Belfam\", hizo\nuna fiesta.{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "50db8d89",
+   "es": "Promo_Zaida pet. 1{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "24fb1b15",
+   "es": "Ekko, de Zaida, habla\ncon un representante de\nuna firma de moda.{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "18a607cf",
+   "es": "Ese cuento lo oigo\nmucho.{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "e7ffa6fd",
+   "es": "Vaya, ¿\"%s\" ya\nha empezado a\ndar beneficios?{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "852c8c1b",
+   "es": "Qué novata tan mona,\ncómo se esfuerza, y como\nveterana, \"Zaida\"...{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "4a0e1b44",
+   "es": "Me dan ganas\nde picarla.{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "e9731f15",
+   "es": "¿Eh?\nVeamos{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "0935acce",
+   "es": "Jojo, seguimos dándolo todo,\nasí que cuenten con\nnosotras, por favor.{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "10f61f0c",
+   "es": "Ekko, de \"Zaida\",\nsoltó rumores\nsobre \"%s\".{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "bbcc55d7",
+   "es": "Promo_Zaida pet. 2{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "24fb1b15",
+   "es": "Ekko, de \"Zaida\", habla\ncon un representante de\nuna firma de moda.{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "c7053937",
+   "es": "...Qué mal lo habrá pasado.{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "77e5c68d",
+   "es": "Sí, empezamos con una\ntiendecita de ropa y\nmírenos ahora.{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "1e0aedfd",
+   "es": "Este año quiero el\n{1B}C9Platinum Award{1B}C1{1B}h0003, pero\ntodas van a tope.{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "5a3eb5a5",
+   "es": "Sobre todo.\n\"%s\", eh.{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "fee91c50",
+   "es": "...Será posible.\nLa acosé yo, ¿y aún no\nha caído?{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "e9731f15",
+   "es": "¿Eh?\nVeamos{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "5783f36f",
+   "es": "Jojo, ya es otoño y\nsigue la muy pesada.{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "9d320aa1",
+   "es": "Si no desaparece pronto,\nno estaremos tranquilas.{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "10f61f0c",
+   "es": "Ekko, de \"Zaida\",\nsoltó rumores\nsobre \"%s\".{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "51430023",
+   "es": "Promo_Bellfam ataque{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "5dbc67d8",
+   "es": "El servicio de verdad es\nganarse el corazón de la\nclienta y entretenerla.{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "eba53efb",
+   "es": "No hay reglas. Piensa cómo\nquerrías que te trataran.\nAhí está la respuesta.{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "0e685647",
+   "es": "George, de \"Belfam\", hizo\nun evento.{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "a4045048",
+   "es": "En \"Belfam\", la mejor\nhospitalidad para\ncada clienta.{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "0e685647",
+   "es": "George, de \"Belfam\", hizo\nun evento.{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "1cc5710b",
+   "es": "La tienda es un escenario\ndonde la clienta cambia.\n¡La clave: la sorpresa!{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "96edbcf0",
+   "es": "¡Las experiencias\ninesperadas enganchan!{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "1fc4591c",
+   "es": "George, de \"Belfam\", hizo\nun {1B}C9desfile{1B}C6{1B}h0249.{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "01e4ceaf",
+   "es": "Sin propuestas nuevas,\nuna tienda no vale nada.{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "3fc0dd28",
+   "es": "\"Belfam\" no se\npreocupa.{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "1fc4591c",
+   "es": "George, de \"Belfam\", hizo\nun {1B}C9desfile{1B}C6{1B}h0249.{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "e85ea821",
+   "es": "Promo_Zaida ataque{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "7aeb5544",
+   "es": "Quien me conoce bien\nme llama así...{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "88602a62",
+   "es": "\"Ekko, terror de\nnovatas\". Bonito\nhalago, ¿eh?{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "867f78f1",
+   "es": "Lamentarás manchar el\nnombre de \"Zaida\".\nPues... allá voy.{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "10f61f0c",
+   "es": "Ekko, de \"Zaida\",\nsoltó rumores\nsobre \"%s\".{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "14ac4f10",
+   "es": "...Pero \"%s\" tenía\nbuena fama, así que no\nsurtió efecto.{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "0acafe95",
+   "es": "¡¿Qué?!\n¡Eso no puede ser!\n¡El mundo va mal!{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "235ee102",
+   "es": "Mmm, ¿osas plantarte\nante \"Zaida\"?{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "21c06374",
+   "es": "Respeto tu valor,\nte voy a hundir\nde lleno.{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "8aebafe2",
+   "es": "¡Viene anuncio!\n¡Fiesta \"Zaida\"!{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "a1a56024",
+   "es": "Ekko, de \"Zaida\", lanza\n{1B}C9publicidad masiva{1B}C6{1B}h0076.{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "bf4a5576",
+   "es": "Uf, no, no, últimamente\nel aire de esta ciudad\nestá sucio, ¿no?{05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "6377ada4",
+   "es": "Debe de ser por las\nnovatas sin idea.{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "10c5b4ac",
+   "es": "Habrá que usar la medicina\nfuerte de \"Zaida\" para\nacabar con las plagas.{05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "76c4c703",
+   "es": "Ekko, de \"Zaida\", envió\n{1B}C9DM{1B}C6{1B}h0075.{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "8829d862",
+   "es": "Promo_Zaida gana{05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "e91b7469",
+   "es": "¡Llegó la hora esperada!\n¡El {1B}C9Platinum Award{1B}C1{1B}h0003 es mío!{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "63351b15",
+   "es": "Estoy en racha,\nasí que, victoria.{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "faa0d35c",
+   "es": "Soñé el {1B}C9Platinum Award{1B}C1{1B}h0003.\nNadie me lo quita.{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "4395c7ae",
+   "es": "¡Ya ves, los sueños\nestán para cumplirse!{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "94df2632",
+   "es": "Ahí lo tienes: ya está\ndecidido quién se lleva\nel {1B}C9Platinum Award{1B}C1{1B}h0003.{05}{05}{05}"
+  },
+  {
+   "i": 126,
+   "src": "bb3e0518",
+   "es": "¿No es mucha carga\npara una novata?{05}{05}{05}"
+  },
+  {
+   "i": 127,
+   "src": "bf5a425e",
+   "es": "Años de esfuerzo...\n¡Hicimos lo que fuera y\nsubimos sin reproche!{05}{05}{05}"
+  },
+  {
+   "i": 128,
+   "src": "3200e896",
+   "es": "¡El {1B}C9Platinum Award{1B}C1{1B}h0003 se lo\nllevará \"Zaida\"!{05}{05}{05}"
+  },
+  {
+   "i": 129,
+   "src": "e5b000cf",
+   "es": "Y ya está.\n\"Zaida\" sigue\npor delante.{05}{05}{05}"
+  },
+  {
+   "i": 130,
+   "src": "23bff474",
+   "es": "A las tiendas que estorben\nles daremos una lección...\nTenlo presente.{05}{05}{05}"
+  },
+  {
+   "i": 131,
+   "src": "261124fb",
+   "es": "Promo_Bellfam gana{05}{05}{05}"
+  },
+  {
+   "i": 132,
+   "src": "3dacc253",
+   "es": "Con esa habilidad de venta,\n\"Belfam\" no perderá\nel primer puesto.{05}{05}{05}"
+  },
+  {
+   "i": 133,
+   "src": "9f1ed66b",
+   "es": "Piensa en algo\nnuevo.{05}{05}{05}"
+  },
+  {
+   "i": 134,
+   "src": "eb3d4d8c",
+   "es": "%s...\n¿Retas a \"Belfam\"?\nVale, acepto.{05}{05}{05}"
+  },
+  {
+   "i": 135,
+   "src": "a601fc2c",
+   "es": "No quería pelear así\ncontigo... Pero el negocio\nes frío. Habrá resultados.{05}{05}{05}"
+  },
+  {
+   "i": 136,
+   "src": "5efd1bdb",
+   "es": "Ya lo ves, %s.\n\"Belfam\" es la mejor.\n¿Te rindes ya?{05}{05}{05}"
+  }
+ ]
+}

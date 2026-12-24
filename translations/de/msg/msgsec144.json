@@ -1,0 +1,960 @@
+{
+ "file": "msgsec144.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "bbe6af9e",
+   "de": "Jin und Dinner{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "2303b940",
+   "de": "Yumikos Schwur{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "92ed48e6",
+   "de": "Willkommen...\nAh...!{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "3070d294",
+   "de": "Hallo, %s.\nIch bin Yumiko Shima\nvon U&A.{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "d916f022",
+   "de": "Ich habe mich über\ndich informiert.{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "3c2bf617",
+   "de": "Den Laden hast du von\ndeiner Schwester Arisa\nübernommen, ja?{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "03d542e8",
+   "de": "Ich kenne Arisa. Sie holte\ndamals den\n{1B}C9Gold Award{1B}C1{1B}h0023.{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "621a953f",
+   "de": "Wir sind Nachbarn, da gehört\nGrüßen zum guten Ton.{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "22222fde",
+   "de": "U&A will übrigens bei den\nAwards den\n{1B}C9Platinum Award{1B}C1{1B}h0003.{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "d495161d",
+   "de": "Mehr wollte ich\nnicht. Bis dann.{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "6f932e25",
+   "de": "Also wirklich,\nYumiko.{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "0f8b405a",
+   "de": "Du willst echt den\n{1B}C9Platinum Award{1B}C1{1B}h0003...{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "edcfef58",
+   "de": "A-aber ich gewinne sicher!\nNicht wahr, Chefin!{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "1dfc30af",
+   "de": "Yumiko & Jin{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "44ef16f2",
+   "de": "{1B}C9Ryutsu Times{1B}C1{1B}h0029 gesehen!\nWann wurdest du denn\ninterviewt?{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "6911136f",
+   "de": "{1B}C9Ryutsu Times{1B}C1{1B}h0029?{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "2bd0a4f6",
+   "de": "Mari noch nicht\ngesehen?{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "5cc64645",
+   "de": "Titel: \"Junge {1B}C9Musen{1B}C1{1B}h0030\nvon {1B}C9Harbor City{1B}C1{1B}h0273\",{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "6643db5a",
+   "de": "%s kommt\ndarin vor.{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "634937dd",
+   "de": "Yumiko Shima von U&A und\ndie {1B}C9Inhaberin{1B}C1{1B}h0005 von dort.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "af89141b",
+   "de": "Waaas!?\nDas ist ja irre!{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "f0a21c63",
+   "de": "Ich kauf's und\nschneid's aus!{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "af89141b",
+   "de": "Waaas!?\nDas ist ja irre!{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "f0a21c63",
+   "de": "Ich kauf's und\nschneid's aus!{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "941b652c",
+   "de": "Jin zeigte mir den Artikel.\nRick hat ihn wohl\ngeschrieben.{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "2de8b4eb",
+   "de": "Jin zeigte mir den Artikel.\nManami hat ihn wohl\ngeschrieben.{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "a6d744dc",
+   "de": "Beim Bedienen wurde\nich wohl kurz\ninterviewt.{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "f722e392",
+   "de": "Yumiko Shima... Ähnelt sie\nnicht Arisa?{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "ed9bdff1",
+   "de": "Andere Art, aber\ndie Züge...{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "540bd7d0",
+   "de": "Yumiko & George{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "feb7427e",
+   "de": "Telefon klingelt.{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "8296c8d3",
+   "de": "He, %s. In der\nZeitung!{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "d7342e5d",
+   "de": "Du läufst mit Yumiko um den\n{1B}C9Business Award{1B}C1{1B}h0002 um die\nWette.{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "7f1b4006",
+   "de": "Ein Rennen ohne Rivalin\nist das fadeste.{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "98b9e403",
+   "de": "Schön, dass du eine\npassende Rivalin\ngefunden hast.{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "4166e2b1",
+   "de": "Wer wohl siegt? Lern die\nTricks der Rivalin und\nmach deinen Plan.{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "1dc5df88",
+   "de": "Heute gilt nicht\nAIDMA, sondern...{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "ab33ae25",
+   "de": "AIDSA, das solltest\ndu dir merken.{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "cb6573b7",
+   "de": "Was ist AIDSA?{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "5e97c286",
+   "de": "Kennst du das\nAIDMA-Prinzip?{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "4bf31459",
+   "de": "Psychologie, die Kunden\nzum Kaufen bringt.{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "b0a82835",
+   "de": "A: Aufmerksamkeit\nI: Interesse\nD: Wunsch (Desire){05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "48252d2b",
+   "de": "M: Erinnerung (Memory)\nA: Handlung (Action){05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "cf1c6ca7",
+   "de": "Statt M kommt\nS: Suche (Search).{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "bd0457f1",
+   "de": "Heute zählt eine tolle\nWebsite. Ich drücke\ndir die Daumen.{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "ee02f396",
+   "de": "Steh zu mir.{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "671402da",
+   "de": "Würde ich gern.\nAber Yumiko ist\nauch reizvoll.{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "5f5cff09",
+   "de": "Vermiss dich{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "4236e4e2",
+   "de": "Sorry, ich habe\ngerade zu tun.{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "1dfc30af",
+   "de": "Yumiko & Jin{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "9dab12b3",
+   "de": "War in der Nähe,\nda kam ich her.{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "9c33aa65",
+   "de": "Oh, Jin!\nEine Kundin erzählte...{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "c68c7ab4",
+   "de": "Du sollst bei der Mistomo-\nBank Verkaufsbester sein.\nGlückwunsch!{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "1e2bba31",
+   "de": "Danke.\nAm Ende war's\naber knapp.{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "51bb5375",
+   "de": "Yumiko Shima von U&A half\ndabei sehr, glaube ich.{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "cd7ee4a5",
+   "de": "Was heißt das?{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "d50748ea",
+   "de": "Mir wurde ein guter\n{1B}C9Klient{1B}C1{1B}h0031 vermittelt.{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "7498ed40",
+   "de": "Mehr darf ich nicht sagen,\nBankgeheimnis.\nSorry.{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "c2940b00",
+   "de": "Übrigens, neulich\nwar ich in\nder Bank.{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "16aed80f",
+   "de": "Jin, ich sah dich\nmit Frau Shima\nreden.{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "eb347fc9",
+   "de": "Ihr gingt ins\nEmpfangszimmer, ja?{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "32effedc",
+   "de": "Ach, Arbeit.{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "2641840b",
+   "de": "Frau Shimas Hingabe an\ndie Arbeit...{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "37d82fe5",
+   "de": "ist vielleicht\ngrößer als Arisas.{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "20944e15",
+   "de": "Brillant und schön, solche\nFrauen sind selten.{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "c9ad6c15",
+   "de": "Magst du sie?{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "d4d40283",
+   "de": "...?\nWarum fragst\ndu das?{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "d132ea3f",
+   "de": "Jin war darüber\nverwundert.{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "252aa665",
+   "de": "Kann es sein... dass\ndu mich magst?{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "95fe6dba",
+   "de": "...\nBehalt solche Gefühle\nlieber für dich.{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "84332e15",
+   "de": "Bewundern und Lieben sind\nzweierlei. Der Richtige\nkommt noch.{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "ee0f200d",
+   "de": "%s, machst du\ndir Sorgen? Wegen\nmir und ihr?{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "56d53151",
+   "de": "Eifersüchtig?\nSchön, dass %s das ist,\naber...{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "7a2ef88d",
+   "de": "Ich bin kein Don Juan,\nalso keine Sorge.{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "ba6dd964",
+   "de": "Oder soll ich ein\nPlayboy werden?\n...Scherz.{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "27739e86",
+   "de": "Ich geb auch alles{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "00468a79",
+   "de": "...Aber du musst noch mehr\nlernen. Die sind sehr\ntalentiert.{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "cfb7e8d4",
+   "de": "Genau. Das\nist es!{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "d7e6b79e",
+   "de": "%ss Mühe und\nLächeln: top.{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "cf86fea8",
+   "de": "Yumiko führt: George{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "feb7427e",
+   "de": "Das Telefon klingelt.{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "2a945d31",
+   "de": "He, %s.\nDein Laden läuft wohl\nnicht so gut.{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "b71da64a",
+   "de": "Soweit ich sehe, ist Yumiko\ndir einen Schritt voraus.{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "9c9a57a8",
+   "de": "Neulich war ich bei U&A, da\nwar richtig viel los.{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "9ce67942",
+   "de": "Noch läuft's!{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "99143ae5",
+   "de": "Kühn, was.\nSehr gut.{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "c7f4580f",
+   "de": "Im Können liegt wenig, doch\nLeidenschaft wird zu Energie,\ndie den Erfolg holt.{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "a5cf9b4f",
+   "de": "Das ist deine Stärke.{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "502fadc6",
+   "de": "Aha... Schön.{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "8ea76ecb",
+   "de": "Du wirkst niedergeschlagener\nals sonst, oder?{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "6ef4981c",
+   "de": "Nie aufgeben!\nGibst du auf,\nist es aus.{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "d85b78d9",
+   "de": "Bleib dran bis zuletzt.\nGib nie vorher auf. So\nmachen es Inhaberinnen.{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "af62c8dc",
+   "de": "Zu viel für dich...?{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "320783a3",
+   "de": "...Bis später.\nGute Nacht.{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "81ac4d84",
+   "de": "Suezou-Gerücht{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "d6b06f0e",
+   "de": "Chefin, Manami\nsagte mir...{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "a433ce47",
+   "de": "Chef Suezou flippte bei einem\n{1B}C9Unternehmensberater{1B}C1{1B}h0037-\nVortrag aus.{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "23b63fa8",
+   "de": "{1B}C9Marketing{1B}C1{1B}h0034, hm?\n{1B}C9Erst rechnen, dann ausgeben{1B}C1{1B}h0035,\nheißt es, was,{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "f6bd92d5",
+   "de": "Auch nur einen Cent\nvergeuden? Du Depp!{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "cbe4ec85",
+   "de": "Ich hab mich selbst\nhochgearbeitet! Anders als\ndiese Studierten.{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "d1a83cf0",
+   "de": "Ja, Sie haben recht...\nAber Herr Ida,\nmit Verlaub...{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "5f798f2b",
+   "de": "Aus Sicht des\n{1B}C9Marketingmanagement{1B}C1{1B}h0036s meint\nunsere Firma...{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "a5bd38f5",
+   "de": "Klappe!\nWas soll dieses {1B}C9Marketing{1B}C1{1B}h0034?\nDu Depp!{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "d895a236",
+   "de": "Das Zeug sind bloß\ntote alte Daten,\nnutzlos.{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "b1888355",
+   "de": "Ihr {1B}C9Berater{1B}C1{1B}h0037 seid alle\ngleich, sag ich euch!{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "e7d51c52",
+   "de": "Das Wichtigste im Leben:\ndie 3K, weißte.{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "e6d7aa61",
+   "de": "3K? Chef,\nwas ist das?{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "eef05659",
+   "de": "Weißte nicht mal das und warst\nauf der Uni, um\n{1B}C9Unternehmensberater{1B}C1{1B}h0037 zu werden?!{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "af69538f",
+   "de": "Hör zu! Augen auf, Ohren\nsperrangelweit auf.\nHör zu, Bengel!{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "8e56b210",
+   "de": "3K sind...{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "5c81df08",
+   "de": "Gespür, Erfahrung,\nBiss. Klar?{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "0ec05c31",
+   "de": "Nun, von Ihnen, Chef,\nhat das Gewicht.\nJawohl.{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "81ac4d84",
+   "de": "Suezou-Gerücht{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "d58283a8",
+   "de": "Chefin, Manami erzählte\nmir Chef Suezous\nLebensgeschichte...{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "4e2db940",
+   "de": "Im Norden geboren, und\nals Kind schickten mich\ndie Alten arbeiten.{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "9d7227f2",
+   "de": "Kansai, Kyushu,\nso kam ich her.\nJahrelange Erfahrung.{05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "85a9cf0a",
+   "de": "Ich war die Neunte,\ndas letzte Kind. Sie\nhatten genug, aber...{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "8ffeef73",
+   "de": "Dann kam noch eins.\nAus mit {1B}C9Nesthäkchen{1B}C1{1B}h0038.{05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "942c8616",
+   "de": "Meine Alten waren\nschlau, die dachten\nvoraus.{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "81ac4d84",
+   "de": "Suezou-Gerücht{05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "119de39b",
+   "de": "Chefin, der Chef\nist wohl wieder\nausgeflippt...{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "4545f729",
+   "de": "Blickt man auf die\nalte Datenanalyse,\ndieses Jahr...{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "79a2c135",
+   "de": "Klappe!{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "97d08ef8",
+   "de": "Klappe!{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "e617a93b",
+   "de": "Datenanalyse, hm?\nSiehe {1B}C9Nesthäkchen{1B}C1{1B}h0038.\nDu bist der Experte.{05}{05}{05}"
+  },
+  {
+   "i": 126,
+   "src": "0d5cc8d0",
+   "de": "Ich hab dein Studium bezahlt,\nund du bist Doktor.{05}{05}{05}"
+  },
+  {
+   "i": 127,
+   "src": "3989617d",
+   "de": "Du gondelst nur um die Welt\nund verdienst nix, du Depp.{05}{05}{05}"
+  },
+  {
+   "i": 128,
+   "src": "1c54a9fe",
+   "de": "Suezous Kampf{05}{05}{05}"
+  },
+  {
+   "i": 129,
+   "src": "cf72bb7f",
+   "de": "Chefin! Manami erzählte\nmir Chef Suezous\nnächsten Plan!{05}{05}{05}"
+  },
+  {
+   "i": 130,
+   "src": "cca51384",
+   "de": "Chef, das mit dem\nGeschenk lassen wir?{05}{05}{05}"
+  },
+  {
+   "i": 131,
+   "src": "882586ca",
+   "de": "Die Kunden grapschen und\ngehen dann heim.{05}{05}{05}"
+  },
+  {
+   "i": 132,
+   "src": "bd29d5fb",
+   "de": "Klappe!\nNur an Käufer!{05}{05}{05}"
+  },
+  {
+   "i": 133,
+   "src": "b0a26c32",
+   "de": "Ein Knaller-Geschenk,\ndas ist der Plan.{05}{05}{05}"
+  },
+  {
+   "i": 134,
+   "src": "b237adf9",
+   "de": "Ein Knaller?\nWas denn?\nKeine Ahnung.{05}{05}{05}"
+  },
+  {
+   "i": 135,
+   "src": "34a27814",
+   "de": "Streng den Holzkopf an,\ndenk mal nach.\nZu schwer für dich?{05}{05}{05}"
+  },
+  {
+   "i": 136,
+   "src": "8d883fa2",
+   "de": "10.000 {1B}C9Suezou-Puppen{1B}C1{1B}h0047\nbauen und verkaufen!{05}{05}{05}"
+  },
+  {
+   "i": 137,
+   "src": "5b08082a",
+   "de": "Häh?! Waaas?{05}{05}{05}"
+  },
+  {
+   "i": 138,
+   "src": "c797add4",
+   "de": "Beste Idee seit Jahren!{05}{05}{05}"
+  },
+  {
+   "i": 139,
+   "src": "d3120c52",
+   "de": "Guck, Figuren-\nkram zieht immer,\ndickes Geld, was?{05}{05}{05}"
+  },
+  {
+   "i": 140,
+   "src": "c45f2982",
+   "de": "Das sind Glückspuppen,\nkostbarer Segen. 'Süß!',\nund sie gehen weg, ne?{05}{05}{05}"
+  },
+  {
+   "i": 141,
+   "src": "5b688764",
+   "de": "Brummendes Geschäft mit Herz\nund Ehre, das ist Suezou.\nKapiert, Bürschchen?{05}{05}{05}"
+  },
+  {
+   "i": 142,
+   "src": "d5c76bb7",
+   "de": "Suezou von \"G-Fashion\" verteilt nun\n{1B}C9Werbegeschenke{1B}C6{1B}h0009.{05}{05}{05}"
+  },
+  {
+   "i": 143,
+   "src": "7cffd660",
+   "de": "Suezous Kampf 2{05}{05}{05}"
+  },
+  {
+   "i": 144,
+   "src": "e7132fb9",
+   "de": "Chefin, Manami hat\nmir vom Chef\nerzählt.{05}{05}{05}"
+  },
+  {
+   "i": 145,
+   "src": "f8705888",
+   "de": "Bei \"G-Fashion\" ist wohl\nirgendwas im Argen.{05}{05}{05}"
+  },
+  {
+   "i": 146,
+   "src": "30437d95",
+   "de": "Chef...\nZu viele {1B}C9Suezou-Puppen{1B}C1{1B}h0047,\ndas Lager ist voll...{05}{05}{05}"
+  },
+  {
+   "i": 147,
+   "src": "e084686f",
+   "de": "Klappe!\nWer hat die so gestapelt?\nDas hab ich nie gesagt!{05}{05}{05}"
+  },
+  {
+   "i": 148,
+   "src": "6157130c",
+   "de": "Das sind gesegnete\n{1B}C9Suezou-Puppen{1B}C1{1B}h0047, die\nbrauchen nur mehr Werbung.{05}{05}{05}"
+  },
+  {
+   "i": 149,
+   "src": "711ce65b",
+   "de": "Auslandsanruf: Präsident Shuryo\nwill keine {1B}C9Werbung{1B}C1{1B}h0048 mehr,\nsagt er, aber...{05}{05}{05}"
+  },
+  {
+   "i": 150,
+   "src": "a9181b69",
+   "de": "Klappe!\nDu hast keine Ahnung vom\nGeschäft, Shuryo!{05}{05}{05}"
+  },
+  {
+   "i": 151,
+   "src": "ee57e946",
+   "de": "Präsident Shuryo ist nicht\nwie der Chef, er ist\nedel und bewundernswert.{05}{05}{05}"
+  },
+  {
+   "i": 152,
+   "src": "93f69622",
+   "de": "Bewundernswert?\nEdel zahlt keine\nRechnung! Bengel!{05}{05}{05}"
+  },
+  {
+   "i": 153,
+   "src": "98db7da0",
+   "de": "Er kann Englisch, drum\nist er unser Aushängeschild.{05}{05}{05}"
+  },
+  {
+   "i": 154,
+   "src": "3baaf851",
+   "de": "Du verstehst mein Herz\nnicht, Narr!{05}{05}{05}"
+  },
+  {
+   "i": 155,
+   "src": "5f34b3c2",
+   "de": "Der {1B}C9Werbegeschenk{1B}C6{1B}h0009-Plan\nvon \"G-Fashion\" ging\nwohl schief.{05}{05}{05}"
+  },
+  {
+   "i": 156,
+   "src": "d64e3a0c",
+   "de": "...Übrigens, den Präsidenten\nhab ich nie getroffen,\nChefin.{05}{05}{05}"
+  },
+  {
+   "i": 157,
+   "src": "7cffd660",
+   "de": "Suezous Kampf 2{05}{05}{05}"
+  },
+  {
+   "i": 158,
+   "src": "d6b06f0e",
+   "de": "Chefin, Manami\nsagte mir...{05}{05}{05}"
+  },
+  {
+   "i": 159,
+   "src": "cd07223b",
+   "de": "Chef Suezou soll auch in\n{1B}C9Tanic Innovation{1B}C1{1B}h0053\n{1B}C9investieren{1B}C1{1B}h0064.{05}{05}{05}"
+  },
+  {
+   "i": 160,
+   "src": "3ae7bb93",
+   "de": "Frauen sind gewitzt. Nicht\nwie dieser nutzlose\nStudierte...{05}{05}{05}"
+  },
+  {
+   "i": 161,
+   "src": "0b92e882",
+   "de": "Shima und die U&A-Damen,\n{1B}C9Von den Besten lernen{1B}C1{1B}h0049!{05}{05}{05}"
+  },
+  {
+   "i": 162,
+   "src": "eb3b8feb",
+   "de": "Yumi ist echt süß, ein\ngutes Mädel.{05}{05}{05}"
+  },
+  {
+   "i": 163,
+   "src": "dd9bbdbb",
+   "de": "Dank dem Mädel und dem\n{1B}C9Mode-Sanierungsfonds{1B}C1{1B}h0050\nhaben wir 20 Mio. Gewinn.{05}{05}{05}"
+  },
+  {
+   "i": 164,
+   "src": "8e9b10ab",
+   "de": "Frauen sind echt gewitzt!{05}{05}{05}"
+  },
+  {
+   "i": 165,
+   "src": "a78bd545",
+   "de": "Auslandsanruf: Präsident Shuryo ist\ngegen weitere {1B}C9Tanic-Fonds{1B}C1{1B}h0051-\n{1B}C9Investitionen{1B}C1{1B}h0064, sagt er...{05}{05}{05}"
+  },
+  {
+   "i": 166,
+   "src": "6e6177b7",
+   "de": "Klappe!{05}{05}{05}"
+  },
+  {
+   "i": 167,
+   "src": "34705163",
+   "de": "Shuryo, du liebst große Worte,\n{1B}C9M&A{1B}C1{1B}h0052? Verdien erst Geld,\nbevor du quatschst!{05}{05}{05}"
+  },
+  {
+   "i": 168,
+   "src": "f9191d0b",
+   "de": "Schrecklich!\nChef!{05}{05}{05}"
+  },
+  {
+   "i": 169,
+   "src": "7a95b28c",
+   "de": "Laut TV ist der Präsident von\n{1B}C9Tanic Innovation{1B}C1{1B}h0053 verschwunden, und\n{1B}C9Gläubiger{1B}C1{1B}h0054 stürmen das Büro.{05}{05}{05}"
+  },
+  {
+   "i": 170,
+   "src": "a12e3381",
+   "de": "Sieht nach Betrug aus.{05}{05}{05}"
+  },
+  {
+   "i": 171,
+   "src": "04112df3",
+   "de": "Was?! Moment... Der\nist abgehauen! Wir\nhaben 100 Mio. drin!{05}{05}{05}"
+  },
+  {
+   "i": 172,
+   "src": "f4eb38d6",
+   "de": "Wir hatten Höhen und Tiefen,\naber jetzt kommt der\n{1B}C9Masaka-Hang{1B}C1{1B}h0055!{05}{05}{05}"
+  },
+  {
+   "i": 173,
+   "src": "0ff7f44e",
+   "de": "W-was... Bitte, sagt\nShuryo nix, ja?{05}{05}{05}"
+  },
+  {
+   "i": 174,
+   "src": "74e4c812",
+   "de": "Chef, aber es steht schon\nüberall im Netz, auch im\nAusland, wissen Sie.{05}{05}{05}"
+  },
+  {
+   "i": 175,
+   "src": "daa9c960",
+   "de": "Du Depp!\nDas zu stoppen\nist dein Job!{05}{05}{05}"
+  },
+  {
+   "i": 176,
+   "src": "35e7d1ec",
+   "de": "Los, kapp die\nLeitung, egal\nwie!{05}{05}{05}"
+  },
+  {
+   "i": 177,
+   "src": "fb5a9679",
+   "de": "Gibt keine Leitung,\ndas ist kabellos.{05}{05}{05}"
+  },
+  {
+   "i": 178,
+   "src": "b73ae07e",
+   "de": "Klappe, Klappe!{05}{05}{05}"
+  },
+  {
+   "i": 179,
+   "src": "33d18929",
+   "de": "Bla, bla, bla,\ndu bist nix.\nGefeuert!{05}{05}{05}"
+  },
+  {
+   "i": 180,
+   "src": "10449500",
+   "de": "Und so verlor \"G-Fashion\"\nseine {1B}C9Finanzierung{1B}C6{1B}h0056,{05}{05}{05}"
+  },
+  {
+   "i": 181,
+   "src": "16257e39",
+   "de": "Der Traum vom {1B}C9Business Award{1B}C6{1B}h0002\nist zerplatzt.{05}{05}{05}"
+  },
+  {
+   "i": 182,
+   "src": "c951391e",
+   "de": "Rivalin allg. 1 Gelpin{05}{05}{05}"
+  },
+  {
+   "i": 183,
+   "src": "fd91d32a",
+   "de": "Oh, h-hallo!{05}{05}{05}"
+  },
+  {
+   "i": 184,
+   "src": "29e4cbc3",
+   "de": "Ähm, dieser Laden\nhat neu eröffnet,\noder?{05}{05}{05}"
+  },
+  {
+   "i": 185,
+   "src": "c46ba6a0",
+   "de": "Ich habe meinen Laden auch\nerst neu. Wir sind beide neue\n{1B}C9Inhaberinnen{1B}C1{1B}h0005!{05}{05}{05}"
+  },
+  {
+   "i": 186,
+   "src": "894c6e34",
+   "de": "Alle wollen den\n{1B}C9Bronze Award{1B}C1{1B}h0020,\naber...{05}{05}{05}"
+  },
+  {
+   "i": 187,
+   "src": "864aa592",
+   "de": "Mein Papa sagt, wir müssen\nnicht so konkurrieren.{05}{05}{05}"
+  },
+  {
+   "i": 188,
+   "src": "980162cc",
+   "de": "Aber wenn ich schon hier bin,\nwill ich's probieren!{05}{05}{05}"
+  },
+  {
+   "i": 189,
+   "src": "d08e3a8d",
+   "de": "Oh! Ich muss in\nden Laden!{05}{05}{05}"
+  },
+  {
+   "i": 190,
+   "src": "156f9d34",
+   "de": "Ich bin Saya von\nGelpin.{05}{05}{05}"
+  },
+  {
+   "i": 191,
+   "src": "97cece31",
+   "de": "Freut mich. Pass\nauf dich auf.\nTschüss!{05}{05}{05}"
+  }
+ ]
+}

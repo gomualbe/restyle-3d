@@ -1,0 +1,311 @@
+{
+ "comment": "Button pictures: the texture (file, index, hash of its original data) and its German label.",
+ "buttons": [
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 3,
+   "src": "F4ACC07D61D13A28",
+   "de": "Neu"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 4,
+   "src": "AD3776CC5C8992B1",
+   "de": "Suchen"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 5,
+   "src": "CAD5D268BC39D21E",
+   "de": "Ja"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 6,
+   "src": "F244B82BA59556FF",
+   "de": "Nein"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 7,
+   "src": "AD79FC3C91512C9E",
+   "de": "Bestätigen"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 8,
+   "src": "09ADD3980EC53CDF",
+   "de": "Zurück"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 9,
+   "src": "4011C1F4646EDE32",
+   "de": "Weggehen"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 11,
+   "src": "5A4DB73F26C7FAC2",
+   "de": "Fertig"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 12,
+   "src": "41568D0789ADB9EB",
+   "de": "Schließen"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 13,
+   "src": "533844F1C1CC3257",
+   "de": "Skip"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 14,
+   "src": "CD3EC4465A14EEED",
+   "de": "Löschen"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 15,
+   "src": "93DC7641BF37FF70",
+   "de": "Los"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 16,
+   "src": "997343B64F8CC5DF",
+   "de": "Nach Hause"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 17,
+   "src": "6E7124B182A0D066",
+   "de": "Info"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 18,
+   "src": "EB04DEC3016D8E1E",
+   "de": "Info an"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 19,
+   "src": "E0A75E7C860E6362",
+   "de": "Info aus"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 20,
+   "src": "39D9496A9FC406CA",
+   "de": "Zur Kasse"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 21,
+   "src": "F409C6197D94DD9A",
+   "de": "Nachkauf"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 22,
+   "src": "F5CE813E8DF741A2",
+   "de": "Kundinnen"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 23,
+   "src": "964642EA15B92D41",
+   "de": "Details"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 24,
+   "src": "ABA3F2130BFB78A6",
+   "de": "Anhören"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 25,
+   "src": "DB0C5BB10CFCFAC4",
+   "de": "Speichern"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 26,
+   "src": "CBF610D73074858B",
+   "de": "Laden"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 27,
+   "src": "4448B7A5A8EB35C9",
+   "de": "Weiter"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 28,
+   "src": "1B1DECCF70FBA09D",
+   "de": "Laden öffnen"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 29,
+   "src": "B20D6E22F99442B9",
+   "de": "Kaufen"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 30,
+   "src": "352B16C927CD3B7F",
+   "de": "Zeigen"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 31,
+   "src": "61632C0AE7BEA937",
+   "de": "Start"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 32,
+   "src": "FF3BDF1E36F88049",
+   "de": "Stopp"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 33,
+   "src": "841C015BA7CA1535",
+   "de": "Ansehen"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 34,
+   "src": "0968DEA59576468F",
+   "de": "Glossar"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 35,
+   "src": "714A32EC0CB7C5B6",
+   "de": "Auto"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 36,
+   "src": "5DD28328CFC4F890",
+   "de": "Auto-Nachkauf"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 37,
+   "src": "9C601536224D044E",
+   "de": "Themen-Nachkauf"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 38,
+   "src": "31443D8E177FD66A",
+   "de": "Selbst wählen"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 39,
+   "src": "4814842CCF9E55DB",
+   "de": "Leeren"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 40,
+   "src": "B11BC1DE50C84F06",
+   "de": "Personal"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 41,
+   "src": "96D84FB4E2911D69",
+   "de": "Rangliste"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 42,
+   "src": "D0E6B46F89F50824",
+   "de": "Bilanz"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 43,
+   "src": "D472C2ED96707D22",
+   "de": "GuV"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 44,
+   "src": "C3DB175373D109C9",
+   "de": "Sortieren"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 45,
+   "src": "E9937EBAACC4029D",
+   "de": "Antwort"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 46,
+   "src": "209B200140B67E6A",
+   "de": "Erklärung"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 47,
+   "src": "EDBF763345ACF09E",
+   "de": "Überspringen"
+  },
+  {
+   "file": "/UI/uibutton.g1t",
+   "index": 48,
+   "src": "4066A73DA79BBD01",
+   "de": "Weiter"
+  },
+  {
+   "file": "/Title/title.g1t",
+   "index": 3,
+   "src": "459E98A60DF0F8FE",
+   "de": "Weiter"
+  },
+  {
+   "file": "/Title/title.g1t",
+   "index": 4,
+   "src": "EFFD3C3C5602896C",
+   "de": "Neues Spiel"
+  },
+  {
+   "file": "/Title/title.g1t",
+   "index": 5,
+   "src": "885B72C813C10F2B",
+   "de": "Sammlung"
+  },
+  {
+   "file": "/Title/title.g1t",
+   "index": 6,
+   "src": "E2B182045C0B6554",
+   "de": "Ton"
+  },
+  {
+   "file": "/Title/title.g1t",
+   "index": 7,
+   "src": "5BA6B33BD33B19D5",
+   "de": "Events"
+  },
+  {
+   "file": "/Title/title.g1t",
+   "index": 8,
+   "src": "10025D8948057006",
+   "de": "Musik"
+  }
+ ]
+}

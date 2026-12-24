@@ -1,0 +1,840 @@
+{
+ "file": "msgsec004.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "3307ee74",
+   "es": "Dueña de la tienda que le\ndejó su hermana. 20 años.{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "16286e99",
+   "es": "Nombre: Jin Morimiya.\n26 años. Un mayordomo perfecto\ny tu amigo de la infancia.{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "1750208c",
+   "es": "Nombre: Leo Natsuki.\n19 años. Un chico alegre que\nquiere ser diseñador.{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "790f9dfe",
+   "es": "Nombre: Yves Odier.\n16 años. Parece frío, pero\ntiene su lado travieso.{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "8dabbcac",
+   "es": "Nombre: Akira Hori.\n27 años. Amable y dulce\ncon todo el mundo.{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "f4d9299a",
+   "es": "Nombre: David Fleming.\n32 años. Refinado y estricto,\ncomo buen inglés.{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "ed7b5d8a",
+   "es": "Nombre: George Rogers.\n29 años. Tiene mucho\ncarisma.{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "129869e1",
+   "es": "Nombre: Rick Gruber.\n23 años. Muy justo: no puede\nver sufrir al débil.{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "f878e4f1",
+   "es": "Tu hermana mayor.\n27 años. Te dejó la\ntienda. Jin es tu\namigo de la infancia.{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "e0149742",
+   "es": "Nombre: Mari Tachibana.\n25 años. Empleada veterana\nde tu tienda.{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "15432b26",
+   "es": "Naomi Yamashita.\n19 años. Enamorada{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "f655ac3d",
+   "es": "Nombre: Yumiko Shimayumi.\n24 años. Orgullosa y\nsegura de sí misma.{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "d77ddc6d",
+   "es": "Nombre: Suezou Ida.\n67 años. Veterana con\nbuen olfato para los negocios.{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "3ddbdf02",
+   "es": "Nombre: Yoshikuni Otani.\n37 años. Preside la\ninmobiliaria Tannic Innovation.{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "62ea1e04",
+   "es": "25 años. Lanzada y\ntestaruda.{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "66e82a1f",
+   "es": "20 años. Acaba de abrir tienda\ny no se rinde ante los fallos.{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "aa929966",
+   "es": "31 años. Muy seria y a veces\nalgo despistada...{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "f4941267",
+   "es": "28 años. Habla un japonés\nregular, pero sabe todo\nsobre promoción.{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "a1850718",
+   "es": "22 años. Callada e\ninexpresiva. Se le dan\nmuy bien los datos.{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "6f436679",
+   "es": "35 años. Ruidosa e\nimpulsiva, lo decide todo\nen un momento.{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "2ba5cbf6",
+   "es": "Le va el casual chic.\n32 años. Conoce al\nfamoso George.{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "fd64c682",
+   "es": "Prefiere la ropa\nglamurosa. 20 años.\nSobrina de George, le\ninteresa la moda.{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "28bf9f18",
+   "es": "Le va la ropa básica. 24 años. Le\ngustan los hombres mayores.{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "bb0feb20",
+   "es": "Le va la ropa\nfemenina.\n16 años. Sueña con\nser una idol.{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "ff0a39c8",
+   "es": "Prefiere la ropa\nglamurosa.\n26 años. Emprendedora\ndesde la adolescencia.{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "67f6ecb3",
+   "es": "Le va la ropa\nglamurosa.\n26 años. Trabajadora y\nde total confianza.{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "047e2871",
+   "es": "Le va el casual chic.\n24 años. Tiene un\nglamuroso historial\namoroso.{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "1703451e",
+   "es": "Le va el casual chic.\n33 años. No puede evitar\nfijarse en la moda.{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "ce2aaabc",
+   "es": "Le va la ropa\nfemenina.\n23 años. Modelo lectora\nde revistas.{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "ad13e3be",
+   "es": "Le va la ropa\nfemenina.\n27 años. Colecciona\nantigüedades.{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "6e559077",
+   "es": "Le va el estilo gal.\n19 años. Muy exigente\ncon sus auriculares.{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "642baf62",
+   "es": "Le va el casual chic.\n24 años. Su padre lleva\nuna gran cadena de\nrestaurantes.{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "5f485ec4",
+   "es": "Le va la ropa\nglamurosa.\n26 años. Ha desfilado\nen grandes pasarelas.{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "c529ccf2",
+   "es": "Le va la ropa\nbásica.\n27 años. Tiene un\ngusto muy fino.{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "8b819c52",
+   "es": "Le va la ropa\nbásica.\n31 años. Se mudó aquí\ndesde Inglaterra.{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "e324f8cd",
+   "es": "Le va la ropa\nglamurosa.\n34 años. De una larga\nfamilia de músicos.{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "be6f77d0",
+   "es": "Le va la ropa\nbásica.\n34 años. Lleva 8 años\ncon su novio.{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "8d1d75e5",
+   "es": "Le va el casual chic.\n23 años. Prefiere la\nguitarra acústica.{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "df78e0db",
+   "es": "Le va la ropa\nfemenina.\n25 años. Para ella las\ncitas son pura rutina.{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "4cc45670",
+   "es": "Prefiere la ropa casual.\n31 años. Lleva pantalones\ntodo el año.{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "1aeb8757",
+   "es": "Prefiere la ropa\nbásica.\n28 años. Vive con los\npadres de su marido.{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "48a414b4",
+   "es": "Prefiere el estilo\ngal. 23 años. Sale a\ndiario y le preocupa\nquemarse con el sol.{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "faf8d30e",
+   "es": "Prefiere la ropa\ncasual.\n27 años. Conoce la\ntienda hace mucho.{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "760457bf",
+   "es": "Prefiere la ropa\ncasual.\n25 años. Tiene un\nhurón en casa.{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "d4e05c64",
+   "es": "Prefiere la ropa\nfemenina. 22 años.\nLe encanta el maquillaje\ny probar novedades.{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "a5ed5ea6",
+   "es": "Prefiere el estilo\ngal.\n25 años. Madre soltera\nque vive con su hija.{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "38ead5dd",
+   "es": "Prefiere la ropa\ncasual.\n29 años. Tiene muchas\nfans incondicionales.{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "59462b04",
+   "es": "Prefiere la ropa\nfemenina.\n28 años. Tiene\nnovio nuevo.{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "99a2fe9f",
+   "es": "Prefiere la ropa\nfemenina.\n25 años. Dueña de la\npeluquería Maco Salon.{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "5b416906",
+   "es": "Prefiere la ropa\nfemenina.\n19 años. Estudia en\nNegocios de la moda.{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "3d855a33",
+   "es": "Prefiere el casual\nchic.\n33 años. Tiene una sala\nde audio en casa.{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "0bce12a5",
+   "es": "Prefiere la ropa\nglamurosa. 32 años.\nDicen que su marido\nes multimillonario.{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "06b4182c",
+   "es": "Prefiere la ropa\nglamurosa. 22 años.\nGasta mucho en ir\na diario al salón.{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "189506a7",
+   "es": "Prefiere el casual\nchic. 19 años. Famosa\nmundial que ahora está\nen Harbor City.{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "3ce84ca6",
+   "es": "Prefiere la ropa básica.\n40 años. A su marido lo\nacaban de ascender.{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "e01cedb8",
+   "es": "Prefiere la ropa básica.\n26 años. Su padre es\nmaestro del té.{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "d0290590",
+   "es": "Prefiere la ropa\ncasual.\n29 años. Lleva tres\nplatos en una mano.{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "ab9c85a9",
+   "es": "Prefiere la ropa\nbásica. 22 años.\nAutora de una novela de\néxito llevada al cine.{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "87108b43",
+   "es": "Prefiere el estilo\nglamuroso.\n54 años. Suele vestir\nkimono.{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "38f34585",
+   "es": "Prefiere el casual\nchic.\n28 años. Adora viajar.{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "f6c3780f",
+   "es": "Prefiere la ropa\nbásica.\n28 años. Ama la ropa,\npero más los libros.{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "cf2534e1",
+   "es": "Prefiere el casual\nchic. 27 años. Azafata\ninternacional. Adora\nSuiza.{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "2a73546e",
+   "es": "Prefiere la ropa\nglamurosa. 24 años.\nSiempre sonríe: es la\ncara de la empresa.{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "a14a0ba5",
+   "es": "Prefiere el casual\nchic.\n27 años. Congenia con\nanimales y niños.{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "fac774c9",
+   "es": "Prefiere el estilo\ngal.\n19 años. Estudia diseño\nde moda en la Academia.{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "823cdc04",
+   "es": "Prefiere la ropa\ncasual. 21 años.\nEstudia promoción de\nventas en la Academia.{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "6495ba42",
+   "es": "Prefiere la ropa\ncasual.\n22 años. Gana aguante\ncriando a sus hijos.{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "1f1f38b0",
+   "es": "Prefiere la ropa\nfemenina. 19 años.\nHermana menor de Akira,\nde la clínica Hori.{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "f4859f0d",
+   "es": "Prefiere la ropa\nbásica.\n23 años. Su lema:\n\"Carpe diem\".{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "83383a83",
+   "es": "Prefiere la ropa\nglamurosa.\n27 años. Le encanta\ncomprar, pero no para.{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "db0edd0f",
+   "es": "Prefiere la ropa\nfemenina.\n27 años. Famosa por su\nbella voz al cantar enka.{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "5ab5ca06",
+   "es": "Prefiere la ropa\ncasual.\n19 años. Estudia diseño\nde moda en la Academia.{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "80974689",
+   "es": "Prefiere la ropa\nbásica.\n19 años. Cinéfila: ve\n100 películas al año.{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "f66afc7f",
+   "es": "Prefiere la ropa\ncasual. 23 años.\nGenial ambiente en el\ntrabajo, sale mucho.{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "b3d0e34a",
+   "es": "Prefiere la ropa\nbásica.\n33 años. Cercana y muy\nquerida por las jóvenes.{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "6ddec6ab",
+   "es": "Prefiere la ropa\nfemenina. 24 años.\nNo duerme sin el aroma\nde la lavanda.{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "979ee396",
+   "es": "Prefiere el estilo\ngal. 25 años.\nSuperfán de Yves Odier,\ncompra todo número.{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "27677040",
+   "es": "Prefiere el casual chic.\n33 años. Se casó con\nun compañero de trabajo.{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "fbea0650",
+   "es": "Prefiere la ropa\ncasual. 31 años.\n¡Siempre dice que se\ncasará en 2 años!{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "4addae35",
+   "es": "Prefiere la ropa\nbásica.\n26 años. Sigue unida a\nsus amigas de la uni.{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "8503e26a",
+   "es": "Le va el casual chic.\n31 años. Coreógrafa\nde teatro y cine.{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "446be387",
+   "es": "Le va lo básico.\n34 años. Suele viajar\nal extranjero para\ncomprar joyas.{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "4f0f35f4",
+   "es": "Le va lo glamuroso.\n35 años. Mira la bolsa\ncada mañana.{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "eb6f71dd",
+   "es": "Le va lo casual.\n20 años. Estudia\nNegocios de la moda\nen la Academia.{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "c55b7dca",
+   "es": "Le va lo básico.\n28 años. Dibuja un\nmanga de comedia\nromántica.{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "ae704206",
+   "es": "Le va lo básico.\n28 años. Se obsesiona\nmucho con las cosas.{05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "c02db9cf",
+   "es": "Le va lo casual.\n26 años. Serena, ve\nel mundo a su manera.{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "ba7481c2",
+   "es": "Le va lo casual.\n20 años. Estudia\npromoción de ventas\nen la Academia.{05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "a8aa0fb2",
+   "es": "Le va lo básico.\n23 años. Sueña con\nvivir entre flores.{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "90098bbe",
+   "es": "Le va lo básico.\n26 años. Nada la hace\nmás feliz que comer\ntarta.{05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "26a8e57f",
+   "es": "Le va lo femenino.\n21 años. Tiene la casa\nllena de peluches.{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "1c6a1bec",
+   "es": "Le va lo femenino.\n26 años. Ella y su\nhermana son policías.{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "4c66febe",
+   "es": "Le va el estilo gal.\n17 años. Va a clases\nde baile urbano.{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "a45a0755",
+   "es": "Le va lo casual.\n22 años. Acaba de\nmudarse a Harbor City.{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "24932a08",
+   "es": "Le va el casual chic.\n24 años. Estudia a\ndiario lo último en\ntecnología.{05}{05}{05}"
+  },
+  {
+   "i": 126,
+   "src": "8543b999",
+   "es": "Le va lo básico.\n33 años. Va mucho al\njardín botánico.{05}{05}{05}"
+  },
+  {
+   "i": 127,
+   "src": "73b190d7",
+   "es": "Le va lo femenino.\n29 años. Sufre por su\npiel sensible.{05}{05}{05}"
+  },
+  {
+   "i": 128,
+   "src": "6628bd74",
+   "es": "Le va lo básico.\n30 años. Habla tres\nidiomas con fluidez.{05}{05}{05}"
+  },
+  {
+   "i": 129,
+   "src": "d9a20db0",
+   "es": "Le va lo femenino.\n27 años. Ojalá le\nbastara con dormir\n3 horas.{05}{05}{05}"
+  },
+  {
+   "i": 130,
+   "src": "94069c36",
+   "es": "Le va el estilo gal.\n20 años. Acomplejada\npor su cara redonda.{05}{05}{05}"
+  },
+  {
+   "i": 131,
+   "src": "fc3c652c",
+   "es": "Prefiere el estilo gal.\n18 años. Su trabajo\nestá a 30 segundos\nde casa.{05}{05}{05}"
+  },
+  {
+   "i": 132,
+   "src": "9ce0fa52",
+   "es": "Prefiere lo casual.\n26 años. Su lema:\n\"Trata con cariño a\ntodo el mundo\".{05}{05}{05}"
+  },
+  {
+   "i": 133,
+   "src": "1cb14326",
+   "es": "Prefiere lo básico.\n28 años. Adora el\nespresso y sueña con\nser barista.{05}{05}{05}"
+  },
+  {
+   "i": 134,
+   "src": "613691eb",
+   "es": "Le va lo femenino.\n25 años. Valora los\nlazos con la gente.{05}{05}{05}"
+  },
+  {
+   "i": 135,
+   "src": "434323fd",
+   "es": "Prefiere el estilo\ngal.\n23 años. Adora lo\nmoderno y lo que mola.{05}{05}{05}"
+  },
+  {
+   "i": 136,
+   "src": "c610baa0",
+   "es": "Prefiere el estilo gal.\n19 años. No resiste\nentrar donde está\nprohibido.{05}{05}{05}"
+  },
+  {
+   "i": 137,
+   "src": "94e6bc49",
+   "es": "Prefiere lo básico.\n25 años. Su clínica\nestá cerca de la\ntienda.{05}{05}{05}"
+  },
+  {
+   "i": 138,
+   "src": "4b3cd9c9",
+   "es": "Prefiere el casual chic.\n27 años. Instructora de\nkárate, ¡hasta tiene\nun DVD!{05}{05}{05}"
+  },
+  {
+   "i": 139,
+   "src": "ea631255",
+   "es": "Prefiere el casual chic.\n25 años. Siempre estudia\nnuevas aperturas\nde shogi.{05}{05}{05}"
+  },
+  {
+   "i": 140,
+   "src": "4fd15256",
+   "es": "Prefiere el casual chic.\n26 años. Creció fuera y\nestá hecha a la vida\nen el extranjero.{05}{05}{05}"
+  },
+  {
+   "i": 141,
+   "src": "073c90db",
+   "es": "Le va lo glamuroso.\n24 años. Estrena ropa\nen cada concierto.{05}{05}{05}"
+  },
+  {
+   "i": 142,
+   "src": "e83de1a2",
+   "es": "Le va lo glamuroso.\n34 años. Prefiere\ndesayunar en la cama.{05}{05}{05}"
+  },
+  {
+   "i": 143,
+   "src": "0950a79c",
+   "es": "Prefiere lo básico.\n33 años. Escribe cosas\nbien atrevidas en\nsu blog.{05}{05}{05}"
+  },
+  {
+   "i": 144,
+   "src": "4a021450",
+   "es": "Le va lo femenino.\n27 años. Exigente\nconsigo y muy aguda.{05}{05}{05}"
+  },
+  {
+   "i": 145,
+   "src": "1bab85b0",
+   "es": "Prefiere el casual chic.\n29 años. Cambia de\ncepillo de dientes\ncada día 1.{05}{05}{05}"
+  },
+  {
+   "i": 146,
+   "src": "c9f18cfd",
+   "es": "Prefiere lo básico.\n34 años. Obsesionada con\nel protector solar y\nel cuidado de la piel.{05}{05}{05}"
+  },
+  {
+   "i": 147,
+   "src": "74704c52",
+   "es": "Le va lo glamuroso.\n36 años. Su libro de\ncocina es un éxito\nde ventas.{05}{05}{05}"
+  },
+  {
+   "i": 148,
+   "src": "03ce9176",
+   "es": "Prefiere el estilo gal.\n25 años. Famosa en el\nsector por su visión\nfresca.{05}{05}{05}"
+  },
+  {
+   "i": 149,
+   "src": "828e6eb8",
+   "es": "Prefiere lo casual.\n28 años. Dueña del\nCafe Pumera, en la\nplaya.{05}{05}{05}"
+  },
+  {
+   "i": 150,
+   "src": "417b12f8",
+   "es": "Prefiere el casual\nchic.\n18 años. Ya ha visitado\nmás de 20 países.{05}{05}{05}"
+  },
+  {
+   "i": 151,
+   "src": "173cac3d",
+   "es": "Le va la ropa casual.\n25 años. Practica en\ncasa todos los días.{05}{05}{05}"
+  },
+  {
+   "i": 152,
+   "src": "b94c3357",
+   "es": "Le va la ropa básica.\n19 años. Estudia\nNegocios de la moda.{05}{05}{05}"
+  },
+  {
+   "i": 153,
+   "src": "18ffffac",
+   "es": "Le va el estilo gal.\n25 años. Muy mañosa\ndecorando uñas.{05}{05}{05}"
+  },
+  {
+   "i": 154,
+   "src": "1f2af6a7",
+   "es": "Le va la ropa\nglamurosa.\n22 años. Antes en la\ntele, ahora en casa.{05}{05}{05}"
+  },
+  {
+   "i": 155,
+   "src": "d56a031e",
+   "es": "Le va la ropa\nglamurosa.\n26 años. Pastelera\nfamosa.{05}{05}{05}"
+  },
+  {
+   "i": 156,
+   "src": "ed76cade",
+   "es": "Le va la ropa\nfemenina.\n16 años. Ha cumplido su\nsueño de ser idol.{05}{05}{05}"
+  },
+  {
+   "i": 157,
+   "src": "98f959c4",
+   "es": "Le va el estilo gal.\n19 años. Cambió de\ntrabajo para ganar\nmás.{05}{05}{05}"
+  },
+  {
+   "i": 158,
+   "src": "03e75dff",
+   "es": "Le va la ropa\nbásica.\n27 años. Dicen que ha\ncambiado mucho.{05}{05}{05}"
+  },
+  {
+   "i": 159,
+   "src": "58f426e6",
+   "es": "Le va la ropa\nglamurosa.\n33 años. Abrió la\nfarmacia de sus sueños.{05}{05}{05}"
+  },
+  {
+   "i": 160,
+   "src": "26bd18fe",
+   "es": "Prefiere la ropa básica.\n30 años. Su especialidad:\nla interpretación simultánea.{05}{05}{05}"
+  },
+  {
+   "i": 161,
+   "src": "7d581fe8",
+   "es": "Le va la ropa\nglamurosa.\n19 años. Hace poco le\ntocó la lotería.{05}{05}{05}"
+  },
+  {
+   "i": 162,
+   "src": "ff16eab2",
+   "es": "Le va el casual chic.\n24 años. Siempre va\ncon chófer.{05}{05}{05}"
+  },
+  {
+   "i": 163,
+   "src": "37a4fc55",
+   "es": "Le va la ropa\nbásica.\n28 años. Ha cambiado\nde estilo hace poco.{05}{05}{05}"
+  },
+  {
+   "i": 164,
+   "src": "9db70687",
+   "es": "Promoción: te enseña sobre\nlas \"Ferias\".{05}{05}{05}"
+  },
+  {
+   "i": 165,
+   "src": "d0cf8999",
+   "es": "Promoción: te enseña sobre\nlos \"Obsequios\".{05}{05}{05}"
+  },
+  {
+   "i": 166,
+   "src": "0fb6fe1d",
+   "es": "Promoción: te enseña sobre\nlos \"Anuncios online\".{05}{05}{05}"
+  },
+  {
+   "i": 167,
+   "src": "f0f2dd5f",
+   "es": "Promoción: te enseña sobre\nlos \"Envíos postales\".{05}{05}{05}"
+  },
+  {
+   "i": 168,
+   "src": "ae192416",
+   "es": "Promoción: te enseña sobre\nlas \"Liquidaciones\".{05}{05}{05}"
+  },
+  {
+   "i": 169,
+   "src": "ff21c354",
+   "es": "Promoción: te enseña sobre\nlos \"Desfiles\".{05}{05}{05}"
+  },
+  {
+   "i": 170,
+   "src": "4bc120e9",
+   "es": "Promoción: te enseña sobre\nlos \"Anuncios en revistas\".{05}{05}{05}"
+  },
+  {
+   "i": 171,
+   "src": "49dcef96",
+   "es": "Se llama Jin Morimiya.\n26 años. El heredero ideal,\ntu amigo de la infancia.\n\nLe gusta la ropa femenina{05}{05}{05}"
+  },
+  {
+   "i": 172,
+   "src": "337267de",
+   "es": "Se llama Jin Morimiya.\n26 años. El heredero ideal,\ntu amigo de la infancia.\n\nLe gusta el pelo largo{05}{05}{05}"
+  },
+  {
+   "i": 173,
+   "src": "0f002071",
+   "es": "Se llama Jin Morimiya.\n26 años. El heredero ideal,\ntu amigo de la infancia.\n\nLe gusta la ropa femenina\nLe gusta el pelo largo{05}{05}{05}"
+  },
+  {
+   "i": 174,
+   "src": "96ac106c",
+   "es": "Se llama Leo Natsuki.\n19 años. Un chico alegre\nque quiere ser diseñador.\n\nLe gusta el rojo y el azul{05}{05}{05}"
+  },
+  {
+   "i": 175,
+   "src": "1944667a",
+   "es": "Se llama Leo Natsuki.\n19 años. Un chico alegre\nque quiere ser diseñador.\n\nLe gusta el pelo corto\ny la media melena{05}{05}{05}"
+  },
+  {
+   "i": 176,
+   "src": "0bcf9e26",
+   "es": "Se llama Leo Natsuki.\n19 años. Un chico alegre\nque quiere ser diseñador.\n\nLe gusta el rojo y el azul\nLe gusta el pelo corto\ny la media melena{05}{05}{05}"
+  },
+  {
+   "i": 177,
+   "src": "57ec738a",
+   "es": "Se llama Leo Natsuki.\n19 años. Un chico alegre\nque quiere ser diseñador.\n\nAhora estudia en España,\nasí que no está en\nHarbor City.{05}{05}{05}"
+  },
+  {
+   "i": 178,
+   "src": "0ecc42d5",
+   "es": "Se llama Leo Natsuki.\n19 años. Un chico alegre\nque quiere diseñar.\n\nHa vuelto a su tierra,\nasí que ya no está en\nHarbor City.{05}{05}{05}"
+  },
+  {
+   "i": 179,
+   "src": "8647d0d6",
+   "es": "Se llama Yves Odier.\n16 años. Parece frío,\npero es algo travieso.\n\nLe gusta la ropa celeste\ny rosa{05}{05}{05}"
+  },
+  {
+   "i": 180,
+   "src": "790f9dfe",
+   "es": "Se llama Yves Odier.\n16 años. Parece frío,\npero es algo travieso.{05}{05}{05}"
+  },
+  {
+   "i": 181,
+   "src": "8647d0d6",
+   "es": "Se llama Yves Odier.\n16 años. Parece frío,\npero es algo travieso.\n\nLe gusta la ropa celeste\ny rosa{05}{05}{05}"
+  },
+  {
+   "i": 182,
+   "src": "9f0007bb",
+   "es": "Se llama Yves Odier.\n16 años. Parece frío,\npero es algo travieso.\n\nRueda una película en el\nextranjero, así que no\nestá en Harbor City.{05}{05}{05}"
+  },
+  {
+   "i": 183,
+   "src": "41c6d2c6",
+   "es": "Se llama Akira Hori.\n27 años. Amable y dulce\ncon todo el mundo.\n\nLe gusta lo femenino\ny el blanco o el verde{05}{05}{05}"
+  },
+  {
+   "i": 184,
+   "src": "8dabbcac",
+   "es": "Se llama Akira Hori.\n27 años. Amable y dulce\ncon todo el mundo.{05}{05}{05}"
+  },
+  {
+   "i": 185,
+   "src": "41c6d2c6",
+   "es": "Se llama Akira Hori.\n27 años. Amable y dulce\ncon todo el mundo.\n\nLe gusta lo femenino\ny el blanco o el verde{05}{05}{05}"
+  },
+  {
+   "i": 186,
+   "src": "595bcba3",
+   "es": "Se llama Akira Hori.\n27 años. Amable y dulce\ncon todo el mundo.\n\nEstá en Fukuoka por una\noperación, así que no\nestá en Harbor City.{05}{05}{05}"
+  },
+  {
+   "i": 187,
+   "src": "8bcfd623",
+   "es": "Se llama David Fleming.\n32 años. Refinado y severo,\ncomo buen inglés.\n\nPrefiere la ropa básica{05}{05}{05}"
+  },
+  {
+   "i": 188,
+   "src": "f4d9299a",
+   "es": "Se llama David Fleming.\n32 años. Refinado y estricto,\ncomo buen inglés.{05}{05}{05}"
+  },
+  {
+   "i": 189,
+   "src": "8bcfd623",
+   "es": "Se llama David Fleming.\n32 años. Refinado y severo,\ncomo buen inglés.\n\nPrefiere la ropa básica{05}{05}{05}"
+  },
+  {
+   "i": 190,
+   "src": "000e8a7f",
+   "es": "Se llama George Rogers.\n29 años. Tiene mucho carisma.\n\nPrefiere el casual chic{05}{05}{05}"
+  },
+  {
+   "i": 191,
+   "src": "ec500788",
+   "es": "Se llama George Rogers.\n29 años. Tiene mucho carisma.\n\nLe gusta el pelo largo\ny negro{05}{05}{05}"
+  },
+  {
+   "i": 192,
+   "src": "17e2e4aa",
+   "es": "Se llama George Rogers.\n29 años. Tiene mucho carisma.\n\nPrefiere el casual chic\nLe gusta el pelo largo\ny negro{05}{05}{05}"
+  },
+  {
+   "i": 193,
+   "src": "358af92f",
+   "es": "Se llama Rick Gruber.\n23 años. Muy justo, protege\nsiempre al débil.\n\nLe gustan los vestidos.{05}{05}{05}"
+  },
+  {
+   "i": 194,
+   "src": "129869e1",
+   "es": "Se llama Rick Gruber. 23 años.\nTiene un gran sentido de la\njusticia y defiende al débil.{05}{05}{05}"
+  },
+  {
+   "i": 195,
+   "src": "358af92f",
+   "es": "Se llama Rick Gruber.\n23 años. Muy justo, protege\nsiempre al débil.\n\nLe gustan los vestidos.{05}{05}{05}"
+  },
+  {
+   "i": 196,
+   "src": "9a2c16b7",
+   "es": "Se llama Rick Gruber.\n23 años. Muy justo, protege\nsiempre al débil.\n\nAhora es reportero en\nÁfrica, lejos de Harbor City.{05}{05}{05}"
+  },
+  {
+   "i": 197,
+   "src": "de54b931",
+   "es": "Se llama Rick Gruber.\n23 años. Muy justo, protege\nsiempre al débil.\n\nMurió mientras hacía un\nreportaje en África.{05}{05}{05}"
+  }
+ ]
+}

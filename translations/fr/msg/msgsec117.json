@@ -1,0 +1,1260 @@
+{
+ "file": "msgsec117.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "b145b015",
+   "fr": "Je travaille partout.{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "f724dbde",
+   "fr": "J'écris au café ou sur\nles bancs des parcs.{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "858adc24",
+   "fr": "Waouh...{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "36719794",
+   "fr": "Par beau temps, j'ai le moral\net plus d'idées qu'à\nl'intérieur.{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "1d71fc03",
+   "fr": "Pas de travail ?{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "29fa6daf",
+   "fr": "Être avec %s me\nstimule. Là, je veux\nme consacrer à toi.{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "13633efc",
+   "fr": "Belle discussion\navec Rick.{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "755ae86d",
+   "fr": "Je loge à l'hôtel, près\nd'un bon restaurant.{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "e8605495",
+   "fr": "Dès que j'ai le temps,\nje sors boire un verre.{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "54398667",
+   "fr": "Quel hôtel ?{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "da9e81ac",
+   "fr": "Au bord de la mer. On\nm'en a parlé, et c'est\nun super hôtel...{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "cea32846",
+   "fr": "Au fait, le dernier étage...{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "f90e878f",
+   "fr": "Le {1B}C9dirigeant{1B}C1{1B}h0169 George Rogers\ny séjourne, dit-on.{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "61d7f463",
+   "fr": "Quel restaurant ?{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "2514cc59",
+   "fr": "Des chants qui résonnent,\nla bière à flots... Un\nrestaurant allemand.{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "d37e5f84",
+   "fr": "Tu t'en souviens ?{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "0262830b",
+   "fr": "Je t'y emmènerai.{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "13633efc",
+   "fr": "Belle discussion\navec Rick.{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "b250f5b9",
+   "fr": "Ici, beaucoup de femmes\nbougent dans le monde.{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "d562dfe0",
+   "fr": "J'ai rencontré une\njournaliste, et...{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "d35f6a85",
+   "fr": "Manami, elle, est curieuse\nde ta boutique.{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "328e3a0e",
+   "fr": "Très honorée.{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "a5609538",
+   "fr": "Elle suit la boutique\ndepuis ta sœur.{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "97ef82fb",
+   "fr": "Te voilà {1B}C9gérante{1B}C1{1B}h0005,\net elle t'encourage.{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "92e13a85",
+   "fr": "Pourquoi ?{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "716cbab2",
+   "fr": "Jeune, mais\nprometteuse.{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "a82a1851",
+   "fr": "Une journaliste ne peut\npas s'empêcher de noter.{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "13633efc",
+   "fr": "Belle discussion\navec Rick.{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "b7f70a4a",
+   "fr": "Il y a un bon médecin ici.\nLa {1B}C9Clinique Hori{1B}C1{1B}h0127 est compétente\net fiable, rassurante.{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "e0853e7b",
+   "fr": "À la clinique ?{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "4cd8cd16",
+   "fr": "Haha, je suis en\npleine forme.{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "5eaf8341",
+   "fr": "J'ai interviewé le Dr Hori\nl'autre jour.{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "0d9efd2e",
+   "fr": "Il adopte de nouvelles\ntechniques pour soulager les\npatients. Admirable.{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "43a4b5cd",
+   "fr": "Sur une clinique ?{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "2fa2ca4c",
+   "fr": "Oui, on dit que le Dr Hori\nest un grand médecin.{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "41a79dca",
+   "fr": "Oui, le Dr Hori a\nbeaucoup publié.{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "82cccb70",
+   "fr": "Il a étudié la médecine de pointe aux\nUSA, et je l'ai présenté comme un docteur\nqui connaît la {1B}C9médecine douce{1B}C1{1B}h0138.{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "13633efc",
+   "fr": "Belle discussion\navec Rick.{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "fa93636b",
+   "fr": "La ville accueille la remise\ndu prix, d'où peut-être un\nfort intérêt pour la mode ?{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "7ac34152",
+   "fr": "On parle souvent du\nprix. On te remarque\naussi.{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "97d6c383",
+   "fr": "Être regardée m'intimide.{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "741b9361",
+   "fr": "Tenir une {1B}C9boutique de mode{1B}C1{1B}h0019,\nles femmes l'admirent aussi,\nmais la concurrence est rude...{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "ab41f4b3",
+   "fr": "Curieusement, je sens en\ntoi du potentiel.{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "518eb1d2",
+   "fr": "Courage !{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "ab153eeb",
+   "fr": "Sois à la hauteur\net gagne le prix.{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "6050f9db",
+   "fr": "Une fois primée, je\nveux te consacrer un sujet.{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "ab55c488",
+   "fr": "Je dirai au monde quelle\nmerveilleuse {1B}C9gérante{1B}C1{1B}h0005 tu es.{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "e474b2e2",
+   "fr": "Encouragée par Rick,\nun moment chaleureux.{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "4bcc0547",
+   "fr": "Je n'ai pas l'air\nallemand, hein ?{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "6022f9ab",
+   "fr": "Un ancêtre avait du\nsang africain.{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "785398d7",
+   "fr": "Mes parents, en Allemagne,\naident aussi l'Afrique.{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "ba9b11c6",
+   "fr": "Tes parents écrivent ?{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "9e3edd08",
+   "fr": "Zoologistes.\nIls protègent\nla faune.{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "3619fd37",
+   "fr": "De beaux parents.{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "436ba973",
+   "fr": "Merci. Avec mon travail,\nje les vois peu.{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "7508094e",
+   "fr": "J'ai écouté Rick\ntranquillement.{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "c25a0714",
+   "fr": "Je passe mon année\nen voyages pro.{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "22d09846",
+   "fr": "La photo était un de mes\nloisirs, mais...{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "336682db",
+   "fr": "Ha, c'est devenu\nun travail aussi.{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "6c983f96",
+   "fr": "Montre tes photos ?{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "4d7c2fa3",
+   "fr": "Bien sûr.\nJ'ai des paysages\nd'Afrique.{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "b4b45244",
+   "fr": "L'aube est si émouvante.{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "a1d46863",
+   "fr": "Me prends-tu en photo ?{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "87a08dfd",
+   "fr": "Bien sûr !\nJe te ferai un beau\nportrait.{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "bf67993c",
+   "fr": "Allez, souris...\nTon plus beau.{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "7508094e",
+   "fr": "J'ai écouté Rick\ntranquillement.{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "e5e8eb81",
+   "fr": "Mon ancêtre allemand a\népousé la fille d'un chef.{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "bb60942f",
+   "fr": "Mais l'invasion européenne\net les luttes ont emporté\ntoute sa famille.{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "b0abfb13",
+   "fr": "Notre famille vient\ndu berceau humain...{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "d0c9fc56",
+   "fr": "Pour l'Afrique de l'Est,\nmalheureuse colonie allemande,{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "5d7deb3c",
+   "fr": "de génération en génération,\nnous avons aidé de mille façons.{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "16b6bac4",
+   "fr": "Triste passé...{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "80f1a7b3",
+   "fr": "Choquée ?{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "02c1d792",
+   "fr": "Mon père et moi aidons\nl'Afrique à cause de nos\norigines.{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "f5a54678",
+   "fr": "Je veux aider.{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "516ca250",
+   "fr": "À la conférence aussi, tu as\nlevé la main dans la foule.{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "b299bfd2",
+   "fr": "Merci pour ton\ncourage.{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "f794fb68",
+   "fr": "En plus de la conférence,\nj'expose mes photos en\nville. Viens.{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "8746f9f4",
+   "fr": "Absorbé, j'oublie\nde manger.{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "a35be6e7",
+   "fr": "Ça fait deux jours,\nmangeons ensemble.{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "e39010d4",
+   "fr": "Tu dois aimer ton travail.\nTon sourire le dit.\nTu es rayonnante !{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "fc9e24ed",
+   "fr": "Encore étudiante ?\nApprends, un bel\navenir t'attend.{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "20332d3d",
+   "fr": "Saisis ton rêve !{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "8156a208",
+   "fr": "Un moment joyeux\navec Rick.{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "59743b73",
+   "fr": "Tu connais bien la\nville. Par\nexemple...{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "545290d2",
+   "fr": "Au parc d'attractions,\nlà-bas, les montagnes\nd'eau sont populaires.{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "2cb09f10",
+   "fr": "Tu montes ?{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "1319bbb2",
+   "fr": "Joignable partout, jour et\nnuit, je suis irrégulier.{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "4300f957",
+   "fr": "Je ne sais pas vraiment\nranger ma chambre...{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "5c69d451",
+   "fr": "Si tu viens dans ma chambre,\nil me faudra ranger.{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "4a2fd7b7",
+   "fr": "La brise est douce.\nAvec toi, je me sens\napaisé.{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "554a1c2a",
+   "fr": "...Je crois avoir besoin de toi.{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "e207e9d9",
+   "fr": "Au moindre souci,\nje file sur place\nd'instinct.{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "0daed268",
+   "fr": "Être {1B}C9reporter{1B}C1{1B}h0191, c'est\npeut-être ma vocation.{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "ff52f2bf",
+   "fr": "Un moment calme\navec Rick.{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "4e024da8",
+   "fr": "Au Japon, je mange japonais,\nmais les manières sont\ndifficiles.{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "c822bbfe",
+   "fr": "Les baguettes,\nc'est dur.{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "12d58f2b",
+   "fr": "On les prend de la\nmain gauche, puis on\npasse à la droite ?{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "fa064755",
+   "fr": "Hein ? C'est ça ?\nJe crois qu'il faut\nles deux mains...{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "4ec7011c",
+   "fr": "Pincer à droite,\nsoutenir à gauche,\npuis tenir à droite ?{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "65e6dc82",
+   "fr": "Connais-tu les usages des\nbaguettes ? Si oui, tu\nm'apprends ?{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "fcb680bb",
+   "fr": "J'ai appris à Rick à\ntenir les baguettes.{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "8d2be535",
+   "fr": "Oh, merci !\nPour te remercier...{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "cee02f83",
+   "fr": "Accepte ce petit\ncadeau.{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "740be57b",
+   "fr": "Reçu : lunettes à monture\nplastique (jaunes).{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "be49e8ea",
+   "fr": "À porter à l'{1B}C9Armoire{1B}C6{1B}h0288\ndu boudoir.{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "a603c679",
+   "fr": "On n'utilise que la\nmain droite, non ?\n{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "fa064755",
+   "fr": "Hein ? C'est ça ?\nJe crois qu'il faut\nles deux mains...{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "b219d379",
+   "fr": "Super moment avec Rick.{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "1b8df598",
+   "fr": "Je retourne au travail.\nÀ bientôt.{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "3adf0460",
+   "fr": "Oh, il faut rentrer.\nBon, alors...{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "53862926",
+   "fr": "Eh bien,\nvoilà.{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "c5b1458f",
+   "fr": "Alors,\nà bientôt{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "bfd4ba0e",
+   "fr": "Il est tard, je\nte raccompagne.{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "dae0b8ae",
+   "fr": "Il est temps, non ?\nRentrons.{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "d52ecec6",
+   "fr": "Désolé, je travaille...\nOn pourra se\nrevoir ?{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "4679ccbe",
+   "fr": "Bonne journée.\nMerci...\nBon, alors...{05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "4bd8bd23",
+   "fr": "C'est tout pour aujourd'hui...\nJe garde la suite pour\nla prochaine fois.{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "96dc9a18",
+   "fr": "À bientôt !{05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "ea2dbb5c",
+   "fr": "Quel dommage.\nC'est l'heure.{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "7322a9ec",
+   "fr": "Merci pour ce moment...\n%s,\nje te raccompagne.{05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "9167c60c",
+   "fr": "...C'est l'heure.\nJ'ai hâte de te\nrevoir.{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "b930291f",
+   "fr": "Je te ramène ?{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "87f5fa9a",
+   "fr": "...Pardon. Tu es\nprise, je t'ai\nretenue, hein ?{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "e0c25f1c",
+   "fr": "Je te ramène.{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "09364632",
+   "fr": "J'ai appelé Jin\nau téléphone.{05}{05}{05}"
+  },
+  {
+   "i": 126,
+   "src": "564bc85e",
+   "fr": "Oui, Morimiya...\nOh, %s ?{05}{05}{05}"
+  },
+  {
+   "i": 127,
+   "src": "76badb19",
+   "fr": "Au parc ? Parfait,\nbeau temps pour marcher.{05}{05}{05}"
+  },
+  {
+   "i": 128,
+   "src": "b6f8318f",
+   "fr": "Oh, %s,\ntu viens ?\nAvec joie.{05}{05}{05}"
+  },
+  {
+   "i": 129,
+   "src": "756db631",
+   "fr": "%s ?\nJe reconnais ta voix.\nTu t'ennuyais ?{05}{05}{05}"
+  },
+  {
+   "i": 130,
+   "src": "8d364e16",
+   "fr": "Capricieuse, hein ?\nAttends, j'arrive.{05}{05}{05}"
+  },
+  {
+   "i": 131,
+   "src": "9a12ed03",
+   "fr": "Oui, Morimiya...\n%s ! Au parc ?\nSuper ! J'arrive.{05}{05}{05}"
+  },
+  {
+   "i": 132,
+   "src": "82d5194e",
+   "fr": "Jin est venu me voir{05}{05}{05}"
+  },
+  {
+   "i": 133,
+   "src": "34d607cd",
+   "fr": "Jin est apparu{05}{05}{05}"
+  },
+  {
+   "i": 134,
+   "src": "d5c238f4",
+   "fr": "Salut, bonjour.{05}{05}{05}"
+  },
+  {
+   "i": 135,
+   "src": "f848a7ff",
+   "fr": "Salut, %s, Tu as\nl'air en forme.{05}{05}{05}"
+  },
+  {
+   "i": 136,
+   "src": "07acfebd",
+   "fr": "Pardon de l'attente !\nJ'ai couru, un bon\nexercice.{05}{05}{05}"
+  },
+  {
+   "i": 137,
+   "src": "7bf98ba9",
+   "fr": "%s,\nMerci d'appeler.{05}{05}{05}"
+  },
+  {
+   "i": 138,
+   "src": "d58a0e88",
+   "fr": "Salut, %s,\nComment vas-tu ?{05}{05}{05}"
+  },
+  {
+   "i": 139,
+   "src": "26c1537c",
+   "fr": "Hé, je comptais\nvenir te voir.\nBien tombé.{05}{05}{05}"
+  },
+  {
+   "i": 140,
+   "src": "23f8b1e0",
+   "fr": "%s,\nmerci de m'appeler.\nÇa me fait plaisir.{05}{05}{05}"
+  },
+  {
+   "i": 141,
+   "src": "e778af4d",
+   "fr": "Hé,\nTu es de bonne humeur.\nRavi de te voir aussi.{05}{05}{05}"
+  },
+  {
+   "i": 142,
+   "src": "d7b14754",
+   "fr": "Salut,\nQuel joli sourire !{05}{05}{05}"
+  },
+  {
+   "i": 143,
+   "src": "6031a5ba",
+   "fr": "Ah...{05}{05}{05}"
+  },
+  {
+   "i": 144,
+   "src": "b314285a",
+   "fr": "La boucle d'oreille que\nje t'ai offerte ? Merci.\nElle te plaît, hein ?{05}{05}{05}"
+  },
+  {
+   "i": 145,
+   "src": "0e3999e2",
+   "fr": "Charme +1 !{05}{05}{05}"
+  },
+  {
+   "i": 146,
+   "src": "4f21b68e",
+   "fr": "Ta tenue fait très\ndame. Tu sors ?{05}{05}{05}"
+  },
+  {
+   "i": 147,
+   "src": "29a4c528",
+   "fr": "Cette tenue te va.{05}{05}{05}"
+  },
+  {
+   "i": 148,
+   "src": "c7a37fcb",
+   "fr": "Joli look.{05}{05}{05}"
+  },
+  {
+   "i": 149,
+   "src": "ab9b3da8",
+   "fr": "Tu es si\nmignonne.{05}{05}{05}"
+  },
+  {
+   "i": 150,
+   "src": "f9769e47",
+   "fr": "Ce look est mignon...\nPas que la tenue,\ntoi aussi.{05}{05}{05}"
+  },
+  {
+   "i": 151,
+   "src": "82b67852",
+   "fr": "Cette tenue te va bien,\nc'est tout toi.{05}{05}{05}"
+  },
+  {
+   "i": 152,
+   "src": "6b5b59e0",
+   "fr": "Tu es si charmante...\nC'est dommage de te\nmontrer aux autres.{05}{05}{05}"
+  },
+  {
+   "i": 153,
+   "src": "2d8242fd",
+   "fr": "Tu es ravissante,\nma %s, comme\ntoujours.{05}{05}{05}"
+  },
+  {
+   "i": 154,
+   "src": "05a867a1",
+   "fr": "Oui, charmante encore.\nSi mignonne que j'ai\nenvie de t'enlacer.{05}{05}{05}"
+  },
+  {
+   "i": 155,
+   "src": "580dd4b3",
+   "fr": "Charme +2 !{05}{05}{05}"
+  },
+  {
+   "i": 156,
+   "src": "6702a0d5",
+   "fr": "Tenue tendance ? Ça\nte va à ravir.{05}{05}{05}"
+  },
+  {
+   "i": 157,
+   "src": "0e3999e2",
+   "fr": "Charme +1 !{05}{05}{05}"
+  },
+  {
+   "i": 158,
+   "src": "7105f1d4",
+   "fr": "Oh, printanier\net charmant.{05}{05}{05}"
+  },
+  {
+   "i": 159,
+   "src": "fa59c559",
+   "fr": "Le printemps ?\nMignonne ainsi.{05}{05}{05}"
+  },
+  {
+   "i": 160,
+   "src": "e232f11c",
+   "fr": "Printanier, joli.\nTu as du goût.{05}{05}{05}"
+  },
+  {
+   "i": 161,
+   "src": "8eb2dbfd",
+   "fr": "Look printanier...\nJolie tenue.{05}{05}{05}"
+  },
+  {
+   "i": 162,
+   "src": "5c13b880",
+   "fr": "Look de\nprintemps, joli.{05}{05}{05}"
+  },
+  {
+   "i": 163,
+   "src": "d147da20",
+   "fr": "Joli look printanier.{05}{05}{05}"
+  },
+  {
+   "i": 164,
+   "src": "0e3999e2",
+   "fr": "Charme +1 !{05}{05}{05}"
+  },
+  {
+   "i": 165,
+   "src": "84813021",
+   "fr": "Oh,\nestival, joli.{05}{05}{05}"
+  },
+  {
+   "i": 166,
+   "src": "6892dfa5",
+   "fr": "L'été ?\nMignonne ainsi.{05}{05}{05}"
+  },
+  {
+   "i": 167,
+   "src": "b631efa2",
+   "fr": "Estival, joli.\nTu as du goût.{05}{05}{05}"
+  },
+  {
+   "i": 168,
+   "src": "2ecfbb4b",
+   "fr": "Look estival...\nJolie tenue.{05}{05}{05}"
+  },
+  {
+   "i": 169,
+   "src": "6acf9d84",
+   "fr": "Look d'été,\nça te va.{05}{05}{05}"
+  },
+  {
+   "i": 170,
+   "src": "6933b761",
+   "fr": "Joli look estival.{05}{05}{05}"
+  },
+  {
+   "i": 171,
+   "src": "0e3999e2",
+   "fr": "Charme +1 !{05}{05}{05}"
+  },
+  {
+   "i": 172,
+   "src": "1ffa7d6e",
+   "fr": "Oh,\nautomnal, joli.{05}{05}{05}"
+  },
+  {
+   "i": 173,
+   "src": "6922be9f",
+   "fr": "L'automne ?\nMignonne ainsi.{05}{05}{05}"
+  },
+  {
+   "i": 174,
+   "src": "69277222",
+   "fr": "Automnal, joli.\nTu as du goût.{05}{05}{05}"
+  },
+  {
+   "i": 175,
+   "src": "873a6829",
+   "fr": "Look automnal...\nJolie tenue.{05}{05}{05}"
+  },
+  {
+   "i": 176,
+   "src": "080f36d0",
+   "fr": "Look automnal,\nça te va.{05}{05}{05}"
+  },
+  {
+   "i": 177,
+   "src": "d0bef7d2",
+   "fr": "Joli look automnal.{05}{05}{05}"
+  },
+  {
+   "i": 178,
+   "src": "0e3999e2",
+   "fr": "Charme +1 !{05}{05}{05}"
+  },
+  {
+   "i": 179,
+   "src": "cd3c1ba0",
+   "fr": "Oh,\nhivernal, joli.{05}{05}{05}"
+  },
+  {
+   "i": 180,
+   "src": "e943e693",
+   "fr": "L'hiver ?\nMignonne ainsi.{05}{05}{05}"
+  },
+  {
+   "i": 181,
+   "src": "cc24f1d6",
+   "fr": "Hivernal, joli.\nTu as du goût.{05}{05}{05}"
+  },
+  {
+   "i": 182,
+   "src": "f224c7f0",
+   "fr": "Look hivernal...\nJolie tenue.{05}{05}{05}"
+  },
+  {
+   "i": 183,
+   "src": "c96fae30",
+   "fr": "Look d'hiver,\nça te va.{05}{05}{05}"
+  },
+  {
+   "i": 184,
+   "src": "386697ea",
+   "fr": "Joli look hivernal.{05}{05}{05}"
+  },
+  {
+   "i": 185,
+   "src": "0e3999e2",
+   "fr": "Charme +1 !{05}{05}{05}"
+  },
+  {
+   "i": 186,
+   "src": "fad9d73d",
+   "fr": "Cheveux longs...\nÇa te va très bien.{05}{05}{05}"
+  },
+  {
+   "i": 187,
+   "src": "24d13be1",
+   "fr": "Info sur la coiffure\nfavorite de Jin ajoutée.{05}{05}{05}"
+  },
+  {
+   "i": 188,
+   "src": "580dd4b3",
+   "fr": "Charme +2 !{05}{05}{05}"
+  },
+  {
+   "i": 189,
+   "src": "e86dfa9f",
+   "fr": "%s a\ndu goût.{05}{05}{05}"
+  },
+  {
+   "i": 190,
+   "src": "99722d37",
+   "fr": "{1B}C9Casual{1B}C1{1B}h0272, {1B}C9Basic{1B}C1{1B}h0278...{05}{05}{05}"
+  },
+  {
+   "i": 191,
+   "src": "35c48808",
+   "fr": "Je t'assortirai\nle style qu'il faut.{05}{05}{05}"
+  },
+  {
+   "i": 192,
+   "src": "add98fcd",
+   "fr": "Tes habits préférés ?{05}{05}{05}"
+  },
+  {
+   "i": 193,
+   "src": "075f5650",
+   "fr": "Moi ? Je n'y ai pas\ntrop réfléchi...{05}{05}{05}"
+  },
+  {
+   "i": 194,
+   "src": "34d317ea",
+   "fr": "Un style doux, raffiné\nfait bonne impression.{05}{05}{05}"
+  },
+  {
+   "i": 195,
+   "src": "855a5eeb",
+   "fr": "Vraiment ? Merci.{05}{05}{05}"
+  },
+  {
+   "i": 196,
+   "src": "ba5c2338",
+   "fr": "Un style {1B}C9féminin{1B}C1{1B}h0212\nt'irait sûrement\nà merveille...{05}{05}{05}"
+  },
+  {
+   "i": 197,
+   "src": "0c18e5d9",
+   "fr": "En {1B}C9gérante{1B}C1{1B}h0005,\nj'ai hâte de voir ton\ngoût s'affûter.{05}{05}{05}"
+  },
+  {
+   "i": 198,
+   "src": "c23f0f6f",
+   "fr": "Info sur la mode préférée\nde Jin ajoutée.{05}{05}{05}"
+  },
+  {
+   "i": 199,
+   "src": "9f0c6b41",
+   "fr": "Beaucoup a changé ces\ndernières années. Le {1B}C9détail\n{1B}C1{1B}h0149 aussi est dur.{05}{05}{05}"
+  },
+  {
+   "i": 200,
+   "src": "d10381db",
+   "fr": "Les fabricants vendent en direct\nen ligne et réduisent les {1B}C9coûts{1B}C1{1B}h0088,\ndonc les prix ont baissé.{05}{05}{05}"
+  },
+  {
+   "i": 201,
+   "src": "f7b8c708",
+   "fr": "Les prix restent bas.\nSais-tu comment on appelle\ncette situation ?{05}{05}{05}"
+  },
+  {
+   "i": 202,
+   "src": "9dff98f4",
+   "fr": "Une spirale ?{05}{05}{05}"
+  },
+  {
+   "i": 203,
+   "src": "cf88de55",
+   "fr": "Non, ça veut dire\n\"en forme de spirale\".{05}{05}{05}"
+  },
+  {
+   "i": 204,
+   "src": "48b48a95",
+   "fr": "La déflation ?{05}{05}{05}"
+  },
+  {
+   "i": 205,
+   "src": "12ba789b",
+   "fr": "Bravo, on reconnaît une\nélève de l'{1B}C9Académie{1B}C1{1B}h0001.{05}{05}{05}"
+  },
+  {
+   "i": 206,
+   "src": "c0c1d942",
+   "fr": "Tiens.\nPrix de ton bon travail.{05}{05}{05}"
+  },
+  {
+   "i": 207,
+   "src": "3ebe1785",
+   "fr": "Reçu : lunettes à monture\nplastique (bleues).{05}{05}{05}"
+  },
+  {
+   "i": 208,
+   "src": "be49e8ea",
+   "fr": "À porter à l'{1B}C9Armoire{1B}C6{1B}h0288\ndu boudoir.{05}{05}{05}"
+  },
+  {
+   "i": 209,
+   "src": "ba954dc0",
+   "fr": "L'incubation, non ?{05}{05}{05}"
+  },
+  {
+   "i": 210,
+   "src": "c2019722",
+   "fr": "Non. Ça vient des mots\n\"culture\" ou\n\"couver\".{05}{05}{05}"
+  },
+  {
+   "i": 211,
+   "src": "bb5252dc",
+   "fr": "En affaires, c'est aider les\njeunes entreprises avec des\nconseils de gestion.{05}{05}{05}"
+  },
+  {
+   "i": 212,
+   "src": "c458811d",
+   "fr": "Belle discussion avec Jin.{05}{05}{05}"
+  },
+  {
+   "i": 213,
+   "src": "1a25badb",
+   "fr": "Cerner tôt les {1B}C9besoins{1B}C1{1B}h0261\nde tes clientes.{05}{05}{05}"
+  },
+  {
+   "i": 214,
+   "src": "bf34c804",
+   "fr": "Au bon moment,\ntiens une foire.{05}{05}{05}"
+  },
+  {
+   "i": 215,
+   "src": "4382dd6a",
+   "fr": "Avec la {1B}C9Promotion{1B}C6{1B}h0071,\ntu peux choisir\n\"Tenir une foire\".{05}{05}{05}"
+  },
+  {
+   "i": 216,
+   "src": "1e5accde",
+   "fr": "La foire a lieu\nune fois par an.{05}{05}{05}"
+  },
+  {
+   "i": 217,
+   "src": "25c4d38a",
+   "fr": "Esprit +2 !{05}{05}{05}"
+  },
+  {
+   "i": 218,
+   "src": "a3ba76b6",
+   "fr": "Oh, %s,\nJe peux ?{05}{05}{05}"
+  },
+  {
+   "i": 219,
+   "src": "0d124676",
+   "fr": "Ferme les yeux.{05}{05}{05}"
+  },
+  {
+   "i": 220,
+   "src": "0202e097",
+   "fr": "Hein... ? Bon...{05}{05}{05}"
+  },
+  {
+   "i": 221,
+   "src": "e313664a",
+   "fr": "Oui, comme ça,\ndoucement...{05}{05}{05}"
+  },
+  {
+   "i": 222,
+   "src": "d0778a89",
+   "fr": "Voilà.\nTu avais un cil\nsur la paupière.{05}{05}{05}"
+  },
+  {
+   "i": 223,
+   "src": "b370e1e5",
+   "fr": "Non, en public !{05}{05}{05}"
+  },
+  {
+   "i": 224,
+   "src": "a8740afa",
+   "fr": "Hein ?{05}{05}{05}"
+  },
+  {
+   "i": 225,
+   "src": "db23b224",
+   "fr": "...Haha, non, %s.\nTu as un cil sur\nla paupière.{05}{05}{05}"
+  },
+  {
+   "i": 226,
+   "src": "1e37536d",
+   "fr": "...J'ai fait battre\nton cœur ?{05}{05}{05}"
+  },
+  {
+   "i": 227,
+   "src": "efc8406c",
+   "fr": "Tu rougis, trop\nmignonne, %s.{05}{05}{05}"
+  },
+  {
+   "i": 228,
+   "src": "6810e63a",
+   "fr": "Pas en public, les\nbaisers attendront.{05}{05}{05}"
+  },
+  {
+   "i": 229,
+   "src": "63e6b350",
+   "fr": "Garde ce frisson\npour plus tard.{05}{05}{05}"
+  },
+  {
+   "i": 230,
+   "src": "ff24c55f",
+   "fr": "Un moment tendre\nen couple avec Jin.{05}{05}{05}"
+  },
+  {
+   "i": 231,
+   "src": "c96e6d96",
+   "fr": "Quand on aura le temps,\nun voyage avec tous, ce\nserait bien. Où irais-tu ?{05}{05}{05}"
+  },
+  {
+   "i": 232,
+   "src": "3e4cece4",
+   "fr": "À l'étranger !{05}{05}{05}"
+  },
+  {
+   "i": 233,
+   "src": "ad0e9345",
+   "fr": "Ouais, une croisière avec des\namis, ou le repos dans une\nstation d'été.{05}{05}{05}"
+  },
+  {
+   "i": 234,
+   "src": "cf87121a",
+   "fr": "Des sources ici.{05}{05}{05}"
+  },
+  {
+   "i": 235,
+   "src": "a5fafb42",
+   "fr": "Le bain en cyprès de la villa\ndes Morimiya est super.\nOn y tient à six ou sept.{05}{05}{05}"
+  },
+  {
+   "i": 236,
+   "src": "f6fd736b",
+   "fr": "Tous dans une\nvieille auberge ?{05}{05}{05}"
+  },
+  {
+   "i": 237,
+   "src": "15b1bc5d",
+   "fr": "Rien que nous deux...{05}{05}{05}"
+  },
+  {
+   "i": 238,
+   "src": "342e0301",
+   "fr": "...Vraiment, %s ?\nÇa me touche.{05}{05}{05}"
+  },
+  {
+   "i": 239,
+   "src": "f611cc37",
+   "fr": "Mais une jeune fille ne\ndevrait pas dire ça\navant le mariage.{05}{05}{05}"
+  },
+  {
+   "i": 240,
+   "src": "2c1f5aa2",
+   "fr": "Un moment heureux\nà rêvasser.{05}{05}{05}"
+  },
+  {
+   "i": 241,
+   "src": "45c2b575",
+   "fr": "Se ressourcer fait du bien...\nQue fais-tu de tes jours\nde repos, %s ?{05}{05}{05}"
+  },
+  {
+   "i": 242,
+   "src": "e39631ee",
+   "fr": "Je fais de la muscu et\nje transpire un bon coup.{05}{05}{05}"
+  },
+  {
+   "i": 243,
+   "src": "dd33138c",
+   "fr": "Je joue aussi au\ngolf, pour le job.{05}{05}{05}"
+  },
+  {
+   "i": 244,
+   "src": "84d96cf9",
+   "fr": "Loisir sain, super.{05}{05}{05}"
+  },
+  {
+   "i": 245,
+   "src": "28f2e348",
+   "fr": "J'aime bouger.{05}{05}{05}"
+  },
+  {
+   "i": 246,
+   "src": "0574ff44",
+   "fr": "Le golf te\ndirait, %s ?\nUne partie ?{05}{05}{05}"
+  },
+  {
+   "i": 247,
+   "src": "f98dbd2f",
+   "fr": "Musclé, hein ?{05}{05}{05}"
+  },
+  {
+   "i": 248,
+   "src": "9d738da4",
+   "fr": "Dur de m'imaginer\nen costume ?{05}{05}{05}"
+  },
+  {
+   "i": 249,
+   "src": "632520e1",
+   "fr": "Mais le sport est parfait\ncontre le stress.{05}{05}{05}"
+  },
+  {
+   "i": 250,
+   "src": "c458811d",
+   "fr": "Belle discussion avec Jin.{05}{05}{05}"
+  }
+ ]
+}

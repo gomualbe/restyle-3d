@@ -1,0 +1,11357 @@
+{
+ "file": "itemdata.bin",
+ "fields": [
+  {
+   "off": 4,
+   "len": 33,
+   "src": "0e79f061",
+   "es": "Manga larga cuello en U"
+  },
+  {
+   "off": 44,
+   "len": 33,
+   "src": "0e79f061",
+   "es": "Manga larga cuello en U"
+  },
+  {
+   "off": 84,
+   "len": 33,
+   "src": "0e79f061",
+   "es": "Manga larga cuello en U"
+  },
+  {
+   "off": 124,
+   "len": 33,
+   "src": "0e79f061",
+   "es": "Manga larga cuello en U"
+  },
+  {
+   "off": 164,
+   "len": 33,
+   "src": "0e79f061",
+   "es": "Manga larga cuello en U"
+  },
+  {
+   "off": 204,
+   "len": 33,
+   "src": "4a7540a4",
+   "es": "Manga larga print collar"
+  },
+  {
+   "off": 244,
+   "len": 33,
+   "src": "4a7540a4",
+   "es": "Manga larga print collar"
+  },
+  {
+   "off": 284,
+   "len": 33,
+   "src": "4a7540a4",
+   "es": "Manga larga print collar"
+  },
+  {
+   "off": 324,
+   "len": 33,
+   "src": "faae0168",
+   "es": "Manga larga con letras"
+  },
+  {
+   "off": 364,
+   "len": 33,
+   "src": "faae0168",
+   "es": "Manga larga con letras"
+  },
+  {
+   "off": 404,
+   "len": 33,
+   "src": "faae0168",
+   "es": "Manga larga con letras"
+  },
+  {
+   "off": 444,
+   "len": 33,
+   "src": "fcb4b377",
+   "es": "Manga larga en U floral"
+  },
+  {
+   "off": 484,
+   "len": 33,
+   "src": "fcb4b377",
+   "es": "Manga larga en U floral"
+  },
+  {
+   "off": 524,
+   "len": 33,
+   "src": "fcb4b377",
+   "es": "Manga larga en U floral"
+  },
+  {
+   "off": 564,
+   "len": 33,
+   "src": "8013a6db",
+   "es": "Camiseta básica en U"
+  },
+  {
+   "off": 604,
+   "len": 33,
+   "src": "8013a6db",
+   "es": "Camiseta básica en U"
+  },
+  {
+   "off": 644,
+   "len": 33,
+   "src": "8013a6db",
+   "es": "Camiseta básica en U"
+  },
+  {
+   "off": 684,
+   "len": 33,
+   "src": "8013a6db",
+   "es": "Camiseta básica en U"
+  },
+  {
+   "off": 724,
+   "len": 33,
+   "src": "8013a6db",
+   "es": "Camiseta básica en U"
+  },
+  {
+   "off": 764,
+   "len": 33,
+   "src": "8013a6db",
+   "es": "Camiseta básica en U"
+  },
+  {
+   "off": 804,
+   "len": 33,
+   "src": "7bc07b0f",
+   "es": "Camiseta de estrellas"
+  },
+  {
+   "off": 844,
+   "len": 33,
+   "src": "7bc07b0f",
+   "es": "Camiseta de estrellas"
+  },
+  {
+   "off": 884,
+   "len": 33,
+   "src": "7bc07b0f",
+   "es": "Camiseta de estrellas"
+  },
+  {
+   "off": 924,
+   "len": 33,
+   "src": "1e8f438f",
+   "es": "Camiseta de personaje"
+  },
+  {
+   "off": 964,
+   "len": 33,
+   "src": "1e8f438f",
+   "es": "Camiseta de personaje"
+  },
+  {
+   "off": 1004,
+   "len": 33,
+   "src": "1e8f438f",
+   "es": "Camiseta de personaje"
+  },
+  {
+   "off": 1044,
+   "len": 33,
+   "src": "a49cd4c8",
+   "es": "Camiseta pintada"
+  },
+  {
+   "off": 1084,
+   "len": 33,
+   "src": "a49cd4c8",
+   "es": "Camiseta pintada"
+  },
+  {
+   "off": 1124,
+   "len": 33,
+   "src": "a49cd4c8",
+   "es": "Camiseta pintada"
+  },
+  {
+   "off": 1164,
+   "len": 33,
+   "src": "e932481d",
+   "es": "Camiseta de lentejuelas"
+  },
+  {
+   "off": 1204,
+   "len": 33,
+   "src": "e932481d",
+   "es": "Camiseta de lentejuelas"
+  },
+  {
+   "off": 1244,
+   "len": 33,
+   "src": "e932481d",
+   "es": "Camiseta de lentejuelas"
+  },
+  {
+   "off": 1284,
+   "len": 33,
+   "src": "2309775d",
+   "es": "Top de angora"
+  },
+  {
+   "off": 1324,
+   "len": 33,
+   "src": "2309775d",
+   "es": "Top de angora"
+  },
+  {
+   "off": 1364,
+   "len": 33,
+   "src": "2309775d",
+   "es": "Top de angora"
+  },
+  {
+   "off": 1404,
+   "len": 33,
+   "src": "f0c6685e",
+   "es": "Camiseta flor grande"
+  },
+  {
+   "off": 1444,
+   "len": 33,
+   "src": "f0c6685e",
+   "es": "Camiseta flor grande"
+  },
+  {
+   "off": 1484,
+   "len": 33,
+   "src": "bc990a3a",
+   "es": "Camiseta básica de pico"
+  },
+  {
+   "off": 1524,
+   "len": 33,
+   "src": "bc990a3a",
+   "es": "Camiseta básica de pico"
+  },
+  {
+   "off": 1564,
+   "len": 33,
+   "src": "bc990a3a",
+   "es": "Camiseta básica de pico"
+  },
+  {
+   "off": 1604,
+   "len": 33,
+   "src": "bc990a3a",
+   "es": "Camiseta básica de pico"
+  },
+  {
+   "off": 1644,
+   "len": 33,
+   "src": "bc990a3a",
+   "es": "Camiseta básica de pico"
+  },
+  {
+   "off": 1684,
+   "len": 33,
+   "src": "99563627",
+   "es": "Camiseta acuarela"
+  },
+  {
+   "off": 1724,
+   "len": 33,
+   "src": "99563627",
+   "es": "Camiseta acuarela"
+  },
+  {
+   "off": 1764,
+   "len": 33,
+   "src": "99563627",
+   "es": "Camiseta acuarela"
+  },
+  {
+   "off": 1804,
+   "len": 33,
+   "src": "03323fc6",
+   "es": "Camiseta rayas y lazo"
+  },
+  {
+   "off": 1844,
+   "len": 33,
+   "src": "03323fc6",
+   "es": "Camiseta rayas y lazo"
+  },
+  {
+   "off": 1884,
+   "len": 33,
+   "src": "03323fc6",
+   "es": "Camiseta rayas y lazo"
+  },
+  {
+   "off": 1924,
+   "len": 33,
+   "src": "27c7e8cb",
+   "es": "Cuello alto sin mangas"
+  },
+  {
+   "off": 1964,
+   "len": 33,
+   "src": "27c7e8cb",
+   "es": "Cuello alto sin mangas"
+  },
+  {
+   "off": 2004,
+   "len": 33,
+   "src": "27c7e8cb",
+   "es": "Cuello alto sin mangas"
+  },
+  {
+   "off": 2044,
+   "len": 33,
+   "src": "27c7e8cb",
+   "es": "Cuello alto sin mangas"
+  },
+  {
+   "off": 2084,
+   "len": 33,
+   "src": "27c7e8cb",
+   "es": "Cuello alto sin mangas"
+  },
+  {
+   "off": 2124,
+   "len": 33,
+   "src": "f6d03b58",
+   "es": "Punto alto sin mangas"
+  },
+  {
+   "off": 2164,
+   "len": 33,
+   "src": "f6d03b58",
+   "es": "Punto alto sin mangas"
+  },
+  {
+   "off": 2204,
+   "len": 33,
+   "src": "f6d03b58",
+   "es": "Punto alto sin mangas"
+  },
+  {
+   "off": 2244,
+   "len": 33,
+   "src": "1e6d0c32",
+   "es": "Cuello alto con cuentas"
+  },
+  {
+   "off": 2284,
+   "len": 33,
+   "src": "1e6d0c32",
+   "es": "Cuello alto con cuentas"
+  },
+  {
+   "off": 2324,
+   "len": 33,
+   "src": "1e6d0c32",
+   "es": "Cuello alto con cuentas"
+  },
+  {
+   "off": 2364,
+   "len": 33,
+   "src": "8da67149",
+   "es": "Cuello alto étnico"
+  },
+  {
+   "off": 2404,
+   "len": 33,
+   "src": "8da67149",
+   "es": "Cuello alto étnico"
+  },
+  {
+   "off": 2444,
+   "len": 33,
+   "src": "8da67149",
+   "es": "Cuello alto étnico"
+  },
+  {
+   "off": 2484,
+   "len": 33,
+   "src": "2e88b75f",
+   "es": "Interior cuello alto"
+  },
+  {
+   "off": 2524,
+   "len": 33,
+   "src": "2e88b75f",
+   "es": "Interior cuello alto"
+  },
+  {
+   "off": 2564,
+   "len": 33,
+   "src": "2e88b75f",
+   "es": "Interior cuello alto"
+  },
+  {
+   "off": 2604,
+   "len": 33,
+   "src": "2e88b75f",
+   "es": "Interior cuello alto"
+  },
+  {
+   "off": 2644,
+   "len": 33,
+   "src": "2e88b75f",
+   "es": "Interior cuello alto"
+  },
+  {
+   "off": 2684,
+   "len": 33,
+   "src": "2004bf10",
+   "es": "Manga larga cuello barco"
+  },
+  {
+   "off": 2724,
+   "len": 33,
+   "src": "2004bf10",
+   "es": "Manga larga cuello barco"
+  },
+  {
+   "off": 2764,
+   "len": 33,
+   "src": "2004bf10",
+   "es": "Manga larga cuello barco"
+  },
+  {
+   "off": 2804,
+   "len": 33,
+   "src": "2623cd25",
+   "es": "Cuello barco étnico"
+  },
+  {
+   "off": 2844,
+   "len": 33,
+   "src": "2623cd25",
+   "es": "Cuello barco étnico"
+  },
+  {
+   "off": 2884,
+   "len": 33,
+   "src": "1a0ccf30",
+   "es": "Camiseta cuello barco"
+  },
+  {
+   "off": 2924,
+   "len": 33,
+   "src": "1a0ccf30",
+   "es": "Camiseta cuello barco"
+  },
+  {
+   "off": 2964,
+   "len": 33,
+   "src": "1a0ccf30",
+   "es": "Camiseta cuello barco"
+  },
+  {
+   "off": 3004,
+   "len": 33,
+   "src": "1a0ccf30",
+   "es": "Camiseta cuello barco"
+  },
+  {
+   "off": 3044,
+   "len": 33,
+   "src": "1a0ccf30",
+   "es": "Camiseta cuello barco"
+  },
+  {
+   "off": 3084,
+   "len": 33,
+   "src": "ebdc670f",
+   "es": "Rayas manga 3/4"
+  },
+  {
+   "off": 3124,
+   "len": 33,
+   "src": "ebdc670f",
+   "es": "Rayas manga 3/4"
+  },
+  {
+   "off": 3164,
+   "len": 33,
+   "src": "ebdc670f",
+   "es": "Rayas manga 3/4"
+  },
+  {
+   "off": 3204,
+   "len": 33,
+   "src": "a16b439c",
+   "es": "Letras manga 3/4"
+  },
+  {
+   "off": 3244,
+   "len": 33,
+   "src": "a16b439c",
+   "es": "Letras manga 3/4"
+  },
+  {
+   "off": 3284,
+   "len": 33,
+   "src": "a16b439c",
+   "es": "Letras manga 3/4"
+  },
+  {
+   "off": 3324,
+   "len": 33,
+   "src": "a6367d23",
+   "es": "U profunda manga larga"
+  },
+  {
+   "off": 3364,
+   "len": 33,
+   "src": "a6367d23",
+   "es": "U profunda manga larga"
+  },
+  {
+   "off": 3404,
+   "len": 33,
+   "src": "a6367d23",
+   "es": "U profunda manga larga"
+  },
+  {
+   "off": 3444,
+   "len": 33,
+   "src": "a6367d23",
+   "es": "U profunda manga larga"
+  },
+  {
+   "off": 3484,
+   "len": 33,
+   "src": "a6367d23",
+   "es": "U profunda manga larga"
+  },
+  {
+   "off": 3524,
+   "len": 33,
+   "src": "e2ad578e",
+   "es": "Manga larga raya fina"
+  },
+  {
+   "off": 3564,
+   "len": 33,
+   "src": "e2ad578e",
+   "es": "Manga larga raya fina"
+  },
+  {
+   "off": 3604,
+   "len": 33,
+   "src": "e2ad578e",
+   "es": "Manga larga raya fina"
+  },
+  {
+   "off": 3644,
+   "len": 33,
+   "src": "e1b78465",
+   "es": "Camiseta vintage"
+  },
+  {
+   "off": 3684,
+   "len": 33,
+   "src": "e1b78465",
+   "es": "Camiseta vintage"
+  },
+  {
+   "off": 3724,
+   "len": 33,
+   "src": "e1b78465",
+   "es": "Camiseta vintage"
+  },
+  {
+   "off": 3764,
+   "len": 33,
+   "src": "2b68cf7a",
+   "es": "Camiseta de leopardo"
+  },
+  {
+   "off": 3804,
+   "len": 33,
+   "src": "2b68cf7a",
+   "es": "Camiseta de leopardo"
+  },
+  {
+   "off": 3844,
+   "len": 33,
+   "src": "2b68cf7a",
+   "es": "Camiseta de leopardo"
+  },
+  {
+   "off": 3884,
+   "len": 33,
+   "src": "04dc7703",
+   "es": "Top de tirantes clásico"
+  },
+  {
+   "off": 3924,
+   "len": 33,
+   "src": "04dc7703",
+   "es": "Top de tirantes clásico"
+  },
+  {
+   "off": 3964,
+   "len": 33,
+   "src": "04dc7703",
+   "es": "Top de tirantes clásico"
+  },
+  {
+   "off": 4004,
+   "len": 33,
+   "src": "04dc7703",
+   "es": "Top de tirantes clásico"
+  },
+  {
+   "off": 4044,
+   "len": 33,
+   "src": "04dc7703",
+   "es": "Top de tirantes clásico"
+  },
+  {
+   "off": 4084,
+   "len": 33,
+   "src": "f2ac9875",
+   "es": "Tirantes de encaje"
+  },
+  {
+   "off": 4124,
+   "len": 33,
+   "src": "f2ac9875",
+   "es": "Tirantes de encaje"
+  },
+  {
+   "off": 4164,
+   "len": 33,
+   "src": "f2ac9875",
+   "es": "Tirantes de encaje"
+  },
+  {
+   "off": 4204,
+   "len": 33,
+   "src": "f2ac9875",
+   "es": "Tirantes de encaje"
+  },
+  {
+   "off": 4244,
+   "len": 33,
+   "src": "f2ac9875",
+   "es": "Tirantes de encaje"
+  },
+  {
+   "off": 4284,
+   "len": 33,
+   "src": "bb53d1d2",
+   "es": "Tirantes florecitas"
+  },
+  {
+   "off": 4324,
+   "len": 33,
+   "src": "bb53d1d2",
+   "es": "Tirantes florecitas"
+  },
+  {
+   "off": 4364,
+   "len": 33,
+   "src": "bb53d1d2",
+   "es": "Tirantes florecitas"
+  },
+  {
+   "off": 4404,
+   "len": 33,
+   "src": "fb3aabad",
+   "es": "Tirantes de rejilla"
+  },
+  {
+   "off": 4444,
+   "len": 33,
+   "src": "fb3aabad",
+   "es": "Tirantes de rejilla"
+  },
+  {
+   "off": 4484,
+   "len": 33,
+   "src": "fb3aabad",
+   "es": "Tirantes de rejilla"
+  },
+  {
+   "off": 4524,
+   "len": 33,
+   "src": "27a35646",
+   "es": "Tirantes de lentejuelas"
+  },
+  {
+   "off": 4564,
+   "len": 33,
+   "src": "27a35646",
+   "es": "Tirantes de lentejuelas"
+  },
+  {
+   "off": 4604,
+   "len": 33,
+   "src": "27a35646",
+   "es": "Tirantes de lentejuelas"
+  },
+  {
+   "off": 4644,
+   "len": 33,
+   "src": "45286afb",
+   "es": "Tirantes cuello de pico"
+  },
+  {
+   "off": 4684,
+   "len": 33,
+   "src": "45286afb",
+   "es": "Tirantes cuello de pico"
+  },
+  {
+   "off": 4724,
+   "len": 33,
+   "src": "45286afb",
+   "es": "Tirantes cuello de pico"
+  },
+  {
+   "off": 4764,
+   "len": 33,
+   "src": "45286afb",
+   "es": "Tirantes cuello de pico"
+  },
+  {
+   "off": 4804,
+   "len": 33,
+   "src": "45286afb",
+   "es": "Tirantes cuello de pico"
+  },
+  {
+   "off": 4844,
+   "len": 33,
+   "src": "007272cc",
+   "es": "Tirantes con strass"
+  },
+  {
+   "off": 4884,
+   "len": 33,
+   "src": "007272cc",
+   "es": "Tirantes con strass"
+  },
+  {
+   "off": 4924,
+   "len": 33,
+   "src": "007272cc",
+   "es": "Tirantes con strass"
+  },
+  {
+   "off": 4964,
+   "len": 33,
+   "src": "605057ee",
+   "es": "Tirantes paisley color"
+  },
+  {
+   "off": 5004,
+   "len": 33,
+   "src": "605057ee",
+   "es": "Tirantes paisley color"
+  },
+  {
+   "off": 5044,
+   "len": 33,
+   "src": "605057ee",
+   "es": "Tirantes paisley color"
+  },
+  {
+   "off": 5084,
+   "len": 33,
+   "src": "77466146",
+   "es": "Tirantes denim cordones"
+  },
+  {
+   "off": 5124,
+   "len": 33,
+   "src": "77466146",
+   "es": "Tirantes denim cordones"
+  },
+  {
+   "off": 5164,
+   "len": 33,
+   "src": "77466146",
+   "es": "Tirantes denim cordones"
+  },
+  {
+   "off": 5204,
+   "len": 33,
+   "src": "9bbe91d6",
+   "es": "Tirantes gasa y volantes"
+  },
+  {
+   "off": 5244,
+   "len": 33,
+   "src": "9bbe91d6",
+   "es": "Tirantes gasa y volantes"
+  },
+  {
+   "off": 5284,
+   "len": 33,
+   "src": "9bbe91d6",
+   "es": "Tirantes gasa y volantes"
+  },
+  {
+   "off": 5324,
+   "len": 33,
+   "src": "95ead4c1",
+   "es": "Tirantes estilo corsé"
+  },
+  {
+   "off": 5364,
+   "len": 33,
+   "src": "95ead4c1",
+   "es": "Tirantes estilo corsé"
+  },
+  {
+   "off": 5404,
+   "len": 33,
+   "src": "95ead4c1",
+   "es": "Tirantes estilo corsé"
+  },
+  {
+   "off": 5444,
+   "len": 33,
+   "src": "c3c9f463",
+   "es": "Top cuello halter"
+  },
+  {
+   "off": 5484,
+   "len": 33,
+   "src": "c3c9f463",
+   "es": "Top cuello halter"
+  },
+  {
+   "off": 5524,
+   "len": 33,
+   "src": "c3c9f463",
+   "es": "Top cuello halter"
+  },
+  {
+   "off": 5564,
+   "len": 33,
+   "src": "c3c9f463",
+   "es": "Top cuello halter"
+  },
+  {
+   "off": 5604,
+   "len": 33,
+   "src": "c3c9f463",
+   "es": "Top cuello halter"
+  },
+  {
+   "off": 5644,
+   "len": 33,
+   "src": "200952c5",
+   "es": "Halter geométrico"
+  },
+  {
+   "off": 5684,
+   "len": 33,
+   "src": "200952c5",
+   "es": "Halter geométrico"
+  },
+  {
+   "off": 5724,
+   "len": 33,
+   "src": "200952c5",
+   "es": "Halter geométrico"
+  },
+  {
+   "off": 5764,
+   "len": 33,
+   "src": "71d864a8",
+   "es": "Tirantes con cuentas"
+  },
+  {
+   "off": 5804,
+   "len": 33,
+   "src": "71d864a8",
+   "es": "Tirantes con cuentas"
+  },
+  {
+   "off": 5844,
+   "len": 33,
+   "src": "71d864a8",
+   "es": "Tirantes con cuentas"
+  },
+  {
+   "off": 5884,
+   "len": 33,
+   "src": "087e7978",
+   "es": "Halter étnico"
+  },
+  {
+   "off": 5924,
+   "len": 33,
+   "src": "087e7978",
+   "es": "Halter étnico"
+  },
+  {
+   "off": 5964,
+   "len": 33,
+   "src": "087e7978",
+   "es": "Halter étnico"
+  },
+  {
+   "off": 6004,
+   "len": 33,
+   "src": "be87ba82",
+   "es": "Halter animal print"
+  },
+  {
+   "off": 6044,
+   "len": 33,
+   "src": "be87ba82",
+   "es": "Halter animal print"
+  },
+  {
+   "off": 6084,
+   "len": 33,
+   "src": "be87ba82",
+   "es": "Halter animal print"
+  },
+  {
+   "off": 6124,
+   "len": 33,
+   "src": "c7d8e81e",
+   "es": "Camisa cuello clásico"
+  },
+  {
+   "off": 6164,
+   "len": 33,
+   "src": "c7d8e81e",
+   "es": "Camisa cuello clásico"
+  },
+  {
+   "off": 6204,
+   "len": 33,
+   "src": "c7d8e81e",
+   "es": "Camisa cuello clásico"
+  },
+  {
+   "off": 6244,
+   "len": 33,
+   "src": "c7d8e81e",
+   "es": "Camisa cuello clásico"
+  },
+  {
+   "off": 6284,
+   "len": 33,
+   "src": "c7d8e81e",
+   "es": "Camisa cuello clásico"
+  },
+  {
+   "off": 6324,
+   "len": 33,
+   "src": "7c733b0c",
+   "es": "Camisa de rayas"
+  },
+  {
+   "off": 6364,
+   "len": 33,
+   "src": "3a770da8",
+   "es": "Camisa rayas y volantes"
+  },
+  {
+   "off": 6404,
+   "len": 33,
+   "src": "3a770da8",
+   "es": "Camisa rayas y volantes"
+  },
+  {
+   "off": 6444,
+   "len": 33,
+   "src": "3a770da8",
+   "es": "Camisa rayas y volantes"
+  },
+  {
+   "off": 6484,
+   "len": 33,
+   "src": "8de187e9",
+   "es": "Camisa de cuadros"
+  },
+  {
+   "off": 6524,
+   "len": 33,
+   "src": "8de187e9",
+   "es": "Camisa de cuadros"
+  },
+  {
+   "off": 6564,
+   "len": 33,
+   "src": "8de187e9",
+   "es": "Camisa de cuadros"
+  },
+  {
+   "off": 6604,
+   "len": 33,
+   "src": "dfeaf440",
+   "es": "Camisa corta básica"
+  },
+  {
+   "off": 6644,
+   "len": 33,
+   "src": "dfeaf440",
+   "es": "Camisa corta básica"
+  },
+  {
+   "off": 6684,
+   "len": 33,
+   "src": "dfeaf440",
+   "es": "Camisa corta básica"
+  },
+  {
+   "off": 6724,
+   "len": 33,
+   "src": "cb494f78",
+   "es": "Camisa corta volantes"
+  },
+  {
+   "off": 6764,
+   "len": 33,
+   "src": "cb494f78",
+   "es": "Camisa corta volantes"
+  },
+  {
+   "off": 6804,
+   "len": 33,
+   "src": "cb494f78",
+   "es": "Camisa corta volantes"
+  },
+  {
+   "off": 6844,
+   "len": 33,
+   "src": "39a81c70",
+   "es": "Camisa corta de playa"
+  },
+  {
+   "off": 6884,
+   "len": 33,
+   "src": "39a81c70",
+   "es": "Camisa corta de playa"
+  },
+  {
+   "off": 6924,
+   "len": 33,
+   "src": "39a81c70",
+   "es": "Camisa corta de playa"
+  },
+  {
+   "off": 6964,
+   "len": 33,
+   "src": "e29a2ace",
+   "es": "Polo básico"
+  },
+  {
+   "off": 7004,
+   "len": 33,
+   "src": "e29a2ace",
+   "es": "Polo básico"
+  },
+  {
+   "off": 7044,
+   "len": 33,
+   "src": "e29a2ace",
+   "es": "Polo básico"
+  },
+  {
+   "off": 7084,
+   "len": 33,
+   "src": "e29a2ace",
+   "es": "Polo básico"
+  },
+  {
+   "off": 7124,
+   "len": 33,
+   "src": "e29a2ace",
+   "es": "Polo básico"
+  },
+  {
+   "off": 7164,
+   "len": 33,
+   "src": "642779b7",
+   "es": "Sin mangas básica"
+  },
+  {
+   "off": 7204,
+   "len": 33,
+   "src": "642779b7",
+   "es": "Sin mangas básica"
+  },
+  {
+   "off": 7244,
+   "len": 33,
+   "src": "642779b7",
+   "es": "Sin mangas básica"
+  },
+  {
+   "off": 7284,
+   "len": 33,
+   "src": "642779b7",
+   "es": "Sin mangas básica"
+  },
+  {
+   "off": 7324,
+   "len": 33,
+   "src": "642779b7",
+   "es": "Sin mangas básica"
+  },
+  {
+   "off": 7364,
+   "len": 33,
+   "src": "642779b7",
+   "es": "Sin mangas básica"
+  },
+  {
+   "off": 7404,
+   "len": 33,
+   "src": "130155d5",
+   "es": "Sin mangas de rayas"
+  },
+  {
+   "off": 7444,
+   "len": 33,
+   "src": "130155d5",
+   "es": "Sin mangas de rayas"
+  },
+  {
+   "off": 7484,
+   "len": 33,
+   "src": "130155d5",
+   "es": "Sin mangas de rayas"
+  },
+  {
+   "off": 7524,
+   "len": 33,
+   "src": "c2fec52e",
+   "es": "Sin mangas rayas encaje"
+  },
+  {
+   "off": 7564,
+   "len": 33,
+   "src": "c2fec52e",
+   "es": "Sin mangas rayas encaje"
+  },
+  {
+   "off": 7604,
+   "len": 33,
+   "src": "c2fec52e",
+   "es": "Sin mangas rayas encaje"
+  },
+  {
+   "off": 7644,
+   "len": 33,
+   "src": "71663fbd",
+   "es": "Sin mangas lentejuelas"
+  },
+  {
+   "off": 7684,
+   "len": 33,
+   "src": "71663fbd",
+   "es": "Sin mangas lentejuelas"
+  },
+  {
+   "off": 7724,
+   "len": 33,
+   "src": "71663fbd",
+   "es": "Sin mangas lentejuelas"
+  },
+  {
+   "off": 7764,
+   "len": 33,
+   "src": "1f1e3f35",
+   "es": "Blusa básica manga larga"
+  },
+  {
+   "off": 7804,
+   "len": 33,
+   "src": "1f1e3f35",
+   "es": "Blusa básica manga larga"
+  },
+  {
+   "off": 7844,
+   "len": 33,
+   "src": "1f1e3f35",
+   "es": "Blusa básica manga larga"
+  },
+  {
+   "off": 7884,
+   "len": 33,
+   "src": "911f2271",
+   "es": "Blusa topos y volantes"
+  },
+  {
+   "off": 7924,
+   "len": 33,
+   "src": "911f2271",
+   "es": "Blusa topos y volantes"
+  },
+  {
+   "off": 7964,
+   "len": 33,
+   "src": "22d5e319",
+   "es": "Manga globo larga"
+  },
+  {
+   "off": 8004,
+   "len": 33,
+   "src": "22d5e319",
+   "es": "Manga globo larga"
+  },
+  {
+   "off": 8044,
+   "len": 33,
+   "src": "22d5e319",
+   "es": "Manga globo larga"
+  },
+  {
+   "off": 8084,
+   "len": 33,
+   "src": "22d5e319",
+   "es": "Manga globo larga"
+  },
+  {
+   "off": 8124,
+   "len": 33,
+   "src": "22d5e319",
+   "es": "Manga globo larga"
+  },
+  {
+   "off": 8164,
+   "len": 33,
+   "src": "9129b19f",
+   "es": "Globo larga de moda"
+  },
+  {
+   "off": 8204,
+   "len": 33,
+   "src": "9129b19f",
+   "es": "Globo larga de moda"
+  },
+  {
+   "off": 8244,
+   "len": 33,
+   "src": "9129b19f",
+   "es": "Globo larga de moda"
+  },
+  {
+   "off": 8284,
+   "len": 33,
+   "src": "ab91ac6d",
+   "es": "Blusa manga globo"
+  },
+  {
+   "off": 8324,
+   "len": 33,
+   "src": "ab91ac6d",
+   "es": "Blusa manga globo"
+  },
+  {
+   "off": 8364,
+   "len": 33,
+   "src": "ab91ac6d",
+   "es": "Blusa manga globo"
+  },
+  {
+   "off": 8404,
+   "len": 33,
+   "src": "ab91ac6d",
+   "es": "Blusa manga globo"
+  },
+  {
+   "off": 8444,
+   "len": 33,
+   "src": "ab91ac6d",
+   "es": "Blusa manga globo"
+  },
+  {
+   "off": 8484,
+   "len": 33,
+   "src": "ba6a3a96",
+   "es": "Manga globo con lacito"
+  },
+  {
+   "off": 8524,
+   "len": 33,
+   "src": "ba6a3a96",
+   "es": "Manga globo con lacito"
+  },
+  {
+   "off": 8564,
+   "len": 33,
+   "src": "ba6a3a96",
+   "es": "Manga globo con lacito"
+  },
+  {
+   "off": 8604,
+   "len": 33,
+   "src": "98fde3b9",
+   "es": "Manga globo florecitas"
+  },
+  {
+   "off": 8644,
+   "len": 33,
+   "src": "98fde3b9",
+   "es": "Manga globo florecitas"
+  },
+  {
+   "off": 8684,
+   "len": 33,
+   "src": "98fde3b9",
+   "es": "Manga globo florecitas"
+  },
+  {
+   "off": 8724,
+   "len": 33,
+   "src": "f3b78d24",
+   "es": "Manga globo de encaje"
+  },
+  {
+   "off": 8764,
+   "len": 33,
+   "src": "f3b78d24",
+   "es": "Manga globo de encaje"
+  },
+  {
+   "off": 8804,
+   "len": 33,
+   "src": "f3b78d24",
+   "es": "Manga globo de encaje"
+  },
+  {
+   "off": 8844,
+   "len": 33,
+   "src": "f9a359a4",
+   "es": "Top globo de gasa"
+  },
+  {
+   "off": 8884,
+   "len": 33,
+   "src": "f9a359a4",
+   "es": "Top globo de gasa"
+  },
+  {
+   "off": 8924,
+   "len": 33,
+   "src": "f9a359a4",
+   "es": "Top globo de gasa"
+  },
+  {
+   "off": 8964,
+   "len": 33,
+   "src": "f856cad3",
+   "es": "Bandeau básico"
+  },
+  {
+   "off": 9004,
+   "len": 33,
+   "src": "f856cad3",
+   "es": "Bandeau básico"
+  },
+  {
+   "off": 9044,
+   "len": 33,
+   "src": "f856cad3",
+   "es": "Bandeau básico"
+  },
+  {
+   "off": 9084,
+   "len": 33,
+   "src": "f856cad3",
+   "es": "Bandeau básico"
+  },
+  {
+   "off": 9124,
+   "len": 33,
+   "src": "f856cad3",
+   "es": "Bandeau básico"
+  },
+  {
+   "off": 9164,
+   "len": 33,
+   "src": "6ca3d5bd",
+   "es": "Bandeau de encaje"
+  },
+  {
+   "off": 9204,
+   "len": 33,
+   "src": "6ca3d5bd",
+   "es": "Bandeau de encaje"
+  },
+  {
+   "off": 9244,
+   "len": 33,
+   "src": "6ca3d5bd",
+   "es": "Bandeau de encaje"
+  },
+  {
+   "off": 9284,
+   "len": 33,
+   "src": "6bee786f",
+   "es": "Bandeau metalizado"
+  },
+  {
+   "off": 9324,
+   "len": 33,
+   "src": "6bee786f",
+   "es": "Bandeau metalizado"
+  },
+  {
+   "off": 9364,
+   "len": 33,
+   "src": "6bee786f",
+   "es": "Bandeau metalizado"
+  },
+  {
+   "off": 9404,
+   "len": 33,
+   "src": "da9b5ff3",
+   "es": "Bandeau femenino"
+  },
+  {
+   "off": 9444,
+   "len": 33,
+   "src": "da9b5ff3",
+   "es": "Bandeau femenino"
+  },
+  {
+   "off": 9484,
+   "len": 33,
+   "src": "da9b5ff3",
+   "es": "Bandeau femenino"
+  },
+  {
+   "off": 9524,
+   "len": 33,
+   "src": "19048b68",
+   "es": "Bandeau encaje bicolor"
+  },
+  {
+   "off": 9564,
+   "len": 33,
+   "src": "19048b68",
+   "es": "Bandeau encaje bicolor"
+  },
+  {
+   "off": 9604,
+   "len": 33,
+   "src": "19048b68",
+   "es": "Bandeau encaje bicolor"
+  },
+  {
+   "off": 9644,
+   "len": 33,
+   "src": "9b37e05d",
+   "es": "Bandeau encaje floral"
+  },
+  {
+   "off": 9684,
+   "len": 33,
+   "src": "9b37e05d",
+   "es": "Bandeau encaje floral"
+  },
+  {
+   "off": 9724,
+   "len": 33,
+   "src": "9b37e05d",
+   "es": "Bandeau encaje floral"
+  },
+  {
+   "off": 9764,
+   "len": 33,
+   "src": "0a4c44f5",
+   "es": "Bandeau de lentejuelas"
+  },
+  {
+   "off": 9804,
+   "len": 33,
+   "src": "0a4c44f5",
+   "es": "Bandeau de lentejuelas"
+  },
+  {
+   "off": 9844,
+   "len": 33,
+   "src": "0a4c44f5",
+   "es": "Bandeau de lentejuelas"
+  },
+  {
+   "off": 9884,
+   "len": 33,
+   "src": "317a2cbb",
+   "es": "Top sin hombros"
+  },
+  {
+   "off": 9924,
+   "len": 33,
+   "src": "317a2cbb",
+   "es": "Top sin hombros"
+  },
+  {
+   "off": 9964,
+   "len": 33,
+   "src": "317a2cbb",
+   "es": "Top sin hombros"
+  },
+  {
+   "off": 10004,
+   "len": 33,
+   "src": "317a2cbb",
+   "es": "Top sin hombros"
+  },
+  {
+   "off": 10044,
+   "len": 33,
+   "src": "317a2cbb",
+   "es": "Top sin hombros"
+  },
+  {
+   "off": 10084,
+   "len": 33,
+   "src": "546a8f19",
+   "es": "Camiseta estampada"
+  },
+  {
+   "off": 10124,
+   "len": 33,
+   "src": "546a8f19",
+   "es": "Camiseta estampada"
+  },
+  {
+   "off": 10164,
+   "len": 33,
+   "src": "546a8f19",
+   "es": "Camiseta estampada"
+  },
+  {
+   "off": 10204,
+   "len": 33,
+   "src": "b8b36347",
+   "es": "Sin hombros con letras"
+  },
+  {
+   "off": 10244,
+   "len": 33,
+   "src": "b8b36347",
+   "es": "Sin hombros con letras"
+  },
+  {
+   "off": 10284,
+   "len": 33,
+   "src": "b8b36347",
+   "es": "Sin hombros con letras"
+  },
+  {
+   "off": 10324,
+   "len": 33,
+   "src": "44038232",
+   "es": "Jersey sin hombros"
+  },
+  {
+   "off": 10364,
+   "len": 33,
+   "src": "44038232",
+   "es": "Jersey sin hombros"
+  },
+  {
+   "off": 10404,
+   "len": 33,
+   "src": "44038232",
+   "es": "Jersey sin hombros"
+  },
+  {
+   "off": 10444,
+   "len": 33,
+   "src": "4db2202d",
+   "es": "Top de cuentas"
+  },
+  {
+   "off": 10484,
+   "len": 33,
+   "src": "4db2202d",
+   "es": "Top de cuentas"
+  },
+  {
+   "off": 10524,
+   "len": 33,
+   "src": "4db2202d",
+   "es": "Top de cuentas"
+  },
+  {
+   "off": 10564,
+   "len": 33,
+   "src": "6ffd4a48",
+   "es": "Top bordado con cuentas"
+  },
+  {
+   "off": 10604,
+   "len": 33,
+   "src": "6ffd4a48",
+   "es": "Top bordado con cuentas"
+  },
+  {
+   "off": 10644,
+   "len": 33,
+   "src": "6ffd4a48",
+   "es": "Top bordado con cuentas"
+  },
+  {
+   "off": 10684,
+   "len": 33,
+   "src": "7553595e",
+   "es": "Top cruzado básico"
+  },
+  {
+   "off": 10724,
+   "len": 33,
+   "src": "7553595e",
+   "es": "Top cruzado básico"
+  },
+  {
+   "off": 10764,
+   "len": 33,
+   "src": "7553595e",
+   "es": "Top cruzado básico"
+  },
+  {
+   "off": 10804,
+   "len": 33,
+   "src": "7553595e",
+   "es": "Top cruzado básico"
+  },
+  {
+   "off": 10844,
+   "len": 33,
+   "src": "7553595e",
+   "es": "Top cruzado básico"
+  },
+  {
+   "off": 10884,
+   "len": 33,
+   "src": "b03b02e6",
+   "es": "Top cruzado étnico"
+  },
+  {
+   "off": 10924,
+   "len": 33,
+   "src": "b03b02e6",
+   "es": "Top cruzado étnico"
+  },
+  {
+   "off": 10964,
+   "len": 33,
+   "src": "b03b02e6",
+   "es": "Top cruzado étnico"
+  },
+  {
+   "off": 11004,
+   "len": 33,
+   "src": "b613dc49",
+   "es": "Top cruzado glamuroso"
+  },
+  {
+   "off": 11044,
+   "len": 33,
+   "src": "b613dc49",
+   "es": "Top cruzado glamuroso"
+  },
+  {
+   "off": 11084,
+   "len": 33,
+   "src": "b613dc49",
+   "es": "Top cruzado glamuroso"
+  },
+  {
+   "off": 11124,
+   "len": 33,
+   "src": "7026ccbf",
+   "es": "U profunda manga corta"
+  },
+  {
+   "off": 11164,
+   "len": 33,
+   "src": "7026ccbf",
+   "es": "U profunda manga corta"
+  },
+  {
+   "off": 11204,
+   "len": 33,
+   "src": "7026ccbf",
+   "es": "U profunda manga corta"
+  },
+  {
+   "off": 11244,
+   "len": 33,
+   "src": "7026ccbf",
+   "es": "U profunda manga corta"
+  },
+  {
+   "off": 11284,
+   "len": 33,
+   "src": "7026ccbf",
+   "es": "U profunda manga corta"
+  },
+  {
+   "off": 11324,
+   "len": 33,
+   "src": "a172f109",
+   "es": "Top en U de rayas"
+  },
+  {
+   "off": 11364,
+   "len": 33,
+   "src": "a172f109",
+   "es": "Top en U de rayas"
+  },
+  {
+   "off": 11404,
+   "len": 33,
+   "src": "a172f109",
+   "es": "Top en U de rayas"
+  },
+  {
+   "off": 11444,
+   "len": 33,
+   "src": "5d8fdc3b",
+   "es": "Top manga corta con lazo"
+  },
+  {
+   "off": 11484,
+   "len": 33,
+   "src": "5d8fdc3b",
+   "es": "Top manga corta con lazo"
+  },
+  {
+   "off": 11524,
+   "len": 33,
+   "src": "5d8fdc3b",
+   "es": "Top manga corta con lazo"
+  },
+  {
+   "off": 11564,
+   "len": 33,
+   "src": "f445c241",
+   "es": "Top en U todo encaje"
+  },
+  {
+   "off": 11604,
+   "len": 33,
+   "src": "f445c241",
+   "es": "Top en U todo encaje"
+  },
+  {
+   "off": 11644,
+   "len": 33,
+   "src": "f445c241",
+   "es": "Top en U todo encaje"
+  },
+  {
+   "off": 11684,
+   "len": 33,
+   "src": "aa45aa4c",
+   "es": "Cárdigan largo"
+  },
+  {
+   "off": 11724,
+   "len": 33,
+   "src": "aa45aa4c",
+   "es": "Cárdigan largo"
+  },
+  {
+   "off": 11764,
+   "len": 33,
+   "src": "aa45aa4c",
+   "es": "Cárdigan largo"
+  },
+  {
+   "off": 11804,
+   "len": 33,
+   "src": "aa45aa4c",
+   "es": "Cárdigan largo"
+  },
+  {
+   "off": 11844,
+   "len": 33,
+   "src": "aa45aa4c",
+   "es": "Cárdigan largo"
+  },
+  {
+   "off": 11884,
+   "len": 33,
+   "src": "aa45aa4c",
+   "es": "Cárdigan largo"
+  },
+  {
+   "off": 11924,
+   "len": 33,
+   "src": "b2c5b2c7",
+   "es": "Cárdigan asimétrico"
+  },
+  {
+   "off": 11964,
+   "len": 33,
+   "src": "b2c5b2c7",
+   "es": "Cárdigan asimétrico"
+  },
+  {
+   "off": 12004,
+   "len": 33,
+   "src": "b2c5b2c7",
+   "es": "Cárdigan asimétrico"
+  },
+  {
+   "off": 12044,
+   "len": 33,
+   "src": "4ee70799",
+   "es": "Cárdigan largo encaje"
+  },
+  {
+   "off": 12084,
+   "len": 33,
+   "src": "4ee70799",
+   "es": "Cárdigan largo encaje"
+  },
+  {
+   "off": 12124,
+   "len": 33,
+   "src": "4ee70799",
+   "es": "Cárdigan largo encaje"
+  },
+  {
+   "off": 12164,
+   "len": 33,
+   "src": "8cb7e2d2",
+   "es": "Cárdigan largo bordado"
+  },
+  {
+   "off": 12204,
+   "len": 33,
+   "src": "8cb7e2d2",
+   "es": "Cárdigan largo bordado"
+  },
+  {
+   "off": 12244,
+   "len": 33,
+   "src": "8cb7e2d2",
+   "es": "Cárdigan largo bordado"
+  },
+  {
+   "off": 12284,
+   "len": 33,
+   "src": "80c5a7b8",
+   "es": "Cárdigan geométrico"
+  },
+  {
+   "off": 12324,
+   "len": 33,
+   "src": "80c5a7b8",
+   "es": "Cárdigan geométrico"
+  },
+  {
+   "off": 12364,
+   "len": 33,
+   "src": "9cd67690",
+   "es": "Cárdigan cuello redondo"
+  },
+  {
+   "off": 12404,
+   "len": 33,
+   "src": "9cd67690",
+   "es": "Cárdigan cuello redondo"
+  },
+  {
+   "off": 12444,
+   "len": 33,
+   "src": "9cd67690",
+   "es": "Cárdigan cuello redondo"
+  },
+  {
+   "off": 12484,
+   "len": 33,
+   "src": "9cd67690",
+   "es": "Cárdigan cuello redondo"
+  },
+  {
+   "off": 12524,
+   "len": 33,
+   "src": "9cd67690",
+   "es": "Cárdigan cuello redondo"
+  },
+  {
+   "off": 12564,
+   "len": 33,
+   "src": "3d82d8c2",
+   "es": "Cárdigan redondo forrado"
+  },
+  {
+   "off": 12604,
+   "len": 33,
+   "src": "3d82d8c2",
+   "es": "Cárdigan redondo forrado"
+  },
+  {
+   "off": 12644,
+   "len": 33,
+   "src": "3d82d8c2",
+   "es": "Cárdigan redondo forrado"
+  },
+  {
+   "off": 12684,
+   "len": 33,
+   "src": "23e10e05",
+   "es": "Cárdigan con cuentas"
+  },
+  {
+   "off": 12724,
+   "len": 33,
+   "src": "23e10e05",
+   "es": "Cárdigan con cuentas"
+  },
+  {
+   "off": 12764,
+   "len": 33,
+   "src": "23e10e05",
+   "es": "Cárdigan con cuentas"
+  },
+  {
+   "off": 12804,
+   "len": 33,
+   "src": "887c60d3",
+   "es": "Cárdigan de lentejuelas"
+  },
+  {
+   "off": 12844,
+   "len": 33,
+   "src": "887c60d3",
+   "es": "Cárdigan de lentejuelas"
+  },
+  {
+   "off": 12884,
+   "len": 33,
+   "src": "887c60d3",
+   "es": "Cárdigan de lentejuelas"
+  },
+  {
+   "off": 12924,
+   "len": 33,
+   "src": "63d60ad9",
+   "es": "Cárdigan de pico"
+  },
+  {
+   "off": 12964,
+   "len": 33,
+   "src": "63d60ad9",
+   "es": "Cárdigan de pico"
+  },
+  {
+   "off": 13004,
+   "len": 33,
+   "src": "63d60ad9",
+   "es": "Cárdigan de pico"
+  },
+  {
+   "off": 13044,
+   "len": 33,
+   "src": "63d60ad9",
+   "es": "Cárdigan de pico"
+  },
+  {
+   "off": 13084,
+   "len": 33,
+   "src": "63d60ad9",
+   "es": "Cárdigan de pico"
+  },
+  {
+   "off": 13124,
+   "len": 33,
+   "src": "a5df52b5",
+   "es": "Cárdigan pico a rayas"
+  },
+  {
+   "off": 13164,
+   "len": 33,
+   "src": "a5df52b5",
+   "es": "Cárdigan pico a rayas"
+  },
+  {
+   "off": 13204,
+   "len": 33,
+   "src": "a5df52b5",
+   "es": "Cárdigan pico a rayas"
+  },
+  {
+   "off": 13244,
+   "len": 33,
+   "src": "b79538f3",
+   "es": "Cárdigan con strass"
+  },
+  {
+   "off": 13284,
+   "len": 33,
+   "src": "b79538f3",
+   "es": "Cárdigan con strass"
+  },
+  {
+   "off": 13324,
+   "len": 33,
+   "src": "b79538f3",
+   "es": "Cárdigan con strass"
+  },
+  {
+   "off": 13364,
+   "len": 33,
+   "src": "9b9c63e9",
+   "es": "Cárdigan con volantes"
+  },
+  {
+   "off": 13404,
+   "len": 33,
+   "src": "9b9c63e9",
+   "es": "Cárdigan con volantes"
+  },
+  {
+   "off": 13444,
+   "len": 33,
+   "src": "9b9c63e9",
+   "es": "Cárdigan con volantes"
+  },
+  {
+   "off": 13484,
+   "len": 33,
+   "src": "6cdfb5c6",
+   "es": "Cárdigan volantes print"
+  },
+  {
+   "off": 13524,
+   "len": 33,
+   "src": "6cdfb5c6",
+   "es": "Cárdigan volantes print"
+  },
+  {
+   "off": 13564,
+   "len": 33,
+   "src": "6cdfb5c6",
+   "es": "Cárdigan volantes print"
+  },
+  {
+   "off": 13604,
+   "len": 33,
+   "src": "d5721ce7",
+   "es": "Cárdigan encaje y lazo"
+  },
+  {
+   "off": 13644,
+   "len": 33,
+   "src": "d5721ce7",
+   "es": "Cárdigan encaje y lazo"
+  },
+  {
+   "off": 13684,
+   "len": 33,
+   "src": "d5721ce7",
+   "es": "Cárdigan encaje y lazo"
+  },
+  {
+   "off": 13724,
+   "len": 33,
+   "src": "679a6533",
+   "es": "Tirantes drapeado"
+  },
+  {
+   "off": 13764,
+   "len": 33,
+   "src": "679a6533",
+   "es": "Tirantes drapeado"
+  },
+  {
+   "off": 13804,
+   "len": 33,
+   "src": "679a6533",
+   "es": "Tirantes drapeado"
+  },
+  {
+   "off": 13844,
+   "len": 33,
+   "src": "679a6533",
+   "es": "Tirantes drapeado"
+  },
+  {
+   "off": 13884,
+   "len": 33,
+   "src": "679a6533",
+   "es": "Tirantes drapeado"
+  },
+  {
+   "off": 13924,
+   "len": 33,
+   "src": "768e7194",
+   "es": "Tirantes seda y encaje"
+  },
+  {
+   "off": 13964,
+   "len": 33,
+   "src": "768e7194",
+   "es": "Tirantes seda y encaje"
+  },
+  {
+   "off": 14004,
+   "len": 33,
+   "src": "768e7194",
+   "es": "Tirantes seda y encaje"
+  },
+  {
+   "off": 14044,
+   "len": 33,
+   "src": "768e7194",
+   "es": "Tirantes seda y encaje"
+  },
+  {
+   "off": 14084,
+   "len": 33,
+   "src": "768e7194",
+   "es": "Tirantes seda y encaje"
+  },
+  {
+   "off": 14124,
+   "len": 33,
+   "src": "c54becd9",
+   "es": "Top halter largo"
+  },
+  {
+   "off": 14164,
+   "len": 33,
+   "src": "c54becd9",
+   "es": "Top halter largo"
+  },
+  {
+   "off": 14204,
+   "len": 33,
+   "src": "c54becd9",
+   "es": "Top halter largo"
+  },
+  {
+   "off": 14244,
+   "len": 33,
+   "src": "c54becd9",
+   "es": "Top halter largo"
+  },
+  {
+   "off": 14284,
+   "len": 33,
+   "src": "c54becd9",
+   "es": "Top halter largo"
+  },
+  {
+   "off": 14324,
+   "len": 33,
+   "src": "ce482c2e",
+   "es": "Tirantes raya diagonal"
+  },
+  {
+   "off": 14364,
+   "len": 33,
+   "src": "ce482c2e",
+   "es": "Tirantes raya diagonal"
+  },
+  {
+   "off": 14404,
+   "len": 33,
+   "src": "ce482c2e",
+   "es": "Tirantes raya diagonal"
+  },
+  {
+   "off": 14444,
+   "len": 33,
+   "src": "ce482c2e",
+   "es": "Tirantes raya diagonal"
+  },
+  {
+   "off": 14484,
+   "len": 33,
+   "src": "ce482c2e",
+   "es": "Tirantes raya diagonal"
+  },
+  {
+   "off": 14524,
+   "len": 33,
+   "src": "0f4a4150",
+   "es": "Chaqueta cuello de ala"
+  },
+  {
+   "off": 14564,
+   "len": 33,
+   "src": "0f4a4150",
+   "es": "Chaqueta cuello de ala"
+  },
+  {
+   "off": 14604,
+   "len": 33,
+   "src": "0f4a4150",
+   "es": "Chaqueta cuello de ala"
+  },
+  {
+   "off": 14644,
+   "len": 33,
+   "src": "0f4a4150",
+   "es": "Chaqueta cuello de ala"
+  },
+  {
+   "off": 14684,
+   "len": 33,
+   "src": "0f4a4150",
+   "es": "Chaqueta cuello de ala"
+  },
+  {
+   "off": 14724,
+   "len": 33,
+   "src": "adca6095",
+   "es": "Chaqueta con cuero"
+  },
+  {
+   "off": 14764,
+   "len": 33,
+   "src": "adca6095",
+   "es": "Chaqueta con cuero"
+  },
+  {
+   "off": 14804,
+   "len": 33,
+   "src": "adca6095",
+   "es": "Chaqueta con cuero"
+  },
+  {
+   "off": 14844,
+   "len": 33,
+   "src": "b0371005",
+   "es": "Chaqueta con strass"
+  },
+  {
+   "off": 14884,
+   "len": 33,
+   "src": "b0371005",
+   "es": "Chaqueta con strass"
+  },
+  {
+   "off": 14924,
+   "len": 33,
+   "src": "b0371005",
+   "es": "Chaqueta con strass"
+  },
+  {
+   "off": 14964,
+   "len": 33,
+   "src": "e2e85640",
+   "es": "Terciopelo con lamé"
+  },
+  {
+   "off": 15004,
+   "len": 33,
+   "src": "e2e85640",
+   "es": "Terciopelo con lamé"
+  },
+  {
+   "off": 15044,
+   "len": 33,
+   "src": "e2e85640",
+   "es": "Terciopelo con lamé"
+  },
+  {
+   "off": 15084,
+   "len": 33,
+   "src": "6b7adde4",
+   "es": "Chaqueta corta"
+  },
+  {
+   "off": 15124,
+   "len": 33,
+   "src": "6b7adde4",
+   "es": "Chaqueta corta"
+  },
+  {
+   "off": 15164,
+   "len": 33,
+   "src": "6b7adde4",
+   "es": "Chaqueta corta"
+  },
+  {
+   "off": 15204,
+   "len": 33,
+   "src": "6b7adde4",
+   "es": "Chaqueta corta"
+  },
+  {
+   "off": 15244,
+   "len": 33,
+   "src": "6b7adde4",
+   "es": "Chaqueta corta"
+  },
+  {
+   "off": 15284,
+   "len": 33,
+   "src": "e5b926bb",
+   "es": "Chaqueta con bisutería"
+  },
+  {
+   "off": 15324,
+   "len": 33,
+   "src": "e5b926bb",
+   "es": "Chaqueta con bisutería"
+  },
+  {
+   "off": 15364,
+   "len": 33,
+   "src": "e5b926bb",
+   "es": "Chaqueta con bisutería"
+  },
+  {
+   "off": 15404,
+   "len": 33,
+   "src": "cff267d6",
+   "es": "Chaqueta con ribete"
+  },
+  {
+   "off": 15444,
+   "len": 33,
+   "src": "cff267d6",
+   "es": "Chaqueta con ribete"
+  },
+  {
+   "off": 15484,
+   "len": 33,
+   "src": "cff267d6",
+   "es": "Chaqueta con ribete"
+  },
+  {
+   "off": 15524,
+   "len": 33,
+   "src": "c15f6188",
+   "es": "Chaqueta toda de encaje"
+  },
+  {
+   "off": 15564,
+   "len": 33,
+   "src": "c15f6188",
+   "es": "Chaqueta toda de encaje"
+  },
+  {
+   "off": 15604,
+   "len": 33,
+   "src": "c15f6188",
+   "es": "Chaqueta toda de encaje"
+  },
+  {
+   "off": 15644,
+   "len": 33,
+   "src": "7ecfb1f3",
+   "es": "Chaqueta cuello chal"
+  },
+  {
+   "off": 15684,
+   "len": 33,
+   "src": "7ecfb1f3",
+   "es": "Chaqueta cuello chal"
+  },
+  {
+   "off": 15724,
+   "len": 33,
+   "src": "7ecfb1f3",
+   "es": "Chaqueta cuello chal"
+  },
+  {
+   "off": 15764,
+   "len": 33,
+   "src": "7ecfb1f3",
+   "es": "Chaqueta cuello chal"
+  },
+  {
+   "off": 15804,
+   "len": 33,
+   "src": "7ecfb1f3",
+   "es": "Chaqueta cuello chal"
+  },
+  {
+   "off": 15844,
+   "len": 33,
+   "src": "1f182db0",
+   "es": "Chaqueta cuello volante"
+  },
+  {
+   "off": 15884,
+   "len": 33,
+   "src": "1f182db0",
+   "es": "Chaqueta cuello volante"
+  },
+  {
+   "off": 15924,
+   "len": 33,
+   "src": "1f182db0",
+   "es": "Chaqueta cuello volante"
+  },
+  {
+   "off": 15964,
+   "len": 33,
+   "src": "5b90a2f4",
+   "es": "Chaqueta cuello mao"
+  },
+  {
+   "off": 16004,
+   "len": 33,
+   "src": "5b90a2f4",
+   "es": "Chaqueta cuello mao"
+  },
+  {
+   "off": 16044,
+   "len": 33,
+   "src": "5b90a2f4",
+   "es": "Chaqueta cuello mao"
+  },
+  {
+   "off": 16084,
+   "len": 33,
+   "src": "5b90a2f4",
+   "es": "Chaqueta cuello mao"
+  },
+  {
+   "off": 16124,
+   "len": 33,
+   "src": "5b90a2f4",
+   "es": "Chaqueta cuello mao"
+  },
+  {
+   "off": 16164,
+   "len": 33,
+   "src": "fb5810b4",
+   "es": "Chaqueta pata de gallo"
+  },
+  {
+   "off": 16204,
+   "len": 33,
+   "src": "fb5810b4",
+   "es": "Chaqueta pata de gallo"
+  },
+  {
+   "off": 16244,
+   "len": 33,
+   "src": "fb5810b4",
+   "es": "Chaqueta pata de gallo"
+  },
+  {
+   "off": 16284,
+   "len": 33,
+   "src": "bc2cd3e3",
+   "es": "Tweed metalizado"
+  },
+  {
+   "off": 16324,
+   "len": 33,
+   "src": "bc2cd3e3",
+   "es": "Tweed metalizado"
+  },
+  {
+   "off": 16364,
+   "len": 33,
+   "src": "bc2cd3e3",
+   "es": "Tweed metalizado"
+  },
+  {
+   "off": 16404,
+   "len": 33,
+   "src": "5ebd5e97",
+   "es": "Blazer"
+  },
+  {
+   "off": 16444,
+   "len": 33,
+   "src": "5ebd5e97",
+   "es": "Blazer"
+  },
+  {
+   "off": 16484,
+   "len": 33,
+   "src": "5ebd5e97",
+   "es": "Blazer"
+  },
+  {
+   "off": 16524,
+   "len": 33,
+   "src": "5ebd5e97",
+   "es": "Blazer"
+  },
+  {
+   "off": 16564,
+   "len": 33,
+   "src": "5ebd5e97",
+   "es": "Blazer"
+  },
+  {
+   "off": 16604,
+   "len": 33,
+   "src": "2b58bfcb",
+   "es": "Blazer vaquero"
+  },
+  {
+   "off": 16644,
+   "len": 33,
+   "src": "2b58bfcb",
+   "es": "Blazer vaquero"
+  },
+  {
+   "off": 16684,
+   "len": 33,
+   "src": "2b58bfcb",
+   "es": "Blazer vaquero"
+  },
+  {
+   "off": 16724,
+   "len": 33,
+   "src": "d5f59ea7",
+   "es": "Blazer de rayas"
+  },
+  {
+   "off": 16764,
+   "len": 33,
+   "src": "d5f59ea7",
+   "es": "Blazer de rayas"
+  },
+  {
+   "off": 16804,
+   "len": 33,
+   "src": "d5f59ea7",
+   "es": "Blazer de rayas"
+  },
+  {
+   "off": 16844,
+   "len": 33,
+   "src": "f0621d3b",
+   "es": "Blazer de pitón"
+  },
+  {
+   "off": 16884,
+   "len": 33,
+   "src": "f0621d3b",
+   "es": "Blazer de pitón"
+  },
+  {
+   "off": 16924,
+   "len": 33,
+   "src": "f0621d3b",
+   "es": "Blazer de pitón"
+  },
+  {
+   "off": 16964,
+   "len": 33,
+   "src": "4fd953df",
+   "es": "Chaqueta clásica"
+  },
+  {
+   "off": 17004,
+   "len": 33,
+   "src": "4fd953df",
+   "es": "Chaqueta clásica"
+  },
+  {
+   "off": 17044,
+   "len": 33,
+   "src": "4fd953df",
+   "es": "Chaqueta clásica"
+  },
+  {
+   "off": 17084,
+   "len": 33,
+   "src": "4fd953df",
+   "es": "Chaqueta clásica"
+  },
+  {
+   "off": 17124,
+   "len": 33,
+   "src": "4fd953df",
+   "es": "Chaqueta clásica"
+  },
+  {
+   "off": 17164,
+   "len": 33,
+   "src": "a7278a8f",
+   "es": "Chaqueta de lana"
+  },
+  {
+   "off": 17204,
+   "len": 33,
+   "src": "a7278a8f",
+   "es": "Chaqueta de lana"
+  },
+  {
+   "off": 17244,
+   "len": 33,
+   "src": "a7278a8f",
+   "es": "Chaqueta de lana"
+  },
+  {
+   "off": 17284,
+   "len": 33,
+   "src": "ae0012c7",
+   "es": "Cordero perforado"
+  },
+  {
+   "off": 17324,
+   "len": 33,
+   "src": "ae0012c7",
+   "es": "Cordero perforado"
+  },
+  {
+   "off": 17364,
+   "len": 33,
+   "src": "ae0012c7",
+   "es": "Cordero perforado"
+  },
+  {
+   "off": 17404,
+   "len": 33,
+   "src": "375a5dec",
+   "es": "Chaqueta sin cuello"
+  },
+  {
+   "off": 17444,
+   "len": 33,
+   "src": "375a5dec",
+   "es": "Chaqueta sin cuello"
+  },
+  {
+   "off": 17484,
+   "len": 33,
+   "src": "375a5dec",
+   "es": "Chaqueta sin cuello"
+  },
+  {
+   "off": 17524,
+   "len": 33,
+   "src": "375a5dec",
+   "es": "Chaqueta sin cuello"
+  },
+  {
+   "off": 17564,
+   "len": 33,
+   "src": "375a5dec",
+   "es": "Chaqueta sin cuello"
+  },
+  {
+   "off": 17604,
+   "len": 33,
+   "src": "1e197e7f",
+   "es": "Cazadora vaquera"
+  },
+  {
+   "off": 17644,
+   "len": 33,
+   "src": "1e197e7f",
+   "es": "Cazadora vaquera"
+  },
+  {
+   "off": 17684,
+   "len": 33,
+   "src": "1e197e7f",
+   "es": "Cazadora vaquera"
+  },
+  {
+   "off": 17724,
+   "len": 33,
+   "src": "11b131d3",
+   "es": "Chaqueta con encaje"
+  },
+  {
+   "off": 17764,
+   "len": 33,
+   "src": "11b131d3",
+   "es": "Chaqueta con encaje"
+  },
+  {
+   "off": 17804,
+   "len": 33,
+   "src": "11b131d3",
+   "es": "Chaqueta con encaje"
+  },
+  {
+   "off": 17844,
+   "len": 33,
+   "src": "c837bbb1",
+   "es": "Chaqueta marinera"
+  },
+  {
+   "off": 17884,
+   "len": 33,
+   "src": "c837bbb1",
+   "es": "Chaqueta marinera"
+  },
+  {
+   "off": 17924,
+   "len": 33,
+   "src": "c837bbb1",
+   "es": "Chaqueta marinera"
+  },
+  {
+   "off": 17964,
+   "len": 33,
+   "src": "455fc4f1",
+   "es": "Chaqueta de tweed"
+  },
+  {
+   "off": 18004,
+   "len": 33,
+   "src": "455fc4f1",
+   "es": "Chaqueta de tweed"
+  },
+  {
+   "off": 18044,
+   "len": 33,
+   "src": "455fc4f1",
+   "es": "Chaqueta de tweed"
+  },
+  {
+   "off": 18084,
+   "len": 33,
+   "src": "1dde6c3e",
+   "es": "Chaqueta de punto"
+  },
+  {
+   "off": 18124,
+   "len": 33,
+   "src": "1dde6c3e",
+   "es": "Chaqueta de punto"
+  },
+  {
+   "off": 18164,
+   "len": 33,
+   "src": "1dde6c3e",
+   "es": "Chaqueta de punto"
+  },
+  {
+   "off": 18204,
+   "len": 33,
+   "src": "f45957b0",
+   "es": "Jersey de pico"
+  },
+  {
+   "off": 18244,
+   "len": 33,
+   "src": "f45957b0",
+   "es": "Jersey de pico"
+  },
+  {
+   "off": 18284,
+   "len": 33,
+   "src": "f45957b0",
+   "es": "Jersey de pico"
+  },
+  {
+   "off": 18324,
+   "len": 33,
+   "src": "f45957b0",
+   "es": "Jersey de pico"
+  },
+  {
+   "off": 18364,
+   "len": 33,
+   "src": "f45957b0",
+   "es": "Jersey de pico"
+  },
+  {
+   "off": 18404,
+   "len": 33,
+   "src": "a329060b",
+   "es": "Jersey de pico a rayas"
+  },
+  {
+   "off": 18444,
+   "len": 33,
+   "src": "a329060b",
+   "es": "Jersey de pico a rayas"
+  },
+  {
+   "off": 18484,
+   "len": 33,
+   "src": "a3b7ee2e",
+   "es": "Jersey de pico mezcla"
+  },
+  {
+   "off": 18524,
+   "len": 33,
+   "src": "a3b7ee2e",
+   "es": "Jersey de pico mezcla"
+  },
+  {
+   "off": 18564,
+   "len": 33,
+   "src": "a3b7ee2e",
+   "es": "Jersey de pico mezcla"
+  },
+  {
+   "off": 18604,
+   "len": 33,
+   "src": "669e0ed6",
+   "es": "Jersey cuello alto"
+  },
+  {
+   "off": 18644,
+   "len": 33,
+   "src": "669e0ed6",
+   "es": "Jersey cuello alto"
+  },
+  {
+   "off": 18684,
+   "len": 33,
+   "src": "669e0ed6",
+   "es": "Jersey cuello alto"
+  },
+  {
+   "off": 18724,
+   "len": 33,
+   "src": "669e0ed6",
+   "es": "Jersey cuello alto"
+  },
+  {
+   "off": 18764,
+   "len": 33,
+   "src": "669e0ed6",
+   "es": "Jersey cuello alto"
+  },
+  {
+   "off": 18804,
+   "len": 33,
+   "src": "e1db86d8",
+   "es": "Camiseta con broche"
+  },
+  {
+   "off": 18844,
+   "len": 33,
+   "src": "e1db86d8",
+   "es": "Camiseta con broche"
+  },
+  {
+   "off": 18884,
+   "len": 33,
+   "src": "e1db86d8",
+   "es": "Camiseta con broche"
+  },
+  {
+   "off": 18924,
+   "len": 33,
+   "src": "fe8e6798",
+   "es": "Jersey cuello barco"
+  },
+  {
+   "off": 18964,
+   "len": 33,
+   "src": "fe8e6798",
+   "es": "Jersey cuello barco"
+  },
+  {
+   "off": 19004,
+   "len": 33,
+   "src": "fe8e6798",
+   "es": "Jersey cuello barco"
+  },
+  {
+   "off": 19044,
+   "len": 33,
+   "src": "fe8e6798",
+   "es": "Jersey cuello barco"
+  },
+  {
+   "off": 19084,
+   "len": 33,
+   "src": "fe8e6798",
+   "es": "Jersey cuello barco"
+  },
+  {
+   "off": 19124,
+   "len": 33,
+   "src": "c8fcdf67",
+   "es": "Barco de punto calado"
+  },
+  {
+   "off": 19164,
+   "len": 33,
+   "src": "c8fcdf67",
+   "es": "Barco de punto calado"
+  },
+  {
+   "off": 19204,
+   "len": 33,
+   "src": "c8fcdf67",
+   "es": "Barco de punto calado"
+  },
+  {
+   "off": 19244,
+   "len": 33,
+   "src": "560cfc3a",
+   "es": "Jersey rayas de color"
+  },
+  {
+   "off": 19284,
+   "len": 33,
+   "src": "560cfc3a",
+   "es": "Jersey rayas de color"
+  },
+  {
+   "off": 19324,
+   "len": 33,
+   "src": "560cfc3a",
+   "es": "Jersey rayas de color"
+  },
+  {
+   "off": 19364,
+   "len": 33,
+   "src": "4f4b91ca",
+   "es": "Jersey en U holgado"
+  },
+  {
+   "off": 19404,
+   "len": 33,
+   "src": "4f4b91ca",
+   "es": "Jersey en U holgado"
+  },
+  {
+   "off": 19444,
+   "len": 33,
+   "src": "4f4b91ca",
+   "es": "Jersey en U holgado"
+  },
+  {
+   "off": 19484,
+   "len": 33,
+   "src": "333eb93b",
+   "es": "Jersey geométrico"
+  },
+  {
+   "off": 19524,
+   "len": 33,
+   "src": "333eb93b",
+   "es": "Jersey geométrico"
+  },
+  {
+   "off": 19564,
+   "len": 33,
+   "src": "333eb93b",
+   "es": "Jersey geométrico"
+  },
+  {
+   "off": 19604,
+   "len": 33,
+   "src": "e3410794",
+   "es": "Túnica manga globo"
+  },
+  {
+   "off": 19644,
+   "len": 33,
+   "src": "e3410794",
+   "es": "Túnica manga globo"
+  },
+  {
+   "off": 19684,
+   "len": 33,
+   "src": "e3410794",
+   "es": "Túnica manga globo"
+  },
+  {
+   "off": 19724,
+   "len": 33,
+   "src": "e3410794",
+   "es": "Túnica manga globo"
+  },
+  {
+   "off": 19764,
+   "len": 33,
+   "src": "e3410794",
+   "es": "Túnica manga globo"
+  },
+  {
+   "off": 19804,
+   "len": 33,
+   "src": "7bd7d909",
+   "es": "Túnica con lazo"
+  },
+  {
+   "off": 19844,
+   "len": 33,
+   "src": "7bd7d909",
+   "es": "Túnica con lazo"
+  },
+  {
+   "off": 19884,
+   "len": 33,
+   "src": "7bd7d909",
+   "es": "Túnica con lazo"
+  },
+  {
+   "off": 19924,
+   "len": 33,
+   "src": "49af0e73",
+   "es": "Túnica de rosas"
+  },
+  {
+   "off": 19964,
+   "len": 33,
+   "src": "49af0e73",
+   "es": "Túnica de rosas"
+  },
+  {
+   "off": 20004,
+   "len": 33,
+   "src": "49af0e73",
+   "es": "Túnica de rosas"
+  },
+  {
+   "off": 20044,
+   "len": 33,
+   "src": "802ac781",
+   "es": "Túnica de encaje"
+  },
+  {
+   "off": 20084,
+   "len": 33,
+   "src": "802ac781",
+   "es": "Túnica de encaje"
+  },
+  {
+   "off": 20124,
+   "len": 33,
+   "src": "802ac781",
+   "es": "Túnica de encaje"
+  },
+  {
+   "off": 20164,
+   "len": 33,
+   "src": "bebf3071",
+   "es": "Túnica étnica"
+  },
+  {
+   "off": 20204,
+   "len": 33,
+   "src": "bebf3071",
+   "es": "Túnica étnica"
+  },
+  {
+   "off": 20244,
+   "len": 33,
+   "src": "bebf3071",
+   "es": "Túnica étnica"
+  },
+  {
+   "off": 20284,
+   "len": 33,
+   "src": "30a01763",
+   "es": "Túnica U manga corta"
+  },
+  {
+   "off": 20324,
+   "len": 33,
+   "src": "30a01763",
+   "es": "Túnica U manga corta"
+  },
+  {
+   "off": 20364,
+   "len": 33,
+   "src": "30a01763",
+   "es": "Túnica U manga corta"
+  },
+  {
+   "off": 20404,
+   "len": 33,
+   "src": "30a01763",
+   "es": "Túnica U manga corta"
+  },
+  {
+   "off": 20444,
+   "len": 33,
+   "src": "30a01763",
+   "es": "Túnica U manga corta"
+  },
+  {
+   "off": 20484,
+   "len": 33,
+   "src": "791bed55",
+   "es": "Túnica U florecitas"
+  },
+  {
+   "off": 20524,
+   "len": 33,
+   "src": "791bed55",
+   "es": "Túnica U florecitas"
+  },
+  {
+   "off": 20564,
+   "len": 33,
+   "src": "791bed55",
+   "es": "Túnica U florecitas"
+  },
+  {
+   "off": 20604,
+   "len": 33,
+   "src": "201037bf",
+   "es": "Túnica raya ancha"
+  },
+  {
+   "off": 20644,
+   "len": 33,
+   "src": "201037bf",
+   "es": "Túnica raya ancha"
+  },
+  {
+   "off": 20684,
+   "len": 33,
+   "src": "201037bf",
+   "es": "Túnica raya ancha"
+  },
+  {
+   "off": 20724,
+   "len": 33,
+   "src": "e683531b",
+   "es": "Túnica floral corta"
+  },
+  {
+   "off": 20764,
+   "len": 33,
+   "src": "e683531b",
+   "es": "Túnica floral corta"
+  },
+  {
+   "off": 20804,
+   "len": 33,
+   "src": "e683531b",
+   "es": "Túnica floral corta"
+  },
+  {
+   "off": 20844,
+   "len": 33,
+   "src": "9c41155b",
+   "es": "Túnica sin mangas"
+  },
+  {
+   "off": 20884,
+   "len": 33,
+   "src": "9c41155b",
+   "es": "Túnica sin mangas"
+  },
+  {
+   "off": 20924,
+   "len": 33,
+   "src": "9c41155b",
+   "es": "Túnica sin mangas"
+  },
+  {
+   "off": 20964,
+   "len": 33,
+   "src": "9c41155b",
+   "es": "Túnica sin mangas"
+  },
+  {
+   "off": 21004,
+   "len": 33,
+   "src": "9c41155b",
+   "es": "Túnica sin mangas"
+  },
+  {
+   "off": 21044,
+   "len": 33,
+   "src": "20317cf3",
+   "es": "Túnica vintage"
+  },
+  {
+   "off": 21084,
+   "len": 33,
+   "src": "20317cf3",
+   "es": "Túnica vintage"
+  },
+  {
+   "off": 21124,
+   "len": 33,
+   "src": "20317cf3",
+   "es": "Túnica vintage"
+  },
+  {
+   "off": 21164,
+   "len": 33,
+   "src": "ad75d1b8",
+   "es": "Túnica femenina"
+  },
+  {
+   "off": 21204,
+   "len": 33,
+   "src": "ad75d1b8",
+   "es": "Túnica femenina"
+  },
+  {
+   "off": 21244,
+   "len": 33,
+   "src": "ad75d1b8",
+   "es": "Túnica femenina"
+  },
+  {
+   "off": 21284,
+   "len": 33,
+   "src": "7fb1c773",
+   "es": "Túnica cuello de pico"
+  },
+  {
+   "off": 21324,
+   "len": 33,
+   "src": "7fb1c773",
+   "es": "Túnica cuello de pico"
+  },
+  {
+   "off": 21364,
+   "len": 33,
+   "src": "7fb1c773",
+   "es": "Túnica cuello de pico"
+  },
+  {
+   "off": 21404,
+   "len": 33,
+   "src": "7fb1c773",
+   "es": "Túnica cuello de pico"
+  },
+  {
+   "off": 21444,
+   "len": 33,
+   "src": "7fb1c773",
+   "es": "Túnica cuello de pico"
+  },
+  {
+   "off": 21484,
+   "len": 33,
+   "src": "66db97e9",
+   "es": "Túnica animal print"
+  },
+  {
+   "off": 21524,
+   "len": 33,
+   "src": "66db97e9",
+   "es": "Túnica animal print"
+  },
+  {
+   "off": 21564,
+   "len": 33,
+   "src": "66db97e9",
+   "es": "Túnica animal print"
+  },
+  {
+   "off": 21604,
+   "len": 33,
+   "src": "aaea825c",
+   "es": "Túnica paisley"
+  },
+  {
+   "off": 21644,
+   "len": 33,
+   "src": "aaea825c",
+   "es": "Túnica paisley"
+  },
+  {
+   "off": 21684,
+   "len": 33,
+   "src": "aaea825c",
+   "es": "Túnica paisley"
+  },
+  {
+   "off": 21724,
+   "len": 33,
+   "src": "dec43e06",
+   "es": "Túnica bordada"
+  },
+  {
+   "off": 21764,
+   "len": 33,
+   "src": "dec43e06",
+   "es": "Túnica bordada"
+  },
+  {
+   "off": 21804,
+   "len": 33,
+   "src": "dec43e06",
+   "es": "Túnica bordada"
+  },
+  {
+   "off": 21844,
+   "len": 33,
+   "src": "98a13edc",
+   "es": "Parka de punto larga"
+  },
+  {
+   "off": 21884,
+   "len": 33,
+   "src": "98a13edc",
+   "es": "Parka de punto larga"
+  },
+  {
+   "off": 21924,
+   "len": 33,
+   "src": "98a13edc",
+   "es": "Parka de punto larga"
+  },
+  {
+   "off": 21964,
+   "len": 33,
+   "src": "07d9460d",
+   "es": "Sudadera corta tachuelas"
+  },
+  {
+   "off": 22004,
+   "len": 33,
+   "src": "07d9460d",
+   "es": "Sudadera corta tachuelas"
+  },
+  {
+   "off": 22044,
+   "len": 33,
+   "src": "07d9460d",
+   "es": "Sudadera corta tachuelas"
+  },
+  {
+   "off": 22084,
+   "len": 33,
+   "src": "d6c73d6f",
+   "es": "Sudadera clásica"
+  },
+  {
+   "off": 22124,
+   "len": 33,
+   "src": "d6c73d6f",
+   "es": "Sudadera clásica"
+  },
+  {
+   "off": 22164,
+   "len": 33,
+   "src": "d6c73d6f",
+   "es": "Sudadera clásica"
+  },
+  {
+   "off": 22204,
+   "len": 33,
+   "src": "d6c73d6f",
+   "es": "Sudadera clásica"
+  },
+  {
+   "off": 22244,
+   "len": 33,
+   "src": "d6c73d6f",
+   "es": "Sudadera clásica"
+  },
+  {
+   "off": 22284,
+   "len": 33,
+   "src": "3214abd0",
+   "es": "Sudadera bicolor"
+  },
+  {
+   "off": 22324,
+   "len": 33,
+   "src": "3214abd0",
+   "es": "Sudadera bicolor"
+  },
+  {
+   "off": 22364,
+   "len": 33,
+   "src": "3214abd0",
+   "es": "Sudadera bicolor"
+  },
+  {
+   "off": 22404,
+   "len": 33,
+   "src": "1c90d091",
+   "es": "Sudadera de topos"
+  },
+  {
+   "off": 22444,
+   "len": 33,
+   "src": "1c90d091",
+   "es": "Sudadera de topos"
+  },
+  {
+   "off": 22484,
+   "len": 33,
+   "src": "1c90d091",
+   "es": "Sudadera de topos"
+  },
+  {
+   "off": 22524,
+   "len": 33,
+   "src": "18174fbd",
+   "es": "Parka capucha de pelo"
+  },
+  {
+   "off": 22564,
+   "len": 33,
+   "src": "18174fbd",
+   "es": "Parka capucha de pelo"
+  },
+  {
+   "off": 22604,
+   "len": 33,
+   "src": "18174fbd",
+   "es": "Parka capucha de pelo"
+  },
+  {
+   "off": 22644,
+   "len": 33,
+   "src": "4675f0e6",
+   "es": "Parka de encaje"
+  },
+  {
+   "off": 22684,
+   "len": 33,
+   "src": "4675f0e6",
+   "es": "Parka de encaje"
+  },
+  {
+   "off": 22724,
+   "len": 33,
+   "src": "4675f0e6",
+   "es": "Parka de encaje"
+  },
+  {
+   "off": 22764,
+   "len": 33,
+   "src": "45b84a19",
+   "es": "Chaleco básico"
+  },
+  {
+   "off": 22804,
+   "len": 33,
+   "src": "45b84a19",
+   "es": "Chaleco básico"
+  },
+  {
+   "off": 22844,
+   "len": 33,
+   "src": "45b84a19",
+   "es": "Chaleco básico"
+  },
+  {
+   "off": 22884,
+   "len": 33,
+   "src": "4f5d24e9",
+   "es": "Chaleco de encaje"
+  },
+  {
+   "off": 22924,
+   "len": 33,
+   "src": "4f5d24e9",
+   "es": "Chaleco de encaje"
+  },
+  {
+   "off": 22964,
+   "len": 33,
+   "src": "4f5d24e9",
+   "es": "Chaleco de encaje"
+  },
+  {
+   "off": 23004,
+   "len": 33,
+   "src": "03552dff",
+   "es": "Chaleco cuello chal"
+  },
+  {
+   "off": 23044,
+   "len": 33,
+   "src": "03552dff",
+   "es": "Chaleco cuello chal"
+  },
+  {
+   "off": 23084,
+   "len": 33,
+   "src": "03552dff",
+   "es": "Chaleco cuello chal"
+  },
+  {
+   "off": 23124,
+   "len": 33,
+   "src": "0e0ebfac",
+   "es": "Chaleco vaquero"
+  },
+  {
+   "off": 23164,
+   "len": 33,
+   "src": "0e0ebfac",
+   "es": "Chaleco vaquero"
+  },
+  {
+   "off": 23204,
+   "len": 33,
+   "src": "6a867036",
+   "es": "Chaleco con tachuelas"
+  },
+  {
+   "off": 23244,
+   "len": 33,
+   "src": "6a867036",
+   "es": "Chaleco con tachuelas"
+  },
+  {
+   "off": 23284,
+   "len": 33,
+   "src": "97c2f457",
+   "es": "Chaleco con volantes"
+  },
+  {
+   "off": 23324,
+   "len": 33,
+   "src": "97c2f457",
+   "es": "Chaleco con volantes"
+  },
+  {
+   "off": 23364,
+   "len": 33,
+   "src": "97c2f457",
+   "es": "Chaleco con volantes"
+  },
+  {
+   "off": 23404,
+   "len": 33,
+   "src": "27f5c6c5",
+   "es": "Bolero de algodón"
+  },
+  {
+   "off": 23444,
+   "len": 33,
+   "src": "27f5c6c5",
+   "es": "Bolero de algodón"
+  },
+  {
+   "off": 23484,
+   "len": 33,
+   "src": "27f5c6c5",
+   "es": "Bolero de algodón"
+  },
+  {
+   "off": 23524,
+   "len": 33,
+   "src": "27f5c6c5",
+   "es": "Bolero de algodón"
+  },
+  {
+   "off": 23564,
+   "len": 33,
+   "src": "27f5c6c5",
+   "es": "Bolero de algodón"
+  },
+  {
+   "off": 23604,
+   "len": 33,
+   "src": "de075b15",
+   "es": "Bolero de gasa básico"
+  },
+  {
+   "off": 23644,
+   "len": 33,
+   "src": "de075b15",
+   "es": "Bolero de gasa básico"
+  },
+  {
+   "off": 23684,
+   "len": 33,
+   "src": "de075b15",
+   "es": "Bolero de gasa básico"
+  },
+  {
+   "off": 23724,
+   "len": 33,
+   "src": "6e152160",
+   "es": "Bolero de encaje"
+  },
+  {
+   "off": 23764,
+   "len": 33,
+   "src": "6e152160",
+   "es": "Bolero de encaje"
+  },
+  {
+   "off": 23804,
+   "len": 33,
+   "src": "6e152160",
+   "es": "Bolero de encaje"
+  },
+  {
+   "off": 23844,
+   "len": 33,
+   "src": "35f9f5a4",
+   "es": "Bolero con bisutería"
+  },
+  {
+   "off": 23884,
+   "len": 33,
+   "src": "35f9f5a4",
+   "es": "Bolero con bisutería"
+  },
+  {
+   "off": 23924,
+   "len": 33,
+   "src": "35f9f5a4",
+   "es": "Bolero con bisutería"
+  },
+  {
+   "off": 23964,
+   "len": 33,
+   "src": "f7fdefaa",
+   "es": "Bolero cuentas, volantes"
+  },
+  {
+   "off": 24004,
+   "len": 33,
+   "src": "f7fdefaa",
+   "es": "Bolero cuentas, volantes"
+  },
+  {
+   "off": 24044,
+   "len": 33,
+   "src": "f7fdefaa",
+   "es": "Bolero cuentas, volantes"
+  },
+  {
+   "off": 24084,
+   "len": 33,
+   "src": "bae74e8e",
+   "es": "Bolero bordado"
+  },
+  {
+   "off": 24124,
+   "len": 33,
+   "src": "bae74e8e",
+   "es": "Bolero bordado"
+  },
+  {
+   "off": 24164,
+   "len": 33,
+   "src": "bae74e8e",
+   "es": "Bolero bordado"
+  },
+  {
+   "off": 24204,
+   "len": 33,
+   "src": "3b535aeb",
+   "es": "Bolero de lentejuelas"
+  },
+  {
+   "off": 24244,
+   "len": 33,
+   "src": "3b535aeb",
+   "es": "Bolero de lentejuelas"
+  },
+  {
+   "off": 24284,
+   "len": 33,
+   "src": "3b535aeb",
+   "es": "Bolero de lentejuelas"
+  },
+  {
+   "off": 24324,
+   "len": 33,
+   "src": "f8ab3a6c",
+   "es": "Bolero con prendido"
+  },
+  {
+   "off": 24364,
+   "len": 33,
+   "src": "f8ab3a6c",
+   "es": "Bolero con prendido"
+  },
+  {
+   "off": 24404,
+   "len": 33,
+   "src": "f8ab3a6c",
+   "es": "Bolero con prendido"
+  },
+  {
+   "off": 24444,
+   "len": 33,
+   "src": "770af6ff",
+   "es": "Blazer manga 3/4"
+  },
+  {
+   "off": 24484,
+   "len": 33,
+   "src": "770af6ff",
+   "es": "Blazer manga 3/4"
+  },
+  {
+   "off": 24524,
+   "len": 33,
+   "src": "770af6ff",
+   "es": "Blazer manga 3/4"
+  },
+  {
+   "off": 24564,
+   "len": 33,
+   "src": "770af6ff",
+   "es": "Blazer manga 3/4"
+  },
+  {
+   "off": 24604,
+   "len": 33,
+   "src": "770af6ff",
+   "es": "Blazer manga 3/4"
+  },
+  {
+   "off": 24644,
+   "len": 33,
+   "src": "52f5c05e",
+   "es": "Blazer vintage"
+  },
+  {
+   "off": 24684,
+   "len": 33,
+   "src": "52f5c05e",
+   "es": "Blazer vintage"
+  },
+  {
+   "off": 24724,
+   "len": 33,
+   "src": "52f5c05e",
+   "es": "Blazer vintage"
+  },
+  {
+   "off": 24764,
+   "len": 33,
+   "src": "5c226169",
+   "es": "Chaqueta manga 3/4"
+  },
+  {
+   "off": 24804,
+   "len": 33,
+   "src": "5c226169",
+   "es": "Chaqueta manga 3/4"
+  },
+  {
+   "off": 24844,
+   "len": 33,
+   "src": "5c226169",
+   "es": "Chaqueta manga 3/4"
+  },
+  {
+   "off": 24884,
+   "len": 33,
+   "src": "5c226169",
+   "es": "Chaqueta manga 3/4"
+  },
+  {
+   "off": 24924,
+   "len": 33,
+   "src": "f6c5a464",
+   "es": "Chaqueta de lentejuelas"
+  },
+  {
+   "off": 24964,
+   "len": 33,
+   "src": "f6c5a464",
+   "es": "Chaqueta de lentejuelas"
+  },
+  {
+   "off": 25004,
+   "len": 33,
+   "src": "f6c5a464",
+   "es": "Chaqueta de lentejuelas"
+  },
+  {
+   "off": 25044,
+   "len": 33,
+   "src": "7eab357d",
+   "es": "Cárdigan manga 3/4"
+  },
+  {
+   "off": 25084,
+   "len": 33,
+   "src": "7eab357d",
+   "es": "Cárdigan manga 3/4"
+  },
+  {
+   "off": 25124,
+   "len": 33,
+   "src": "7eab357d",
+   "es": "Cárdigan manga 3/4"
+  },
+  {
+   "off": 25164,
+   "len": 33,
+   "src": "7eab357d",
+   "es": "Cárdigan manga 3/4"
+  },
+  {
+   "off": 25204,
+   "len": 33,
+   "src": "7eab357d",
+   "es": "Cárdigan manga 3/4"
+  },
+  {
+   "off": 25244,
+   "len": 33,
+   "src": "f6936b7d",
+   "es": "Cárdigan 3/4 con lazo"
+  },
+  {
+   "off": 25284,
+   "len": 33,
+   "src": "f6936b7d",
+   "es": "Cárdigan 3/4 con lazo"
+  },
+  {
+   "off": 25324,
+   "len": 33,
+   "src": "f6936b7d",
+   "es": "Cárdigan 3/4 con lazo"
+  },
+  {
+   "off": 25364,
+   "len": 33,
+   "src": "1ebbb6d6",
+   "es": "Chaqueta puño vuelto"
+  },
+  {
+   "off": 25404,
+   "len": 33,
+   "src": "1ebbb6d6",
+   "es": "Chaqueta puño vuelto"
+  },
+  {
+   "off": 25444,
+   "len": 33,
+   "src": "1ebbb6d6",
+   "es": "Chaqueta puño vuelto"
+  },
+  {
+   "off": 25484,
+   "len": 33,
+   "src": "1ebbb6d6",
+   "es": "Chaqueta puño vuelto"
+  },
+  {
+   "off": 25524,
+   "len": 33,
+   "src": "da34e283",
+   "es": "Camiseta ancha a rayas"
+  },
+  {
+   "off": 25564,
+   "len": 33,
+   "src": "f2afaa6e",
+   "es": "Abrigo corto"
+  },
+  {
+   "off": 25604,
+   "len": 33,
+   "src": "f2afaa6e",
+   "es": "Abrigo corto"
+  },
+  {
+   "off": 25644,
+   "len": 33,
+   "src": "f2afaa6e",
+   "es": "Abrigo corto"
+  },
+  {
+   "off": 25684,
+   "len": 33,
+   "src": "f2afaa6e",
+   "es": "Abrigo corto"
+  },
+  {
+   "off": 25724,
+   "len": 33,
+   "src": "f2afaa6e",
+   "es": "Abrigo corto"
+  },
+  {
+   "off": 25764,
+   "len": 33,
+   "src": "8d0deecb",
+   "es": "Abrigo ribete encaje"
+  },
+  {
+   "off": 25804,
+   "len": 33,
+   "src": "8d0deecb",
+   "es": "Abrigo ribete encaje"
+  },
+  {
+   "off": 25844,
+   "len": 33,
+   "src": "8d0deecb",
+   "es": "Abrigo ribete encaje"
+  },
+  {
+   "off": 25884,
+   "len": 33,
+   "src": "d6768b39",
+   "es": "Abrigo corto de lana"
+  },
+  {
+   "off": 25924,
+   "len": 33,
+   "src": "d6768b39",
+   "es": "Abrigo corto de lana"
+  },
+  {
+   "off": 25964,
+   "len": 33,
+   "src": "d6768b39",
+   "es": "Abrigo corto de lana"
+  },
+  {
+   "off": 26004,
+   "len": 33,
+   "src": "34d75686",
+   "es": "Gabardina corta"
+  },
+  {
+   "off": 26044,
+   "len": 33,
+   "src": "34d75686",
+   "es": "Gabardina corta"
+  },
+  {
+   "off": 26084,
+   "len": 33,
+   "src": "34d75686",
+   "es": "Gabardina corta"
+  },
+  {
+   "off": 26124,
+   "len": 33,
+   "src": "34d75686",
+   "es": "Gabardina corta"
+  },
+  {
+   "off": 26164,
+   "len": 33,
+   "src": "34d75686",
+   "es": "Gabardina corta"
+  },
+  {
+   "off": 26204,
+   "len": 33,
+   "src": "20e07201",
+   "es": "Gabardina pata de gallo"
+  },
+  {
+   "off": 26244,
+   "len": 33,
+   "src": "20e07201",
+   "es": "Gabardina pata de gallo"
+  },
+  {
+   "off": 26284,
+   "len": 33,
+   "src": "20e07201",
+   "es": "Gabardina pata de gallo"
+  },
+  {
+   "off": 26324,
+   "len": 33,
+   "src": "9c4daf16",
+   "es": "Gabardina lana y encaje"
+  },
+  {
+   "off": 26364,
+   "len": 33,
+   "src": "9c4daf16",
+   "es": "Gabardina lana y encaje"
+  },
+  {
+   "off": 26404,
+   "len": 33,
+   "src": "9c4daf16",
+   "es": "Gabardina lana y encaje"
+  },
+  {
+   "off": 26444,
+   "len": 33,
+   "src": "99e7b0eb",
+   "es": "Abrigo cuello mao"
+  },
+  {
+   "off": 26484,
+   "len": 33,
+   "src": "99e7b0eb",
+   "es": "Abrigo cuello mao"
+  },
+  {
+   "off": 26524,
+   "len": 33,
+   "src": "99e7b0eb",
+   "es": "Abrigo cuello mao"
+  },
+  {
+   "off": 26564,
+   "len": 33,
+   "src": "99e7b0eb",
+   "es": "Abrigo cuello mao"
+  },
+  {
+   "off": 26604,
+   "len": 33,
+   "src": "d35a432c",
+   "es": "Abrigo lana y encaje"
+  },
+  {
+   "off": 26644,
+   "len": 33,
+   "src": "d35a432c",
+   "es": "Abrigo lana y encaje"
+  },
+  {
+   "off": 26684,
+   "len": 33,
+   "src": "d35a432c",
+   "es": "Abrigo lana y encaje"
+  },
+  {
+   "off": 26724,
+   "len": 33,
+   "src": "35df890a",
+   "es": "Trenca clásica"
+  },
+  {
+   "off": 26764,
+   "len": 33,
+   "src": "35df890a",
+   "es": "Trenca clásica"
+  },
+  {
+   "off": 26804,
+   "len": 33,
+   "src": "35df890a",
+   "es": "Trenca clásica"
+  },
+  {
+   "off": 26844,
+   "len": 33,
+   "src": "35df890a",
+   "es": "Trenca clásica"
+  },
+  {
+   "off": 26884,
+   "len": 33,
+   "src": "35df890a",
+   "es": "Trenca clásica"
+  },
+  {
+   "off": 26924,
+   "len": 33,
+   "src": "7c22abfd",
+   "es": "Trenca ribete de pelo"
+  },
+  {
+   "off": 26964,
+   "len": 33,
+   "src": "7c22abfd",
+   "es": "Trenca ribete de pelo"
+  },
+  {
+   "off": 27004,
+   "len": 33,
+   "src": "7c22abfd",
+   "es": "Trenca ribete de pelo"
+  },
+  {
+   "off": 27044,
+   "len": 33,
+   "src": "55ff82a7",
+   "es": "Trenca de punto"
+  },
+  {
+   "off": 27084,
+   "len": 33,
+   "src": "55ff82a7",
+   "es": "Trenca de punto"
+  },
+  {
+   "off": 27124,
+   "len": 33,
+   "src": "55ff82a7",
+   "es": "Trenca de punto"
+  },
+  {
+   "off": 27164,
+   "len": 33,
+   "src": "b010083b",
+   "es": "Abrigo básico sin cuello"
+  },
+  {
+   "off": 27204,
+   "len": 33,
+   "src": "b010083b",
+   "es": "Abrigo básico sin cuello"
+  },
+  {
+   "off": 27244,
+   "len": 33,
+   "src": "b010083b",
+   "es": "Abrigo básico sin cuello"
+  },
+  {
+   "off": 27284,
+   "len": 33,
+   "src": "b010083b",
+   "es": "Abrigo básico sin cuello"
+  },
+  {
+   "off": 27324,
+   "len": 33,
+   "src": "b010083b",
+   "es": "Abrigo básico sin cuello"
+  },
+  {
+   "off": 27364,
+   "len": 33,
+   "src": "65848910",
+   "es": "Abrigo pelo sintético"
+  },
+  {
+   "off": 27404,
+   "len": 33,
+   "src": "65848910",
+   "es": "Abrigo pelo sintético"
+  },
+  {
+   "off": 27444,
+   "len": 33,
+   "src": "65848910",
+   "es": "Abrigo pelo sintético"
+  },
+  {
+   "off": 27484,
+   "len": 33,
+   "src": "d20e8365",
+   "es": "Abrigo botones joya"
+  },
+  {
+   "off": 27524,
+   "len": 33,
+   "src": "d20e8365",
+   "es": "Abrigo botones joya"
+  },
+  {
+   "off": 27564,
+   "len": 33,
+   "src": "d20e8365",
+   "es": "Abrigo botones joya"
+  },
+  {
+   "off": 27604,
+   "len": 33,
+   "src": "c6145ad5",
+   "es": "Abrigo de tweed y lana"
+  },
+  {
+   "off": 27644,
+   "len": 33,
+   "src": "c6145ad5",
+   "es": "Abrigo de tweed y lana"
+  },
+  {
+   "off": 27684,
+   "len": 33,
+   "src": "c6145ad5",
+   "es": "Abrigo de tweed y lana"
+  },
+  {
+   "off": 27724,
+   "len": 33,
+   "src": "f07ef53a",
+   "es": "Abrigo tweed sin cuello"
+  },
+  {
+   "off": 27764,
+   "len": 33,
+   "src": "f07ef53a",
+   "es": "Abrigo tweed sin cuello"
+  },
+  {
+   "off": 27804,
+   "len": 33,
+   "src": "f07ef53a",
+   "es": "Abrigo tweed sin cuello"
+  },
+  {
+   "off": 27844,
+   "len": 33,
+   "src": "62dd5757",
+   "es": "Chaquetón marinero"
+  },
+  {
+   "off": 27884,
+   "len": 33,
+   "src": "62dd5757",
+   "es": "Chaquetón marinero"
+  },
+  {
+   "off": 27924,
+   "len": 33,
+   "src": "62dd5757",
+   "es": "Chaquetón marinero"
+  },
+  {
+   "off": 27964,
+   "len": 33,
+   "src": "62dd5757",
+   "es": "Chaquetón marinero"
+  },
+  {
+   "off": 28004,
+   "len": 33,
+   "src": "62dd5757",
+   "es": "Chaquetón marinero"
+  },
+  {
+   "off": 28044,
+   "len": 33,
+   "src": "bc58dbdc",
+   "es": "Chaquetón de lana"
+  },
+  {
+   "off": 28084,
+   "len": 33,
+   "src": "bc58dbdc",
+   "es": "Chaquetón de lana"
+  },
+  {
+   "off": 28124,
+   "len": 33,
+   "src": "bc58dbdc",
+   "es": "Chaquetón de lana"
+  },
+  {
+   "off": 28164,
+   "len": 33,
+   "src": "4f77c66f",
+   "es": "Abrigo tweed y encaje"
+  },
+  {
+   "off": 28204,
+   "len": 33,
+   "src": "4f77c66f",
+   "es": "Abrigo tweed y encaje"
+  },
+  {
+   "off": 28244,
+   "len": 33,
+   "src": "4f77c66f",
+   "es": "Abrigo tweed y encaje"
+  },
+  {
+   "off": 28284,
+   "len": 33,
+   "src": "8917eaae",
+   "es": "Gabardina a la rodilla"
+  },
+  {
+   "off": 28324,
+   "len": 33,
+   "src": "8917eaae",
+   "es": "Gabardina a la rodilla"
+  },
+  {
+   "off": 28364,
+   "len": 33,
+   "src": "8917eaae",
+   "es": "Gabardina a la rodilla"
+  },
+  {
+   "off": 28404,
+   "len": 33,
+   "src": "8917eaae",
+   "es": "Gabardina a la rodilla"
+  },
+  {
+   "off": 28444,
+   "len": 33,
+   "src": "8917eaae",
+   "es": "Gabardina a la rodilla"
+  },
+  {
+   "off": 28484,
+   "len": 33,
+   "src": "7d8b39df",
+   "es": "Gabardina de lana"
+  },
+  {
+   "off": 28524,
+   "len": 33,
+   "src": "7d8b39df",
+   "es": "Gabardina de lana"
+  },
+  {
+   "off": 28564,
+   "len": 33,
+   "src": "7d8b39df",
+   "es": "Gabardina de lana"
+  },
+  {
+   "off": 28604,
+   "len": 33,
+   "src": "7dfb8af9",
+   "es": "Gabardina glamurosa"
+  },
+  {
+   "off": 28644,
+   "len": 33,
+   "src": "7dfb8af9",
+   "es": "Gabardina glamurosa"
+  },
+  {
+   "off": 28684,
+   "len": 33,
+   "src": "7dfb8af9",
+   "es": "Gabardina glamurosa"
+  },
+  {
+   "off": 28724,
+   "len": 33,
+   "src": "2d3fc28c",
+   "es": "Gabardina femenina"
+  },
+  {
+   "off": 28764,
+   "len": 33,
+   "src": "2d3fc28c",
+   "es": "Gabardina femenina"
+  },
+  {
+   "off": 28804,
+   "len": 33,
+   "src": "2d3fc28c",
+   "es": "Gabardina femenina"
+  },
+  {
+   "off": 28844,
+   "len": 33,
+   "src": "11515bca",
+   "es": "Abrigo cuello de pelo"
+  },
+  {
+   "off": 28884,
+   "len": 33,
+   "src": "11515bca",
+   "es": "Abrigo cuello de pelo"
+  },
+  {
+   "off": 28924,
+   "len": 33,
+   "src": "11515bca",
+   "es": "Abrigo cuello de pelo"
+  },
+  {
+   "off": 28964,
+   "len": 33,
+   "src": "11515bca",
+   "es": "Abrigo cuello de pelo"
+  },
+  {
+   "off": 29004,
+   "len": 33,
+   "src": "11515bca",
+   "es": "Abrigo cuello de pelo"
+  },
+  {
+   "off": 29044,
+   "len": 33,
+   "src": "91107d8a",
+   "es": "Abrigo pelo y cinturón"
+  },
+  {
+   "off": 29084,
+   "len": 33,
+   "src": "91107d8a",
+   "es": "Abrigo pelo y cinturón"
+  },
+  {
+   "off": 29124,
+   "len": 33,
+   "src": "91107d8a",
+   "es": "Abrigo pelo y cinturón"
+  },
+  {
+   "off": 29164,
+   "len": 33,
+   "src": "d28189ff",
+   "es": "Abrigo color leopardo"
+  },
+  {
+   "off": 29204,
+   "len": 33,
+   "src": "d28189ff",
+   "es": "Abrigo color leopardo"
+  },
+  {
+   "off": 29244,
+   "len": 33,
+   "src": "d28189ff",
+   "es": "Abrigo color leopardo"
+  },
+  {
+   "off": 29284,
+   "len": 33,
+   "src": "dc0d70f6",
+   "es": "Abrigo de borreguillo"
+  },
+  {
+   "off": 29324,
+   "len": 33,
+   "src": "dc0d70f6",
+   "es": "Abrigo de borreguillo"
+  },
+  {
+   "off": 29364,
+   "len": 33,
+   "src": "dc0d70f6",
+   "es": "Abrigo de borreguillo"
+  },
+  {
+   "off": 29404,
+   "len": 33,
+   "src": "dc0d70f6",
+   "es": "Abrigo de borreguillo"
+  },
+  {
+   "off": 29444,
+   "len": 33,
+   "src": "c4ef6478",
+   "es": "Abrigo mutón cebra"
+  },
+  {
+   "off": 29484,
+   "len": 33,
+   "src": "c4ef6478",
+   "es": "Abrigo mutón cebra"
+  },
+  {
+   "off": 29524,
+   "len": 33,
+   "src": "c4ef6478",
+   "es": "Abrigo mutón cebra"
+  },
+  {
+   "off": 29564,
+   "len": 33,
+   "src": "812e28ea",
+   "es": "Parka mod"
+  },
+  {
+   "off": 29604,
+   "len": 33,
+   "src": "812e28ea",
+   "es": "Parka mod"
+  },
+  {
+   "off": 29644,
+   "len": 33,
+   "src": "812e28ea",
+   "es": "Parka mod"
+  },
+  {
+   "off": 29684,
+   "len": 33,
+   "src": "812e28ea",
+   "es": "Parka mod"
+  },
+  {
+   "off": 29724,
+   "len": 33,
+   "src": "812e28ea",
+   "es": "Parka mod"
+  },
+  {
+   "off": 29764,
+   "len": 33,
+   "src": "102f58fe",
+   "es": "Parka mod básica"
+  },
+  {
+   "off": 29804,
+   "len": 33,
+   "src": "102f58fe",
+   "es": "Parka mod básica"
+  },
+  {
+   "off": 29844,
+   "len": 33,
+   "src": "102f58fe",
+   "es": "Parka mod básica"
+  },
+  {
+   "off": 29884,
+   "len": 33,
+   "src": "7cd3077b",
+   "es": "Parka mod natural"
+  },
+  {
+   "off": 29924,
+   "len": 33,
+   "src": "7cd3077b",
+   "es": "Parka mod natural"
+  },
+  {
+   "off": 29964,
+   "len": 33,
+   "src": "7cd3077b",
+   "es": "Parka mod natural"
+  },
+  {
+   "off": 30004,
+   "len": 33,
+   "src": "427407ef",
+   "es": "Plumífero básico"
+  },
+  {
+   "off": 30044,
+   "len": 33,
+   "src": "427407ef",
+   "es": "Plumífero básico"
+  },
+  {
+   "off": 30084,
+   "len": 33,
+   "src": "427407ef",
+   "es": "Plumífero básico"
+  },
+  {
+   "off": 30124,
+   "len": 33,
+   "src": "427407ef",
+   "es": "Plumífero básico"
+  },
+  {
+   "off": 30164,
+   "len": 33,
+   "src": "bb077881",
+   "es": "Plumífero femenino"
+  },
+  {
+   "off": 30204,
+   "len": 33,
+   "src": "bb077881",
+   "es": "Plumífero femenino"
+  },
+  {
+   "off": 30244,
+   "len": 33,
+   "src": "bb077881",
+   "es": "Plumífero femenino"
+  },
+  {
+   "off": 30284,
+   "len": 33,
+   "src": "bb582bb7",
+   "es": "Chaleco plumas capucha"
+  },
+  {
+   "off": 30324,
+   "len": 33,
+   "src": "bb582bb7",
+   "es": "Chaleco plumas capucha"
+  },
+  {
+   "off": 30364,
+   "len": 33,
+   "src": "bb582bb7",
+   "es": "Chaleco plumas capucha"
+  },
+  {
+   "off": 30404,
+   "len": 33,
+   "src": "bb582bb7",
+   "es": "Chaleco plumas capucha"
+  },
+  {
+   "off": 30444,
+   "len": 33,
+   "src": "1878112c",
+   "es": "Cazadora de cuero"
+  },
+  {
+   "off": 30484,
+   "len": 33,
+   "src": "1878112c",
+   "es": "Cazadora de cuero"
+  },
+  {
+   "off": 30524,
+   "len": 33,
+   "src": "1878112c",
+   "es": "Cazadora de cuero"
+  },
+  {
+   "off": 30564,
+   "len": 33,
+   "src": "1878112c",
+   "es": "Cazadora de cuero"
+  },
+  {
+   "off": 30604,
+   "len": 33,
+   "src": "1878112c",
+   "es": "Cazadora de cuero"
+  },
+  {
+   "off": 30644,
+   "len": 33,
+   "src": "b6caa573",
+   "es": "Cazadora de polipiel"
+  },
+  {
+   "off": 30684,
+   "len": 33,
+   "src": "b6caa573",
+   "es": "Cazadora de polipiel"
+  },
+  {
+   "off": 30724,
+   "len": 33,
+   "src": "b6caa573",
+   "es": "Cazadora de polipiel"
+  },
+  {
+   "off": 30764,
+   "len": 33,
+   "src": "a39622bd",
+   "es": "Cazadora cuero sencilla"
+  },
+  {
+   "off": 30804,
+   "len": 33,
+   "src": "a39622bd",
+   "es": "Cazadora cuero sencilla"
+  },
+  {
+   "off": 30844,
+   "len": 33,
+   "src": "a39622bd",
+   "es": "Cazadora cuero sencilla"
+  },
+  {
+   "off": 30884,
+   "len": 33,
+   "src": "0e7d0fcd",
+   "es": "Cazadora motera"
+  },
+  {
+   "off": 30924,
+   "len": 33,
+   "src": "0e7d0fcd",
+   "es": "Cazadora motera"
+  },
+  {
+   "off": 30964,
+   "len": 33,
+   "src": "0e7d0fcd",
+   "es": "Cazadora motera"
+  },
+  {
+   "off": 31004,
+   "len": 33,
+   "src": "0e7d0fcd",
+   "es": "Cazadora motera"
+  },
+  {
+   "off": 31044,
+   "len": 33,
+   "src": "81e2c214",
+   "es": "Motera vaquera"
+  },
+  {
+   "off": 31084,
+   "len": 33,
+   "src": "81e2c214",
+   "es": "Motera vaquera"
+  },
+  {
+   "off": 31124,
+   "len": 33,
+   "src": "81e2c214",
+   "es": "Motera vaquera"
+  },
+  {
+   "off": 31164,
+   "len": 33,
+   "src": "4a5c2f8d",
+   "es": "Vaqueros pitillo"
+  },
+  {
+   "off": 31204,
+   "len": 33,
+   "src": "4a5c2f8d",
+   "es": "Vaqueros pitillo"
+  },
+  {
+   "off": 31244,
+   "len": 33,
+   "src": "4a5c2f8d",
+   "es": "Vaqueros pitillo"
+  },
+  {
+   "off": 31284,
+   "len": 33,
+   "src": "df54a96f",
+   "es": "Pitillo desgastado"
+  },
+  {
+   "off": 31324,
+   "len": 33,
+   "src": "df54a96f",
+   "es": "Pitillo desgastado"
+  },
+  {
+   "off": 31364,
+   "len": 33,
+   "src": "df54a96f",
+   "es": "Pitillo desgastado"
+  },
+  {
+   "off": 31404,
+   "len": 33,
+   "src": "1742e07a",
+   "es": "Vaqueros rectos"
+  },
+  {
+   "off": 31444,
+   "len": 33,
+   "src": "1742e07a",
+   "es": "Vaqueros rectos"
+  },
+  {
+   "off": 31484,
+   "len": 33,
+   "src": "1742e07a",
+   "es": "Vaqueros rectos"
+  },
+  {
+   "off": 31524,
+   "len": 33,
+   "src": "1742e07a",
+   "es": "Vaqueros rectos"
+  },
+  {
+   "off": 31564,
+   "len": 33,
+   "src": "1742e07a",
+   "es": "Vaqueros rectos"
+  },
+  {
+   "off": 31604,
+   "len": 33,
+   "src": "ecf89eec",
+   "es": "Vaqueros rotos"
+  },
+  {
+   "off": 31644,
+   "len": 33,
+   "src": "ecf89eec",
+   "es": "Vaqueros rotos"
+  },
+  {
+   "off": 31684,
+   "len": 33,
+   "src": "ecf89eec",
+   "es": "Vaqueros rotos"
+  },
+  {
+   "off": 31724,
+   "len": 33,
+   "src": "d39fea50",
+   "es": "Vaqueros bordados"
+  },
+  {
+   "off": 31764,
+   "len": 33,
+   "src": "d39fea50",
+   "es": "Vaqueros bordados"
+  },
+  {
+   "off": 31804,
+   "len": 33,
+   "src": "d39fea50",
+   "es": "Vaqueros bordados"
+  },
+  {
+   "off": 31844,
+   "len": 33,
+   "src": "efcd7a7e",
+   "es": "Vaqueros vintage"
+  },
+  {
+   "off": 31884,
+   "len": 33,
+   "src": "efcd7a7e",
+   "es": "Vaqueros vintage"
+  },
+  {
+   "off": 31924,
+   "len": 33,
+   "src": "efcd7a7e",
+   "es": "Vaqueros vintage"
+  },
+  {
+   "off": 31964,
+   "len": 33,
+   "src": "a2072cde",
+   "es": "Vaqueros bootcut"
+  },
+  {
+   "off": 32004,
+   "len": 33,
+   "src": "a2072cde",
+   "es": "Vaqueros bootcut"
+  },
+  {
+   "off": 32044,
+   "len": 33,
+   "src": "a2072cde",
+   "es": "Vaqueros bootcut"
+  },
+  {
+   "off": 32084,
+   "len": 33,
+   "src": "d5c0abc9",
+   "es": "Culotte básico"
+  },
+  {
+   "off": 32124,
+   "len": 33,
+   "src": "d5c0abc9",
+   "es": "Culotte básico"
+  },
+  {
+   "off": 32164,
+   "len": 33,
+   "src": "d5c0abc9",
+   "es": "Culotte básico"
+  },
+  {
+   "off": 32204,
+   "len": 33,
+   "src": "d5c0abc9",
+   "es": "Culotte básico"
+  },
+  {
+   "off": 32244,
+   "len": 33,
+   "src": "423f5d2b",
+   "es": "Culotte con botones"
+  },
+  {
+   "off": 32284,
+   "len": 33,
+   "src": "423f5d2b",
+   "es": "Culotte con botones"
+  },
+  {
+   "off": 32324,
+   "len": 33,
+   "src": "423f5d2b",
+   "es": "Culotte con botones"
+  },
+  {
+   "off": 32364,
+   "len": 33,
+   "src": "ce942fee",
+   "es": "Culotte de encaje"
+  },
+  {
+   "off": 32404,
+   "len": 33,
+   "src": "ce942fee",
+   "es": "Culotte de encaje"
+  },
+  {
+   "off": 32444,
+   "len": 33,
+   "src": "ce942fee",
+   "es": "Culotte de encaje"
+  },
+  {
+   "off": 32484,
+   "len": 33,
+   "src": "ce942fee",
+   "es": "Culotte de encaje"
+  },
+  {
+   "off": 32524,
+   "len": 33,
+   "src": "ce942fee",
+   "es": "Culotte de encaje"
+  },
+  {
+   "off": 32564,
+   "len": 33,
+   "src": "fcc8c381",
+   "es": "Culotte de rayas"
+  },
+  {
+   "off": 32604,
+   "len": 33,
+   "src": "fcc8c381",
+   "es": "Culotte de rayas"
+  },
+  {
+   "off": 32644,
+   "len": 33,
+   "src": "fcc8c381",
+   "es": "Culotte de rayas"
+  },
+  {
+   "off": 32684,
+   "len": 33,
+   "src": "5fc83cdd",
+   "es": "Shorts naturales"
+  },
+  {
+   "off": 32724,
+   "len": 33,
+   "src": "5fc83cdd",
+   "es": "Shorts naturales"
+  },
+  {
+   "off": 32764,
+   "len": 33,
+   "src": "5fc83cdd",
+   "es": "Shorts naturales"
+  },
+  {
+   "off": 32804,
+   "len": 33,
+   "src": "5fc83cdd",
+   "es": "Shorts naturales"
+  },
+  {
+   "off": 32844,
+   "len": 33,
+   "src": "20e16f32",
+   "es": "Shorts vaqueros"
+  },
+  {
+   "off": 32884,
+   "len": 33,
+   "src": "20e16f32",
+   "es": "Shorts vaqueros"
+  },
+  {
+   "off": 32924,
+   "len": 33,
+   "src": "20e16f32",
+   "es": "Shorts vaqueros"
+  },
+  {
+   "off": 32964,
+   "len": 33,
+   "src": "75774373",
+   "es": "Shorts básicos"
+  },
+  {
+   "off": 33004,
+   "len": 33,
+   "src": "75774373",
+   "es": "Shorts básicos"
+  },
+  {
+   "off": 33044,
+   "len": 33,
+   "src": "75774373",
+   "es": "Shorts básicos"
+  },
+  {
+   "off": 33084,
+   "len": 33,
+   "src": "b70a6e9b",
+   "es": "Shorts lavados"
+  },
+  {
+   "off": 33124,
+   "len": 33,
+   "src": "b70a6e9b",
+   "es": "Shorts lavados"
+  },
+  {
+   "off": 33164,
+   "len": 33,
+   "src": "b70a6e9b",
+   "es": "Shorts lavados"
+  },
+  {
+   "off": 33204,
+   "len": 33,
+   "src": "59fcb9b3",
+   "es": "Shorts de seda"
+  },
+  {
+   "off": 33244,
+   "len": 33,
+   "src": "59fcb9b3",
+   "es": "Shorts de seda"
+  },
+  {
+   "off": 33284,
+   "len": 33,
+   "src": "59fcb9b3",
+   "es": "Shorts de seda"
+  },
+  {
+   "off": 33324,
+   "len": 33,
+   "src": "650de39c",
+   "es": "Cargo pirata"
+  },
+  {
+   "off": 33364,
+   "len": 33,
+   "src": "650de39c",
+   "es": "Cargo pirata"
+  },
+  {
+   "off": 33404,
+   "len": 33,
+   "src": "650de39c",
+   "es": "Cargo pirata"
+  },
+  {
+   "off": 33444,
+   "len": 33,
+   "src": "650de39c",
+   "es": "Cargo pirata"
+  },
+  {
+   "off": 33484,
+   "len": 33,
+   "src": "adc24aaf",
+   "es": "Cargo con cremalleras"
+  },
+  {
+   "off": 33524,
+   "len": 33,
+   "src": "adc24aaf",
+   "es": "Cargo con cremalleras"
+  },
+  {
+   "off": 33564,
+   "len": 33,
+   "src": "adc24aaf",
+   "es": "Cargo con cremalleras"
+  },
+  {
+   "off": 33604,
+   "len": 33,
+   "src": "2018d6cf",
+   "es": "Cargo estampado de hojas"
+  },
+  {
+   "off": 33644,
+   "len": 33,
+   "src": "2018d6cf",
+   "es": "Cargo estampado de hojas"
+  },
+  {
+   "off": 33684,
+   "len": 33,
+   "src": "2018d6cf",
+   "es": "Cargo estampado de hojas"
+  },
+  {
+   "off": 33724,
+   "len": 33,
+   "src": "9fd5b19c",
+   "es": "Bombacho pirata"
+  },
+  {
+   "off": 33764,
+   "len": 33,
+   "src": "9fd5b19c",
+   "es": "Bombacho pirata"
+  },
+  {
+   "off": 33804,
+   "len": 33,
+   "src": "9fd5b19c",
+   "es": "Bombacho pirata"
+  },
+  {
+   "off": 33844,
+   "len": 33,
+   "src": "9fd5b19c",
+   "es": "Bombacho pirata"
+  },
+  {
+   "off": 33884,
+   "len": 33,
+   "src": "828d1426",
+   "es": "Bombacho básico"
+  },
+  {
+   "off": 33924,
+   "len": 33,
+   "src": "828d1426",
+   "es": "Bombacho básico"
+  },
+  {
+   "off": 33964,
+   "len": 33,
+   "src": "828d1426",
+   "es": "Bombacho básico"
+  },
+  {
+   "off": 34004,
+   "len": 33,
+   "src": "31bf237a",
+   "es": "Bombacho holgado"
+  },
+  {
+   "off": 34044,
+   "len": 33,
+   "src": "31bf237a",
+   "es": "Bombacho holgado"
+  },
+  {
+   "off": 34084,
+   "len": 33,
+   "src": "31bf237a",
+   "es": "Bombacho holgado"
+  },
+  {
+   "off": 34124,
+   "len": 33,
+   "src": "de9912eb",
+   "es": "Bombacho de seda"
+  },
+  {
+   "off": 34164,
+   "len": 33,
+   "src": "de9912eb",
+   "es": "Bombacho de seda"
+  },
+  {
+   "off": 34204,
+   "len": 33,
+   "src": "de9912eb",
+   "es": "Bombacho de seda"
+  },
+  {
+   "off": 34244,
+   "len": 33,
+   "src": "0ae27528",
+   "es": "Minishorts básicos"
+  },
+  {
+   "off": 34284,
+   "len": 33,
+   "src": "0ae27528",
+   "es": "Minishorts básicos"
+  },
+  {
+   "off": 34324,
+   "len": 33,
+   "src": "0ae27528",
+   "es": "Minishorts básicos"
+  },
+  {
+   "off": 34364,
+   "len": 33,
+   "src": "0ae27528",
+   "es": "Minishorts básicos"
+  },
+  {
+   "off": 34404,
+   "len": 33,
+   "src": "ea9a84ee",
+   "es": "Minishorts con tachuelas"
+  },
+  {
+   "off": 34444,
+   "len": 33,
+   "src": "ea9a84ee",
+   "es": "Minishorts con tachuelas"
+  },
+  {
+   "off": 34484,
+   "len": 33,
+   "src": "ea9a84ee",
+   "es": "Minishorts con tachuelas"
+  },
+  {
+   "off": 34524,
+   "len": 33,
+   "src": "da65a237",
+   "es": "Minishorts de cuero"
+  },
+  {
+   "off": 34564,
+   "len": 33,
+   "src": "da65a237",
+   "es": "Minishorts de cuero"
+  },
+  {
+   "off": 34604,
+   "len": 33,
+   "src": "da65a237",
+   "es": "Minishorts de cuero"
+  },
+  {
+   "off": 34644,
+   "len": 33,
+   "src": "66893331",
+   "es": "Recto pirata"
+  },
+  {
+   "off": 34684,
+   "len": 33,
+   "src": "66893331",
+   "es": "Recto pirata"
+  },
+  {
+   "off": 34724,
+   "len": 33,
+   "src": "66893331",
+   "es": "Recto pirata"
+  },
+  {
+   "off": 34764,
+   "len": 33,
+   "src": "43057cc8",
+   "es": "Pirata de cuadros"
+  },
+  {
+   "off": 34804,
+   "len": 33,
+   "src": "43057cc8",
+   "es": "Pirata de cuadros"
+  },
+  {
+   "off": 34844,
+   "len": 33,
+   "src": "43057cc8",
+   "es": "Pirata de cuadros"
+  },
+  {
+   "off": 34884,
+   "len": 33,
+   "src": "c63c5cab",
+   "es": "Pirata con cinturón"
+  },
+  {
+   "off": 34924,
+   "len": 33,
+   "src": "c63c5cab",
+   "es": "Pirata con cinturón"
+  },
+  {
+   "off": 34964,
+   "len": 33,
+   "src": "c63c5cab",
+   "es": "Pirata con cinturón"
+  },
+  {
+   "off": 35004,
+   "len": 33,
+   "src": "516654ab",
+   "es": "Pirata con cuentas"
+  },
+  {
+   "off": 35044,
+   "len": 33,
+   "src": "516654ab",
+   "es": "Pirata con cuentas"
+  },
+  {
+   "off": 35084,
+   "len": 33,
+   "src": "516654ab",
+   "es": "Pirata con cuentas"
+  },
+  {
+   "off": 35124,
+   "len": 33,
+   "src": "c0a05cbb",
+   "es": "Pirata pintado"
+  },
+  {
+   "off": 35164,
+   "len": 33,
+   "src": "c0a05cbb",
+   "es": "Pirata pintado"
+  },
+  {
+   "off": 35204,
+   "len": 33,
+   "src": "c0a05cbb",
+   "es": "Pirata pintado"
+  },
+  {
+   "off": 35244,
+   "len": 33,
+   "src": "1ea9258f",
+   "es": "Pantalón remangado"
+  },
+  {
+   "off": 35284,
+   "len": 33,
+   "src": "1ea9258f",
+   "es": "Pantalón remangado"
+  },
+  {
+   "off": 35324,
+   "len": 33,
+   "src": "1ea9258f",
+   "es": "Pantalón remangado"
+  },
+  {
+   "off": 35364,
+   "len": 33,
+   "src": "4184f02c",
+   "es": "Pirata de lana"
+  },
+  {
+   "off": 35404,
+   "len": 33,
+   "src": "4184f02c",
+   "es": "Pirata de lana"
+  },
+  {
+   "off": 35444,
+   "len": 33,
+   "src": "4184f02c",
+   "es": "Pirata de lana"
+  },
+  {
+   "off": 35484,
+   "len": 33,
+   "src": "b576fa64",
+   "es": "Pitillo básico"
+  },
+  {
+   "off": 35524,
+   "len": 33,
+   "src": "b576fa64",
+   "es": "Pitillo básico"
+  },
+  {
+   "off": 35564,
+   "len": 33,
+   "src": "b576fa64",
+   "es": "Pitillo básico"
+  },
+  {
+   "off": 35604,
+   "len": 33,
+   "src": "b576fa64",
+   "es": "Pitillo básico"
+  },
+  {
+   "off": 35644,
+   "len": 33,
+   "src": "608cedcd",
+   "es": "Pitillo de cuero"
+  },
+  {
+   "off": 35684,
+   "len": 33,
+   "src": "608cedcd",
+   "es": "Pitillo de cuero"
+  },
+  {
+   "off": 35724,
+   "len": 33,
+   "src": "d75700f8",
+   "es": "Pitillo con bisutería"
+  },
+  {
+   "off": 35764,
+   "len": 33,
+   "src": "d75700f8",
+   "es": "Pitillo con bisutería"
+  },
+  {
+   "off": 35804,
+   "len": 33,
+   "src": "d75700f8",
+   "es": "Pitillo con bisutería"
+  },
+  {
+   "off": 35844,
+   "len": 33,
+   "src": "f1ec8898",
+   "es": "Cuero con cuentas"
+  },
+  {
+   "off": 35884,
+   "len": 33,
+   "src": "f1ec8898",
+   "es": "Cuero con cuentas"
+  },
+  {
+   "off": 35924,
+   "len": 33,
+   "src": "f1ec8898",
+   "es": "Cuero con cuentas"
+  },
+  {
+   "off": 35964,
+   "len": 33,
+   "src": "9611f926",
+   "es": "Seda con lentejuelas"
+  },
+  {
+   "off": 36004,
+   "len": 33,
+   "src": "9611f926",
+   "es": "Seda con lentejuelas"
+  },
+  {
+   "off": 36044,
+   "len": 33,
+   "src": "1f186d18",
+   "es": "Pantalón muy ancho"
+  },
+  {
+   "off": 36084,
+   "len": 33,
+   "src": "1f186d18",
+   "es": "Pantalón muy ancho"
+  },
+  {
+   "off": 36124,
+   "len": 33,
+   "src": "1f186d18",
+   "es": "Pantalón muy ancho"
+  },
+  {
+   "off": 36164,
+   "len": 33,
+   "src": "1f186d18",
+   "es": "Pantalón muy ancho"
+  },
+  {
+   "off": 36204,
+   "len": 33,
+   "src": "1f186d18",
+   "es": "Pantalón muy ancho"
+  },
+  {
+   "off": 36244,
+   "len": 33,
+   "src": "1492e223",
+   "es": "Ancho de satén"
+  },
+  {
+   "off": 36284,
+   "len": 33,
+   "src": "1492e223",
+   "es": "Ancho de satén"
+  },
+  {
+   "off": 36324,
+   "len": 33,
+   "src": "1492e223",
+   "es": "Ancho de satén"
+  },
+  {
+   "off": 36364,
+   "len": 33,
+   "src": "a3c62f0a",
+   "es": "Ancho bordado"
+  },
+  {
+   "off": 36404,
+   "len": 33,
+   "src": "a3c62f0a",
+   "es": "Ancho bordado"
+  },
+  {
+   "off": 36444,
+   "len": 33,
+   "src": "a3c62f0a",
+   "es": "Ancho bordado"
+  },
+  {
+   "off": 36484,
+   "len": 33,
+   "src": "f2a18cc9",
+   "es": "Pantalón recto"
+  },
+  {
+   "off": 36524,
+   "len": 33,
+   "src": "f2a18cc9",
+   "es": "Pantalón recto"
+  },
+  {
+   "off": 36564,
+   "len": 33,
+   "src": "f2a18cc9",
+   "es": "Pantalón recto"
+  },
+  {
+   "off": 36604,
+   "len": 33,
+   "src": "9bb0625e",
+   "es": "Pantalón de rayas"
+  },
+  {
+   "off": 36644,
+   "len": 33,
+   "src": "9bb0625e",
+   "es": "Pantalón de rayas"
+  },
+  {
+   "off": 36684,
+   "len": 33,
+   "src": "9bb0625e",
+   "es": "Pantalón de rayas"
+  },
+  {
+   "off": 36724,
+   "len": 33,
+   "src": "62b38daf",
+   "es": "Pantalón cinto de punto"
+  },
+  {
+   "off": 36764,
+   "len": 33,
+   "src": "62b38daf",
+   "es": "Pantalón cinto de punto"
+  },
+  {
+   "off": 36804,
+   "len": 33,
+   "src": "62b38daf",
+   "es": "Pantalón cinto de punto"
+  },
+  {
+   "off": 36844,
+   "len": 33,
+   "src": "6e1ba4f0",
+   "es": "Recto de lana"
+  },
+  {
+   "off": 36884,
+   "len": 33,
+   "src": "6e1ba4f0",
+   "es": "Recto de lana"
+  },
+  {
+   "off": 36924,
+   "len": 33,
+   "src": "6e1ba4f0",
+   "es": "Recto de lana"
+  },
+  {
+   "off": 36964,
+   "len": 33,
+   "src": "67af104f",
+   "es": "Seda con cuentas"
+  },
+  {
+   "off": 37004,
+   "len": 33,
+   "src": "67af104f",
+   "es": "Seda con cuentas"
+  },
+  {
+   "off": 37044,
+   "len": 33,
+   "src": "67af104f",
+   "es": "Seda con cuentas"
+  },
+  {
+   "off": 37084,
+   "len": 33,
+   "src": "014fa8c2",
+   "es": "Talle bajo"
+  },
+  {
+   "off": 37124,
+   "len": 33,
+   "src": "014fa8c2",
+   "es": "Talle bajo"
+  },
+  {
+   "off": 37164,
+   "len": 33,
+   "src": "014fa8c2",
+   "es": "Talle bajo"
+  },
+  {
+   "off": 37204,
+   "len": 33,
+   "src": "0b588d24",
+   "es": "Pantalón holgado"
+  },
+  {
+   "off": 37244,
+   "len": 33,
+   "src": "0b588d24",
+   "es": "Pantalón holgado"
+  },
+  {
+   "off": 37284,
+   "len": 33,
+   "src": "0b588d24",
+   "es": "Pantalón holgado"
+  },
+  {
+   "off": 37324,
+   "len": 33,
+   "src": "aca1a1f9",
+   "es": "Con cinto de pañuelo"
+  },
+  {
+   "off": 37364,
+   "len": 33,
+   "src": "aca1a1f9",
+   "es": "Con cinto de pañuelo"
+  },
+  {
+   "off": 37404,
+   "len": 33,
+   "src": "aca1a1f9",
+   "es": "Con cinto de pañuelo"
+  },
+  {
+   "off": 37444,
+   "len": 33,
+   "src": "0808a341",
+   "es": "Talle bajo estampado"
+  },
+  {
+   "off": 37484,
+   "len": 33,
+   "src": "0808a341",
+   "es": "Talle bajo estampado"
+  },
+  {
+   "off": 37524,
+   "len": 33,
+   "src": "0808a341",
+   "es": "Talle bajo estampado"
+  },
+  {
+   "off": 37564,
+   "len": 33,
+   "src": "d335a8f8",
+   "es": "Vaquero recto pirata"
+  },
+  {
+   "off": 37604,
+   "len": 33,
+   "src": "d335a8f8",
+   "es": "Vaquero recto pirata"
+  },
+  {
+   "off": 37644,
+   "len": 33,
+   "src": "d335a8f8",
+   "es": "Vaquero recto pirata"
+  },
+  {
+   "off": 37684,
+   "len": 33,
+   "src": "441686dc",
+   "es": "Falda tulipán básica"
+  },
+  {
+   "off": 37724,
+   "len": 33,
+   "src": "441686dc",
+   "es": "Falda tulipán básica"
+  },
+  {
+   "off": 37764,
+   "len": 33,
+   "src": "441686dc",
+   "es": "Falda tulipán básica"
+  },
+  {
+   "off": 37804,
+   "len": 33,
+   "src": "92889e6e",
+   "es": "Tulipán de seda"
+  },
+  {
+   "off": 37844,
+   "len": 33,
+   "src": "92889e6e",
+   "es": "Tulipán de seda"
+  },
+  {
+   "off": 37884,
+   "len": 33,
+   "src": "92889e6e",
+   "es": "Tulipán de seda"
+  },
+  {
+   "off": 37924,
+   "len": 33,
+   "src": "63441ab7",
+   "es": "Tulipán con volantes"
+  },
+  {
+   "off": 37964,
+   "len": 33,
+   "src": "63441ab7",
+   "es": "Tulipán con volantes"
+  },
+  {
+   "off": 38004,
+   "len": 33,
+   "src": "63441ab7",
+   "es": "Tulipán con volantes"
+  },
+  {
+   "off": 38044,
+   "len": 33,
+   "src": "16de3b94",
+   "es": "Tulipán de encaje"
+  },
+  {
+   "off": 38084,
+   "len": 33,
+   "src": "16de3b94",
+   "es": "Tulipán de encaje"
+  },
+  {
+   "off": 38124,
+   "len": 33,
+   "src": "16de3b94",
+   "es": "Tulipán de encaje"
+  },
+  {
+   "off": 38164,
+   "len": 33,
+   "src": "45c48b81",
+   "es": "Tulipán pata de gallo"
+  },
+  {
+   "off": 38204,
+   "len": 33,
+   "src": "45c48b81",
+   "es": "Tulipán pata de gallo"
+  },
+  {
+   "off": 38244,
+   "len": 33,
+   "src": "45c48b81",
+   "es": "Tulipán pata de gallo"
+  },
+  {
+   "off": 38284,
+   "len": 33,
+   "src": "b13ba11a",
+   "es": "Tulipán de ante"
+  },
+  {
+   "off": 38324,
+   "len": 33,
+   "src": "b13ba11a",
+   "es": "Tulipán de ante"
+  },
+  {
+   "off": 38364,
+   "len": 33,
+   "src": "b13ba11a",
+   "es": "Tulipán de ante"
+  },
+  {
+   "off": 38404,
+   "len": 33,
+   "src": "f7c311c5",
+   "es": "Tulipán seda y cinto"
+  },
+  {
+   "off": 38444,
+   "len": 33,
+   "src": "f7c311c5",
+   "es": "Tulipán seda y cinto"
+  },
+  {
+   "off": 38484,
+   "len": 33,
+   "src": "f7c311c5",
+   "es": "Tulipán seda y cinto"
+  },
+  {
+   "off": 38524,
+   "len": 33,
+   "src": "cf9e6389",
+   "es": "Tulipán étnica"
+  },
+  {
+   "off": 38564,
+   "len": 33,
+   "src": "cf9e6389",
+   "es": "Tulipán étnica"
+  },
+  {
+   "off": 38604,
+   "len": 33,
+   "src": "cf9e6389",
+   "es": "Tulipán étnica"
+  },
+  {
+   "off": 38644,
+   "len": 33,
+   "src": "1155e9ce",
+   "es": "Tulipán metalizada"
+  },
+  {
+   "off": 38684,
+   "len": 33,
+   "src": "1155e9ce",
+   "es": "Tulipán metalizada"
+  },
+  {
+   "off": 38724,
+   "len": 33,
+   "src": "1155e9ce",
+   "es": "Tulipán metalizada"
+  },
+  {
+   "off": 38764,
+   "len": 33,
+   "src": "317e2e95",
+   "es": "Tulipán vintage"
+  },
+  {
+   "off": 38804,
+   "len": 33,
+   "src": "317e2e95",
+   "es": "Tulipán vintage"
+  },
+  {
+   "off": 38844,
+   "len": 33,
+   "src": "317e2e95",
+   "es": "Tulipán vintage"
+  },
+  {
+   "off": 38884,
+   "len": 33,
+   "src": "f1e376da",
+   "es": "Falda globo básica"
+  },
+  {
+   "off": 38924,
+   "len": 33,
+   "src": "f1e376da",
+   "es": "Falda globo básica"
+  },
+  {
+   "off": 38964,
+   "len": 33,
+   "src": "f1e376da",
+   "es": "Falda globo básica"
+  },
+  {
+   "off": 39004,
+   "len": 33,
+   "src": "cbc50db4",
+   "es": "Falda globo de gasa"
+  },
+  {
+   "off": 39044,
+   "len": 33,
+   "src": "cbc50db4",
+   "es": "Falda globo de gasa"
+  },
+  {
+   "off": 39084,
+   "len": 33,
+   "src": "cbc50db4",
+   "es": "Falda globo de gasa"
+  },
+  {
+   "off": 39124,
+   "len": 33,
+   "src": "d97dbf54",
+   "es": "Falda globo floral"
+  },
+  {
+   "off": 39164,
+   "len": 33,
+   "src": "d97dbf54",
+   "es": "Falda globo floral"
+  },
+  {
+   "off": 39204,
+   "len": 33,
+   "src": "d97dbf54",
+   "es": "Falda globo floral"
+  },
+  {
+   "off": 39244,
+   "len": 33,
+   "src": "e3b89a0e",
+   "es": "Falda globo acuarela"
+  },
+  {
+   "off": 39284,
+   "len": 33,
+   "src": "e3b89a0e",
+   "es": "Falda globo acuarela"
+  },
+  {
+   "off": 39324,
+   "len": 33,
+   "src": "e3b89a0e",
+   "es": "Falda globo acuarela"
+  },
+  {
+   "off": 39364,
+   "len": 33,
+   "src": "cc87dfe9",
+   "es": "Falda con vuelo básica"
+  },
+  {
+   "off": 39404,
+   "len": 33,
+   "src": "cc87dfe9",
+   "es": "Falda con vuelo básica"
+  },
+  {
+   "off": 39444,
+   "len": 33,
+   "src": "cc87dfe9",
+   "es": "Falda con vuelo básica"
+  },
+  {
+   "off": 39484,
+   "len": 33,
+   "src": "cc87dfe9",
+   "es": "Falda con vuelo básica"
+  },
+  {
+   "off": 39524,
+   "len": 33,
+   "src": "cc87dfe9",
+   "es": "Falda con vuelo básica"
+  },
+  {
+   "off": 39564,
+   "len": 33,
+   "src": "910a8c05",
+   "es": "Falda fruncida"
+  },
+  {
+   "off": 39604,
+   "len": 33,
+   "src": "910a8c05",
+   "es": "Falda fruncida"
+  },
+  {
+   "off": 39644,
+   "len": 33,
+   "src": "910a8c05",
+   "es": "Falda fruncida"
+  },
+  {
+   "off": 39684,
+   "len": 33,
+   "src": "2565a510",
+   "es": "Falda vuelo de encaje"
+  },
+  {
+   "off": 39724,
+   "len": 33,
+   "src": "2565a510",
+   "es": "Falda vuelo de encaje"
+  },
+  {
+   "off": 39764,
+   "len": 33,
+   "src": "2565a510",
+   "es": "Falda vuelo de encaje"
+  },
+  {
+   "off": 39804,
+   "len": 33,
+   "src": "65b73a87",
+   "es": "Falda flores acuarela"
+  },
+  {
+   "off": 39844,
+   "len": 33,
+   "src": "65b73a87",
+   "es": "Falda flores acuarela"
+  },
+  {
+   "off": 39884,
+   "len": 33,
+   "src": "65b73a87",
+   "es": "Falda flores acuarela"
+  },
+  {
+   "off": 39924,
+   "len": 33,
+   "src": "9545a22a",
+   "es": "Falda con lazo"
+  },
+  {
+   "off": 39964,
+   "len": 33,
+   "src": "9545a22a",
+   "es": "Falda con lazo"
+  },
+  {
+   "off": 40004,
+   "len": 33,
+   "src": "9545a22a",
+   "es": "Falda con lazo"
+  },
+  {
+   "off": 40044,
+   "len": 33,
+   "src": "adaeba69",
+   "es": "Falda vuelo florecitas"
+  },
+  {
+   "off": 40084,
+   "len": 33,
+   "src": "adaeba69",
+   "es": "Falda vuelo florecitas"
+  },
+  {
+   "off": 40124,
+   "len": 33,
+   "src": "adaeba69",
+   "es": "Falda vuelo florecitas"
+  },
+  {
+   "off": 40164,
+   "len": 33,
+   "src": "5eaf52c7",
+   "es": "Falda vuelo floral"
+  },
+  {
+   "off": 40204,
+   "len": 33,
+   "src": "5eaf52c7",
+   "es": "Falda vuelo floral"
+  },
+  {
+   "off": 40244,
+   "len": 33,
+   "src": "5eaf52c7",
+   "es": "Falda vuelo floral"
+  },
+  {
+   "off": 40284,
+   "len": 33,
+   "src": "23de3080",
+   "es": "Falda de seda con lamé"
+  },
+  {
+   "off": 40324,
+   "len": 33,
+   "src": "23de3080",
+   "es": "Falda de seda con lamé"
+  },
+  {
+   "off": 40364,
+   "len": 33,
+   "src": "23de3080",
+   "es": "Falda de seda con lamé"
+  },
+  {
+   "off": 40404,
+   "len": 33,
+   "src": "1696c902",
+   "es": "Falda tubo básica"
+  },
+  {
+   "off": 40444,
+   "len": 33,
+   "src": "1696c902",
+   "es": "Falda tubo básica"
+  },
+  {
+   "off": 40484,
+   "len": 33,
+   "src": "1696c902",
+   "es": "Falda tubo básica"
+  },
+  {
+   "off": 40524,
+   "len": 33,
+   "src": "ea558f73",
+   "es": "Tubo drapeada"
+  },
+  {
+   "off": 40564,
+   "len": 33,
+   "src": "ea558f73",
+   "es": "Tubo drapeada"
+  },
+  {
+   "off": 40604,
+   "len": 33,
+   "src": "ea558f73",
+   "es": "Tubo drapeada"
+  },
+  {
+   "off": 40644,
+   "len": 33,
+   "src": "b3397b8b",
+   "es": "Tubo fruncida con cinto"
+  },
+  {
+   "off": 40684,
+   "len": 33,
+   "src": "b3397b8b",
+   "es": "Tubo fruncida con cinto"
+  },
+  {
+   "off": 40724,
+   "len": 33,
+   "src": "b3397b8b",
+   "es": "Tubo fruncida con cinto"
+  },
+  {
+   "off": 40764,
+   "len": 33,
+   "src": "b3397b8b",
+   "es": "Tubo fruncida con cinto"
+  },
+  {
+   "off": 40804,
+   "len": 33,
+   "src": "b3397b8b",
+   "es": "Tubo fruncida con cinto"
+  },
+  {
+   "off": 40844,
+   "len": 33,
+   "src": "7212b53b",
+   "es": "Tubo con tachuelas"
+  },
+  {
+   "off": 40884,
+   "len": 33,
+   "src": "7212b53b",
+   "es": "Tubo con tachuelas"
+  },
+  {
+   "off": 40924,
+   "len": 33,
+   "src": "7212b53b",
+   "es": "Tubo con tachuelas"
+  },
+  {
+   "off": 40964,
+   "len": 33,
+   "src": "bbc4057f",
+   "es": "Tubo de seda drapeada"
+  },
+  {
+   "off": 41004,
+   "len": 33,
+   "src": "bbc4057f",
+   "es": "Tubo de seda drapeada"
+  },
+  {
+   "off": 41044,
+   "len": 33,
+   "src": "bbc4057f",
+   "es": "Tubo de seda drapeada"
+  },
+  {
+   "off": 41084,
+   "len": 33,
+   "src": "f4a79433",
+   "es": "Falda tubo de encaje"
+  },
+  {
+   "off": 41124,
+   "len": 33,
+   "src": "f4a79433",
+   "es": "Falda tubo de encaje"
+  },
+  {
+   "off": 41164,
+   "len": 33,
+   "src": "12ebd101",
+   "es": "Tubo de lentejuelas"
+  },
+  {
+   "off": 41204,
+   "len": 33,
+   "src": "12ebd101",
+   "es": "Tubo de lentejuelas"
+  },
+  {
+   "off": 41244,
+   "len": 33,
+   "src": "f0f7a712",
+   "es": "Mini tubo básica"
+  },
+  {
+   "off": 41284,
+   "len": 33,
+   "src": "f0f7a712",
+   "es": "Mini tubo básica"
+  },
+  {
+   "off": 41324,
+   "len": 33,
+   "src": "f0f7a712",
+   "es": "Mini tubo básica"
+  },
+  {
+   "off": 41364,
+   "len": 33,
+   "src": "f0f7a712",
+   "es": "Mini tubo básica"
+  },
+  {
+   "off": 41404,
+   "len": 33,
+   "src": "763254f2",
+   "es": "Mini tubo con cinturón"
+  },
+  {
+   "off": 41444,
+   "len": 33,
+   "src": "763254f2",
+   "es": "Mini tubo con cinturón"
+  },
+  {
+   "off": 41484,
+   "len": 33,
+   "src": "763254f2",
+   "es": "Mini tubo con cinturón"
+  },
+  {
+   "off": 41524,
+   "len": 33,
+   "src": "5b243c36",
+   "es": "Mini tubo tricolor"
+  },
+  {
+   "off": 41564,
+   "len": 33,
+   "src": "5b243c36",
+   "es": "Mini tubo tricolor"
+  },
+  {
+   "off": 41604,
+   "len": 33,
+   "src": "5b243c36",
+   "es": "Mini tubo tricolor"
+  },
+  {
+   "off": 41644,
+   "len": 33,
+   "src": "a75aafd8",
+   "es": "Mini tubo cargo"
+  },
+  {
+   "off": 41684,
+   "len": 33,
+   "src": "a75aafd8",
+   "es": "Mini tubo cargo"
+  },
+  {
+   "off": 41724,
+   "len": 33,
+   "src": "a75aafd8",
+   "es": "Mini tubo cargo"
+  },
+  {
+   "off": 41764,
+   "len": 33,
+   "src": "48d4b509",
+   "es": "Mini tubo de tweed"
+  },
+  {
+   "off": 41804,
+   "len": 33,
+   "src": "48d4b509",
+   "es": "Mini tubo de tweed"
+  },
+  {
+   "off": 41844,
+   "len": 33,
+   "src": "48d4b509",
+   "es": "Mini tubo de tweed"
+  },
+  {
+   "off": 41884,
+   "len": 33,
+   "src": "8492811c",
+   "es": "Tubo vaquera lavada"
+  },
+  {
+   "off": 41924,
+   "len": 33,
+   "src": "8492811c",
+   "es": "Tubo vaquera lavada"
+  },
+  {
+   "off": 41964,
+   "len": 33,
+   "src": "8492811c",
+   "es": "Tubo vaquera lavada"
+  },
+  {
+   "off": 42004,
+   "len": 33,
+   "src": "843db80e",
+   "es": "Mini tubo de satén"
+  },
+  {
+   "off": 42044,
+   "len": 33,
+   "src": "843db80e",
+   "es": "Mini tubo de satén"
+  },
+  {
+   "off": 42084,
+   "len": 33,
+   "src": "843db80e",
+   "es": "Mini tubo de satén"
+  },
+  {
+   "off": 42124,
+   "len": 33,
+   "src": "0d0ecb45",
+   "es": "Mini tubo floral"
+  },
+  {
+   "off": 42164,
+   "len": 33,
+   "src": "0d0ecb45",
+   "es": "Mini tubo floral"
+  },
+  {
+   "off": 42204,
+   "len": 33,
+   "src": "0d0ecb45",
+   "es": "Mini tubo floral"
+  },
+  {
+   "off": 42244,
+   "len": 33,
+   "src": "71000dd2",
+   "es": "Mini tubo seda floral"
+  },
+  {
+   "off": 42284,
+   "len": 33,
+   "src": "71000dd2",
+   "es": "Mini tubo seda floral"
+  },
+  {
+   "off": 42324,
+   "len": 33,
+   "src": "71000dd2",
+   "es": "Mini tubo seda floral"
+  },
+  {
+   "off": 42364,
+   "len": 33,
+   "src": "e2af86c4",
+   "es": "Mini tubo degradada"
+  },
+  {
+   "off": 42404,
+   "len": 33,
+   "src": "e2af86c4",
+   "es": "Mini tubo degradada"
+  },
+  {
+   "off": 42444,
+   "len": 33,
+   "src": "e2af86c4",
+   "es": "Mini tubo degradada"
+  },
+  {
+   "off": 42484,
+   "len": 33,
+   "src": "394be12b",
+   "es": "Mini tubo de encaje"
+  },
+  {
+   "off": 42524,
+   "len": 33,
+   "src": "394be12b",
+   "es": "Mini tubo de encaje"
+  },
+  {
+   "off": 42564,
+   "len": 33,
+   "src": "394be12b",
+   "es": "Mini tubo de encaje"
+  },
+  {
+   "off": 42604,
+   "len": 33,
+   "src": "ade8b8e9",
+   "es": "Minifalda de capas"
+  },
+  {
+   "off": 42644,
+   "len": 33,
+   "src": "ade8b8e9",
+   "es": "Minifalda de capas"
+  },
+  {
+   "off": 42684,
+   "len": 33,
+   "src": "ade8b8e9",
+   "es": "Minifalda de capas"
+  },
+  {
+   "off": 42724,
+   "len": 33,
+   "src": "ade8b8e9",
+   "es": "Minifalda de capas"
+  },
+  {
+   "off": 42764,
+   "len": 33,
+   "src": "2d3bb919",
+   "es": "Mini capas y cinturón"
+  },
+  {
+   "off": 42804,
+   "len": 33,
+   "src": "2d3bb919",
+   "es": "Mini capas y cinturón"
+  },
+  {
+   "off": 42844,
+   "len": 33,
+   "src": "2d3bb919",
+   "es": "Mini capas y cinturón"
+  },
+  {
+   "off": 42884,
+   "len": 33,
+   "src": "2d3bb919",
+   "es": "Mini capas y cinturón"
+  },
+  {
+   "off": 42924,
+   "len": 33,
+   "src": "2d3bb919",
+   "es": "Mini capas y cinturón"
+  },
+  {
+   "off": 42964,
+   "len": 33,
+   "src": "4ff87a11",
+   "es": "Mini de capas floral"
+  },
+  {
+   "off": 43004,
+   "len": 33,
+   "src": "4ff87a11",
+   "es": "Mini de capas floral"
+  },
+  {
+   "off": 43044,
+   "len": 33,
+   "src": "4ff87a11",
+   "es": "Mini de capas floral"
+  },
+  {
+   "off": 43084,
+   "len": 33,
+   "src": "2ea65190",
+   "es": "Mini capas leopardo"
+  },
+  {
+   "off": 43124,
+   "len": 33,
+   "src": "2ea65190",
+   "es": "Mini capas leopardo"
+  },
+  {
+   "off": 43164,
+   "len": 33,
+   "src": "2ea65190",
+   "es": "Mini capas leopardo"
+  },
+  {
+   "off": 43204,
+   "len": 33,
+   "src": "2ede963f",
+   "es": "Mini capas de topos"
+  },
+  {
+   "off": 43244,
+   "len": 33,
+   "src": "2ede963f",
+   "es": "Mini capas de topos"
+  },
+  {
+   "off": 43284,
+   "len": 33,
+   "src": "2ede963f",
+   "es": "Mini capas de topos"
+  },
+  {
+   "off": 43324,
+   "len": 33,
+   "src": "ba73ea73",
+   "es": "Mini capas de tweed"
+  },
+  {
+   "off": 43364,
+   "len": 33,
+   "src": "ba73ea73",
+   "es": "Mini capas de tweed"
+  },
+  {
+   "off": 43404,
+   "len": 33,
+   "src": "ba73ea73",
+   "es": "Mini capas de tweed"
+  },
+  {
+   "off": 43444,
+   "len": 33,
+   "src": "611ac924",
+   "es": "Mini capas florecitas"
+  },
+  {
+   "off": 43484,
+   "len": 33,
+   "src": "611ac924",
+   "es": "Mini capas florecitas"
+  },
+  {
+   "off": 43524,
+   "len": 33,
+   "src": "611ac924",
+   "es": "Mini capas florecitas"
+  },
+  {
+   "off": 43564,
+   "len": 33,
+   "src": "aa86631d",
+   "es": "Mini capas de encaje"
+  },
+  {
+   "off": 43604,
+   "len": 33,
+   "src": "aa86631d",
+   "es": "Mini capas de encaje"
+  },
+  {
+   "off": 43644,
+   "len": 33,
+   "src": "aa86631d",
+   "es": "Mini capas de encaje"
+  },
+  {
+   "off": 43684,
+   "len": 33,
+   "src": "d04fac90",
+   "es": "Mini de volantes"
+  },
+  {
+   "off": 43724,
+   "len": 33,
+   "src": "d04fac90",
+   "es": "Mini de volantes"
+  },
+  {
+   "off": 43764,
+   "len": 33,
+   "src": "d04fac90",
+   "es": "Mini de volantes"
+  },
+  {
+   "off": 43804,
+   "len": 33,
+   "src": "e37b8b5e",
+   "es": "Capas algodón y encaje"
+  },
+  {
+   "off": 43844,
+   "len": 33,
+   "src": "e37b8b5e",
+   "es": "Capas algodón y encaje"
+  },
+  {
+   "off": 43884,
+   "len": 33,
+   "src": "e37b8b5e",
+   "es": "Capas algodón y encaje"
+  },
+  {
+   "off": 43924,
+   "len": 33,
+   "src": "e8c828ef",
+   "es": "Mini con bajo de encaje"
+  },
+  {
+   "off": 43964,
+   "len": 33,
+   "src": "e8c828ef",
+   "es": "Mini con bajo de encaje"
+  },
+  {
+   "off": 44004,
+   "len": 33,
+   "src": "e8c828ef",
+   "es": "Mini con bajo de encaje"
+  },
+  {
+   "off": 44044,
+   "len": 33,
+   "src": "586764b3",
+   "es": "Capas encaje de rosas"
+  },
+  {
+   "off": 44084,
+   "len": 33,
+   "src": "586764b3",
+   "es": "Capas encaje de rosas"
+  },
+  {
+   "off": 44124,
+   "len": 33,
+   "src": "586764b3",
+   "es": "Capas encaje de rosas"
+  },
+  {
+   "off": 44164,
+   "len": 33,
+   "src": "0cc2754c",
+   "es": "Micro mini"
+  },
+  {
+   "off": 44204,
+   "len": 33,
+   "src": "0cc2754c",
+   "es": "Micro mini"
+  },
+  {
+   "off": 44244,
+   "len": 33,
+   "src": "0cc2754c",
+   "es": "Micro mini"
+  },
+  {
+   "off": 44284,
+   "len": 33,
+   "src": "0cc2754c",
+   "es": "Micro mini"
+  },
+  {
+   "off": 44324,
+   "len": 33,
+   "src": "0cc2754c",
+   "es": "Micro mini"
+  },
+  {
+   "off": 44364,
+   "len": 33,
+   "src": "a7d50a85",
+   "es": "Micro mini con cuentas"
+  },
+  {
+   "off": 44404,
+   "len": 33,
+   "src": "a7d50a85",
+   "es": "Micro mini con cuentas"
+  },
+  {
+   "off": 44444,
+   "len": 33,
+   "src": "a7d50a85",
+   "es": "Micro mini con cuentas"
+  },
+  {
+   "off": 44484,
+   "len": 33,
+   "src": "898494b1",
+   "es": "Micro mini lamé a rayas"
+  },
+  {
+   "off": 44524,
+   "len": 33,
+   "src": "898494b1",
+   "es": "Micro mini lamé a rayas"
+  },
+  {
+   "off": 44564,
+   "len": 33,
+   "src": "ce88c801",
+   "es": "Mini vaquera rota"
+  },
+  {
+   "off": 44604,
+   "len": 33,
+   "src": "ce88c801",
+   "es": "Mini vaquera rota"
+  },
+  {
+   "off": 44644,
+   "len": 33,
+   "src": "ce88c801",
+   "es": "Mini vaquera rota"
+  },
+  {
+   "off": 44684,
+   "len": 33,
+   "src": "734c8a67",
+   "es": "Micro mini cebra"
+  },
+  {
+   "off": 44724,
+   "len": 33,
+   "src": "734c8a67",
+   "es": "Micro mini cebra"
+  },
+  {
+   "off": 44764,
+   "len": 33,
+   "src": "658880e3",
+   "es": "Micro mini floral"
+  },
+  {
+   "off": 44804,
+   "len": 33,
+   "src": "658880e3",
+   "es": "Micro mini floral"
+  },
+  {
+   "off": 44844,
+   "len": 33,
+   "src": "658880e3",
+   "es": "Micro mini floral"
+  },
+  {
+   "off": 44884,
+   "len": 33,
+   "src": "a297468d",
+   "es": "Minifalda básica"
+  },
+  {
+   "off": 44924,
+   "len": 33,
+   "src": "a297468d",
+   "es": "Minifalda básica"
+  },
+  {
+   "off": 44964,
+   "len": 33,
+   "src": "a297468d",
+   "es": "Minifalda básica"
+  },
+  {
+   "off": 45004,
+   "len": 33,
+   "src": "21b5a385",
+   "es": "Mini vuelo lentejuelas"
+  },
+  {
+   "off": 45044,
+   "len": 33,
+   "src": "21b5a385",
+   "es": "Mini vuelo lentejuelas"
+  },
+  {
+   "off": 45084,
+   "len": 33,
+   "src": "21b5a385",
+   "es": "Mini vuelo lentejuelas"
+  },
+  {
+   "off": 45124,
+   "len": 33,
+   "src": "ce88c801",
+   "es": "Mini vaquera rota"
+  },
+  {
+   "off": 45164,
+   "len": 33,
+   "src": "ce88c801",
+   "es": "Mini vaquera rota"
+  },
+  {
+   "off": 45204,
+   "len": 33,
+   "src": "ce88c801",
+   "es": "Mini vaquera rota"
+  },
+  {
+   "off": 45244,
+   "len": 33,
+   "src": "4c2f1c68",
+   "es": "Mini evasé de encaje"
+  },
+  {
+   "off": 45284,
+   "len": 33,
+   "src": "4c2f1c68",
+   "es": "Mini evasé de encaje"
+  },
+  {
+   "off": 45324,
+   "len": 33,
+   "src": "4c2f1c68",
+   "es": "Mini evasé de encaje"
+  },
+  {
+   "off": 45364,
+   "len": 33,
+   "src": "87170969",
+   "es": "Mini volantes y cinto"
+  },
+  {
+   "off": 45404,
+   "len": 33,
+   "src": "87170969",
+   "es": "Mini volantes y cinto"
+  },
+  {
+   "off": 45444,
+   "len": 33,
+   "src": "a64e16c5",
+   "es": "Minifalda de tweed"
+  },
+  {
+   "off": 45484,
+   "len": 33,
+   "src": "a64e16c5",
+   "es": "Minifalda de tweed"
+  },
+  {
+   "off": 45524,
+   "len": 33,
+   "src": "a64e16c5",
+   "es": "Minifalda de tweed"
+  },
+  {
+   "off": 45564,
+   "len": 33,
+   "src": "64829f27",
+   "es": "Mini evasé con encaje"
+  },
+  {
+   "off": 45604,
+   "len": 33,
+   "src": "64829f27",
+   "es": "Mini evasé con encaje"
+  },
+  {
+   "off": 45644,
+   "len": 33,
+   "src": "64829f27",
+   "es": "Mini evasé con encaje"
+  },
+  {
+   "off": 45684,
+   "len": 33,
+   "src": "d3095e83",
+   "es": "Mini evasé cebra"
+  },
+  {
+   "off": 45724,
+   "len": 33,
+   "src": "d3095e83",
+   "es": "Mini evasé cebra"
+  },
+  {
+   "off": 45764,
+   "len": 33,
+   "src": "d3095e83",
+   "es": "Mini evasé cebra"
+  },
+  {
+   "off": 45804,
+   "len": 33,
+   "src": "c6afd4d6",
+   "es": "Minifalda de leopardo"
+  },
+  {
+   "off": 45844,
+   "len": 33,
+   "src": "c6afd4d6",
+   "es": "Minifalda de leopardo"
+  },
+  {
+   "off": 45884,
+   "len": 33,
+   "src": "c6afd4d6",
+   "es": "Minifalda de leopardo"
+  },
+  {
+   "off": 45924,
+   "len": 33,
+   "src": "90c21f2a",
+   "es": "Mini gasa y volantes"
+  },
+  {
+   "off": 45964,
+   "len": 33,
+   "src": "90c21f2a",
+   "es": "Mini gasa y volantes"
+  },
+  {
+   "off": 46004,
+   "len": 33,
+   "src": "e0f468d0",
+   "es": "Mini tweed de verano"
+  },
+  {
+   "off": 46044,
+   "len": 33,
+   "src": "e0f468d0",
+   "es": "Mini tweed de verano"
+  },
+  {
+   "off": 46084,
+   "len": 33,
+   "src": "e0f468d0",
+   "es": "Mini tweed de verano"
+  },
+  {
+   "off": 46124,
+   "len": 33,
+   "src": "2bc325f6",
+   "es": "Mini tweed plisada"
+  },
+  {
+   "off": 46164,
+   "len": 33,
+   "src": "2bc325f6",
+   "es": "Mini tweed plisada"
+  },
+  {
+   "off": 46204,
+   "len": 33,
+   "src": "2bc325f6",
+   "es": "Mini tweed plisada"
+  },
+  {
+   "off": 46244,
+   "len": 33,
+   "src": "6a3d6354",
+   "es": "Falda larga básica"
+  },
+  {
+   "off": 46284,
+   "len": 33,
+   "src": "6a3d6354",
+   "es": "Falda larga básica"
+  },
+  {
+   "off": 46324,
+   "len": 33,
+   "src": "6a3d6354",
+   "es": "Falda larga básica"
+  },
+  {
+   "off": 46364,
+   "len": 33,
+   "src": "6a3d6354",
+   "es": "Falda larga básica"
+  },
+  {
+   "off": 46404,
+   "len": 33,
+   "src": "6a3d6354",
+   "es": "Falda larga básica"
+  },
+  {
+   "off": 46444,
+   "len": 33,
+   "src": "1266f150",
+   "es": "Vestido largo degradado"
+  },
+  {
+   "off": 46484,
+   "len": 33,
+   "src": "1266f150",
+   "es": "Vestido largo degradado"
+  },
+  {
+   "off": 46524,
+   "len": 33,
+   "src": "1266f150",
+   "es": "Vestido largo degradado"
+  },
+  {
+   "off": 46564,
+   "len": 33,
+   "src": "9ecaaad0",
+   "es": "Largo con encaje"
+  },
+  {
+   "off": 46604,
+   "len": 33,
+   "src": "9ecaaad0",
+   "es": "Largo con encaje"
+  },
+  {
+   "off": 46644,
+   "len": 33,
+   "src": "9ecaaad0",
+   "es": "Largo con encaje"
+  },
+  {
+   "off": 46684,
+   "len": 33,
+   "src": "ec1c8a60",
+   "es": "Largo con punto"
+  },
+  {
+   "off": 46724,
+   "len": 33,
+   "src": "ec1c8a60",
+   "es": "Largo con punto"
+  },
+  {
+   "off": 46764,
+   "len": 33,
+   "src": "ec1c8a60",
+   "es": "Largo con punto"
+  },
+  {
+   "off": 46804,
+   "len": 33,
+   "src": "12acfffa",
+   "es": "Largo con seda"
+  },
+  {
+   "off": 46844,
+   "len": 33,
+   "src": "12acfffa",
+   "es": "Largo con seda"
+  },
+  {
+   "off": 46884,
+   "len": 33,
+   "src": "12acfffa",
+   "es": "Largo con seda"
+  },
+  {
+   "off": 46924,
+   "len": 33,
+   "src": "0b405a4b",
+   "es": "Calcetines"
+  },
+  {
+   "off": 46964,
+   "len": 33,
+   "src": "0b405a4b",
+   "es": "Calcetines"
+  },
+  {
+   "off": 47004,
+   "len": 33,
+   "src": "0b405a4b",
+   "es": "Calcetines"
+  },
+  {
+   "off": 47044,
+   "len": 33,
+   "src": "0b405a4b",
+   "es": "Calcetines"
+  },
+  {
+   "off": 47084,
+   "len": 33,
+   "src": "0711ff32",
+   "es": "Calcetines de canalé"
+  },
+  {
+   "off": 47124,
+   "len": 33,
+   "src": "0711ff32",
+   "es": "Calcetines de canalé"
+  },
+  {
+   "off": 47164,
+   "len": 33,
+   "src": "0711ff32",
+   "es": "Calcetines de canalé"
+  },
+  {
+   "off": 47204,
+   "len": 33,
+   "src": "0711ff32",
+   "es": "Calcetines de canalé"
+  },
+  {
+   "off": 47244,
+   "len": 33,
+   "src": "0711ff32",
+   "es": "Calcetines de canalé"
+  },
+  {
+   "off": 47284,
+   "len": 33,
+   "src": "5e0f31ce",
+   "es": "Medias de color"
+  },
+  {
+   "off": 47324,
+   "len": 33,
+   "src": "5e0f31ce",
+   "es": "Medias de color"
+  },
+  {
+   "off": 47364,
+   "len": 33,
+   "src": "5e0f31ce",
+   "es": "Medias de color"
+  },
+  {
+   "off": 47404,
+   "len": 33,
+   "src": "5e0f31ce",
+   "es": "Medias de color"
+  },
+  {
+   "off": 47444,
+   "len": 33,
+   "src": "5e0f31ce",
+   "es": "Medias de color"
+  },
+  {
+   "off": 47484,
+   "len": 33,
+   "src": "5e0f31ce",
+   "es": "Medias de color"
+  },
+  {
+   "off": 47524,
+   "len": 33,
+   "src": "9a74bb37",
+   "es": "Medias de rejilla"
+  },
+  {
+   "off": 47564,
+   "len": 33,
+   "src": "9a74bb37",
+   "es": "Medias de rejilla"
+  },
+  {
+   "off": 47604,
+   "len": 33,
+   "src": "9a74bb37",
+   "es": "Medias de rejilla"
+  },
+  {
+   "off": 47644,
+   "len": 33,
+   "src": "9a74bb37",
+   "es": "Medias de rejilla"
+  },
+  {
+   "off": 47684,
+   "len": 33,
+   "src": "9a74bb37",
+   "es": "Medias de rejilla"
+  },
+  {
+   "off": 47724,
+   "len": 33,
+   "src": "452672a1",
+   "es": "Leggings de color"
+  },
+  {
+   "off": 47764,
+   "len": 33,
+   "src": "452672a1",
+   "es": "Leggings de color"
+  },
+  {
+   "off": 47804,
+   "len": 33,
+   "src": "452672a1",
+   "es": "Leggings de color"
+  },
+  {
+   "off": 47844,
+   "len": 33,
+   "src": "452672a1",
+   "es": "Leggings de color"
+  },
+  {
+   "off": 47884,
+   "len": 33,
+   "src": "452672a1",
+   "es": "Leggings de color"
+  },
+  {
+   "off": 47924,
+   "len": 33,
+   "src": "452672a1",
+   "es": "Leggings de color"
+  },
+  {
+   "off": 47964,
+   "len": 33,
+   "src": "f0734ec1",
+   "es": "Leggings con tachuelas"
+  },
+  {
+   "off": 48004,
+   "len": 33,
+   "src": "f0734ec1",
+   "es": "Leggings con tachuelas"
+  },
+  {
+   "off": 48044,
+   "len": 33,
+   "src": "f0734ec1",
+   "es": "Leggings con tachuelas"
+  },
+  {
+   "off": 48084,
+   "len": 33,
+   "src": "8733165f",
+   "es": "Leggings 4/5"
+  },
+  {
+   "off": 48124,
+   "len": 33,
+   "src": "8733165f",
+   "es": "Leggings 4/5"
+  },
+  {
+   "off": 48164,
+   "len": 33,
+   "src": "8733165f",
+   "es": "Leggings 4/5"
+  },
+  {
+   "off": 48204,
+   "len": 33,
+   "src": "8733165f",
+   "es": "Leggings 4/5"
+  },
+  {
+   "off": 48244,
+   "len": 33,
+   "src": "8733165f",
+   "es": "Leggings 4/5"
+  },
+  {
+   "off": 48284,
+   "len": 33,
+   "src": "8733165f",
+   "es": "Leggings 4/5"
+  },
+  {
+   "off": 48324,
+   "len": 33,
+   "src": "39ec3daa",
+   "es": "Leggings pintados"
+  },
+  {
+   "off": 48364,
+   "len": 33,
+   "src": "39ec3daa",
+   "es": "Leggings pintados"
+  },
+  {
+   "off": 48404,
+   "len": 33,
+   "src": "39ec3daa",
+   "es": "Leggings pintados"
+  },
+  {
+   "off": 48444,
+   "len": 33,
+   "src": "39ec3daa",
+   "es": "Leggings pintados"
+  },
+  {
+   "off": 48484,
+   "len": 33,
+   "src": "39ec3daa",
+   "es": "Leggings pintados"
+  },
+  {
+   "off": 48524,
+   "len": 33,
+   "src": "d5a4cf11",
+   "es": "Calcetines altos"
+  },
+  {
+   "off": 48564,
+   "len": 33,
+   "src": "d5a4cf11",
+   "es": "Calcetines altos"
+  },
+  {
+   "off": 48604,
+   "len": 33,
+   "src": "d5a4cf11",
+   "es": "Calcetines altos"
+  },
+  {
+   "off": 48644,
+   "len": 33,
+   "src": "d5a4cf11",
+   "es": "Calcetines altos"
+  },
+  {
+   "off": 48684,
+   "len": 33,
+   "src": "d5a4cf11",
+   "es": "Calcetines altos"
+  },
+  {
+   "off": 48724,
+   "len": 33,
+   "src": "a2d28cbd",
+   "es": "Sandalias lisas"
+  },
+  {
+   "off": 48764,
+   "len": 33,
+   "src": "a2d28cbd",
+   "es": "Sandalias lisas"
+  },
+  {
+   "off": 48804,
+   "len": 33,
+   "src": "a2d28cbd",
+   "es": "Sandalias lisas"
+  },
+  {
+   "off": 48844,
+   "len": 33,
+   "src": "a2d28cbd",
+   "es": "Sandalias lisas"
+  },
+  {
+   "off": 48884,
+   "len": 33,
+   "src": "a2d28cbd",
+   "es": "Sandalias lisas"
+  },
+  {
+   "off": 48924,
+   "len": 33,
+   "src": "a2d28cbd",
+   "es": "Sandalias lisas"
+  },
+  {
+   "off": 48964,
+   "len": 33,
+   "src": "a2d28cbd",
+   "es": "Sandalias lisas"
+  },
+  {
+   "off": 49004,
+   "len": 33,
+   "src": "ad78a57e",
+   "es": "Tacones de charol"
+  },
+  {
+   "off": 49044,
+   "len": 33,
+   "src": "ad78a57e",
+   "es": "Tacones de charol"
+  },
+  {
+   "off": 49084,
+   "len": 33,
+   "src": "ad78a57e",
+   "es": "Tacones de charol"
+  },
+  {
+   "off": 49124,
+   "len": 33,
+   "src": "8072893f",
+   "es": "Tacones con hebilla"
+  },
+  {
+   "off": 49164,
+   "len": 33,
+   "src": "8072893f",
+   "es": "Tacones con hebilla"
+  },
+  {
+   "off": 49204,
+   "len": 33,
+   "src": "8072893f",
+   "es": "Tacones con hebilla"
+  },
+  {
+   "off": 49244,
+   "len": 33,
+   "src": "f6e9bc68",
+   "es": "Tacones de encaje"
+  },
+  {
+   "off": 49284,
+   "len": 33,
+   "src": "f6e9bc68",
+   "es": "Tacones de encaje"
+  },
+  {
+   "off": 49324,
+   "len": 33,
+   "src": "f6e9bc68",
+   "es": "Tacones de encaje"
+  },
+  {
+   "off": 49364,
+   "len": 33,
+   "src": "ccc0a6fe",
+   "es": "Tacones joya"
+  },
+  {
+   "off": 49404,
+   "len": 33,
+   "src": "ccc0a6fe",
+   "es": "Tacones joya"
+  },
+  {
+   "off": 49444,
+   "len": 33,
+   "src": "ccc0a6fe",
+   "es": "Tacones joya"
+  },
+  {
+   "off": 49484,
+   "len": 33,
+   "src": "38128356",
+   "es": "Tacones animal print"
+  },
+  {
+   "off": 49524,
+   "len": 33,
+   "src": "38128356",
+   "es": "Tacones animal print"
+  },
+  {
+   "off": 49564,
+   "len": 33,
+   "src": "38128356",
+   "es": "Tacones animal print"
+  },
+  {
+   "off": 49604,
+   "len": 33,
+   "src": "890dcfa5",
+   "es": "Tacones de satén"
+  },
+  {
+   "off": 49644,
+   "len": 33,
+   "src": "890dcfa5",
+   "es": "Tacones de satén"
+  },
+  {
+   "off": 49684,
+   "len": 33,
+   "src": "890dcfa5",
+   "es": "Tacones de satén"
+  },
+  {
+   "off": 49724,
+   "len": 33,
+   "src": "310c21f2",
+   "es": "Manoletinas"
+  },
+  {
+   "off": 49764,
+   "len": 33,
+   "src": "310c21f2",
+   "es": "Manoletinas"
+  },
+  {
+   "off": 49804,
+   "len": 33,
+   "src": "310c21f2",
+   "es": "Manoletinas"
+  },
+  {
+   "off": 49844,
+   "len": 33,
+   "src": "31d39101",
+   "es": "Manoletinas con lazo"
+  },
+  {
+   "off": 49884,
+   "len": 33,
+   "src": "31d39101",
+   "es": "Manoletinas con lazo"
+  },
+  {
+   "off": 49924,
+   "len": 33,
+   "src": "31d39101",
+   "es": "Manoletinas con lazo"
+  },
+  {
+   "off": 49964,
+   "len": 33,
+   "src": "017134d2",
+   "es": "Manoletinas tachonadas"
+  },
+  {
+   "off": 50004,
+   "len": 33,
+   "src": "017134d2",
+   "es": "Manoletinas tachonadas"
+  },
+  {
+   "off": 50044,
+   "len": 33,
+   "src": "017134d2",
+   "es": "Manoletinas tachonadas"
+  },
+  {
+   "off": 50084,
+   "len": 33,
+   "src": "79d1b121",
+   "es": "Botines básicos"
+  },
+  {
+   "off": 50124,
+   "len": 33,
+   "src": "79d1b121",
+   "es": "Botines básicos"
+  },
+  {
+   "off": 50164,
+   "len": 33,
+   "src": "79d1b121",
+   "es": "Botines básicos"
+  },
+  {
+   "off": 50204,
+   "len": 33,
+   "src": "c254a22d",
+   "es": "Botines con hebilla"
+  },
+  {
+   "off": 50244,
+   "len": 33,
+   "src": "c254a22d",
+   "es": "Botines con hebilla"
+  },
+  {
+   "off": 50284,
+   "len": 33,
+   "src": "c254a22d",
+   "es": "Botines con hebilla"
+  },
+  {
+   "off": 50324,
+   "len": 33,
+   "src": "ed8976bf",
+   "es": "Botines bicolor"
+  },
+  {
+   "off": 50364,
+   "len": 33,
+   "src": "ed8976bf",
+   "es": "Botines bicolor"
+  },
+  {
+   "off": 50404,
+   "len": 33,
+   "src": "ed8976bf",
+   "es": "Botines bicolor"
+  },
+  {
+   "off": 50444,
+   "len": 33,
+   "src": "12cbc333",
+   "es": "Mules lisos"
+  },
+  {
+   "off": 50484,
+   "len": 33,
+   "src": "12cbc333",
+   "es": "Mules lisos"
+  },
+  {
+   "off": 50524,
+   "len": 33,
+   "src": "12cbc333",
+   "es": "Mules lisos"
+  },
+  {
+   "off": 50564,
+   "len": 33,
+   "src": "12cbc333",
+   "es": "Mules lisos"
+  },
+  {
+   "off": 50604,
+   "len": 33,
+   "src": "12cbc333",
+   "es": "Mules lisos"
+  },
+  {
+   "off": 50644,
+   "len": 33,
+   "src": "12cbc333",
+   "es": "Mules lisos"
+  },
+  {
+   "off": 50684,
+   "len": 33,
+   "src": "12cbc333",
+   "es": "Mules lisos"
+  },
+  {
+   "off": 50724,
+   "len": 33,
+   "src": "20007e84",
+   "es": "Mules con strass"
+  },
+  {
+   "off": 50764,
+   "len": 33,
+   "src": "20007e84",
+   "es": "Mules con strass"
+  },
+  {
+   "off": 50804,
+   "len": 33,
+   "src": "20007e84",
+   "es": "Mules con strass"
+  },
+  {
+   "off": 50844,
+   "len": 33,
+   "src": "760a8303",
+   "es": "Botas camperas"
+  },
+  {
+   "off": 50884,
+   "len": 33,
+   "src": "760a8303",
+   "es": "Botas camperas"
+  },
+  {
+   "off": 50924,
+   "len": 33,
+   "src": "760a8303",
+   "es": "Botas camperas"
+  },
+  {
+   "off": 50964,
+   "len": 33,
+   "src": "760a8303",
+   "es": "Botas camperas"
+  },
+  {
+   "off": 51004,
+   "len": 33,
+   "src": "760a8303",
+   "es": "Botas camperas"
+  },
+  {
+   "off": 51044,
+   "len": 33,
+   "src": "d8697572",
+   "es": "Botas altas"
+  },
+  {
+   "off": 51084,
+   "len": 33,
+   "src": "d8697572",
+   "es": "Botas altas"
+  },
+  {
+   "off": 51124,
+   "len": 33,
+   "src": "d8697572",
+   "es": "Botas altas"
+  },
+  {
+   "off": 51164,
+   "len": 33,
+   "src": "d8697572",
+   "es": "Botas altas"
+  },
+  {
+   "off": 51204,
+   "len": 33,
+   "src": "d8697572",
+   "es": "Botas altas"
+  },
+  {
+   "off": 51244,
+   "len": 33,
+   "src": "569f1276",
+   "es": "Botas altas básicas"
+  },
+  {
+   "off": 51284,
+   "len": 33,
+   "src": "569f1276",
+   "es": "Botas altas básicas"
+  },
+  {
+   "off": 51324,
+   "len": 33,
+   "src": "569f1276",
+   "es": "Botas altas básicas"
+  },
+  {
+   "off": 51364,
+   "len": 33,
+   "src": "569f1276",
+   "es": "Botas altas básicas"
+  },
+  {
+   "off": 51404,
+   "len": 33,
+   "src": "569f1276",
+   "es": "Botas altas básicas"
+  },
+  {
+   "off": 51444,
+   "len": 33,
+   "src": "e2631af8",
+   "es": "Botas de plataforma"
+  },
+  {
+   "off": 51484,
+   "len": 33,
+   "src": "e2631af8",
+   "es": "Botas de plataforma"
+  },
+  {
+   "off": 51524,
+   "len": 33,
+   "src": "e2631af8",
+   "es": "Botas de plataforma"
+  },
+  {
+   "off": 51564,
+   "len": 33,
+   "src": "22326922",
+   "es": "Botas planas con pelo"
+  },
+  {
+   "off": 51604,
+   "len": 33,
+   "src": "22326922",
+   "es": "Botas planas con pelo"
+  },
+  {
+   "off": 51644,
+   "len": 33,
+   "src": "22326922",
+   "es": "Botas planas con pelo"
+  },
+  {
+   "off": 51684,
+   "len": 33,
+   "src": "22326922",
+   "es": "Botas planas con pelo"
+  },
+  {
+   "off": 51724,
+   "len": 33,
+   "src": "22326922",
+   "es": "Botas planas con pelo"
+  },
+  {
+   "off": 51764,
+   "len": 33,
+   "src": "22326922",
+   "es": "Botas planas con pelo"
+  },
+  {
+   "off": 51804,
+   "len": 33,
+   "src": "22326922",
+   "es": "Botas planas con pelo"
+  },
+  {
+   "off": 51844,
+   "len": 33,
+   "src": "8cf79c1d",
+   "es": "Botas con flecos"
+  },
+  {
+   "off": 51884,
+   "len": 33,
+   "src": "8cf79c1d",
+   "es": "Botas con flecos"
+  },
+  {
+   "off": 51924,
+   "len": 33,
+   "src": "8cf79c1d",
+   "es": "Botas con flecos"
+  },
+  {
+   "off": 51964,
+   "len": 33,
+   "src": "0f4eb719",
+   "es": "Sandalias cruzadas"
+  },
+  {
+   "off": 52004,
+   "len": 33,
+   "src": "0f4eb719",
+   "es": "Sandalias cruzadas"
+  },
+  {
+   "off": 52044,
+   "len": 33,
+   "src": "0f4eb719",
+   "es": "Sandalias cruzadas"
+  },
+  {
+   "off": 52084,
+   "len": 33,
+   "src": "faf14909",
+   "es": "Sandalias de pitón"
+  },
+  {
+   "off": 52124,
+   "len": 33,
+   "src": "faf14909",
+   "es": "Sandalias de pitón"
+  },
+  {
+   "off": 52164,
+   "len": 33,
+   "src": "faf14909",
+   "es": "Sandalias de pitón"
+  },
+  {
+   "off": 52204,
+   "len": 33,
+   "src": "1576e56a",
+   "es": "Sandalias de fiesta"
+  },
+  {
+   "off": 52244,
+   "len": 33,
+   "src": "1576e56a",
+   "es": "Sandalias de fiesta"
+  },
+  {
+   "off": 52284,
+   "len": 33,
+   "src": "1576e56a",
+   "es": "Sandalias de fiesta"
+  },
+  {
+   "off": 52324,
+   "len": 33,
+   "src": "b89ee117",
+   "es": "Sandalias de lamé"
+  },
+  {
+   "off": 52364,
+   "len": 33,
+   "src": "b89ee117",
+   "es": "Sandalias de lamé"
+  },
+  {
+   "off": 52404,
+   "len": 33,
+   "src": "b89ee117",
+   "es": "Sandalias de lamé"
+  },
+  {
+   "off": 52444,
+   "len": 33,
+   "src": "ca234fc6",
+   "es": "Sandalias de cuña"
+  },
+  {
+   "off": 52484,
+   "len": 33,
+   "src": "ca234fc6",
+   "es": "Sandalias de cuña"
+  },
+  {
+   "off": 52524,
+   "len": 33,
+   "src": "ca234fc6",
+   "es": "Sandalias de cuña"
+  },
+  {
+   "off": 52564,
+   "len": 33,
+   "src": "6eca86b9",
+   "es": "Sandalias con volantes"
+  },
+  {
+   "off": 52604,
+   "len": 33,
+   "src": "6eca86b9",
+   "es": "Sandalias con volantes"
+  },
+  {
+   "off": 52644,
+   "len": 33,
+   "src": "6eca86b9",
+   "es": "Sandalias con volantes"
+  },
+  {
+   "off": 52684,
+   "len": 33,
+   "src": "6eca86b9",
+   "es": "Sandalias con volantes"
+  },
+  {
+   "off": 52724,
+   "len": 33,
+   "src": "9568c9ab",
+   "es": "Salones abiertos"
+  },
+  {
+   "off": 52764,
+   "len": 33,
+   "src": "9568c9ab",
+   "es": "Salones abiertos"
+  },
+  {
+   "off": 52804,
+   "len": 33,
+   "src": "9568c9ab",
+   "es": "Salones abiertos"
+  },
+  {
+   "off": 52844,
+   "len": 33,
+   "src": "8b43b9bf",
+   "es": "Tacones degradados"
+  },
+  {
+   "off": 52884,
+   "len": 33,
+   "src": "8b43b9bf",
+   "es": "Tacones degradados"
+  },
+  {
+   "off": 52924,
+   "len": 33,
+   "src": "8b43b9bf",
+   "es": "Tacones degradados"
+  },
+  {
+   "off": 52964,
+   "len": 33,
+   "src": "901783bf",
+   "es": "Tacones de lamé"
+  },
+  {
+   "off": 53004,
+   "len": 33,
+   "src": "901783bf",
+   "es": "Tacones de lamé"
+  },
+  {
+   "off": 53044,
+   "len": 33,
+   "src": "901783bf",
+   "es": "Tacones de lamé"
+  },
+  {
+   "off": 53084,
+   "len": 33,
+   "src": "a61ab0bf",
+   "es": "Zapatos de enfermera"
+  },
+  {
+   "off": 53124,
+   "len": 33,
+   "src": "7df5d913",
+   "es": "Diadema básica"
+  },
+  {
+   "off": 53164,
+   "len": 33,
+   "src": "7df5d913",
+   "es": "Diadema básica"
+  },
+  {
+   "off": 53204,
+   "len": 33,
+   "src": "7df5d913",
+   "es": "Diadema básica"
+  },
+  {
+   "off": 53244,
+   "len": 33,
+   "src": "7df5d913",
+   "es": "Diadema básica"
+  },
+  {
+   "off": 53284,
+   "len": 33,
+   "src": "7df5d913",
+   "es": "Diadema básica"
+  },
+  {
+   "off": 53324,
+   "len": 33,
+   "src": "23d49e0d",
+   "es": "Diadema con strass"
+  },
+  {
+   "off": 53364,
+   "len": 33,
+   "src": "23d49e0d",
+   "es": "Diadema con strass"
+  },
+  {
+   "off": 53404,
+   "len": 33,
+   "src": "0c56de0c",
+   "es": "Diadema lazo de satén"
+  },
+  {
+   "off": 53444,
+   "len": 33,
+   "src": "0c56de0c",
+   "es": "Diadema lazo de satén"
+  },
+  {
+   "off": 53484,
+   "len": 33,
+   "src": "0c56de0c",
+   "es": "Diadema lazo de satén"
+  },
+  {
+   "off": 53524,
+   "len": 33,
+   "src": "0c56de0c",
+   "es": "Diadema lazo de satén"
+  },
+  {
+   "off": 53564,
+   "len": 33,
+   "src": "0c56de0c",
+   "es": "Diadema lazo de satén"
+  },
+  {
+   "off": 53604,
+   "len": 33,
+   "src": "dde3e4da",
+   "es": "Tocado de plumas"
+  },
+  {
+   "off": 53644,
+   "len": 33,
+   "src": "dde3e4da",
+   "es": "Tocado de plumas"
+  },
+  {
+   "off": 53684,
+   "len": 33,
+   "src": "dde3e4da",
+   "es": "Tocado de plumas"
+  },
+  {
+   "off": 53724,
+   "len": 33,
+   "src": "dde3e4da",
+   "es": "Tocado de plumas"
+  },
+  {
+   "off": 53764,
+   "len": 33,
+   "src": "dde3e4da",
+   "es": "Tocado de plumas"
+  },
+  {
+   "off": 53804,
+   "len": 33,
+   "src": "4720b0f7",
+   "es": "Tocado de flores"
+  },
+  {
+   "off": 53844,
+   "len": 33,
+   "src": "4720b0f7",
+   "es": "Tocado de flores"
+  },
+  {
+   "off": 53884,
+   "len": 33,
+   "src": "4720b0f7",
+   "es": "Tocado de flores"
+  },
+  {
+   "off": 53924,
+   "len": 33,
+   "src": "4720b0f7",
+   "es": "Tocado de flores"
+  },
+  {
+   "off": 53964,
+   "len": 33,
+   "src": "4720b0f7",
+   "es": "Tocado de flores"
+  },
+  {
+   "off": 54004,
+   "len": 33,
+   "src": "b2fb0ab3",
+   "es": "Tocado elegante"
+  },
+  {
+   "off": 54044,
+   "len": 33,
+   "src": "b2fb0ab3",
+   "es": "Tocado elegante"
+  },
+  {
+   "off": 54084,
+   "len": 33,
+   "src": "b2fb0ab3",
+   "es": "Tocado elegante"
+  },
+  {
+   "off": 54124,
+   "len": 33,
+   "src": "419252af",
+   "es": "Tocado de novia"
+  },
+  {
+   "off": 54164,
+   "len": 33,
+   "src": "419252af",
+   "es": "Tocado de novia"
+  },
+  {
+   "off": 54204,
+   "len": 33,
+   "src": "419252af",
+   "es": "Tocado de novia"
+  },
+  {
+   "off": 54244,
+   "len": 33,
+   "src": "47183ced",
+   "es": "Canotier con lazo"
+  },
+  {
+   "off": 54284,
+   "len": 33,
+   "src": "47183ced",
+   "es": "Canotier con lazo"
+  },
+  {
+   "off": 54324,
+   "len": 33,
+   "src": "47183ced",
+   "es": "Canotier con lazo"
+  },
+  {
+   "off": 54364,
+   "len": 33,
+   "src": "b522fa58",
+   "es": "Gorra gavroche clásica"
+  },
+  {
+   "off": 54404,
+   "len": 33,
+   "src": "b522fa58",
+   "es": "Gorra gavroche clásica"
+  },
+  {
+   "off": 54444,
+   "len": 33,
+   "src": "b522fa58",
+   "es": "Gorra gavroche clásica"
+  },
+  {
+   "off": 54484,
+   "len": 33,
+   "src": "b522fa58",
+   "es": "Gorra gavroche clásica"
+  },
+  {
+   "off": 54524,
+   "len": 33,
+   "src": "2651bb83",
+   "es": "Gorra marinera"
+  },
+  {
+   "off": 54564,
+   "len": 33,
+   "src": "2651bb83",
+   "es": "Gorra marinera"
+  },
+  {
+   "off": 54604,
+   "len": 33,
+   "src": "2651bb83",
+   "es": "Gorra marinera"
+  },
+  {
+   "off": 54644,
+   "len": 33,
+   "src": "94b9ebe1",
+   "es": "Gorro de punto"
+  },
+  {
+   "off": 54684,
+   "len": 33,
+   "src": "94b9ebe1",
+   "es": "Gorro de punto"
+  },
+  {
+   "off": 54724,
+   "len": 33,
+   "src": "94b9ebe1",
+   "es": "Gorro de punto"
+  },
+  {
+   "off": 54764,
+   "len": 33,
+   "src": "339f399a",
+   "es": "Sombrero clásico"
+  },
+  {
+   "off": 54804,
+   "len": 33,
+   "src": "339f399a",
+   "es": "Sombrero clásico"
+  },
+  {
+   "off": 54844,
+   "len": 33,
+   "src": "339f399a",
+   "es": "Sombrero clásico"
+  },
+  {
+   "off": 54884,
+   "len": 33,
+   "src": "339f399a",
+   "es": "Sombrero clásico"
+  },
+  {
+   "off": 54924,
+   "len": 33,
+   "src": "6136e767",
+   "es": "Sombrero con flor"
+  },
+  {
+   "off": 54964,
+   "len": 33,
+   "src": "6136e767",
+   "es": "Sombrero con flor"
+  },
+  {
+   "off": 55004,
+   "len": 33,
+   "src": "6136e767",
+   "es": "Sombrero con flor"
+  },
+  {
+   "off": 55044,
+   "len": 33,
+   "src": "722db6cc",
+   "es": "Boina básica"
+  },
+  {
+   "off": 55084,
+   "len": 33,
+   "src": "722db6cc",
+   "es": "Boina básica"
+  },
+  {
+   "off": 55124,
+   "len": 33,
+   "src": "722db6cc",
+   "es": "Boina básica"
+  },
+  {
+   "off": 55164,
+   "len": 33,
+   "src": "722db6cc",
+   "es": "Boina básica"
+  },
+  {
+   "off": 55204,
+   "len": 33,
+   "src": "722db6cc",
+   "es": "Boina básica"
+  },
+  {
+   "off": 55244,
+   "len": 33,
+   "src": "15ce0a99",
+   "es": "Boina de fieltro y lazo"
+  },
+  {
+   "off": 55284,
+   "len": 33,
+   "src": "15ce0a99",
+   "es": "Boina de fieltro y lazo"
+  },
+  {
+   "off": 55324,
+   "len": 33,
+   "src": "15ce0a99",
+   "es": "Boina de fieltro y lazo"
+  },
+  {
+   "off": 55364,
+   "len": 33,
+   "src": "e2833526",
+   "es": "Cofia de enfermera"
+  },
+  {
+   "off": 55404,
+   "len": 33,
+   "src": "e2833526",
+   "es": "Cofia de enfermera"
+  },
+  {
+   "off": 55444,
+   "len": 33,
+   "src": "80675d08",
+   "es": "Collar largo con dijes"
+  },
+  {
+   "off": 55484,
+   "len": 33,
+   "src": "80675d08",
+   "es": "Collar largo con dijes"
+  },
+  {
+   "off": 55524,
+   "len": 33,
+   "src": "c4b858f5",
+   "es": "Colgante piedra de color"
+  },
+  {
+   "off": 55564,
+   "len": 33,
+   "src": "c4b858f5",
+   "es": "Colgante piedra de color"
+  },
+  {
+   "off": 55604,
+   "len": 33,
+   "src": "c4b858f5",
+   "es": "Colgante piedra de color"
+  },
+  {
+   "off": 55644,
+   "len": 33,
+   "src": "3f8e6a85",
+   "es": "Collar de motivo grande"
+  },
+  {
+   "off": 55684,
+   "len": 33,
+   "src": "3f8e6a85",
+   "es": "Collar de motivo grande"
+  },
+  {
+   "off": 55724,
+   "len": 33,
+   "src": "3f8e6a85",
+   "es": "Collar de motivo grande"
+  },
+  {
+   "off": 55764,
+   "len": 33,
+   "src": "d59b91c4",
+   "es": "Collar de estrella"
+  },
+  {
+   "off": 55804,
+   "len": 33,
+   "src": "55604b61",
+   "es": "Colgante de pluma"
+  },
+  {
+   "off": 55844,
+   "len": 33,
+   "src": "bea51f46",
+   "es": "Collar 4 vueltas perlas"
+  },
+  {
+   "off": 55884,
+   "len": 33,
+   "src": "bea51f46",
+   "es": "Collar 4 vueltas perlas"
+  },
+  {
+   "off": 55924,
+   "len": 33,
+   "src": "bea51f46",
+   "es": "Collar 4 vueltas perlas"
+  },
+  {
+   "off": 55964,
+   "len": 33,
+   "src": "aa3376ae",
+   "es": "Collar femenino triple"
+  },
+  {
+   "off": 56004,
+   "len": 33,
+   "src": "aa3376ae",
+   "es": "Collar femenino triple"
+  },
+  {
+   "off": 56044,
+   "len": 33,
+   "src": "aa3376ae",
+   "es": "Collar femenino triple"
+  },
+  {
+   "off": 56084,
+   "len": 33,
+   "src": "10e56462",
+   "es": "Collar de una gema"
+  },
+  {
+   "off": 56124,
+   "len": 33,
+   "src": "10e56462",
+   "es": "Collar de una gema"
+  },
+  {
+   "off": 56164,
+   "len": 33,
+   "src": "10e56462",
+   "es": "Collar de una gema"
+  },
+  {
+   "off": 56204,
+   "len": 33,
+   "src": "ed70583e",
+   "es": "Gargantilla de perlas"
+  },
+  {
+   "off": 56244,
+   "len": 33,
+   "src": "ed70583e",
+   "es": "Gargantilla de perlas"
+  },
+  {
+   "off": 56284,
+   "len": 33,
+   "src": "ed70583e",
+   "es": "Gargantilla de perlas"
+  },
+  {
+   "off": 56324,
+   "len": 33,
+   "src": "a963b7d3",
+   "es": "Collar de lágrima"
+  },
+  {
+   "off": 56364,
+   "len": 33,
+   "src": "a963b7d3",
+   "es": "Collar de lágrima"
+  },
+  {
+   "off": 56404,
+   "len": 33,
+   "src": "a963b7d3",
+   "es": "Collar de lágrima"
+  },
+  {
+   "off": 56444,
+   "len": 33,
+   "src": "43a61660",
+   "es": "Colgante con escudo"
+  },
+  {
+   "off": 56484,
+   "len": 33,
+   "src": "c1ed4c06",
+   "es": "Collar largo de perlas"
+  },
+  {
+   "off": 56524,
+   "len": 33,
+   "src": "c1ed4c06",
+   "es": "Collar largo de perlas"
+  },
+  {
+   "off": 56564,
+   "len": 33,
+   "src": "c1ed4c06",
+   "es": "Collar largo de perlas"
+  },
+  {
+   "off": 56604,
+   "len": 33,
+   "src": "46007b32",
+   "es": "Guantes de encaje"
+  },
+  {
+   "off": 56644,
+   "len": 33,
+   "src": "46007b32",
+   "es": "Guantes de encaje"
+  },
+  {
+   "off": 56684,
+   "len": 33,
+   "src": "46007b32",
+   "es": "Guantes de encaje"
+  },
+  {
+   "off": 56724,
+   "len": 33,
+   "src": "46007b32",
+   "es": "Guantes de encaje"
+  },
+  {
+   "off": 56764,
+   "len": 33,
+   "src": "eb0ff2a9",
+   "es": "Guantes largos de satén"
+  },
+  {
+   "off": 56804,
+   "len": 33,
+   "src": "eb0ff2a9",
+   "es": "Guantes largos de satén"
+  },
+  {
+   "off": 56844,
+   "len": 33,
+   "src": "eb0ff2a9",
+   "es": "Guantes largos de satén"
+  },
+  {
+   "off": 56884,
+   "len": 33,
+   "src": "eb0ff2a9",
+   "es": "Guantes largos de satén"
+  },
+  {
+   "off": 56924,
+   "len": 33,
+   "src": "eb0ff2a9",
+   "es": "Guantes largos de satén"
+  },
+  {
+   "off": 56964,
+   "len": 33,
+   "src": "1d1dd84c",
+   "es": "Vestido de tirantes"
+  },
+  {
+   "off": 57004,
+   "len": 33,
+   "src": "1d1dd84c",
+   "es": "Vestido de tirantes"
+  },
+  {
+   "off": 57044,
+   "len": 33,
+   "src": "1d1dd84c",
+   "es": "Vestido de tirantes"
+  },
+  {
+   "off": 57084,
+   "len": 33,
+   "src": "1d1dd84c",
+   "es": "Vestido de tirantes"
+  },
+  {
+   "off": 57124,
+   "len": 33,
+   "src": "1d1dd84c",
+   "es": "Vestido de tirantes"
+  },
+  {
+   "off": 57164,
+   "len": 33,
+   "src": "28f3ce69",
+   "es": "Vestido tirantes y rayas"
+  },
+  {
+   "off": 57204,
+   "len": 33,
+   "src": "28f3ce69",
+   "es": "Vestido tirantes y rayas"
+  },
+  {
+   "off": 57244,
+   "len": 33,
+   "src": "28f3ce69",
+   "es": "Vestido tirantes y rayas"
+  },
+  {
+   "off": 57284,
+   "len": 33,
+   "src": "52e6683e",
+   "es": "Vestido tirantes floral"
+  },
+  {
+   "off": 57324,
+   "len": 33,
+   "src": "52e6683e",
+   "es": "Vestido tirantes floral"
+  },
+  {
+   "off": 57364,
+   "len": 33,
+   "src": "52e6683e",
+   "es": "Vestido tirantes floral"
+  },
+  {
+   "off": 57404,
+   "len": 33,
+   "src": "9e28c250",
+   "es": "Vestido tirantes satén"
+  },
+  {
+   "off": 57444,
+   "len": 33,
+   "src": "9e28c250",
+   "es": "Vestido tirantes satén"
+  },
+  {
+   "off": 57484,
+   "len": 33,
+   "src": "9e28c250",
+   "es": "Vestido tirantes satén"
+  },
+  {
+   "off": 57524,
+   "len": 33,
+   "src": "2ad6413e",
+   "es": "Tirantes flor acuarela"
+  },
+  {
+   "off": 57564,
+   "len": 33,
+   "src": "2ad6413e",
+   "es": "Tirantes flor acuarela"
+  },
+  {
+   "off": 57604,
+   "len": 33,
+   "src": "2ad6413e",
+   "es": "Tirantes flor acuarela"
+  },
+  {
+   "off": 57644,
+   "len": 33,
+   "src": "6486bf76",
+   "es": "Vestido tirantes étnico"
+  },
+  {
+   "off": 57684,
+   "len": 33,
+   "src": "6486bf76",
+   "es": "Vestido tirantes étnico"
+  },
+  {
+   "off": 57724,
+   "len": 33,
+   "src": "53074fa0",
+   "es": "Maxivestido de tirantes"
+  },
+  {
+   "off": 57764,
+   "len": 33,
+   "src": "53074fa0",
+   "es": "Maxivestido de tirantes"
+  },
+  {
+   "off": 57804,
+   "len": 33,
+   "src": "53074fa0",
+   "es": "Maxivestido de tirantes"
+  },
+  {
+   "off": 57844,
+   "len": 33,
+   "src": "53074fa0",
+   "es": "Maxivestido de tirantes"
+  },
+  {
+   "off": 57884,
+   "len": 33,
+   "src": "53074fa0",
+   "es": "Maxivestido de tirantes"
+  },
+  {
+   "off": 57924,
+   "len": 33,
+   "src": "46e7b430",
+   "es": "Maxivestido de hojas"
+  },
+  {
+   "off": 57964,
+   "len": 33,
+   "src": "46e7b430",
+   "es": "Maxivestido de hojas"
+  },
+  {
+   "off": 58004,
+   "len": 33,
+   "src": "46e7b430",
+   "es": "Maxivestido de hojas"
+  },
+  {
+   "off": 58044,
+   "len": 33,
+   "src": "153c9616",
+   "es": "Maxivestido acuarela"
+  },
+  {
+   "off": 58084,
+   "len": 33,
+   "src": "153c9616",
+   "es": "Maxivestido acuarela"
+  },
+  {
+   "off": 58124,
+   "len": 33,
+   "src": "52753a69",
+   "es": "Maxivestido étnico"
+  },
+  {
+   "off": 58164,
+   "len": 33,
+   "src": "52753a69",
+   "es": "Maxivestido étnico"
+  },
+  {
+   "off": 58204,
+   "len": 33,
+   "src": "52753a69",
+   "es": "Maxivestido étnico"
+  },
+  {
+   "off": 58244,
+   "len": 33,
+   "src": "0a190c84",
+   "es": "Vestido U manga media"
+  },
+  {
+   "off": 58284,
+   "len": 33,
+   "src": "0a190c84",
+   "es": "Vestido U manga media"
+  },
+  {
+   "off": 58324,
+   "len": 33,
+   "src": "0a190c84",
+   "es": "Vestido U manga media"
+  },
+  {
+   "off": 58364,
+   "len": 33,
+   "src": "0a190c84",
+   "es": "Vestido U manga media"
+  },
+  {
+   "off": 58404,
+   "len": 33,
+   "src": "0618ad2e",
+   "es": "Encaje manga media"
+  },
+  {
+   "off": 58444,
+   "len": 33,
+   "src": "0618ad2e",
+   "es": "Encaje manga media"
+  },
+  {
+   "off": 58484,
+   "len": 33,
+   "src": "0618ad2e",
+   "es": "Encaje manga media"
+  },
+  {
+   "off": 58524,
+   "len": 33,
+   "src": "8ad174a4",
+   "es": "Floral manga media"
+  },
+  {
+   "off": 58564,
+   "len": 33,
+   "src": "8ad174a4",
+   "es": "Floral manga media"
+  },
+  {
+   "off": 58604,
+   "len": 33,
+   "src": "8ad174a4",
+   "es": "Floral manga media"
+  },
+  {
+   "off": 58644,
+   "len": 33,
+   "src": "b99a0c15",
+   "es": "Vestido manga larga"
+  },
+  {
+   "off": 58684,
+   "len": 33,
+   "src": "b99a0c15",
+   "es": "Vestido manga larga"
+  },
+  {
+   "off": 58724,
+   "len": 33,
+   "src": "b99a0c15",
+   "es": "Vestido manga larga"
+  },
+  {
+   "off": 58764,
+   "len": 33,
+   "src": "b99a0c15",
+   "es": "Vestido manga larga"
+  },
+  {
+   "off": 58804,
+   "len": 33,
+   "src": "b99a0c15",
+   "es": "Vestido manga larga"
+  },
+  {
+   "off": 58844,
+   "len": 33,
+   "src": "99198abe",
+   "es": "Vestido en U de punto"
+  },
+  {
+   "off": 58884,
+   "len": 33,
+   "src": "99198abe",
+   "es": "Vestido en U de punto"
+  },
+  {
+   "off": 58924,
+   "len": 33,
+   "src": "99198abe",
+   "es": "Vestido en U de punto"
+  },
+  {
+   "off": 58964,
+   "len": 33,
+   "src": "c92e8bb3",
+   "es": "Vestido camisero"
+  },
+  {
+   "off": 59004,
+   "len": 33,
+   "src": "c92e8bb3",
+   "es": "Vestido camisero"
+  },
+  {
+   "off": 59044,
+   "len": 33,
+   "src": "c92e8bb3",
+   "es": "Vestido camisero"
+  },
+  {
+   "off": 59084,
+   "len": 33,
+   "src": "c92e8bb3",
+   "es": "Vestido camisero"
+  },
+  {
+   "off": 59124,
+   "len": 33,
+   "src": "c92e8bb3",
+   "es": "Vestido camisero"
+  },
+  {
+   "off": 59164,
+   "len": 33,
+   "src": "dda7b7bb",
+   "es": "Camisero de cuadros"
+  },
+  {
+   "off": 59204,
+   "len": 33,
+   "src": "dda7b7bb",
+   "es": "Camisero de cuadros"
+  },
+  {
+   "off": 59244,
+   "len": 33,
+   "src": "dda7b7bb",
+   "es": "Camisero de cuadros"
+  },
+  {
+   "off": 59284,
+   "len": 33,
+   "src": "7e34c3d5",
+   "es": "Vestido cuello alto"
+  },
+  {
+   "off": 59324,
+   "len": 33,
+   "src": "7e34c3d5",
+   "es": "Vestido cuello alto"
+  },
+  {
+   "off": 59364,
+   "len": 33,
+   "src": "7e34c3d5",
+   "es": "Vestido cuello alto"
+  },
+  {
+   "off": 59404,
+   "len": 33,
+   "src": "7e34c3d5",
+   "es": "Vestido cuello alto"
+  },
+  {
+   "off": 59444,
+   "len": 33,
+   "src": "7e34c3d5",
+   "es": "Vestido cuello alto"
+  },
+  {
+   "off": 59484,
+   "len": 33,
+   "src": "f14ba4be",
+   "es": "Punto con cinturón"
+  },
+  {
+   "off": 59524,
+   "len": 33,
+   "src": "f14ba4be",
+   "es": "Punto con cinturón"
+  },
+  {
+   "off": 59564,
+   "len": 33,
+   "src": "f14ba4be",
+   "es": "Punto con cinturón"
+  },
+  {
+   "off": 59604,
+   "len": 33,
+   "src": "d8b16228",
+   "es": "Vestido gobelino"
+  },
+  {
+   "off": 59644,
+   "len": 33,
+   "src": "d8b16228",
+   "es": "Vestido gobelino"
+  },
+  {
+   "off": 59684,
+   "len": 33,
+   "src": "d8b16228",
+   "es": "Vestido gobelino"
+  },
+  {
+   "off": 59724,
+   "len": 33,
+   "src": "3b4123c3",
+   "es": "Vestido ceñido básico"
+  },
+  {
+   "off": 59764,
+   "len": 33,
+   "src": "3b4123c3",
+   "es": "Vestido ceñido básico"
+  },
+  {
+   "off": 59804,
+   "len": 33,
+   "src": "3b4123c3",
+   "es": "Vestido ceñido básico"
+  },
+  {
+   "off": 59844,
+   "len": 33,
+   "src": "3b4123c3",
+   "es": "Vestido ceñido básico"
+  },
+  {
+   "off": 59884,
+   "len": 33,
+   "src": "3b4123c3",
+   "es": "Vestido ceñido básico"
+  },
+  {
+   "off": 59924,
+   "len": 33,
+   "src": "86190b4f",
+   "es": "Ceñido floral"
+  },
+  {
+   "off": 59964,
+   "len": 33,
+   "src": "86190b4f",
+   "es": "Ceñido floral"
+  },
+  {
+   "off": 60004,
+   "len": 33,
+   "src": "86190b4f",
+   "es": "Ceñido floral"
+  },
+  {
+   "off": 60044,
+   "len": 33,
+   "src": "c64db7e7",
+   "es": "Vestido sin mangas"
+  },
+  {
+   "off": 60084,
+   "len": 33,
+   "src": "c64db7e7",
+   "es": "Vestido sin mangas"
+  },
+  {
+   "off": 60124,
+   "len": 33,
+   "src": "c64db7e7",
+   "es": "Vestido sin mangas"
+  },
+  {
+   "off": 60164,
+   "len": 33,
+   "src": "c64db7e7",
+   "es": "Vestido sin mangas"
+  },
+  {
+   "off": 60204,
+   "len": 33,
+   "src": "c64db7e7",
+   "es": "Vestido sin mangas"
+  },
+  {
+   "off": 60244,
+   "len": 33,
+   "src": "693f7ab9",
+   "es": "Vestido encaje floral"
+  },
+  {
+   "off": 60284,
+   "len": 33,
+   "src": "693f7ab9",
+   "es": "Vestido encaje floral"
+  },
+  {
+   "off": 60324,
+   "len": 33,
+   "src": "693f7ab9",
+   "es": "Vestido encaje floral"
+  },
+  {
+   "off": 60364,
+   "len": 33,
+   "src": "f87c5434",
+   "es": "Vestido acuarela"
+  },
+  {
+   "off": 60404,
+   "len": 33,
+   "src": "f87c5434",
+   "es": "Vestido acuarela"
+  },
+  {
+   "off": 60444,
+   "len": 33,
+   "src": "f87c5434",
+   "es": "Vestido acuarela"
+  },
+  {
+   "off": 60484,
+   "len": 33,
+   "src": "bd9c340e",
+   "es": "Vestido capas a rayas"
+  },
+  {
+   "off": 60524,
+   "len": 33,
+   "src": "bd9c340e",
+   "es": "Vestido capas a rayas"
+  },
+  {
+   "off": 60564,
+   "len": 33,
+   "src": "bd9c340e",
+   "es": "Vestido capas a rayas"
+  },
+  {
+   "off": 60604,
+   "len": 33,
+   "src": "d0ae2861",
+   "es": "Sin mangas con volantes"
+  },
+  {
+   "off": 60644,
+   "len": 33,
+   "src": "d0ae2861",
+   "es": "Sin mangas con volantes"
+  },
+  {
+   "off": 60684,
+   "len": 33,
+   "src": "d0ae2861",
+   "es": "Sin mangas con volantes"
+  },
+  {
+   "off": 60724,
+   "len": 33,
+   "src": "cd375995",
+   "es": "Largo sin mangas"
+  },
+  {
+   "off": 60764,
+   "len": 33,
+   "src": "cd375995",
+   "es": "Largo sin mangas"
+  },
+  {
+   "off": 60804,
+   "len": 33,
+   "src": "cd375995",
+   "es": "Largo sin mangas"
+  },
+  {
+   "off": 60844,
+   "len": 33,
+   "src": "cd375995",
+   "es": "Largo sin mangas"
+  },
+  {
+   "off": 60884,
+   "len": 33,
+   "src": "cd375995",
+   "es": "Largo sin mangas"
+  },
+  {
+   "off": 60924,
+   "len": 33,
+   "src": "8f99db69",
+   "es": "Vestido largo étnico"
+  },
+  {
+   "off": 60964,
+   "len": 33,
+   "src": "8f99db69",
+   "es": "Vestido largo étnico"
+  },
+  {
+   "off": 61004,
+   "len": 33,
+   "src": "8f99db69",
+   "es": "Vestido largo étnico"
+  },
+  {
+   "off": 61044,
+   "len": 33,
+   "src": "222a9e2a",
+   "es": "Vestido manga globo"
+  },
+  {
+   "off": 61084,
+   "len": 33,
+   "src": "222a9e2a",
+   "es": "Vestido manga globo"
+  },
+  {
+   "off": 61124,
+   "len": 33,
+   "src": "222a9e2a",
+   "es": "Vestido manga globo"
+  },
+  {
+   "off": 61164,
+   "len": 33,
+   "src": "222a9e2a",
+   "es": "Vestido manga globo"
+  },
+  {
+   "off": 61204,
+   "len": 33,
+   "src": "222a9e2a",
+   "es": "Vestido manga globo"
+  },
+  {
+   "off": 61244,
+   "len": 33,
+   "src": "d059103f",
+   "es": "Encaje con cinturón"
+  },
+  {
+   "off": 61284,
+   "len": 33,
+   "src": "d059103f",
+   "es": "Encaje con cinturón"
+  },
+  {
+   "off": 61324,
+   "len": 33,
+   "src": "d059103f",
+   "es": "Encaje con cinturón"
+  },
+  {
+   "off": 61364,
+   "len": 33,
+   "src": "52d914d3",
+   "es": "Algodón en capas"
+  },
+  {
+   "off": 61404,
+   "len": 33,
+   "src": "52d914d3",
+   "es": "Algodón en capas"
+  },
+  {
+   "off": 61444,
+   "len": 33,
+   "src": "52d914d3",
+   "es": "Algodón en capas"
+  },
+  {
+   "off": 61484,
+   "len": 33,
+   "src": "7f09e32d",
+   "es": "Vestido con lazo"
+  },
+  {
+   "off": 61524,
+   "len": 33,
+   "src": "7f09e32d",
+   "es": "Vestido con lazo"
+  },
+  {
+   "off": 61564,
+   "len": 33,
+   "src": "7f09e32d",
+   "es": "Vestido con lazo"
+  },
+  {
+   "off": 61604,
+   "len": 33,
+   "src": "eda60c5a",
+   "es": "Manga globo floral"
+  },
+  {
+   "off": 61644,
+   "len": 33,
+   "src": "eda60c5a",
+   "es": "Manga globo floral"
+  },
+  {
+   "off": 61684,
+   "len": 33,
+   "src": "eda60c5a",
+   "es": "Manga globo floral"
+  },
+  {
+   "off": 61724,
+   "len": 33,
+   "src": "3e00845d",
+   "es": "Manga globo de topos"
+  },
+  {
+   "off": 61764,
+   "len": 33,
+   "src": "3e00845d",
+   "es": "Manga globo de topos"
+  },
+  {
+   "off": 61804,
+   "len": 33,
+   "src": "3e00845d",
+   "es": "Manga globo de topos"
+  },
+  {
+   "off": 61844,
+   "len": 33,
+   "src": "dd627c50",
+   "es": "Manga globo y volantes"
+  },
+  {
+   "off": 61884,
+   "len": 33,
+   "src": "dd627c50",
+   "es": "Manga globo y volantes"
+  },
+  {
+   "off": 61924,
+   "len": 33,
+   "src": "dd627c50",
+   "es": "Manga globo y volantes"
+  },
+  {
+   "off": 61964,
+   "len": 33,
+   "src": "e62aa803",
+   "es": "Clásico de punto"
+  },
+  {
+   "off": 62004,
+   "len": 33,
+   "src": "e62aa803",
+   "es": "Clásico de punto"
+  },
+  {
+   "off": 62044,
+   "len": 33,
+   "src": "e62aa803",
+   "es": "Clásico de punto"
+  },
+  {
+   "off": 62084,
+   "len": 33,
+   "src": "90169bc1",
+   "es": "Tirantes a la rodilla"
+  },
+  {
+   "off": 62124,
+   "len": 33,
+   "src": "90169bc1",
+   "es": "Tirantes a la rodilla"
+  },
+  {
+   "off": 62164,
+   "len": 33,
+   "src": "90169bc1",
+   "es": "Tirantes a la rodilla"
+  },
+  {
+   "off": 62204,
+   "len": 33,
+   "src": "90169bc1",
+   "es": "Tirantes a la rodilla"
+  },
+  {
+   "off": 62244,
+   "len": 33,
+   "src": "90169bc1",
+   "es": "Tirantes a la rodilla"
+  },
+  {
+   "off": 62284,
+   "len": 33,
+   "src": "528ff532",
+   "es": "Encaje a la rodilla"
+  },
+  {
+   "off": 62324,
+   "len": 33,
+   "src": "528ff532",
+   "es": "Encaje a la rodilla"
+  },
+  {
+   "off": 62364,
+   "len": 33,
+   "src": "528ff532",
+   "es": "Encaje a la rodilla"
+  },
+  {
+   "off": 62404,
+   "len": 33,
+   "src": "03c41156",
+   "es": "Vestido U profunda"
+  },
+  {
+   "off": 62444,
+   "len": 33,
+   "src": "03c41156",
+   "es": "Vestido U profunda"
+  },
+  {
+   "off": 62484,
+   "len": 33,
+   "src": "03c41156",
+   "es": "Vestido U profunda"
+  },
+  {
+   "off": 62524,
+   "len": 33,
+   "src": "03c41156",
+   "es": "Vestido U profunda"
+  },
+  {
+   "off": 62564,
+   "len": 33,
+   "src": "03c41156",
+   "es": "Vestido U profunda"
+  },
+  {
+   "off": 62604,
+   "len": 33,
+   "src": "7ce642c3",
+   "es": "Drapeado con cinturón"
+  },
+  {
+   "off": 62644,
+   "len": 33,
+   "src": "7ce642c3",
+   "es": "Drapeado con cinturón"
+  },
+  {
+   "off": 62684,
+   "len": 33,
+   "src": "7ce642c3",
+   "es": "Drapeado con cinturón"
+  },
+  {
+   "off": 62724,
+   "len": 33,
+   "src": "ffd44c74",
+   "es": "Vestido pico profundo"
+  },
+  {
+   "off": 62764,
+   "len": 33,
+   "src": "ffd44c74",
+   "es": "Vestido pico profundo"
+  },
+  {
+   "off": 62804,
+   "len": 33,
+   "src": "ffd44c74",
+   "es": "Vestido pico profundo"
+  },
+  {
+   "off": 62844,
+   "len": 33,
+   "src": "ffd44c74",
+   "es": "Vestido pico profundo"
+  },
+  {
+   "off": 62884,
+   "len": 33,
+   "src": "ffd44c74",
+   "es": "Vestido pico profundo"
+  },
+  {
+   "off": 62924,
+   "len": 33,
+   "src": "4b20dad6",
+   "es": "Vestido florecitas"
+  },
+  {
+   "off": 62964,
+   "len": 33,
+   "src": "4b20dad6",
+   "es": "Vestido florecitas"
+  },
+  {
+   "off": 63004,
+   "len": 33,
+   "src": "4b20dad6",
+   "es": "Vestido florecitas"
+  },
+  {
+   "off": 63044,
+   "len": 33,
+   "src": "c44fba4a",
+   "es": "Vestido seda plisada"
+  },
+  {
+   "off": 63084,
+   "len": 33,
+   "src": "c44fba4a",
+   "es": "Vestido seda plisada"
+  },
+  {
+   "off": 63124,
+   "len": 33,
+   "src": "c44fba4a",
+   "es": "Vestido seda plisada"
+  },
+  {
+   "off": 63164,
+   "len": 33,
+   "src": "615f51cc",
+   "es": "Terciopelo bordado"
+  },
+  {
+   "off": 63204,
+   "len": 33,
+   "src": "615f51cc",
+   "es": "Terciopelo bordado"
+  },
+  {
+   "off": 63244,
+   "len": 33,
+   "src": "615f51cc",
+   "es": "Terciopelo bordado"
+  },
+  {
+   "off": 63284,
+   "len": 33,
+   "src": "5a6f7d82",
+   "es": "Vestido manga francesa"
+  },
+  {
+   "off": 63324,
+   "len": 33,
+   "src": "5a6f7d82",
+   "es": "Vestido manga francesa"
+  },
+  {
+   "off": 63364,
+   "len": 33,
+   "src": "5a6f7d82",
+   "es": "Vestido manga francesa"
+  },
+  {
+   "off": 63404,
+   "len": 33,
+   "src": "5a6f7d82",
+   "es": "Vestido manga francesa"
+  },
+  {
+   "off": 63444,
+   "len": 33,
+   "src": "5a6f7d82",
+   "es": "Vestido manga francesa"
+  },
+  {
+   "off": 63484,
+   "len": 33,
+   "src": "9b7080e0",
+   "es": "Gasa bordada"
+  },
+  {
+   "off": 63524,
+   "len": 33,
+   "src": "9b7080e0",
+   "es": "Gasa bordada"
+  },
+  {
+   "off": 63564,
+   "len": 33,
+   "src": "9b7080e0",
+   "es": "Gasa bordada"
+  },
+  {
+   "off": 63604,
+   "len": 33,
+   "src": "f9d2fb78",
+   "es": "Algodón florecitas"
+  },
+  {
+   "off": 63644,
+   "len": 33,
+   "src": "f9d2fb78",
+   "es": "Algodón florecitas"
+  },
+  {
+   "off": 63684,
+   "len": 33,
+   "src": "f9d2fb78",
+   "es": "Algodón florecitas"
+  },
+  {
+   "off": 63724,
+   "len": 33,
+   "src": "5455593a",
+   "es": "Vestido geométrico"
+  },
+  {
+   "off": 63764,
+   "len": 33,
+   "src": "5455593a",
+   "es": "Vestido geométrico"
+  },
+  {
+   "off": 63804,
+   "len": 33,
+   "src": "ebd5bd8c",
+   "es": "Minivestido bandeau"
+  },
+  {
+   "off": 63844,
+   "len": 33,
+   "src": "ebd5bd8c",
+   "es": "Minivestido bandeau"
+  },
+  {
+   "off": 63884,
+   "len": 33,
+   "src": "ebd5bd8c",
+   "es": "Minivestido bandeau"
+  },
+  {
+   "off": 63924,
+   "len": 33,
+   "src": "ebd5bd8c",
+   "es": "Minivestido bandeau"
+  },
+  {
+   "off": 63964,
+   "len": 33,
+   "src": "ebd5bd8c",
+   "es": "Minivestido bandeau"
+  },
+  {
+   "off": 64004,
+   "len": 33,
+   "src": "18634f8f",
+   "es": "Vaquero de capas"
+  },
+  {
+   "off": 64044,
+   "len": 33,
+   "src": "18634f8f",
+   "es": "Vaquero de capas"
+  },
+  {
+   "off": 64084,
+   "len": 33,
+   "src": "18634f8f",
+   "es": "Vaquero de capas"
+  },
+  {
+   "off": 64124,
+   "len": 33,
+   "src": "d09b7ce1",
+   "es": "Minivestido leopardo"
+  },
+  {
+   "off": 64164,
+   "len": 33,
+   "src": "d09b7ce1",
+   "es": "Minivestido leopardo"
+  },
+  {
+   "off": 64204,
+   "len": 33,
+   "src": "d09b7ce1",
+   "es": "Minivestido leopardo"
+  },
+  {
+   "off": 64244,
+   "len": 33,
+   "src": "35fe2afa",
+   "es": "Bandeau a rayas"
+  },
+  {
+   "off": 64284,
+   "len": 33,
+   "src": "35fe2afa",
+   "es": "Bandeau a rayas"
+  },
+  {
+   "off": 64324,
+   "len": 33,
+   "src": "35fe2afa",
+   "es": "Bandeau a rayas"
+  },
+  {
+   "off": 64364,
+   "len": 33,
+   "src": "a4380786",
+   "es": "Largo bandeau"
+  },
+  {
+   "off": 64404,
+   "len": 33,
+   "src": "a4380786",
+   "es": "Largo bandeau"
+  },
+  {
+   "off": 64444,
+   "len": 33,
+   "src": "a4380786",
+   "es": "Largo bandeau"
+  },
+  {
+   "off": 64484,
+   "len": 33,
+   "src": "a4380786",
+   "es": "Largo bandeau"
+  },
+  {
+   "off": 64524,
+   "len": 33,
+   "src": "a4380786",
+   "es": "Largo bandeau"
+  },
+  {
+   "off": 64564,
+   "len": 33,
+   "src": "072dca93",
+   "es": "Bandeau de algodón"
+  },
+  {
+   "off": 64604,
+   "len": 33,
+   "src": "072dca93",
+   "es": "Bandeau de algodón"
+  },
+  {
+   "off": 64644,
+   "len": 33,
+   "src": "072dca93",
+   "es": "Bandeau de algodón"
+  },
+  {
+   "off": 64684,
+   "len": 33,
+   "src": "4bca697f",
+   "es": "Maxi bandeau volantes"
+  },
+  {
+   "off": 64724,
+   "len": 33,
+   "src": "4bca697f",
+   "es": "Maxi bandeau volantes"
+  },
+  {
+   "off": 64764,
+   "len": 33,
+   "src": "4bca697f",
+   "es": "Maxi bandeau volantes"
+  },
+  {
+   "off": 64804,
+   "len": 33,
+   "src": "9a42a5c8",
+   "es": "Maxi de gasa floral"
+  },
+  {
+   "off": 64844,
+   "len": 33,
+   "src": "9a42a5c8",
+   "es": "Maxi de gasa floral"
+  },
+  {
+   "off": 64884,
+   "len": 33,
+   "src": "9a42a5c8",
+   "es": "Maxi de gasa floral"
+  },
+  {
+   "off": 64924,
+   "len": 33,
+   "src": "027d9bac",
+   "es": "Mini cuello halter"
+  },
+  {
+   "off": 64964,
+   "len": 33,
+   "src": "027d9bac",
+   "es": "Mini cuello halter"
+  },
+  {
+   "off": 65004,
+   "len": 33,
+   "src": "027d9bac",
+   "es": "Mini cuello halter"
+  },
+  {
+   "off": 65044,
+   "len": 33,
+   "src": "027d9bac",
+   "es": "Mini cuello halter"
+  },
+  {
+   "off": 65084,
+   "len": 33,
+   "src": "027d9bac",
+   "es": "Mini cuello halter"
+  },
+  {
+   "off": 65124,
+   "len": 33,
+   "src": "238360c8",
+   "es": "Minivestido de playa"
+  },
+  {
+   "off": 65164,
+   "len": 33,
+   "src": "238360c8",
+   "es": "Minivestido de playa"
+  },
+  {
+   "off": 65204,
+   "len": 33,
+   "src": "238360c8",
+   "es": "Minivestido de playa"
+  },
+  {
+   "off": 65244,
+   "len": 33,
+   "src": "ac986136",
+   "es": "Gasa con cuentas"
+  },
+  {
+   "off": 65284,
+   "len": 33,
+   "src": "ac986136",
+   "es": "Gasa con cuentas"
+  },
+  {
+   "off": 65324,
+   "len": 33,
+   "src": "ac986136",
+   "es": "Gasa con cuentas"
+  },
+  {
+   "off": 65364,
+   "len": 33,
+   "src": "2b020fa0",
+   "es": "Mini de un hombro"
+  },
+  {
+   "off": 65404,
+   "len": 33,
+   "src": "2b020fa0",
+   "es": "Mini de un hombro"
+  },
+  {
+   "off": 65444,
+   "len": 33,
+   "src": "2b020fa0",
+   "es": "Mini de un hombro"
+  },
+  {
+   "off": 65484,
+   "len": 33,
+   "src": "2b020fa0",
+   "es": "Mini de un hombro"
+  },
+  {
+   "off": 65524,
+   "len": 33,
+   "src": "2b020fa0",
+   "es": "Mini de un hombro"
+  },
+  {
+   "off": 65564,
+   "len": 33,
+   "src": "ad21a34d",
+   "es": "Mini de arabescos"
+  },
+  {
+   "off": 65604,
+   "len": 33,
+   "src": "ad21a34d",
+   "es": "Mini de arabescos"
+  },
+  {
+   "off": 65644,
+   "len": 33,
+   "src": "ad21a34d",
+   "es": "Mini de arabescos"
+  },
+  {
+   "off": 65684,
+   "len": 33,
+   "src": "23388abf",
+   "es": "Vestido de un hombro"
+  },
+  {
+   "off": 65724,
+   "len": 33,
+   "src": "23388abf",
+   "es": "Vestido de un hombro"
+  },
+  {
+   "off": 65764,
+   "len": 33,
+   "src": "23388abf",
+   "es": "Vestido de un hombro"
+  },
+  {
+   "off": 65804,
+   "len": 33,
+   "src": "23388abf",
+   "es": "Vestido de un hombro"
+  },
+  {
+   "off": 65844,
+   "len": 33,
+   "src": "23388abf",
+   "es": "Vestido de un hombro"
+  },
+  {
+   "off": 65884,
+   "len": 33,
+   "src": "85ff3157",
+   "es": "Un hombro floral"
+  },
+  {
+   "off": 65924,
+   "len": 33,
+   "src": "85ff3157",
+   "es": "Un hombro floral"
+  },
+  {
+   "off": 65964,
+   "len": 33,
+   "src": "85ff3157",
+   "es": "Un hombro floral"
+  },
+  {
+   "off": 66004,
+   "len": 33,
+   "src": "a09100b1",
+   "es": "Ceñido metalizado"
+  },
+  {
+   "off": 66044,
+   "len": 33,
+   "src": "a09100b1",
+   "es": "Ceñido metalizado"
+  },
+  {
+   "off": 66084,
+   "len": 33,
+   "src": "a09100b1",
+   "es": "Ceñido metalizado"
+  },
+  {
+   "off": 66124,
+   "len": 33,
+   "src": "1379c6f0",
+   "es": "Vestido U manga 3/4"
+  },
+  {
+   "off": 66164,
+   "len": 33,
+   "src": "1379c6f0",
+   "es": "Vestido U manga 3/4"
+  },
+  {
+   "off": 66204,
+   "len": 33,
+   "src": "1379c6f0",
+   "es": "Vestido U manga 3/4"
+  },
+  {
+   "off": 66244,
+   "len": 33,
+   "src": "1379c6f0",
+   "es": "Vestido U manga 3/4"
+  },
+  {
+   "off": 66284,
+   "len": 33,
+   "src": "1379c6f0",
+   "es": "Vestido U manga 3/4"
+  },
+  {
+   "off": 66324,
+   "len": 33,
+   "src": "f4766181",
+   "es": "Topos manga 3/4"
+  },
+  {
+   "off": 66364,
+   "len": 33,
+   "src": "f4766181",
+   "es": "Topos manga 3/4"
+  },
+  {
+   "off": 66404,
+   "len": 33,
+   "src": "f4766181",
+   "es": "Topos manga 3/4"
+  },
+  {
+   "off": 66444,
+   "len": 33,
+   "src": "48133d2b",
+   "es": "Vestido dálmata"
+  },
+  {
+   "off": 66484,
+   "len": 33,
+   "src": "48133d2b",
+   "es": "Vestido dálmata"
+  },
+  {
+   "off": 66524,
+   "len": 33,
+   "src": "48133d2b",
+   "es": "Vestido dálmata"
+  },
+  {
+   "off": 66564,
+   "len": 33,
+   "src": "88e119f2",
+   "es": "Mini pico profundo"
+  },
+  {
+   "off": 66604,
+   "len": 33,
+   "src": "88e119f2",
+   "es": "Mini pico profundo"
+  },
+  {
+   "off": 66644,
+   "len": 33,
+   "src": "88e119f2",
+   "es": "Mini pico profundo"
+  },
+  {
+   "off": 66684,
+   "len": 33,
+   "src": "88e119f2",
+   "es": "Mini pico profundo"
+  },
+  {
+   "off": 66724,
+   "len": 33,
+   "src": "88e119f2",
+   "es": "Mini pico profundo"
+  },
+  {
+   "off": 66764,
+   "len": 33,
+   "src": "bc4ee6a9",
+   "es": "Mini raya diagonal"
+  },
+  {
+   "off": 66804,
+   "len": 33,
+   "src": "bc4ee6a9",
+   "es": "Mini raya diagonal"
+  },
+  {
+   "off": 66844,
+   "len": 33,
+   "src": "bc4ee6a9",
+   "es": "Mini raya diagonal"
+  },
+  {
+   "off": 66884,
+   "len": 33,
+   "src": "897f1497",
+   "es": "Mini lazo delantero"
+  },
+  {
+   "off": 66924,
+   "len": 33,
+   "src": "897f1497",
+   "es": "Mini lazo delantero"
+  },
+  {
+   "off": 66964,
+   "len": 33,
+   "src": "897f1497",
+   "es": "Mini lazo delantero"
+  },
+  {
+   "off": 67004,
+   "len": 33,
+   "src": "0d599642",
+   "es": "Pico manga corta"
+  },
+  {
+   "off": 67044,
+   "len": 33,
+   "src": "0d599642",
+   "es": "Pico manga corta"
+  },
+  {
+   "off": 67084,
+   "len": 33,
+   "src": "0d599642",
+   "es": "Pico manga corta"
+  },
+  {
+   "off": 67124,
+   "len": 33,
+   "src": "0d599642",
+   "es": "Pico manga corta"
+  },
+  {
+   "off": 67164,
+   "len": 33,
+   "src": "0d599642",
+   "es": "Pico manga corta"
+  },
+  {
+   "off": 67204,
+   "len": 33,
+   "src": "cf81dff2",
+   "es": "Manga corta y cinturón"
+  },
+  {
+   "off": 67244,
+   "len": 33,
+   "src": "cf81dff2",
+   "es": "Manga corta y cinturón"
+  },
+  {
+   "off": 67284,
+   "len": 33,
+   "src": "cf81dff2",
+   "es": "Manga corta y cinturón"
+  },
+  {
+   "off": 67324,
+   "len": 33,
+   "src": "1c2d2fe2",
+   "es": "Uniforme Clínica Hori"
+  },
+  {
+   "off": 67364,
+   "len": 33,
+   "src": "d17aa34c",
+   "es": "Camisero cuello redondo"
+  },
+  {
+   "off": 67404,
+   "len": 33,
+   "src": "d17aa34c",
+   "es": "Camisero cuello redondo"
+  },
+  {
+   "off": 67444,
+   "len": 33,
+   "src": "d17aa34c",
+   "es": "Camisero cuello redondo"
+  },
+  {
+   "off": 67484,
+   "len": 33,
+   "src": "d17aa34c",
+   "es": "Camisero cuello redondo"
+  },
+  {
+   "off": 67524,
+   "len": 33,
+   "src": "d17aa34c",
+   "es": "Camisero cuello redondo"
+  },
+  {
+   "off": 67564,
+   "len": 33,
+   "src": "e09784d3",
+   "es": "Camisero con volantes"
+  },
+  {
+   "off": 67604,
+   "len": 33,
+   "src": "e09784d3",
+   "es": "Camisero con volantes"
+  },
+  {
+   "off": 67644,
+   "len": 33,
+   "src": "2b2ba7af",
+   "es": "Busto metalizado"
+  },
+  {
+   "off": 67684,
+   "len": 33,
+   "src": "2b2ba7af",
+   "es": "Busto metalizado"
+  },
+  {
+   "off": 67724,
+   "len": 33,
+   "src": "2b2ba7af",
+   "es": "Busto metalizado"
+  },
+  {
+   "off": 67764,
+   "len": 33,
+   "src": "8019c4ac",
+   "es": "Color con prendido"
+  },
+  {
+   "off": 67804,
+   "len": 33,
+   "src": "8019c4ac",
+   "es": "Color con prendido"
+  },
+  {
+   "off": 67844,
+   "len": 33,
+   "src": "8019c4ac",
+   "es": "Color con prendido"
+  },
+  {
+   "off": 67884,
+   "len": 33,
+   "src": "c4d7eb7e",
+   "es": "Encaje bicolor"
+  },
+  {
+   "off": 67924,
+   "len": 33,
+   "src": "c4d7eb7e",
+   "es": "Encaje bicolor"
+  },
+  {
+   "off": 67964,
+   "len": 33,
+   "src": "c4d7eb7e",
+   "es": "Encaje bicolor"
+  },
+  {
+   "off": 68004,
+   "len": 33,
+   "src": "10d5af62",
+   "es": "Satén de tirantes"
+  },
+  {
+   "off": 68044,
+   "len": 33,
+   "src": "10d5af62",
+   "es": "Satén de tirantes"
+  },
+  {
+   "off": 68084,
+   "len": 33,
+   "src": "10d5af62",
+   "es": "Satén de tirantes"
+  },
+  {
+   "off": 68124,
+   "len": 33,
+   "src": "f5410bc4",
+   "es": "Vestido con strass"
+  },
+  {
+   "off": 68164,
+   "len": 33,
+   "src": "f5410bc4",
+   "es": "Vestido con strass"
+  },
+  {
+   "off": 68204,
+   "len": 33,
+   "src": "f5410bc4",
+   "es": "Vestido con strass"
+  },
+  {
+   "off": 68244,
+   "len": 33,
+   "src": "fc6aef65",
+   "es": "Satén con volantes"
+  },
+  {
+   "off": 68284,
+   "len": 33,
+   "src": "fc6aef65",
+   "es": "Satén con volantes"
+  },
+  {
+   "off": 68324,
+   "len": 33,
+   "src": "fc6aef65",
+   "es": "Satén con volantes"
+  },
+  {
+   "off": 68364,
+   "len": 33,
+   "src": "1b3baa58",
+   "es": "Vestido de lentejuelas"
+  },
+  {
+   "off": 68404,
+   "len": 33,
+   "src": "1b3baa58",
+   "es": "Vestido de lentejuelas"
+  },
+  {
+   "off": 68444,
+   "len": 33,
+   "src": "1b3baa58",
+   "es": "Vestido de lentejuelas"
+  },
+  {
+   "off": 68484,
+   "len": 33,
+   "src": "e0695cbf",
+   "es": "Lamé largo con flecos"
+  },
+  {
+   "off": 68524,
+   "len": 33,
+   "src": "e0695cbf",
+   "es": "Lamé largo con flecos"
+  },
+  {
+   "off": 68564,
+   "len": 33,
+   "src": "e0695cbf",
+   "es": "Lamé largo con flecos"
+  },
+  {
+   "off": 68604,
+   "len": 33,
+   "src": "6177dd90",
+   "es": "Vestido de princesa"
+  },
+  {
+   "off": 68644,
+   "len": 33,
+   "src": "6177dd90",
+   "es": "Vestido de princesa"
+  },
+  {
+   "off": 68684,
+   "len": 33,
+   "src": "6177dd90",
+   "es": "Vestido de princesa"
+  },
+  {
+   "off": 68724,
+   "len": 33,
+   "src": "fdcd169e",
+   "es": "Gala princesa bordado"
+  },
+  {
+   "off": 68764,
+   "len": 33,
+   "src": "fdcd169e",
+   "es": "Gala princesa bordado"
+  },
+  {
+   "off": 68804,
+   "len": 33,
+   "src": "fdcd169e",
+   "es": "Gala princesa bordado"
+  },
+  {
+   "off": 68844,
+   "len": 33,
+   "src": "af31fb47",
+   "es": "Vestido glamuroso"
+  },
+  {
+   "off": 68884,
+   "len": 33,
+   "src": "af31fb47",
+   "es": "Vestido glamuroso"
+  },
+  {
+   "off": 68924,
+   "len": 33,
+   "src": "af31fb47",
+   "es": "Vestido glamuroso"
+  },
+  {
+   "off": 68964,
+   "len": 33,
+   "src": "2d326cf1",
+   "es": "Vestido rosa rugosa"
+  },
+  {
+   "off": 69004,
+   "len": 33,
+   "src": "2d326cf1",
+   "es": "Vestido rosa rugosa"
+  },
+  {
+   "off": 69044,
+   "len": 33,
+   "src": "2d326cf1",
+   "es": "Vestido rosa rugosa"
+  },
+  {
+   "off": 69084,
+   "len": 33,
+   "src": "10cd0199",
+   "es": "Minivestido de capas"
+  },
+  {
+   "off": 69124,
+   "len": 33,
+   "src": "10cd0199",
+   "es": "Minivestido de capas"
+  },
+  {
+   "off": 69164,
+   "len": 33,
+   "src": "10cd0199",
+   "es": "Minivestido de capas"
+  },
+  {
+   "off": 69204,
+   "len": 33,
+   "src": "8c621aea",
+   "es": "Minivestido de tul"
+  },
+  {
+   "off": 69244,
+   "len": 33,
+   "src": "8c621aea",
+   "es": "Minivestido de tul"
+  },
+  {
+   "off": 69284,
+   "len": 33,
+   "src": "8c621aea",
+   "es": "Minivestido de tul"
+  },
+  {
+   "off": 69324,
+   "len": 33,
+   "src": "b27ada29",
+   "es": "Mini de lentejuelas"
+  },
+  {
+   "off": 69364,
+   "len": 33,
+   "src": "b27ada29",
+   "es": "Mini de lentejuelas"
+  },
+  {
+   "off": 69404,
+   "len": 33,
+   "src": "b27ada29",
+   "es": "Mini de lentejuelas"
+  },
+  {
+   "off": 69444,
+   "len": 33,
+   "src": "ed1634ce",
+   "es": "Joyas y bajo de encaje"
+  },
+  {
+   "off": 69484,
+   "len": 33,
+   "src": "ed1634ce",
+   "es": "Joyas y bajo de encaje"
+  },
+  {
+   "off": 69524,
+   "len": 33,
+   "src": "ed1634ce",
+   "es": "Joyas y bajo de encaje"
+  },
+  {
+   "off": 69564,
+   "len": 33,
+   "src": "0a82e192",
+   "es": "Mini de seda plisada"
+  },
+  {
+   "off": 69604,
+   "len": 33,
+   "src": "0a82e192",
+   "es": "Mini de seda plisada"
+  },
+  {
+   "off": 69644,
+   "len": 33,
+   "src": "0a82e192",
+   "es": "Mini de seda plisada"
+  },
+  {
+   "off": 69684,
+   "len": 33,
+   "src": "f3ca84a9",
+   "es": "Seda con joyas"
+  },
+  {
+   "off": 69724,
+   "len": 33,
+   "src": "f3ca84a9",
+   "es": "Seda con joyas"
+  },
+  {
+   "off": 69764,
+   "len": 33,
+   "src": "f3ca84a9",
+   "es": "Seda con joyas"
+  },
+  {
+   "off": 69804,
+   "len": 33,
+   "src": "7d9947e1",
+   "es": "Largo con cuentas"
+  },
+  {
+   "off": 69844,
+   "len": 33,
+   "src": "7d9947e1",
+   "es": "Largo con cuentas"
+  },
+  {
+   "off": 69884,
+   "len": 33,
+   "src": "7d9947e1",
+   "es": "Largo con cuentas"
+  },
+  {
+   "off": 69924,
+   "len": 33,
+   "src": "55071667",
+   "es": "Largo ornamental"
+  },
+  {
+   "off": 69964,
+   "len": 33,
+   "src": "55071667",
+   "es": "Largo ornamental"
+  },
+  {
+   "off": 70004,
+   "len": 33,
+   "src": "55071667",
+   "es": "Largo ornamental"
+  },
+  {
+   "off": 70044,
+   "len": 33,
+   "src": "667ad580",
+   "es": "Sirena con volantes"
+  },
+  {
+   "off": 70084,
+   "len": 33,
+   "src": "667ad580",
+   "es": "Sirena con volantes"
+  },
+  {
+   "off": 70124,
+   "len": 33,
+   "src": "667ad580",
+   "es": "Sirena con volantes"
+  },
+  {
+   "off": 70164,
+   "len": 33,
+   "src": "09b50608",
+   "es": "Vestido esbelto floral"
+  },
+  {
+   "off": 70204,
+   "len": 33,
+   "src": "09b50608",
+   "es": "Vestido esbelto floral"
+  },
+  {
+   "off": 70244,
+   "len": 33,
+   "src": "09b50608",
+   "es": "Vestido esbelto floral"
+  },
+  {
+   "off": 70284,
+   "len": 33,
+   "src": "81780ffd",
+   "es": "Largo drapeado"
+  },
+  {
+   "off": 70324,
+   "len": 33,
+   "src": "81780ffd",
+   "es": "Largo drapeado"
+  },
+  {
+   "off": 70364,
+   "len": 33,
+   "src": "81780ffd",
+   "es": "Largo drapeado"
+  },
+  {
+   "off": 70404,
+   "len": 33,
+   "src": "7c7d2ca4",
+   "es": "Mini de leopardo"
+  },
+  {
+   "off": 70444,
+   "len": 33,
+   "src": "7c7d2ca4",
+   "es": "Mini de leopardo"
+  },
+  {
+   "off": 70484,
+   "len": 33,
+   "src": "7c7d2ca4",
+   "es": "Mini de leopardo"
+  },
+  {
+   "off": 70524,
+   "len": 33,
+   "src": "3f83a7a9",
+   "es": "Vestido con flor"
+  },
+  {
+   "off": 70564,
+   "len": 33,
+   "src": "3f83a7a9",
+   "es": "Vestido con flor"
+  },
+  {
+   "off": 70604,
+   "len": 33,
+   "src": "3f83a7a9",
+   "es": "Vestido con flor"
+  },
+  {
+   "off": 70644,
+   "len": 33,
+   "src": "c810019e",
+   "es": "Gasa con top sujetador"
+  },
+  {
+   "off": 70684,
+   "len": 33,
+   "src": "c810019e",
+   "es": "Gasa con top sujetador"
+  },
+  {
+   "off": 70724,
+   "len": 33,
+   "src": "c810019e",
+   "es": "Gasa con top sujetador"
+  },
+  {
+   "off": 70764,
+   "len": 33,
+   "src": "94fa1f6b",
+   "es": "Mini copos de nieve"
+  },
+  {
+   "off": 70804,
+   "len": 33,
+   "src": "94fa1f6b",
+   "es": "Mini copos de nieve"
+  },
+  {
+   "off": 70844,
+   "len": 33,
+   "src": "94fa1f6b",
+   "es": "Mini copos de nieve"
+  },
+  {
+   "off": 70884,
+   "len": 33,
+   "src": "e895e051",
+   "es": "Minivestido básico"
+  },
+  {
+   "off": 70924,
+   "len": 33,
+   "src": "e895e051",
+   "es": "Minivestido básico"
+  },
+  {
+   "off": 70964,
+   "len": 33,
+   "src": "e895e051",
+   "es": "Minivestido básico"
+  },
+  {
+   "off": 71004,
+   "len": 33,
+   "src": "720790c9",
+   "es": "Minivestido de encaje"
+  },
+  {
+   "off": 71044,
+   "len": 33,
+   "src": "720790c9",
+   "es": "Minivestido de encaje"
+  },
+  {
+   "off": 71084,
+   "len": 33,
+   "src": "720790c9",
+   "es": "Minivestido de encaje"
+  },
+  {
+   "off": 71124,
+   "len": 33,
+   "src": "4c8d756e",
+   "es": "Cuentas y lazo atrás"
+  },
+  {
+   "off": 71164,
+   "len": 33,
+   "src": "4c8d756e",
+   "es": "Cuentas y lazo atrás"
+  },
+  {
+   "off": 71204,
+   "len": 33,
+   "src": "4c8d756e",
+   "es": "Cuentas y lazo atrás"
+  },
+  {
+   "off": 71244,
+   "len": 33,
+   "src": "98fbc678",
+   "es": "Vestido Lolita gótica"
+  },
+  {
+   "off": 71284,
+   "len": 33,
+   "src": "98fbc678",
+   "es": "Vestido Lolita gótica"
+  },
+  {
+   "off": 71324,
+   "len": 33,
+   "src": "98fbc678",
+   "es": "Vestido Lolita gótica"
+  },
+  {
+   "off": 71364,
+   "len": 33,
+   "src": "0a8c623a",
+   "es": "Peto corto"
+  },
+  {
+   "off": 71404,
+   "len": 33,
+   "src": "0a8c623a",
+   "es": "Peto corto"
+  },
+  {
+   "off": 71444,
+   "len": 33,
+   "src": "0a8c623a",
+   "es": "Peto corto"
+  },
+  {
+   "off": 71484,
+   "len": 33,
+   "src": "0a8c623a",
+   "es": "Peto corto"
+  },
+  {
+   "off": 71524,
+   "len": 33,
+   "src": "f796c339",
+   "es": "Peto raya diplomática"
+  },
+  {
+   "off": 71564,
+   "len": 33,
+   "src": "f796c339",
+   "es": "Peto raya diplomática"
+  },
+  {
+   "off": 71604,
+   "len": 33,
+   "src": "f796c339",
+   "es": "Peto raya diplomática"
+  },
+  {
+   "off": 71644,
+   "len": 33,
+   "src": "f420859e",
+   "es": "Peto algodón y volantes"
+  },
+  {
+   "off": 71684,
+   "len": 33,
+   "src": "f420859e",
+   "es": "Peto algodón y volantes"
+  },
+  {
+   "off": 71724,
+   "len": 33,
+   "src": "f420859e",
+   "es": "Peto algodón y volantes"
+  },
+  {
+   "off": 71764,
+   "len": 33,
+   "src": "4b2006f6",
+   "es": "Peto asiático"
+  },
+  {
+   "off": 71804,
+   "len": 33,
+   "src": "4b2006f6",
+   "es": "Peto asiático"
+  },
+  {
+   "off": 71844,
+   "len": 33,
+   "src": "4b2006f6",
+   "es": "Peto asiático"
+  },
+  {
+   "off": 71884,
+   "len": 33,
+   "src": "8359cae5",
+   "es": "Peto de seda suave"
+  },
+  {
+   "off": 71924,
+   "len": 33,
+   "src": "8359cae5",
+   "es": "Peto de seda suave"
+  },
+  {
+   "off": 71964,
+   "len": 33,
+   "src": "8359cae5",
+   "es": "Peto de seda suave"
+  },
+  {
+   "off": 72004,
+   "len": 33,
+   "src": "a0d49902",
+   "es": "Peto largo básico"
+  },
+  {
+   "off": 72044,
+   "len": 33,
+   "src": "a0d49902",
+   "es": "Peto largo básico"
+  },
+  {
+   "off": 72084,
+   "len": 33,
+   "src": "a0d49902",
+   "es": "Peto largo básico"
+  },
+  {
+   "off": 72124,
+   "len": 33,
+   "src": "a0d49902",
+   "es": "Peto largo básico"
+  },
+  {
+   "off": 72164,
+   "len": 33,
+   "src": "c81c0e19",
+   "es": "Peto largo de algodón"
+  },
+  {
+   "off": 72204,
+   "len": 33,
+   "src": "c81c0e19",
+   "es": "Peto largo de algodón"
+  },
+  {
+   "off": 72244,
+   "len": 33,
+   "src": "c81c0e19",
+   "es": "Peto largo de algodón"
+  },
+  {
+   "off": 72284,
+   "len": 33,
+   "src": "9bdb87ae",
+   "es": "Peto pirata de tirantes"
+  },
+  {
+   "off": 72324,
+   "len": 33,
+   "src": "9bdb87ae",
+   "es": "Peto pirata de tirantes"
+  },
+  {
+   "off": 72364,
+   "len": 33,
+   "src": "9bdb87ae",
+   "es": "Peto pirata de tirantes"
+  },
+  {
+   "off": 72404,
+   "len": 33,
+   "src": "9bdb87ae",
+   "es": "Peto pirata de tirantes"
+  },
+  {
+   "off": 72444,
+   "len": 33,
+   "src": "63da04e6",
+   "es": "Peto con lazo"
+  },
+  {
+   "off": 72484,
+   "len": 33,
+   "src": "63da04e6",
+   "es": "Peto con lazo"
+  },
+  {
+   "off": 72524,
+   "len": 33,
+   "src": "63da04e6",
+   "es": "Peto con lazo"
+  },
+  {
+   "off": 72564,
+   "len": 33,
+   "src": "cd9d7893",
+   "es": "Peto pirata de seda"
+  },
+  {
+   "off": 72604,
+   "len": 33,
+   "src": "cd9d7893",
+   "es": "Peto pirata de seda"
+  },
+  {
+   "off": 72644,
+   "len": 33,
+   "src": "cd9d7893",
+   "es": "Peto pirata de seda"
+  },
+  {
+   "off": 72684,
+   "len": 33,
+   "src": "6ee3241f",
+   "es": "Peto con encaje"
+  },
+  {
+   "off": 72724,
+   "len": 33,
+   "src": "6ee3241f",
+   "es": "Peto con encaje"
+  },
+  {
+   "off": 72764,
+   "len": 33,
+   "src": "6ee3241f",
+   "es": "Peto con encaje"
+  },
+  {
+   "off": 72804,
+   "len": 33,
+   "src": "e5165939",
+   "es": "Peto de lamé glamuroso"
+  },
+  {
+   "off": 72844,
+   "len": 33,
+   "src": "e5165939",
+   "es": "Peto de lamé glamuroso"
+  },
+  {
+   "off": 72884,
+   "len": 33,
+   "src": "e5165939",
+   "es": "Peto de lamé glamuroso"
+  },
+  {
+   "off": 72924,
+   "len": 33,
+   "src": "7a958f04",
+   "es": "Gafas de pasta"
+  },
+  {
+   "off": 72964,
+   "len": 33,
+   "src": "7a958f04",
+   "es": "Gafas de pasta"
+  },
+  {
+   "off": 73004,
+   "len": 33,
+   "src": "7a958f04",
+   "es": "Gafas de pasta"
+  },
+  {
+   "off": 73044,
+   "len": 33,
+   "src": "7a958f04",
+   "es": "Gafas de pasta"
+  },
+  {
+   "off": 73084,
+   "len": 33,
+   "src": "7a958f04",
+   "es": "Gafas de pasta"
+  },
+  {
+   "off": 73124,
+   "len": 33,
+   "src": "7a958f04",
+   "es": "Gafas de pasta"
+  },
+  {
+   "off": 73164,
+   "len": 33,
+   "src": "40829c64",
+   "es": "Gafas de sol grandes"
+  },
+  {
+   "off": 73204,
+   "len": 33,
+   "src": "40829c64",
+   "es": "Gafas de sol grandes"
+  },
+  {
+   "off": 73244,
+   "len": 33,
+   "src": "40829c64",
+   "es": "Gafas de sol grandes"
+  },
+  {
+   "off": 73284,
+   "len": 33,
+   "src": "40829c64",
+   "es": "Gafas de sol grandes"
+  },
+  {
+   "off": 73324,
+   "len": 33,
+   "src": "d22ff18a",
+   "es": "Aros"
+  },
+  {
+   "off": 73364,
+   "len": 33,
+   "src": "d22ff18a",
+   "es": "Aros"
+  },
+  {
+   "off": 73404,
+   "len": 33,
+   "src": "2495aa1e",
+   "es": "Curva de diamantes"
+  },
+  {
+   "off": 73444,
+   "len": 33,
+   "src": "d2125f28",
+   "es": "Pendientes elegantes"
+  },
+  {
+   "off": 73484,
+   "len": 33,
+   "src": "d2125f28",
+   "es": "Pendientes elegantes"
+  },
+  {
+   "off": 73524,
+   "len": 33,
+   "src": "12ea87e5",
+   "es": "Orejeras"
+  },
+  {
+   "off": 73564,
+   "len": 33,
+   "src": "12ea87e5",
+   "es": "Orejeras"
+  },
+  {
+   "off": 73604,
+   "len": 33,
+   "src": "12ea87e5",
+   "es": "Orejeras"
+  },
+  {
+   "off": 73644,
+   "len": 33,
+   "src": "12ea87e5",
+   "es": "Orejeras"
+  },
+  {
+   "off": 73684,
+   "len": 33,
+   "src": "b90402b9",
+   "es": "Bermudas"
+  },
+  {
+   "off": 73724,
+   "len": 33,
+   "src": "0b541a31",
+   "es": "Vestido de rosas"
+  },
+  {
+   "off": 73764,
+   "len": 33,
+   "src": "0b541a31",
+   "es": "Vestido de rosas"
+  },
+  {
+   "off": 73804,
+   "len": 33,
+   "src": "0b541a31",
+   "es": "Vestido de rosas"
+  },
+  {
+   "off": 73844,
+   "len": 33,
+   "src": "0b541a31",
+   "es": "Vestido de rosas"
+  },
+  {
+   "off": 73884,
+   "len": 33,
+   "src": "8b43b9bf",
+   "es": "Tacones degradados"
+  },
+  {
+   "off": 73924,
+   "len": 33,
+   "src": "4720b0f7",
+   "es": "Tocado de flores"
+  },
+  {
+   "off": 73964,
+   "len": 33,
+   "src": "08599106",
+   "es": "Gorro de fiesta"
+  },
+  {
+   "off": 74004,
+   "len": 33,
+   "src": "0d0d3664",
+   "es": "Antifaz de fiesta"
+  },
+  {
+   "off": 74044,
+   "len": 33,
+   "src": "5e0f31ce",
+   "es": "Medias de color"
+  },
+  {
+   "off": 74084,
+   "len": 33,
+   "src": "ed8976bf",
+   "es": "Botines bicolor"
+  },
+  {
+   "off": 74124,
+   "len": 33,
+   "src": "2b68cf7a",
+   "es": "Camiseta de leopardo"
+  },
+  {
+   "off": 74164,
+   "len": 33,
+   "src": "fcb4b377",
+   "es": "Manga larga en U floral"
+  },
+  {
+   "off": 74204,
+   "len": 33,
+   "src": "845ebf3e",
+   "es": "Zapatillas casual"
+  },
+  {
+   "off": 74244,
+   "len": 33,
+   "src": "845ebf3e",
+   "es": "Zapatillas casual"
+  },
+  {
+   "off": 74284,
+   "len": 33,
+   "src": "845ebf3e",
+   "es": "Zapatillas casual"
+  },
+  {
+   "off": 74324,
+   "len": 33,
+   "src": "c4b858f5",
+   "es": "Colgante piedra de color"
+  },
+  {
+   "off": 74364,
+   "len": 33,
+   "src": "c4b858f5",
+   "es": "Colgante piedra de color"
+  },
+  {
+   "off": 74404,
+   "len": 33,
+   "src": "c4b858f5",
+   "es": "Colgante piedra de color"
+  },
+  {
+   "off": 74444,
+   "len": 33,
+   "src": "c4b858f5",
+   "es": "Colgante piedra de color"
+  },
+  {
+   "off": 74484,
+   "len": 33,
+   "src": "5e0f31ce",
+   "es": "Medias de color"
+  },
+  {
+   "off": 74524,
+   "len": 33,
+   "src": "210101c3",
+   "es": "Gargantilla de 1 vuelta"
+  },
+  {
+   "off": 74564,
+   "len": 33,
+   "src": "210101c3",
+   "es": "Gargantilla de 1 vuelta"
+  },
+  {
+   "off": 74604,
+   "len": 33,
+   "src": "4b01b27e",
+   "es": "Gargantilla de 2 vueltas"
+  },
+  {
+   "off": 74644,
+   "len": 33,
+   "src": "4b01b27e",
+   "es": "Gargantilla de 2 vueltas"
+  },
+  {
+   "off": 74684,
+   "len": 33,
+   "src": "3f8e6a85",
+   "es": "Collar de motivo grande"
+  },
+  {
+   "off": 74724,
+   "len": 33,
+   "src": "3f8e6a85",
+   "es": "Collar de motivo grande"
+  },
+  {
+   "off": 74764,
+   "len": 33,
+   "src": "694600e9",
+   "es": "Camiseta de Jin"
+  },
+  {
+   "off": 74804,
+   "len": 33,
+   "src": "6f2f92f3",
+   "es": "Pendientes de perla"
+  },
+  {
+   "off": 74844,
+   "len": 33,
+   "src": "d6737e76",
+   "es": "Sirena de rosas"
+  },
+  {
+   "off": 74884,
+   "len": 33,
+   "src": "890dcfa5",
+   "es": "Tacones de satén"
+  },
+  {
+   "off": 74924,
+   "len": 33,
+   "src": "890dcfa5",
+   "es": "Tacones de satén"
+  },
+  {
+   "off": 74964,
+   "len": 33,
+   "src": "890dcfa5",
+   "es": "Tacones de satén"
+  },
+  {
+   "off": 75004,
+   "len": 33,
+   "src": "901783bf",
+   "es": "Tacones de lamé"
+  },
+  {
+   "off": 75044,
+   "len": 33,
+   "src": "e4cc1bc6",
+   "es": "Pins de lazo redondo"
+  },
+  {
+   "off": 75084,
+   "len": 33,
+   "src": "e4cc1bc6",
+   "es": "Pins de lazo redondo"
+  },
+  {
+   "off": 75124,
+   "len": 33,
+   "src": "e4cc1bc6",
+   "es": "Pins de lazo redondo"
+  },
+  {
+   "off": 75164,
+   "len": 33,
+   "src": "e4cc1bc6",
+   "es": "Pins de lazo redondo"
+  },
+  {
+   "off": 75204,
+   "len": 33,
+   "src": "e4cc1bc6",
+   "es": "Pins de lazo redondo"
+  },
+  {
+   "off": 75244,
+   "len": 33,
+   "src": "e4cc1bc6",
+   "es": "Pins de lazo redondo"
+  },
+  {
+   "off": 75284,
+   "len": 33,
+   "src": "60b9a168",
+   "es": "Blusa de Bobby"
+  },
+  {
+   "off": 75324,
+   "len": 33,
+   "src": "60b9a168",
+   "es": "Blusa de Bobby"
+  },
+  {
+   "off": 75364,
+   "len": 33,
+   "src": "60b9a168",
+   "es": "Blusa de Bobby"
+  },
+  {
+   "off": 75404,
+   "len": 33,
+   "src": "b1e5afd8",
+   "es": "Chaqueta de Bobby"
+  },
+  {
+   "off": 75444,
+   "len": 33,
+   "src": "b1e5afd8",
+   "es": "Chaqueta de Bobby"
+  },
+  {
+   "off": 75484,
+   "len": 33,
+   "src": "b1e5afd8",
+   "es": "Chaqueta de Bobby"
+  },
+  {
+   "off": 75524,
+   "len": 33,
+   "src": "c015e8c8",
+   "es": "Pantalón de Bobby"
+  },
+  {
+   "off": 75564,
+   "len": 33,
+   "src": "2a4f5cc6",
+   "es": "Sombrero de Bobby"
+  },
+  {
+   "off": 75604,
+   "len": 33,
+   "src": "2a4f5cc6",
+   "es": "Sombrero de Bobby"
+  },
+  {
+   "off": 75644,
+   "len": 33,
+   "src": "2a4f5cc6",
+   "es": "Sombrero de Bobby"
+  }
+ ]
+}

@@ -1,0 +1,1670 @@
+{
+ "file": "msgsec104.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "feb7427e",
+   "fr": "Le téléphone sonne{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "e463b2da",
+   "fr": "%s Enfin fini ! La\nrobe du concours !{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "8760cd51",
+   "fr": "Il n'y a plus qu'à attendre.\nVivement que je te voie\ndans cette robe... !{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "6209e231",
+   "fr": "Quand l'initiale paraît,\nva à l'{1B}C9Académie{1B}C6{1B}h0001.{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "d8f90510",
+   "fr": "Génial !{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "5111fee5",
+   "fr": "Oui,\nle numéro 7, ici.{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "7f130058",
+   "fr": "Numéros 1 à 12,\nen attente svp.{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "6bfe576e",
+   "fr": "Hé hé, ce tissu va\nbien avec le modèle.\nJe le trouve top, mais{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "27727f2d",
+   "fr": "Trop excitant...{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "5111fee5",
+   "fr": "Oui,\nle numéro 7, ici.{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "7f130058",
+   "fr": "Numéros 1 à 12,\nen attente svp.{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "7c2fcdfb",
+   "fr": "Dans la salle, les\nautres mannequins montent\nsur scène.{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "389bc882",
+   "fr": "Hmm...{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "858f7abf",
+   "fr": "Si joli...{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "48335092",
+   "fr": "Et enfin, c'est\nton tour...{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "6a2ed462",
+   "fr": "Waouh, beau !{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "6b81d19a",
+   "fr": "Trop cool !{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "870b7a7c",
+   "fr": "Je la veux{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "36cf2665",
+   "fr": "Voici les lauréats\ndu concours de design\nde cette année !{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "15ea589e",
+   "fr": "Spécial :\nLeo Natsuki{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "c64523e0",
+   "fr": "Le travail de Leo a été très\nbien noté en design, en {1B}C9couture{1B}C6\n{1B}h0107, et plus encore.{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "fbf3c744",
+   "fr": "Sans le grand prix, Leo a été\nsalué pour son modèle original\net sa {1B}C9couture{1B}C6{1B}h0107 soignée,{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "9ae34ac4",
+   "fr": "Prix du jury\nremporté !{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "0f600f41",
+   "fr": "...Ah, quel\nbeau jour !{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "396f2f5b",
+   "fr": "C'est grâce à cette\nplage... et à toi.\nMerci, vraiment !{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "46403b7c",
+   "fr": "Pas à moi, c'est ton\ntalent, Leo. Bravo !{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "e38b5c2b",
+   "fr": "Mais non...{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "67472380",
+   "fr": "Euh... tu veux\nbien accepter ça ?{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "fe344a50",
+   "fr": "Je crois que j'ai réussi !\nMa récompense ?{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "654d9fc6",
+   "fr": "Bien sûr, j'ai prévu\nquelque chose. Tiens...{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "050cac07",
+   "fr": "Le croquis du jour. Et je\nte donne aussi une robe !{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "ac06615a",
+   "fr": "Tu as reçu la robe\nRosa multiflora\n(noire) !{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "0ccacbb9",
+   "fr": "Tu peux te changer\ndans l'{1B}C9Armoire{1B}C6{1B}h0288 de\nla salle de beauté.{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "5109774b",
+   "fr": "...Après ma première\nbalade à la plage avec\ntoi, j'ai dessiné ça.{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "c5d63ac6",
+   "fr": "Depuis, j'imagine\nune robe que tu\nporterais.{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "d6ff983e",
+   "fr": "E-enfin, ce que je veux\ndire, c'est que je...{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "370a41d4",
+   "fr": "Non, ha ha...\nJe dois rentrer !\nJe te raccompagne.{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "cc7b33ef",
+   "fr": "Souvenirs avec\nLeo{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "c767387d",
+   "fr": "Leo marche, perdu\ndans ses pensées.{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "c5ae2131",
+   "fr": "...Ouah !\nToi...{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "09c51145",
+   "fr": "Un souci ? Tu\nas l'air\nabattu.{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "77f41adb",
+   "fr": "Ouais, ça devrait\nêtre une joie...{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "2290e913",
+   "fr": "Tu venais me voir ?{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "ad688ed2",
+   "fr": "...J'étais dans la\nlune, et me voilà\narrivé ici.{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "7f5bea12",
+   "fr": "C'est une bonne\nnouvelle, mais...{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "29e8f4f4",
+   "fr": "Pardon, je rentre.\nTout se mélange.{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "000f62dd",
+   "fr": "La prochaine fois,\nj'ai besoin que tu\nm'écoutes.{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "4361f0a1",
+   "fr": "Leo est parti, l'air\nanormalement grave...{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "68c370f3",
+   "fr": "Le cours est fini.{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "e489006d",
+   "fr": "%s,\nrentre avec moi.{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "dcedf1fb",
+   "fr": "Faut parler{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "bff3fb7c",
+   "fr": "...Le juge du concours ? C'est le\nPDG de {1B}C9Joseleta{1B}C1{1B}h0108, la célèbre\nmarque espagnole.{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "f1ba53fc",
+   "fr": "Il veut me former\ndans sa société !{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "c092ad66",
+   "fr": "C'est la chance de\nma vie...{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "fb2aea87",
+   "fr": "Mais là, je ne suis\npas en état d'y aller.{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "81600e7f",
+   "fr": "J'irais pour apprendre,\ndonc les six premiers\nmois seraient non payés...{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "2f290122",
+   "fr": "Mes économies sont\nloin de suffire.{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "8da2ad42",
+   "fr": "Avec mon talent, j'aurai\nune autre chance !{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "7e52ae84",
+   "fr": "Les options jaunes changent\nta vie amoureuse !{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "f31fed5d",
+   "fr": "Un jour, je ferai\nle tour du monde.{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "1b8b21f8",
+   "fr": "Quel dommage, quelle chance...{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "e3b000e1",
+   "fr": "J'aurais pu\ndemander à mes\nparents, avant...{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "31485451",
+   "fr": "J'ai de quoi faire ici...\nJe peux étudier quand même.{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "7c8f944f",
+   "fr": "Je voulais\nte le dire,\nc'est tout.{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "e1c7621f",
+   "fr": "C'est tout.\nAllons-y.{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "e2a2a65f",
+   "fr": "Un moment passé\navec Leo.{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "7301a2fe",
+   "fr": "Je paierai l'Espagne{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "c4b5bd42",
+   "fr": "Tu as perdu\nla tête ?!{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "7a3a7008",
+   "fr": "Si Leo lance sa\nmarque en\néchange...{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "3fb76e5b",
+   "fr": "Il demande la\npriorité sur\n\"%s\".{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "d2946494",
+   "fr": "Qui sait ce que je vais\ndevenir ! Compte sur moi !{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "805776bc",
+   "fr": "Je lui ai dit que je crois\nen son talent.{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "c2da1cf4",
+   "fr": "...Je t'aiderais sans\nrien demander, tu le sais.\nEt pourtant...{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "742d8101",
+   "fr": "C'est vrai, %s ?\n...Je suis ravi,\nmais tu es sûre ?{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "4648bf4a",
+   "fr": "Compris. Je pars pour\nl'Espagne...\n...Merci.{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "beb9e6f9",
+   "fr": "Envoyé à Leo\n1 000 000{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "121a7488",
+   "fr": "Argent envoyé à\nLeo pour son\nvoyage en Espagne.{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "b0c5de05",
+   "fr": "Tu es incroyable !\nTon classement du\nprix grimpe !{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "b423a4ef",
+   "fr": "Je croyais que tu ne\nconnaissais rien à la\nboutique, mais j'avais tort.{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "51e51b9c",
+   "fr": "Dis, on va manger ?\nRaconte-moi ta\nboutique !{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "3edde289",
+   "fr": "Oui !{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "05a07879",
+   "fr": "Je t'invite, mais\nchacun paie !{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "32315f13",
+   "fr": "Plus tard{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "9f369c04",
+   "fr": "Oui.\nPromis, alors !{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "32d00adf",
+   "fr": "Ah !!{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "8026f874",
+   "fr": "C'est t-trop\ninjuste ! Tu\naimes %s ?{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "8ae04545",
+   "fr": "Pourquoi ça te pique ?\nOn est amies, non ?{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "402a92cf",
+   "fr": "Leo et moi avons parlé\nboutique en mangeant.{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "d8622ce5",
+   "fr": "...Je vois, le tout\nc'est de rendre les\nclientes heureuses.{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "b4dcd9c3",
+   "fr": "Je te soutiens aussi !\nUn conseil pour la\nboutique ? Demande-moi.{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "a0249bb4",
+   "fr": "Vas-y ! J'étais la\nmeilleure vendeuse chez\nmes parents, tu sais.{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "613fc421",
+   "fr": "D'abord, parler{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "cc2ff452",
+   "fr": "\"Bienvenue ! Nous avons\ndes nouveautés. Je vais\nvous montrer.\"{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "8fde7435",
+   "fr": "Pas ta voix.\nDouce{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "12a12ffb",
+   "fr": "J'ai beaucoup appris en\nvoyant un autre visage\nde Leo aujourd'hui.{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "6fd7f2b8",
+   "fr": "Ton lien avec Leo grandit !\nProfil des hommes à jour.{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "6fd7f2b8",
+   "fr": "Ton lien avec Leo grandit !\nProfil des hommes à jour.{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "b219dd40",
+   "fr": "Charme +5 !{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "6811ffa7",
+   "fr": "Fin amour : Leo 1{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "bf063758",
+   "fr": "Bravo !{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "bcac4f19",
+   "fr": "Heureux de t'avoir\nvue bien habillée\navant l'Espagne.{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "7b0c94a5",
+   "fr": "Tu t'es tant donné.\nTu es incroyable.\nÀ un nouveau départ !{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "25889a75",
+   "fr": "Je vais bûcher à fond\npour ne pas perdre contre\ntoi, et je réussirai !{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "c4701443",
+   "fr": "Je ne te décevrai\njamais. C'est\npromis.{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "30572867",
+   "fr": "J'ai pensé l'{1B}C9image de marque{1B}C1{1B}h0007{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "47392968",
+   "fr": "Le thème de ma vie, ce sont\nnos souvenirs...\nJ'ai choisi l'églantine !{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "aa64f598",
+   "fr": "Je veux donner ton nom à\nma marque. Tu veux bien ?{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "0421c706",
+   "fr": "On ne se verra pas avant\nlongtemps. Alors... j'ose\nle dire enfin...{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "9b082316",
+   "fr": "... Je t'aime.\nJ'aime tout\nde toi.{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "6fd7f2b8",
+   "fr": "Ton lien avec Leo grandit.\nProfil des hommes à jour.{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "c8d3fc1a",
+   "fr": "Leo est parti\npour l'Espagne.{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "2171110b",
+   "fr": "Fin amour: Leo 2{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "32b74b29",
+   "fr": "On marche un peu\nensemble ?{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "e0a6f347",
+   "fr": "En fait, je quitte\nl'{1B}C9Académie{1B}C1{1B}h0001 et je\nrentre chez moi.{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "d29803c1",
+   "fr": "La santé de mon père a\nempiré, je dois aider à\nla boutique familiale...{05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "15a963d6",
+   "fr": "Ne m'oublie pas,\nd'accord ?{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "5170402e",
+   "fr": "Fais pas cette\ntête. Je ne la\nsupporte pas.{05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "63c11db1",
+   "fr": "Grâce à toi, j'ai\ngrandi aussi.\nMerci.{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "db6080e0",
+   "fr": "J'ai fait ça pour\ntoi. Porte-le.{05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "3e964806",
+   "fr": "Même rentré chez moi,\nje travaillerai dur\npour percer.{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "924b5d01",
+   "fr": "Tant que ça ne marche\npas... pas de baiser.{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "3552f730",
+   "fr": "Ah... je ne suis pas\nassez riche pour te\ndemander ta main.{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "fad464a1",
+   "fr": "Mais regarde bien,\n%s.{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "a7c16866",
+   "fr": "Oh, mon train !\nJe prends celui\nde nuit.{05}{05}{05}"
+  },
+  {
+   "i": 126,
+   "src": "c1940555",
+   "fr": "Écoute, rentre d'abord.\nJe veux graver ton image\ndans ma mémoire.{05}{05}{05}"
+  },
+  {
+   "i": 127,
+   "src": "c325d8e5",
+   "fr": "Ne te retourne\npas, sinon je\nflanche. Salut !{05}{05}{05}"
+  },
+  {
+   "i": 128,
+   "src": "41162df4",
+   "fr": "Leo rentre\nchez les siens.{05}{05}{05}"
+  },
+  {
+   "i": 130,
+   "src": "43da72ed",
+   "fr": "Hors la mode, tout m'endort.\nLe ciel ne m'a pas donné\ndeux talents.{05}{05}{05}"
+  },
+  {
+   "i": 131,
+   "src": "fdec3e02",
+   "fr": "Mais je rêve d'une maison\navec plein de chambres et\nune piscine...{05}{05}{05}"
+  },
+  {
+   "i": 132,
+   "src": "251f8c02",
+   "fr": "Pour un beau mec riche, il\nfaut étudier le commerce et\nles usages aussi !{05}{05}{05}"
+  },
+  {
+   "i": 133,
+   "src": "c40958da",
+   "fr": "Vise le {1B}C9Hibou diamant{1B}C1{1B}h0216 !\nCe trophée fait rêver tous les\n{1B}C9élèves de l'Académie{1B}C1{1B}h0001.{05}{05}{05}"
+  },
+  {
+   "i": 134,
+   "src": "2cd8c0c4",
+   "fr": "Faut aussi assurer\naux examens...{05}{05}{05}"
+  },
+  {
+   "i": 135,
+   "src": "2ed1455d",
+   "fr": "Les examens ont lieu\nen juillet et janvier.{05}{05}{05}"
+  },
+  {
+   "i": 136,
+   "src": "008d7d37",
+   "fr": "...Quoi ?\nToi aussi tu vises le\n{1B}C9Hibou diamant{1B}C1{1B}h0216 ?{05}{05}{05}"
+  },
+  {
+   "i": 137,
+   "src": "d03e5eb8",
+   "fr": "Pas question !\nC'est moi qui\nserai première !{05}{05}{05}"
+  },
+  {
+   "i": 138,
+   "src": "b5c1be89",
+   "fr": "Yo, c'est pas\n%s ? C'est quoi\nce raffut ?{05}{05}{05}"
+  },
+  {
+   "i": 139,
+   "src": "e54a77bf",
+   "fr": "......!!\nUn ami de %s ?{05}{05}{05}"
+  },
+  {
+   "i": 140,
+   "src": "91458f1b",
+   "fr": "Je suis Naomi.\nVotre filière ?\nVotre nom ?{05}{05}{05}"
+  },
+  {
+   "i": 141,
+   "src": "46312608",
+   "fr": "......?\nLeo Natsuki, Design.{05}{05}{05}"
+  },
+  {
+   "i": 142,
+   "src": "52de89e5",
+   "fr": "Tu l'appelles\nLeo ? Trop\ncool !{05}{05}{05}"
+  },
+  {
+   "i": 143,
+   "src": "e4a1bd9d",
+   "fr": "Hein ?\nTu délires ?{05}{05}{05}"
+  },
+  {
+   "i": 144,
+   "src": "567fb78f",
+   "fr": "Argh, argh...{05}{05}{05}"
+  },
+  {
+   "i": 145,
+   "src": "f893cf46",
+   "fr": "Ça va pas ?\nHé, tu pleures ?{05}{05}{05}"
+  },
+  {
+   "i": 146,
+   "src": "660afea5",
+   "fr": "C'est que...\nFleming me persécutait !{05}{05}{05}"
+  },
+  {
+   "i": 147,
+   "src": "d5106618",
+   "fr": "Dès que j'entends \"{1B}C9finance{1B}C1{1B}h0113\",\nmes oreilles et ma tête se ferment.\nTu sais même pas ce que c'est !{05}{05}{05}"
+  },
+  {
+   "i": 148,
+   "src": "435a7332",
+   "fr": "Étudie, on dit...{05}{05}{05}"
+  },
+  {
+   "i": 149,
+   "src": "3c1fbe6a",
+   "fr": "Le bilan et le P/L,\ntu piges pas.{05}{05}{05}"
+  },
+  {
+   "i": 150,
+   "src": "50253127",
+   "fr": "Oui, je déteste.{05}{05}{05}"
+  },
+  {
+   "i": 151,
+   "src": "8110b1b2",
+   "fr": "Hier, j'ai\ndéjeuné pour 360.\nBon et pas cher !{05}{05}{05}"
+  },
+  {
+   "i": 152,
+   "src": "18189e12",
+   "fr": "Un film à 1800\nyens rasoir, quel\ngâchis, disons{05}{05}{05}"
+  },
+  {
+   "i": 153,
+   "src": "39a49ca3",
+   "fr": "Les gains et pertes du jour,\nc'est le compte de résultat,\nle P/L !{05}{05}{05}"
+  },
+  {
+   "i": 154,
+   "src": "281080ef",
+   "fr": "Comme le studio\nhérité de ma\ntante...{05}{05}{05}"
+  },
+  {
+   "i": 155,
+   "src": "3ed5e5aa",
+   "fr": "Un {1B}C9placement{1B}C1{1B}h0064 dans ton corps,\nune salle où tu vas longtemps,\nc'est au bilan : du long terme.{05}{05}{05}"
+  },
+  {
+   "i": 156,
+   "src": "4536d1d9",
+   "fr": "Pigé ?{05}{05}{05}"
+  },
+  {
+   "i": 157,
+   "src": "caa5fcb1",
+   "fr": "Oh, waouh !\nC'est vrai, ça ?\nSi simple !{05}{05}{05}"
+  },
+  {
+   "i": 158,
+   "src": "5fd48936",
+   "fr": "Leo...\nBeau ET\nintelligent !{05}{05}{05}"
+  },
+  {
+   "i": 159,
+   "src": "9f9b65c6",
+   "fr": "Reste là et\napprends-moi !{05}{05}{05}"
+  },
+  {
+   "i": 160,
+   "src": "16909099",
+   "fr": "Je plaisante\npas ! ...pff{05}{05}{05}"
+  },
+  {
+   "i": 161,
+   "src": "f5909095",
+   "fr": "Courage, à plus !{05}{05}{05}"
+  },
+  {
+   "i": 162,
+   "src": "58bf17eb",
+   "fr": "Leo, on\ndéjeune ?\nC'est pour moi !{05}{05}{05}"
+  },
+  {
+   "i": 163,
+   "src": "3576d3b6",
+   "fr": "Pas faim, non merci.\nJ'ai mangé un bout de pain.{05}{05}{05}"
+  },
+  {
+   "i": 164,
+   "src": "c6f2d3c5",
+   "fr": "Hein !? Je\nvoulais vraiment\nt'inviter !{05}{05}{05}"
+  },
+  {
+   "i": 165,
+   "src": "21371ff7",
+   "fr": "Oh, %s ? Avec\nNaomi, j'ai un\npeu de mal...{05}{05}{05}"
+  },
+  {
+   "i": 166,
+   "src": "8da2b58a",
+   "fr": "Celle-là{05}{05}{05}"
+  },
+  {
+   "i": 167,
+   "src": "603e2b9e",
+   "fr": "\"J'aimerais sortir avec Leo...\nma famille paie de gros\nimpôts, tu sais.\"{05}{05}{05}"
+  },
+  {
+   "i": 168,
+   "src": "f6e88f6c",
+   "fr": "qu'elle dit{05}{05}{05}"
+  },
+  {
+   "i": 169,
+   "src": "387adc4d",
+   "fr": "\"C'est pas toi qui les\npaies !\"\n...C'est ce que j'ai répondu.{05}{05}{05}"
+  },
+  {
+   "i": 170,
+   "src": "be406717",
+   "fr": "Tu es en Commerce aussi,\nnon ? Te laisse pas battre !{05}{05}{05}"
+  },
+  {
+   "i": 171,
+   "src": "6318b6c4",
+   "fr": "%s ! Je peux\nrecopier tes notes\nde Commerce ?{05}{05}{05}"
+  },
+  {
+   "i": 172,
+   "src": "f3f31858",
+   "fr": "Tu révises ? Commerce...\n{1B}C9Mode Festa{1B}C1{1B}h0028\nAucun rapport !{05}{05}{05}"
+  },
+  {
+   "i": 173,
+   "src": "f58be55d",
+   "fr": "En Design, on crée les pièces et les\n{1B}C9étalages{1B}C1{1B}h0027... Avec les finitions,\non est débordés !{05}{05}{05}"
+  },
+  {
+   "i": 174,
+   "src": "64107f17",
+   "fr": "Je donne tout pour finir de\nbeaux habits aussi.{05}{05}{05}"
+  },
+  {
+   "i": 175,
+   "src": "92e4163d",
+   "fr": "Au {1B}C9Mode Festa{1B}C1{1B}h0028,\nviens voir, hein !{05}{05}{05}"
+  },
+  {
+   "i": 176,
+   "src": "ce2fb1ba",
+   "fr": "Leo a filé\nen vitesse.{05}{05}{05}"
+  },
+  {
+   "i": 177,
+   "src": "593c66d2",
+   "fr": "Oh, le {1B}C9Mode Festa{1B}C1{1B}h0028 ?\nJ'irai peut-être voir{05}{05}{05}"
+  },
+  {
+   "i": 178,
+   "src": "06b739af",
+   "fr": "Le prof de Leo dit qu'il a\nun goût incroyable en\ndesign ! Tu te rends compte ?{05}{05}{05}"
+  },
+  {
+   "i": 179,
+   "src": "118539cc",
+   "fr": "Il promet, non !?\nIl va créer quoi ?\nVivement !{05}{05}{05}"
+  },
+  {
+   "i": 180,
+   "src": "5b96449e",
+   "fr": "Oh, %s !\nTu suis le cours\nd'usages, non ?{05}{05}{05}"
+  },
+  {
+   "i": 181,
+   "src": "d190c247",
+   "fr": "Tes notes ? J'ai raté\nle cours pour mon job.{05}{05}{05}"
+  },
+  {
+   "i": 182,
+   "src": "891038c5",
+   "fr": "J'ai bossé en service, des\nclients m'invitaient même à\ndîner, alors je m'y connais.{05}{05}{05}"
+  },
+  {
+   "i": 183,
+   "src": "e763c151",
+   "fr": "Des trous, ce serait gênant.{05}{05}{05}"
+  },
+  {
+   "i": 184,
+   "src": "1e5021d3",
+   "fr": "Si mes notes\npeuvent t'aider,{05}{05}{05}"
+  },
+  {
+   "i": 185,
+   "src": "d569704b",
+   "fr": "Tu es sympa !{05}{05}{05}"
+  },
+  {
+   "i": 186,
+   "src": "4938192d",
+   "fr": "...Plutôt pas.\nDébrouille-toi ?{05}{05}{05}"
+  },
+  {
+   "i": 187,
+   "src": "ae240ca4",
+   "fr": "Quel radin.\nDes notes, ça ne\ns'use pas.{05}{05}{05}"
+  },
+  {
+   "i": 188,
+   "src": "756461b6",
+   "fr": "...Ah, pardon, ma faute !{05}{05}{05}"
+  },
+  {
+   "i": 189,
+   "src": "ce8c3d02",
+   "fr": "J'ai prêté mon cahier à Leo{05}{05}{05}"
+  },
+  {
+   "i": 190,
+   "src": "a39047d6",
+   "fr": "Merci !\nJe les recopie ici.\nAttends !{05}{05}{05}"
+  },
+  {
+   "i": 191,
+   "src": "4ff9378b",
+   "fr": "J'ai aidé Leo à\nrecopier le cahier.{05}{05}{05}"
+  },
+  {
+   "i": 192,
+   "src": "ad736493",
+   "fr": "Merci, tu me\nsauves. ...Hm ?{05}{05}{05}"
+  },
+  {
+   "i": 193,
+   "src": "adddfc86",
+   "fr": "Waouh !\nYves Odier !{05}{05}{05}"
+  },
+  {
+   "i": 194,
+   "src": "4210f353",
+   "fr": "Trop mignon !\nJ'achète ton mag !{05}{05}{05}"
+  },
+  {
+   "i": 195,
+   "src": "b19c86a5",
+   "fr": "Trop beau !{05}{05}{05}"
+  },
+  {
+   "i": 196,
+   "src": "b952286f",
+   "fr": "C'est quoi...\nQuel bruit{05}{05}{05}"
+  },
+  {
+   "i": 197,
+   "src": "9e80dd06",
+   "fr": "Vers les cris de la foule,\nj'ai aperçu un jeune blond\nqui s'éloignait.{05}{05}{05}"
+  },
+  {
+   "i": 198,
+   "src": "0a7eecfa",
+   "fr": "Waouh !\nC'est pas Yves, le\nmannequin ? Canon !{05}{05}{05}"
+  },
+  {
+   "i": 199,
+   "src": "288ab180",
+   "fr": "Trop mignon !{05}{05}{05}"
+  },
+  {
+   "i": 200,
+   "src": "2e1ca4a6",
+   "fr": "...Il est canon, mais\nc'est un gamin !\nTu les aimes jeunes, hein ?{05}{05}{05}"
+  },
+  {
+   "i": 201,
+   "src": "189b281c",
+   "fr": "Yves ? Qui ?{05}{05}{05}"
+  },
+  {
+   "i": 202,
+   "src": "b5922d8d",
+   "fr": "Tu connais pas ?! Sa mère est\nune actrice célèbre. Il a 16\nans et c'est un top-modèle !{05}{05}{05}"
+  },
+  {
+   "i": 203,
+   "src": "152a8796",
+   "fr": "Bref, tant pis.\nMerci, hein.{05}{05}{05}"
+  },
+  {
+   "i": 204,
+   "src": "0a825ab5",
+   "fr": "Si tu es libre, on canote ?\nParle-moi de la boutique.{05}{05}{05}"
+  },
+  {
+   "i": 205,
+   "src": "2567cb8c",
+   "fr": "On a bavardé en barque et on\ns'est un peu rapprochés.{05}{05}{05}"
+  },
+  {
+   "i": 206,
+   "src": "b69a2406",
+   "fr": "Fleming semble regarder\nles notes de Leo et lui\nfaire la leçon.{05}{05}{05}"
+  },
+  {
+   "i": 207,
+   "src": "fef4df46",
+   "fr": "Connais ton public avant de\ncréer. C'est ça, les\naffaires !{05}{05}{05}"
+  },
+  {
+   "i": 208,
+   "src": "4fb66f2d",
+   "fr": "...Oui, oui.\nBon.{05}{05}{05}"
+  },
+  {
+   "i": 209,
+   "src": "c1684288",
+   "fr": "Quelle attitude !\nTiens-toi droit.\nUn peu de tenue.{05}{05}{05}"
+  },
+  {
+   "i": 210,
+   "src": "389aeaa8",
+   "fr": "...Pff, rabat-joie{05}{05}{05}"
+  },
+  {
+   "i": 211,
+   "src": "a1569a07",
+   "fr": "Alors ?{05}{05}{05}"
+  },
+  {
+   "i": 212,
+   "src": "1fe8b1bf",
+   "fr": "Hah !\nOh, rien du tout.{05}{05}{05}"
+  },
+  {
+   "i": 213,
+   "src": "425c04e3",
+   "fr": "Tu as parlé à Leo.{05}{05}{05}"
+  },
+  {
+   "i": 214,
+   "src": "28e0b37b",
+   "fr": "Oh, %s.\nFleming vient de\nme secouer...{05}{05}{05}"
+  },
+  {
+   "i": 215,
+   "src": "c0e469a5",
+   "fr": "Je me suis fâché\net emballé.{05}{05}{05}"
+  },
+  {
+   "i": 216,
+   "src": "10848aa6",
+   "fr": "Mais il n'a pas\ntort, au fond.{05}{05}{05}"
+  },
+  {
+   "i": 217,
+   "src": "c8f8c53a",
+   "fr": "Leo s'est assis sur un\nbanc et a dessiné.{05}{05}{05}"
+  },
+  {
+   "i": 218,
+   "src": "7159e317",
+   "fr": "Mais les cours de\nFleming, ça ne\nm'accroche pas...{05}{05}{05}"
+  },
+  {
+   "i": 219,
+   "src": "6e8bdc92",
+   "fr": "Peut-être qu'il est trop\nparfait et trop cool ?{05}{05}{05}"
+  },
+  {
+   "i": 220,
+   "src": "d8535a32",
+   "fr": "Je hais les habits\nbanals et ennuyeux...{05}{05}{05}"
+  },
+  {
+   "i": 221,
+   "src": "92834103",
+   "fr": "Je veux créer des habits qui\nbousculent les codes.{05}{05}{05}"
+  },
+  {
+   "i": 222,
+   "src": "69a68479",
+   "fr": "...C'est\ntout...{05}{05}{05}"
+  },
+  {
+   "i": 223,
+   "src": "0c82bf53",
+   "fr": "Il m'a montré des croquis\nde mode terminés...{05}{05}{05}"
+  },
+  {
+   "i": 224,
+   "src": "6a2ed462",
+   "fr": "Waouh, beau !{05}{05}{05}"
+  },
+  {
+   "i": 225,
+   "src": "6c78f7f5",
+   "fr": "Merci.\nTon compliment me\ndonne confiance !{05}{05}{05}"
+  },
+  {
+   "i": 226,
+   "src": "92f83910",
+   "fr": "Un design unique{05}{05}{05}"
+  },
+  {
+   "i": 227,
+   "src": "af2ad465",
+   "fr": "Vraiment ?\nContent que tu le\npenses...{05}{05}{05}"
+  },
+  {
+   "i": 228,
+   "src": "43750ef6",
+   "fr": "Le rêve de Leo m'a\ninspirée aujourd'hui.{05}{05}{05}"
+  },
+  {
+   "i": 229,
+   "src": "6897c4b5",
+   "fr": "Naomi et Chie ont\nl'air de papoter...{05}{05}{05}"
+  },
+  {
+   "i": 230,
+   "src": "8fd414c6",
+   "fr": "Le père de Leo est\nhospitalisé...{05}{05}{05}"
+  },
+  {
+   "i": 231,
+   "src": "2819b26b",
+   "fr": "Il ne reçoit rien\nde chez lui.{05}{05}{05}"
+  },
+  {
+   "i": 232,
+   "src": "0638d992",
+   "fr": "Quoi ?\nIl paie donc ses\ncours lui-même ?{05}{05}{05}"
+  },
+  {
+   "i": 233,
+   "src": "4b9e32f9",
+   "fr": "Oui, il paraît qu'il\ncumule plusieurs petits\nboulots...{05}{05}{05}"
+  },
+  {
+   "i": 234,
+   "src": "61e287ad",
+   "fr": "La filière Design\na plein de TP...\nChapeau.{05}{05}{05}"
+  },
+  {
+   "i": 235,
+   "src": "7257fec5",
+   "fr": "...Enfin, c'est ce\nqu'on raconte...{05}{05}{05}"
+  },
+  {
+   "i": 236,
+   "src": "6f8e4a7f",
+   "fr": "Hé, hé,\nmontre-m'en plus !{05}{05}{05}"
+  },
+  {
+   "i": 237,
+   "src": "8e4548de",
+   "fr": "Pff, je t'ai dit que\ncelui-là ne vaut rien...{05}{05}{05}"
+  },
+  {
+   "i": 238,
+   "src": "a8b0c717",
+   "fr": "Mais j'en ai déjà\naperçu un bout !{05}{05}{05}"
+  },
+  {
+   "i": 239,
+   "src": "4a1add52",
+   "fr": "Trop joli !\nJ'adore !\nC'est quoi ?{05}{05}{05}"
+  },
+  {
+   "i": 240,
+   "src": "29a198dc",
+   "fr": "...C'est une églantine{05}{05}{05}"
+  },
+  {
+   "i": 241,
+   "src": "6804d93f",
+   "fr": "Églan... ?\nC'est quoi ?{05}{05}{05}"
+  },
+  {
+   "i": 242,
+   "src": "be65ac43",
+   "fr": "Peu importe{05}{05}{05}"
+  },
+  {
+   "i": 243,
+   "src": "46a69120",
+   "fr": "Bref, je ne peux pas te\nmontrer : c'est l'ébauche\npour le concours.{05}{05}{05}"
+  },
+  {
+   "i": 244,
+   "src": "b7486d4f",
+   "fr": "Oh là là,\nLeo, tu te\ndonnes à fond !{05}{05}{05}"
+  },
+  {
+   "i": 245,
+   "src": "abeee91b",
+   "fr": "Faut que j'y aille.\nJ'ai plein à faire !{05}{05}{05}"
+  },
+  {
+   "i": 246,
+   "src": "205e35cf",
+   "fr": "Leo a vite quitté\nla salle de cours.{05}{05}{05}"
+  },
+  {
+   "i": 247,
+   "src": "e01bf320",
+   "fr": "Leo est si distant ces\ntemps-ci. Il a l'air très\noccupé...{05}{05}{05}"
+  },
+  {
+   "i": 248,
+   "src": "6b29387b",
+   "fr": "Écoute, %s !\nJ'ai passé le premier tour\ndu concours de design !{05}{05}{05}"
+  },
+  {
+   "i": 249,
+   "src": "b6843db9",
+   "fr": "Génial ! Bravo !{05}{05}{05}"
+  },
+  {
+   "i": 250,
+   "src": "445b2bda",
+   "fr": "Merci !\nRavi que ça te plaise !{05}{05}{05}"
+  },
+  {
+   "i": 251,
+   "src": "ddc0610d",
+   "fr": "J'y croyais à moitié, mais\nje suis soulagé.{05}{05}{05}"
+  },
+  {
+   "i": 252,
+   "src": "b75709aa",
+   "fr": "Faut aussi que je me perfec-\ntionne comme modèle avant\nla finale...{05}{05}{05}"
+  },
+  {
+   "i": 253,
+   "src": "c3d66e16",
+   "fr": "J'ai tout donné\nen pensant à toi.\nFais-le valoir, ok ?{05}{05}{05}"
+  },
+  {
+   "i": 254,
+   "src": "44ef3023",
+   "fr": "On fête ça !\nJe t'invite à dîner !{05}{05}{05}"
+  },
+  {
+   "i": 255,
+   "src": "f7e814a5",
+   "fr": "Le concours sera rude : les\nfavoris sont tous des\nélèves plus avancés.{05}{05}{05}"
+  },
+  {
+   "i": 256,
+   "src": "f9cf7173",
+   "fr": "Très drôle. Ce n'est pas\nparce que je débute qu'il\nfaut m'enterrer !{05}{05}{05}"
+  },
+  {
+   "i": 257,
+   "src": "a730327e",
+   "fr": "Un bon repas avec Leo.{05}{05}{05}"
+  },
+  {
+   "i": 258,
+   "src": "5f828c5c",
+   "fr": "Hé... je ne peux le\ndire qu'à toi...{05}{05}{05}"
+  },
+  {
+   "i": 259,
+   "src": "7faba683",
+   "fr": "...En fait, mon père est\nmalade, et la boutique\nfamiliale semble...{05}{05}{05}"
+  },
+  {
+   "i": 260,
+   "src": "e6274d2c",
+   "fr": "Fais honneur à\ntes parents !{05}{05}{05}"
+  },
+  {
+   "i": 261,
+   "src": "8ed8bc23",
+   "fr": "Fonce ! Je te soutiens{05}{05}{05}"
+  },
+  {
+   "i": 262,
+   "src": "9262079b",
+   "fr": "Ouais, merci.\nJe donne tout.{05}{05}{05}"
+  },
+  {
+   "i": 263,
+   "src": "d7e7f9b2",
+   "fr": "Je veux voir ton\nplus beau sourire.{05}{05}{05}"
+  },
+  {
+   "i": 264,
+   "src": "0a182873",
+   "fr": "Leo, ça ira...\nJe crois\nen toi.{05}{05}{05}"
+  },
+  {
+   "i": 265,
+   "src": "e838b82f",
+   "fr": "Merci.\nTu me redonnes\nconfiance !{05}{05}{05}"
+  },
+  {
+   "i": 266,
+   "src": "cce27a53",
+   "fr": "Je te ferai la\nrobe parfaite,\nfaite pour toi.{05}{05}{05}"
+  },
+  {
+   "i": 267,
+   "src": "3f3c4252",
+   "fr": "Leo s'est confié à moi.\nOn s'est rapprochés.{05}{05}{05}"
+  },
+  {
+   "i": 268,
+   "src": "d5ca5c5a",
+   "fr": "%s !\nEnfin trouvée !{05}{05}{05}"
+  },
+  {
+   "i": 269,
+   "src": "0833035d",
+   "fr": "Tu seras mon modèle au\nprochain concours.{05}{05}{05}"
+  },
+  {
+   "i": 270,
+   "src": "3ceef83a",
+   "fr": "Un cours de {1B}C9démarche{1B}C1{1B}h0256.\nTu peux le suivre ?{05}{05}{05}"
+  },
+  {
+   "i": 271,
+   "src": "97d13028",
+   "fr": "J'amène une prof{05}{05}{05}"
+  },
+  {
+   "i": 272,
+   "src": "640abd0c",
+   "fr": "Bonjour{05}{05}{05}"
+  },
+  {
+   "i": 273,
+   "src": "dd60caab",
+   "fr": "Je suis Minako. J'enseigne\nla {1B}C9démarche{1B}C1{1B}h0256 à\nl'{1B}C9Académie{1B}C1{1B}h0001.{05}{05}{05}"
+  },
+  {
+   "i": 274,
+   "src": "e2ec398a",
+   "fr": "Vous êtes\n{1B}C9gérante{1B}C1{1B}h0005 de boutique ?\nÉpatant !{05}{05}{05}"
+  },
+  {
+   "i": 275,
+   "src": "939773a6",
+   "fr": "Je sors d'un cours\nde Minako.{05}{05}{05}"
+  },
+  {
+   "i": 276,
+   "src": "18ffe041",
+   "fr": "Menton un peu\nrentré. Oui.\nLe dos droit.{05}{05}{05}"
+  },
+  {
+   "i": 277,
+   "src": "45cba0ce",
+   "fr": "...Allongez le pas,\nvos jambes paraîtront\nplus longues. Buste !{05}{05}{05}"
+  },
+  {
+   "i": 278,
+   "src": "87189401",
+   "fr": "Ne traînez pas les\npieds... Oui, bien.{05}{05}{05}"
+  },
+  {
+   "i": 279,
+   "src": "ba772f3b",
+   "fr": "Vous avez du talent.\nBonne chance au concours !{05}{05}{05}"
+  },
+  {
+   "i": 280,
+   "src": "b0e7d7c8",
+   "fr": "Après ce cours, tu es\nbien plus classe !{05}{05}{05}"
+  },
+  {
+   "i": 281,
+   "src": "580dd4b3",
+   "fr": "Charme +2 !{05}{05}{05}"
+  },
+  {
+   "i": 282,
+   "src": "47f90f6e",
+   "fr": "Je t'appelle quand c'est prêt{05}{05}{05}"
+  },
+  {
+   "i": 283,
+   "src": "cef0733f",
+   "fr": "Et tiens...\nJ'ai pensé que\nça te plairait.{05}{05}{05}"
+  },
+  {
+   "i": 284,
+   "src": "67cb84e0",
+   "fr": "Lunettes de soleil\ngrandes (noires) reçues !{05}{05}{05}"
+  },
+  {
+   "i": 285,
+   "src": "be49e8ea",
+   "fr": "Tu peux les porter via\nl'{1B}C9Armoire{1B}C6{1B}h0288 de la\nsalle de beauté.{05}{05}{05}"
+  },
+  {
+   "i": 286,
+   "src": "d3e9ce73",
+   "fr": "Merci.\nÀ plus !{05}{05}{05}"
+  },
+  {
+   "i": 287,
+   "src": "a6d2a589",
+   "fr": "Un jour à me\nperfectionner.{05}{05}{05}"
+  },
+  {
+   "i": 288,
+   "src": "feb7427e",
+   "fr": "Le téléphone sonne{05}{05}{05}"
+  },
+  {
+   "i": 289,
+   "src": "175522b5",
+   "fr": "Yo ! %s, ça\nfait un bail{05}{05}{05}"
+  },
+  {
+   "i": 290,
+   "src": "770fb0ee",
+   "fr": "Devine où je suis ?\nHé... sors donc.\nJe suis à la plage !{05}{05}{05}"
+  },
+  {
+   "i": 291,
+   "src": "ef835a84",
+   "fr": "Leo est rentré ! On se voit !\nLe cœur battant, j'ai filé\ndehors.{05}{05}{05}"
+  },
+  {
+   "i": 292,
+   "src": "807bfbcd",
+   "fr": "%s !\nIci !{05}{05}{05}"
+  },
+  {
+   "i": 293,
+   "src": "dc82b791",
+   "fr": "Surprise ?\nJe voulais te\nfaire la surprise !{05}{05}{05}"
+  },
+  {
+   "i": 294,
+   "src": "ed9ccefd",
+   "fr": "Tu as bien progressé !\nTu battrais même un\nmannequin espagnol !{05}{05}{05}"
+  },
+  {
+   "i": 295,
+   "src": "f1604d5e",
+   "fr": "Leo t'a serrée très fort\ndans ses bras.{05}{05}{05}"
+  },
+  {
+   "i": 296,
+   "src": "f6d1dfe0",
+   "fr": "Mon rêve se réalise !\nJ'ai tant de fois imaginé\nce moment...{05}{05}{05}"
+  },
+  {
+   "i": 297,
+   "src": "9dbc5414",
+   "fr": "Encore ce sourire !{05}{05}{05}"
+  },
+  {
+   "i": 298,
+   "src": "4b2fed63",
+   "fr": "Leo m'a caressé\nles cheveux.{05}{05}{05}"
+  },
+  {
+   "i": 299,
+   "src": "ab156831",
+   "fr": "Le PDG de {1B}C9Joselita{1B}C1{1B}h0108 dit\nque j'ai bien travaillé.{05}{05}{05}"
+  },
+  {
+   "i": 300,
+   "src": "6ed0b01a",
+   "fr": "J'ai des billets et une prime !\nJe suis chez un ami, là.{05}{05}{05}"
+  },
+  {
+   "i": 301,
+   "src": "5509e6fd",
+   "fr": "Encore un an à\nl'{1B}C9Académie{1B}C1{1B}h0001...\npuis je passe pro !{05}{05}{05}"
+  },
+  {
+   "i": 302,
+   "src": "1c46c95e",
+   "fr": "Oh, ça...{05}{05}{05}"
+  },
+  {
+   "i": 303,
+   "src": "48cfcce4",
+   "fr": "Il m'a tendu un grand sac.{05}{05}{05}"
+  },
+  {
+   "i": 304,
+   "src": "6b51e010",
+   "fr": "J'ai retouché cette\nrobe si chère.{05}{05}{05}"
+  },
+  {
+   "i": 305,
+   "src": "15a4415c",
+   "fr": "Sur toi maintenant,\nce sera superbe.{05}{05}{05}"
+  },
+  {
+   "i": 306,
+   "src": "cc12a2c8",
+   "fr": "Tu as reçu la robe\nà motif hamanasu\n(blanc) (violet).{05}{05}{05}"
+  },
+  {
+   "i": 307,
+   "src": "0ccacbb9",
+   "fr": "Tu peux te changer\ndans l'{1B}C9Armoire{1B}C6{1B}h0288 de\nla salle de beauté.{05}{05}{05}"
+  },
+  {
+   "i": 308,
+   "src": "0984dd3c",
+   "fr": "Je percerai bientôt comme\ncréateur, et je demanderai\nta main...{05}{05}{05}"
+  },
+  {
+   "i": 309,
+   "src": "b760183d",
+   "fr": "L'Espagne a mûri Leo.\nIl paraît fiable.{05}{05}{05}"
+  },
+  {
+   "i": 310,
+   "src": "c6639bcb",
+   "fr": "J'avais le cœur\ncomblé. Un moment\nde pur bonheur.{05}{05}{05}"
+  },
+  {
+   "i": 311,
+   "src": "b51aaa9e",
+   "fr": "Waouh, les habits de Leo sont\ntoujours mignons ! Je peux\nvraiment l'avoir ?{05}{05}{05}"
+  },
+  {
+   "i": 312,
+   "src": "d323c216",
+   "fr": "Iiih !\nQuelle\njoie !{05}{05}{05}"
+  },
+  {
+   "i": 313,
+   "src": "81222224",
+   "fr": "...Oh,\ncalme !{05}{05}{05}"
+  },
+  {
+   "i": 314,
+   "src": "ed1ceb8e",
+   "fr": "Ben quoi, contente !{05}{05}{05}"
+  },
+  {
+   "i": 315,
+   "src": "cc908be3",
+   "fr": "Ah... %s\nPardon.{05}{05}{05}"
+  },
+  {
+   "i": 316,
+   "src": "9dce538e",
+   "fr": "N-non !\nN'allez pas\nvoir %s !{05}{05}{05}"
+  },
+  {
+   "i": 317,
+   "src": "3e887b80",
+   "fr": "Attends voir{05}{05}{05}"
+  },
+  {
+   "i": 318,
+   "src": "79a61b7f",
+   "fr": "Je sors avec\nNaomi maintenant...{05}{05}{05}"
+  },
+  {
+   "i": 319,
+   "src": "670ff0c3",
+   "fr": "Elle n'a pas cessé de me\ncourir après, et elle n'est\npas si mal...{05}{05}{05}"
+  },
+  {
+   "i": 320,
+   "src": "93b6902a",
+   "fr": "Tu aimes Naomi ?{05}{05}{05}"
+  },
+  {
+   "i": 321,
+   "src": "cdab42b2",
+   "fr": "Pas sûr, mais\nsans doute...{05}{05}{05}"
+  },
+  {
+   "i": 322,
+   "src": "ad666e2b",
+   "fr": "Restons amis{05}{05}{05}"
+  },
+  {
+   "i": 323,
+   "src": "de779610",
+   "fr": "Évidemment !{05}{05}{05}"
+  },
+  {
+   "i": 324,
+   "src": "442fa14c",
+   "fr": "Tu es une bonne amie.\nOn sortira un de ces jours !{05}{05}{05}"
+  },
+  {
+   "i": 325,
+   "src": "c757ee8d",
+   "fr": "Je suis rentrée, un peu\nesseulée...{05}{05}{05}"
+  },
+  {
+   "i": 326,
+   "src": "3f5ee1a3",
+   "fr": "Hé, Leo, on va à la\ngrande roue !{05}{05}{05}"
+  },
+  {
+   "i": 327,
+   "src": "7d3111e1",
+   "fr": "OK, OK,\ntire pas.{05}{05}{05}"
+  },
+  {
+   "i": 328,
+   "src": "6b9dcf25",
+   "fr": "Hm... froid{05}{05}{05}"
+  },
+  {
+   "i": 329,
+   "src": "53e0ef59",
+   "fr": "Leo pense encore\nà %s...{05}{05}{05}"
+  },
+  {
+   "i": 330,
+   "src": "936d5ca3",
+   "fr": "N-non ! C'est pas\nça... C'est notre\namie, non ?{05}{05}{05}"
+  },
+  {
+   "i": 331,
+   "src": "1005c9f1",
+   "fr": "Oui, je continuerai de la\nsoutenir, c'est tout.\nPleure pas.{05}{05}{05}"
+  },
+  {
+   "i": 332,
+   "src": "84862d83",
+   "fr": "Vraiment ?{05}{05}{05}"
+  },
+  {
+   "i": 333,
+   "src": "ed212a33",
+   "fr": "Oui !\nAllez, la roue,\non y va, ok ?{05}{05}{05}"
+  },
+  {
+   "i": 334,
+   "src": "8ba799cc",
+   "fr": "...Oui, pardon. J'ai\ndit n'importe quoi. Je\nte crois, Leo !{05}{05}{05}"
+  },
+  {
+   "i": 335,
+   "src": "6f7ae4d6",
+   "fr": "Ils semblaient heureux{05}{05}{05}"
+  }
+ ]
+}

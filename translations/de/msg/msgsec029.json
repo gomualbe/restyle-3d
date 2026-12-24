@@ -1,0 +1,600 @@
+{
+ "file": "msgsec029.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "34f64654",
+   "de": "Willkommen im Finanzkurs, ihr\nkünftigen Ladenbesitzerinnen!{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "95e9a626",
+   "de": "Wer sich mit Geld auskennt, erlebt\nnach der Eröffnung keine bösen\nÜberraschungen{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "23662df2",
+   "de": "Fangen wir mit den Grundlagen der\nWirtschaft an{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "936626e3",
+   "de": "Was Dinge kosten, nennt man\n\"Preis\". Wie entsteht der Preis\nvon Kleidung?{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "4d659313",
+   "de": "Es gibt Leute, die\netwas kaufen\nwollen{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "f0101af6",
+   "de": "Käufer sind die \"Nachfrage\",\nVerkäufer das \"Angebot\"{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "b62655dc",
+   "de": "Ist die Nachfrage größer\nals das Angebot,\nsteigen die Preise{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "f3075729",
+   "de": "Gehen wir die Beispiele durch{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "6c2eb1d7",
+   "de": "Platzhalter.\nBitte nicht löschen.{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "7e7b6246",
+   "de": "Frischen wir euer\nWirtschaftswissen auf.\nWollen wir anfangen?{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "6c2eb1d7",
+   "de": "Platzhalter.\nBitte nicht löschen.{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "cfd69cf0",
+   "de": "Ab jetzt lernt ihr\netwas über Finanzen.\nKeine Sorge, erst die Basics{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "6c2eb1d7",
+   "de": "Platzhalter.\nBitte nicht löschen.{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "53f59a1c",
+   "de": "Willkommen zur\nVorlesung, Klasse{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "39a1f38e",
+   "de": "Heute bringe ich euch\neinen \"Zaubertrick\" bei{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "2690ce8a",
+   "de": "Wer den beherrscht, hat beim\nGründen eine Abkürzung\nzum Erfolg{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "ac99a4dc",
+   "de": "Der Zauber heißt\n\"Jahresabschluss\"{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "1c380cef",
+   "de": "Damit seht ihr sofort,\nwie gut eine Firma\ngerade läuft{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "0921cd12",
+   "de": "Quasi ihr Zeugnis{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "5cc3e3f6",
+   "de": "Er besteht aus drei\nwichtigen Teilen{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "c9edfc10",
+   "de": "Seht sie als Zaubersprüche\nund lernt erst nur die Namen.\nDas schafft ihr, oder?{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "e4e34ee6",
+   "de": "Manches klingt komisch,\nwie Zauberformeln, oder?{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "1abbd1b2",
+   "de": "Wenn's schwerfällt: laut sprechen.\nNur nicht auf die Zunge beißen.\nAlso, schön laut!{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "8b21ef92",
+   "de": "...Ah, sehr gut!\nSo werdet ihr noch\ntolle Zauberinnen!{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "03dd3d33",
+   "de": "Zum Schluss prüfe ich,\nwie gut ihr alles\nverstanden habt!{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "6c2eb1d7",
+   "de": "Platzhalter.\nNicht löschen.{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "b536e9fa",
+   "de": "Willkommen!{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "32425533",
+   "de": "Nun zum Zauber selbst. Keine\nAngst, das ist viel leichter\nals ein Drachenkampf im Spiel.{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "367cda5a",
+   "de": "Eine Firma kostet Geld.\nIch würde lieber träumen,\naber das ist die Realität.{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "c8867efc",
+   "de": "Das sind vielleicht eure\nErsparnisse, oder ihr müsst\nes euch irgendwo leihen.{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "7fc621c5",
+   "de": "Mit dem Geld kauft ihr\nWare ein und bezahlt\ndie Ladenmiete.{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "f141624d",
+   "de": "Der erste Zauber zeigt Geld\nund seine Nutzung auf einen Blick.{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "ed181dae",
+   "de": "Er heißt \"Bilanz\".\nSo lautet der Fachbegriff.{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "579ad255",
+   "de": "Die Bilanz hat zwei Seiten:\nrechts, woher das Geld kommt,\nlinks, wofür es da ist.{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "c958cec5",
+   "de": "Diese Tabelle zeigt,\nwelches Vermögen\ndie Firma hat.{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "ba815ddd",
+   "de": "Dabei nutzt man Wörter\nwie \"Aktiva\" und\n\"Schulden\".{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "56c944d8",
+   "de": "\"Aktiva\" \"Schulden\"\n\"Reinvermögen\"{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "ae0517b9",
+   "de": "...Merkt es euch einfach,\nohne groß zu grübeln.{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "78401daf",
+   "de": "Mehr dazu nächstes Mal.\nErstmal nur merken.{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "006731ea",
+   "de": "So, jetzt kommt der Test!{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "6c2eb1d7",
+   "de": "Platzhalter.\nBitte nicht löschen.{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "557c0f56",
+   "de": "Wisst ihr noch, die Bilanz?{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "0fa6e32a",
+   "de": "Nun erkläre ich, was die\nBegriffe \"Aktiva\" und\n\"Schulden\" bedeuten.{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "01e76595",
+   "de": "Zuerst die rechte Seite:\ndie Kapitalzufuhr.{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "1611a9aa",
+   "de": "Diese Seite teilt sich in\n\"Schulden\" und\n\"Reinvermögen\".{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "ee7b6c29",
+   "de": "Schulden muss man zurückzahlen,\nReinvermögen ist Geld,\ndas man nie zurückzahlt.{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "c445a892",
+   "de": "Ein Blick darauf zeigt,\nwie viel Geld und Schulden\neine Firma hat.{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "e810208d",
+   "de": "Zauberhaft, was?{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "1b246bd8",
+   "de": "Die linke Seite,\ndie Mittelnutzung,\nist noch einfacher.{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "33a62bfd",
+   "de": "Egal, wofür es genutzt wird:\nAlles heißt Aktiva.{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "1737d0ed",
+   "de": "Regale, Ware im Lager,\nübriges Bargeld - das sind\nalles Aktiva.{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "f7d65ecd",
+   "de": "Darum ergeben \"Schulden +\nReinvermögen\" und \"Aktiva\"\nimmer dieselbe Summe.{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "e1762733",
+   "de": "Weil beide Seiten immer\nausgeglichen sind, heißt es\nBilanz (B/S).{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "56b3510c",
+   "de": "Klingt wie ein Wortwitz,\nist aber so. Leicht zu merken!{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "5f03231a",
+   "de": "Jetzt kommt der\nlustige Test!{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "6c2eb1d7",
+   "de": "Platzhalter.\nBitte nicht löschen.{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "79df33be",
+   "de": "Nun der zweite Zauber:\ndie \"Gewinn-und-Verlust-\nRechnung\".{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "88044d7d",
+   "de": "\"Verlust\" und \"Gewinn\"\nberechnen... was fällt euch ein?{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "5b654055",
+   "de": "Dazu muss man Einnahmen\nund Ausgaben kennen.{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "5d49e0be",
+   "de": "Wo stehen Einnahmen und\nAusgaben zusammen...?{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "1d9235a0",
+   "de": "Genau, wie ein Haushaltsbuch.\nDie GuV ist im Grunde das\nBudget einer Firma.{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "d44935b7",
+   "de": "Ein Haushaltsbuch erfasst\nalle Einnahmen und Ausgaben.{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "1966f361",
+   "de": "Darin sieht man sofort,\nwie eine Firma Geld\nausgibt und verdient.{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "fa18de9f",
+   "de": "Die Begriffe sind nur etwas\nanders als im Haushaltsbuch.{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "3d462b6c",
+   "de": "Ganz einfach, merkt es euch\nschnell. Wichtig sind nur\n3 Dinge.{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "fa7eabd7",
+   "de": "Verkauft ihr zum Beispiel\nKleidung im Laden, zahlen\neuch die Kundinnen Geld.{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "2f90fca2",
+   "de": "Dieses Geld ist quasi das\nTaschengeld des Ladens und\nheißt \"Umsatz\".{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "8c74dd5d",
+   "de": "Um Kleidung zu verkaufen,\ngebt ihr Geld für Ware\nund Personal aus.{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "409ff4aa",
+   "de": "Dieses Geld nennt\nman \"Kosten\".{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "bb001c08",
+   "de": "Zieht man die Kosten\nvom Umsatz ab, bleibt\nder \"Gewinn\".{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "7953f21a",
+   "de": "Die GuV enthält nur\ndiese 3 Dinge.{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "142b8351",
+   "de": "Seht ihr? Andere Wörter,\naber es läuft genau wie\nbeim Haushaltsbuch.{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "84bda669",
+   "de": "Man nutzt sie auch genauso.{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "2d135e28",
+   "de": "Firmen prüfen damit, wie viel\nGeld übrig ist, und finden\nunnötige Ausgaben.{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "ecae5c23",
+   "de": "So, jetzt kommt das Quiz!{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "6c2eb1d7",
+   "de": "Platzhalter.\nNicht entfernen.{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "3154396a",
+   "de": "Merkt euch: Umsatz - Kosten\n= Gewinn{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "c2a02580",
+   "de": "Aber wärt ihr überrascht,\ndass es 5 Arten von\nGewinn gibt?{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "9667117c",
+   "de": "Da euer Hirn jetzt wach ist,\nheißt es lernen. Merkt euch\nzuerst die 5 Namen.{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "30b66766",
+   "de": "Kennt ihr die Namen,\nist der Rest leicht.{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "d569bf30",
+   "de": "Ich erkläre sie euch\nder Reihe nach.{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "d80f232e",
+   "de": "Fangen wir mit\ndem ersten an.{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "eca7cbbc",
+   "de": "Schauen wir, wie Geld fließt,\nwenn ein Mantel verkauft wird.{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "557f0c13",
+   "de": "Wird ein Mantel verkauft,\nzahlt die Kundin dafür.{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "efcbba52",
+   "de": "Das nennt man \"Umsatz\" --\ndas muss ich nicht erklären.{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "20714cd4",
+   "de": "Vom Umsatz den Wareneinsatz\ndes Mantels abziehen, und ihr\nkennt seinen Gewinn.{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "1ae567d6",
+   "de": "Das ist der erste Gewinn:\nder \"Rohertrag\".{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "1f7c0725",
+   "de": "Weil er nur vom Preis abhängt,\nnennen ihn manche\nauch \"Rohmarge\".{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "46e4fac5",
+   "de": "Der Rohertrag ist die\nBasis aller Gewinne.{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "a23c635b",
+   "de": "Ist er hoch, ist eure Ware\nattraktiv und ihr verdient\nrichtig gut.{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "0cf173f1",
+   "de": "Ist er zu niedrig,\nmacht ihr sogar Verlust.{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "e244eff5",
+   "de": "Beim Mantelverkauf fallen\nnoch viele andere Kosten an.{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "035df534",
+   "de": "Mehr würde nur verwirren,\ndas war's für heute. Jetzt\nwie immer ein Quiz.{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "6c2eb1d7",
+   "de": "Platzhalter.\nNicht entfernen.{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "594f6dab",
+   "de": "In dieser Stunde geht es\num die Gewinne, die in\nder GuV stehen.{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "62082aa4",
+   "de": "Umsatz minus Wareneinsatz --\nalso die Kosten der\nverkauften Ware.{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "5212e26d",
+   "de": "Das ist der erste\nGewinn -- der\nRohertrag.{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "fbfdbffa",
+   "de": "Für den Mantelverkauf zahlt\nihr außer dem Einkauf noch\nLöhne, Ladenunterhalt,{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "70de9033",
+   "de": "Werbung und\nallerlei andere\nAusgaben, nicht?{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "7c1635bf",
+   "de": "All das zusammen nennt man\n\"Vertriebs- und\nVerwaltungskosten\".{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "e02d4182",
+   "de": "Zieht man diese Kosten vom\nRohertrag ab, erhält man das\n\"Betriebsergebnis\".{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "e23e644e",
+   "de": "Wie gesagt, der Rohertrag ist\nUmsatz minus\nWareneinsatz...{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "b2c6f136",
+   "de": "Das Betriebsergebnis ist also\nUmsatz minus Wareneinsatz\nund Verkaufskosten.{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "a86c6503",
+   "de": "Jetzt prüfe ich, ob ihr es\nverstanden habt - mit\neiner kniffligen Frage.{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "6c2eb1d7",
+   "de": "Platzhalter.\nBitte nicht löschen.{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "ca5a0925",
+   "de": "Bisher hatten wir zwei\nder \"fünf Gewinne\"\naus der GuV.{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "6199827c",
+   "de": "Umsatz aus den Mänteln minus\nWareneinsatz ergibt den ersten,\nden \"Rohertrag\".{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "35153f64",
+   "de": "Zieht man die Kosten für den\nVerkauf vom Rohertrag ab...{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "1d5fd8d1",
+   "de": "der zweite: das Betriebs-\nergebnis. Wisst ihr noch?{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "484bc99f",
+   "de": "Wer nur einen Laden führen\nwill, dem reicht es, diese\nzwei zu verstehen.{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "048e4764",
+   "de": "Der Rohertrag zeigt, ob\ndeine Ware ankommt.{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "8d6032dc",
+   "de": "Das Betriebsergebnis zeigt,\nwie gut du Geld für den\nVerkauf einsetzt.{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "6fb02338",
+   "de": "Es hilft auch sehr, zu prüfen,\nwie viel % vom Umsatz\nGewinn sind (Marge).{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "ba16e777",
+   "de": "So sieht man viel klarer,\nwie man Gewinn macht. Ist\netwa die Rohmarge niedrig,{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "93403e3c",
+   "de": "solltet ihr überlegen, mehr\nzu verkaufen oder billiger\neinzukaufen.{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "3a1c1aba",
+   "de": "Stimmt die Rohmarge, aber\ndie Betr.-Marge ist niedrig,\ngebt ihr zu viel aus.{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "29644b40",
+   "de": "Prüft dann, ob ihr Geld\nverschwendet oder es\nbesser ausgeben könnt.{05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "8158288f",
+   "de": "So, jetzt kommt der Test!\nBereit?{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "6c2eb1d7",
+   "de": "Platzhalter.\nBitte nicht löschen.{05}{05}{05}"
+  }
+ ]
+}

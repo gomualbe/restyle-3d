@@ -1,0 +1,65 @@
+{
+ "file": "eyebrowshapedata.bin",
+ "fields": [
+  {
+   "off": 4,
+   "len": 25,
+   "src": "1444a0d7",
+   "es": "Ceja 00"
+  },
+  {
+   "off": 42,
+   "len": 25,
+   "src": "779168d1",
+   "es": "Ceja 01"
+  },
+  {
+   "off": 80,
+   "len": 25,
+   "src": "c8b20f8f",
+   "es": "Ceja 02"
+  },
+  {
+   "off": 118,
+   "len": 25,
+   "src": "7fdc4c24",
+   "es": "Ceja 03"
+  },
+  {
+   "off": 156,
+   "len": 25,
+   "src": "2aade8ca",
+   "es": "Ceja 04"
+  },
+  {
+   "off": 194,
+   "len": 25,
+   "src": "f2f54862",
+   "es": "Ceja 05"
+  },
+  {
+   "off": 232,
+   "len": 25,
+   "src": "46f3c931",
+   "es": "Ceja 06"
+  },
+  {
+   "off": 270,
+   "len": 25,
+   "src": "5e40f082",
+   "es": "Ceja 07"
+  },
+  {
+   "off": 308,
+   "len": 25,
+   "src": "7fcea114",
+   "es": "Ceja 08"
+  },
+  {
+   "off": 346,
+   "len": 25,
+   "src": "f75cfe29",
+   "es": "Ceja 09"
+  }
+ ]
+}

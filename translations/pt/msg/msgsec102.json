@@ -1,0 +1,2210 @@
+{
+ "file": "msgsec102.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "99bcd9a7",
+   "pt": "E pra quem vai pedir?{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "3e313690",
+   "pt": "O Sr. Fleming da Academia?{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "cdc58de7",
+   "pt": "Entendi.\nFaça como quiser{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "3574ce66",
+   "pt": "Não podemos {1B}C9emprestar{1B}C1{1B}h0004\npara {1B}C9investimento{1B}C1{1B}h0064, mas...{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "84af9894",
+   "pt": "Se precisar conversar,\nligue quando quiser.\nBom, então...{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "833938ef",
+   "pt": "Liguei pro Fleming{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "fcc7084e",
+   "pt": "Sou eu.\nSrta. %s?{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "7950df40",
+   "pt": "...O quê, {1B}C9crédito{1B}C1{1B}h0004?\nAh, o {1B}C9banco principal{1B}C1{1B}h0000\nte recusou, entendo{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "3ad42e5d",
+   "pt": "Seu negócio ainda é pequeno.\n{1B}C9Investir{1B}C1{1B}h0064 é cedo demais{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "cb1bc316",
+   "pt": "Pense nisso depois\nde ter mais verba{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "4a71e70e",
+   "pt": "Então, Srta. %s,\nna {1B}C9Academia{1B}C1{1B}h0001{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "e9bda766",
+   "pt": "George, o magnata?{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "cdc58de7",
+   "pt": "Entendi.\nFaça como quiser{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "3574ce66",
+   "pt": "Não podemos {1B}C9emprestar{1B}C1{1B}h0004\npara {1B}C9investimento{1B}C1{1B}h0064, mas...{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "84af9894",
+   "pt": "Se precisar conversar,\nligue quando quiser.\nBom, então...{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "69d64689",
+   "pt": "Liguei pro George{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "b0f5d808",
+   "pt": "Ah, %s.\nO quê?{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "ddb3d0c0",
+   "pt": "Pedi que ele me {1B}C9emprestasse{1B}C6{1B}h0064\num dinheiro{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "998262ba",
+   "pt": "Você pedindo? Legal.\n{1B}C9Investir{1B}C1{1B}h0064? Que graça.\nHahaha!{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "f391f60b",
+   "pt": "O dinheiro... claro.\nVou transferir já.\nSó não se machuque{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "7e9514a3",
+   "pt": "Peguei 10.000.000 do George\ne {1B}C9investi{1B}C6{1B}h0064{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "99bcd9a7",
+   "pt": "E pra quem vai pedir?{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "3ba589e2",
+   "pt": "Dr. Akira, da Clínica Hori?{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "cdc58de7",
+   "pt": "Entendi\nFaça como quiser{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "3574ce66",
+   "pt": "O banco não pode {1B}C9emprestar{1B}C1{1B}h0004\npara {1B}C9investimento{1B}C1{1B}h0064, mas...{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "2c0c6eae",
+   "pt": "Se precisar conversar,\nligue quando quiser.\nAté.{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "5ab6e35d",
+   "pt": "Liguei pro Akira{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "2aa11081",
+   "pt": "Alô?... Ah,\nvocê é %s?{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "f361c20c",
+   "pt": "Entendo, {1B}C9investimento{1B}C1{1B}h0064...\nÉ uma bela quantia{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "4c9cdd7e",
+   "pt": "Entendo.\nDepois do fim do\nmês que vem, posso{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "0554d8b6",
+   "pt": "Eu disse que\né urgente{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "1de7cf21",
+   "pt": "...Entendo, aí\nnão vai dar tempo{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "1eedab24",
+   "pt": "Desculpa, não\nposso mais...{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "d95f0556",
+   "pt": "Desculpe não ajudar.\nBom, %s, vamos\nnos ver de novo...{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "3e313690",
+   "pt": "O Sr. Fleming da Academia?{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "cdc58de7",
+   "pt": "Tudo bem.\nFaça como quiser{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "3574ce66",
+   "pt": "O banco não dá {1B}C9crédito{1B}C1{1B}h0004\npara {1B}C9investir{1B}C1{1B}h0064, mas{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "84af9894",
+   "pt": "Se precisar conversar,\nme ligue quando quiser.\nAté...{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "833938ef",
+   "pt": "Liguei pro Fleming...{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "fcc7084e",
+   "pt": "Sou eu.\nSrta. %s?{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "7950df40",
+   "pt": "...O quê, {1B}C9crédito{1B}C1{1B}h0004?\nAh, o {1B}C9banco principal{1B}C1{1B}h0000\nte recusou, entendo...{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "3ad42e5d",
+   "pt": "Seu negócio ainda é pequeno.\n{1B}C9Investir{1B}C1{1B}h0064 é cedo demais{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "cb1bc316",
+   "pt": "Pense nisso depois\nde ter mais verba{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "4a71e70e",
+   "pt": "Então, Srta. %s,\nna {1B}C9Academia{1B}C1{1B}h0001{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "07867cd3",
+   "pt": "Eu disse que queria pedir\nao professor Fleming\nna {1B}C9Academia{1B}C6{1B}h0001{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "cdc58de7",
+   "pt": "Tudo bem.\nFaça como quiser{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "3574ce66",
+   "pt": "Não podemos dar {1B}C9crédito{1B}C1{1B}h0004\npara {1B}C9investir{1B}C1{1B}h0064, mas...{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "84af9894",
+   "pt": "Se precisar conversar,\nligue quando quiser.\nBom, então...{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "833938ef",
+   "pt": "Liguei pro Fleming{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "fcc7084e",
+   "pt": "Sou eu.\nSrta. %s?{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "7950df40",
+   "pt": "...O quê, {1B}C9crédito{1B}C1{1B}h0004?\nAh, o {1B}C9banco principal{1B}C1{1B}h0000\nte recusou, entendo...{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "3ad42e5d",
+   "pt": "Seu negócio ainda é pequeno.\n{1B}C9Investir{1B}C1{1B}h0064 é cedo demais{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "cb1bc316",
+   "pt": "Pense nisso depois\nde ter mais verba{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "4a71e70e",
+   "pt": "Então, Srta. %s,\nna {1B}C9Academia{1B}C1{1B}h0001{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "b3d7722d",
+   "pt": "Início do mês é hora de trabalho{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "867187c3",
+   "pt": "Bom dia!\nHoje vou dar tudo!{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "8d6d4f2c",
+   "pt": "Mari Tachibana (25)\nvendedora veterana{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "f80c886c",
+   "pt": "Agora dá pra ver \"Perfil\"\ne \"Glossário\" pelo\n\"Celular\"{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "4e9429e6",
+   "pt": "Ah, acho que o Jin\npassou na loja...\nVocê o viu?{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "25a20e72",
+   "pt": "O Jin é tão legal!\nQueria um amigo de\ninfância como ele!{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "f703eef9",
+   "pt": "Chefe?{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "233ba027",
+   "pt": "Se vender mais de\n3.000.000 num mês...{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "677fb0c8",
+   "pt": "Eu disse que ia te\nlevar pra um jantar\nbem legal!{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "f7963402",
+   "pt": "Jantar!?\nDemais!{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "094013cd",
+   "pt": "Agora tô ainda\nmais animada!\nBora, chefe!{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "dbb3c023",
+   "pt": "Vamos abrir a loja!{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "a6180a2c",
+   "pt": "Ei, %s{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "03456578",
+   "pt": "Ainda é cedo,\nmas você vai bem.\nComo se sente?{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "cf43157c",
+   "pt": "Contei as vendas\npro Jin{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "497ea0a5",
+   "pt": "...Melhor do que\neu pensava! Ótimo!{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "1e918baf",
+   "pt": "Prometido.\nVamos comer um\nótimo jantar!{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "338d50ab",
+   "pt": "Você acabou de abrir, então\nestá ocupada, né?\nEu me adapto à sua agenda{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "a1cddbed",
+   "pt": "...Ah, sim, queria\nte perguntar sobre %s.{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "ba750e78",
+   "pt": "Ainda quer\nbuscar o\nBusiness Award?{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "1d81a2d2",
+   "pt": "Claro!{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "4f57e0aa",
+   "pt": "Correndo atrás de\nsonhos, você é linda{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "7c4ccc97",
+   "pt": "É...{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "f8a61ea2",
+   "pt": "Ficou com medo?{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "699e9939",
+   "pt": "Você também quer o\nBusiness Award?\nComo a Arisa...{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "1d81a2d2",
+   "pt": "Claro!{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "4f57e0aa",
+   "pt": "Correndo atrás de\nsonhos, você é linda{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "584d8d5c",
+   "pt": "Quero tentar...\nmas não sei bem como...\n{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "61ea025e",
+   "pt": "A loja acabou de\nabrir. É natural.{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "e2a9979b",
+   "pt": "Então quer que eu\nexplique o Business\nAward?{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "cfd565e7",
+   "pt": "Me conta!{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "86e59f71",
+   "pt": "O topo do {1B}C9Business Award{1B}C1{1B}h0002\né o Nível 4,\no {1B}C9Platinum Award{1B}C1{1B}h0003{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "4ec3e539",
+   "pt": "Prova da melhor dona{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "8295c233",
+   "pt": "É preciso vencer a disputa\n{1B}C9feroz{1B}C1{1B}h0290 por mercado do\nNível 1 ao Nível 3.{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "56528fe2",
+   "pt": "Já entendi, tá bom{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "bc83251a",
+   "pt": "Então deixa eu\nte dar um conselho{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "8e5e145b",
+   "pt": "O auge do {1B}C9Business Award{1B}C1{1B}h0002\né o {1B}C9Platinum Award{1B}C1{1B}h0003...\na prova da melhor dona{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "e6adfe89",
+   "pt": "Você precisa vencer a\ndisputa {1B}C9feroz{1B}C1{1B}h0290 por mercado\ndo Nível 1 ao Nível 3{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "029d6662",
+   "pt": "Passo a passo,\no caminho é longo.\nVocê consegue{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "cb6e736c",
+   "pt": "A premiação é todo fevereiro.\nDa primeira vez, você vai\ntentar o {1B}C9Bronze{1B}C6{1B}h0020!{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "a6180a2c",
+   "pt": "Ei, %s{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "635f0dbc",
+   "pt": "Que coincidência!\nBom te ver{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "4dfb868d",
+   "pt": "Queria conversar{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "4758f3b4",
+   "pt": "Arisa casou e se mudou\npros Estados Unidos.\nVocê sentiu falta, né?{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "708bf3ef",
+   "pt": "Tenho que me esforçar\ne mirar um prêmio\ntambém!{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "5eaafbf6",
+   "pt": "Que irmãs incríveis!\nTambém torço por você.\nQue esforçada!{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "5e6708db",
+   "pt": "Vou sentir saudade...\nVocê é minha única\nirmã {05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "fdcb5dfd",
+   "pt": "Vou estar lá{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "5d654336",
+   "pt": "Calma, você vai ser\numa ótima {1B}C9dona{1B}C1{1B}h0005!{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "dcfb0c46",
+   "pt": "Quando a gente era\nvizinho...{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "b92c329d",
+   "pt": "Brincávamos de lojinha,\nnós três com a Arisa{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "f0b89199",
+   "pt": "Você já era tão boa\nquanto a Arisa{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "2bbc20fc",
+   "pt": "Você me fez comprar\nmuita roupa...{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "97085156",
+   "pt": "Você deu um passo\npro seu sonho...{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "d9ebef43",
+   "pt": "O Mistmore, onde trabalho,\né o {1B}C9banco principal{1B}C1{1B}h0000\nda \"%s\", e também{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "252be6b8",
+   "pt": "Antes de tudo, sou\nseu amigo de infância.\nSe precisar, me fala{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "f5d31e01",
+   "pt": "Batemos um ótimo papo\ne nos divertimos!{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "feb7427e",
+   "pt": "O telefone toca{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "4065985a",
+   "pt": "Oi, %s.\nJá se acostumou?{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "bbcc2fef",
+   "pt": "Lembra da promessa\ndo jantar?{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "1917f70c",
+   "pt": "Se quiser, eu te busco.\nAguardo suas notícias{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "feb7427e",
+   "pt": "O telefone toca{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "a5a5477f",
+   "pt": "Chefe! O Jin vai\npassar na loja\nhoje?{05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "9041f2a7",
+   "pt": "Ele é incrível!\nQueria ver aquele rosto\nde vez em quando!{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "0bb0b82c",
+   "pt": "Contei que o\nJin me ligou{05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "50d0411a",
+   "pt": "Boa, chefe!\nEntão vai mesmo me\nlevar pra jantar!{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "a58e44da",
+   "pt": "Ah! Mas... o Jin é herdeiro\nda famosa fortuna\n{1B}C9Morimiya{1B}C1{1B}h0240{1B}C9{1B}C1{1B}h0241... É rico!{05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "e7c1d675",
+   "pt": "O lugar do jantar\ndeve ser ótimo{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "ef98171d",
+   "pt": "Indo ao salão\npro jantar...{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "047b4e91",
+   "pt": "O Salão Maco tem\nótimos cabeleireiros...{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "c26cdd01",
+   "pt": "Cabelo novo no salão\nou comprar maquiagem\naumenta o Charme{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "810f5b9d",
+   "pt": "Ah, chefe, e etiqueta\nà mesa e tal,\nvou me sair bem, né?{05}{05}{05}"
+  },
+  {
+   "i": 126,
+   "src": "98d60aa6",
+   "pt": "Hora de estudar!{05}{05}{05}"
+  },
+  {
+   "i": 127,
+   "src": "01a36d18",
+   "pt": "É, melhor estudar na\n{1B}C9Academia{1B}C1{1B}h0001\nprimeiro{05}{05}{05}"
+  },
+  {
+   "i": 128,
+   "src": "56528fe2",
+   "pt": "Já entendi quase tudo{05}{05}{05}"
+  },
+  {
+   "i": 129,
+   "src": "e63b46bf",
+   "pt": "Boa, chefe!\nVocê estudou na\n{1B}C9Academia{1B}C1{1B}h0001?{05}{05}{05}"
+  },
+  {
+   "i": 130,
+   "src": "5efc354e",
+   "pt": "Qual evento você vai ver?{05}{05}{05}"
+  },
+  {
+   "i": 131,
+   "src": "00059bc1",
+   "pt": "Se você fez aulas de\netiqueta na Academia\n{05}{05}{05}"
+  },
+  {
+   "i": 132,
+   "src": "9ceea000",
+   "pt": "Se você não fez as\naulas de etiqueta\nna Academia{05}{05}{05}"
+  },
+  {
+   "i": 133,
+   "src": "0e23d886",
+   "pt": "Vim te buscar!\nVamos jantar!{05}{05}{05}"
+  },
+  {
+   "i": 134,
+   "src": "23e78b14",
+   "pt": "Graças às aulas de etiqueta,\nfui perfeita à mesa{05}{05}{05}"
+  },
+  {
+   "i": 135,
+   "src": "c06c4321",
+   "pt": "Estou impressionado...\nQuando você aprendeu\na se portar assim à mesa?{05}{05}{05}"
+  },
+  {
+   "i": 136,
+   "src": "580dd4b3",
+   "pt": "Charme subiu 2{05}{05}{05}"
+  },
+  {
+   "i": 137,
+   "src": "02fa790b",
+   "pt": "Da última vez, a Arisa\ntambém me impressionou\ncom os modos à mesa{05}{05}{05}"
+  },
+  {
+   "i": 138,
+   "src": "cdb302a3",
+   "pt": "Vai ver é porque nunca fiz\naulas de etiqueta...\nmeus modos à mesa...{05}{05}{05}"
+  },
+  {
+   "i": 139,
+   "src": "59007c31",
+   "pt": "Você precisa mesmo\nestudar mais etiqueta\nna {1B}C9Academia{1B}C1{1B}h0001{05}{05}{05}"
+  },
+  {
+   "i": 140,
+   "src": "33d3863f",
+   "pt": "É essencial\nnos negócios{05}{05}{05}"
+  },
+  {
+   "i": 141,
+   "src": "e72095f3",
+   "pt": "Charme caiu 1!{05}{05}{05}"
+  },
+  {
+   "i": 142,
+   "src": "1f82f8f2",
+   "pt": "Tudo bem. A Arisa\ntambém foi impecável à\nmesa aqui{05}{05}{05}"
+  },
+  {
+   "i": 143,
+   "src": "0c00e1fd",
+   "pt": "Você aprende rápido{05}{05}{05}"
+  },
+  {
+   "i": 144,
+   "src": "b850c433",
+   "pt": "Perguntei se ela\nveio aqui com a irmã{05}{05}{05}"
+  },
+  {
+   "i": 145,
+   "src": "67e7f242",
+   "pt": "A Arisa não te contou?{05}{05}{05}"
+  },
+  {
+   "i": 146,
+   "src": "dc07ca95",
+   "pt": "No jantar da formatura, disseram\nque o Les Saisons, do {1B}C9Hotel\nImperial{1B}C1{1B}h0079, era o melhor{05}{05}{05}"
+  },
+  {
+   "i": 147,
+   "src": "31044ae3",
+   "pt": "E que tinha que comprar uma\njaqueta na {1B}C9Imperial Plaza{1B}C1{1B}h0080{05}{05}{05}"
+  },
+  {
+   "i": 148,
+   "src": "50cf1261",
+   "pt": "Mas tudo bem. Ela\nparecia tão feliz!{05}{05}{05}"
+  },
+  {
+   "i": 149,
+   "src": "074550cc",
+   "pt": "Mas a Arisa entrou e começou\na reparar em tudo, antes\nmesmo de olhar a comida{05}{05}{05}"
+  },
+  {
+   "i": 150,
+   "src": "26d29c54",
+   "pt": "Isso me surpreendeu{05}{05}{05}"
+  },
+  {
+   "i": 151,
+   "src": "0fc2fa30",
+   "pt": "Pensando bem, desde aquela\népoca a Arisa queria ter loja--{05}{05}{05}"
+  },
+  {
+   "i": 152,
+   "src": "170d0f5e",
+   "pt": "Ela diz que trabalhar com\n{1B}C9fornecedores{1B}C1{1B}h0081 de ponta é o\nsegredo do sucesso{05}{05}{05}"
+  },
+  {
+   "i": 153,
+   "src": "d4326423",
+   "pt": "Quem só vê peça de primeira\nlogo percebe o que é falso.\nJá o contrário é difícil{05}{05}{05}"
+  },
+  {
+   "i": 154,
+   "src": "dc5f6960",
+   "pt": "Ah, um presente meu{05}{05}{05}"
+  },
+  {
+   "i": 155,
+   "src": "b9b4ea93",
+   "pt": "Meta batida!\nMuito bem{05}{05}{05}"
+  },
+  {
+   "i": 156,
+   "src": "4ac90270",
+   "pt": "Que\nalegria!\nObrigada!{05}{05}{05}"
+  },
+  {
+   "i": 157,
+   "src": "ef90b826",
+   "pt": "Que bom, você\ngostou mesmo{05}{05}{05}"
+  },
+  {
+   "i": 158,
+   "src": "25b5fce2",
+   "pt": "Nossa, que lindo...\nPosso mesmo\nficar com ele?{05}{05}{05}"
+  },
+  {
+   "i": 159,
+   "src": "3f8ad0bb",
+   "pt": "Sem cerimônia.\nPra mim, %s é como\numa irmãzinha{05}{05}{05}"
+  },
+  {
+   "i": 160,
+   "src": "9ad0a791",
+   "pt": "Você ganhou Brincos\nCurvos de Diamante!{05}{05}{05}"
+  },
+  {
+   "i": 161,
+   "src": "be49e8ea",
+   "pt": "Use no {1B}C9Armário{1B}C6{1B}h0288\ndo Toucador!{05}{05}{05}"
+  },
+  {
+   "i": 162,
+   "src": "320993a2",
+   "pt": "Chegou um envelope{05}{05}{05}"
+  },
+  {
+   "i": 163,
+   "src": "8cf4acb9",
+   "pt": "Abrindo...\nparece que é\num convite!{05}{05}{05}"
+  },
+  {
+   "i": 164,
+   "src": "dba82381",
+   "pt": "%s?\nO convite chegou\naí?{05}{05}{05}"
+  },
+  {
+   "i": 165,
+   "src": "02784175",
+   "pt": "O setor de {1B}C9Private banking{1B}C1{1B}h0082 do\nMistmo Bank vai dar uma festa{05}{05}{05}"
+  },
+  {
+   "i": 166,
+   "src": "6a2c5e90",
+   "pt": "para {1B}C9magnatas{1B}C1{1B}h0083 e\n{1B}C9empreendedores{1B}C1{1B}h0084!{05}{05}{05}"
+  },
+  {
+   "i": 167,
+   "src": "1571376a",
+   "pt": "Ótima chance de conhecer\n{1B}C9celebridades{1B}C1{1B}h0085.\nÉ uma boa experiência!{05}{05}{05}"
+  },
+  {
+   "i": 168,
+   "src": "7e52ae84",
+   "pt": "A opção amarela\nmuda o seu destino!{05}{05}{05}"
+  },
+  {
+   "i": 169,
+   "src": "189aad81",
+   "pt": "Obrigada pelo convite!\nVou adorar ir!{05}{05}{05}"
+  },
+  {
+   "i": 170,
+   "src": "d82de167",
+   "pt": "Ótimo! Te espero no\nlounge do hotel\nnaquela noite!{05}{05}{05}"
+  },
+  {
+   "i": 171,
+   "src": "0249a267",
+   "pt": "Todo mundo encara o novo.\nEntão nada de\nnervosismo!{05}{05}{05}"
+  },
+  {
+   "i": 172,
+   "src": "049515ef",
+   "pt": "Você prometeu ao Jin\nque iria à festa!{05}{05}{05}"
+  },
+  {
+   "i": 173,
+   "src": "78ed9ef5",
+   "pt": "Fico nervosa demais...\nAcho que vou passar...{05}{05}{05}"
+  },
+  {
+   "i": 174,
+   "src": "b5d3d739",
+   "pt": "Entendi... tá.\nMas agarre a\nchance que vier!{05}{05}{05}"
+  },
+  {
+   "i": 175,
+   "src": "14f3edee",
+   "pt": "{1B}C9Gestão{1B}C1{1B}h0144 é lidar com pessoas.\nCom tanta timidez,\nnão dá pra trabalhar!{05}{05}{05}"
+  },
+  {
+   "i": 176,
+   "src": "e4000341",
+   "pt": "A relação trincou{05}{05}{05}"
+  },
+  {
+   "i": 177,
+   "src": "cf29ee18",
+   "pt": "O Jin foi embora.{05}{05}{05}"
+  },
+  {
+   "i": 178,
+   "src": "5a02c8ac",
+   "pt": "Hoje é a festa que\ncombinou com o Jin!{05}{05}{05}"
+  },
+  {
+   "i": 179,
+   "src": "feb7427e",
+   "pt": "O telefone toca{05}{05}{05}"
+  },
+  {
+   "i": 180,
+   "src": "b5b715f5",
+   "pt": "Você vai à festa\nhoje à noite, né?{05}{05}{05}"
+  },
+  {
+   "i": 181,
+   "src": "2b4bf7c7",
+   "pt": "Se passar no salão\nda Maco, vai ficar\nincrível!{05}{05}{05}"
+  },
+  {
+   "i": 182,
+   "src": "db015beb",
+   "pt": "Você já está linda, mas\ndá pra ficar ainda melhor...{05}{05}{05}"
+  },
+  {
+   "i": 183,
+   "src": "0dd11493",
+   "pt": "Pus um vestido e passei\nno Salão Maco{05}{05}{05}"
+  },
+  {
+   "i": 184,
+   "src": "6d850292",
+   "pt": "Nossa, que produção!\nVocê está um arraso!\nHã? Hoje tem festa?{05}{05}{05}"
+  },
+  {
+   "i": 185,
+   "src": "503bca19",
+   "pt": "Então que tal um vestido\nreto, todo preto, simples?\nAcho que vai ficar ótimo!{05}{05}{05}"
+  },
+  {
+   "i": 186,
+   "src": "b2555bf6",
+   "pt": "Vai combinar com você{05}{05}{05}"
+  },
+  {
+   "i": 187,
+   "src": "ad80cf29",
+   "pt": "A gente estava um\npouco atrasada, e\nfui correndo pra lá{05}{05}{05}"
+  },
+  {
+   "i": 188,
+   "src": "fee7fe22",
+   "pt": "......Uau.\n...Que mudança{05}{05}{05}"
+  },
+  {
+   "i": 189,
+   "src": "392e8ef6",
+   "pt": "A Mari disse que talvez\nse atrasasse, pois foi\nao salão da Maco.{05}{05}{05}"
+  },
+  {
+   "i": 190,
+   "src": "97b5b3a5",
+   "pt": "Que linda{05}{05}{05}"
+  },
+  {
+   "i": 191,
+   "src": "ad75922d",
+   "pt": "Sem pressa,\nainda dá tempo{05}{05}{05}"
+  },
+  {
+   "i": 192,
+   "src": "12726e8b",
+   "pt": "Mas nos negócios,\nnunca se atrase, viu?{05}{05}{05}"
+  },
+  {
+   "i": 193,
+   "src": "f5fb37fa",
+   "pt": "Quebrando promessas,\nninguém confia em você{05}{05}{05}"
+  },
+  {
+   "i": 194,
+   "src": "0a7e12be",
+   "pt": "Ah, vamos?{05}{05}{05}"
+  },
+  {
+   "i": 195,
+   "src": "6a82bd31",
+   "pt": "Vamos?\nEu te acompanho.{05}{05}{05}"
+  },
+  {
+   "i": 196,
+   "src": "afa1af56",
+   "pt": "A festa no navio\ncomeçou!{05}{05}{05}"
+  },
+  {
+   "i": 197,
+   "src": "85ea4598",
+   "pt": "Um jantar luxuoso,\nbossa nova ao vivo\ne show de mágica...{05}{05}{05}"
+  },
+  {
+   "i": 198,
+   "src": "b303750f",
+   "pt": "Tudo ali era novo\npra mim, naquele\nnavio deslumbrante--{05}{05}{05}"
+  },
+  {
+   "i": 199,
+   "src": "0a858b29",
+   "pt": "Calma. Tenha confiança.\nAo conhecer alguém,\nprimeiro troque cartões.{05}{05}{05}"
+  },
+  {
+   "i": 200,
+   "src": "93e9eefa",
+   "pt": "Sempre anote a data e um\nrecado no cartão recebido.\nVai ser útil!{05}{05}{05}"
+  },
+  {
+   "i": 201,
+   "src": "74e895f0",
+   "pt": "Você sabe como se\nentrega um cartão?{05}{05}{05}"
+  },
+  {
+   "i": 202,
+   "src": "3364746a",
+   "pt": "O cartão do outro\nfica acima da\ncintura, né?{05}{05}{05}"
+  },
+  {
+   "i": 203,
+   "src": "b03976f5",
+   "pt": "Então você aprendeu\nna {1B}C9Academia{1B}C1{1B}h0001!{05}{05}{05}"
+  },
+  {
+   "i": 204,
+   "src": "4a1bd13a",
+   "pt": "O cartão que a\ngente recebe se\nguarda logo, né?{05}{05}{05}"
+  },
+  {
+   "i": 205,
+   "src": "fdf2d8f4",
+   "pt": "Vou explicar{05}{05}{05}"
+  },
+  {
+   "i": 206,
+   "src": "75d87177",
+   "pt": "Receba o cartão primeiro\ne nunca o deixe abaixo\nda cintura!{05}{05}{05}"
+  },
+  {
+   "i": 207,
+   "src": "2ee7ef8e",
+   "pt": "Estude bastante na\n{1B}C9Academia{1B}C1{1B}h0001!{05}{05}{05}"
+  },
+  {
+   "i": 208,
+   "src": "1f5b4460",
+   "pt": "Depois, troquei cartões com\nmuita gente e ampliei\nminha rede de contatos.{05}{05}{05}"
+  },
+  {
+   "i": 209,
+   "src": "ccb70353",
+   "pt": "Procurei o Jin por todo\nlado pra contar a ele.{05}{05}{05}"
+  },
+  {
+   "i": 210,
+   "src": "567a2773",
+   "pt": "Jin estava num sofá a dois\ncom uma mulher linda,\nnuma conversa animada.{05}{05}{05}"
+  },
+  {
+   "i": 211,
+   "src": "4fca597d",
+   "pt": "Fiquei tão triste que\ntentei me afastar\nsozinha dali...{05}{05}{05}"
+  },
+  {
+   "i": 212,
+   "src": "d57717d4",
+   "pt": "Jin veio até mim com\nmulheres bem arrumadas.{05}{05}{05}"
+  },
+  {
+   "i": 213,
+   "src": "08ffc506",
+   "pt": "Já naquela época, a Arisa\ne o Jin se destacavam muito.{05}{05}{05}"
+  },
+  {
+   "i": 214,
+   "src": "ff722a93",
+   "pt": "Os dois juntos pareciam\nde outro mundo.{05}{05}{05}"
+  },
+  {
+   "i": 215,
+   "src": "ef3ea408",
+   "pt": "Sabia? A gente, na\nverdade, morria de\ninveja da Arisa.{05}{05}{05}"
+  },
+  {
+   "i": 216,
+   "src": "ddfaa245",
+   "pt": "Com o Jin lindo assim, o banco\ndeve estar no topo é por\ncausa das esposas daqui!{05}{05}{05}"
+  },
+  {
+   "i": 217,
+   "src": "f6d19d28",
+   "pt": "Ei, ei,\nnão me provoque...{05}{05}{05}"
+  },
+  {
+   "i": 218,
+   "src": "e458cbd1",
+   "pt": "Meu olhar cruzou com o do\nJin. Ele sorriu sem graça{05}{05}{05}"
+  },
+  {
+   "i": 219,
+   "src": "de92f67d",
+   "pt": "Ah, chegou\nem boa hora!{05}{05}{05}"
+  },
+  {
+   "i": 220,
+   "src": "45f59bfc",
+   "pt": "Esta é a irmã\nda Arisa{05}{05}{05}"
+  },
+  {
+   "i": 221,
+   "src": "87b23a9e",
+   "pt": "Eu me apresentei{05}{05}{05}"
+  },
+  {
+   "i": 222,
+   "src": "167cad44",
+   "pt": "Hmm... Então você é\na irmã da Arisa?{05}{05}{05}"
+  },
+  {
+   "i": 223,
+   "src": "56c6cad0",
+   "pt": "Ué, vocês duas\nnem se parecem?{05}{05}{05}"
+  },
+  {
+   "i": 224,
+   "src": "287549ae",
+   "pt": "Menor de idade não\npode tomar vinho.{05}{05}{05}"
+  },
+  {
+   "i": 225,
+   "src": "167cad44",
+   "pt": "Hmm... Então você é\na irmã da Arisa?{05}{05}{05}"
+  },
+  {
+   "i": 226,
+   "src": "56c6cad0",
+   "pt": "Ué, vocês duas\nnem se parecem?{05}{05}{05}"
+  },
+  {
+   "i": 227,
+   "src": "287549ae",
+   "pt": "Menor de idade não\npode tomar vinho.{05}{05}{05}"
+  },
+  {
+   "i": 228,
+   "src": "bd60e2b7",
+   "pt": "Não é menor?{05}{05}{05}"
+  },
+  {
+   "i": 229,
+   "src": "6fbcef5a",
+   "pt": "Ei, vocês duas!\nParem de implicar\ncom as crianças!{05}{05}{05}"
+  },
+  {
+   "i": 230,
+   "src": "b51adb64",
+   "pt": "A mulher que falava\ncom o Jin{05}{05}{05}"
+  },
+  {
+   "i": 231,
+   "src": "66ff8d73",
+   "pt": "Você é a irmã da Arisa{05}{05}{05}"
+  },
+  {
+   "i": 232,
+   "src": "0a868fb0",
+   "pt": "Sou a Kimoto. Também fui\nda turma da Arisa.\nMuito prazer!{05}{05}{05}"
+  },
+  {
+   "i": 233,
+   "src": "084d7d57",
+   "pt": "Sachiko Kimoto (26)\nColega de turma\nde Jin e Arisa{05}{05}{05}"
+  },
+  {
+   "i": 234,
+   "src": "cb2875a7",
+   "pt": "Mais tarde, fiquei\nsozinha no convés,\ncurtindo a brisa...{05}{05}{05}"
+  },
+  {
+   "i": 235,
+   "src": "90e360f0",
+   "pt": "Se divertindo?{05}{05}{05}"
+  },
+  {
+   "i": 236,
+   "src": "cc5be2df",
+   "pt": "Quem é bom no que\nfaz curte mais{05}{05}{05}"
+  },
+  {
+   "i": 237,
+   "src": "677f7f69",
+   "pt": "Desculpe te deixar só.\nNão me largavam{05}{05}{05}"
+  },
+  {
+   "i": 238,
+   "src": "ed4c9662",
+   "pt": "Você foi muito bem.\nEstá exausta?{05}{05}{05}"
+  },
+  {
+   "i": 239,
+   "src": "ddcc5d6e",
+   "pt": "Não, tudo bem{05}{05}{05}"
+  },
+  {
+   "i": 240,
+   "src": "eb8318db",
+   "pt": "Você se esforça{05}{05}{05}"
+  },
+  {
+   "i": 241,
+   "src": "86812786",
+   "pt": "Estou cansada...\nPosso me apoiar\nem você?{05}{05}{05}"
+  },
+  {
+   "i": 242,
+   "src": "00f8c87c",
+   "pt": "O que foi?\nVocê não muda\nmesmo...{05}{05}{05}"
+  },
+  {
+   "i": 243,
+   "src": "5d374708",
+   "pt": "Jin me abraçou\ncom carinho{05}{05}{05}"
+  },
+  {
+   "i": 244,
+   "src": "86a8f25e",
+   "pt": "Belos fogos. Já\nestamos no porto{05}{05}{05}"
+  },
+  {
+   "i": 245,
+   "src": "61f66904",
+   "pt": "Chefe! Fui ver\na \"Bellefame\"!\nÉ incrível!{05}{05}{05}"
+  },
+  {
+   "i": 246,
+   "src": "24afa0a7",
+   "pt": "Dói admitir, mas o que\ndizem do ótimo serviço\ndeles parece verdade...{05}{05}{05}"
+  },
+  {
+   "i": 247,
+   "src": "83d0ce7a",
+   "pt": "Ambiente fino, ótimo\nestoque e bom\nserviço: os três{05}{05}{05}"
+  },
+  {
+   "i": 248,
+   "src": "3a52a620",
+   "pt": "Muitas {1B}C9celebridades{1B}C1{1B}h0026\nentram lá direto.\nÉ um lugar incrível...{05}{05}{05}"
+  },
+  {
+   "i": 249,
+   "src": "b80bc4aa",
+   "pt": "A \"Bellefame\" vai\nser dureza...{05}{05}{05}"
+  },
+  {
+   "i": 250,
+   "src": "b517d53c",
+   "pt": "G-Gerente!\nFui ver a\n\"Zaida\"!{05}{05}{05}"
+  },
+  {
+   "i": 251,
+   "src": "d7b569e2",
+   "pt": "Odeio dizer, mas aquela\nloja antiga é de respeito{05}{05}{05}"
+  },
+  {
+   "i": 252,
+   "src": "2fcfd353",
+   "pt": "Ótimo atendimento, e as\n{1B}C9vitrines{1B}C1{1B}h0276 são tão\n{1B}C9glamourosas{1B}C1{1B}h0276...{05}{05}{05}"
+  },
+  {
+   "i": 253,
+   "src": "0c73e71a",
+   "pt": "Parece que têm muitos\nclientes {1B}C9célebres{1B}C1{1B}h0026.\nNão subestime...{05}{05}{05}"
+  },
+  {
+   "i": 254,
+   "src": "b01cf79a",
+   "pt": "Uma loja de Nível 4\nvai ser dureza...{05}{05}{05}"
+  },
+  {
+   "i": 255,
+   "src": "288f7748",
+   "pt": "Jin!{05}{05}{05}"
+  },
+  {
+   "i": 256,
+   "src": "c4bfdacc",
+   "pt": "Tudo bem?{05}{05}{05}"
+  },
+  {
+   "i": 257,
+   "src": "c4a22f78",
+   "pt": "Tudo ótimo!{05}{05}{05}"
+  },
+  {
+   "i": 258,
+   "src": "d0653505",
+   "pt": "É assim que se fala!\nConte sempre comigo{05}{05}{05}"
+  },
+  {
+   "i": 259,
+   "src": "23f6491a",
+   "pt": "Meio aflita{05}{05}{05}"
+  },
+  {
+   "i": 260,
+   "src": "65518f67",
+   "pt": "É demais pra\nvocê? ...A Arisa\niria...{05}{05}{05}"
+  },
+  {
+   "i": 261,
+   "src": "7e52ae84",
+   "pt": "A opção amarela\nmuda o seu destino{05}{05}{05}"
+  },
+  {
+   "i": 262,
+   "src": "7c05d053",
+   "pt": "Quero ganhar o\nPlatinum Award.\nMe ajuda?{05}{05}{05}"
+  },
+  {
+   "i": 263,
+   "src": "ad399525",
+   "pt": "Ah, vamos pensar juntos\nno próximo passo{05}{05}{05}"
+  },
+  {
+   "i": 264,
+   "src": "13980ff3",
+   "pt": "Vou pensar nisso{05}{05}{05}"
+  },
+  {
+   "i": 265,
+   "src": "86bac912",
+   "pt": "...Você é forte. Dá\nconta muito bem sozinha,\nmesmo sem mim{05}{05}{05}"
+  },
+  {
+   "i": 266,
+   "src": "c97228a8",
+   "pt": "Vou ficar de olho em você{05}{05}{05}"
+  },
+  {
+   "i": 267,
+   "src": "fd8b4508",
+   "pt": "Jin se afastou com\num ar solitário{05}{05}{05}"
+  },
+  {
+   "i": 268,
+   "src": "346a1986",
+   "pt": "O momento passou{05}{05}{05}"
+  },
+  {
+   "i": 269,
+   "src": "2c2bbb9a",
+   "pt": "É um rival forte{05}{05}{05}"
+  },
+  {
+   "i": 270,
+   "src": "29c2361c",
+   "pt": "Não brigue no mesmo campo.\nSó em {1B}C9capital{1B}C1{1B}h0086, eles\nlevam vantagem{05}{05}{05}"
+  },
+  {
+   "i": 271,
+   "src": "f5edccae",
+   "pt": "Pense no que falta\nà loja rival\ne planeje a partir disso{05}{05}{05}"
+  },
+  {
+   "i": 272,
+   "src": "4feb9eb6",
+   "pt": "Como você reagiria\na isso?{05}{05}{05}"
+  },
+  {
+   "i": 273,
+   "src": "a7deecc6",
+   "pt": "Melhorar o serviço{05}{05}{05}"
+  },
+  {
+   "i": 274,
+   "src": "20fffc92",
+   "pt": "É, boa ideia{05}{05}{05}"
+  },
+  {
+   "i": 275,
+   "src": "1e92d2c4",
+   "pt": "Se você dominar um\natendimento de ponta,{05}{05}{05}"
+  },
+  {
+   "i": 276,
+   "src": "f224d781",
+   "pt": "{1B}C9sem gastar muito{1B}C1{1B}h0088,\ntalvez dê pra manter\nos clientes felizes{05}{05}{05}"
+  },
+  {
+   "i": 277,
+   "src": "738677ed",
+   "pt": "Ter mais produtos{05}{05}{05}"
+  },
+  {
+   "i": 278,
+   "src": "de6f1f2f",
+   "pt": "Hmm, é arriscado{05}{05}{05}"
+  },
+  {
+   "i": 279,
+   "src": "a3522ffa",
+   "pt": "Aumentando o estoque às\npressas, você acaba só\nvendendo coisa barata{05}{05}{05}"
+  },
+  {
+   "i": 280,
+   "src": "ec0b56d9",
+   "pt": "Aí só veríamos os {1B}C9custos{1B}C1{1B}h0088 subirem\nenquanto o gasto médio cai{05}{05}{05}"
+  },
+  {
+   "i": 281,
+   "src": "3dcc8b18",
+   "pt": "Alguma outra ideia?\nTipo, que tipo de\npromoção?{05}{05}{05}"
+  },
+  {
+   "i": 282,
+   "src": "45dece1c",
+   "pt": "Que tal fazer\numa liquidação?{05}{05}{05}"
+  },
+  {
+   "i": 283,
+   "src": "3f79660e",
+   "pt": "Ah, boa. Saia\nna frente{05}{05}{05}"
+  },
+  {
+   "i": 284,
+   "src": "1b4dd381",
+   "pt": "Se for assim, temos que\nliquidar antes deles{05}{05}{05}"
+  },
+  {
+   "i": 285,
+   "src": "da6ad962",
+   "pt": "Que tal um\nfloor show?{05}{05}{05}"
+  },
+  {
+   "i": 286,
+   "src": "ad6328c3",
+   "pt": "Um show é ótima ideia.\nSó não se esqueça de\npensar nos clientes!{05}{05}{05}"
+  },
+  {
+   "i": 287,
+   "src": "7c37c312",
+   "pt": "Se saírem felizes, até\nestreantes viram\n{1B}C9clientes fiéis{1B}C1{1B}h0267{05}{05}{05}"
+  },
+  {
+   "i": 288,
+   "src": "b53da5a8",
+   "pt": "Claro, não existe\numa só forma de\nvencer rivais{05}{05}{05}"
+  },
+  {
+   "i": 289,
+   "src": "9264b359",
+   "pt": "Com suas ideias,\nvocê vai achar\num jeito{05}{05}{05}"
+  },
+  {
+   "i": 290,
+   "src": "4c2d4c77",
+   "pt": "São os conselhos que\nposso te dar{05}{05}{05}"
+  },
+  {
+   "i": 291,
+   "src": "f36dc26d",
+   "pt": "Depois eu volto pra ver.\nBoa sorte!{05}{05}{05}"
+  },
+  {
+   "i": 292,
+   "src": "776d8fd2",
+   "pt": "Ei,\n%s!{05}{05}{05}"
+  },
+  {
+   "i": 293,
+   "src": "74bdbecd",
+   "pt": "Que bom te\nencontrar aqui.\nVamos comer?{05}{05}{05}"
+  },
+  {
+   "i": 294,
+   "src": "10379c08",
+   "pt": "Vi que você subiu no ranking\ndas lojas e quis\ncomemorar com você!{05}{05}{05}"
+  },
+  {
+   "i": 295,
+   "src": "7d35dd72",
+   "pt": "Que peixe\ndelicioso{05}{05}{05}"
+  },
+  {
+   "i": 296,
+   "src": "18b12d19",
+   "pt": "Nossa, %s...\nvocê manda muito\nbem na faca!{05}{05}{05}"
+  },
+  {
+   "i": 297,
+   "src": "5f1ddbcb",
+   "pt": "Hã?{05}{05}{05}"
+  },
+  {
+   "i": 298,
+   "src": "1d2029da",
+   "pt": "Nem percebe?\nÉ que você é um encanto{05}{05}{05}"
+  },
+  {
+   "i": 299,
+   "src": "8a4fce04",
+   "pt": "Obrigada!{05}{05}{05}"
+  },
+  {
+   "i": 300,
+   "src": "ecbc0645",
+   "pt": "Você mudou pra melhor.\nQuando criança, nem\ndava pra imaginar{05}{05}{05}"
+  },
+  {
+   "i": 301,
+   "src": "fbe146be",
+   "pt": "Com {1B}C9Academia{1B}C1{1B}h0001 e tudo,\nvirar uma loja Nível 4...\nEstou impressionado...{05}{05}{05}"
+  },
+  {
+   "i": 302,
+   "src": "82b09930",
+   "pt": "Não é pra qualquer um.\nVai dar curiosidade...\nIsso até me preocupa{05}{05}{05}"
+  },
+  {
+   "i": 303,
+   "src": "ce20714d",
+   "pt": "...Adoro as ondas.\nQue noite romântica{05}{05}{05}"
+  },
+  {
+   "i": 304,
+   "src": "aff3ab18",
+   "pt": "Queria ficar mais, mas é\ntarde. Te levo pra casa{05}{05}{05}"
+  },
+  {
+   "i": 305,
+   "src": "e14b4015",
+   "pt": "Passei um momento\ntão leve com o Jin...{05}{05}{05}"
+  },
+  {
+   "i": 306,
+   "src": "4c7bb546",
+   "pt": "Seu laço com o Jin cresceu.\nDados dos homens atualizados{05}{05}{05}"
+  },
+  {
+   "i": 307,
+   "src": "b219dd40",
+   "pt": "Charme subiu 5!{05}{05}{05}"
+  },
+  {
+   "i": 308,
+   "src": "feb7427e",
+   "pt": "O telefone toca{05}{05}{05}"
+  },
+  {
+   "i": 309,
+   "src": "c37c2c91",
+   "pt": "Alô,\n%s?{05}{05}{05}"
+  },
+  {
+   "i": 310,
+   "src": "7e52ae84",
+   "pt": "A opção amarela\nmuda o seu amor{05}{05}{05}"
+  },
+  {
+   "i": 311,
+   "src": "707377cb",
+   "pt": "Quer ver um filme\ncomigo um dia?\nTem um novo aí!{05}{05}{05}"
+  },
+  {
+   "i": 312,
+   "src": "0b08a559",
+   "pt": "Sim, vamos{05}{05}{05}"
+  },
+  {
+   "i": 313,
+   "src": "839a7855",
+   "pt": "Ótimo! A gente se\nvê no café, tá?\nMal posso esperar!{05}{05}{05}"
+  },
+  {
+   "i": 314,
+   "src": "6598080b",
+   "pt": "Desculpa...\nfica pra lá.{05}{05}{05}"
+  },
+  {
+   "i": 315,
+   "src": "46c35665",
+   "pt": "Ah... que pena.\nFica pra próxima{05}{05}{05}"
+  },
+  {
+   "i": 316,
+   "src": "3082486f",
+   "pt": "Recusei o convite com\ntanta frieza que a gente\nfoi se afastando...{05}{05}{05}"
+  },
+  {
+   "i": 317,
+   "src": "bdc7973b",
+   "pt": "O laço com ele trincou{05}{05}{05}"
+  },
+  {
+   "i": 318,
+   "src": "8e94de1b",
+   "pt": "Quando surgir\numa inicial,\nvá ao café{05}{05}{05}"
+  },
+  {
+   "i": 319,
+   "src": "391a8b1c",
+   "pt": "Bem-vinda!\nSozinha?{05}{05}{05}"
+  },
+  {
+   "i": 320,
+   "src": "bcf91f62",
+   "pt": "Expliquei que ia\nencontrar o Jin aqui{05}{05}{05}"
+  },
+  {
+   "i": 321,
+   "src": "0f563943",
+   "pt": "Cinema com o\nMorimiya? Que bom!{05}{05}{05}"
+  },
+  {
+   "i": 322,
+   "src": "74af8fe2",
+   "pt": "Ei, seja sincera.\nO que você acha mesmo\ndo Morimiya?{05}{05}{05}"
+  },
+  {
+   "i": 323,
+   "src": "4d77dc5e",
+   "pt": "O que eu acho...\nPra mim, ele é só um\namigo de infância{05}{05}{05}"
+  },
+  {
+   "i": 324,
+   "src": "cdc10243",
+   "pt": "Ah, só isso?\nNão acredito!{05}{05}{05}"
+  },
+  {
+   "i": 325,
+   "src": "e1d02d25",
+   "pt": "Ele é tão legal\ne tem de tudo{05}{05}{05}"
+  },
+  {
+   "i": 327,
+   "src": "99bf6356",
+   "pt": "...Você gosta, sim{05}{05}{05}"
+  },
+  {
+   "i": 328,
+   "src": "54567a1d",
+   "pt": "Ahá! Você falou!\nEntão se declare\nde uma vez!{05}{05}{05}"
+  },
+  {
+   "i": 330,
+   "src": "5db2269f",
+   "pt": "Ah, Morimiya,\nbem-vindo...{05}{05}{05}"
+  },
+  {
+   "i": 331,
+   "src": "a02d0f10",
+   "pt": "...Demorei muito?{05}{05}{05}"
+  },
+  {
+   "i": 332,
+   "src": "8a62b05c",
+   "pt": "Ouvi um pouco do\npapo. Má hora, né?{05}{05}{05}"
+  },
+  {
+   "i": 333,
+   "src": "2a9d8aa1",
+   "pt": "Haha... Acho que\nbrinquei demais{05}{05}{05}"
+  },
+  {
+   "i": 334,
+   "src": "3aa03af5",
+   "pt": "Morimiya, café, né?\nFique bem\nà vontade{05}{05}{05}"
+  },
+  {
+   "i": 335,
+   "src": "306e9216",
+   "pt": "A Kei foi\nbuscar um café{05}{05}{05}"
+  },
+  {
+   "i": 336,
+   "src": "5ff0d482",
+   "pt": "Hum, o que você disse...\ncomo devo entender?{05}{05}{05}"
+  },
+  {
+   "i": 337,
+   "src": "1f4776ea",
+   "pt": "É isso mesmo que você\nsente? Nunca pensei\nque ouviria isso...{05}{05}{05}"
+  },
+  {
+   "i": 338,
+   "src": "686388d1",
+   "pt": "Que bom.\nUltimamente tenho\npensado em você{05}{05}{05}"
+  },
+  {
+   "i": 339,
+   "src": "b4aeb4b1",
+   "pt": "Somos só amigos de\ninfância? ...É só isso\npra você?{05}{05}{05}"
+  },
+  {
+   "i": 340,
+   "src": "bb601cc3",
+   "pt": "Ultimamente me pergunto\nse a gente não podia ser\nmais que amigos{05}{05}{05}"
+  },
+  {
+   "i": 341,
+   "src": "914540fe",
+   "pt": "%s, a gente se\nconhece há tanto tempo...{05}{05}{05}"
+  },
+  {
+   "i": 342,
+   "src": "7e52ae84",
+   "pt": "A opção amarela\nmuda o seu amor{05}{05}{05}"
+  },
+  {
+   "i": 343,
+   "src": "28dad218",
+   "pt": "Quer ser meu\nnamorado de agora em diante?{05}{05}{05}"
+  },
+  {
+   "i": 344,
+   "src": "fd224a72",
+   "pt": "O Jin me dizendo isso...\nEstou tão feliz{05}{05}{05}"
+  },
+  {
+   "i": 345,
+   "src": "fa729a55",
+   "pt": "Então é um sim{05}{05}{05}"
+  },
+  {
+   "i": 346,
+   "src": "2c595a56",
+   "pt": "Também estou\nfeliz... Que dia!{05}{05}{05}"
+  },
+  {
+   "i": 347,
+   "src": "f3fd91b7",
+   "pt": "Sabendo o que o Jin sentia\npor mim, passamos um momento\nainda mais doce juntos{05}{05}{05}"
+  },
+  {
+   "i": 348,
+   "src": "124485a0",
+   "pt": "Não sinto isso{05}{05}{05}"
+  },
+  {
+   "i": 349,
+   "src": "78967426",
+   "pt": "......Entendi.\nEsquece.\nEra só eu...{05}{05}{05}"
+  },
+  {
+   "i": 350,
+   "src": "51dcb812",
+   "pt": "Seja você mesma{05}{05}{05}"
+  },
+  {
+   "i": 351,
+   "src": "7dc88e22",
+   "pt": "Jin foi embora,\ne fiquei sozinha\nno café{05}{05}{05}"
+  },
+  {
+   "i": 352,
+   "src": "bdc7973b",
+   "pt": "A relação sofreu um golpe{05}{05}{05}"
+  },
+  {
+   "i": 353,
+   "src": "fa805574",
+   "pt": "Ah, bem-vinda!\n%s!{05}{05}{05}"
+  },
+  {
+   "i": 354,
+   "src": "ebe4990f",
+   "pt": "Contei que estou\nnamorando o Jin{05}{05}{05}"
+  },
+  {
+   "i": 355,
+   "src": "52b0403d",
+   "pt": "Vai tudo bem...\nQue ótimo, %s{05}{05}{05}"
+  },
+  {
+   "i": 356,
+   "src": "feb7427e",
+   "pt": "O telefone toca{05}{05}{05}"
+  },
+  {
+   "i": 357,
+   "src": "c7465684",
+   "pt": "Falando nele...\nLigação do namorado?\nHehe, até mais{05}{05}{05}"
+  },
+  {
+   "i": 358,
+   "src": "48723ea8",
+   "pt": "Kei voltou pro\nbalcão{05}{05}{05}"
+  },
+  {
+   "i": 359,
+   "src": "f7439157",
+   "pt": "Oi, %s.\nCadê você?{05}{05}{05}"
+  },
+  {
+   "i": 360,
+   "src": "e3978f87",
+   "pt": "Comprei um DVD. Quer\nver lá em casa? É um sucesso,\ne o tema é ótimo{05}{05}{05}"
+  },
+  {
+   "i": 361,
+   "src": "a2400e39",
+   "pt": "Claro!\nVou amar\n{05}{05}{05}"
+  },
+  {
+   "i": 362,
+   "src": "862318d1",
+   "pt": "Ótimo!\nTe espero,{05}{05}{05}"
+  },
+  {
+   "i": 363,
+   "src": "80ae1645",
+   "pt": "Posso ir aí\nna sua casa?{05}{05}{05}"
+  },
+  {
+   "i": 364,
+   "src": "6000ff13",
+   "pt": "Claro!\nTenho um vinho...\ne petiscos!{05}{05}{05}"
+  },
+  {
+   "i": 365,
+   "src": "55a41637",
+   "pt": "Era minha primeira\nvisita à mansão do\nJin desde criança.{05}{05}{05}"
+  },
+  {
+   "i": 366,
+   "src": "6c12ed2e",
+   "pt": "Ei!\nPode entrar!{05}{05}{05}"
+  },
+  {
+   "i": 367,
+   "src": "60f497c0",
+   "pt": "A governanta tinha deixado\na sala toda em ordem.{05}{05}{05}"
+  },
+  {
+   "i": 368,
+   "src": "17203c9a",
+   "pt": "Sem cerimônia.\nVenha quando quiser,\ncomo antigamente.{05}{05}{05}"
+  },
+  {
+   "i": 369,
+   "src": "77b88340",
+   "pt": "Você é sempre\nbem-vinda aqui.{05}{05}{05}"
+  },
+  {
+   "i": 370,
+   "src": "31f69354",
+   "pt": "Vou buscar o vinho.\nEspere aí.{05}{05}{05}"
+  },
+  {
+   "i": 371,
+   "src": "39def396",
+   "pt": "Você nunca viu meu\nhome theater, né?{05}{05}{05}"
+  },
+  {
+   "i": 372,
+   "src": "cd024223",
+   "pt": "Juntei dois quartos de\nhóspedes e reformei.\nO som é ótimo!{05}{05}{05}"
+  },
+  {
+   "i": 373,
+   "src": "fac1befc",
+   "pt": "O home theater, com\num telão enorme, tinha\numa linda decoração,{05}{05}{05}"
+  },
+  {
+   "i": 374,
+   "src": "a722c841",
+   "pt": "e Jin pôs vinho e castanhas\nna mesinha entre as\npoltronas reclináveis.{05}{05}{05}"
+  },
+  {
+   "i": 375,
+   "src": "0410b2b3",
+   "pt": "Ao pegar o vinho,\na mão do Jin tocou a minha...{05}{05}{05}"
+  },
+  {
+   "i": 376,
+   "src": "7f7c61ec",
+   "pt": "Foi uma noite doce,\nde coração disparado.{05}{05}{05}"
+  },
+  {
+   "i": 377,
+   "src": "feb7427e",
+   "pt": "O telefone toca!{05}{05}{05}"
+  },
+  {
+   "i": 378,
+   "src": "614ba3bc",
+   "pt": "Olá, %s.\nAqui é Kimoto, da\n{1B}C9Agência Harbor{1B}C1{1B}h0274.{05}{05}{05}"
+  },
+  {
+   "i": 379,
+   "src": "0ee9dd7a",
+   "pt": "Foi na festa\ndo navio.{05}{05}{05}"
+  },
+  {
+   "i": 380,
+   "src": "25a8ccb1",
+   "pt": "Ouvi coisas ótimas\nde você e tenho\num pedido...{05}{05}{05}"
+  },
+  {
+   "i": 381,
+   "src": "2d4da83c",
+   "pt": "Kimoto, de uma agência de\npublicidade, planeja um grande\nevento em {1B}C9Harbor City{1B}C6{1B}h0273{05}{05}{05}"
+  },
+  {
+   "i": 382,
+   "src": "6bb2791c",
+   "pt": "Disse que quer\nouvir suas\nideias{05}{05}{05}"
+  },
+  {
+   "i": 383,
+   "src": "b0435020",
+   "pt": "Posso te explicar o\nplano todo um dia?{05}{05}{05}"
+  },
+  {
+   "i": 384,
+   "src": "8112c467",
+   "pt": "Se precisar\nde mim, ajudo\ncom prazer.{05}{05}{05}"
+  },
+  {
+   "i": 385,
+   "src": "6a6867c7",
+   "pt": "Talvez seja melhor\npedir a outra\npessoa...{05}{05}{05}"
+  },
+  {
+   "i": 386,
+   "src": "1fcd13a3",
+   "pt": "Não, quero muito a sua\najuda. Não vai tomar\nmuito tempo, prometo...{05}{05}{05}"
+  },
+  {
+   "i": 387,
+   "src": "bd04756c",
+   "pt": "Kimoto me convenceu,\ne aceitei ajudar{05}{05}{05}"
+  },
+  {
+   "i": 388,
+   "src": "1d8d7b74",
+   "pt": "Obrigada! Agora, vamos\nmarcar hora e lugar\nda reunião...{05}{05}{05}"
+  },
+  {
+   "i": 389,
+   "src": "fbfcd024",
+   "pt": "Combinei de me\nreunir com Kimoto{05}{05}{05}"
+  },
+  {
+   "i": 390,
+   "src": "5280815c",
+   "pt": "Hoje vou ver\nKimoto pra falar\ndos planos{05}{05}{05}"
+  },
+  {
+   "i": 391,
+   "src": "2a509438",
+   "pt": "Olá de novo,\n%s!{05}{05}{05}"
+  },
+  {
+   "i": 392,
+   "src": "aeea03b3",
+   "pt": "Aqui é Kimoto, da {1B}C9Agência Harbor{1B}C1{1B}h0274.{05}{05}{05}"
+  },
+  {
+   "i": 393,
+   "src": "6d322547",
+   "pt": "Vamos fazer um evento de moda para\ndivulgar {1B}C9Harbor City{1B}C1{1B}h0273!{05}{05}{05}"
+  },
+  {
+   "i": 394,
+   "src": "76492414",
+   "pt": "Como organização,\nestou juntando ideias.{05}{05}{05}"
+  },
+  {
+   "i": 395,
+   "src": "5bf9cff9",
+   "pt": "Com o seu sucesso, achei\nque você teria ótimas\nideias...{05}{05}{05}"
+  },
+  {
+   "i": 396,
+   "src": "db9e5e62",
+   "pt": "Acho que deviam\nconvidar um modelo\nou celebridade.{05}{05}{05}"
+  },
+  {
+   "i": 397,
+   "src": "f6b7c64b",
+   "pt": "Hmm... Isso ia\nchamar atenção,\nmas...{05}{05}{05}"
+  },
+  {
+   "i": 398,
+   "src": "ce618474",
+   "pt": "Não dá pra bancar {1B}C9custos{1B}C1{1B}h0088 altos\nagora...{05}{05}{05}"
+  },
+  {
+   "i": 399,
+   "src": "e1543a5f",
+   "pt": "Tipo, onde fazer o\ndesfile... Tem alguma\nsugestão?{05}{05}{05}"
+  },
+  {
+   "i": 400,
+   "src": "3c8213fb",
+   "pt": "Num lugar icônico de\nHarbor City não chamaria\nmais atenção?{05}{05}{05}"
+  },
+  {
+   "i": 401,
+   "src": "44554a92",
+   "pt": "{1B}C9Harbor City{1B}C1{1B}h0273... especial?{05}{05}{05}"
+  },
+  {
+   "i": 402,
+   "src": "219962c4",
+   "pt": "E se a gente fizer algo\nmaior e mais luxuoso?{05}{05}{05}"
+  },
+  {
+   "i": 403,
+   "src": "531ba799",
+   "pt": "Aí complica...\nO orçamento já\nestá fechado.{05}{05}{05}"
+  },
+  {
+   "i": 404,
+   "src": "ce618474",
+   "pt": "O orçamento é apertado, não dá pra\ngastar muito em {1B}C9custos{1B}C1{1B}h0088{05}{05}{05}"
+  },
+  {
+   "i": 405,
+   "src": "e1543a5f",
+   "pt": "Por exemplo, o local do\ndesfile... Alguma\nboa ideia?{05}{05}{05}"
+  },
+  {
+   "i": 406,
+   "src": "585f6e80",
+   "pt": "Lembrei do navio\ncom o Jin...{05}{05}{05}"
+  },
+  {
+   "i": 407,
+   "src": "4fe5d44a",
+   "pt": "Contei a Kimoto\ndo navio...{05}{05}{05}"
+  },
+  {
+   "i": 408,
+   "src": "9a944a96",
+   "pt": "Num barco...?{05}{05}{05}"
+  },
+  {
+   "i": 410,
+   "src": "cc87be17",
+   "pt": "Que ideia ótima e original!{05}{05}{05}"
+  },
+  {
+   "i": 411,
+   "src": "2bb9e5dd",
+   "pt": "Um desfile com vista de\n{1B}C9Harbor City{1B}C1{1B}h0273\ndo mar... Que glamour!{05}{05}{05}"
+  },
+  {
+   "i": 412,
+   "src": "9cb232b5",
+   "pt": "Vou levar isso\nao comitê{05}{05}{05}"
+  },
+  {
+   "i": 413,
+   "src": "5c3d45e9",
+   "pt": "Você poderia montar\numa proposta de\ndesfile?{05}{05}{05}"
+  },
+  {
+   "i": 414,
+   "src": "4d5bcda6",
+   "pt": "Claro! Vou adorar\nassumir o trabalho.{05}{05}{05}"
+  },
+  {
+   "i": 415,
+   "src": "75564818",
+   "pt": "Que competência...\nMal posso esperar!{05}{05}{05}"
+  },
+  {
+   "i": 416,
+   "src": "fd1e5f30",
+   "pt": "Na verdade, Jin sugeriu\nque eu te procurasse.\nDisse que você se esforça e{05}{05}{05}"
+  },
+  {
+   "i": 417,
+   "src": "5433f80a",
+   "pt": "Um trabalho\ndesses... Não sei se\ndou conta.{05}{05}{05}"
+  },
+  {
+   "i": 418,
+   "src": "161d6e06",
+   "pt": "Não, tenho certeza\nde que é a pessoa\ncerta. Aceita?{05}{05}{05}"
+  },
+  {
+   "i": 419,
+   "src": "b3125172",
+   "pt": "Sachiko me\nconvenceu, e aceitei\nplanejar o desfile{05}{05}{05}"
+  },
+  {
+   "i": 420,
+   "src": "b3d353d5",
+   "pt": "...Na verdade, Jin sugeriu\nque eu te procurasse.\nDisse que você se esforça e{05}{05}{05}"
+  },
+  {
+   "i": 421,
+   "src": "368587c9",
+   "pt": "...Talvez seja\nindelicado dizer,\nmas...{05}{05}{05}"
+  },
+  {
+   "i": 422,
+   "src": "742e4808",
+   "pt": "Você é irmã da Arisa,\nafinal. Entendo por\nque Jin quer ajudar.{05}{05}{05}"
+  },
+  {
+   "i": 423,
+   "src": "b0d09e6e",
+   "pt": "Pensando bem... eu,\nnão, todas da turma\nadmirávamos a Arisa{05}{05}{05}"
+  },
+  {
+   "i": 424,
+   "src": "a530a593",
+   "pt": "Na escola,\na Arisa e o Jin\nviviam juntos,{05}{05}{05}"
+  },
+  {
+   "i": 425,
+   "src": "7fb98718",
+   "pt": "Deviam se amar. Os dois\neram tão queridos...\nSinceramente, o par ideal{05}{05}{05}"
+  },
+  {
+   "i": 426,
+   "src": "6038c0db",
+   "pt": "...Ué, o que foi?\nVocê ficou abatida de repente...\nNão está bem?{05}{05}{05}"
+  },
+  {
+   "i": 427,
+   "src": "9420b42f",
+   "pt": "Hum, é que tenho\num compromisso\ndepois daqui...{05}{05}{05}"
+  },
+  {
+   "i": 428,
+   "src": "1eff2f9e",
+   "pt": "Ah, é mesmo?\nDesculpe tomar\no seu tempo.{05}{05}{05}"
+  },
+  {
+   "i": 429,
+   "src": "34ee2a4c",
+   "pt": "Muito obrigada\npor hoje. Logo entro\nem contato de novo{05}{05}{05}"
+  },
+  {
+   "i": 430,
+   "src": "8fb53ece",
+   "pt": "............\nNão, não é\nnada...{05}{05}{05}"
+  },
+  {
+   "i": 431,
+   "src": "ce323aac",
+   "pt": "Está bem mesmo?{05}{05}{05}"
+  },
+  {
+   "i": 432,
+   "src": "637ce100",
+   "pt": "Ah, já é tão tarde!\nDesculpe mesmo\npor segurar você...{05}{05}{05}"
+  },
+  {
+   "i": 433,
+   "src": "1876aaf7",
+   "pt": "Muitíssimo obrigada\npor hoje.\nDepois dou notícias{05}{05}{05}"
+  },
+  {
+   "i": 434,
+   "src": "a5a74fd8",
+   "pt": "Jin e Arisa se amavam...\nAinda pensando no que Sachi\ndisse, fui à casa do Jin...{05}{05}{05}"
+  },
+  {
+   "i": 435,
+   "src": "539f7d73",
+   "pt": "Começou a chover, e, quando\ncheguei à casa do Jin,\nestava encharcada.{05}{05}{05}"
+  },
+  {
+   "i": 436,
+   "src": "a771703e",
+   "pt": "O que houve? Você está\nencharcada. Seus olhos\nestão vermelhos... entre{05}{05}{05}"
+  },
+  {
+   "i": 437,
+   "src": "e8228082",
+   "pt": "Espera aí{05}{05}{05}"
+  },
+  {
+   "i": 438,
+   "src": "6bce00fa",
+   "pt": "No banheiro,\ntroque por isto.{05}{05}{05}"
+  },
+  {
+   "i": 439,
+   "src": "726a14d0",
+   "pt": "Põe na sauna que\nseca rapidinho{05}{05}{05}"
+  },
+  {
+   "i": 440,
+   "src": "167cfa34",
+   "pt": "Não vou olhar,\nfica tranquila.{05}{05}{05}"
+  },
+  {
+   "i": 441,
+   "src": "f44d81a5",
+   "pt": "Depois...{05}{05}{05}"
+  },
+  {
+   "i": 442,
+   "src": "443e0dde",
+   "pt": "Com a roupa enorme do\nJin, saí do\nbanheiro.{05}{05}{05}"
+  },
+  {
+   "i": 443,
+   "src": "66436e65",
+   "pt": "Haha,\nque figura!{05}{05}{05}"
+  }
+ ]
+}

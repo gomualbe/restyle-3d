@@ -1,4 +1,4 @@
-"""Make tools/fabstyle_tools/labelfont.json: printable ASCII and the Italian accented letters from M+ Rounded 1c Medium (SIL OFL),
+"""Make tools/fabstyle_tools/labelfont.json: printable ASCII and the accented letters of the languages from M+ Rounded 1c Medium (SIL OFL),
 drawn at a large size, for the English button labels the prepare step draws.
 
 Developer tool (needs Pillow); the player's prepare step only reads the JSON.
@@ -23,7 +23,7 @@ def main() -> None:
     ascent, descent = font.getmetrics()
     glyphs, placed = {}, []
     x = y = row_h = 0
-    for ch in [chr(c) for c in range(32, 127)] + list("àèéìòùÀÈÉÌÒÙ°"):
+    for ch in [chr(c) for c in range(32, 127)] + list("àèéìòùÀÈÉÌÒÙ°" + "äöüßÄÖÜ" + "áíóúñ¿¡ÁÍÓÚÑ" + "âçêëîïôûœÂÇÊËÎÏÔÛŒ" + "ãõÃÕªº"):
         x0, y0, x1, y1 = font.getbbox(ch, anchor="ls")
         w, h = max(0, x1 - x0), max(0, y1 - y0)
         if x + w + 2 > ATLAS_W:

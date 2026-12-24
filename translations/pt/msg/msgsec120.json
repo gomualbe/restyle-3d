@@ -1,0 +1,1235 @@
+{
+ "file": "msgsec120.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "46ffd0d5",
+   "pt": "Você tem se esforçado\ntanto todo dia...{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "9b2a306c",
+   "pt": "Deixe eu pagar o almoço,\num pequeno obrigado à\nminha melhor assistente.{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "90c0db7d",
+   "pt": "Você trabalha duro\naté no frio.{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "15418ed2",
+   "pt": "Muito obrigada.{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "817b9ba3",
+   "pt": "Da próxima vez, te convido\npra um jantar completo.\nSem cerimônia.{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "8f39d03a",
+   "pt": "Ou está distraída\ncom a etiqueta\nà mesa comigo?{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "bf26caad",
+   "pt": "Nervosa com o Dr. Fleming...{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "36d3b691",
+   "pt": "Não se preocupe.\nRelaxe e curta\na refeição.{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "1ecc1534",
+   "pt": "É o que eu\nquero também.{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "84e99b05",
+   "pt": "Papear com Fleming\nme renovou.{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "3abea7da",
+   "pt": "Na {1B}C9Festa beneficente{1B}C1{1B}h0154,\numa senhora presente te\nelogiou muito.{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "a4a51c4b",
+   "pt": "Sua postura é tão elegante\nque achou você {1B}C9nobre{1B}C1{1B}h0157.{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "acf66c3a",
+   "pt": "Graças à orientação\ndo Fleming...{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "f1a8ea43",
+   "pt": "Você é minha aluna querida.\nSiga brilhando mais.{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "ae0d75bb",
+   "pt": "Oba!{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "aec899e3",
+   "pt": "Sua beleza se destacou na\nfesta também. Tenho orgulho\nde você.{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "35c784bb",
+   "pt": "Passei um momento doce\nde casal com o\nFleming.{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "af3d20e9",
+   "pt": "Quero te levar à\nInglaterra um dia.{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "adbc1532",
+   "pt": "Então, que tal\no turfe?{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "a3c23c13",
+   "pt": "Turfe? Bem...{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "b56c0e19",
+   "pt": "É diferente do Japão.\nJá ouviu falar das\n{1B}C9Corridas de Ascot{1B}C1{1B}h0293?{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "b441f18a",
+   "pt": "A realeza se arruma,\ne ensina muito.{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "ce6a7eeb",
+   "pt": "Ou você pode tentar ir\na um baile.{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "22936f56",
+   "pt": "Mas também precisaria de\naulas de dança.{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "e0d09050",
+   "pt": "Eu adoraria!{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "e553af06",
+   "pt": "{1B}C9Corridas de Ascot{1B}C1{1B}h0293 é um\nevento social formal em que\nse usa chapéu.{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "d23a9f28",
+   "pt": "Há apostas, tudo\ncom muito glamour.\nÉ divertido!{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "4394ce8c",
+   "pt": "Se você tiver folga,\nte mostro tudo. Com você,\na alegria dobra.{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "35c784bb",
+   "pt": "Passei um momento doce\nde casal com o\nFleming.{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "b07e6e6a",
+   "pt": "Nas folgas, costumo\nescrever no escritório ou\nno laboratório da {1B}C9Academia{1B}C1{1B}h0001.{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "4d42eb4a",
+   "pt": "Adoraria ler.{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "4d15890f",
+   "pt": "Texto original.{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "14591506",
+   "pt": "Sobre análise de {1B}C9Varejo{1B}C1{1B}h0149\n{1B}C9Marketing{1B}C1{1B}h0034.{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "eb727a11",
+   "pt": "Vai te ajudar e\nmelhorar o inglês.{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "628f2aa6",
+   "pt": "Até nas folgas?{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "16b61908",
+   "pt": "Aprender e trabalhar em\ncada brecha também é feliz.{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "489abdfd",
+   "pt": "Minha pesquisa é a obra\nda minha vida, sabe.{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "5792ca73",
+   "pt": "Falar com Fleming ensina,\num dia bem aproveitado.{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "ba3108f9",
+   "pt": "Quase todos que veem meu\nescritório estranham e\nficam surpresos.{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "69718324",
+   "pt": "Que móveis finos.{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "818cd472",
+   "pt": "Ah, obrigado.\nÉ tudo antiguidade.{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "0d817969",
+   "pt": "Veio da Inglaterra{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "e9f33251",
+   "pt": "São relíquias de família\nque me acalmam.{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "84b86ad3",
+   "pt": "Tantos livros, tudo em ordem!{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "e2061a93",
+   "pt": "Assim é melhor.\nNão perco tempo\nprocurando coisas.{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "368f130b",
+   "pt": "Hoje aprendi muito com a\npostura do Fleming.{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "ee58cc22",
+   "pt": "Uns amigos da\nInglaterra moram\naqui na cidade.{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "63bf3dd3",
+   "pt": "Uma mulher chamada\nBarbara também veio\na trabalho.{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "864aef35",
+   "pt": "Talvez ela visite\nsua loja um dia.{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "a26ceb0a",
+   "pt": "Vocês trabalham aqui?{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "bdba6d95",
+   "pt": "É uma inglesa {1B}C9ricaça{1B}C1{1B}h0083 que vende\njoias e ama roupas {1B}C9glamour{1B}C1{1B}h0276.\nÓtima cliente.{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "8179d50d",
+   "pt": "Se é sua amiga,\nquero ajudar.{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "308d61dc",
+   "pt": "É mesmo?\nLogo apresento\nsua loja.{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "ce142e84",
+   "pt": "Adorei falar\ncom Fleming.{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "f91547e5",
+   "pt": "Alguns alunos da\n{1B}C9Academia{1B}C1{1B}h0001 são fregueses.{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "14b785f3",
+   "pt": "É de uma colega,\ntodos notam.{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "99e51e6d",
+   "pt": "Vão à minha loja.{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "f006fae9",
+   "pt": "Fofoca na {1B}C9Academia{1B}C1{1B}h0001 corre rápido.\nIsso mostra que valorizam sua loja.\nBom sinal.{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "ad3a5600",
+   "pt": "Na escola me cumprimentam.{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "6a1ed3f0",
+   "pt": "Ter alguém torcendo\npor você dá\nsegurança, né?{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "ca9f878b",
+   "pt": "Claro que estou\ntorcendo.{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "8acb8e9e",
+   "pt": "Fleming me animou e\nfoi reconfortante.{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "bd251c1e",
+   "pt": "Pra garantir o\n{1B}C9Platinum Award{1B}C1{1B}h0003,\nnão se apresse.{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "853a4f30",
+   "pt": "Fique no básico,\nplaneje cada venda e\nsuba os números.{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "3407b07c",
+   "pt": "Vou tentar!{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "628127aa",
+   "pt": "Certo.{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "c489df3e",
+   "pt": "Mostre sua força e\nvocê chega à\nsua meta.{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "b95f7bd2",
+   "pt": "Boa sorte!{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "e593ba82",
+   "pt": "Os planos não saem como\nquero, e às vezes dá\nvontade de desistir...{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "53938773",
+   "pt": "Essa fraqueza é o que faz\nvocê desistir.{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "41f2d83c",
+   "pt": "Encoraje-se, diga\n\"eu consigo\" e\nacredite.{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "03a096e9",
+   "pt": "Diga isso à mente.{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "8acb8e9e",
+   "pt": "Fleming me animou e\nfoi reconfortante.{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "dc9bae2e",
+   "pt": "Minha mãe, meu irmão e\nminha irmã moram no solar.{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "10211dc6",
+   "pt": "Vou à casa da cidade também.{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "a6e0dcd4",
+   "pt": "É próximo da família?{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "18e5b95e",
+   "pt": "Não nos damos mal...\nBom, quem sabe.{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "f470d4e8",
+   "pt": "Minha família é peculiar.\nAs ideias fortes sobre\ntradição não batem comigo.{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "1eb22f0c",
+   "pt": "Sua família...\nDeve ser adorável,\ncom certeza.{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "ef6b1dc8",
+   "pt": "Minha família é peculiar\ne se agarra demais\nà tradição...{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "3ffcc781",
+   "pt": "Nem sempre concordamos.{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "491deecc",
+   "pt": "Ouvi o Fleming e fui\nsem pressa.{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "e1e57670",
+   "pt": "Deixo a casa\ncom os empregados.{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "def3dbcd",
+   "pt": "Mas cuido do jardim\neu mesmo. É o meu\nhobby.{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "2cac4f81",
+   "pt": "E o jardim?{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "912f395d",
+   "pt": "Flores da estação e um\nlago calmo, feitos\ncom capricho.{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "6b3b61c3",
+   "pt": "Um jardim traz paz,\né algo lindo.{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "ed0d6985",
+   "pt": "Jardim é um hobby?{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "c7207887",
+   "pt": "Também é prático.{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "87bccde2",
+   "pt": "Com o saber e a técnica\ncertos, podar uma árvore\nnão é tão difícil.{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "b6f0cfa3",
+   "pt": "Árvores e flores são\ncompanhia que traz paz.\nÉ um tempo gostoso.{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "491deecc",
+   "pt": "Ouvi o Fleming e fui\nsem pressa.{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "df6ab549",
+   "pt": "Na Inglaterra, eu fazia\ntours com hóspedes que\naprendiam etiqueta...{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "2cd5ebae",
+   "pt": "Eu vivia de vender geleia\nde rosas da minha\n{1B}C9propriedade{1B}C1{1B}h0159.{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "6009e066",
+   "pt": "Que negócio!{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "bafd3e69",
+   "pt": "A ideia foi minha e\nfuncionou como negócio,\nentão...{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "7984ffaf",
+   "pt": "Resolvi vir dar aulas\nnesta terra.{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "82488006",
+   "pt": "Vida bem diferente de dar aula.{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "dfb6b3b2",
+   "pt": "Minha experiência em\nnegócios molda a pesquisa.\nTudo se liga.{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "44e05424",
+   "pt": "Conversei com Fleming\ne fui sem pressa.{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "74309213",
+   "pt": "Entre as pesquisas, também\nrelaxo num café.{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "2f1346d9",
+   "pt": "{1B}C9Howarthings{1B}C1{1B}h0291?\nVai bem?{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "62fe48fd",
+   "pt": "Como aluna da {1B}C9Academia{1B}C1{1B}h0001 e\n{1B}C9dona{1B}C1{1B}h0005, espero que dê o seu melhor.{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "49f1c47e",
+   "pt": "Gosto desta vista. Quando\nparo de pensar, {1B}C9ondas alfa{1B}C1{1B}h0250.{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "8c57f998",
+   "pt": "Se esforçar na loja é\nbom, mas não deixe de\nrevisar a aula.{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "e1f14f29",
+   "pt": "Me diverti muito\ncom o Fleming.{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "6924ec07",
+   "pt": "Ah, srta. %s,\numa ótima aluna.{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "dbc863b3",
+   "pt": "É tudo fruto de esforço,\neu sei.{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "0954bd01",
+   "pt": "Falar com você é um bom\nestímulo, e esta vista com\nvocê não é nada mal.{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "96dbe516",
+   "pt": "Que bom te ver!\nVocê tem ido bem.\nContinue assim.{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "4d9e3614",
+   "pt": "Ah, mais uma coisa.\nQuando puder, passe\nno meu laboratório.{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "0846bc75",
+   "pt": "Não, só tenho um livro\nque pode te ajudar.{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "10193c77",
+   "pt": "Passei um tempo calmo\ncom o Fleming.{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "0093b133",
+   "pt": "Bom, então,\ntenha um bom dia.{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "427912a4",
+   "pt": "Adeus.{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "ab4854e2",
+   "pt": "Deu a hora.\nPreciso ir.{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "66bfcc51",
+   "pt": "Bom, então.{05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "fc83b41b",
+   "pt": "Já é tão tarde?{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "5f9f2c8d",
+   "pt": "Não dá pra deixar\numa moça ir sozinha.\nVamos?{05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "8db7cf34",
+   "pt": "Ah, já é tão tarde...\nNão devo te prender.\nMelhor ir pra casa.{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "fe3a8a26",
+   "pt": "Da próxima vez,\ncontinuamos. Adeus.{05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "e685b354",
+   "pt": "Já está na hora.\nPor hoje é só.{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "ae21ec4c",
+   "pt": "Bem, por hoje é isso.\n...Vou te levar.{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "408d61fa",
+   "pt": "Ah, o tempo voa\ncom você. Deixe eu\nte levar.{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "4adc10ca",
+   "pt": "Já não está na hora?\nFoi muito bom hoje.\nAté a próxima.{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "2c07e7ba",
+   "pt": "Que pena, é hora\nde ir embora. Deixe\neu te levar.{05}{05}{05}"
+  },
+  {
+   "i": 126,
+   "src": "d91e1ba4",
+   "pt": "Um tempo valioso.\nDeixe eu te levar.{05}{05}{05}"
+  },
+  {
+   "i": 127,
+   "src": "e0291122",
+   "pt": "Ops...\nCom você, o tempo voa.{05}{05}{05}"
+  },
+  {
+   "i": 128,
+   "src": "1731ef0b",
+   "pt": "Eu te levo,\nLady %s.{05}{05}{05}"
+  },
+  {
+   "i": 129,
+   "src": "8ddd184a",
+   "pt": "O tempo com você\né insubstituível.{05}{05}{05}"
+  },
+  {
+   "i": 130,
+   "src": "e6945c59",
+   "pt": "Ah, desculpa.\nEu te levo.{05}{05}{05}"
+  },
+  {
+   "i": 131,
+   "src": "0dc2bec7",
+   "pt": "Se demorar, não\nte solto mais.\nVou te levar.{05}{05}{05}"
+  },
+  {
+   "i": 132,
+   "src": "71041d4c",
+   "pt": "Liguei pro George\npelo celular.{05}{05}{05}"
+  },
+  {
+   "i": 133,
+   "src": "72fa42ce",
+   "pt": "Oi... Ah, %s,\nque alegria receber\nsua ligação!{05}{05}{05}"
+  },
+  {
+   "i": 134,
+   "src": "a74a6522",
+   "pt": "...Ok, já vou.\nAté lá, não sorria\npra outros homens!{05}{05}{05}"
+  },
+  {
+   "i": 135,
+   "src": "cdc68b00",
+   "pt": "Alô,\naqui é o\nGeorge.{05}{05}{05}"
+  },
+  {
+   "i": 136,
+   "src": "5391d43c",
+   "pt": "Ah, é a %s?\nNenhum homem recusa\num convite seu.{05}{05}{05}"
+  },
+  {
+   "i": 137,
+   "src": "9e82afb5",
+   "pt": "No parque, né?\nJá estou indo.{05}{05}{05}"
+  },
+  {
+   "i": 138,
+   "src": "3fd1ceb7",
+   "pt": "Ah, %s!\nÓtimo, passar a folga\ncom você? Topo!{05}{05}{05}"
+  },
+  {
+   "i": 139,
+   "src": "9d2bc7cd",
+   "pt": "Vou encerrar o trabalho\npra te ver logo.{05}{05}{05}"
+  },
+  {
+   "i": 140,
+   "src": "5380dbd2",
+   "pt": "Ah, %s!\nEu queria ouvir sua\nvoz. Que sorriso.{05}{05}{05}"
+  },
+  {
+   "i": 141,
+   "src": "1705989a",
+   "pt": "Certo, no parque.\nEstou indo agora.{05}{05}{05}"
+  },
+  {
+   "i": 142,
+   "src": "7555c3cf",
+   "pt": "George veio me ver.{05}{05}{05}"
+  },
+  {
+   "i": 143,
+   "src": "ea720e01",
+   "pt": "George apareceu{05}{05}{05}"
+  },
+  {
+   "i": 144,
+   "src": "7a534d86",
+   "pt": "Olá, %s{05}{05}{05}"
+  },
+  {
+   "i": 145,
+   "src": "ab4d0539",
+   "pt": "%s,\nsentiu saudade?{05}{05}{05}"
+  },
+  {
+   "i": 146,
+   "src": "8f3e144f",
+   "pt": "Ei, %s,\nvocê está bem.{05}{05}{05}"
+  },
+  {
+   "i": 147,
+   "src": "dde1e398",
+   "pt": "Oi,\nbela %s{05}{05}{05}"
+  },
+  {
+   "i": 148,
+   "src": "9027d83f",
+   "pt": "%s, esse sorriso...\nVocê está feliz em me ver.{05}{05}{05}"
+  },
+  {
+   "i": 149,
+   "src": "8c09edb4",
+   "pt": "Ei, {1B}C9Dona{1B}C1{1B}h0005,\ncomo tem passado?{05}{05}{05}"
+  },
+  {
+   "i": 150,
+   "src": "049fd9ae",
+   "pt": "Ei,\nminha %s,\ncomo vai?{05}{05}{05}"
+  },
+  {
+   "i": 151,
+   "src": "8a29a013",
+   "pt": "Sentiu minha falta,\nnão é? Vai, confessa...{05}{05}{05}"
+  },
+  {
+   "i": 152,
+   "src": "ef0f6348",
+   "pt": "Olá.\nEspero que não mostre esse\nsorriso a outro homem.{05}{05}{05}"
+  },
+  {
+   "i": 153,
+   "src": "a49fe93e",
+   "pt": "Ah, esse vestido,\ncomo imaginei.{05}{05}{05}"
+  },
+  {
+   "i": 154,
+   "src": "706c306d",
+   "pt": "Só vestindo coisas finas\numa mulher cresce.\nLembre-se disso.{05}{05}{05}"
+  },
+  {
+   "i": 155,
+   "src": "0e3999e2",
+   "pt": "Charme subiu 1!{05}{05}{05}"
+  },
+  {
+   "i": 156,
+   "src": "93d6100f",
+   "pt": "Hum.\nSeu gosto não é ruim.{05}{05}{05}"
+  },
+  {
+   "i": 157,
+   "src": "45e31f85",
+   "pt": "Hum, você veste\ncom estilo.\nLeva jeito.{05}{05}{05}"
+  },
+  {
+   "i": 158,
+   "src": "1ef92bfb",
+   "pt": "Bem do meu gosto,\nesse visual. Legal.{05}{05}{05}"
+  },
+  {
+   "i": 159,
+   "src": "0996b22d",
+   "pt": "Hoje você encantaria\nqualquer homem, está\nmaravilhosa.{05}{05}{05}"
+  },
+  {
+   "i": 160,
+   "src": "668ff900",
+   "pt": "Você se conhece bem.\nCai perfeitamente em você.{05}{05}{05}"
+  },
+  {
+   "i": 161,
+   "src": "223a183e",
+   "pt": "Como esperado.\nBelo visual.{05}{05}{05}"
+  },
+  {
+   "i": 162,
+   "src": "b08c3d36",
+   "pt": "Você é demais.\nDeslumbrante.{05}{05}{05}"
+  },
+  {
+   "i": 163,
+   "src": "a46da95a",
+   "pt": "Seu estilo me cativou.\nBelo!{05}{05}{05}"
+  },
+  {
+   "i": 164,
+   "src": "54291331",
+   "pt": "Agora você é rival de\ntodas. Que charme!{05}{05}{05}"
+  },
+  {
+   "i": 165,
+   "src": "580dd4b3",
+   "pt": "Charme subiu 2!{05}{05}{05}"
+  },
+  {
+   "i": 166,
+   "src": "05094e01",
+   "pt": "Ah...\nA {1B}C9tendência{1B}C1{1B}h0243\nte cai muito bem.{05}{05}{05}"
+  },
+  {
+   "i": 167,
+   "src": "0e3999e2",
+   "pt": "Charme subiu 1!{05}{05}{05}"
+  },
+  {
+   "i": 168,
+   "src": "442e5f22",
+   "pt": "Lindo, ar de primavera.\nÉ pra mim?\nSe for, fico encantado.{05}{05}{05}"
+  },
+  {
+   "i": 169,
+   "src": "ae052a8d",
+   "pt": "Moda primaveril, hein?\nFica ótima em você.{05}{05}{05}"
+  },
+  {
+   "i": 170,
+   "src": "dad0d2cc",
+   "pt": "Primaveril e ainda\nmais bela. Apaixonada?\nSe for por mim, que bom.{05}{05}{05}"
+  },
+  {
+   "i": 171,
+   "src": "b56f275e",
+   "pt": "Legal. Seu look de\nprimavera está fofo.{05}{05}{05}"
+  },
+  {
+   "i": 172,
+   "src": "5587a20e",
+   "pt": "Fica bem.\nPrimavera, hein?{05}{05}{05}"
+  },
+  {
+   "i": 173,
+   "src": "eea486fb",
+   "pt": "Moda de primavera é boa.\nSempre com bom gosto.{05}{05}{05}"
+  },
+  {
+   "i": 174,
+   "src": "0e3999e2",
+   "pt": "Charme subiu 1!{05}{05}{05}"
+  },
+  {
+   "i": 175,
+   "src": "823da33d",
+   "pt": "Lindo, ar de verão.\nÉ pra mim?\nSe for, fico encantado.{05}{05}{05}"
+  },
+  {
+   "i": 176,
+   "src": "4a751ea4",
+   "pt": "Moda de verão, hein?\nFica ótima em você.{05}{05}{05}"
+  },
+  {
+   "i": 177,
+   "src": "03813d44",
+   "pt": "Com ar de verão e ainda\nmais bela. Apaixonada?\nSe for por mim, que bom.{05}{05}{05}"
+  },
+  {
+   "i": 178,
+   "src": "e2d207f0",
+   "pt": "Legal.\nSeu look de verão\nestá fofo.{05}{05}{05}"
+  },
+  {
+   "i": 179,
+   "src": "ef100b11",
+   "pt": "Fica bem.\nVerão, hein?{05}{05}{05}"
+  },
+  {
+   "i": 180,
+   "src": "f044fcb5",
+   "pt": "Moda de verão é boa.\nSempre com bom gosto.{05}{05}{05}"
+  },
+  {
+   "i": 181,
+   "src": "0e3999e2",
+   "pt": "Charme subiu 1!{05}{05}{05}"
+  },
+  {
+   "i": 182,
+   "src": "7cfadc50",
+   "pt": "Lindo, ar de outono.\nÉ pra mim?\nSe for, fico encantado.{05}{05}{05}"
+  },
+  {
+   "i": 183,
+   "src": "aef458c1",
+   "pt": "Moda outonal, hein?\nFica ótima em você.{05}{05}{05}"
+  },
+  {
+   "i": 184,
+   "src": "9f703275",
+   "pt": "Outonal e ainda mais\nbela. Apaixonada?\nSe for por mim, que bom.{05}{05}{05}"
+  },
+  {
+   "i": 185,
+   "src": "612c3159",
+   "pt": "Legal.\nSeu look de outono\nestá fofo.{05}{05}{05}"
+  },
+  {
+   "i": 186,
+   "src": "e53b7e61",
+   "pt": "Fica bem.\nOutono, hein?{05}{05}{05}"
+  },
+  {
+   "i": 187,
+   "src": "d6f9543a",
+   "pt": "Moda de outono é boa.\nSempre com bom gosto.{05}{05}{05}"
+  },
+  {
+   "i": 188,
+   "src": "0e3999e2",
+   "pt": "Charme subiu 1!{05}{05}{05}"
+  },
+  {
+   "i": 189,
+   "src": "aed5dfc7",
+   "pt": "Lindo, ar de inverno.\nÉ pra mim?\nSe for, fico encantado.{05}{05}{05}"
+  },
+  {
+   "i": 190,
+   "src": "f7ba38f2",
+   "pt": "Moda invernal, hein?\nFica ótima em você.{05}{05}{05}"
+  },
+  {
+   "i": 191,
+   "src": "165ac651",
+   "pt": "Invernal e ainda mais\nbela. Apaixonada?\nSe for por mim, que bom.{05}{05}{05}"
+  },
+  {
+   "i": 192,
+   "src": "804e1be1",
+   "pt": "Legal.\nSeu look de inverno\nestá fofo.{05}{05}{05}"
+  },
+  {
+   "i": 193,
+   "src": "bb7d2ca6",
+   "pt": "Fica bem.\nInverno, hein?{05}{05}{05}"
+  },
+  {
+   "i": 194,
+   "src": "1687d6cb",
+   "pt": "Moda de inverno é boa.\nSempre com bom gosto.{05}{05}{05}"
+  },
+  {
+   "i": 195,
+   "src": "0e3999e2",
+   "pt": "Charme subiu 1!{05}{05}{05}"
+  },
+  {
+   "i": 196,
+   "src": "576e2527",
+   "pt": "Que cabelo bonito.\nLongo e escuro...\nBem meu tipo.{05}{05}{05}"
+  },
+  {
+   "i": 197,
+   "src": "a1ed0804",
+   "pt": "Descobri o penteado\nfavorito do George.\nDados atualizados.{05}{05}{05}"
+  },
+  {
+   "i": 198,
+   "src": "580dd4b3",
+   "pt": "Charme subiu 2!{05}{05}{05}"
+  },
+  {
+   "i": 199,
+   "src": "64c654f0",
+   "pt": "%s, você fica\nmelhor em algo luxuoso.{05}{05}{05}"
+  },
+  {
+   "i": 200,
+   "src": "5d292adc",
+   "pt": "Casual chic?\nGosto.{05}{05}{05}"
+  },
+  {
+   "i": 201,
+   "src": "cafdcc19",
+   "pt": "Ah,\nPerfeito pra você.{05}{05}{05}"
+  },
+  {
+   "i": 202,
+   "src": "4e278ac2",
+   "pt": "Sério? Fico meio\nintimidada.{05}{05}{05}"
+  },
+  {
+   "i": 203,
+   "src": "5d69fe9b",
+   "pt": "Ah, não! Se quer vencer\nna moda...{05}{05}{05}"
+  },
+  {
+   "i": 204,
+   "src": "128dcecc",
+   "pt": "Use tudo com tanta\nclasse que invejem.\nSeja um exemplo.{05}{05}{05}"
+  },
+  {
+   "i": 205,
+   "src": "b832987b",
+   "pt": "Descobri o estilo\nfavorito do George.\nDados atualizados.{05}{05}{05}"
+  },
+  {
+   "i": 206,
+   "src": "dc937afa",
+   "pt": "Algo chocante aconteceu\nagora. Uma empresa que\nconheço faliu dando lucro.{05}{05}{05}"
+  },
+  {
+   "i": 207,
+   "src": "08af558e",
+   "pt": "Não cobriu os custos\nde um ou dois meses.\nE dava lucro.{05}{05}{05}"
+  },
+  {
+   "i": 208,
+   "src": "7406c0f8",
+   "pt": "Perguntei por que\nela faliu.{05}{05}{05}"
+  },
+  {
+   "i": 209,
+   "src": "72258b46",
+   "pt": "Adivinhe:\n1. Pegou muito emprestado.{05}{05}{05}"
+  },
+  {
+   "i": 210,
+   "src": "15bd8af0",
+   "pt": "2. O dinheiro a receber\nentrou tarde demais.{05}{05}{05}"
+  },
+  {
+   "i": 211,
+   "src": "0ec27edf",
+   "pt": "3. Vendeu produto demais.{05}{05}{05}"
+  },
+  {
+   "i": 212,
+   "src": "5222cae7",
+   "pt": "O que pode causar\numa falência com\nlucro?{05}{05}{05}"
+  },
+  {
+   "i": 213,
+   "src": "10a8954e",
+   "pt": "1. Pegou muito emprestado.{05}{05}{05}"
+  },
+  {
+   "i": 214,
+   "src": "4021522f",
+   "pt": "Não.\nÉ a 2.{05}{05}{05}"
+  },
+  {
+   "i": 215,
+   "src": "7f4ceff0",
+   "pt": "Mesmo com estoque e\nlucro, sem dinheiro\nem caixa...{05}{05}{05}"
+  },
+  {
+   "i": 216,
+   "src": "9e0ae55e",
+   "pt": "Sem poder pagar, faliu...\nQue triste.{05}{05}{05}"
+  },
+  {
+   "i": 217,
+   "src": "474e71ac",
+   "pt": "Sempre cheque seu\n{1B}C9fluxo de caixa{1B}C1{1B}h0056.{05}{05}{05}"
+  },
+  {
+   "i": 218,
+   "src": "24c6784f",
+   "pt": "Seus {1B}C9pagamentos à vista{1B}C1{1B}h0062\nsão seguros, acho.{05}{05}{05}"
+  },
+  {
+   "i": 219,
+   "src": "29adeab4",
+   "pt": "2. O dinheiro a receber\nentrou tarde demais.{05}{05}{05}"
+  },
+  {
+   "i": 220,
+   "src": "185fbd08",
+   "pt": "Certo!{05}{05}{05}"
+  },
+  {
+   "i": 221,
+   "src": "7f4ceff0",
+   "pt": "Mesmo com estoque e\nlucro, sem dinheiro\nem caixa...{05}{05}{05}"
+  },
+  {
+   "i": 222,
+   "src": "9e0ae55e",
+   "pt": "Sem poder pagar, faliu...\nQue triste.{05}{05}{05}"
+  },
+  {
+   "i": 223,
+   "src": "474e71ac",
+   "pt": "Sempre cheque seu\n{1B}C9fluxo de caixa{1B}C1{1B}h0056.{05}{05}{05}"
+  },
+  {
+   "i": 224,
+   "src": "24c6784f",
+   "pt": "Seus {1B}C9pagamentos à vista{1B}C1{1B}h0062\nsão seguros, acho.{05}{05}{05}"
+  },
+  {
+   "i": 225,
+   "src": "9def8dd3",
+   "pt": "Agora, pra %s, que\nacertou: um\npresentinho.{05}{05}{05}"
+  },
+  {
+   "i": 226,
+   "src": "d05a47cc",
+   "pt": "Ganhou óculos de sol\ngrandes (marrom).{05}{05}{05}"
+  },
+  {
+   "i": 227,
+   "src": "be49e8ea",
+   "pt": "Pode usar no\n{1B}C9Armário{1B}C6{1B}h0288 do toalete.{05}{05}{05}"
+  },
+  {
+   "i": 228,
+   "src": "0ec27edf",
+   "pt": "3. Vendeu produto demais.{05}{05}{05}"
+  },
+  {
+   "i": 229,
+   "src": "4021522f",
+   "pt": "Não.\nÉ a 2.{05}{05}{05}"
+  },
+  {
+   "i": 230,
+   "src": "7f4ceff0",
+   "pt": "Mesmo com estoque e\nlucro, sem dinheiro\nem caixa...{05}{05}{05}"
+  },
+  {
+   "i": 231,
+   "src": "9e0ae55e",
+   "pt": "Sem poder pagar, faliu...\nQue triste.{05}{05}{05}"
+  },
+  {
+   "i": 232,
+   "src": "474e71ac",
+   "pt": "Sempre cheque seu\n{1B}C9fluxo de caixa{1B}C1{1B}h0056.{05}{05}{05}"
+  },
+  {
+   "i": 233,
+   "src": "24c6784f",
+   "pt": "Com {1B}C9pagamento à vista{1B}C1{1B}h0062\ncomo o seu, nem me preocupo.{05}{05}{05}"
+  },
+  {
+   "i": 234,
+   "src": "fdfc5574",
+   "pt": "Momentos divertidos marcam\nos {1B}C9fregueses{1B}C1{1B}h0031.{05}{05}{05}"
+  },
+  {
+   "i": 235,
+   "src": "81417b4d",
+   "pt": "Pra ganhar fãs da loja, um\n{1B}C9Floor show{1B}C1{1B}h0249 também é bom.{05}{05}{05}"
+  },
+  {
+   "i": 236,
+   "src": "3b6d6105",
+   "pt": "Mas, em geral, não é coisa\npra usar sempre.{05}{05}{05}"
+  },
+  {
+   "i": 237,
+   "src": "4fc97d4e",
+   "pt": "Com {1B}C9Promoção{1B}C6{1B}h0071,\nagora dá pra escolher o\n{1B}C9Floor show{1B}C6{1B}h0249.{05}{05}{05}"
+  },
+  {
+   "i": 238,
+   "src": "21f838cd",
+   "pt": "O {1B}C9Floor show{1B}C6{1B}h0249 pode\nser feito 1 vez por ano.{05}{05}{05}"
+  },
+  {
+   "i": 239,
+   "src": "25c4d38a",
+   "pt": "Tino subiu 2!{05}{05}{05}"
+  },
+  {
+   "i": 240,
+   "src": "5ddb6fde",
+   "pt": "O que você faz nas\nfolgas?{05}{05}{05}"
+  },
+  {
+   "i": 241,
+   "src": "9b7c55bd",
+   "pt": "Vou mais ver gente.{05}{05}{05}"
+  },
+  {
+   "i": 242,
+   "src": "b2f0a93a",
+   "pt": "Ótimo. Ampliando a rede e\naprendendo com gente variada,\nvocê fica mais atenciosa.{05}{05}{05}"
+  },
+  {
+   "i": 243,
+   "src": "742efdbf",
+   "pt": "Compras ou salão?{05}{05}{05}"
+  },
+  {
+   "i": 244,
+   "src": "04c32ffa",
+   "pt": "Se cuidar também\nrenova você.\nDois coelhos, um golpe!{05}{05}{05}"
+  },
+  {
+   "i": 245,
+   "src": "4d720b7f",
+   "pt": "Adorei falar com o George.{05}{05}{05}"
+  }
+ ]
+}

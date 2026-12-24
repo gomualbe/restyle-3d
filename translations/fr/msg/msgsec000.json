@@ -1,0 +1,20 @@
+{
+ "file": "msgsec000.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "47a09818",
+   "fr": "Sauvegarder ta partie ?{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "68d52e25",
+   "fr": "Pas de sauvegarde.\nTu en es sûre ?{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "f7bd4e21",
+   "fr": "Quitter et revenir\nà l'écran titre ?{05}{05}{05}"
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "file": "msgsec001.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "e707f4c9",
+   "fr": "Début du jeu !\nTest{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "1020be19",
+   "fr": "Un fichier de sauvegarde\ncorrompu a été trouvé.\nIl a été effacé.{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "40756485",
+   "fr": "Les données corrompues\nont été effacées.{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "c2ffa631",
+   "fr": "Réglage des messages\net du son.{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "7b83ea4b",
+   "fr": "Données existantes.\nLes remplacer ?{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "61686f85",
+   "fr": "Sauvegarde...\nN'éteins pas la console\net ne retire pas la carte.{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "f3fca354",
+   "fr": "Sauvegarde système...\nN'éteins pas la console\net ne retire pas la carte.{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "56f34178",
+   "fr": "Création de la sauvegarde...\nN'éteins pas la console\net ne retire pas la carte.{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "0af64902",
+   "fr": "Sauvegardé !{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "21e91b9a",
+   "fr": "Chargement...{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "1aa2e87c",
+   "fr": "Chargé !{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "286f156d",
+   "fr": "Charger cette sauvegarde ?\nC'est bien ça ?{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "2406a572",
+   "fr": "Sauvegarder ?{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "4b698882",
+   "fr": "Création de la\nsauvegarde...{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "ba7d94dc",
+   "fr": "Sauvegarde\ncréée !{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "a13ff3b2",
+   "fr": "Nouveau{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "c94abee4",
+   "fr": "Aucune donnée.{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "bd57e92e",
+   "fr": "Carte retirée.\nOpération annulée.{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "4b155c35",
+   "fr": "Échec du chargement.\nOpération annulée.{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "1b17e976",
+   "fr": "Lecture impossible.\nÉteins la console et\nréinsère la carte.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "55618169",
+   "fr": "Échec de sauvegarde.\nAnnulation...{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "4bd67692",
+   "fr": "Sauvegarde impossible.\nÉteins la console et\nréinsère la carte.{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "df9ab642",
+   "fr": "Entre ton nom{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "4ddc85b7",
+   "fr": "Entre ton prénom{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "b2a4697b",
+   "fr": "Entre un surnom{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "b004bbfb",
+   "fr": "Entre le nom de ta boutique{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "51a8d8f6",
+   "fr": "Choisis la déco de ta boutique.\nLa musique change aussi !{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "7660c474",
+   "fr": "Tu en es sûre ?{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "f24eb7f6",
+   "fr": "Choisis le visage et le teint{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "35d854d3",
+   "fr": "Choisis sourcils et cheveux{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "8aa00b22",
+   "fr": "Choisis les yeux et leur couleur{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "1ac430b6",
+   "fr": "Choisis les lèvres{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "9266f796",
+   "fr": "Choisis le sous-pull{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "7660c474",
+   "fr": "Tu en es sûre ?{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "a3e59333",
+   "fr": "Choisis les sourcils{05}{05}{05}"
+  }
+ ]
+}

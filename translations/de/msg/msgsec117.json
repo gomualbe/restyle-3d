@@ -1,0 +1,1260 @@
+{
+ "file": "msgsec117.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "b145b015",
+   "de": "Ich arbeite überall.{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "f724dbde",
+   "de": "Ich schreibe in Cafes\noder auf Parkbänken.{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "858adc24",
+   "de": "Wow...{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "36719794",
+   "de": "An Sonnentagen bin ich gut\ngelaunt, Ideen kommen\neher als drinnen.{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "1d71fc03",
+   "de": "Heute nicht dran?{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "29fa6daf",
+   "de": "Zeit mit %s regt mich\nan. Gerade will ich mich\nauf dich konzentrieren.{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "13633efc",
+   "de": "Schönes Gespräch\nmit Rick.{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "755ae86d",
+   "de": "Ich wohne im Hotel, ein gutes\nLokal ist gleich nah.{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "e8605495",
+   "de": "Mit Zeit gehe ich gern\nabends was trinken.{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "54398667",
+   "de": "Welches Hotel?{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "da9e81ac",
+   "de": "Es liegt am Meer.\nIch kenne es, ein\ntolles Hotel...{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "cea32846",
+   "de": "Ach, das Obergeschoss...{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "f90e878f",
+   "de": "{1B}C9Geschäftsmann{1B}C1{1B}h0169 George Rogers\nwohnt wohl dort.{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "61d7f463",
+   "de": "Welches Lokal?{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "2514cc59",
+   "de": "Gesang klingt, Bier\nfließt in Strömen...\nDeutsches Lokal: Spitze.{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "d37e5f84",
+   "de": "Merkst du's dir?{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "0262830b",
+   "de": "Ich nehm dich mal mit.{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "13633efc",
+   "de": "Schönes Gespräch\nmit Rick.{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "b250f5b9",
+   "de": "Hier arbeiten viele\nFrauen draußen.{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "d562dfe0",
+   "de": "Neulich, bei einer\nReporterin...{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "d35f6a85",
+   "de": "Manami scheint sich für\ndeinen Laden zu interessieren.{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "328e3a0e",
+   "de": "Eine Ehre.{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "a5609538",
+   "de": "Sie kennt den Laden seit\ndeiner Schwester.{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "97ef82fb",
+   "de": "Jetzt wo du {1B}C9Inhaberin{1B}C1{1B}h0005\nbist, feuert sie dich an.{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "92e13a85",
+   "de": "Warum?{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "716cbab2",
+   "de": "Jung, aber\nmit Potenzial.{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "a82a1851",
+   "de": "Als Journalistin muss man\ndas einfach bemerken.{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "13633efc",
+   "de": "Schönes Gespräch\nmit Rick.{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "b7f70a4a",
+   "de": "Hier gibt es eine gute Ärztin.\nDie {1B}C9Hori-Klinik{1B}C1{1B}h0127 ist kompetent\nund verlässlich, das beruhigt.{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "e0853e7b",
+   "de": "Ab zur Klinik?{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "4cd8cd16",
+   "de": "Haha, ich bin\nkerngesund.{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "5eaf8341",
+   "de": "Ich habe neulich Dr. Hori\ninterviewt.{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "0d9efd2e",
+   "de": "Er nutzt neue OP-Verfahren,\num Patienten zu schonen.\nBewundernswert.{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "43a4b5cd",
+   "de": "Über eine Klinik?{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "2fa2ca4c",
+   "de": "Ja, Dr. Hori soll ein\ntoller Arzt sein.{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "41a79dca",
+   "de": "Ja, Dr. Hori hat viel\nveröffentlicht.{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "82cccb70",
+   "de": "Er lernte US-Spitzenmedizin, und ich\nstellte ihn als Kenner der\n{1B}C9Alternativmedizin{1B}C1{1B}h0138 vor.{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "13633efc",
+   "de": "Schönes Gespräch\nmit Rick.{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "fa93636b",
+   "de": "Hier findet die Award-Feier\nstatt, da ist wohl das\nModeinteresse groß?{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "7ac34152",
+   "de": "Ich höre oft vom\nAward. Auch du fällst\nauf.{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "97d6c383",
+   "de": "Beobachtet, nervös.{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "741b9361",
+   "de": "Ein {1B}C9Modegeschäft{1B}C1{1B}h0019 führen\nbewundern Frauen, doch die\nKonkurrenz ist sicher hart...{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "ab41f4b3",
+   "de": "Seltsam, auch ich sehe\nPotenzial in dir.{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "518eb1d2",
+   "de": "Halt durch!{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "ab153eeb",
+   "de": "Erfülle die\nErwartungen, hol\nden Award.{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "6050f9db",
+   "de": "Oh, wirst du geehrt,\nschreibe ich über dich.{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "ab55c488",
+   "de": "Ich erzähle der Welt von der\ntollen {1B}C9Inhaberin{1B}C1{1B}h0005.{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "e474b2e2",
+   "de": "Von Rick ermutigt,\neine herzliche Zeit.{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "4bcc0547",
+   "de": "Deutsch sehe ich\nnicht aus, was?{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "6022f9ab",
+   "de": "Ein Ahn war\naus Afrika.{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "785398d7",
+   "de": "Meine Eltern in Deutschland\nhelfen auch Afrika.{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "ba9b11c6",
+   "de": "Eltern auch Autoren?{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "9e3edd08",
+   "de": "Zoologen.\nSie schützen\nWildtiere.{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "3619fd37",
+   "de": "Tolle Eltern.{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "436ba973",
+   "de": "Danke. Wegen der Arbeit\nsehe ich sie kaum.{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "7508094e",
+   "de": "Ich hörte Rick zu\nund entspannte.{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "c25a0714",
+   "de": "Ich bin meist auf\nReportagereisen.{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "22d09846",
+   "de": "Kameras waren eins\nmeiner Hobbys, aber...{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "336682db",
+   "de": "Ha, das wurde\nnun auch ein Job.{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "6c983f96",
+   "de": "Zeigst du Fotos?{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "4d7c2fa3",
+   "de": "Klar.\nIch habe eine Sammlung\nvon Afrikabildern.{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "b4b45244",
+   "de": "Der Sonnenaufgang rührt.{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "a1d46863",
+   "de": "Fotografierst du mich?{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "87a08dfd",
+   "de": "Klar!\nIch mache ein tolles\nPorträt von dir.{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "bf67993c",
+   "de": "Okay, lächeln...\nDein schönstes!{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "7508094e",
+   "de": "Ich hörte Rick zu\nund entspannte.{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "e5e8eb81",
+   "de": "Mein Ahn war Deutscher,\ner nahm eine Fürstin.{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "bb60942f",
+   "de": "Doch durch Europas Invasion\nund Zwist starb ihre\nFamilie ganz aus.{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "b0abfb13",
+   "de": "Wir sind von da, wo\nalles begann...{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "d0c9fc56",
+   "de": "Ostafrika, eine arme\ndeutsche Kolonie,{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "5d7deb3c",
+   "de": "seit Generationen helfen\nwir ihm auf viele Art.{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "16b6bac4",
+   "de": "Traurig...{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "80f1a7b3",
+   "de": "Schockiert?{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "02c1d792",
+   "de": "Mein Vater und ich helfen\nAfrika wegen unserer\nHerkunft.{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "f5a54678",
+   "de": "Ich will helfen.{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "516ca250",
+   "de": "Auch beim Vortrag hast du\ndich vor allen gemeldet.{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "b299bfd2",
+   "de": "Danke für\ndeinen Mut.{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "f794fb68",
+   "de": "Neben dem Vortrag zeige ich\neine Fotoschau in der Stadt.\nKomm bitte.{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "8746f9f4",
+   "de": "Vertieft vergesse\nich das Essen.{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "a35be6e7",
+   "de": "Zwei Tage ohne, also\nlass uns zusammen essen.{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "e39010d4",
+   "de": "Deine Arbeit macht dir Spaß,\ndein Lächeln verrät's.\nDu wirkst so lebendig!{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "fc9e24ed",
+   "de": "Noch Studentin, was?\nLern nur weiter, dann\nwird alles gut.{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "20332d3d",
+   "de": "Hol deinen Traum!{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "8156a208",
+   "de": "Eine schöne Zeit\nmit Rick.{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "59743b73",
+   "de": "Du kennst die\nStadt wohl gut.\nZum Beispiel...{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "545290d2",
+   "de": "Im Freizeitpark dort\ndrüben sind die Wasser-\nbahnen beliebt.{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "2cb09f10",
+   "de": "Fährst du mit?{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "1319bbb2",
+   "de": "Weltweit rund um die Uhr\nerreichbar, ganz unregelmäßig.{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "4300f957",
+   "de": "Mein Zimmer halte ich\nnicht gut in Ordnung...{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "5c69d451",
+   "de": "Wenn du mich besuchen willst,\nmüsste ich erst aufräumen.{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "4a2fd7b7",
+   "de": "Schöne Brise.\nBei dir fühle ich\nmich so wohl.{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "554a1c2a",
+   "de": "... Ich brauche dich wohl.{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "e207e9d9",
+   "de": "Gibt's Ärger, fliege\nich instinktiv zum\nOrt.{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "0daed268",
+   "de": "{1B}C9Reporter{1B}C1{1B}h0191 zu sein ist wohl\nmeine Berufung.{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "ff52f2bf",
+   "de": "Ich verbrachte eine ruhige\nZeit mit Rick.{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "4e024da8",
+   "de": "In Japan esse ich mehr\njapanisch, doch die\nManieren sind schwer.{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "c822bbfe",
+   "de": "Stäbchen kann\nich noch nicht.{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "12d58f2b",
+   "de": "Man nimmt es mit links auf\nund wechselt dann in die\nrechte Hand?{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "fa064755",
+   "de": "Hä? Stimmt das?\nMan nimmt doch immer\nbeide Hände...{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "4ec7011c",
+   "de": "Rechts greifen, links\nstützen, dann rechts\nhalten?{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "65e6dc82",
+   "de": "Kennst du die Stäbchen-\nregeln? Dann bring sie\nmir bei?{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "fcb680bb",
+   "de": "Ich zeigte Rick, wie\nman Stäbchen nutzt.{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "8d2be535",
+   "de": "Oh, danke!\nAls Dank...{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "cee02f83",
+   "de": "nimm bitte dieses\nkleine Geschenk.{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "740be57b",
+   "de": "Du erhältst Brille mit\nbreitem Rand (Gelb).{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "be49e8ea",
+   "de": "Tragbar im Waschraum\nbeim {1B}C9Schrank{1B}C6{1B}h0288.{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "a603c679",
+   "de": "Sollte man nicht\nnur die rechte\nHand nutzen?{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "fa064755",
+   "de": "Hä? Stimmt das?\nMan nimmt doch immer\nbeide Hände...{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "b219d379",
+   "de": "Schönes Gespräch mit Rick.{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "1b8df598",
+   "de": "Ich muss zurück an\ndie Arbeit. Bis dann.{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "3adf0460",
+   "de": "Oh, Zeit zu gehen.\nAlso dann...{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "53862926",
+   "de": "Also dann,\ndas war's.{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "c5b1458f",
+   "de": "Bis\nbald.{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "bfd4ba0e",
+   "de": "Es ist spät,\nich bring dich.{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "dae0b8ae",
+   "de": "Ist es nicht Zeit?\nGehen wir heim.{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "d52ecec6",
+   "de": "Sorry, heute Arbeit,\nalso... Sehen wir\nuns wieder?{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "4679ccbe",
+   "de": "War schön heute.\nDanke...\nAlso dann...{05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "4bd8bd23",
+   "de": "Das war's für heute...\nDen Rest erzähle ich\nnächstes Mal.{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "96dc9a18",
+   "de": "Bis bald!{05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "ea2dbb5c",
+   "de": "Wie schade.\nZeit zu gehen.{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "7322a9ec",
+   "de": "Danke für den Spaß...\n%s,\nich bring dich heim.{05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "9167c60c",
+   "de": "... Zeit zu gehen.\nIch freue mich aufs\nWiedersehen.{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "b930291f",
+   "de": "Bring ich dich?{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "87f5fa9a",
+   "de": "... Sorry. Du hast zu\ntun, ich hielt dich\nauf, was?{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "e0c25f1c",
+   "de": "Ich bring dich.{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "09364632",
+   "de": "Ich rief Jin\nam Handy an.{05}{05}{05}"
+  },
+  {
+   "i": 126,
+   "src": "564bc85e",
+   "de": "Ja, Morimiya...\nOh, %s?{05}{05}{05}"
+  },
+  {
+   "i": 127,
+   "src": "76badb19",
+   "de": "Im Park? Schön,\nideales Gehwetter.{05}{05}{05}"
+  },
+  {
+   "i": 128,
+   "src": "b6f8318f",
+   "de": "Oh, %s,\nkommst du?\nGern.{05}{05}{05}"
+  },
+  {
+   "i": 129,
+   "src": "756db631",
+   "de": "%s?\nIch kenne deine Stimme.\nAnruf aus Sehnsucht?{05}{05}{05}"
+  },
+  {
+   "i": 130,
+   "src": "8d364e16",
+   "de": "Verwöhnt, was?\nWarte, ich komme.{05}{05}{05}"
+  },
+  {
+   "i": 131,
+   "src": "9a12ed03",
+   "de": "Ja, Morimiya... %s!\nIn den Park?\nSchön! Komme.{05}{05}{05}"
+  },
+  {
+   "i": 132,
+   "src": "82d5194e",
+   "de": "Jin kam zu mir.{05}{05}{05}"
+  },
+  {
+   "i": 133,
+   "src": "34d607cd",
+   "de": "Jin tauchte auf{05}{05}{05}"
+  },
+  {
+   "i": 134,
+   "src": "d5c238f4",
+   "de": "Hi, hallo.{05}{05}{05}"
+  },
+  {
+   "i": 135,
+   "src": "f848a7ff",
+   "de": "Hey, %s,\ndir geht's gut.{05}{05}{05}"
+  },
+  {
+   "i": 136,
+   "src": "07acfebd",
+   "de": "Sorry fürs Warten!\nIch bin gerannt, gutes\nTraining.{05}{05}{05}"
+  },
+  {
+   "i": 137,
+   "src": "7bf98ba9",
+   "de": "%s, schön, dass du\nanriefst.{05}{05}{05}"
+  },
+  {
+   "i": 138,
+   "src": "d58a0e88",
+   "de": "Hey, %s,\nwie geht's dir?{05}{05}{05}"
+  },
+  {
+   "i": 139,
+   "src": "26c1537c",
+   "de": "Hey, ich wollte\ngerade zu dir.\nSchön!{05}{05}{05}"
+  },
+  {
+   "i": 140,
+   "src": "23f8b1e0",
+   "de": "%s,\ndanke für den Anruf.\nIch freu mich.{05}{05}{05}"
+  },
+  {
+   "i": 141,
+   "src": "e778af4d",
+   "de": "Hey,\ndu hast gute Laune.\nSchön, dich zu sehen.{05}{05}{05}"
+  },
+  {
+   "i": 142,
+   "src": "d7b14754",
+   "de": "Hallo,\nschönes Lächeln!{05}{05}{05}"
+  },
+  {
+   "i": 143,
+   "src": "6031a5ba",
+   "de": "Ah...{05}{05}{05}"
+  },
+  {
+   "i": 144,
+   "src": "b314285a",
+   "de": "Ist das der Ohrring von\nmir? Danke. Du magst ihn\nwirklich, was?{05}{05}{05}"
+  },
+  {
+   "i": 145,
+   "src": "0e3999e2",
+   "de": "Charme steigt um 1!{05}{05}{05}"
+  },
+  {
+   "i": 146,
+   "src": "4f21b68e",
+   "de": "Du wirkst so\ndamenhaft. Gehst du\naus?{05}{05}{05}"
+  },
+  {
+   "i": 147,
+   "src": "29a4c528",
+   "de": "Das Outfit steht dir.{05}{05}{05}"
+  },
+  {
+   "i": 148,
+   "src": "c7a37fcb",
+   "de": "Schöner Look.{05}{05}{05}"
+  },
+  {
+   "i": 149,
+   "src": "ab9b3da8",
+   "de": "Du siehst heute\nso süß aus.{05}{05}{05}"
+  },
+  {
+   "i": 150,
+   "src": "f9769e47",
+   "de": "Der Look ist süß...\nAh, nicht nur er,\ndu auch.{05}{05}{05}"
+  },
+  {
+   "i": 151,
+   "src": "82b67852",
+   "de": "Das Outfit steht dir.\nEs passt zu dir.{05}{05}{05}"
+  },
+  {
+   "i": 152,
+   "src": "6b5b59e0",
+   "de": "Du bist heute so reizend...\nFast schade, dich anderen\nzu zeigen.{05}{05}{05}"
+  },
+  {
+   "i": 153,
+   "src": "2d8242fd",
+   "de": "Ganz meine %s,\ndu siehst heute\ntoll aus.{05}{05}{05}"
+  },
+  {
+   "i": 154,
+   "src": "05a867a1",
+   "de": "Ja, auch heute bist du\nreizend. So süß, ich will\ndich halten.{05}{05}{05}"
+  },
+  {
+   "i": 155,
+   "src": "580dd4b3",
+   "de": "Charme +2!{05}{05}{05}"
+  },
+  {
+   "i": 156,
+   "src": "6702a0d5",
+   "de": "Ein Trendoutfit? Du\nträgst es so süß.{05}{05}{05}"
+  },
+  {
+   "i": 157,
+   "src": "0e3999e2",
+   "de": "Charme steigt um 1!{05}{05}{05}"
+  },
+  {
+   "i": 158,
+   "src": "7105f1d4",
+   "de": "Oh, frühlingshaft\nund schön.{05}{05}{05}"
+  },
+  {
+   "i": 159,
+   "src": "fa59c559",
+   "de": "Auf Frühling aus?\nSteht dir süß.{05}{05}{05}"
+  },
+  {
+   "i": 160,
+   "src": "e232f11c",
+   "de": "Frühlingshaft, fein.\nDu hast Gespür.{05}{05}{05}"
+  },
+  {
+   "i": 161,
+   "src": "8eb2dbfd",
+   "de": "Frühlingslook...\nSchönes Outfit.{05}{05}{05}"
+  },
+  {
+   "i": 162,
+   "src": "5c13b880",
+   "de": "Frühlingslook,\nsteht dir.{05}{05}{05}"
+  },
+  {
+   "i": 163,
+   "src": "d147da20",
+   "de": "Schöner Frühlingslook.{05}{05}{05}"
+  },
+  {
+   "i": 164,
+   "src": "0e3999e2",
+   "de": "Charme steigt um 1!{05}{05}{05}"
+  },
+  {
+   "i": 165,
+   "src": "84813021",
+   "de": "Oh,\nsommerlich, schön.{05}{05}{05}"
+  },
+  {
+   "i": 166,
+   "src": "6892dfa5",
+   "de": "Auf Sommer aus?\nSteht dir süß.{05}{05}{05}"
+  },
+  {
+   "i": 167,
+   "src": "b631efa2",
+   "de": "Sommerlich, fein.\nDu hast Gespür.{05}{05}{05}"
+  },
+  {
+   "i": 168,
+   "src": "2ecfbb4b",
+   "de": "Sommerlook...\nSchönes Outfit.{05}{05}{05}"
+  },
+  {
+   "i": 169,
+   "src": "6acf9d84",
+   "de": "Sommerlook,\nsteht dir.{05}{05}{05}"
+  },
+  {
+   "i": 170,
+   "src": "6933b761",
+   "de": "Schöner Sommerlook.{05}{05}{05}"
+  },
+  {
+   "i": 171,
+   "src": "0e3999e2",
+   "de": "Charme steigt um 1!{05}{05}{05}"
+  },
+  {
+   "i": 172,
+   "src": "1ffa7d6e",
+   "de": "Oh,\nherbstlich, schön.{05}{05}{05}"
+  },
+  {
+   "i": 173,
+   "src": "6922be9f",
+   "de": "Auf Herbst aus?\nSteht dir süß.{05}{05}{05}"
+  },
+  {
+   "i": 174,
+   "src": "69277222",
+   "de": "Herbstlich, fein.\nDu hast Gespür.{05}{05}{05}"
+  },
+  {
+   "i": 175,
+   "src": "873a6829",
+   "de": "Herbstlook...\nSchönes Outfit.{05}{05}{05}"
+  },
+  {
+   "i": 176,
+   "src": "080f36d0",
+   "de": "Herbstlook,\nsteht dir.{05}{05}{05}"
+  },
+  {
+   "i": 177,
+   "src": "d0bef7d2",
+   "de": "Schöner Herbstlook.{05}{05}{05}"
+  },
+  {
+   "i": 178,
+   "src": "0e3999e2",
+   "de": "Charme steigt um 1!{05}{05}{05}"
+  },
+  {
+   "i": 179,
+   "src": "cd3c1ba0",
+   "de": "Oh,\nwinterlich, schön.{05}{05}{05}"
+  },
+  {
+   "i": 180,
+   "src": "e943e693",
+   "de": "Auf Winter aus?\nSteht dir süß.{05}{05}{05}"
+  },
+  {
+   "i": 181,
+   "src": "cc24f1d6",
+   "de": "Winterlich, fein.\nDu hast Gespür.{05}{05}{05}"
+  },
+  {
+   "i": 182,
+   "src": "f224c7f0",
+   "de": "Winterlook...\nSchönes Outfit.{05}{05}{05}"
+  },
+  {
+   "i": 183,
+   "src": "c96fae30",
+   "de": "Winterlook,\nsteht dir.{05}{05}{05}"
+  },
+  {
+   "i": 184,
+   "src": "386697ea",
+   "de": "Schöner Winterlook.{05}{05}{05}"
+  },
+  {
+   "i": 185,
+   "src": "0e3999e2",
+   "de": "Charme steigt um 1!{05}{05}{05}"
+  },
+  {
+   "i": 186,
+   "src": "fad9d73d",
+   "de": "Langes Haar...\nSteht dir toll.{05}{05}{05}"
+  },
+  {
+   "i": 187,
+   "src": "24d13be1",
+   "de": "Jins Lieblingsfrisur erfahren.\nHerrendaten aktualisiert.{05}{05}{05}"
+  },
+  {
+   "i": 188,
+   "src": "580dd4b3",
+   "de": "Charme +2!{05}{05}{05}"
+  },
+  {
+   "i": 189,
+   "src": "e86dfa9f",
+   "de": "%s hat\nStil.{05}{05}{05}"
+  },
+  {
+   "i": 190,
+   "src": "99722d37",
+   "de": "{1B}C9Casual{1B}C1{1B}h0272, {1B}C9Basic{1B}C1{1B}h0278...{05}{05}{05}"
+  },
+  {
+   "i": 191,
+   "src": "35c48808",
+   "de": "Ich style jeden Look\npassend für dich.{05}{05}{05}"
+  },
+  {
+   "i": 192,
+   "src": "add98fcd",
+   "de": "Deine Lieblingskleider?{05}{05}{05}"
+  },
+  {
+   "i": 193,
+   "src": "075f5650",
+   "de": "Ich? Darüber habe ich\nkaum nachgedacht...{05}{05}{05}"
+  },
+  {
+   "i": 194,
+   "src": "34d317ea",
+   "de": "Ein sanfter, edler Stil\nmacht Eindruck.{05}{05}{05}"
+  },
+  {
+   "i": 195,
+   "src": "855a5eeb",
+   "de": "Echt? Danke.{05}{05}{05}"
+  },
+  {
+   "i": 196,
+   "src": "ba5c2338",
+   "de": "Ein {1B}C9femininer{1B}C1{1B}h0212 Stil\nstünde dir sicher\nausgezeichnet...{05}{05}{05}"
+  },
+  {
+   "i": 197,
+   "src": "0c18e5d9",
+   "de": "Als {1B}C9Inhaberin{1B}C1{1B}h0005 freue\nich mich, dass dein\nGeschmack reift.{05}{05}{05}"
+  },
+  {
+   "i": 198,
+   "src": "c23f0f6f",
+   "de": "Jins Lieblingsmode\nerfahren.\nHerrendaten aktualisiert.{05}{05}{05}"
+  },
+  {
+   "i": 199,
+   "src": "9f0c6b41",
+   "de": "Vieles hat sich in letzter\nZeit geändert. {1B}C9Einzelhandel\n{1B}C1{1B}h0149 ist auch hart.{05}{05}{05}"
+  },
+  {
+   "i": 200,
+   "src": "d10381db",
+   "de": "Hersteller verkaufen jetzt direkt\nonline und senken {1B}C9Kosten{1B}C1{1B}h0088,\ndarum sinken auch Preise.{05}{05}{05}"
+  },
+  {
+   "i": 201,
+   "src": "f7b8c708",
+   "de": "Die Preise bleiben tief.\nWeißt du, wie man diese\nLage nennt?{05}{05}{05}"
+  },
+  {
+   "i": 202,
+   "src": "9dff98f4",
+   "de": "Spirale, oder?{05}{05}{05}"
+  },
+  {
+   "i": 203,
+   "src": "cf88de55",
+   "de": "Nein, das heißt\n'spiralförmig'.{05}{05}{05}"
+  },
+  {
+   "i": 204,
+   "src": "48b48a95",
+   "de": "Deflation?{05}{05}{05}"
+  },
+  {
+   "i": 205,
+   "src": "12ba789b",
+   "de": "Typisch für jemanden\nvon der {1B}C9Akademie{1B}C1{1B}h0001.{05}{05}{05}"
+  },
+  {
+   "i": 206,
+   "src": "c0c1d942",
+   "de": "Hier.\nLohn für dein Lernen.{05}{05}{05}"
+  },
+  {
+   "i": 207,
+   "src": "3ebe1785",
+   "de": "Du erhältst Brille mit\nbreitem Rand (Blau).{05}{05}{05}"
+  },
+  {
+   "i": 208,
+   "src": "be49e8ea",
+   "de": "Tragbar im Waschraum\nbeim {1B}C9Schrank{1B}C6{1B}h0288.{05}{05}{05}"
+  },
+  {
+   "i": 209,
+   "src": "ba954dc0",
+   "de": "Inkubation, oder?{05}{05}{05}"
+  },
+  {
+   "i": 210,
+   "src": "c2019722",
+   "de": "Nein. Es kommt von\nWörtern für 'Kultur'\noder 'Brüten'.{05}{05}{05}"
+  },
+  {
+   "i": 211,
+   "src": "bb5252dc",
+   "de": "Im Geschäft heißt das:\nneue Firmen mit Rat\nunterstützen.{05}{05}{05}"
+  },
+  {
+   "i": 212,
+   "src": "c458811d",
+   "de": "Schönes Gespräch mit Jin.{05}{05}{05}"
+  },
+  {
+   "i": 213,
+   "src": "1a25badb",
+   "de": "Den {1B}C9Bedarf{1B}C1{1B}h0261 deiner\nKundinnen früh erkennen.{05}{05}{05}"
+  },
+  {
+   "i": 214,
+   "src": "bf34c804",
+   "de": "Im richtigen Moment\neine 'Messe' machen.{05}{05}{05}"
+  },
+  {
+   "i": 215,
+   "src": "4382dd6a",
+   "de": "Bei {1B}C9Aktion{1B}C6{1B}h0071 kannst\ndu jetzt 'Messe\nveranstalten' wählen.{05}{05}{05}"
+  },
+  {
+   "i": 216,
+   "src": "1e5accde",
+   "de": "Eine 'Messe' geht\neinmal pro Jahr.{05}{05}{05}"
+  },
+  {
+   "i": 217,
+   "src": "25c4d38a",
+   "de": "Klugheit +2!{05}{05}{05}"
+  },
+  {
+   "i": 218,
+   "src": "a3ba76b6",
+   "de": "Oh, %s,\ndarf ich was?{05}{05}{05}"
+  },
+  {
+   "i": 219,
+   "src": "0d124676",
+   "de": "Augen zu.{05}{05}{05}"
+  },
+  {
+   "i": 220,
+   "src": "0202e097",
+   "de": "Hä...? Okay...{05}{05}{05}"
+  },
+  {
+   "i": 221,
+   "src": "e313664a",
+   "de": "Ja, so,\nlangsam...{05}{05}{05}"
+  },
+  {
+   "i": 222,
+   "src": "d0778a89",
+   "de": "Erledigt.\nDa war eine\nWimper am Lid.{05}{05}{05}"
+  },
+  {
+   "i": 223,
+   "src": "b370e1e5",
+   "de": "Nein, hier öffentlich!{05}{05}{05}"
+  },
+  {
+   "i": 224,
+   "src": "a8740afa",
+   "de": "Hä?{05}{05}{05}"
+  },
+  {
+   "i": 225,
+   "src": "db23b224",
+   "de": "... Haha, nein, %s.\nDa ist eine Wimper\nauf deinem Lid.{05}{05}{05}"
+  },
+  {
+   "i": 226,
+   "src": "1e37536d",
+   "de": "... Hast du jetzt\nHerzklopfen?{05}{05}{05}"
+  },
+  {
+   "i": 227,
+   "src": "efc8406c",
+   "de": "Du wirst rot,\nso süß, %s.{05}{05}{05}"
+  },
+  {
+   "i": 228,
+   "src": "6810e63a",
+   "de": "Nicht vor Leuten,\nKüsse müssen warten.{05}{05}{05}"
+  },
+  {
+   "i": 229,
+   "src": "63e6b350",
+   "de": "Das Herzklopfen heben\nwir uns auf.{05}{05}{05}"
+  },
+  {
+   "i": 230,
+   "src": "ff24c55f",
+   "de": "Ich verbrachte eine innige\nZeit mit Jin als Paar.{05}{05}{05}"
+  },
+  {
+   "i": 231,
+   "src": "c96e6d96",
+   "de": "Wenn Zeit ist, wäre eine\nReise mit allen schön.\nWohin magst du?{05}{05}{05}"
+  },
+  {
+   "i": 232,
+   "src": "3e4cece4",
+   "de": "Ins Ausland!{05}{05}{05}"
+  },
+  {
+   "i": 233,
+   "src": "ad0e9345",
+   "de": "Ja, mit Freunden auf\nKreuzfahrt oder im\nSommerresort entspannen.{05}{05}{05}"
+  },
+  {
+   "i": 234,
+   "src": "cf87121a",
+   "de": "Hier: heiße Quelle{05}{05}{05}"
+  },
+  {
+   "i": 235,
+   "src": "a5fafb42",
+   "de": "Morimiyas Zypressenbad in der\nVilla ist toll.\nSechs, sieben passen rein.{05}{05}{05}"
+  },
+  {
+   "i": 236,
+   "src": "f6fd736b",
+   "de": "Alle zusammen in ein\naltes Gasthaus, ja?{05}{05}{05}"
+  },
+  {
+   "i": 237,
+   "src": "15b1bc5d",
+   "de": "Nur wir zwei...{05}{05}{05}"
+  },
+  {
+   "i": 238,
+   "src": "342e0301",
+   "de": "... Echt, %s?\nIch bin so gerührt.{05}{05}{05}"
+  },
+  {
+   "i": 239,
+   "src": "f611cc37",
+   "de": "Aber eine junge Dame\nsollte vor der Ehe so\nwas nicht sagen.{05}{05}{05}"
+  },
+  {
+   "i": 240,
+   "src": "2c1f5aa2",
+   "de": "Ich schwelgte in\nschönen Träumen.{05}{05}{05}"
+  },
+  {
+   "i": 241,
+   "src": "45c2b575",
+   "de": "Schön, hier aufzutanken...\nWie verbringst du die\nfreien Tage, %s?{05}{05}{05}"
+  },
+  {
+   "i": 242,
+   "src": "e39631ee",
+   "de": "Ich trainiere und\nschwitze alles raus.{05}{05}{05}"
+  },
+  {
+   "i": 243,
+   "src": "dd33138c",
+   "de": "Seit dem Job spiele\nich auch Golf.{05}{05}{05}"
+  },
+  {
+   "i": 244,
+   "src": "84d96cf9",
+   "de": "Gesundes Hobby, schön.{05}{05}{05}"
+  },
+  {
+   "i": 245,
+   "src": "28f2e348",
+   "de": "Ich bin gern aktiv.{05}{05}{05}"
+  },
+  {
+   "i": 246,
+   "src": "0574ff44",
+   "de": "Wie wäre Golf\nfür %s? Spielen\nwir eine Runde?{05}{05}{05}"
+  },
+  {
+   "i": 247,
+   "src": "f98dbd2f",
+   "de": "Muskulös, was?{05}{05}{05}"
+  },
+  {
+   "i": 248,
+   "src": "9d738da4",
+   "de": "Schwer, mich im\nAnzug zu sehen?{05}{05}{05}"
+  },
+  {
+   "i": 249,
+   "src": "632520e1",
+   "de": "Sport ist aber ideal\ngegen Stress.{05}{05}{05}"
+  },
+  {
+   "i": 250,
+   "src": "c458811d",
+   "de": "Schönes Gespräch mit Jin.{05}{05}{05}"
+  }
+ ]
+}

@@ -1,0 +1,1375 @@
+{
+ "file": "msgsec105.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "cfbc774d",
+   "de": "Hey Leo, ich hab\nKekse gebacken.\nProbier mal{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "3e17f31a",
+   "de": "Danke!{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "6f7ae4d6",
+   "de": "Sie wirkten froh{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "161986e0",
+   "de": "Oh...%s\nLeo...{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "0b4cfa6c",
+   "de": "Du wirkst so geknickt... was ist?{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "16984dc7",
+   "de": "Ja...\nAlso...{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "00a14f3c",
+   "de": "Leo?{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "c8b12353",
+   "de": "Äh..\n%s{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "825f0c17",
+   "de": "Du weißt das von %s? Leo ist\nheim zur Familie... Der Vater\nist krank geworden...{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "4a8dee2a",
+   "de": "{1B}C9Akademie{1B}C1{1B}h0001 und\nüberall sonst...\nNirgends zu sehen!{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "ddfbf167",
+   "de": "Leo ist heimgefahren.\nDer Vater ist krank,\ndarum musste es sein...{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "24eb039a",
+   "de": "Leo tut es leid, sich\nnicht von %s\nverabschiedet zu haben...{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "1920b5ac",
+   "de": "So traurig...\nWas tu ich nur?{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "5b6a15fb",
+   "de": "Kopf hoch!{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "105bb7d6",
+   "de": "Danke...\nMit %s zu reden\nhat gutgetan{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "b048663b",
+   "de": "Neue Liebe suchen?{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "eb9c93ef",
+   "de": "Ja... stimmt...{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "fa16ff0f",
+   "de": "{1B}C9Aus den Augen, aus'm Sinn{1B}C1{1B}h0279.\nBald eine neue Liebe suchen{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "04ebd3e3",
+   "de": "Ciao,\n%s!{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "4d49d7ab",
+   "de": "Oh, hey %s!\nSchön, dich hier\nzu treffen!{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "b040a4d2",
+   "de": "Ich würd gern quatschen,\naber hab's eilig...\nBis bald!{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "b55e6255",
+   "de": "Nach dem Abschied von Leo\nhörte ich Naomi und Chie\ntuscheln{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "fd3faf37",
+   "de": "Hey, Leo spielt wohl beim\nBasketball gegen die\n{1B}C9Newstar-Akademie{1B}C1{1B}h0040 mit{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "365f9c7e",
+   "de": "Hä?\nLeo ist doch nicht\nim Team, oder?{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "b43ca2ef",
+   "de": "Aber Leo soll richtig gut\nBasketball spielen!{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "cb05aab7",
+   "de": "Als Joker, um die {1B}C9Newstar-Akademie{1B}C1{1B}h0040\nzu schlagen!\n{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "26ccf406",
+   "de": "Ich muss Leo heute\nbeim Training sehen!{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "d2287ed9",
+   "de": "Oh, Naomi, darum sind\ndeine Wimpern so dicht!\nSind die Augen groß?!{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "b8bd6ce3",
+   "de": "Nicht nur Wimpern,\nauch die Haare!{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "7257fec5",
+   "de": "...Das habe ich\nmitgehört{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "6a146d61",
+   "de": "Hey %s.\nZum Kurs?\nViel Glück uns{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "5a18e8d7",
+   "de": "Als Leo weg war,\nkam Naomi{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "13711eb5",
+   "de": "%s, Leo ist so toll!{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "c6dc36a7",
+   "de": "In Mittel- und Oberschule\nberühmt als Dreipunkt-\nSchütze{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "73e87a13",
+   "de": "Ich hab's online\ngefunden!{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "84862d83",
+   "de": "Echt?{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "77120db7",
+   "de": "Echt!{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "cff6ca27",
+   "de": "Leos Würfe schlagen endlich die\n{1B}C9Newstar-Akademie{1B}C1{1B}h0040, die immer\ngewinnt, und wischen das Grinsen weg{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "db126623",
+   "de": "Die Älteren sind heiß{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "ee006886",
+   "de": "Wow! Typisch Leo{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "78435eab",
+   "de": "Damals das Ass, heißt es.\nUnsere {1B}C9Akademie{1B}C1{1B}h0001 ist im\nSport hoffnungslos{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "f63d38de",
+   "de": "Leo ist einfach\nzu cool!{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "b8ee9221",
+   "de": "So schön, dass Leo wieder\nan der {1B}C9Akademie{1B}C1{1B}h0001 ist!{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "8212b1da",
+   "de": "Hey, klau mir\nnicht meinen Leo,\n%s!{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "65ffc0b0",
+   "de": "Wow, Leo!\nDas Trikot sieht so cool aus!\nSteht dir!{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "8c8648c5",
+   "de": "Noch ein Spiel\nfür dich?{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "a0ccab37",
+   "de": "Ja, wie nervig.\nEwig nicht gespielt, aber\ndie Älteren haben gebettelt{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "f1527f1b",
+   "de": "Uff, Hunger{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "51f3fc32",
+   "de": "Ich lad ein!\nLos!\n%s nicht{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "7f31802f",
+   "de": "Schon gut.\nEin Senior\nlädt mich ein{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "1886a316",
+   "de": "Grr...\nMorgen lad ich ein{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "ef7f6372",
+   "de": "Schade.\nMorgen mittag\nkeine Zeit. Ciao!{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "9c38326d",
+   "de": "Och...{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "2f0ded2d",
+   "de": "Leo geht mir doch\nnicht aus dem Weg?\n%s{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "678833a7",
+   "de": "Leo und {1B}C9Shinji{1B}C6{1B}h0059\nreden wohl miteinander{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "2394dd87",
+   "de": "Yo! Leo, hör zu!\nBeim letzten Test lag\nich mit Raten goldrichtig{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "392ed8be",
+   "de": "Die Älteren vom Team haben\nmich gedrillt. Alles auf den\nletzten Drücker, aber gerettet{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "ea3e7fde",
+   "de": "Lief's bei dir auch?{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "c26317f0",
+   "de": "Irgendwie...\nAber zieh mich nicht ins\nBasketballteam{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "12feed31",
+   "de": "Gerade, wo alles gut\nzu laufen beginnt{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "67ce2ecc",
+   "de": "Alles? Auch\ndie Freundin?{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "acd933ba",
+   "de": "Hast es gut, du bist\nbeliebt. Ich krieg\nnur Sportverein!{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "2af57b4e",
+   "de": "Du, die Band will,\ndass ich singe{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "c7741590",
+   "de": "Aber sieht mich ein\nSenior vom Basketball\nsingen... Katastrophe...{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "ee47c2db",
+   "de": "So richtig dagegen\nbist du wohl nicht...{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "a21181d4",
+   "de": "Sänger in der Band?\nDas zieht Mädels an.\n{1B}C9Shinji{1B}C1{1B}h0059, tolle Stimme{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "64abf9c5",
+   "de": "Findest du auch?\nIch will's echt tun{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "bc8bf4e8",
+   "de": "Das nächste Teamspiel\ngewinnen und in der\nBand singen? Jackpot!{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "6e74ab18",
+   "de": "Also Leo, du kommst\nnatürlich auch zum\nnächsten Spiel!{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "456c2d8e",
+   "de": "Schon wieder... Hausaufgabe?\nSieh der Realität ins Auge.\nDu fällst durch, {1B}C9Shinji{1B}C1{1B}h0059{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "4afcc516",
+   "de": "Realität, hm.\nWer braucht die{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "5f7bf223",
+   "de": "Denk ich an Mr.\nFlemings Miene,\nschaudert's mich{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "65d03c29",
+   "de": "Lern, dann wirkt\ner wie ein Gott.\nDummkopf{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "bb45c99c",
+   "de": "...Ich bin da auch\nnicht gerade gut...{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "8081fdb0",
+   "de": "Oh, Chefin!\nHör mal!{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "a4d39685",
+   "de": "Dieser Yves kommt zum\nFotoshooting!{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "b4b989ab",
+   "de": "Supermodel Yves Odier!\nSo ein hübscher Junge!{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "71849ed2",
+   "de": "Ich darf zuschauen.\nKommst du mit?{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "494c2d00",
+   "de": "Sag, du bist in der\nModebranche, dann\ndarfst du auch rein!{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "3b18608b",
+   "de": "Komm, los!\nSo eine Chance kommt nie wieder{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "3edde289",
+   "de": "Ja!{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "69bbdd33",
+   "de": "Endlich\nYves sehen{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "65dd3b2a",
+   "de": "Ich passe...{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "f0815e09",
+   "de": "Was!? Was sagst du da!\nDas wirst du bereuen!\nKomm mit{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "c9404a3a",
+   "de": "Mika überredete mich,\njetzt geht's ins\nFotostudio{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "d85e9469",
+   "de": "Dann los!{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "cd45e38d",
+   "de": "Yves dreht gerade\nin Studio 2{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "cd45e38d",
+   "de": "Yves dreht gerade\nin Studio 2{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "84b3cc0e",
+   "de": "Gehen wir{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "ee8f4fd7",
+   "de": "Mika und ich eilten\nins Fotostudio{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "d7a029ec",
+   "de": "Kopf hoch. Blick schräg\nnach unten. Ja, hoch.\nNach vorn, Augen hierher{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "18e82757",
+   "de": "Gib mir dein Telefon.\nDas knipst besser{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "306e4550",
+   "de": "Ja, Hände höher!\nSuper, Yves!\nPause~{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "9ff75d99",
+   "de": "Besucher, bitte durch\ndie Tür hinten links{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "c35443b5",
+   "de": "Oh nein\nUm fünf hab ich ein Meeting\nSorry, ich muss los{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "3d12c1d8",
+   "de": "So cool! Yves und ich\nhatten Blickkontakt...\nKopf leer{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "7e52ae84",
+   "de": "Die gelben Antworten\nändern dein Liebesglück{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "167295e4",
+   "de": "Oh nein!\nDas Telefon liegt\nauf dem Tisch{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "64b9b051",
+   "de": "Telefon ist Werkzeug!\nSofort holen\n{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "e336ca23",
+   "de": "Sorry, ich kann nicht mit,\nich muss zur Arbeit.\nDank dir später{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "6dae544b",
+   "de": "Wie lästig...\nBringst du mich\nheim?{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "e7fdfda3",
+   "de": "Mika rief im Studio an\nund gab ihre Nummer\n{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "b1aa6f8e",
+   "de": "Tut mir so leid.\nIch lad dich ein{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "d5fc5de3",
+   "de": "Das Telefon kam doch\nheil zurück...{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "f3def243",
+   "de": "Hättest du es gleich\ngeholt, wäre es vielleicht\nzu einer Begegnung gekommen{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "346a1986",
+   "de": "Liebesglück vorbei{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "5dba38d9",
+   "de": "So nervig!{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "f036f791",
+   "de": "Du hörst Stimmen{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "3d9cddfd",
+   "de": "Ich sagte doch: Lasst\nsolche Leute nicht\naufs Set{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "6daa4d0c",
+   "de": "Yves hatte dein Telefon...\nDu sprachst ihn an{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "1ea3310f",
+   "de": "Deins?{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "820c842f",
+   "de": "\"Ich hab nichts gehört.\"\nVersprichst du das,\nkriegst du es zurück{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "8a2ea624",
+   "de": "Du nicktest und\nnahmst dein Telefon{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "ef8776dc",
+   "de": "Und deine Nummer hab ich\njetzt. Halt Wort,\n{1B}C9s'il vous plait{1B}C1{1B}h0110?{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "b3d96082",
+   "de": "Zitternd sah ich ins\nTelefon.{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "5a0c17cf",
+   "de": "Als Bildschirm nun\nYves' schönstes\nLächeln!{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "4ff0dc05",
+   "de": "Sogar ein Zwinkern{05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "6897c4b5",
+   "de": "Naomi und Chie\ntuscheln wohl{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "b0583b02",
+   "de": "Yves ist so hübsch!\nDieses süße Lächeln~\nIch kauf jedes Heft!{05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "8cbe72f8",
+   "de": "Man sagt, er macht\nmanchmal Shootings\nin Studios hier{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "d96391c6",
+   "de": "Die Security ist neuerdings\nstreng, und Besucher sind\njetzt verboten{05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "89b5088f",
+   "de": "Hä, echt?\nWas war denn?{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "fbb74044",
+   "de": "Nach dieser Geschichte\nsah ich still aufs Telefon{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "0662a94d",
+   "de": "Ein Engelslächeln ist\nnoch immer da...{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "47b6471b",
+   "de": "Das Telefon klingelt!{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "b089ed95",
+   "de": "{1B}C9Bonjour{1B}C1{1B}h0111,\nweißt du, wer ich bin?\nHier Yves Odier{05}{05}{05}"
+  },
+  {
+   "i": 126,
+   "src": "9a63a33d",
+   "de": "Ich wollte wissen, wie es\num dein Versprechen steht{05}{05}{05}"
+  },
+  {
+   "i": 127,
+   "src": "51d62739",
+   "de": "Gehen wir\nessen? Ja?{05}{05}{05}"
+  },
+  {
+   "i": 128,
+   "src": "56e6826e",
+   "de": "Schwesterherz!{05}{05}{05}"
+  },
+  {
+   "i": 129,
+   "src": "b5f90b7d",
+   "de": "Hab's von der\nStylistin{05}{05}{05}"
+  },
+  {
+   "i": 130,
+   "src": "e60d897f",
+   "de": "Du bist ja eine richtige\nGeschäftsfrau!{05}{05}{05}"
+  },
+  {
+   "i": 131,
+   "src": "3abd857d",
+   "de": "Ich hatte ein schönes\nDinner mit dem\nmunteren Yves{05}{05}{05}"
+  },
+  {
+   "i": 132,
+   "src": "f2cba3e9",
+   "de": "Du hast Wort gehalten,\nhier ein Geschenk!\nLos, mach auf{05}{05}{05}"
+  },
+  {
+   "i": 133,
+   "src": "ecd7251e",
+   "de": "Yves gab mir eine\nkleine Schachtel{05}{05}{05}"
+  },
+  {
+   "i": 134,
+   "src": "effb6c81",
+   "de": "Auf sein Drängen\nöffnete ich sie--{05}{05}{05}"
+  },
+  {
+   "i": 136,
+   "src": "34438ee6",
+   "de": "Haha...{05}{05}{05}"
+  },
+  {
+   "i": 137,
+   "src": "0aeaa3ea",
+   "de": "Eine Kobra als Springteufel...{05}{05}{05}"
+  },
+  {
+   "i": 138,
+   "src": "1f3453f3",
+   "de": "Ich war viel erschrockener,\nals du mich damals belauscht\nhast! Finde ich{05}{05}{05}"
+  },
+  {
+   "i": 139,
+   "src": "b1bf61da",
+   "de": "Als Dank fürs Erschrecken\ngeht das auf mich{05}{05}{05}"
+  },
+  {
+   "i": 140,
+   "src": "fe8a53a0",
+   "de": "Schönes Essen mit\ndem munteren Yves{05}{05}{05}"
+  },
+  {
+   "i": 141,
+   "src": "2449a345",
+   "de": "Nachricht da!{05}{05}{05}"
+  },
+  {
+   "i": 142,
+   "src": "ff3ee1df",
+   "de": "\"Danke für heute.\nEs war toll, dich und\ndeine Schwester zu treffen!\"{05}{05}{05}"
+  },
+  {
+   "i": 143,
+   "src": "bd7ff6d5",
+   "de": "\"Dein Gesicht...\nhihihi ()\nso süß!\"{05}{05}{05}"
+  },
+  {
+   "i": 144,
+   "src": "94912416",
+   "de": "\"Vor lauter Spaß\nvergaß ich's\"{05}{05}{05}"
+  },
+  {
+   "i": 145,
+   "src": "3bf5802c",
+   "de": "\"Ehrlich, wenn jemand beim\nShooting kreischt, kann ich\nmich nicht konzentrieren.\"{05}{05}{05}"
+  },
+  {
+   "i": 146,
+   "src": "d59718bf",
+   "de": "\"Ich wirke locker, aber ich\nachte auf jede Pose.\nStörungen sind also übel!\"{05}{05}{05}"
+  },
+  {
+   "i": 147,
+   "src": "cecfea80",
+   "de": "\"Bis bald!\"{05}{05}{05}"
+  },
+  {
+   "i": 148,
+   "src": "d7957815",
+   "de": "Du kennst jetzt Yves!\nHerrendaten aktualisiert{05}{05}{05}"
+  },
+  {
+   "i": 149,
+   "src": "feb7427e",
+   "de": "Telefon klingelt{05}{05}{05}"
+  },
+  {
+   "i": 150,
+   "src": "c20041d5",
+   "de": "{1B}C9Bonjour!{1B}C1{1B}h0111,\nich bin's, Yves Odier{05}{05}{05}"
+  },
+  {
+   "i": 151,
+   "src": "90b9e06d",
+   "de": "{1B}C9Comment ca va{1B}C1{1B}h0017?{05}{05}{05}"
+  },
+  {
+   "i": 152,
+   "src": "09a766e6",
+   "de": "Essen wir was?\nIch warte im\nCafe am Meer.{05}{05}{05}"
+  },
+  {
+   "i": 153,
+   "src": "a8295833",
+   "de": "Hi, schön\ndich zu sehen{05}{05}{05}"
+  },
+  {
+   "i": 154,
+   "src": "49fecaf6",
+   "de": "Oh, %s! Hallo,\nihr seid befreundet?{05}{05}{05}"
+  },
+  {
+   "i": 155,
+   "src": "c57a1734",
+   "de": "Was für ein Zufall!\nDich hier zu treffen.\nDu siehst toll aus!{05}{05}{05}"
+  },
+  {
+   "i": 156,
+   "src": "97ca70f4",
+   "de": "Na, lasst\neuch Zeit.{05}{05}{05}"
+  },
+  {
+   "i": 157,
+   "src": "074a49dc",
+   "de": "Hey, warum seid ihr\nzwei so vertraut?{05}{05}{05}"
+  },
+  {
+   "i": 158,
+   "src": "e01655d0",
+   "de": "Ich bin müde, ich geh.\n{1B}C9A bientot{1B}C1{1B}h0126!{05}{05}{05}"
+  },
+  {
+   "i": 159,
+   "src": "e617c1d1",
+   "de": "Yves stand plötzlich\nauf und ging allein{05}{05}{05}"
+  },
+  {
+   "i": 160,
+   "src": "feb7427e",
+   "de": "Das Telefon klingelt{05}{05}{05}"
+  },
+  {
+   "i": 161,
+   "src": "48c1f084",
+   "de": "Hey, Schwesterherz!{05}{05}{05}"
+  },
+  {
+   "i": 162,
+   "src": "aa9b8083",
+   "de": "Lust was zu machen?\nTreffen im Park.\nOkay?{05}{05}{05}"
+  },
+  {
+   "i": 163,
+   "src": "eb94f3e9",
+   "de": "Kommt eine\nInitiale,\nin den Park{05}{05}{05}"
+  },
+  {
+   "i": 164,
+   "src": "39834bca",
+   "de": "Du, schauen wir\nheute ein Stück?{05}{05}{05}"
+  },
+  {
+   "i": 165,
+   "src": "5eefe863",
+   "de": "Meine\nLieblinge{05}{05}{05}"
+  },
+  {
+   "i": 166,
+   "src": "1791ea1e",
+   "de": "Eine große Liebesgeschichte.\nYves war sichtlich\nsehr bewegt.{05}{05}{05}"
+  },
+  {
+   "i": 167,
+   "src": "1eba85c7",
+   "de": "Danke, dass du immer\nmitkommst.\nHier, das ist für dich.{05}{05}{05}"
+  },
+  {
+   "i": 168,
+   "src": "56399f91",
+   "de": "Yves sagte das und hielt\nmir ein Schächtelchen hin.{05}{05}{05}"
+  },
+  {
+   "i": 169,
+   "src": "8e6b2ff4",
+   "de": "Keine Sorge, der\nTrick ist durch{05}{05}{05}"
+  },
+  {
+   "i": 170,
+   "src": "265d6cd2",
+   "de": "In der Schachtel\nlag ein hübsches\nParfümfläschchen.{05}{05}{05}"
+  },
+  {
+   "i": 171,
+   "src": "e16c3121",
+   "de": "\"{1B}C9Je reviens{1B}C1{1B}h0013\"\nein Duft wie für dich{05}{05}{05}"
+  },
+  {
+   "i": 172,
+   "src": "52ae78bc",
+   "de": "Das heißt \"Wiedersehen\".\nBitte nimm es.{05}{05}{05}"
+  },
+  {
+   "i": 173,
+   "src": "cc8e2ccb",
+   "de": "Du, der hübsche Typ,\nder dich im Cafe\nangebaggert hat?{05}{05}{05}"
+  },
+  {
+   "i": 174,
+   "src": "7e52ae84",
+   "de": "Die gelben Antworten\nändern dein Schicksal.{05}{05}{05}"
+  },
+  {
+   "i": 175,
+   "src": "e0f420cc",
+   "de": "Dein Typ?{05}{05}{05}"
+  },
+  {
+   "i": 176,
+   "src": "8ff1b869",
+   "de": "Ja!\nAkira ist mein\nganzer Stolz.{05}{05}{05}"
+  },
+  {
+   "i": 177,
+   "src": "f3ff8552",
+   "de": "Wa... Sorry,\nich geh besser...\nBis dann.{05}{05}{05}"
+  },
+  {
+   "i": 178,
+   "src": "bdc7973b",
+   "de": "Euer Band hat einen Riss{05}{05}{05}"
+  },
+  {
+   "i": 179,
+   "src": "4e04089d",
+   "de": "Yves ging allein\nnach Hause.{05}{05}{05}"
+  },
+  {
+   "i": 180,
+   "src": "10856613",
+   "de": "Nein, so ist es\nnicht! Du verstehst\ndas falsch...{05}{05}{05}"
+  },
+  {
+   "i": 181,
+   "src": "47fada4f",
+   "de": "Ich wusste, was faul war.\nDer wirkte nicht wie\nein Freund{05}{05}{05}"
+  },
+  {
+   "i": 182,
+   "src": "4d1a9976",
+   "de": "Ein lockerer Typ oder\nein Jüngerer passt\nzu mir{05}{05}{05}"
+  },
+  {
+   "i": 183,
+   "src": "f87342dc",
+   "de": "Yves erzählte mir, wie gern\ner Theater spielt{05}{05}{05}"
+  },
+  {
+   "i": 184,
+   "src": "4c57b95b",
+   "de": "Du, hör mal.\nIrgendwann werde ich Schauspieler{05}{05}{05}"
+  },
+  {
+   "i": 185,
+   "src": "be732133",
+   "de": "Darum nehme ich Unterricht{05}{05}{05}"
+  },
+  {
+   "i": 186,
+   "src": "8ce83379",
+   "de": "Mama sagt, Schauspieler\nleben viele Leben,\nund das ist wunderbar{05}{05}{05}"
+  },
+  {
+   "i": 187,
+   "src": "4cf3dfd6",
+   "de": "Schauspielerin!{05}{05}{05}"
+  },
+  {
+   "i": 188,
+   "src": "91403e66",
+   "de": "Ich will modeln\nund schauspielern--{05}{05}{05}"
+  },
+  {
+   "i": 189,
+   "src": "73b70c0a",
+   "de": "Er sagte es verträumt und\nsprach Zeilen aus dem\nStück von eben{05}{05}{05}"
+  },
+  {
+   "i": 190,
+   "src": "598d55d9",
+   "de": "Ich fürchte den Tod nicht.\nDoch ein Leben ohne dich\nhätte keinen Sinn...{05}{05}{05}"
+  },
+  {
+   "i": 191,
+   "src": "9a378119",
+   "de": "Hihi...\nSolche Rollen will ich\nirgendwann spielen{05}{05}{05}"
+  },
+  {
+   "i": 192,
+   "src": "efa3d75d",
+   "de": "Ach, mein Lehrer sagt, für\neine Liebesszene hilft\nechte Erfahrung am meisten{05}{05}{05}"
+  },
+  {
+   "i": 193,
+   "src": "aca27be5",
+   "de": "Also, du...\nDarf ich mich verlieben?{05}{05}{05}"
+  },
+  {
+   "i": 194,
+   "src": "aac95448",
+   "de": "Echt?{05}{05}{05}"
+  },
+  {
+   "i": 195,
+   "src": "c4b10b32",
+   "de": "Ja!\nAber sagst du wirklich\nso leicht zu?{05}{05}{05}"
+  },
+  {
+   "i": 196,
+   "src": "c3330233",
+   "de": "Du verfällst noch\nmeinem Charme...\nHihihi...{05}{05}{05}"
+  },
+  {
+   "i": 197,
+   "src": "110674cd",
+   "de": "Ich will das nicht\nnur für eine\nProbe...{05}{05}{05}"
+  },
+  {
+   "i": 198,
+   "src": "af6a01f1",
+   "de": "Hihi...\nStimmt.\nAber pass auf!{05}{05}{05}"
+  },
+  {
+   "i": 199,
+   "src": "1e6d972e",
+   "de": "Du verliebst dich\nganz sicher in mich!{05}{05}{05}"
+  },
+  {
+   "i": 200,
+   "src": "ead30ee1",
+   "de": "Du, hör mal.\nIrgendwann werde ich Schauspieler{05}{05}{05}"
+  },
+  {
+   "i": 201,
+   "src": "020335aa",
+   "de": "Darum übe ich\nimmer{05}{05}{05}"
+  },
+  {
+   "i": 202,
+   "src": "8ce83379",
+   "de": "Mama sagt, als\nSchauspieler lebt man\nviele Leben{05}{05}{05}"
+  },
+  {
+   "i": 203,
+   "src": "4cf3dfd6",
+   "de": "Schauspielerin!{05}{05}{05}"
+  },
+  {
+   "i": 204,
+   "src": "9a5dff2c",
+   "de": "Plötzlich war Naomi da{05}{05}{05}"
+  },
+  {
+   "i": 205,
+   "src": "767d7292",
+   "de": "%s!\nW-wieso bist du\nmit Yves hier?{05}{05}{05}"
+  },
+  {
+   "i": 206,
+   "src": "1bb11e77",
+   "de": "Ich bin dein Riesenfan.\nIch bin Naomi,\nihre beste Freundin{05}{05}{05}"
+  },
+  {
+   "i": 207,
+   "src": "62262683",
+   "de": "Ein Autogramm!{05}{05}{05}"
+  },
+  {
+   "i": 208,
+   "src": "dd2b45cc",
+   "de": "Warum hast du nie gesagt,\ndass du Yves kennst?\nDu Geizhals!{05}{05}{05}"
+  },
+  {
+   "i": 209,
+   "src": "f64ac7f9",
+   "de": "Beste Freundin?\nFreut mich.\nNur ein Autogramm?{05}{05}{05}"
+  },
+  {
+   "i": 210,
+   "src": "c9c7e8ea",
+   "de": "Schreibst du auch\netwas für\nmich, Naomi?{05}{05}{05}"
+  },
+  {
+   "i": 211,
+   "src": "f95fe135",
+   "de": "Das hüte ich\nfür immer{05}{05}{05}"
+  },
+  {
+   "i": 212,
+   "src": "7273d943",
+   "de": "Klar, aber dafür\nerzählst du mir viel\nvon ihr, okay?{05}{05}{05}"
+  },
+  {
+   "i": 213,
+   "src": "df6b51c7",
+   "de": "Natürlich.\nJederzeit, überall,\nich komme{05}{05}{05}"
+  },
+  {
+   "i": 214,
+   "src": "d31812d4",
+   "de": "Blondes Haar, irre!\nEchtes Blond hab ich\nnie so nah gesehen{05}{05}{05}"
+  },
+  {
+   "i": 215,
+   "src": "f42c23e3",
+   "de": "Naomi war selig, und\nwir drei hatten eine\ntolle Zeit{05}{05}{05}"
+  },
+  {
+   "i": 216,
+   "src": "feb7427e",
+   "de": "Telefon klingelt{05}{05}{05}"
+  },
+  {
+   "i": 217,
+   "src": "182ff455",
+   "de": "Kommst du in den Park?\nNachts ist es dort\nromantisch, oder?{05}{05}{05}"
+  },
+  {
+   "i": 218,
+   "src": "007ce0c5",
+   "de": "Uff...{05}{05}{05}"
+  },
+  {
+   "i": 219,
+   "src": "46543aa4",
+   "de": "Yves kippt um!{05}{05}{05}"
+  },
+  {
+   "i": 220,
+   "src": "d37892af",
+   "de": "Ich eilte hin und\nhalf Yves auf{05}{05}{05}"
+  },
+  {
+   "i": 221,
+   "src": "8f181ba6",
+   "de": "Ah...{05}{05}{05}"
+  },
+  {
+   "i": 222,
+   "src": "c9135d42",
+   "de": "Schwester...\nDu wieder{05}{05}{05}"
+  },
+  {
+   "i": 223,
+   "src": "2d50cf07",
+   "de": "Weil ich dich nicht ganz für\nmich haben kann... denke ich,\nich will sterben{05}{05}{05}"
+  },
+  {
+   "i": 224,
+   "src": "6777711e",
+   "de": "Völlig erschöpft sah mir\nYves tief in die Augen\nund flüsterte{05}{05}{05}"
+  },
+  {
+   "i": 225,
+   "src": "ee74df6d",
+   "de": "Ist Liebe ewig?{05}{05}{05}"
+  },
+  {
+   "i": 226,
+   "src": "f08ca1a9",
+   "de": "In Yves' Augen\nverloren, nickte\nich{05}{05}{05}"
+  },
+  {
+   "i": 227,
+   "src": "3368ce49",
+   "de": "Dann gib dich mir hin...{05}{05}{05}"
+  },
+  {
+   "i": 228,
+   "src": "cd567117",
+   "de": "Damit hat Yves\nplötzlich...{05}{05}{05}"
+  },
+  {
+   "i": 230,
+   "src": "2118f2f2",
+   "de": "nach meinem Hals geschnappt!{05}{05}{05}"
+  },
+  {
+   "i": 232,
+   "src": "70923f0a",
+   "de": "Hahahaha...{05}{05}{05}"
+  },
+  {
+   "i": 233,
+   "src": "47ddd2ba",
+   "de": "Nur eine Probe{05}{05}{05}"
+  },
+  {
+   "i": 234,
+   "src": "63a94ef9",
+   "de": "Hör mal!\nIch habe bei meiner\nTraumtruppe vorgesprochen...{05}{05}{05}"
+  },
+  {
+   "i": 235,
+   "src": "478d14a9",
+   "de": "Und ich hab die Hauptrolle!{05}{05}{05}"
+  },
+  {
+   "i": 236,
+   "src": "f1501a1e",
+   "de": "Ein Vampir-\nErbe, der\nMenschen liebt{05}{05}{05}"
+  },
+  {
+   "i": 237,
+   "src": "dea25623",
+   "de": "Süße, du hast auf meinem\nHerzen eine Spur gelassen,\ndie nie verblasst{05}{05}{05}"
+  },
+  {
+   "i": 238,
+   "src": "adce91f3",
+   "de": "Mein Herz gehört nur dir.\nIch will dich ganz\nzu mein machen...{05}{05}{05}"
+  },
+  {
+   "i": 239,
+   "src": "853e699c",
+   "de": "Na?\nIn Stimmung?{05}{05}{05}"
+  },
+  {
+   "i": 240,
+   "src": "6ff186b4",
+   "de": "Hmm...{05}{05}{05}"
+  },
+  {
+   "i": 241,
+   "src": "33a0ffdf",
+   "de": "Ich hätte früher\nvorsprechen sollen...{05}{05}{05}"
+  },
+  {
+   "i": 242,
+   "src": "24a0c5b1",
+   "de": "Yves sprach so froh vom\nSpielen. Die Zeit bemerkten\nwir zwei kaum...{05}{05}{05}"
+  },
+  {
+   "i": 243,
+   "src": "3b913daa",
+   "de": "%s...\nAuf Yves' Fanseite\ngibt's Shitstorm!{05}{05}{05}"
+  },
+  {
+   "i": 244,
+   "src": "996a8b42",
+   "de": "Ich tröste ihn{05}{05}{05}"
+  },
+  {
+   "i": 245,
+   "src": "55d97ecc",
+   "de": "Als ich auf Yves' Seite kam,\nwar sie voller\nBeiträge.{05}{05}{05}"
+  },
+  {
+   "i": 246,
+   "src": "ad0905b4",
+   "de": "\"Yves im TV sieht\nganz anders aus als\nin den Magazinen!\"{05}{05}{05}"
+  },
+  {
+   "i": 247,
+   "src": "dc9ece73",
+   "de": "\"Ganz schön eingebildet...\"\n\"Spielt in 'ner Romanze\"{05}{05}{05}"
+  },
+  {
+   "i": 248,
+   "src": "e7cbf0c5",
+   "de": "\"Wieso spielt er mit so einer\nwie {1B}C9Sayaka Minami{1B}C6{1B}h0114?\nWie dumm\"{05}{05}{05}"
+  },
+  {
+   "i": 249,
+   "src": "00b1bc7d",
+   "de": "\"Sie hätte beim Modeln\nbleiben sollen.\"{05}{05}{05}"
+  },
+  {
+   "i": 250,
+   "src": "5a52ae77",
+   "de": "Hi, Schwester.\nHab gewartet{05}{05}{05}"
+  },
+  {
+   "i": 251,
+   "src": "f329efbc",
+   "de": "Was ist? Du wirkst so still...\nHast du etwa das\n{1B}C9Bashing{1B}C1{1B}h0116 gesehen?{05}{05}{05}"
+  },
+  {
+   "i": 252,
+   "src": "0a32f8c7",
+   "de": "Darum schaust du\nso traurig, oder?\nHab ich recht?{05}{05}{05}"
+  },
+  {
+   "i": 253,
+   "src": "3f9d9419",
+   "de": "{1B}C9Merci beaucoup{1B}C1{1B}h0117\nDu sorgst dich\num mich, ja?{05}{05}{05}"
+  },
+  {
+   "i": 254,
+   "src": "f364a612",
+   "de": "Aber sieh dir Mieses nicht an.\nIst doch nur {1B}C9virtuell{1B}C1{1B}h0118{05}{05}{05}"
+  },
+  {
+   "i": 255,
+   "src": "7e52ae84",
+   "de": "Gelbe Antworten ändern\ndein Liebesglück.{05}{05}{05}"
+  },
+  {
+   "i": 256,
+   "src": "b2a827be",
+   "de": "{1B}C9Que sera sera{1B}C1{1B}h0119, wie's kommt.\nMach ich gute Arbeit,\nverstehen sie's{05}{05}{05}"
+  },
+  {
+   "i": 257,
+   "src": "c8185d45",
+   "de": "Ja, gib nicht auf!\nMach weiter, bis\ndu Erfolg hast!{05}{05}{05}"
+  },
+  {
+   "i": 258,
+   "src": "e10eecba",
+   "de": "Danke, dass du das sagst.\nIch bin so froh. Mit dir\nschaffe ich das{05}{05}{05}"
+  },
+  {
+   "i": 259,
+   "src": "e6dedf52",
+   "de": "Versprochen, ich werde\nals Schauspieler Erfolg haben.{05}{05}{05}"
+  },
+  {
+   "i": 260,
+   "src": "b0e720a6",
+   "de": "Aber... ich bin eine\nWeile weg.{05}{05}{05}"
+  },
+  {
+   "i": 261,
+   "src": "343f52e4",
+   "de": "Warte auf mich.{05}{05}{05}"
+  },
+  {
+   "i": 262,
+   "src": "6c920b23",
+   "de": "Yves sah mich so\nernst an{05}{05}{05}"
+  },
+  {
+   "i": 263,
+   "src": "ec56ee76",
+   "de": "Kein Kuss für mich...?\nIch muss also warten,\nbis du es schaffst...{05}{05}{05}"
+  },
+  {
+   "i": 264,
+   "src": "8367bcc2",
+   "de": "Yves zog dich\nsanft an sich{05}{05}{05}"
+  },
+  {
+   "i": 265,
+   "src": "6e05be04",
+   "de": "{1B}C9Je t'aime{1B}C1{1B}h0112\nMein Liebling{05}{05}{05}"
+  },
+  {
+   "i": 266,
+   "src": "45aebe65",
+   "de": "{1B}C9Je t'adore{1B}C1{1B}h0013!{05}{05}{05}"
+  },
+  {
+   "i": 267,
+   "src": "063387c1",
+   "de": "Yves hielt dich\nzärtlich und\nging fort{05}{05}{05}"
+  },
+  {
+   "i": 268,
+   "src": "8c3dc164",
+   "de": "Kritik macht Angst...\nSieh mich nicht,\nbis ich Erfolg habe{05}{05}{05}"
+  },
+  {
+   "i": 269,
+   "src": "2643a71a",
+   "de": "Nein! Nein nein nein!\nMir egal, was man\ndarüber sagt{05}{05}{05}"
+  },
+  {
+   "i": 270,
+   "src": "d4163974",
+   "de": "Ich schwör dir, auch als\nSchauspieler pack ich's.\nAlso nimm das zurück{05}{05}{05}"
+  },
+  {
+   "i": 271,
+   "src": "2738cfe6",
+   "de": "Kleiner Finger{05}{05}{05}"
+  },
+  {
+   "i": 272,
+   "src": "454e58cb",
+   "de": "Yves packte meine Hand\nund wir schworen{05}{05}{05}"
+  },
+  {
+   "i": 273,
+   "src": "e41d3254",
+   "de": "Wieso sagst du\nnicht einfach Ja?{05}{05}{05}"
+  },
+  {
+   "i": 274,
+   "src": "dec72480",
+   "de": "Du meinst es... du siehst\nmich wirklich nicht?\nDas ist so grausam...{05}{05}{05}"
+  },
+  {
+   "i": 275,
+   "src": "26277e5b",
+   "de": "{1B}C9Je t'adore{1B}C1{1B}h0013{05}{05}{05}"
+  },
+  {
+   "i": 276,
+   "src": "5d866e79",
+   "de": "Yves murmelte das\nund ging fort{05}{05}{05}"
+  }
+ ]
+}

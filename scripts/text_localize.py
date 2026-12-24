@@ -30,13 +30,26 @@ FORMAT = re.compile(r"%[-+0]*\d*(?:\.\d+)?[a-z]")
 
 
 def visible(text: str) -> int:
-    return len(msg._PH.sub("", LINKS.sub("", text)))
+    """Cells the text takes on screen: no codes, and letters written with two counted as two."""
+    return sum(len(p) for code, p in lang.pieces(text) if not code)
+
+
+# What the texts use for looks and the accents of some languages need as symbols.
+_SPARE = {"[": "", "]": "", "{": "", "}": "", "~": "", "*": "", "$": "", "`": "'", ";": ",", "<": '"', ">": '"',
+          "^": "", "#": "", "@": "", "|": ""}
+
+
+def tidy(text: str) -> str:
+    """text without the symbols the active language draws its accents over."""
+    taken = set(lang.ACCENTS[lang._active].values())
+    return "".join(p if n % 2 else "".join(_SPARE[c] if c in taken else c for c in p)
+                   for n, p in enumerate(lang.CODES.split(text)))
 
 
 def wrap(text: str, cols: int) -> str:
     """text broken again at spaces, in lines of at most cols characters (placeholders not counted)."""
     lines, cur = [], ""
-    for word in text.replace("\n", " ").split(" "):
+    for word in re.split(r" (?![?!:;](?:\s|$|\"|\{))", text.replace("\n", " ")):  # French "mot ?" stays together
         new = f"{cur} {word}" if cur else word
         if cur and visible(new) > cols:
             lines.append(cur)
@@ -103,7 +116,18 @@ def key(u: dict) -> str:
 
 def fix(u: dict, text: str) -> tuple[str | None, str]:
     """(the text ready for the game, "") or (None, why not)."""
-    text = text.replace("{0D}", "").replace("\\n", "\n").strip(" ").translate(str.maketrans("’‘“”–—", "''\"\"--")).replace("…", "...")
+    text = text.replace("{0D}", "").replace("\\n", "\n").strip(" ").translate(str.maketrans("’‘“”„–—\u00a0\u202f", "''\"\"\"--  "))
+    text = re.sub(" ?»", '"', re.sub("« ?", '"', text)).replace("…", "...")
+    picture = u["file"].startswith("ui/")  # drawn with a font of its own, no symbols stand for letters
+    if lang._active != "it" and not picture:
+        text = tidy(text)
+    if lang._active == "de":  # one way of writing dots, the one that takes less room
+        text = re.sub(r"(?<=\w) \.\.\.", "...", text)
+    text = re.sub(r"\n([?!:;](?:\s|$))", r" \1", text) if lang._active == "fr" else text
+    if lang._active != "it":
+        text = re.sub(r"(?<=\S) *\n *(?=\S)", "\n", text)
+    if "\\" in text:
+        return None, "a backslash: a line break is \\n"
     en = u["en"].replace("{0D}", "")
     if msg.placeholders(text) != msg.placeholders(en):
         return None, "keep every {..} code, in the same order"
@@ -111,22 +135,26 @@ def fix(u: dict, text: str) -> tuple[str | None, str]:
         return None, "keep the glossary codes {1B}C.. and {1B}h.... exactly"
     if selectors(text) != selectors(en) or FORMAT.findall(text) != FORMAT.findall(en):
         return None, "keep every code and %.. exactly"
-    if "\t" in text or re.search(r"^(EN|IT|JA):|MAX:|^\d+x\d+", text):
+    if "\t" in text or re.search(r"^(EN|JA):|\bIT:|MAX:|^\d+x\d+", text):
         return None, "only the number and the text"
     if u["room"] and u["file"] != "dictionary" and [not r for r in text.split("\n")] != [not r for r in en.split("\n")]:
         return None, "keep the same line breaks"
     if msg.has_japanese(text):
         return None, "Japanese left in"
-    if any(c in text for c in lang.ACCENTS.values()):
-        return None, "do not use " + " ".join(lang.ACCENTS.values())
+    try:
+        if not picture:
+            lang.pieces(text)
+    except ValueError:
+        return None, "do not use " + " ".join(lang.ACCENTS[lang._active].values())
     if not text.strip():
         return None, "empty"
 
     def fits(t: str) -> bool:
-        rows = lang.narrow(t).split("\n")
-        return len(rows) <= u["lines"] and all(visible(r) <= u["cols"] for r in rows)
+        rows = t.split("\n")
+        return len(rows) <= u["lines"] and all((len(r) if picture else visible(r)) <= u["cols"] for r in rows)
     try:
-        "".join(c for c in lang.narrow(msg._PH.sub("", text)) if c not in en).encode("ascii")
+        if not picture:
+            "".join(c for code, p in lang.pieces(text) if not code for c in p if c not in en).encode("ascii")
     except ValueError:
         return None, "a character the game cannot show"
     if not fits(text):
@@ -174,6 +202,7 @@ def main() -> int:
     ap.add_argument("--endpoint", default="http://127.0.0.1:1234/v1")
     ap.add_argument("--model", default="")
     a = ap.parse_args()
+    lang.use(a.lang)
     work = REPO / "work" / a.lang
     work.mkdir(parents=True, exist_ok=True)
     cache_file = work / f"cache-{a.kind}.json"

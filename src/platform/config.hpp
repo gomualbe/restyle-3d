@@ -11,7 +11,19 @@ enum class WindowMode { Windowed, Borderless, Fullscreen };
 enum class ScreenLayout { Vertical, Side, LargeSmall, TopOnly };
 enum class Filter { Nearest, Linear };
 enum class ButtonLayout { Positional, ByName };
-enum class GameVariant { En, It, Jp };
+enum class GameVariant { En, De, Es, Fr, It, Pt, Jp };
+
+struct VariantName {
+    const char* code;  // in the config file, and what "prepare --language" takes
+    const char* name;  // in the lists of the launcher and the settings
+};
+// One entry per GameVariant, in the enum's order.
+inline constexpr VariantName kVariantNames[] = {
+    {"en", "English"},  {"de", "Deutsch"},    {"es", "Espa\u00f1ol"},           {"fr", "Fran\u00e7ais"},
+    {"it", "Italiano"}, {"pt", "Portugu\u00eas (Brasil)"}, {"jp", "Japanese (original)"}};
+inline constexpr int kVariantCount = static_cast<int>(sizeof(kVariantNames) / sizeof(kVariantNames[0]));
+
+inline const VariantName& variant_entry(GameVariant v) { return kVariantNames[static_cast<int>(v)]; }
 
 // Every variant reports Japanese (0): this is a Japanese-only release and the translations replace its text.
 inline uint8_t system_language_for(GameVariant variant)

@@ -20,7 +20,7 @@ BATCH = 20
 TRIES = 3
 # Dialog boxes (wide lines) take longer English lines than the Japanese cell count: --relax.
 DIALOG_MIN_COLS = 24
-DIALOG_COLS = 35
+DIALOG_COLS = 34  # what the box of the talks holds; a longer line breaks inside a word
 
 
 def budget(entry: dict, relax: bool) -> int:

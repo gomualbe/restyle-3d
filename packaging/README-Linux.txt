@@ -1,4 +1,4 @@
-FabStyle (Linux x64) v0.4.1
+FabStyle (Linux x64) v0.4.5
 
 Free project, made in spare time. If you enjoy it: https://ko-fi.com/gomualbe
 
@@ -16,18 +16,19 @@ REQUIREMENTS
 
 LANGUAGES
 
-English and Italian are part of this project and included in the package: no download. At setup the
-text is written from your own dump into the data folder: dialogue, menus, names, the glossary, text
-in pictures (buttons, labels, the title menu), month names, and subtitles for the movies and voiced
-scenes. Japanese is the original game. The Italian was machine-translated and then corrected:
-if you find a mistake, please report it on the project page.
+English, German, Spanish, French, Italian and Brazilian Portuguese are part of this project and
+included in the package: no download. At setup the text is written from your own dump into the data
+folder: dialogue, menus, names, the glossary, text in pictures (buttons, labels, the title menu),
+month names, and subtitles for the movies and voiced scenes. Japanese is the original
+game. The translations other than English were made by machine and then corrected: if you find a
+mistake, please report it on the project page.
 
 FIRST RUN
 
 1. Unzip the package (the unzip command keeps the programs executable) and run ./FabStyle.
    If it says "Permission denied": chmod +x FabStyle zakuro/zakuro python/bin/python3* recomp/3dsrecomp
 2. Choose dump... and pick your .3ds or .cci file. The dump stays where it is: it is only checked.
-3. Language screen: pick English, Italiano or Japanese from the list, then press the button below it. Setup takes a few seconds.
+3. Language screen: pick a language from the list, then press the button below it. Setup takes a few seconds.
 4. Setup with a progress bar, then "Making movies smooth": FabStyle builds the game's code once
    (a few minutes) so cutscene movies play smoothly. You can skip it; the game still runs, and
    FabStyle asks again next time.
@@ -80,7 +81,7 @@ If you enjoy FabStyle, you can support its development: https://ko-fi.com/gomual
 
 CREDITS AND LEGAL
 
-English and Italian translations by the restyle-3d project, MIT license — https://github.com/gomualbe/restyle-3d
+Translations by the restyle-3d project, MIT license — https://github.com/gomualbe/restyle-3d
 
 Zakuro by fearkov, MIT license (zakuro/LICENSE). 3dsrecomp by fearkov, MIT license. Font M PLUS Rounded 1c, SIL Open Font License 1.1.
 Third-party components are listed in THIRD_PARTY_NOTICES.txt.
@@ -94,6 +95,6 @@ Italiano (riassunto)
 Servono un PC Linux a 64 bit (glibc 2.35 o successiva) e il proprio dump giapponese decrittato di
 CTR-P-AFVJ (.3ds o .cci). Scompatta lo zip e avvia ./FabStyle. I filmati fluidi richiedono gcc o clang,
 oppure puoi saltare. Il pacchetto non contiene dati di gioco.
-Le traduzioni inglese e italiana sono incluse, senza download: dialoghi, menu, nomi, scritte nelle
-immagini e sottotitoli. Per l'italiano scegli Italiano dal menu a tendina e premi il pulsante.
-La traduzione italiana è automatica e poi corretta: se trovi errori, segnalali.
+Le traduzioni (italiano, inglese, tedesco, spagnolo, francese e portoghese) sono incluse, senza
+download: dialoghi, menu, nomi, scritte nelle immagini e sottotitoli. Scegli Italiano dal menu a
+tendina e premi il pulsante. La traduzione è automatica e poi corretta: se trovi errori, segnalali.

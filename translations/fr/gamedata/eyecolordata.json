@@ -1,0 +1,53 @@
+{
+ "file": "eyecolordata.bin",
+ "fields": [
+  {
+   "off": 4,
+   "len": 25,
+   "src": "85163568",
+   "fr": "Quartz fumé"
+  },
+  {
+   "off": 42,
+   "len": 25,
+   "src": "52eaf9d1",
+   "fr": "Amber"
+  },
+  {
+   "off": 80,
+   "len": 25,
+   "src": "8a0a471b",
+   "fr": "Citrine"
+  },
+  {
+   "off": 118,
+   "len": 25,
+   "src": "089d9482",
+   "fr": "Jade"
+  },
+  {
+   "off": 156,
+   "len": 25,
+   "src": "a78265da",
+   "fr": "Perle grise"
+  },
+  {
+   "off": 194,
+   "len": 25,
+   "src": "58121c3f",
+   "fr": "Topaze bleue"
+  },
+  {
+   "off": 232,
+   "len": 25,
+   "src": "230e8644",
+   "fr": "Améthyste"
+  },
+  {
+   "off": 270,
+   "len": 25,
+   "src": "ee5f5cf6",
+   "fr": "Rubis"
+  }
+ ]
+}

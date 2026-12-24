@@ -1,0 +1,1275 @@
+{
+ "file": "msgsec028.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "ed3656e9",
+   "es": "¿Cómo se llama lo\nque cuesta algo?{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "ad7a1cbf",
+   "es": "Coste{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "f8c41e98",
+   "es": "Importe{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "a29d1ee9",
+   "es": "Dinero{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "0fa82bb9",
+   "es": "En economía, lo que cuestan las\ncosas se llama precio.{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "36eb2e67",
+   "es": "¿Sabes qué significa\n\"demanda\"?{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "429e21ae",
+   "es": "Otra cosa{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "5fa38ff6",
+   "es": "Deseo de vender{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "500d7529",
+   "es": "Deseo de comprar{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "5d03747e",
+   "es": "La demanda es el total que la\ngente quiere comprar. La oferta\nes el total que quieren vender.{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "113d94aa",
+   "es": "Si la oferta supera la demanda, se\nacumulan productos sin vender.\n¿Qué pasa con los precios?{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "05132d70",
+   "es": "Sube{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "18926218",
+   "es": "Baja{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "b25b5cf1",
+   "es": "No cambia{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "4beb9d2d",
+   "es": "Las mercancías sin vender pierden\nvalor y los precios bajan. Se llama\nexceso de oferta.{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "772468fd",
+   "es": "Si la demanda supera a la oferta,\nlos precios suben. ¿Cómo se llama\neso?{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "98623cee",
+   "es": "Inflac.{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "26ef5fa9",
+   "es": "Juego de rol{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "7e887d09",
+   "es": "Deflac.{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "fab1b382",
+   "es": "Las subidas continuadas de\nprecios se llaman inflación.\nLas bajadas continuadas\nse llaman deflación.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "5cba1d5e",
+   "es": "¿Cómo se llama cuando solo\nhay un proveedor? Está prohibido\npor ser injusto...{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "b7bd099b",
+   "es": "Dominio{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "13b6b4db",
+   "es": "Monopolio{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "bc8bbcb2",
+   "es": "Total{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "581c5cc2",
+   "es": "Cuando una empresa controla el\nmercado, es un monopolio. Puede\nprovocar manipulación de precios.\nCuando unas pocas empresas lo\ncontrolan, es un oligopolio.{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "9f54a2cd",
+   "es": "El dinero circula en la economía\nentre varios grupos. ¿Cuáles son?{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "d4f8bf4e",
+   "es": "Empresa/Gob/Hogar{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "96f180f3",
+   "es": "Ley/Juez/Gobierno{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "91efd99c",
+   "es": "Media, RBI, Jonrón{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "a7b3afea",
+   "es": "Los actores principales son\nempresas, gobierno y hogares. Lo que\ngastan y producen hace circular el\ndinero.{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "4b95e9ea",
+   "es": "¿Cómo se llama cuando el yen\nvale más que las divisas\nextranjeras?{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "c0c53f18",
+   "es": "Caída{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "639abeea",
+   "es": "Yen fuerte{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "2518ee60",
+   "es": "Éxito{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "5df514f8",
+   "es": "Cuando el yen sube de valor\nfrente a divisas extranjeras,\nes un yen fuerte. Las importaciones\nson más baratas. Cuando baja\nde valor, es un yen débil{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "b0bd0f4b",
+   "es": "Las acciones son un término\nhabitual en economía.\n¿Sabes qué son?{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "733f8744",
+   "es": "Raíces{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "705f1c53",
+   "es": "Fama de la firma{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "e50bb630",
+   "es": "Fondos de empresa{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "e1a09644",
+   "es": "Las acciones son una vía clave\npara que las empresas capten\nfondos. Quien las compra recibe\ndividendos de los beneficios.\nSe pueden intercambiar en bolsa{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "2d25d538",
+   "es": "¿Cuál NO es un gasto mensual\nde la tienda?{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "81f5215e",
+   "es": "Personal{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "17280be6",
+   "es": "Salud{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "ce2675dc",
+   "es": "Luz{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "ba21a613",
+   "es": "Las tiendas tienen gastos\nmensuales como salarios\ny suministros. Hay que llevar\nun control de estos costes{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "dfd880ab",
+   "es": "¿Qué significa el \"beneficio\"\npara una tienda?{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "938cab5d",
+   "es": "Fondos del local{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "2c7c2b50",
+   "es": "Mucho dinero{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "b54e36d2",
+   "es": "No significa nada{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "a89c74fe",
+   "es": "Para una tienda, el beneficio\nson los fondos para seguir\nfuncionando. Sin beneficios\nconstantes, no sobrevive{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "0ca9740f",
+   "es": "¿Cuál es un impuesto para empresas\no tiendas?{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "c43d2c78",
+   "es": "Tabaco{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "05bad104",
+   "es": "Sociedades{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "34041b82",
+   "es": "Gasolina{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "8af051e8",
+   "es": "Los impuestos sobre empresas y\notras organizaciones se llaman\nimpuestos de sociedades.\nComo hay otros, como el IVA,\ngestionar los fondos es clave{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "fb650fc9",
+   "es": "¿Cómo se llama gestionar\nel flujo de dinero?{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "78e1ec34",
+   "es": "Deuda{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "4296c535",
+   "es": "Gira{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "a88e8726",
+   "es": "Finanzas{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "5d28395c",
+   "es": "Gestionar el flujo de dinero se\nllama finanzas. Es uno de los\npilares del negocio.{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "6c37d49f",
+   "es": "¿\"Finanzas\" en inglés?{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "d22b90e5",
+   "es": "Fire{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "45b4581a",
+   "es": "Finance{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "cb5da733",
+   "es": "Thermidor{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "ecf9b64a",
+   "es": "En inglés, \"finanzas\" se dice\nfinance.{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "4ba712d9",
+   "es": "¿Para qué son\nlas finanzas?{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "e36f6944",
+   "es": "Dirigir negocio{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "c081f40f",
+   "es": "Engreimiento{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "ab31b727",
+   "es": "Hacer dinero{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "3cf379f6",
+   "es": "Las finanzas son muy importantes\npara llevar bien un negocio. Algunas\nempresas tienen incluso un CFO\n(director financiero).{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "b61d9ca9",
+   "es": "¿Cuál es la mejor forma\nde gestionar las finanzas?{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "9ae16bb7",
+   "es": "Gestionar en un PC{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "a6c25660",
+   "es": "Tomar notas{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "0caaa9a5",
+   "es": "De memoria{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "bfafdb8b",
+   "es": "Las finanzas manejan muchos datos\ncomplejos, así que hace falta\nalguien experto.{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "78f172a9",
+   "es": "De todo el dinero que mueven las\nfinanzas, ¿cuál suele ser el\nmayor?{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "45d233ab",
+   "es": "Gastos de fiesta{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "5fa3fe91",
+   "es": "Ventas{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "c899595c",
+   "es": "Cuotas{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "a6dbc1ff",
+   "es": "Lo principal en finanzas son los\ningresos. Toda actividad del negocio\nacaba en ellos.{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "2471c9bf",
+   "es": "¿Qué es lo más importante al fijar\nel presupuesto de la tienda?{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "b3a6c588",
+   "es": "Prever ingresos{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "d59c1892",
+   "es": "Mmm{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "c03d6cd1",
+   "es": "Consejo de amiga{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "3610af55",
+   "es": "La mejor guía para un presupuesto\nson estimaciones de ingresos y\ngastos basadas en datos. Uno a\nojo hace difícil gestionar la tienda{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "6c53f87c",
+   "es": "¿Cómo se llaman los papeles que\nson como las notas de una empresa?{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "3849c860",
+   "es": "Informe{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "c00fcb88",
+   "es": "Notas{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "ce8a1059",
+   "es": "Informe{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "4276b512",
+   "es": "Los papeles que resumen los{0D}\nresultados y las finanzas son los{0D}\n\"estados financieros\". Son como unas{0D}\nnotas, pero no los llames así.{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "80647156",
+   "es": "Es un término importante,\ncomprobemos: ¿cómo se lee?{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "fcfe2b36",
+   "es": "kesannsho{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "3a40ea78",
+   "es": "kanjousho{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "cc999583",
+   "es": "kenzannsho{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "bd25e794",
+   "es": "Se lee \"kesannsho\". Es el\ndocumento que resume la actividad\ny las finanzas de una empresa,\ntambién llamado estado financiero.{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "33e0bbcb",
+   "es": "¿Cuál NO está incluido\nen un informe financiero?{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "4b93e894",
+   "es": "Balance{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "2956de7c",
+   "es": "Papel balance{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "3b8e142b",
+   "es": "Cuenta de PyG{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "f0f76375",
+   "es": "Los principales son el balance, la\ncuenta de pérdidas y ganancias y el\nflujo de caja. Se confunden\nfácilmente: ¡repítelos a menudo!{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "33e0bbcb",
+   "es": "¿Cuál NO está incluido\nen un informe financiero?{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "2956de7c",
+   "es": "Papel balance{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "3b8e142b",
+   "es": "Cuenta de PyG{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "8c99f4e0",
+   "es": "Flujos de efectivo{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "bbeed489",
+   "es": "Los principales son el balance, la\ncuenta de pérdidas y ganancias y el\nflujo de caja. Unos se llaman \"cuenta\"\ny otros no, y eso confunde.{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "4d8a5c56",
+   "es": "¿Cuál es un alias correcto\npara \"estado financiero\"?{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "45cede06",
+   "es": "Estados financ.{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "37222099",
+   "es": "Notas financ.{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "ba8c18b9",
+   "es": "Financiero{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "7d70a02a",
+   "es": "Los estados financieros resumen\nla gestión y la situación\nfinanciera de una empresa.{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "567fd683",
+   "es": "Esto puede ser demasiado fácil\npara ti... ¿Cómo se leen los dos\nprimeros caracteres?{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "9fce4ec6",
+   "es": "taishaku{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "a3e163c6",
+   "es": "taikari{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "c2ca61d3",
+   "es": "kashikari{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "139f5e37",
+   "es": "\"Balance sheet\" en japonés es{0D}\n\"taishaku taisho hyo\". Repite en voz{0D}\nalta las palabras nuevas para{0D}\naprenderlas{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "724fe721",
+   "es": "¿Qué hay en el lado izquierdo\nde un Balance?{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "5befcb03",
+   "es": "Activo{05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "f0e090f8",
+   "es": "Capital{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "77c168d0",
+   "es": "Deuda{05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "99b287f5",
+   "es": "Un Balance se divide en dos\nlados. El izquierdo muestra el\n\"Activo\".{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "d9909935",
+   "es": "¿Qué hay en el lado derecho\nde un Balance?{05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "5befcb03",
+   "es": "Activo{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "a6a30a2a",
+   "es": "Ganancia{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "f0e090f8",
+   "es": "Capital{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "5faf9d54",
+   "es": "Un Balance tiene dos lados.\nA la derecha están el \"Pasivo\"\ny el \"Capital\".{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "358e67ce",
+   "es": "¿Cuál es la abreviatura\ncorrecta?{05}{05}{05}"
+  },
+  {
+   "i": 129,
+   "src": "3e343670",
+   "es": "En inglés, el balance se dice\n\"Balance sheet\". La abreviatura es\n\"B/S\", de Balance y Sheet.{05}{05}{05}"
+  },
+  {
+   "i": 130,
+   "src": "96fdda3f",
+   "es": "¿Cómo se lee \"pasivo\"? Un\ntérmino del Balance.{05}{05}{05}"
+  },
+  {
+   "i": 131,
+   "src": "ce224b16",
+   "es": "fuseki{05}{05}{05}"
+  },
+  {
+   "i": 132,
+   "src": "f9288162",
+   "es": "fusai{05}{05}{05}"
+  },
+  {
+   "i": 133,
+   "src": "68f21cb3",
+   "es": "furyou{05}{05}{05}"
+  },
+  {
+   "i": 134,
+   "src": "8ed218c0",
+   "es": "El Pasivo es dinero que la\nempresa ha recibido pero que\ndebe devolver.{05}{05}{05}"
+  },
+  {
+   "i": 135,
+   "src": "33dc4912",
+   "es": "¿Cuál es la fórmula correcta\ndel Balance?\nTómatelo con calma y piénsalo{05}{05}{05}"
+  },
+  {
+   "i": 136,
+   "src": "92134f24",
+   "es": "Act.=Deuda+Capital{05}{05}{05}"
+  },
+  {
+   "i": 137,
+   "src": "53bbbcf7",
+   "es": "Act.+Capital=Deuda{05}{05}{05}"
+  },
+  {
+   "i": 138,
+   "src": "8100c3a6",
+   "es": "Act.+Deuda=Capital{05}{05}{05}"
+  },
+  {
+   "i": 139,
+   "src": "00432885",
+   "es": "Un Balance tiene dos lados.{0D}\nA la izquierda cómo se usó el{0D}\ndinero (Activo). A la derecha{0D}\ncómo se consiguió (Deudas +{0D}\nCapital). Los dos lados siempre{0D}\ncoinciden.{05}{05}{05}"
+  },
+  {
+   "i": 140,
+   "src": "2901dd7f",
+   "es": "¿Qué es correcto sobre\nel pasivo?{05}{05}{05}"
+  },
+  {
+   "i": 141,
+   "src": "15eb7766",
+   "es": "Dinero ganado{05}{05}{05}"
+  },
+  {
+   "i": 142,
+   "src": "f53a5557",
+   "es": "Dinero perdido{05}{05}{05}"
+  },
+  {
+   "i": 143,
+   "src": "88069383",
+   "es": "Dinero a devolver{05}{05}{05}"
+  },
+  {
+   "i": 144,
+   "src": "157c73a8",
+   "es": "La Deuda es dinero que hay\nque devolver{05}{05}{05}"
+  },
+  {
+   "i": 145,
+   "src": "fe312865",
+   "es": "¿Qué describe mejor los\n\"activos\" de un Balance?{05}{05}{05}"
+  },
+  {
+   "i": 146,
+   "src": "27451a6d",
+   "es": "Ventas{05}{05}{05}"
+  },
+  {
+   "i": 147,
+   "src": "d895018f",
+   "es": "Beneficio{05}{05}{05}"
+  },
+  {
+   "i": 148,
+   "src": "c6783eb8",
+   "es": "Tamaño{05}{05}{05}"
+  },
+  {
+   "i": 149,
+   "src": "704976f0",
+   "es": "Más activos en el Balance significa\nque la empresa maneja más dinero. No\ndice nada sobre ventas ni\nbeneficios: una empresa con muchos\nactivos puede estar en pérdidas.{05}{05}{05}"
+  },
+  {
+   "i": 150,
+   "src": "4117b719",
+   "es": "¿Cómo se llama también\nun Balance?{05}{05}{05}"
+  },
+  {
+   "i": 151,
+   "src": "02e610fe",
+   "es": "Balance Sheet{05}{05}{05}"
+  },
+  {
+   "i": 152,
+   "src": "2302da1a",
+   "es": "Balance Share{05}{05}{05}"
+  },
+  {
+   "i": 153,
+   "src": "d1ea048c",
+   "es": "Broadcast{05}{05}{05}"
+  },
+  {
+   "i": 154,
+   "src": "a1390707",
+   "es": "En inglés, el balance se llama\n\"Balance Sheet\"{05}{05}{05}"
+  },
+  {
+   "i": 155,
+   "src": "cfd7c785",
+   "es": "¿Cómo se dice cuando el\npasivo supera al activo?{05}{05}{05}"
+  },
+  {
+   "i": 156,
+   "src": "13529c93",
+   "es": "Pérdida{05}{05}{05}"
+  },
+  {
+   "i": 157,
+   "src": "548c823b",
+   "es": "Quiebra{05}{05}{05}"
+  },
+  {
+   "i": 158,
+   "src": "71b8a974",
+   "es": "Insolvencia{05}{05}{05}"
+  },
+  {
+   "i": 159,
+   "src": "0b06a846",
+   "es": "Cuando el pasivo supera al\nactivo, el capital neto queda\nen negativo. Se llama\ninsolvencia. Como el dinero\nque se debe supera al que se\ntiene, es una situación muy\npeligrosa.{05}{05}{05}"
+  },
+  {
+   "i": 160,
+   "src": "aa622f34",
+   "es": "¿Cómo se llamaba la \"hucha de la\nempresa\"? Tómate tu tiempo y\npiénsalo.{05}{05}{05}"
+  },
+  {
+   "i": 161,
+   "src": "5923f934",
+   "es": "Ganancias{05}{05}{05}"
+  },
+  {
+   "i": 162,
+   "src": "cb950814",
+   "es": "Cuenta de PyG{05}{05}{05}"
+  },
+  {
+   "i": 163,
+   "src": "3b8e142b",
+   "es": "Cuenta de PyG{05}{05}{05}"
+  },
+  {
+   "i": 164,
+   "src": "e1f705e7",
+   "es": "La cuenta de pérdidas y ganancias es{0D}\nel monedero de la empresa. Muestra{0D}\nventas, gastos y beneficio.{05}{05}{05}"
+  },
+  {
+   "i": 165,
+   "src": "8fed28bb",
+   "es": "¿Cuál es el nombre corto de\nla Cuenta de PyG?{05}{05}{05}"
+  },
+  {
+   "i": 169,
+   "src": "c99d765f",
+   "es": "La sigla de la Cuenta de Pérdidas\ny Ganancias viene de \"P/L\"\n(Profit and Loss Statement),\ntomando sus iniciales{05}{05}{05}"
+  },
+  {
+   "i": 170,
+   "src": "0be2727e",
+   "es": "¿Cómo llamamos al \"dinero gastado\npara generar ingresos\" que aparece\nen la Cuenta de PyG?{05}{05}{05}"
+  },
+  {
+   "i": 171,
+   "src": "5fa3fe91",
+   "es": "Ventas{05}{05}{05}"
+  },
+  {
+   "i": 172,
+   "src": "b5376181",
+   "es": "Coste{05}{05}{05}"
+  },
+  {
+   "i": 173,
+   "src": "a6a30a2a",
+   "es": "Ganancia{05}{05}{05}"
+  },
+  {
+   "i": 174,
+   "src": "e3cdb09d",
+   "es": "En la Cuenta de PyG, el dinero\ngastado en ventas son \"Gastos\"{05}{05}{05}"
+  },
+  {
+   "i": 175,
+   "src": "31626061",
+   "es": "En la Cuenta de PyG, ¿cómo se\nllama la diferencia entre Ingresos\ny Gastos?{05}{05}{05}"
+  },
+  {
+   "i": 176,
+   "src": "f0ee2fdd",
+   "es": "Venta{05}{05}{05}"
+  },
+  {
+   "i": 177,
+   "src": "7943e8f9",
+   "es": "Superávit{05}{05}{05}"
+  },
+  {
+   "i": 178,
+   "src": "a6a30a2a",
+   "es": "Ganancia{05}{05}{05}"
+  },
+  {
+   "i": 179,
+   "src": "2cffc3d1",
+   "es": "En la Cuenta de PyG, Ingresos menos\nGastos dan el \"Beneficio\"{05}{05}{05}"
+  },
+  {
+   "i": 180,
+   "src": "e159d7d3",
+   "es": "¿Cuál muestra correctamente\nla relación entre las partidas\nde la Cuenta de PyG?{05}{05}{05}"
+  },
+  {
+   "i": 181,
+   "src": "f59d9289",
+   "es": "Vent-Gast=Benef.{05}{05}{05}"
+  },
+  {
+   "i": 182,
+   "src": "b2d9b8fc",
+   "es": "Vent+Gast=Benef.{05}{05}{05}"
+  },
+  {
+   "i": 183,
+   "src": "3e93e6a7",
+   "es": "Vent+Benef=Gastos{05}{05}{05}"
+  },
+  {
+   "i": 184,
+   "src": "140c8f8f",
+   "es": "La Cuenta de PyG muestra los\nIngresos, Gastos y Beneficio\nde una empresa. Ingresos menos\nGastos dan el Beneficio{05}{05}{05}"
+  },
+  {
+   "i": 185,
+   "src": "427b6297",
+   "es": "¿Cómo se llama Ingresos menos\nel coste de ventas?{05}{05}{05}"
+  },
+  {
+   "i": 186,
+   "src": "04c20bc5",
+   "es": "B. explot.{05}{05}{05}"
+  },
+  {
+   "i": 187,
+   "src": "b1e9f728",
+   "es": "Benef. bruto{05}{05}{05}"
+  },
+  {
+   "i": 188,
+   "src": "4b03696d",
+   "es": "Ing. brutos{05}{05}{05}"
+  },
+  {
+   "i": 189,
+   "src": "d828a795",
+   "es": "Ventas menos coste de ventas.{0D}\nMuestra lo atractivos que son{0D}\ntus productos. Es la base de todo{05}{05}{05}"
+  },
+  {
+   "i": 190,
+   "src": "13c782a1",
+   "es": "En la clase, ¿cuántos tipos de\nbeneficio dije que hay en la\ncuenta de PyG?{05}{05}{05}"
+  },
+  {
+   "i": 191,
+   "src": "1c6849a9",
+   "es": "3{05}{05}{05}"
+  },
+  {
+   "i": 192,
+   "src": "6dd85e8c",
+   "es": "4{05}{05}{05}"
+  },
+  {
+   "i": 193,
+   "src": "3101f87d",
+   "es": "5{05}{05}{05}"
+  },
+  {
+   "i": 194,
+   "src": "013dd4ef",
+   "es": "Los principales beneficios en\nla Cuenta de PyG son:\n1. Beneficio bruto\n2. Beneficio operativo\n3. Beneficio ordinario\n4. Benef. neto antes de impuestos\n5. Beneficio neto{05}{05}{05}"
+  },
+  {
+   "i": 195,
+   "src": "db395f0d",
+   "es": "¿Cuál es otro nombre\npara el Beneficio bruto?{05}{05}{05}"
+  },
+  {
+   "i": 196,
+   "src": "f8b65b0f",
+   "es": "Margen bruto{05}{05}{05}"
+  },
+  {
+   "i": 197,
+   "src": "db4900a7",
+   "es": "Neto{05}{05}{05}"
+  },
+  {
+   "i": 198,
+   "src": "1d762a71",
+   "es": "Alto{05}{05}{05}"
+  },
+  {
+   "i": 199,
+   "src": "3428050e",
+   "es": "El beneficio bruto son las ventas\nmenos el coste de ventas.\nTambién se llama \"margen bruto\".{05}{05}{05}"
+  },
+  {
+   "i": 200,
+   "src": "289d5522",
+   "es": "¿Cuál NO aparece en una\nCuenta de PyG?{05}{05}{05}"
+  },
+  {
+   "i": 201,
+   "src": "b1e9f728",
+   "es": "Benef. bruto{05}{05}{05}"
+  },
+  {
+   "i": 202,
+   "src": "eb1e37c2",
+   "es": "B. ordinario{05}{05}{05}"
+  },
+  {
+   "i": 203,
+   "src": "ae5128ec",
+   "es": "Benef. total{05}{05}{05}"
+  },
+  {
+   "i": 204,
+   "src": "77756367",
+   "es": "En la Cuenta de PyG no hay un\n\"Beneficio total\". Recuerda los 5\ntipos: Beneficio bruto, operativo,\nordinario, neto antes de impuestos\ny neto.{05}{05}{05}"
+  },
+  {
+   "i": 205,
+   "src": "4e43d850",
+   "es": "¿Cuál aparece en una\nCuenta de PyG?{05}{05}{05}"
+  },
+  {
+   "i": 206,
+   "src": "d5ee2d75",
+   "es": "B. opdinario{05}{05}{05}"
+  },
+  {
+   "i": 207,
+   "src": "eb1e37c2",
+   "es": "B. ordinario{05}{05}{05}"
+  },
+  {
+   "i": 208,
+   "src": "9a90c077",
+   "es": "B. usual{05}{05}{05}"
+  },
+  {
+   "i": 209,
+   "src": "72686c90",
+   "es": "En la Cuenta de PyG no hay línea de\n\"Beneficio común\" ni \"Beneficio\nnormal\". Recuerda los 5 tipos:\nbruto, operativo, ordinario, antes\nde impuestos y neto.{05}{05}{05}"
+  },
+  {
+   "i": 210,
+   "src": "22370833",
+   "es": "¿Cuál de estas NO está\nincluida en gastos gen.?{05}{05}{05}"
+  },
+  {
+   "i": 211,
+   "src": "88a7b205",
+   "es": "Sueldos{05}{05}{05}"
+  },
+  {
+   "i": 212,
+   "src": "2c25293c",
+   "es": "Coste género{05}{05}{05}"
+  },
+  {
+   "i": 213,
+   "src": "94a018a1",
+   "es": "Alquiler local{05}{05}{05}"
+  },
+  {
+   "i": 214,
+   "src": "2c273603",
+   "es": "El coste de la mercancía va en coste{0D}\nde ventas, no en gastos generales{05}{05}{05}"
+  },
+  {
+   "i": 215,
+   "src": "7ff509ba",
+   "es": "¿Cómo se llama el resultado\nde restar los gastos gen.\nal Beneficio bruto?{05}{05}{05}"
+  },
+  {
+   "i": 216,
+   "src": "04c20bc5",
+   "es": "B. explot.{05}{05}{05}"
+  },
+  {
+   "i": 217,
+   "src": "eb1e37c2",
+   "es": "B. ordinario{05}{05}{05}"
+  },
+  {
+   "i": 218,
+   "src": "f8b65b0f",
+   "es": "Margen bruto{05}{05}{05}"
+  },
+  {
+   "i": 219,
+   "src": "e1743aed",
+   "es": "Benef. bruto menos gastos gen.\nes \"Beneficio operativo\".\nMuestra cuánto gana la empresa\ncon su actividad principal.{05}{05}{05}"
+  },
+  {
+   "i": 220,
+   "src": "b4a754bc",
+   "es": "¿Nombre completo de \"SG&A\"?{05}{05}{05}"
+  },
+  {
+   "i": 221,
+   "src": "4b9d1012",
+   "es": "Gastos SG&A y de administración{05}{05}{05}"
+  },
+  {
+   "i": 222,
+   "src": "16db3dc7",
+   "es": "Promoción y admin.{05}{05}{05}"
+  },
+  {
+   "i": 223,
+   "src": "ca4b0358",
+   "es": "Gastos de venta, generales y adm.{05}{05}{05}"
+  },
+  {
+   "i": 224,
+   "src": "d892637f",
+   "es": "SG&A viene de\n\"Selling, General & Admin\"{05}{05}{05}"
+  },
+  {
+   "i": 225,
+   "src": "e055c6c2",
+   "es": "Benef. operativo = Ingresos\nmenos gastos gen. ¿y qué más?{05}{05}{05}"
+  },
+  {
+   "i": 226,
+   "src": "592f39b8",
+   "es": "Coste ventas{05}{05}{05}"
+  },
+  {
+   "i": 227,
+   "src": "81f5215e",
+   "es": "Sueldos{05}{05}{05}"
+  },
+  {
+   "i": 228,
+   "src": "14b3caf9",
+   "es": "SG&A{05}{05}{05}"
+  },
+  {
+   "i": 229,
+   "src": "a5ee9844",
+   "es": "\"Benef. operativo\" es Benef. bruto\nmenos gastos gen. El Benef. bruto es\nventas menos coste de ventas, así\nque el benef. operativo son ventas -\ncoste ventas - gastos gen.{05}{05}{05}"
+  },
+  {
+   "i": 230,
+   "src": "c140b4d0",
+   "es": "Sabes leer \"SG&A\", ¿verdad?\n¡Pues claro que sí!{05}{05}{05}"
+  },
+  {
+   "i": 231,
+   "src": "4de86cb9",
+   "es": "S-P-and-A{05}{05}{05}"
+  },
+  {
+   "i": 232,
+   "src": "4ec6901c",
+   "es": "S-G-and-A{05}{05}{05}"
+  },
+  {
+   "i": 233,
+   "src": "9431ae5f",
+   "es": "S-C-and-A{05}{05}{05}"
+  },
+  {
+   "i": 234,
+   "src": "83d43ae6",
+   "es": "SG&A se lee \"S-G-and-A\"{05}{05}{05}"
+  },
+  {
+   "i": 235,
+   "src": "76b8e416",
+   "es": "¿Cuál de estas sirve para\naumentar el \"Beneficio\nbruto\"?{05}{05}{05}"
+  },
+  {
+   "i": 236,
+   "src": "8529a46f",
+   "es": "Bajar el coste ventas{05}{05}{05}"
+  },
+  {
+   "i": 237,
+   "src": "b0111d71",
+   "es": "Bajar el alquiler{05}{05}{05}"
+  },
+  {
+   "i": 238,
+   "src": "35f93769",
+   "es": "Bajar los sueldos{05}{05}{05}"
+  },
+  {
+   "i": 239,
+   "src": "31d9297f",
+   "es": "El Benef. bruto es ventas menos{0D}\ncoste de ventas, así que bajar{0D}\nel coste de mercancías lo{0D}\naumenta. El alquiler y los{0D}\nsueldos son gastos operativos,{0D}\nrecortarlos no cambia el bruto.{05}{05}{05}"
+  },
+  {
+   "i": 240,
+   "src": "ebe06905",
+   "es": "¿Cuál de estas NO ayuda a\naumentar el \"Beneficio\noperativo\"?{05}{05}{05}"
+  },
+  {
+   "i": 241,
+   "src": "7d577ac1",
+   "es": "Subir el bruto{05}{05}{05}"
+  },
+  {
+   "i": 242,
+   "src": "a044cf1a",
+   "es": "Subir SG&A{05}{05}{05}"
+  },
+  {
+   "i": 243,
+   "src": "3300ebce",
+   "es": "Bajar SG&A{05}{05}{05}"
+  },
+  {
+   "i": 244,
+   "src": "844410b2",
+   "es": "El Benef. operativo es el bruto\nmenos SG&A, así que subir SG&A\nreduce el operativo.{05}{05}{05}"
+  },
+  {
+   "i": 245,
+   "src": "3d449373",
+   "es": "Si el margen bruto es alto\npero el operativo es bajo,\n¿cuál es la causa?{05}{05}{05}"
+  },
+  {
+   "i": 246,
+   "src": "5c6858a5",
+   "es": "Pocas ventas{05}{05}{05}"
+  },
+  {
+   "i": 247,
+   "src": "3025c3b4",
+   "es": "Coste de ventas alto{05}{05}{05}"
+  },
+  {
+   "i": 248,
+   "src": "d929f72e",
+   "es": "Gasto general excesivo{05}{05}{05}"
+  },
+  {
+   "i": 249,
+   "src": "d434ef7b",
+   "es": "Demasiados gastos generales\nbajan el margen operativo\nrespecto al bruto. Recorta\ngastos para mejorarlo{05}{05}{05}"
+  },
+  {
+   "i": 250,
+   "src": "a89aefda",
+   "es": "¿Cuál NO arregla un\nBeneficio bruto bajo?{05}{05}{05}"
+  },
+  {
+   "i": 251,
+   "src": "f3b7d63a",
+   "es": "Comprar lo atractivo{05}{05}{05}"
+  },
+  {
+   "i": 252,
+   "src": "667aedee",
+   "es": "Bajar coste ventas{05}{05}{05}"
+  },
+  {
+   "i": 253,
+   "src": "9b30b0cb",
+   "es": "Gastar menos en pub.{05}{05}{05}"
+  },
+  {
+   "i": 254,
+   "src": "578bb831",
+   "es": "El beneficio bruto son ventas menos\nsu coste. Para subirlo, ten\nartículos atractivos para vender\nmás, o baratos para bajar el coste.{05}{05}{05}"
+  },
+  {
+   "i": 255,
+   "src": "ab63ba17",
+   "es": "¿Otro nombre para el\nmargen bruto?{05}{05}{05}"
+  },
+  {
+   "i": 256,
+   "src": "ba58b5de",
+   "es": "Margen{05}{05}{05}"
+  },
+  {
+   "i": 257,
+   "src": "4f468340",
+   "es": "Beneficio{05}{05}{05}"
+  },
+  {
+   "i": 258,
+   "src": "0a23462a",
+   "es": "Ventas{05}{05}{05}"
+  },
+  {
+   "i": 259,
+   "src": "a45a61f5",
+   "es": "El Benef. bruto también se\nllama margen bruto, así que su\nratio a veces se llama margen{05}{05}{05}"
+  }
+ ]
+}

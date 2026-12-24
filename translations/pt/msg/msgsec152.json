@@ -1,0 +1,285 @@
+{
+ "file": "msgsec152.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "c760510b",
+   "pt": "Expo O/I 1{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "93010c2f",
+   "pt": "Chefe! Chegou o convite pra {1B}C9Expo{1B}C1{1B}h0268!{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "25d3b667",
+   "pt": "Chegou o\noutono-inverno.{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "d3dbf971",
+   "pt": "Ah... Mas primeiro, temos que\ndevolver a primavera-verão.{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "779ffcab",
+   "pt": "{1B}C3%s{1B}C6 peças P/V devolvidas. Perda: {1B}C3%s{1B}C6\nienes.{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "29f1e713",
+   "pt": "Ops... Cuidado pra não comprar\npeças da estação demais.{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "5a6074b8",
+   "pt": "Nada sobrou da\nprimavera-verão.\nTudo vendido, uau!{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "ed7e313f",
+   "pt": "Vamos manter o\nritmo no O/I!{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "d3dbf971",
+   "pt": "Ah... Mas primeiro, temos que\ndevolver a primavera-verão.{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "779ffcab",
+   "pt": "{1B}C3%s{1B}C6 peças P/V devolvidas. Perda: {1B}C3%s{1B}C6\nienes.{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "9cad36de",
+   "pt": "Pouco estoque sobrou.\nVendeu bem.{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "3cf55ad3",
+   "pt": "Vamos manter o ritmo\nno O/I.{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "1c3c1c75",
+   "pt": "Ainda há peças que vendem no\noutono-inverno.{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "418729d3",
+   "pt": "A {1B}C9Expo{1B}C1{1B}h0268 de\noutono-inverno abre\nhoje, vamos!{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "28abbb3c",
+   "pt": "Uau, tantas peças\nde outono-inverno!\nNão sei escolher!{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "a51edb26",
+   "pt": "Vamos levar também o que está na\nmoda. Qual marca vemos primeiro?{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "49128ace",
+   "pt": "Expo O/I 2{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "dd529f83",
+   "pt": "Chefe! Chegou o\nconvite pra {1B}C9Expo{1B}C1{1B}h0268!{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "1f77d770",
+   "pt": "Vamos comprar o\noutono-inverno?{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "3c178d48",
+   "pt": "Ah, também devolvi o\nestoque de primavera-verão.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "779ffcab",
+   "pt": "{1B}C3%s{1B}C6 peças P/V devolvidas. Perda: {1B}C3%s{1B}C6\nienes.{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "9d421e9d",
+   "pt": "...Sobrou bastante. Cuidado pra\nnão comprar demais.{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "1aac156c",
+   "pt": "Aliás, nada sobrou da\nprimavera-verão e a meta foi\nbatida. Uau!{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "fede5d0f",
+   "pt": "Quase não sobrou\nestoque da estação!{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "05ef06d0",
+   "pt": "Vendemos bem.\nVamos manter o ritmo.{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "779ffcab",
+   "pt": "{1B}C3%s{1B}C6 peças P/V devolvidas. Perda: {1B}C3%s{1B}C6\nienes.{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "d269c904",
+   "pt": "O O/I parece\nótimo!{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "3a4414ee",
+   "pt": "Com quem negociamos primeiro?{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "dba2ec9a",
+   "pt": "Expo O/I 3{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "42a69f72",
+   "pt": "Chefe! A partir de hoje, a {1B}C9Expo{1B}C1{1B}h0268 de\nO/I está aberta!{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "a2daf586",
+   "pt": "Vamos logo!{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "deed1caa",
+   "pt": "Sobrou muito\nestoque, então eu\ndevolvi...{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "4f66dc98",
+   "pt": "Venda cedo as peças\nda estação, tá?\nVamos com tudo!{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "779ffcab",
+   "pt": "{1B}C3%s{1B}C6 peças P/V devolvidas. Perda: {1B}C3%s{1B}C6\nienes.{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "0d388757",
+   "pt": "Aliás, nada sobrou da\nprimavera-verão! Maravilha!{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "fede5d0f",
+   "pt": "Quase não sobrou\nestoque da estação!{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "05ef06d0",
+   "pt": "Vendemos bem.\nVamos manter o ritmo.{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "779ffcab",
+   "pt": "{1B}C3%s{1B}C6 peças P/V devolvidas. Perda: {1B}C3%s{1B}C6\nienes.{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "b880e292",
+   "pt": "Já conferiu as\n{1B}C9tendências{1B}C1{1B}h0243?{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "fb235139",
+   "pt": "Vamos comprar\nmuitas peças boas!{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "72935c70",
+   "pt": "Hm... Essa gritaria,\nserá que é...?{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "3598c1c5",
+   "pt": "...Sempre igual.{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "81e8e8cc",
+   "pt": "Expo O/I 4{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "904d50b9",
+   "pt": "O outono chegou!{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "426afcca",
+   "pt": "...Então, como todo ano,\na {1B}C9Expo{1B}C1{1B}h0268 de O/I\nestá aberta agora.{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "da0f0cf1",
+   "pt": "Vamos fazer\ncompras, gerente!{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "80520024",
+   "pt": "Ah, sobrou bastante\nprimavera-verão, então devolvi...{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "9524194b",
+   "pt": "Cuidado com o\nestoque!{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "779ffcab",
+   "pt": "{1B}C3%s{1B}C6 peças P/V devolvidas. Perda: {1B}C3%s{1B}C6\nienes.{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "6a7f8457",
+   "pt": "Aliás, nada sobrou da\nprimavera-verão! Maravilha!{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "fede5d0f",
+   "pt": "Quase não sobrou\nestoque da estação!{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "05ef06d0",
+   "pt": "Vendemos bem.\nVamos manter o ritmo.{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "779ffcab",
+   "pt": "{1B}C3%s{1B}C6 peças P/V devolvidas. Perda: {1B}C3%s{1B}C6\nienes.{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "a9efb3a6",
+   "pt": "Eu amo a {1B}C9Expo{1B}C1{1B}h0268!\nSó de ver os novos\nestilos já fico animada...{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "54571183",
+   "pt": "Ah, mas são as\ncompras que definem\nas vendas, sabe.{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "f8bbbbab",
+   "pt": "Tudo depende do\nseu olhar!{05}{05}{05}"
+  }
+ ]
+}

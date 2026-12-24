@@ -1,0 +1,350 @@
+{
+ "file": "msgsec033.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "affe0987",
+   "fr": "Une promo est déjà en cours.{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "8c697b20",
+   "fr": "Aucune fan pour aider à la promo.{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "47f7b299",
+   "fr": "Laisse-moi rénover ta boutique !{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "fb951197",
+   "fr": "Avec moi, les soldes vont cartonner !{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "3db9ea54",
+   "fr": "Avec la pub, la foule va venir !{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "6c4ec1a7",
+   "fr": "Je parlerai de ta\nboutique !{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "71ee9625",
+   "fr": "Je m'occupe du\ntract !{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "720bdf28",
+   "fr": "Vente privée chez nous.\nJe viens t'aider !{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "56593509",
+   "fr": "Je t'aide avec les\nclientes. Allons-y !{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "ca369a9f",
+   "fr": "Ouais ! On a réussi !{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "000594e5",
+   "fr": "Super !{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "4c7fbf95",
+   "fr": "Pas mal du tout, hein ?{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "ea360371",
+   "fr": "Hmm...\nRaté.{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "57690637",
+   "fr": "... Mieux que prévu.\nHaha, c'est amusant.{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "8da989f0",
+   "fr": "Hmpf... Tu commences à m'amuser.{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "b78a9b30",
+   "fr": "Désolée, les affaires, c'est sérieux.{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "c4674774",
+   "fr": "Pourquoi ne pas abandonner ?{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "602a9b15",
+   "fr": "Mignonne ? Quelle\npetite effrontée !{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "61d713c9",
+   "fr": "Encore à me piquer mes clientes ?!{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "50015bdf",
+   "fr": "C'est comme ça !{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "c97cbe33",
+   "fr": "Hahaha ! Tu ne fais pas le poids !{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "3479954e",
+   "fr": "Grr... Mais quoi... !{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "0b1e73c5",
+   "fr": "Pas mal du tout !{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "52f12744",
+   "fr": "Comme prévu.{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "483d4465",
+   "fr": "Héhé, comme prévu\n{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "bed9eda3",
+   "fr": "Ouah ! J'ai perdu !{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "15dc819b",
+   "fr": "Jolie promo !{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "c932ef82",
+   "fr": "Eh bien, c'est la vie.{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "b5c2e6c7",
+   "fr": "Haha ! J'aime\nce genre d'erreur !{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "9090f864",
+   "fr": "Suivre le plan, compris !{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "4c287ecb",
+   "fr": "Allez ! On donne tout !{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "44a175be",
+   "fr": "Tout est prêt !{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "d7086764",
+   "fr": "Allez, la promo commence !{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "e75cc7f9",
+   "fr": "Héhé... je le savais.{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "3995ef18",
+   "fr": "Pas mal du tout.{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "c894cb85",
+   "fr": "Bon, ça ira.{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "85b3f198",
+   "fr": "... Bluffant. Pas mal !{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "2a07ce98",
+   "fr": "Hmpf...\nEn affaires, on anticipe.{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "f65599c4",
+   "fr": "Bon, pas mal du tout !{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "e2b98a5f",
+   "fr": "Mal deviné...{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "1586087f",
+   "fr": "Ah... Tu gagnes.{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "9e8355c0",
+   "fr": "Ha ! Toute cette attention\nà mon âge ! Tant de beautés\nici, je fais fortune ! Haha !{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "6ac6e2b8",
+   "fr": "Petite, tu n'as ni mes années\nni mon cran. Inutile\nd'essayer de me bousculer !{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "c33a847e",
+   "fr": "Tu crois me tenir tête ?\nElle est bien bonne ! Héhé{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "30b83a7f",
+   "fr": "Comment oses-tu\nme tenir tête !\nQuel culot !{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "7065d9f0",
+   "fr": "Quelqu'un d'honnête et\ndroit comme moi ne ferait\njamais une chose pareille !{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "08fb3a29",
+   "fr": "Les femmes sont sérieuses et\nfidèles : le travail, c'est tout.\nPas de coucheries avec nous !{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "c9c398bc",
+   "fr": "Des minettes qui rivalisent ? Non !\nLes affaires, c'est la guerre !\nUn minois peut cacher un démon !{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "4b7ed084",
+   "fr": "Qui oserait défier un\nvétéran comme moi ? Personne !{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "9cd79ca8",
+   "fr": "Ne me\nsous-estime pas !{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "c6762537",
+   "fr": "Mieux que\nje pensais !{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "f58d942e",
+   "fr": "Beau résultat.{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "27456517",
+   "fr": "Tu ne me battras\npas. Tu verras !{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "94462de0",
+   "fr": "Tu vois enfin le\nvrai talent de U&A.{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "69894301",
+   "fr": "À revoir...{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "d9fc08b5",
+   "fr": "Quelle horreur...{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "3c168b6c",
+   "fr": "Pas prévu, ça...\nIl faut revoir ma tactique.{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "df440f64",
+   "fr": "Beau travail !{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "48ec0445",
+   "fr": "Ouais, pas mal !{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "c932ef82",
+   "fr": "Eh bien, c'est la vie.{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "64d1ebe0",
+   "fr": "Ça n'a pas vraiment marché...{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "8554257f",
+   "fr": "Youpi !\nOn est lancées !{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "b6372388",
+   "fr": "Ça ne va pas fort.{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "64d1ebe0",
+   "fr": "Ça n'a pas vraiment marché...{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "0786208c",
+   "fr": "Oh non !\nÇa va très mal...{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "7dfe2725",
+   "fr": "Patronne ! Un problème !\nLa promo de la boutique\nrivale fait un carton !{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "a4ae145c",
+   "fr": "Patronne ! Ne les\nlaissons pas gagner !{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "f26c144d",
+   "fr": "Ne les laissons pas gagner !{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "664b2338",
+   "fr": "Leur boutique...\nLa promo a raté. Ouf, ils\nn'ont pas pris tes clientes.{05}{05}{05}"
+  }
+ ]
+}

@@ -99,7 +99,7 @@ struct App {
     bool proc_cancelled = false;      // cancel requested; its exit must not reach the wizard
     Command queued;                   // started once the previous child is gone
     GameLog game_log;                 // <data>/logs/game.log while the game runs
-    Language language = Language::English;  // the one picked in the language list
+    GameVariant language = GameVariant::En;  // the one picked in the language list
     Fonts fonts;
 };
 
@@ -331,20 +331,30 @@ UiAction draw_need_dump(const Wizard& w, const Fonts& f) {
     return act;
 }
 
-// One entry per Language, in the enum's order.
+// One entry per GameVariant, in the enum's order.
 struct LanguageText {
-    const char* name;
     const char* about;
     const char* confirm;
+    const char* installed;
 };
 constexpr LanguageText kLanguages[] = {
-    {"English", "The game's text in English, made from your own dump. Included, no download.", "Continue in English"},
-    {"Italiano", "I testi del gioco in italiano, creati dalla tua copia. Inclusi, niente da scaricare.",
-     "Continua in italiano"},
-    {"Japanese (original)", "The original game, as it is.", "Continue in Japanese"},
+    {"The game's text in English, made from your own dump. Included, no download.", "Continue in English",
+     "English translation installed. Runs with the Zakuro emulator."},
+    {"Die Texte des Spiels auf Deutsch, aus deiner eigenen Kopie erstellt. Enthalten, kein Download.",
+     "Auf Deutsch weiter", "Deutsche Übersetzung installiert. Läuft mit dem Emulator Zakuro."},
+    {"Los textos del juego en español, creados a partir de tu copia. Incluidos, sin descargas.",
+     "Continuar en español", "Traducción al español instalada. Usa el emulador Zakuro."},
+    {"Les textes du jeu en français, créés à partir de ta copie. Inclus, rien à télécharger.",
+     "Continuer en français", "Traduction française installée. Utilise l'émulateur Zakuro."},
+    {"I testi del gioco in italiano, creati dalla tua copia. Inclusi, niente da scaricare.", "Continua in italiano",
+     "Traduzione italiana installata. Usa l'emulatore Zakuro."},
+    {"Os textos do jogo em português, criados a partir da sua cópia. Incluídos, sem downloads.",
+     "Continuar em português", "Tradução para o português instalada. Usa o emulador Zakuro."},
+    {"The original game, as it is.", "Continue in Japanese", "Japanese original. Runs with the Zakuro emulator."},
 };
+static_assert(IM_ARRAYSIZE(kLanguages) == kVariantCount);
 
-UiAction draw_choose_language(const Wizard& w, const Fonts& f, Language& language) {
+UiAction draw_choose_language(const Wizard& w, const Fonts& f, GameVariant& language) {
     header(f, 2);
 
     UiAction act = UiAction::None;
@@ -354,10 +364,10 @@ UiAction draw_choose_language(const Wizard& w, const Fonts& f, Language& languag
         if (!w.rom().empty()) dim_wrapped(("Dump: " + path_to_utf8(w.rom())).c_str());
 
         ImGui::SetNextItemWidth(-FLT_MIN);
-        if (ImGui::BeginCombo("##language", kLanguages[static_cast<int>(language)].name)) {
-            for (int i = 0; i < IM_ARRAYSIZE(kLanguages); ++i) {
+        if (ImGui::BeginCombo("##language", variant_entry(language).name)) {
+            for (int i = 0; i < kVariantCount; ++i) {
                 const bool selected = i == static_cast<int>(language);
-                if (ImGui::Selectable(kLanguages[i].name, selected)) language = static_cast<Language>(i);
+                if (ImGui::Selectable(kVariantNames[i].name, selected)) language = static_cast<GameVariant>(i);
                 if (selected) ImGui::SetItemDefaultFocus();
             }
             ImGui::EndCombo();
@@ -419,9 +429,7 @@ UiAction draw_home(const Wizard& w, const Fonts& f) {
         draw_title(f, "Ready to play");
 
         const GameVariant variant = const_cast<Wizard&>(w).config().game.variant;
-        dim_wrapped(variant == GameVariant::En   ? "English translation installed. Runs with the Zakuro emulator."
-                    : variant == GameVariant::It ? "Traduzione italiana installata. Usa l'emulatore Zakuro."
-                                                 : "Japanese original. Runs with the Zakuro emulator.");
+        dim_wrapped(kLanguages[static_cast<int>(variant)].installed);
 
         if (big_button("Play", -FLT_MIN)) act = UiAction::Play;
 
@@ -548,9 +556,7 @@ int main(int argc, char** argv) {
     app->paths.cc_bin = path_arg("--cc-bin", exe_dir / "recomp" / "llvm-mingw" / "bin");
     app->config_file = dirs.config_file;
     app->notices_dir = exe_dir;
-    app->language = cfg.game.variant == fab::GameVariant::Jp   ? fab::Language::Japanese
-                    : cfg.game.variant == fab::GameVariant::It ? fab::Language::Italian
-                                                               : fab::Language::English;
+    app->language = cfg.game.variant;
     app->wiz = std::make_unique<fab::Wizard>(cfg, dirs);
     {
         std::error_code ec;

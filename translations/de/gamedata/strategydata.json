@@ -1,0 +1,131 @@
+{
+ "file": "strategydata.bin",
+ "fields": [
+  {
+   "off": 16,
+   "len": 17,
+   "src": "d04247e1",
+   "de": "Sommersale"
+  },
+  {
+   "off": 72,
+   "len": 17,
+   "src": "2db0f8c6",
+   "de": "Weihnachtssale"
+  },
+  {
+   "off": 128,
+   "len": 17,
+   "src": "8f11c500",
+   "de": "Schlusssale"
+  },
+  {
+   "off": 184,
+   "len": 17,
+   "src": "c60f17a0",
+   "de": "Räumungssale"
+  },
+  {
+   "off": 240,
+   "len": 17,
+   "src": "6add1c60",
+   "de": "Flyer"
+  },
+  {
+   "off": 296,
+   "len": 17,
+   "src": "c63c7352",
+   "de": "Werbepost"
+  },
+  {
+   "off": 352,
+   "len": 17,
+   "src": "10efa184",
+   "de": "Onlinewerbung"
+  },
+  {
+   "off": 408,
+   "len": 17,
+   "src": "3f0003ff",
+   "de": "Magazinanzeige"
+  },
+  {
+   "off": 464,
+   "len": 17,
+   "src": "aec7435c",
+   "de": "Gratisbeigaben"
+  },
+  {
+   "off": 520,
+   "len": 17,
+   "src": "d795f11f",
+   "de": "Aktionswoche"
+  },
+  {
+   "off": 576,
+   "len": 17,
+   "src": "2deabc42",
+   "de": "Floorshow"
+  },
+  {
+   "off": 632,
+   "len": 17,
+   "src": "c3693612",
+   "de": "Auslage neu"
+  },
+  {
+   "off": 688,
+   "len": 17,
+   "src": "72bcf86e",
+   "de": "Laden umstellen"
+  },
+  {
+   "off": 744,
+   "len": 17,
+   "src": "6ce50cd9",
+   "de": "Frühsale"
+  },
+  {
+   "off": 800,
+   "len": 17,
+   "src": "79cebea9",
+   "de": "Große Kampagne"
+  },
+  {
+   "off": 856,
+   "len": 17,
+   "src": "7679358e",
+   "de": "Werbegeschenke"
+  },
+  {
+   "off": 912,
+   "len": 17,
+   "src": "da26e0d4",
+   "de": "Event geben"
+  },
+  {
+   "off": 968,
+   "len": 17,
+   "src": "c24f92e5",
+   "de": "Party geben"
+  },
+  {
+   "off": 1024,
+   "len": 17,
+   "src": "ed401373",
+   "de": "Gerücht 1"
+  },
+  {
+   "off": 1080,
+   "len": 17,
+   "src": "6fea1356",
+   "de": "Gerücht 2"
+  },
+  {
+   "off": 1136,
+   "len": 17,
+   "src": "248ae9c7",
+   "de": "Gerücht 3"
+  }
+ ]
+}

@@ -16,7 +16,7 @@ def test_packaging_readme_has_credits_and_requirements():
     text = (REPO / "packaging" / "README.txt").read_text(encoding="utf-8")
 
     required = (
-        "English and Italian translations by the restyle-3d project, MIT license — https://github.com/gomualbe/restyle-3d",
+        "Translations by the restyle-3d project, MIT license — https://github.com/gomualbe/restyle-3d",
         "decrypted",
         "No game data is included",
         "CTR-P-AFVJ",
@@ -25,7 +25,7 @@ def test_packaging_readme_has_credits_and_requirements():
         "Zakuro",
         "recomplauncher.json",
         "M PLUS Rounded",
-        "Italiano",
+        "German, Spanish, French, Italian and Brazilian Portuguese",
     )
 
     for s in required:

@@ -1,0 +1,480 @@
+{
+ "file": "msgsec161.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "864f4609",
+   "de": "Spezial Lv3_Mirei 1. Frage{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "a5701a52",
+   "de": "Uff, billiges Zeug...\nNa gut.{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "a0c06767",
+   "de": "Was Gutes in Beige?\nZeig mal.{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "0be4b499",
+   "de": "Spezial Lv3_Mirei 2. Frage{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "dd5a9af1",
+   "de": "Immer noch so ein Schuppen...\nNa ja, wenn du ein gutes Top\nhast, nehm ich's.{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "1f501721",
+   "de": "Spezial Lv3_Ruri 1. Frage{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "5ba95eb0",
+   "de": "Kollegen haben mich\nzum Skitrip geladen.\nHast du Jacken?{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "a666df2a",
+   "de": "Spezial Lv3_Ruri 2. Frage{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "556607ae",
+   "de": "Eine Freundin aus der Schule\nhat mich zum Onsen geladen.\nHast du Hosen?{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "95c59647",
+   "de": "Spezial Lv3_Noriko 1. Frage{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "1bb187a6",
+   "de": "Am Empfang grüßt mich der\nSohn vom Chef manchmal.{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "385c1cb3",
+   "de": "Er ist so gut erzogen, einfach\nreizend.{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "3498afb1",
+   "de": "Ich will ihn erobern\nund gut heiraten!{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "00af5b0c",
+   "de": "Wenn ich hübscher werde,\nbemerkt er mich dann?{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "f879772e",
+   "de": "Suchst du mir\neinen engen Rock?{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "835331a4",
+   "de": "Spezial Lv3_Noriko 2. Frage{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "699d5735",
+   "de": "Ich glaube, der Sohn vom Chef\nhat heute hergeschaut... Oder\nwar's Einbildung?{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "bbcf4655",
+   "de": "Muss ich femininer wirken...?{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "5560cc07",
+   "de": "Hast du was mit\nBlumenmuster?{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "6ad706a0",
+   "de": "Spezial Lv3_Sara 1. Frage{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "7357be8d",
+   "de": "Hallo, schöner Laden!\nKein Wunder, dass Ricks\nArtikel ihn lobte!{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "b562ce78",
+   "de": "Heute hab ich ein Date mit\nmeinem Lehrer, das erste\nseit einem Monat.{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "20b77944",
+   "de": "Bei unseren seltenen Dates\nwill ich für ihn feminin\nwirken.{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "f55d65cd",
+   "de": "Hast du Einteiler?{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "64c03004",
+   "de": "Spezial Lv3_Sara 2. Frage{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "48a65fb2",
+   "de": "Damit er nicht fremdgeht,\nplane ich ab und zu ein\nromantisches Dinner.{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "a8194f44",
+   "de": "Habt ihr Cocktailkleider?{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "7b54b491",
+   "de": "Spezial Lv3_Neon 1. Frage{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "654ea9d8",
+   "de": "Hallo! Ich arbeite\nhier als\nHundefriseurin.{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "0a0bb389",
+   "de": "Nach dem Trimmen schau ich\noft hier vorbei.{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "ee5fff91",
+   "de": "Hast du gute Unterwäsche?{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "8c807102",
+   "de": "Spezial Lv3_Neon 2. Frage{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "934d0889",
+   "de": "Süße Hunde machen mich\nimmer ganz sanft.{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "1cd52398",
+   "de": "Heute hätte ich gern\nUnterwäsche...{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "6f219757",
+   "de": "Spezial Lv3_Hitomi 2. Frage{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "0743392b",
+   "de": "Ah, Chefin!\nLange her!{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "018e1c54",
+   "de": "Mein Laden läuft in\nletzter Zeit super...{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "9a93c11d",
+   "de": "Jetzt bin ich sogar im\nTV, da muss ich auf\nmein Outfit achten.{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "7003121b",
+   "de": "Such mir heute einen\n{1B}C9Glamour{1B}C1{1B}h0276-Bolero aus!{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "2ce340b3",
+   "de": "Spezial Lv3_Tamaki 2. Frage{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "cb0c9a9b",
+   "de": "Schön, dich zu sehen.{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "1d5d3812",
+   "de": "Hör mal! Ich hab\nmeine Traumapotheke\neröffnet...{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "c61795ac",
+   "de": "Läuft ganz gut, hehe...{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "d9d362d6",
+   "de": "Hast du Schuhe zu diesem\nOutfit?{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "ceb241d2",
+   "de": "Spezial Lv3_Manami 2. Frage{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "e7634e38",
+   "de": "Es läuft weiter super! Ich bin\nan den Schreibtisch befördert.{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "ca1eb713",
+   "de": "Ich will erwachsener\nwirken. Was\nempfiehlst du?{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "fb0bce6e",
+   "de": "Spezial Lv4_Ange 1. Frage{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "d7699d2c",
+   "de": "Hey! Bei den Sachen von hier\ngeht die Naht auf. Wie prüft\nihr die eigentlich?{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "6c052c07",
+   "de": "Tut mir sehr leid.\nIch tausche es um.{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "ad2fae34",
+   "de": "Lass mich schauen.{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "27b54267",
+   "de": "Schauen? Traust du\nder Kundin etwa\nnicht?!{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "8836ca36",
+   "de": "...Chefin, die ist eine ganz\nfiese {1B}C9Nörglerin{1B}C1{1B}h0228!\nVorsicht mit ihr!{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "2045cf50",
+   "de": "Beim Einpacken hab ich alles\ngenau geprüft...{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "cc000617",
+   "de": "Vielleicht ging\ndie Naht erst\nbeim Tragen auf?{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "46904231",
+   "de": "...Stimmt auch.{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "34bfd34e",
+   "de": "Na schön. Meine Assistentin\nkann's nähen. Zeig mir die\nlangen Kleider.{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "c0a85edb",
+   "de": "Spezial Lv4_Yoshino 1. Frage{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "a8a1e3de",
+   "de": "Hallo.\nHast du Tops?{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "70395302",
+   "de": "Spezial Lv4_Yoshino 2. Frage{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "7e9c7c49",
+   "de": "Hi, ich hab dir heute\nwas mitgebracht.{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "a7ae2712",
+   "de": "Mein Mann ist Boss, da kriegen\nwir viel geschenkt. Iss es,\nsolange es frisch ist!{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "b7fa62fc",
+   "de": "Oh, danke...\nWas ist das wohl?{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "11188262",
+   "de": "Oh, eine Luxusmelone!\nDie kostet 15.000 Yen!\nDu bist so lieb, Chefin!{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "8d218153",
+   "de": "Ab in den Kühlschrank!{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "b6bedd94",
+   "de": "Und suchst du mir\nein Teil aus?{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "0b9b35b2",
+   "de": "Spezial Lv4_Yoshino 3. Frage{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "c4487b36",
+   "de": "Hey!{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "57155cf8",
+   "de": "Frau Yoshino,\nwillkommen!{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "8d6cefe7",
+   "de": "Die Frau von einem meiner\nJungs hat mir erzählt...{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "3cd9dc04",
+   "de": "Die {1B}C9Inhaberin{1B}C1{1B}h0005 eines anderen\nLadens soll dich belästigen,\nstimmt das?{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "cb83022e",
+   "de": "Sollen meine Jungs\ndas regeln?{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "4c4a2af3",
+   "de": "Iiih!!\nNein, gar nicht, danke\nfür die Sorge!{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "be998af3",
+   "de": "Alles gut, wirklich.\nKein Laden macht Ärger,\nalso, ja!{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "9a7b66b8",
+   "de": "Hm, na gut. Sag Bescheid,\nwenn was ist.{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "54865d36",
+   "de": "So, was, das mich\naufmuntert?{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "d56fddf4",
+   "de": "Spezial Lv4_Kanoko 1. Frage{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "cf71f04b",
+   "de": "Du bist genau wie ich\nin jungen Jahren...{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "1c423d13",
+   "de": "Wenn Frauen wie du sich nicht\nanstrengen, läuft die Welt\nnicht rund, was.{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "2667c17c",
+   "de": "Wusstest du? Vier von\nsieben Schweizer\nMinistern sind Frauen.{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "ce568241",
+   "de": "Frauen an der\nMacht: kein Krieg.{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "5cbf1d41",
+   "de": "Niemand will, dass\nKinder sterben.{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "369f0e68",
+   "de": "Ach, ach, vergiss mein\nGerede... Zeigst du mir\nheute Unterwäsche?{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "69cf6c49",
+   "de": "Spezial Lv4_Kanoko 2. Frage{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "24744e44",
+   "de": "Shoppen ist für mich\neine Belohnung.{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "54c0e913",
+   "de": "Je mehr ich schufte,\ndesto mehr kauf ich!{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "517d96a4",
+   "de": "Wenn keiner was ausgibt,\nstockt auch die Wirtschaft.{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "3b513973",
+   "de": "Und wofür geben die\nMänner Geld aus?{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "2ae9df5d",
+   "de": "Suff, Frauen,\nZocken, billig!{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "da08f6b5",
+   "de": "Ich hab ein Restaurant,\nalso mecker ich nicht.{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "18a6be52",
+   "de": "Also shoppe ich\nzum Wohle aller!{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "5369404a",
+   "de": "Zeig mir ein paar\nschicke Tops, ja?{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "bbb98ff1",
+   "de": "Spezial Lv4_Kanoko 3. Frage{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "f7b347b6",
+   "de": "Im Restaurant bedient man ja\nstets im Tatami-Raum. Ich\nwill was mit Rüschen tragen.{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "3cb9d916",
+   "de": "Hast du Röcke?{05}{05}{05}"
+  }
+ ]
+}

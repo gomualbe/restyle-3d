@@ -1,0 +1,251 @@
+{
+ "file": "hairstyledata.bin",
+ "fields": [
+  {
+   "off": 4,
+   "len": 25,
+   "src": "8bbaaa73",
+   "de": "Glatter Hochsteck"
+  },
+  {
+   "off": 42,
+   "len": 25,
+   "src": "3c2f5f42",
+   "de": "Lässig glatt"
+  },
+  {
+   "off": 80,
+   "len": 25,
+   "src": "b8a1ca73",
+   "de": "Raspelkurz"
+  },
+  {
+   "off": 118,
+   "len": 25,
+   "src": "9ac5ef2c",
+   "de": "Anliegend kurz"
+  },
+  {
+   "off": 156,
+   "len": 25,
+   "src": "c57c7780",
+   "de": "Fluffiger Bob"
+  },
+  {
+   "off": 194,
+   "len": 25,
+   "src": "4dc6956a",
+   "de": "Pilzkopf"
+  },
+  {
+   "off": 232,
+   "len": 25,
+   "src": "07a7fe06",
+   "de": "Kurz, außen gewellt"
+  },
+  {
+   "off": 270,
+   "len": 25,
+   "src": "c809220d",
+   "de": "Luftig kurz"
+  },
+  {
+   "off": 308,
+   "len": 25,
+   "src": "cf47498b",
+   "de": "Schräger Bob"
+  },
+  {
+   "off": 346,
+   "len": 25,
+   "src": "a65b9686",
+   "de": "Süße Tolle"
+  },
+  {
+   "off": 384,
+   "len": 25,
+   "src": "83ea5340",
+   "de": "Lässiger Bob"
+  },
+  {
+   "off": 422,
+   "len": 25,
+   "src": "99b4971d",
+   "de": "Süßer Bob"
+  },
+  {
+   "off": 460,
+   "len": 25,
+   "src": "7426da09",
+   "de": "Kurz zurückgekämmt"
+  },
+  {
+   "off": 498,
+   "len": 25,
+   "src": "e7d2e0d3",
+   "de": "Mittellang glatt"
+  },
+  {
+   "off": 536,
+   "len": 25,
+   "src": "8501b29c",
+   "de": "Natürlich mittellang"
+  },
+  {
+   "off": 574,
+   "len": 25,
+   "src": "832f0d63",
+   "de": "Glamourlocken"
+  },
+  {
+   "off": 612,
+   "len": 25,
+   "src": "aa59e228",
+   "de": "Glatter Stufenschnitt"
+  },
+  {
+   "off": 650,
+   "len": 25,
+   "src": "7a4e3d57",
+   "de": "Klassische Welle"
+  },
+  {
+   "off": 688,
+   "len": 25,
+   "src": "360bf62b",
+   "de": "Stufiger Wolf"
+  },
+  {
+   "off": 726,
+   "len": 25,
+   "src": "51b53a19",
+   "de": "Spiraldauerwelle"
+  },
+  {
+   "off": 764,
+   "len": 25,
+   "src": "43eb35a8",
+   "de": "Pferdeschwanz mit Zopf"
+  },
+  {
+   "off": 802,
+   "len": 25,
+   "src": "b4f1c766",
+   "de": "Schlicht glatt"
+  },
+  {
+   "off": 840,
+   "len": 25,
+   "src": "8711bf17",
+   "de": "Asia-Glatt"
+  },
+  {
+   "off": 878,
+   "len": 25,
+   "src": "440ef8b5",
+   "de": "Streng glatt"
+  },
+  {
+   "off": 916,
+   "len": 25,
+   "src": "6bbc3f5f",
+   "de": "Natürlich glatt"
+  },
+  {
+   "off": 954,
+   "len": 25,
+   "src": "24935c5b",
+   "de": "Volle Locken"
+  },
+  {
+   "off": 992,
+   "len": 25,
+   "src": "c86a5845",
+   "de": "Puppenwellen"
+  },
+  {
+   "off": 1030,
+   "len": 25,
+   "src": "675b0da4",
+   "de": "Üppige Wellen"
+  },
+  {
+   "off": 1068,
+   "len": 25,
+   "src": "6e6306d2",
+   "de": "Mix-Dauerwelle"
+  },
+  {
+   "off": 1106,
+   "len": 25,
+   "src": "da608aa3",
+   "de": "Großer Chignon"
+  },
+  {
+   "off": 1144,
+   "len": 25,
+   "src": "227279f8",
+   "de": "Seitlicher Chignon"
+  },
+  {
+   "off": 1182,
+   "len": 25,
+   "src": "92187487",
+   "de": "Abendfrisur"
+  },
+  {
+   "off": 1220,
+   "len": 25,
+   "src": "f05e34cc",
+   "de": "Oben gestylt"
+  },
+  {
+   "off": 1258,
+   "len": 25,
+   "src": "a2a728d5",
+   "de": "Halb hochgesteckt"
+  },
+  {
+   "off": 1296,
+   "len": 25,
+   "src": "55bf9218",
+   "de": "Lockerer Seitendutt"
+  },
+  {
+   "off": 1334,
+   "len": 25,
+   "src": "1050ad14",
+   "de": "Pferdeschwanz"
+  },
+  {
+   "off": 1372,
+   "len": 25,
+   "src": "145c687d",
+   "de": "Lockere Zöpfe"
+  },
+  {
+   "off": 1410,
+   "len": 25,
+   "src": "2f1c1b7c",
+   "de": "Seitenzopf"
+  },
+  {
+   "off": 1448,
+   "len": 25,
+   "src": "0491b5ef",
+   "de": "Afro"
+  },
+  {
+   "off": 1486,
+   "len": 25,
+   "src": "8992b704",
+   "de": "Geflochtener Zopf"
+  },
+  {
+   "off": 1524,
+   "len": 25,
+   "src": "5897ff5d",
+   "de": "Nur für Midori"
+  }
+ ]
+}

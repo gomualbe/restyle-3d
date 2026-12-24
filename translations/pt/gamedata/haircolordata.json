@@ -1,0 +1,239 @@
+{
+ "file": "haircolordata.bin",
+ "fields": [
+  {
+   "off": 4,
+   "len": 25,
+   "src": "13400864",
+   "pt": "Bege leitoso"
+  },
+  {
+   "off": 42,
+   "len": 25,
+   "src": "cc567eef",
+   "pt": "Chá com leite"
+  },
+  {
+   "off": 80,
+   "len": 25,
+   "src": "408952c8",
+   "pt": "Avelã"
+  },
+  {
+   "off": 118,
+   "len": 25,
+   "src": "6bdcae5a",
+   "pt": "Castanho cinza"
+  },
+  {
+   "off": 156,
+   "len": 25,
+   "src": "f51a748d",
+   "pt": "Castanho moca"
+  },
+  {
+   "off": 194,
+   "len": 25,
+   "src": "6784530b",
+   "pt": "Expresso"
+  },
+  {
+   "off": 232,
+   "len": 25,
+   "src": "a7c7a990",
+   "pt": "Canário"
+  },
+  {
+   "off": 270,
+   "len": 25,
+   "src": "664cd89f",
+   "pt": "Amarelo forte"
+  },
+  {
+   "off": 308,
+   "len": 25,
+   "src": "36fbfa5d",
+   "pt": "Mel"
+  },
+  {
+   "off": 346,
+   "len": 25,
+   "src": "c1d86d71",
+   "pt": "Calêndula"
+  },
+  {
+   "off": 384,
+   "len": 25,
+   "src": "fa12e7c8",
+   "pt": "Castanha"
+  },
+  {
+   "off": 422,
+   "len": 25,
+   "src": "cfea02bf",
+   "pt": "Café com leite"
+  },
+  {
+   "off": 460,
+   "len": 25,
+   "src": "2ecc99ec",
+   "pt": "Sépia"
+  },
+  {
+   "off": 498,
+   "len": 25,
+   "src": "6ea85155",
+   "pt": "Chocolate"
+  },
+  {
+   "off": 536,
+   "len": 25,
+   "src": "1754799d",
+   "pt": "Castanho bordo"
+  },
+  {
+   "off": 574,
+   "len": 25,
+   "src": "cf90b633",
+   "pt": "Cacau"
+  },
+  {
+   "off": 612,
+   "len": 25,
+   "src": "811d86be",
+   "pt": "Castanho natural"
+  },
+  {
+   "off": 650,
+   "len": 25,
+   "src": "537c5c34",
+   "pt": "Castanho escuro"
+  },
+  {
+   "off": 688,
+   "len": 25,
+   "src": "95886842",
+   "pt": "Canela"
+  },
+  {
+   "off": 726,
+   "len": 25,
+   "src": "74ae97d2",
+   "pt": "Caramelo latte"
+  },
+  {
+   "off": 764,
+   "len": 25,
+   "src": "6dd9660e",
+   "pt": "Castanho laranja"
+  },
+  {
+   "off": 802,
+   "len": 25,
+   "src": "84e32e23",
+   "pt": "Laranja pêssego"
+  },
+  {
+   "off": 840,
+   "len": 25,
+   "src": "1f8229e0",
+   "pt": "Damasco"
+  },
+  {
+   "off": 878,
+   "len": 25,
+   "src": "798b5393",
+   "pt": "Castanho rosado"
+  },
+  {
+   "off": 916,
+   "len": 25,
+   "src": "29ce0e4d",
+   "pt": "Vermelho paixão"
+  },
+  {
+   "off": 954,
+   "len": 25,
+   "src": "7de7e8cb",
+   "pt": "Granada"
+  },
+  {
+   "off": 992,
+   "len": 25,
+   "src": "37bc9ee7",
+   "pt": "Cereja escura"
+  },
+  {
+   "off": 1030,
+   "len": 25,
+   "src": "539b4b47",
+   "pt": "Rosa fada"
+  },
+  {
+   "off": 1068,
+   "len": 25,
+   "src": "980228ad",
+   "pt": "Malva enevoado"
+  },
+  {
+   "off": 1106,
+   "len": 25,
+   "src": "3858fe61",
+   "pt": "Roxo intenso"
+  },
+  {
+   "off": 1144,
+   "len": 25,
+   "src": "f97e73af",
+   "pt": "Rosa acinzentado"
+  },
+  {
+   "off": 1182,
+   "len": 25,
+   "src": "c11571da",
+   "pt": "Ameixa"
+  },
+  {
+   "off": 1220,
+   "len": 25,
+   "src": "db686b3d",
+   "pt": "Preto"
+  },
+  {
+   "off": 1258,
+   "len": 25,
+   "src": "31aa0093",
+   "pt": "Preto azulado"
+  },
+  {
+   "off": 1296,
+   "len": 25,
+   "src": "c6a782bb",
+   "pt": "Azul gelo"
+  },
+  {
+   "off": 1334,
+   "len": 25,
+   "src": "32d29116",
+   "pt": "Azul-celeste"
+  },
+  {
+   "off": 1372,
+   "len": 25,
+   "src": "f5e4cbdf",
+   "pt": "Azul pavão"
+  },
+  {
+   "off": 1410,
+   "len": 25,
+   "src": "0889d6c5",
+   "pt": "Verde claro"
+  },
+  {
+   "off": 1448,
+   "len": 25,
+   "src": "e3350dc3",
+   "pt": "Verde acinzentado"
+  }
+ ]
+}

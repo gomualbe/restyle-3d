@@ -1,0 +1,251 @@
+{
+ "file": "hairstyledata.bin",
+ "fields": [
+  {
+   "off": 4,
+   "len": 25,
+   "src": "8bbaaa73",
+   "fr": "Chignon haut lisse"
+  },
+  {
+   "off": 42,
+   "len": 25,
+   "src": "3c2f5f42",
+   "fr": "Raides naturels"
+  },
+  {
+   "off": 80,
+   "len": 25,
+   "src": "b8a1ca73",
+   "fr": "Très courts"
+  },
+  {
+   "off": 118,
+   "len": 25,
+   "src": "9ac5ef2c",
+   "fr": "Courts ajustés"
+  },
+  {
+   "off": 156,
+   "len": 25,
+   "src": "c57c7780",
+   "fr": "Carré flou et doux"
+  },
+  {
+   "off": 194,
+   "len": 25,
+   "src": "4dc6956a",
+   "fr": "Coupe au bol"
+  },
+  {
+   "off": 232,
+   "len": 25,
+   "src": "07a7fe06",
+   "fr": "Courts pointes en dehors"
+  },
+  {
+   "off": 270,
+   "len": 25,
+   "src": "c809220d",
+   "fr": "Courts aériens"
+  },
+  {
+   "off": 308,
+   "len": 25,
+   "src": "cf47498b",
+   "fr": "Carré plongeant lisse"
+  },
+  {
+   "off": 346,
+   "len": 25,
+   "src": "a65b9686",
+   "fr": "Banane mignonne"
+  },
+  {
+   "off": 384,
+   "len": 25,
+   "src": "83ea5340",
+   "fr": "Carré décontracté"
+  },
+  {
+   "off": 422,
+   "len": 25,
+   "src": "99b4971d",
+   "fr": "Carré tendre"
+  },
+  {
+   "off": 460,
+   "len": 25,
+   "src": "7426da09",
+   "fr": "Courts plaqués arrière"
+  },
+  {
+   "off": 498,
+   "len": 25,
+   "src": "e7d2e0d3",
+   "fr": "Mi-longs raides"
+  },
+  {
+   "off": 536,
+   "len": 25,
+   "src": "8501b29c",
+   "fr": "Mi-longs naturels"
+  },
+  {
+   "off": 574,
+   "len": 25,
+   "src": "832f0d63",
+   "fr": "Boucles glamour"
+  },
+  {
+   "off": 612,
+   "len": 25,
+   "src": "aa59e228",
+   "fr": "Dégradé lisse"
+  },
+  {
+   "off": 650,
+   "len": 25,
+   "src": "7a4e3d57",
+   "fr": "Ondulation classique"
+  },
+  {
+   "off": 688,
+   "len": 25,
+   "src": "360bf62b",
+   "fr": "Coupe wolf effilée"
+  },
+  {
+   "off": 726,
+   "len": 25,
+   "src": "51b53a19",
+   "fr": "Permanente en spirale"
+  },
+  {
+   "off": 764,
+   "len": 25,
+   "src": "43eb35a8",
+   "fr": "Queue et frange tressée"
+  },
+  {
+   "off": 802,
+   "len": 25,
+   "src": "b4f1c766",
+   "fr": "Raides simples"
+  },
+  {
+   "off": 840,
+   "len": 25,
+   "src": "8711bf17",
+   "fr": "Raides à l'asiatique"
+  },
+  {
+   "off": 878,
+   "len": 25,
+   "src": "440ef8b5",
+   "fr": "Lissage serré"
+  },
+  {
+   "off": 916,
+   "len": 25,
+   "src": "6bbc3f5f",
+   "fr": "Raides naturels longs"
+  },
+  {
+   "off": 954,
+   "len": 25,
+   "src": "24935c5b",
+   "fr": "Boucles opulentes"
+  },
+  {
+   "off": 992,
+   "len": 25,
+   "src": "c86a5845",
+   "fr": "Ondulations de poupée"
+  },
+  {
+   "off": 1030,
+   "len": 25,
+   "src": "675b0da4",
+   "fr": "Grandes ondulations"
+  },
+  {
+   "off": 1068,
+   "len": 25,
+   "src": "6e6306d2",
+   "fr": "Permanente mixte"
+  },
+  {
+   "off": 1106,
+   "len": 25,
+   "src": "da608aa3",
+   "fr": "Gros chignon"
+  },
+  {
+   "off": 1144,
+   "len": 25,
+   "src": "227279f8",
+   "fr": "Chignon de côté"
+  },
+  {
+   "off": 1182,
+   "len": 25,
+   "src": "92187487",
+   "fr": "Chignon de soirée"
+  },
+  {
+   "off": 1220,
+   "len": 25,
+   "src": "f05e34cc",
+   "fr": "Coiffé sur le dessus"
+  },
+  {
+   "off": 1258,
+   "len": 25,
+   "src": "a2a728d5",
+   "fr": "Demi-relevé"
+  },
+  {
+   "off": 1296,
+   "len": 25,
+   "src": "55bf9218",
+   "fr": "Chignon lâche de côté"
+  },
+  {
+   "off": 1334,
+   "len": 25,
+   "src": "1050ad14",
+   "fr": "Queue de cheval"
+  },
+  {
+   "off": 1372,
+   "len": 25,
+   "src": "145c687d",
+   "fr": "Couettes lâches"
+  },
+  {
+   "off": 1410,
+   "len": 25,
+   "src": "2f1c1b7c",
+   "fr": "Queue sur le côté"
+  },
+  {
+   "off": 1448,
+   "len": 25,
+   "src": "0491b5ef",
+   "fr": "Afro"
+  },
+  {
+   "off": 1486,
+   "len": 25,
+   "src": "8992b704",
+   "fr": "Queue de cheval tressée"
+  },
+  {
+   "off": 1524,
+   "len": 25,
+   "src": "5897ff5d",
+   "fr": "Midori seulement"
+  }
+ ]
+}

@@ -1,0 +1,1275 @@
+{
+ "file": "msgsec028.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "ed3656e9",
+   "fr": "Quel nom a ce que\ncoûte une chose ?{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "ad7a1cbf",
+   "fr": "Coût{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "f8c41e98",
+   "fr": "Montant{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "a29d1ee9",
+   "fr": "Argent{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "0fa82bb9",
+   "fr": "En économie, ce que coûtent les\nchoses s'appelle le prix.{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "36eb2e67",
+   "fr": "Savez-vous ce que veut dire la\ndemande ?{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "429e21ae",
+   "fr": "Autre chose{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "5fa38ff6",
+   "fr": "Envie de vendre{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "500d7529",
+   "fr": "Envie d'acheter{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "5d03747e",
+   "fr": "La demande, c'est ce que les gens\nveulent acheter. L'offre, c'est ce\nque d'autres veulent vendre.{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "113d94aa",
+   "fr": "Quand l'offre dépasse la demande,\nles invendus s'accumulent. Que\ndevient le prix ?{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "05132d70",
+   "fr": "Il monte{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "18926218",
+   "fr": "Il baisse{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "b25b5cf1",
+   "fr": "Il ne change pas{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "4beb9d2d",
+   "fr": "Les invendus perdent de la valeur,\ndonc les prix baissent. C'est une\noffre excédentaire.{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "772468fd",
+   "fr": "Quand la demande dépasse\nl'offre, les prix montent.\nCe phénomène s'appelle... ?{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "98623cee",
+   "fr": "Inflation{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "26ef5fa9",
+   "fr": "Jeu de rôle{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "7e887d09",
+   "fr": "Déflation{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "fab1b382",
+   "fr": "Une hausse durable des prix\ns'appelle l'inflation. Une baisse\ndurable, la déflation.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "5cba1d5e",
+   "fr": "Comment dit-on quand il n'y a\nqu'un seul fournisseur ? C'est\ninterdit...{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "b7bd099b",
+   "fr": "Règle{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "13b6b4db",
+   "fr": "Monopole{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "bc8bbcb2",
+   "fr": "Total{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "581c5cc2",
+   "fr": "Quand une entreprise contrôle le\nmarché, c'est un monopole. Elle peut\nalors manipuler les prix. Si elles\nsont quelques-unes, c'est un\noligopole.{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "9f54a2cd",
+   "fr": "L'argent circule entre plusieurs\ngroupes clés. Lesquels ?{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "d4f8bf4e",
+   "fr": "Firmes/État/Foyers{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "96f180f3",
+   "fr": "Loi/Législ./Exéc.{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "91efd99c",
+   "fr": "Moy., RBI, HR{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "a7b3afea",
+   "fr": "Les acteurs principaux sont les\nentreprises, l'État et les ménages.\nCe qu'ils dépensent et produisent\nfait circuler l'argent.{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "4b95e9ea",
+   "fr": "Comment dit-on quand le yen vaut\nplus que les devises étrangères ?{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "c0c53f18",
+   "fr": "Chute{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "639abeea",
+   "fr": "Yen fort{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "2518ee60",
+   "fr": "Succès{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "5df514f8",
+   "fr": "Quand le yen monte face aux\ndevises étrangères, c'est un\nyen fort. Les importations\nsont moins chères. Quand il\nbaisse, c'est un yen faible.{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "b0bd0f4b",
+   "fr": "Les actions sont un terme\nfréquent en économie.\nTu sais ce que c'est ?{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "733f8744",
+   "fr": "Racines{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "705f1c53",
+   "fr": "La renommée{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "e50bb630",
+   "fr": "Une levée de fonds{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "e1a09644",
+   "fr": "Les actions permettent aux\nentreprises de lever des fonds.\nLes actionnaires achètent des\ntitres et touchent des dividendes.\nIls se négocient en Bourse.{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "2d25d538",
+   "fr": "Laquelle n'est PAS une dépense\nmensuelle de la boutique ?{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "81f5215e",
+   "fr": "Personnel{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "17280be6",
+   "fr": "Santé{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "ce2675dc",
+   "fr": "Électricité{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "ba21a613",
+   "fr": "Les boutiques ont des dépenses\nmensuelles comme les salaires\net les factures. Il faut prévoir\nces coûts à l'avance{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "dfd880ab",
+   "fr": "Que signifie le \"bénéfice\"\npour une boutique ?{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "938cab5d",
+   "fr": "Fonds d'entretien{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "2c7c2b50",
+   "fr": "Beaucoup d'argent{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "b54e36d2",
+   "fr": "Sans vrai sens{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "a89c74fe",
+   "fr": "Pour une boutique, le bénéfice\nest ce qui permet de continuer.\nSans bénéfices réguliers,\nla boutique ne survit pas{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "0ca9740f",
+   "fr": "Lequel est un impôt pour les\nentreprises ou les boutiques ?{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "c43d2c78",
+   "fr": "Tabac{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "05bad104",
+   "fr": "Sociétés{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "34041b82",
+   "fr": "Essence{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "8af051e8",
+   "fr": "Les impôts sur les entreprises\nsont appelés impôts sur les\nsociétés. Il y a d'autres taxes,\ncomme la TVA : bien gérer ses\nfonds est essentiel{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "fb650fc9",
+   "fr": "Comment appelle-t-on la gestion\ndu flux d'argent ?{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "78e1ec34",
+   "fr": "Dette{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "4296c535",
+   "fr": "Tournée{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "a88e8726",
+   "fr": "Finance{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "5d28395c",
+   "fr": "La gestion du flux d'argent\ns'appelle la finance. C'est\nl'un des piliers du commerce{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "6c37d49f",
+   "fr": "\"Finance\" en anglais ?{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "d22b90e5",
+   "fr": "Fire{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "45b4581a",
+   "fr": "Finance{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "cb5da733",
+   "fr": "Thermidor{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "ecf9b64a",
+   "fr": "La finance en anglais,\nc'est \"finance\".{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "4ba712d9",
+   "fr": "À quoi sert\nla finance ?{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "e36f6944",
+   "fr": "Gérer boutique{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "c081f40f",
+   "fr": "Se faire plaisir{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "ab31b727",
+   "fr": "Faire du profit{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "3cf379f6",
+   "fr": "La finance est essentielle\npour bien gérer une entreprise.\nCertaines ont même un directeur\nfinancier (Chief Financial Officer).{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "b61d9ca9",
+   "fr": "Quelle est la meilleure\nfaçon de gérer ses finances ?{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "9ae16bb7",
+   "fr": "Gérer sur PC{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "a6c25660",
+   "fr": "Prendre des notes{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "0caaa9a5",
+   "fr": "Par cœur{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "bfafdb8b",
+   "fr": "La finance implique des données\nimmenses et complexes. Il faut\nun expert pour bien la gérer.{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "78f172a9",
+   "fr": "Parmi les sommes gérées\nen finance, laquelle est\nd'habitude la plus élevée ?{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "45d233ab",
+   "fr": "Frais de fête{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "5fa3fe91",
+   "fr": "Ventes{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "c899595c",
+   "fr": "Cotisations{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "a6dbc1ff",
+   "fr": "Le plus important en finance, c'est\nle chiffre d'affaires. Toute\nl'activité y mène.{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "2471c9bf",
+   "fr": "Qu'est-ce qui compte le plus pour\nfixer le budget d'une boutique ?{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "b3a6c588",
+   "fr": "Prévoir les ventes{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "d59c1892",
+   "fr": "Une intuition{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "c03d6cd1",
+   "fr": "Avis d'un ami{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "3610af55",
+   "fr": "Pour un bon budget, il faut\nestimer recettes et dépenses\nà partir des données. Un budget\nau feeling complique la gestion.{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "6c53f87c",
+   "fr": "Comment s'appelle le \"bulletin de\nnotes\" d'une entreprise ?{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "3849c860",
+   "fr": "États financiers{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "c00fcb88",
+   "fr": "Des notes{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "ce8a1059",
+   "fr": "Livre de calcul{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "4276b512",
+   "fr": "Les documents qui résument les{0D}\nrésultats et les finances sont les{0D}\n\"états financiers\". Mais n'appelez{0D}\npas ça un bulletin de notes !{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "80647156",
+   "fr": "C'est un terme important, alors\nvoyons... comment le lit-on ?{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "fcfe2b36",
+   "fr": "kesannsho{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "3a40ea78",
+   "fr": "kanjousho{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "cc999583",
+   "fr": "kenzannsho{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "bd25e794",
+   "fr": "On le lit \"kesannsho\". C'est le\ndocument qui résume l'activité et\nles finances d'une entreprise,\naussi appelé états financiers.{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "33e0bbcb",
+   "fr": "Lequel ne fait PAS partie des\nétats financiers ?{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "4b93e894",
+   "fr": "Bilan{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "2956de7c",
+   "fr": "Feuille de bilan{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "3b8e142b",
+   "fr": "Compte de rés.{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "f0f76375",
+   "fr": "Les principaux sont le bilan, le\ncompte de résultat et le tableau de\nflux de trésorerie. On les confond\nvite, alors répète-les souvent !{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "33e0bbcb",
+   "fr": "Lequel ne fait PAS partie des\nétats financiers ?{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "2956de7c",
+   "fr": "Feuille de bilan{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "3b8e142b",
+   "fr": "Compte de rés.{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "8c99f4e0",
+   "fr": "Flux de trésorerie{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "bbeed489",
+   "fr": "Les principaux sont le bilan, le\ncompte de résultat et le tableau de\nflux de trésorerie. Les noms ne se\nressemblent pas, on s'y perd\nfacilement.{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "4d8a5c56",
+   "fr": "Quelle est une appellation\ncorrecte pour \"états financiers\" ?{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "45cede06",
+   "fr": "États financ.{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "37222099",
+   "fr": "Notes financ.{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "ba8c18b9",
+   "fr": "Finances{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "7d70a02a",
+   "fr": "Les états financiers résument\nla gestion et la situation\nfinancière d'une entreprise.{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "567fd683",
+   "fr": "C'est peut-être trop facile pour\ntoi... Comment lis-tu les deux\npremiers caractères ?{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "9fce4ec6",
+   "fr": "taishaku{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "a3e163c6",
+   "fr": "taikari{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "c2ca61d3",
+   "fr": "kashikari{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "139f5e37",
+   "fr": "\"Bilan\" se dit en japonais \"taishaku{0D}\ntaisho hyo\". Répète à voix haute les{0D}\nmots que tu ne connais pas.{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "724fe721",
+   "fr": "Que trouve-t-on à gauche d'un\nbilan ?{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "5befcb03",
+   "fr": "Actif{05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "f0e090f8",
+   "fr": "Capitaux{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "77c168d0",
+   "fr": "Dette{05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "99b287f5",
+   "fr": "Un bilan a deux côtés. À gauche se\ntrouve l'\"actif\".{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "d9909935",
+   "fr": "Que trouve-t-on à droite d'un\nbilan ?{05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "5befcb03",
+   "fr": "Actif{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "a6a30a2a",
+   "fr": "Gain{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "f0e090f8",
+   "fr": "Capitaux{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "5faf9d54",
+   "fr": "Un bilan a deux côtés. À droite, les\n\"dettes\" et les \"capitaux propres\".{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "358e67ce",
+   "fr": "Quel est l'abrégé\ncorrect ?{05}{05}{05}"
+  },
+  {
+   "i": 129,
+   "src": "3e343670",
+   "fr": "En anglais, un bilan s'appelle\n\"Balance sheet.\" L'abréviation\nest \"B/S\", pour Balance\net Sheet.{05}{05}{05}"
+  },
+  {
+   "i": 130,
+   "src": "96fdda3f",
+   "fr": "Que sont les \"dettes\" ? C'est un\nposte du bilan.{05}{05}{05}"
+  },
+  {
+   "i": 131,
+   "src": "ce224b16",
+   "fr": "fuseki{05}{05}{05}"
+  },
+  {
+   "i": 132,
+   "src": "f9288162",
+   "fr": "fusai{05}{05}{05}"
+  },
+  {
+   "i": 133,
+   "src": "68f21cb3",
+   "fr": "furyou{05}{05}{05}"
+  },
+  {
+   "i": 134,
+   "src": "8ed218c0",
+   "fr": "Les dettes, c'est de l'argent que\nl'entreprise a reçu mais doit\nrembourser.{05}{05}{05}"
+  },
+  {
+   "i": 135,
+   "src": "33dc4912",
+   "fr": "Quelle est la bonne formule\npour un bilan ?\nPrends ton temps et réfléchis.{05}{05}{05}"
+  },
+  {
+   "i": 136,
+   "src": "92134f24",
+   "fr": "Actif=Dettes+Cap.{05}{05}{05}"
+  },
+  {
+   "i": 137,
+   "src": "53bbbcf7",
+   "fr": "Actif+Cap.=Dettes{05}{05}{05}"
+  },
+  {
+   "i": 138,
+   "src": "8100c3a6",
+   "fr": "Actif+Dettes=Cap.{05}{05}{05}"
+  },
+  {
+   "i": 139,
+   "src": "00432885",
+   "fr": "Un bilan a deux côtés.{0D}\nÀ gauche, l'usage de{0D}\nl'argent (Actif). À droite,{0D}\nsa source (Dettes +{0D}\nCapitaux). Les deux côtés{0D}\nsont toujours égaux.{05}{05}{05}"
+  },
+  {
+   "i": 140,
+   "src": "2901dd7f",
+   "fr": "Qu'est-ce qui est vrai à propos\ndes dettes ?{05}{05}{05}"
+  },
+  {
+   "i": 141,
+   "src": "15eb7766",
+   "fr": "Argent gagné{05}{05}{05}"
+  },
+  {
+   "i": 142,
+   "src": "f53a5557",
+   "fr": "Argent perdu{05}{05}{05}"
+  },
+  {
+   "i": 143,
+   "src": "88069383",
+   "fr": "Argent à rembourser{05}{05}{05}"
+  },
+  {
+   "i": 144,
+   "src": "157c73a8",
+   "fr": "Une dette, c'est de l'argent qu'il\nfaut rembourser{05}{05}{05}"
+  },
+  {
+   "i": 145,
+   "src": "fe312865",
+   "fr": "Qu'est-ce qui décrit le mieux\nl'\"actif\" d'un bilan ?{05}{05}{05}"
+  },
+  {
+   "i": 146,
+   "src": "27451a6d",
+   "fr": "Les ventes{05}{05}{05}"
+  },
+  {
+   "i": 147,
+   "src": "d895018f",
+   "fr": "Le gain{05}{05}{05}"
+  },
+  {
+   "i": 148,
+   "src": "c6783eb8",
+   "fr": "Taille société{05}{05}{05}"
+  },
+  {
+   "i": 149,
+   "src": "704976f0",
+   "fr": "Plus l'actif est gros, plus\nl'entreprise manie d'argent. Cela ne\ndit rien des ventes ni du bénéfice :\nmême avec un gros actif, elle peut\nêtre dans le rouge.{05}{05}{05}"
+  },
+  {
+   "i": 150,
+   "src": "4117b719",
+   "fr": "Quel est l'autre nom\ndu bilan ?{05}{05}{05}"
+  },
+  {
+   "i": 151,
+   "src": "02e610fe",
+   "fr": "Balance Sheet{05}{05}{05}"
+  },
+  {
+   "i": 152,
+   "src": "2302da1a",
+   "fr": "Balance Share{05}{05}{05}"
+  },
+  {
+   "i": 153,
+   "src": "d1ea048c",
+   "fr": "Broadcast{05}{05}{05}"
+  },
+  {
+   "i": 154,
+   "src": "a1390707",
+   "fr": "Un bilan s'appelle un\n\"Balance Sheet\" en anglais{05}{05}{05}"
+  },
+  {
+   "i": 155,
+   "src": "cfd7c785",
+   "fr": "Comment dit-on quand les dettes\ndépassent l'actif ?{05}{05}{05}"
+  },
+  {
+   "i": 156,
+   "src": "13529c93",
+   "fr": "Perte{05}{05}{05}"
+  },
+  {
+   "i": 157,
+   "src": "548c823b",
+   "fr": "Dépôt de bilan{05}{05}{05}"
+  },
+  {
+   "i": 158,
+   "src": "71b8a974",
+   "fr": "Insolvabilité{05}{05}{05}"
+  },
+  {
+   "i": 159,
+   "src": "0b06a846",
+   "fr": "Quand les dettes dépassent l'actif,\nles capitaux propres deviennent\nnégatifs. C'est l'insolvabilité. On\ndoit plus que ce que l'on a : c'est\ntrès dangereux.{05}{05}{05}"
+  },
+  {
+   "i": 160,
+   "src": "aa622f34",
+   "fr": "Quelle était la \"tirelire de\nl'entreprise\" ? Prends ton temps\net réfléchis.{05}{05}{05}"
+  },
+  {
+   "i": 161,
+   "src": "5923f934",
+   "fr": "État des gains{05}{05}{05}"
+  },
+  {
+   "i": 162,
+   "src": "cb950814",
+   "fr": "Compte de rés.{05}{05}{05}"
+  },
+  {
+   "i": 163,
+   "src": "3b8e142b",
+   "fr": "Compte résultat{05}{05}{05}"
+  },
+  {
+   "i": 164,
+   "src": "e1f705e7",
+   "fr": "C'est le porte-monnaie de{0D}\nl'entreprise. On y voit les ventes,{0D}\nles coûts et le bénéfice.{05}{05}{05}"
+  },
+  {
+   "i": 165,
+   "src": "8fed28bb",
+   "fr": "Quel est le nom court du\ncompte de résultat ?{05}{05}{05}"
+  },
+  {
+   "i": 169,
+   "src": "c99d765f",
+   "fr": "L'abréviation du compte\nde résultat vient de \"P/L\"\n(Profit and Loss Statement), en\nprenant les initiales.{05}{05}{05}"
+  },
+  {
+   "i": 170,
+   "src": "0be2727e",
+   "fr": "Comment appelle-t-on les \"sommes\ndépensées pour générer des\nrecettes\" au compte de résultat ?{05}{05}{05}"
+  },
+  {
+   "i": 171,
+   "src": "5fa3fe91",
+   "fr": "Ventes{05}{05}{05}"
+  },
+  {
+   "i": 172,
+   "src": "b5376181",
+   "fr": "Coût{05}{05}{05}"
+  },
+  {
+   "i": 173,
+   "src": "a6a30a2a",
+   "fr": "Gain{05}{05}{05}"
+  },
+  {
+   "i": 174,
+   "src": "e3cdb09d",
+   "fr": "Au compte de résultat, l'argent\ndépensé pour vendre : les \"coûts\"{05}{05}{05}"
+  },
+  {
+   "i": 175,
+   "src": "31626061",
+   "fr": "Au compte de résultat, comment\nappelle-t-on les ventes moins les\ncoûts ?{05}{05}{05}"
+  },
+  {
+   "i": 176,
+   "src": "f0ee2fdd",
+   "fr": "Vente{05}{05}{05}"
+  },
+  {
+   "i": 177,
+   "src": "7943e8f9",
+   "fr": "Noir{05}{05}{05}"
+  },
+  {
+   "i": 178,
+   "src": "a6a30a2a",
+   "fr": "Gain{05}{05}{05}"
+  },
+  {
+   "i": 179,
+   "src": "2cffc3d1",
+   "fr": "Au compte de résultat, ventes moins\ncoûts donnent le \"bénéfice\"{05}{05}{05}"
+  },
+  {
+   "i": 180,
+   "src": "e159d7d3",
+   "fr": "Qui montre correctement la\nrelation entre les postes du\ncompte de résultat ?{05}{05}{05}"
+  },
+  {
+   "i": 181,
+   "src": "f59d9289",
+   "fr": "Ventes-Coûts=Bén.{05}{05}{05}"
+  },
+  {
+   "i": 182,
+   "src": "b2d9b8fc",
+   "fr": "Ventes+Coûts=Bén.{05}{05}{05}"
+  },
+  {
+   "i": 183,
+   "src": "3e93e6a7",
+   "fr": "Ventes+Bén.=Coûts{05}{05}{05}"
+  },
+  {
+   "i": 184,
+   "src": "140c8f8f",
+   "fr": "Le compte de résultat montre les\nventes, les coûts et le bénéfice.\nLes ventes moins les coûts donnent\nle bénéfice{05}{05}{05}"
+  },
+  {
+   "i": 185,
+   "src": "427b6297",
+   "fr": "Comment appelle-t-on les ventes\nmoins le coût des ventes ?{05}{05}{05}"
+  },
+  {
+   "i": 186,
+   "src": "04c20bc5",
+   "fr": "Rés. expl.{05}{05}{05}"
+  },
+  {
+   "i": 187,
+   "src": "b1e9f728",
+   "fr": "Marge brute{05}{05}{05}"
+  },
+  {
+   "i": 188,
+   "src": "4b03696d",
+   "fr": "Ventes brutes{05}{05}{05}"
+  },
+  {
+   "i": 189,
+   "src": "d828a795",
+   "fr": "Ce sont les ventes moins le coût des{0D}\nventes. Elle montre l'attrait de tes{0D}\narticles. C'est la base de tout.{05}{05}{05}"
+  },
+  {
+   "i": 190,
+   "src": "13c782a1",
+   "fr": "En cours, combien de types de\nbénéfice ai-je cités pour le\ncompte de résultat ?{05}{05}{05}"
+  },
+  {
+   "i": 191,
+   "src": "1c6849a9",
+   "fr": "3{05}{05}{05}"
+  },
+  {
+   "i": 192,
+   "src": "6dd85e8c",
+   "fr": "4{05}{05}{05}"
+  },
+  {
+   "i": 193,
+   "src": "3101f87d",
+   "fr": "5{05}{05}{05}"
+  },
+  {
+   "i": 194,
+   "src": "013dd4ef",
+   "fr": "Au compte de résultat :\n\n1. Marge brute\n2. Résultat d'exploitation\n3. Résultat courant\n4. Bénéfice avant impôt\n5. Bénéfice net{05}{05}{05}"
+  },
+  {
+   "i": 195,
+   "src": "db395f0d",
+   "fr": "Quel est l'autre nom de la marge\nbrute ?{05}{05}{05}"
+  },
+  {
+   "i": 196,
+   "src": "f8b65b0f",
+   "fr": "Marge brute{05}{05}{05}"
+  },
+  {
+   "i": 197,
+   "src": "db4900a7",
+   "fr": "Net{05}{05}{05}"
+  },
+  {
+   "i": 198,
+   "src": "1d762a71",
+   "fr": "Autre{05}{05}{05}"
+  },
+  {
+   "i": 199,
+   "src": "3428050e",
+   "fr": "Ce sont les ventes moins le coût des\nventes. On dit aussi simplement\n\"marge\".{05}{05}{05}"
+  },
+  {
+   "i": 200,
+   "src": "289d5522",
+   "fr": "Que ne trouve-t-on PAS au compte\nde résultat ?{05}{05}{05}"
+  },
+  {
+   "i": 201,
+   "src": "b1e9f728",
+   "fr": "Marge brute{05}{05}{05}"
+  },
+  {
+   "i": 202,
+   "src": "eb1e37c2",
+   "fr": "Rés. courant{05}{05}{05}"
+  },
+  {
+   "i": 203,
+   "src": "ae5128ec",
+   "fr": "Bén. total{05}{05}{05}"
+  },
+  {
+   "i": 204,
+   "src": "77756367",
+   "fr": "Il n'y a pas de \"bénéfice total\".\nLes 5 types : marge brute, résultat\nd'exploitation, résultat courant,\nbénéfice avant impôt et bénéfice\nnet.{05}{05}{05}"
+  },
+  {
+   "i": 205,
+   "src": "4e43d850",
+   "fr": "Que trouve-t-on au compte de\nrésultat ?{05}{05}{05}"
+  },
+  {
+   "i": 206,
+   "src": "d5ee2d75",
+   "fr": "Rés. ordonné{05}{05}{05}"
+  },
+  {
+   "i": 207,
+   "src": "eb1e37c2",
+   "fr": "Rés. courant{05}{05}{05}"
+  },
+  {
+   "i": 208,
+   "src": "9a90c077",
+   "fr": "Rés. habituel{05}{05}{05}"
+  },
+  {
+   "i": 209,
+   "src": "72686c90",
+   "fr": "Il n'y a pas de bénéfice \"régulier\"\nou \"normal\". Les 5 types : marge\nbrute, exploitation, courant, avant\nimpôt et net.{05}{05}{05}"
+  },
+  {
+   "i": 210,
+   "src": "22370833",
+   "fr": "Qu'est-ce qui ne fait PAS partie\ndes frais généraux ?{05}{05}{05}"
+  },
+  {
+   "i": 211,
+   "src": "88a7b205",
+   "fr": "Salaires équipe{05}{05}{05}"
+  },
+  {
+   "i": 212,
+   "src": "2c25293c",
+   "fr": "Coût marchandise{05}{05}{05}"
+  },
+  {
+   "i": 213,
+   "src": "94a018a1",
+   "fr": "Loyer boutique{05}{05}{05}"
+  },
+  {
+   "i": 214,
+   "src": "2c273603",
+   "fr": "L'achat des articles va dans le coût{0D}\ndes ventes, pas les frais gén.{05}{05}{05}"
+  },
+  {
+   "i": 215,
+   "src": "7ff509ba",
+   "fr": "Comment s'appelle la marge brute\nmoins les frais généraux ?{05}{05}{05}"
+  },
+  {
+   "i": 216,
+   "src": "04c20bc5",
+   "fr": "Rés. expl.{05}{05}{05}"
+  },
+  {
+   "i": 217,
+   "src": "eb1e37c2",
+   "fr": "Rés. courant{05}{05}{05}"
+  },
+  {
+   "i": 218,
+   "src": "f8b65b0f",
+   "fr": "Marge brute{05}{05}{05}"
+  },
+  {
+   "i": 219,
+   "src": "e1743aed",
+   "fr": "La marge brute moins les frais gén.\ndonne le \"résultat d'exploitation\".\nIl montre ce que rapporte l'activité\nprincipale.{05}{05}{05}"
+  },
+  {
+   "i": 220,
+   "src": "b4a754bc",
+   "fr": "Le nom complet de \"SG&A\" ?{05}{05}{05}"
+  },
+  {
+   "i": 221,
+   "src": "4b9d1012",
+   "fr": "SG&A et frais généraux{05}{05}{05}"
+  },
+  {
+   "i": 222,
+   "src": "16db3dc7",
+   "fr": "Promo et admin. générale{05}{05}{05}"
+  },
+  {
+   "i": 223,
+   "src": "ca4b0358",
+   "fr": "Frais de vente, généraux et admin.{05}{05}{05}"
+  },
+  {
+   "i": 224,
+   "src": "d892637f",
+   "fr": "SG&A signifie \"Vente, Général\net Administration\"{05}{05}{05}"
+  },
+  {
+   "i": 225,
+   "src": "e055c6c2",
+   "fr": "Résultat d'exploitation = ventes\nmoins frais gén. et quoi d'autre ?{05}{05}{05}"
+  },
+  {
+   "i": 226,
+   "src": "592f39b8",
+   "fr": "Coût ventes{05}{05}{05}"
+  },
+  {
+   "i": 227,
+   "src": "81f5215e",
+   "fr": "Paie{05}{05}{05}"
+  },
+  {
+   "i": 228,
+   "src": "14b3caf9",
+   "fr": "SG&A{05}{05}{05}"
+  },
+  {
+   "i": 229,
+   "src": "a5ee9844",
+   "fr": "C'est la marge brute moins les frais\ngén. La marge brute, ce sont les\nventes moins leur coût. Donc :\nventes moins coût des ventes et\nfrais gén.{05}{05}{05}"
+  },
+  {
+   "i": 230,
+   "src": "c140b4d0",
+   "fr": "Tu sais lire \"SG&A\",\nn'est-ce pas ? Bien sûr que oui !{05}{05}{05}"
+  },
+  {
+   "i": 231,
+   "src": "4de86cb9",
+   "fr": "S-P-and-A{05}{05}{05}"
+  },
+  {
+   "i": 232,
+   "src": "4ec6901c",
+   "fr": "S-G-and-A{05}{05}{05}"
+  },
+  {
+   "i": 233,
+   "src": "9431ae5f",
+   "fr": "S-C-and-A{05}{05}{05}"
+  },
+  {
+   "i": 234,
+   "src": "83d43ae6",
+   "fr": "SG&A se lit \"S-G-and-A\"{05}{05}{05}"
+  },
+  {
+   "i": 235,
+   "src": "76b8e416",
+   "fr": "Qu'est-ce qui fait monter la\n\"marge brute\" ?{05}{05}{05}"
+  },
+  {
+   "i": 236,
+   "src": "8529a46f",
+   "fr": "Baisser le coût des ventes{05}{05}{05}"
+  },
+  {
+   "i": 237,
+   "src": "b0111d71",
+   "fr": "Baisser le loyer{05}{05}{05}"
+  },
+  {
+   "i": 238,
+   "src": "35f93769",
+   "fr": "Baisser les salaires{05}{05}{05}"
+  },
+  {
+   "i": 239,
+   "src": "31d9297f",
+   "fr": "La marge brute, ce sont les ventes{0D}\nmoins leur coût : baisser ce coût{0D}\nl'augmente. Le loyer et les salaires{0D}\nsont des frais généraux, les réduire{0D}\nn'y change rien.{05}{05}{05}"
+  },
+  {
+   "i": 240,
+   "src": "ebe06905",
+   "fr": "Qu'est-ce qui ne fait PAS monter\nle \"résultat d'exploitation\" ?{05}{05}{05}"
+  },
+  {
+   "i": 241,
+   "src": "7d577ac1",
+   "fr": "Plus de marge{05}{05}{05}"
+  },
+  {
+   "i": 242,
+   "src": "a044cf1a",
+   "fr": "Plus de frais g.{05}{05}{05}"
+  },
+  {
+   "i": 243,
+   "src": "3300ebce",
+   "fr": "Moins de frais g.{05}{05}{05}"
+  },
+  {
+   "i": 244,
+   "src": "844410b2",
+   "fr": "C'est la marge brute moins les frais\ngén. Plus de frais, c'est donc moins\nde résultat d'exploitation.{05}{05}{05}"
+  },
+  {
+   "i": 245,
+   "src": "3d449373",
+   "fr": "Si la marge brute est élevée\nmais que la marge d'exploitation\nest basse, pourquoi ?{05}{05}{05}"
+  },
+  {
+   "i": 246,
+   "src": "5c6858a5",
+   "fr": "Ventes faibles{05}{05}{05}"
+  },
+  {
+   "i": 247,
+   "src": "3025c3b4",
+   "fr": "Coût des articles haut{05}{05}{05}"
+  },
+  {
+   "i": 248,
+   "src": "d929f72e",
+   "fr": "Trop de SG&A{05}{05}{05}"
+  },
+  {
+   "i": 249,
+   "src": "d434ef7b",
+   "fr": "Trop de frais généraux font baisser\nla marge d'exploitation. Réduis-les\npour y remédier.{05}{05}{05}"
+  },
+  {
+   "i": 250,
+   "src": "a89aefda",
+   "fr": "Qu'est-ce qui ne règle PAS\nun problème de marge brute ?{05}{05}{05}"
+  },
+  {
+   "i": 251,
+   "src": "f3b7d63a",
+   "fr": "Des articles attirants{05}{05}{05}"
+  },
+  {
+   "i": 252,
+   "src": "667aedee",
+   "fr": "Baisser le coût{05}{05}{05}"
+  },
+  {
+   "i": 253,
+   "src": "9b30b0cb",
+   "fr": "Baisser la pub{05}{05}{05}"
+  },
+  {
+   "i": 254,
+   "src": "578bb831",
+   "fr": "La marge brute, ce sont les ventes\nmoins leur coût. Pour l'augmenter,\nprends des articles attrayants, ou\nbon marché pour réduire le coût.{05}{05}{05}"
+  },
+  {
+   "i": 255,
+   "src": "ab63ba17",
+   "fr": "Quel est un autre nom\npour la marge brute ?{05}{05}{05}"
+  },
+  {
+   "i": 256,
+   "src": "ba58b5de",
+   "fr": "Marge{05}{05}{05}"
+  },
+  {
+   "i": 257,
+   "src": "4f468340",
+   "fr": "Bénéfice{05}{05}{05}"
+  },
+  {
+   "i": 258,
+   "src": "0a23462a",
+   "fr": "Ventes{05}{05}{05}"
+  },
+  {
+   "i": 259,
+   "src": "a45a61f5",
+   "fr": "La marge brute s'appelle aussi\nmarge, d'où le \"taux de marge\"{05}{05}{05}"
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "file": "msgsec001.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "e707f4c9",
+   "de": "Spielstart!\nTest{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "1020be19",
+   "de": "Eine beschädigte Speicherdatei\nwurde gefunden. Die betroffenen\nDaten wurden gelöscht.{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "40756485",
+   "de": "Beschädigte Speicherdaten\nwurden gelöscht.{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "c2ffa631",
+   "de": "Text- und Toneinstellungen\nändern.{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "7b83ea4b",
+   "de": "Daten vorhanden.\nÜberschreiben?{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "61686f85",
+   "de": "Speichern...\nNicht ausschalten und\ndie Karte nicht entfernen.{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "f3fca354",
+   "de": "Systemdaten werden gespeichert.\nNicht ausschalten und\ndie Karte nicht entfernen.{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "56f34178",
+   "de": "Speicherdaten werden angelegt.\nNicht ausschalten und\ndie Karte nicht entfernen.{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "0af64902",
+   "de": "Gespeichert!{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "21e91b9a",
+   "de": "Lädt...{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "1aa2e87c",
+   "de": "Geladen!{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "286f156d",
+   "de": "Diesen Spielstand laden?\nBist du sicher?{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "2406a572",
+   "de": "Speichern?{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "4b698882",
+   "de": "Speicherdaten\nanlegen...{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "ba7d94dc",
+   "de": "Daten wurden\nangelegt!{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "a13ff3b2",
+   "de": "Neu{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "c94abee4",
+   "de": "Keine Daten.{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "bd57e92e",
+   "de": "Karte entfernt.\nVorgang abgebrochen.{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "4b155c35",
+   "de": "Laden fehlgeschlagen.\nAbgebrochen.{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "1b17e976",
+   "de": "Daten nicht lesbar.\nBitte ausschalten und die\nKarte neu einstecken.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "55618169",
+   "de": "Speichern misslungen.\nAbbruch...{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "4bd67692",
+   "de": "Speichern nicht möglich.\nBitte ausschalten und die\nKarte neu einstecken.{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "df9ab642",
+   "de": "Dein Nachname?{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "4ddc85b7",
+   "de": "Dein Vorname?{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "b2a4697b",
+   "de": "Dein Spitzname?{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "b004bbfb",
+   "de": "Wie soll dein Laden heißen?{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "51a8d8f6",
+   "de": "Wähle die Einrichtung des Ladens.\nDie Musik ändert sich mit!{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "7660c474",
+   "de": "Bist du sicher?{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "f24eb7f6",
+   "de": "Wähle Gesichtsform und Hautfarbe{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "35d854d3",
+   "de": "Wähle Brauenform und Haarfarbe{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "8aa00b22",
+   "de": "Wähle Augenform und -farbe{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "1ac430b6",
+   "de": "Wähle die Lippenform{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "9266f796",
+   "de": "Wähle die Basics{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "7660c474",
+   "de": "Bist du sicher?{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "a3e59333",
+   "de": "Wähle die Brauenform{05}{05}{05}"
+  }
+ ]
+}

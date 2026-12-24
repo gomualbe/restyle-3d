@@ -1,0 +1,215 @@
+{
+ "file": "msgsec048.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "2ed6d856",
+   "fr": "Soldes de juillet\n-20 % pour booster\nles ventes !{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "b95e2d6c",
+   "fr": "Soldes de décembre\n-10 % pour booster\nles ventes !{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "d0d107fa",
+   "fr": "Soldes de janvier\n-20 % pour booster\nles ventes !{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "85e18745",
+   "fr": "Soldes févr. et août\n-25 % pour booster\nles ventes !{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "fc69d960",
+   "fr": "Des tracts pour\ndoper les ventes !{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "e2b68a17",
+   "fr": "Des DM pour\ndoper les ventes !{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "09216518",
+   "fr": "De la pub en ligne\npour les ventes !{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "c49cbe97",
+   "fr": "Publicité dans\nles magazines !{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "7b759946",
+   "fr": "Des cadeaux promo\npour attirer\nplus de monde !{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "39518117",
+   "fr": "Un salon, et les\nventes bondissent !\nUne fois par an{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "c0b220c5",
+   "fr": "Un défilé, et les\nventes bondissent !\nUne fois par an{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "b0411880",
+   "fr": "Changer l'étalage :\nun petit plus.{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "9c3bae90",
+   "fr": "Ajuster le facing :\nun petit plus.{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "19b67cb7",
+   "fr": "Solder avant\nles autres\nPour rivales{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "6a003295",
+   "fr": "Pub massive\npour la foule\nPour rivales{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "e8814186",
+   "fr": "Offrir des\ncadeaux ravit.\nPour rivales{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "d0400bac",
+   "fr": "Un meilleur service\nattire du monde.\nPour rivales{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "13961c02",
+   "fr": "Une fête pour\nravir clientes\nPour rivales{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "7f7d964e",
+   "fr": "Des rumeurs\nPour rivales{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "da99e15f",
+   "fr": "Fausses rumeurs\nPour rivales{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "add291c4",
+   "fr": "Sales rumeurs\nPour rivales{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "2ed6d856",
+   "fr": "Soldes de juillet\n-20 % pour booster\nles ventes !{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "b95e2d6c",
+   "fr": "Soldes de décembre\n-10 % pour booster\nles ventes !{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "d0d107fa",
+   "fr": "Soldes de janvier\n-20 % pour booster\nles ventes !{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "85e18745",
+   "fr": "Soldes févr. et août\n-25 % pour booster\nles ventes !{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "fc69d960",
+   "fr": "Des tracts pour\ndoper les ventes !{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "7ed95953",
+   "fr": "Envoyer des courriers\ndope les ventes !\nEffet : 5 à 25 %{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "3fc861dd",
+   "fr": "La pub en ligne\ndope les ventes !\nEffet : 5 à 25 %{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "83b88efe",
+   "fr": "Pub en magazine : gros\nboost des ventes !\nEffet : 5 à 25 %{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "f4dd42f7",
+   "fr": "Offrir des cadeaux\npromo dope les\nventes !\nEffet : 5 à 20 %{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "39518117",
+   "fr": "Un salon booste\nfort les ventes !\nUne fois par an{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "c0b220c5",
+   "fr": "Un défilé booste\nfort les ventes !\nUne fois par an{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "b0411880",
+   "fr": "Changer l'étalage\ndope un peu.{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "9c3bae90",
+   "fr": "Ajuster le facing\ndope un peu.{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "19b67cb7",
+   "fr": "Solder avant\nles autres\nPour rivales{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "6a003295",
+   "fr": "Pub massive\npour la foule\nPour rivales{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "e8814186",
+   "fr": "Offrir des\ncadeaux ravit.\nRivales seul.{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "d0400bac",
+   "fr": "Un meilleur service\nattire du monde.\nPour rivales{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "13961c02",
+   "fr": "Une fête pour\nravir clientes\nRivales seul.{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "7f7d964e",
+   "fr": "Des rumeurs\nPour rivales{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "da99e15f",
+   "fr": "Lancer une rumeur\nRivales seules{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "add291c4",
+   "fr": "Sales rumeurs\nPour rivales{05}{05}{05}"
+  }
+ ]
+}

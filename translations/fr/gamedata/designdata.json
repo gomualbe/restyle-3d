@@ -1,0 +1,3365 @@
+{
+ "file": "designdata.bin",
+ "fields": [
+  {
+   "off": 4,
+   "len": 25,
+   "src": "0e79f061",
+   "fr": "T-shirt col U ML"
+  },
+  {
+   "off": 48,
+   "len": 25,
+   "src": "4a7540a4",
+   "fr": "T-shirt ML motif collier"
+  },
+  {
+   "off": 92,
+   "len": 25,
+   "src": "faae0168",
+   "fr": "T-shirt ML lettres"
+  },
+  {
+   "off": 136,
+   "len": 25,
+   "src": "fcb4b377",
+   "fr": "T-shirt col U ML fleurs"
+  },
+  {
+   "off": 180,
+   "len": 25,
+   "src": "8013a6db",
+   "fr": "T-shirt col U simple"
+  },
+  {
+   "off": 224,
+   "len": 25,
+   "src": "7bc07b0f",
+   "fr": "T-shirt étoiles"
+  },
+  {
+   "off": 268,
+   "len": 25,
+   "src": "1e8f438f",
+   "fr": "T-shirt à personnage"
+  },
+  {
+   "off": 312,
+   "len": 25,
+   "src": "a49cd4c8",
+   "fr": "T-shirt peint"
+  },
+  {
+   "off": 356,
+   "len": 25,
+   "src": "e932481d",
+   "fr": "T-shirt à sequins"
+  },
+  {
+   "off": 400,
+   "len": 25,
+   "src": "2309775d",
+   "fr": "Haut en angora"
+  },
+  {
+   "off": 444,
+   "len": 25,
+   "src": "f0c6685e",
+   "fr": "T-shirt grandes fleurs"
+  },
+  {
+   "off": 488,
+   "len": 25,
+   "src": "bc990a3a",
+   "fr": "T-shirt col V simple"
+  },
+  {
+   "off": 532,
+   "len": 25,
+   "src": "99563627",
+   "fr": "T-shirt aquarelle"
+  },
+  {
+   "off": 576,
+   "len": 25,
+   "src": "03323fc6",
+   "fr": "T-shirt rayé à nœud"
+  },
+  {
+   "off": 620,
+   "len": 25,
+   "src": "27c7e8cb",
+   "fr": "Col roulé sans manches"
+  },
+  {
+   "off": 664,
+   "len": 25,
+   "src": "f6d03b58",
+   "fr": "Maille col roulé SM"
+  },
+  {
+   "off": 708,
+   "len": 25,
+   "src": "1e6d0c32",
+   "fr": "Col roulé à perles"
+  },
+  {
+   "off": 752,
+   "len": 25,
+   "src": "8da67149",
+   "fr": "Col roulé ethnique"
+  },
+  {
+   "off": 796,
+   "len": 25,
+   "src": "2e88b75f",
+   "fr": "Sous-pull col montant"
+  },
+  {
+   "off": 840,
+   "len": 25,
+   "src": "2004bf10",
+   "fr": "T-shirt col bateau ML"
+  },
+  {
+   "off": 884,
+   "len": 25,
+   "src": "2623cd25",
+   "fr": "Col bateau ethnique"
+  },
+  {
+   "off": 928,
+   "len": 25,
+   "src": "1a0ccf30",
+   "fr": "T-shirt col bateau"
+  },
+  {
+   "off": 972,
+   "len": 25,
+   "src": "ebdc670f",
+   "fr": "T-shirt rayé m. 3/4"
+  },
+  {
+   "off": 1016,
+   "len": 25,
+   "src": "a16b439c",
+   "fr": "T-shirt logo m. 3/4"
+  },
+  {
+   "off": 1060,
+   "len": 25,
+   "src": "a6367d23",
+   "fr": "T-shirt ML col U profond"
+  },
+  {
+   "off": 1104,
+   "len": 25,
+   "src": "e2ad578e",
+   "fr": "T-shirt ML fines rayures"
+  },
+  {
+   "off": 1148,
+   "len": 25,
+   "src": "e1b78465",
+   "fr": "Haut imprimé vintage"
+  },
+  {
+   "off": 1192,
+   "len": 25,
+   "src": "2b68cf7a",
+   "fr": "Haut léopard"
+  },
+  {
+   "off": 1236,
+   "len": 25,
+   "src": "04dc7703",
+   "fr": "Caraco classique"
+  },
+  {
+   "off": 1280,
+   "len": 25,
+   "src": "f2ac9875",
+   "fr": "Caraco en dentelle"
+  },
+  {
+   "off": 1324,
+   "len": 25,
+   "src": "bb53d1d2",
+   "fr": "Caraco petites fleurs"
+  },
+  {
+   "off": 1368,
+   "len": 25,
+   "src": "fb3aabad",
+   "fr": "Caraco en résille"
+  },
+  {
+   "off": 1412,
+   "len": 25,
+   "src": "27a35646",
+   "fr": "Caraco à sequins"
+  },
+  {
+   "off": 1456,
+   "len": 25,
+   "src": "45286afb",
+   "fr": "Caraco col V"
+  },
+  {
+   "off": 1500,
+   "len": 25,
+   "src": "007272cc",
+   "fr": "Caraco à strass"
+  },
+  {
+   "off": 1544,
+   "len": 25,
+   "src": "605057ee",
+   "fr": "Caraco cachemire coloré"
+  },
+  {
+   "off": 1588,
+   "len": 25,
+   "src": "77466146",
+   "fr": "Caraco denim à lacets"
+  },
+  {
+   "off": 1632,
+   "len": 25,
+   "src": "9bbe91d6",
+   "fr": "Caraco voile à volants"
+  },
+  {
+   "off": 1676,
+   "len": 25,
+   "src": "95ead4c1",
+   "fr": "Caraco style corset"
+  },
+  {
+   "off": 1720,
+   "len": 25,
+   "src": "c3c9f463",
+   "fr": "Caraco dos nu"
+  },
+  {
+   "off": 1764,
+   "len": 25,
+   "src": "200952c5",
+   "fr": "Dos nu géométrique"
+  },
+  {
+   "off": 1808,
+   "len": 25,
+   "src": "71d864a8",
+   "fr": "Caraco perles métal"
+  },
+  {
+   "off": 1852,
+   "len": 25,
+   "src": "087e7978",
+   "fr": "Haut dos nu ethnique"
+  },
+  {
+   "off": 1896,
+   "len": 25,
+   "src": "be87ba82",
+   "fr": "Dos nu animalier"
+  },
+  {
+   "off": 1940,
+   "len": 25,
+   "src": "c7d8e81e",
+   "fr": "Chemise col classique"
+  },
+  {
+   "off": 1984,
+   "len": 25,
+   "src": "7c733b0c",
+   "fr": "Chemise rayée"
+  },
+  {
+   "off": 2028,
+   "len": 25,
+   "src": "3a770da8",
+   "fr": "Chemise rayée à volants"
+  },
+  {
+   "off": 2072,
+   "len": 25,
+   "src": "8de187e9",
+   "fr": "Chemise à carreaux"
+  },
+  {
+   "off": 2116,
+   "len": 25,
+   "src": "dfeaf440",
+   "fr": "Chemisette simple"
+  },
+  {
+   "off": 2160,
+   "len": 25,
+   "src": "cb494f78",
+   "fr": "Chemisette à volants"
+  },
+  {
+   "off": 2204,
+   "len": 25,
+   "src": "39a81c70",
+   "fr": "Chemisette estivale"
+  },
+  {
+   "off": 2248,
+   "len": 25,
+   "src": "e29a2ace",
+   "fr": "Polo simple"
+  },
+  {
+   "off": 2292,
+   "len": 25,
+   "src": "642779b7",
+   "fr": "Débardeur simple"
+  },
+  {
+   "off": 2336,
+   "len": 25,
+   "src": "130155d5",
+   "fr": "Débardeur rayé"
+  },
+  {
+   "off": 2380,
+   "len": 25,
+   "src": "c2fec52e",
+   "fr": "Débardeur rayé dentelle"
+  },
+  {
+   "off": 2424,
+   "len": 25,
+   "src": "71663fbd",
+   "fr": "Débardeur tout sequins"
+  },
+  {
+   "off": 2468,
+   "len": 25,
+   "src": "1f1e3f35",
+   "fr": "Blouse simple ML"
+  },
+  {
+   "off": 2512,
+   "len": 25,
+   "src": "911f2271",
+   "fr": "Blouse à pois à volants"
+  },
+  {
+   "off": 2556,
+   "len": 25,
+   "src": "22d5e319",
+   "fr": "Longues manches ballon"
+  },
+  {
+   "off": 2600,
+   "len": 25,
+   "src": "9129b19f",
+   "fr": "Longues m. ballon mode"
+  },
+  {
+   "off": 2644,
+   "len": 25,
+   "src": "ab91ac6d",
+   "fr": "Blouse à manches ballon"
+  },
+  {
+   "off": 2688,
+   "len": 25,
+   "src": "ba6a3a96",
+   "fr": "Manches ballon à nœud"
+  },
+  {
+   "off": 2732,
+   "len": 25,
+   "src": "98fde3b9",
+   "fr": "M. ballon petites fleurs"
+  },
+  {
+   "off": 2776,
+   "len": 25,
+   "src": "f3b78d24",
+   "fr": "Manches ballon dentelle"
+  },
+  {
+   "off": 2820,
+   "len": 25,
+   "src": "f9a359a4",
+   "fr": "Haut voile m. ballon"
+  },
+  {
+   "off": 2864,
+   "len": 25,
+   "src": "f856cad3",
+   "fr": "Bustier simple"
+  },
+  {
+   "off": 2908,
+   "len": 25,
+   "src": "6ca3d5bd",
+   "fr": "Bustier en dentelle"
+  },
+  {
+   "off": 2952,
+   "len": 25,
+   "src": "6bee786f",
+   "fr": "Bustier métallisé"
+  },
+  {
+   "off": 2996,
+   "len": 25,
+   "src": "da9b5ff3",
+   "fr": "Bustier féminin"
+  },
+  {
+   "off": 3040,
+   "len": 25,
+   "src": "19048b68",
+   "fr": "Bustier dentelle 2 tons"
+  },
+  {
+   "off": 3084,
+   "len": 25,
+   "src": "9b37e05d",
+   "fr": "Bustier dentelle fleurie"
+  },
+  {
+   "off": 3128,
+   "len": 25,
+   "src": "0a4c44f5",
+   "fr": "Bustier à sequins"
+  },
+  {
+   "off": 3172,
+   "len": 25,
+   "src": "317a2cbb",
+   "fr": "Haut à épaules nues"
+  },
+  {
+   "off": 3216,
+   "len": 25,
+   "src": "546a8f19",
+   "fr": "Haut imprimé"
+  },
+  {
+   "off": 3260,
+   "len": 25,
+   "src": "b8b36347",
+   "fr": "Épaules nues à lettres"
+  },
+  {
+   "off": 3304,
+   "len": 25,
+   "src": "44038232",
+   "fr": "Pull épaules nues"
+  },
+  {
+   "off": 3348,
+   "len": 25,
+   "src": "4db2202d",
+   "fr": "Haut à perles"
+  },
+  {
+   "off": 3392,
+   "len": 25,
+   "src": "6ffd4a48",
+   "fr": "Haut brodé de perles"
+  },
+  {
+   "off": 3436,
+   "len": 25,
+   "src": "7553595e",
+   "fr": "Cache-cœur simple"
+  },
+  {
+   "off": 3480,
+   "len": 25,
+   "src": "b03b02e6",
+   "fr": "Cache-cœur ethnique"
+  },
+  {
+   "off": 3524,
+   "len": 25,
+   "src": "b613dc49",
+   "fr": "Cache-cœur glamour"
+  },
+  {
+   "off": 3568,
+   "len": 25,
+   "src": "7026ccbf",
+   "fr": "Haut col U profond MC"
+  },
+  {
+   "off": 3612,
+   "len": 25,
+   "src": "a172f109",
+   "fr": "Haut rayé col U"
+  },
+  {
+   "off": 3656,
+   "len": 25,
+   "src": "5d8fdc3b",
+   "fr": "Haut MC à nœud"
+  },
+  {
+   "off": 3700,
+   "len": 25,
+   "src": "f445c241",
+   "fr": "Haut col U tout dentelle"
+  },
+  {
+   "off": 3744,
+   "len": 25,
+   "src": "aa45aa4c",
+   "fr": "Gilet long fluide"
+  },
+  {
+   "off": 3788,
+   "len": 25,
+   "src": "b2c5b2c7",
+   "fr": "Gilet asymétrique"
+  },
+  {
+   "off": 3832,
+   "len": 25,
+   "src": "4ee70799",
+   "fr": "Long gilet en dentelle"
+  },
+  {
+   "off": 3876,
+   "len": 25,
+   "src": "8cb7e2d2",
+   "fr": "Long gilet brodé"
+  },
+  {
+   "off": 3920,
+   "len": 25,
+   "src": "80c5a7b8",
+   "fr": "Gilet géométrique"
+  },
+  {
+   "off": 3964,
+   "len": 25,
+   "src": "9cd67690",
+   "fr": "Gilet col rond"
+  },
+  {
+   "off": 4008,
+   "len": 25,
+   "src": "3d82d8c2",
+   "fr": "Gilet col rond doublé"
+  },
+  {
+   "off": 4052,
+   "len": 25,
+   "src": "23e10e05",
+   "fr": "Gilet col rond à perles"
+  },
+  {
+   "off": 4096,
+   "len": 25,
+   "src": "887c60d3",
+   "fr": "Gilet maille à sequins"
+  },
+  {
+   "off": 4140,
+   "len": 25,
+   "src": "63d60ad9",
+   "fr": "Gilet col V"
+  },
+  {
+   "off": 4184,
+   "len": 25,
+   "src": "a5df52b5",
+   "fr": "Gilet col V rayé"
+  },
+  {
+   "off": 4228,
+   "len": 25,
+   "src": "b79538f3",
+   "fr": "Gilet à strass"
+  },
+  {
+   "off": 4272,
+   "len": 25,
+   "src": "9b9c63e9",
+   "fr": "Gilet col V à volants"
+  },
+  {
+   "off": 4316,
+   "len": 25,
+   "src": "6cdfb5c6",
+   "fr": "Gilet imprimé à volants"
+  },
+  {
+   "off": 4360,
+   "len": 25,
+   "src": "d5721ce7",
+   "fr": "Gilet dentelle à nœud"
+  },
+  {
+   "off": 4404,
+   "len": 25,
+   "src": "679a6533",
+   "fr": "Caraco drapé"
+  },
+  {
+   "off": 4448,
+   "len": 25,
+   "src": "768e7194",
+   "fr": "Caraco soie et dentelle"
+  },
+  {
+   "off": 4492,
+   "len": 25,
+   "src": "c54becd9",
+   "fr": "Long caraco dos nu"
+  },
+  {
+   "off": 4536,
+   "len": 25,
+   "src": "ce482c2e",
+   "fr": "Caraco rayé en biais"
+  },
+  {
+   "off": 4580,
+   "len": 25,
+   "src": "0f4a4150",
+   "fr": "Veste à col pointu"
+  },
+  {
+   "off": 4624,
+   "len": 25,
+   "src": "adca6095",
+   "fr": "Veste empiècements cuir"
+  },
+  {
+   "off": 4668,
+   "len": 25,
+   "src": "b0371005",
+   "fr": "Veste à strass"
+  },
+  {
+   "off": 4712,
+   "len": 25,
+   "src": "e2e85640",
+   "fr": "Veste velours lamé"
+  },
+  {
+   "off": 4756,
+   "len": 25,
+   "src": "6b7adde4",
+   "fr": "Veste courte"
+  },
+  {
+   "off": 4800,
+   "len": 25,
+   "src": "e5b926bb",
+   "fr": "Veste à bijoux"
+  },
+  {
+   "off": 4844,
+   "len": 25,
+   "src": "cff267d6",
+   "fr": "Veste gansée"
+  },
+  {
+   "off": 4888,
+   "len": 25,
+   "src": "c15f6188",
+   "fr": "Veste tout dentelle"
+  },
+  {
+   "off": 4932,
+   "len": 25,
+   "src": "7ecfb1f3",
+   "fr": "Veste col châle"
+  },
+  {
+   "off": 4976,
+   "len": 25,
+   "src": "1f182db0",
+   "fr": "Veste col à volants"
+  },
+  {
+   "off": 5020,
+   "len": 25,
+   "src": "5b90a2f4",
+   "fr": "Veste col montant"
+  },
+  {
+   "off": 5064,
+   "len": 25,
+   "src": "fb5810b4",
+   "fr": "Veste pied-de-poule"
+  },
+  {
+   "off": 5108,
+   "len": 25,
+   "src": "bc2cd3e3",
+   "fr": "Veste tweed métallisé"
+  },
+  {
+   "off": 5152,
+   "len": 25,
+   "src": "5ebd5e97",
+   "fr": "Veste tailleur"
+  },
+  {
+   "off": 5196,
+   "len": 25,
+   "src": "2b58bfcb",
+   "fr": "Veste tailleur en jean"
+  },
+  {
+   "off": 5240,
+   "len": 25,
+   "src": "d5f59ea7",
+   "fr": "Veste tailleur rayée"
+  },
+  {
+   "off": 5284,
+   "len": 25,
+   "src": "f0621d3b",
+   "fr": "Veste tailleur python"
+  },
+  {
+   "off": 5328,
+   "len": 25,
+   "src": "4fd953df",
+   "fr": "Veste classique"
+  },
+  {
+   "off": 5372,
+   "len": 25,
+   "src": "a7278a8f",
+   "fr": "Veste en laine"
+  },
+  {
+   "off": 5416,
+   "len": 25,
+   "src": "ae0012c7",
+   "fr": "Veste agneau perforé"
+  },
+  {
+   "off": 5460,
+   "len": 25,
+   "src": "375a5dec",
+   "fr": "Veste sans col"
+  },
+  {
+   "off": 5504,
+   "len": 25,
+   "src": "1e197e7f",
+   "fr": "Veste en jean"
+  },
+  {
+   "off": 5548,
+   "len": 25,
+   "src": "11b131d3",
+   "fr": "Veste en dentelle"
+  },
+  {
+   "off": 5592,
+   "len": 25,
+   "src": "c837bbb1",
+   "fr": "Veste marine"
+  },
+  {
+   "off": 5636,
+   "len": 25,
+   "src": "455fc4f1",
+   "fr": "Veste en tweed"
+  },
+  {
+   "off": 5680,
+   "len": 25,
+   "src": "1dde6c3e",
+   "fr": "Veste à motif maille"
+  },
+  {
+   "off": 5724,
+   "len": 25,
+   "src": "f45957b0",
+   "fr": "Pull col V ML"
+  },
+  {
+   "off": 5768,
+   "len": 25,
+   "src": "a329060b",
+   "fr": "Pull col V rayé"
+  },
+  {
+   "off": 5812,
+   "len": 25,
+   "src": "a3b7ee2e",
+   "fr": "Pull col V mélangé"
+  },
+  {
+   "off": 5856,
+   "len": 25,
+   "src": "669e0ed6",
+   "fr": "Pull col montant"
+  },
+  {
+   "off": 5900,
+   "len": 25,
+   "src": "e1db86d8",
+   "fr": "Haut à broche"
+  },
+  {
+   "off": 5944,
+   "len": 25,
+   "src": "fe8e6798",
+   "fr": "Pull col bateau"
+  },
+  {
+   "off": 5988,
+   "len": 25,
+   "src": "c8fcdf67",
+   "fr": "Col bateau maille filet"
+  },
+  {
+   "off": 6032,
+   "len": 25,
+   "src": "560cfc3a",
+   "fr": "Pull à rayures colorées"
+  },
+  {
+   "off": 6076,
+   "len": 25,
+   "src": "4f4b91ca",
+   "fr": "Pull col U ample"
+  },
+  {
+   "off": 6120,
+   "len": 25,
+   "src": "333eb93b",
+   "fr": "Pull motif géométrique"
+  },
+  {
+   "off": 6164,
+   "len": 25,
+   "src": "e3410794",
+   "fr": "Tunique manches ballon"
+  },
+  {
+   "off": 6208,
+   "len": 25,
+   "src": "7bd7d909",
+   "fr": "Tunique à nœud"
+  },
+  {
+   "off": 6252,
+   "len": 25,
+   "src": "49af0e73",
+   "fr": "Tunique à roses"
+  },
+  {
+   "off": 6296,
+   "len": 25,
+   "src": "802ac781",
+   "fr": "Tunique en dentelle"
+  },
+  {
+   "off": 6340,
+   "len": 25,
+   "src": "bebf3071",
+   "fr": "Tunique ethnique"
+  },
+  {
+   "off": 6384,
+   "len": 25,
+   "src": "30a01763",
+   "fr": "Tunique col U MC"
+  },
+  {
+   "off": 6428,
+   "len": 25,
+   "src": "791bed55",
+   "fr": "Tunique col U fleurettes"
+  },
+  {
+   "off": 6472,
+   "len": 25,
+   "src": "201037bf",
+   "fr": "Tunique grosses rayures"
+  },
+  {
+   "off": 6516,
+   "len": 25,
+   "src": "e683531b",
+   "fr": "Tunique fleurie MC"
+  },
+  {
+   "off": 6560,
+   "len": 25,
+   "src": "9c41155b",
+   "fr": "Tunique sans manches"
+  },
+  {
+   "off": 6604,
+   "len": 25,
+   "src": "20317cf3",
+   "fr": "Tunique imprimé vintage"
+  },
+  {
+   "off": 6648,
+   "len": 25,
+   "src": "ad75d1b8",
+   "fr": "Tunique féminine"
+  },
+  {
+   "off": 6692,
+   "len": 25,
+   "src": "7fb1c773",
+   "fr": "Tunique col V"
+  },
+  {
+   "off": 6736,
+   "len": 25,
+   "src": "66db97e9",
+   "fr": "Tunique animalière"
+  },
+  {
+   "off": 6780,
+   "len": 25,
+   "src": "aaea825c",
+   "fr": "Tunique cachemire"
+  },
+  {
+   "off": 6824,
+   "len": 25,
+   "src": "dec43e06",
+   "fr": "Tunique brodée de perles"
+  },
+  {
+   "off": 6868,
+   "len": 25,
+   "src": "98a13edc",
+   "fr": "Parka maille aux hanches"
+  },
+  {
+   "off": 6912,
+   "len": 25,
+   "src": "07d9460d",
+   "fr": "Sweat court clouté"
+  },
+  {
+   "off": 6956,
+   "len": 25,
+   "src": "d6c73d6f",
+   "fr": "Sweat capuche classique"
+  },
+  {
+   "off": 7000,
+   "len": 25,
+   "src": "3214abd0",
+   "fr": "Sweat à capuche bicolore"
+  },
+  {
+   "off": 7044,
+   "len": 25,
+   "src": "1c90d091",
+   "fr": "Sweat à capuche à pois"
+  },
+  {
+   "off": 7088,
+   "len": 25,
+   "src": "18174fbd",
+   "fr": "Parka à capuche fourrure"
+  },
+  {
+   "off": 7132,
+   "len": 25,
+   "src": "4675f0e6",
+   "fr": "Parka tout dentelle"
+  },
+  {
+   "off": 7176,
+   "len": 25,
+   "src": "45b84a19",
+   "fr": "Gilet sans manches uni"
+  },
+  {
+   "off": 7220,
+   "len": 25,
+   "src": "4f5d24e9",
+   "fr": "Gilet en dentelle"
+  },
+  {
+   "off": 7264,
+   "len": 25,
+   "src": "03552dff",
+   "fr": "Gilet sans m. col châle"
+  },
+  {
+   "off": 7308,
+   "len": 25,
+   "src": "0e0ebfac",
+   "fr": "Gilet en jean"
+  },
+  {
+   "off": 7352,
+   "len": 25,
+   "src": "6a867036",
+   "fr": "Gilet clouté"
+  },
+  {
+   "off": 7396,
+   "len": 25,
+   "src": "97c2f457",
+   "fr": "Gilet à volants"
+  },
+  {
+   "off": 7440,
+   "len": 25,
+   "src": "27f5c6c5",
+   "fr": "Boléro en coton"
+  },
+  {
+   "off": 7484,
+   "len": 25,
+   "src": "de075b15",
+   "fr": "Boléro en voile simple"
+  },
+  {
+   "off": 7528,
+   "len": 25,
+   "src": "6e152160",
+   "fr": "Boléro en dentelle"
+  },
+  {
+   "off": 7572,
+   "len": 25,
+   "src": "35f9f5a4",
+   "fr": "Boléro à bijoux"
+  },
+  {
+   "off": 7616,
+   "len": 25,
+   "src": "f7fdefaa",
+   "fr": "Boléro volants et perles"
+  },
+  {
+   "off": 7660,
+   "len": 25,
+   "src": "bae74e8e",
+   "fr": "Boléro brodé de perles"
+  },
+  {
+   "off": 7704,
+   "len": 25,
+   "src": "3b535aeb",
+   "fr": "Boléro à sequins"
+  },
+  {
+   "off": 7748,
+   "len": 25,
+   "src": "f8ab3a6c",
+   "fr": "Boléro avec corsage"
+  },
+  {
+   "off": 7792,
+   "len": 25,
+   "src": "770af6ff",
+   "fr": "Tailleur manches 3/4"
+  },
+  {
+   "off": 7836,
+   "len": 25,
+   "src": "52f5c05e",
+   "fr": "Tailleur style vintage"
+  },
+  {
+   "off": 7880,
+   "len": 25,
+   "src": "5c226169",
+   "fr": "Veste manches 3/4"
+  },
+  {
+   "off": 7924,
+   "len": 25,
+   "src": "f6c5a464",
+   "fr": "Veste à sequins"
+  },
+  {
+   "off": 7968,
+   "len": 25,
+   "src": "7eab357d",
+   "fr": "Gilet manches 3/4"
+  },
+  {
+   "off": 8012,
+   "len": 25,
+   "src": "f6936b7d",
+   "fr": "Gilet m. 3/4 à nœud"
+  },
+  {
+   "off": 8056,
+   "len": 25,
+   "src": "1ebbb6d6",
+   "fr": "Veste poignets à revers"
+  },
+  {
+   "off": 8100,
+   "len": 25,
+   "src": "da34e283",
+   "fr": "T-shirt rayé oversize"
+  },
+  {
+   "off": 8144,
+   "len": 25,
+   "src": "f2afaa6e",
+   "fr": "Manteau court"
+  },
+  {
+   "off": 8188,
+   "len": 25,
+   "src": "8d0deecb",
+   "fr": "Manteau gansé dentelle"
+  },
+  {
+   "off": 8232,
+   "len": 25,
+   "src": "d6768b39",
+   "fr": "Manteau court en laine"
+  },
+  {
+   "off": 8276,
+   "len": 25,
+   "src": "34d75686",
+   "fr": "Trench court"
+  },
+  {
+   "off": 8320,
+   "len": 25,
+   "src": "20e07201",
+   "fr": "Court trench pied-de-coq"
+  },
+  {
+   "off": 8364,
+   "len": 25,
+   "src": "9c4daf16",
+   "fr": "Trench laine dentelle"
+  },
+  {
+   "off": 8408,
+   "len": 25,
+   "src": "99e7b0eb",
+   "fr": "Trois-quarts col montant"
+  },
+  {
+   "off": 8452,
+   "len": 25,
+   "src": "d35a432c",
+   "fr": "Manteau laine dentelle"
+  },
+  {
+   "off": 8496,
+   "len": 25,
+   "src": "35df890a",
+   "fr": "Duffle-coat classique"
+  },
+  {
+   "off": 8540,
+   "len": 25,
+   "src": "7c22abfd",
+   "fr": "Duffle-coat à fourrure"
+  },
+  {
+   "off": 8584,
+   "len": 25,
+   "src": "55ff82a7",
+   "fr": "Duffle-coat en maille"
+  },
+  {
+   "off": 8628,
+   "len": 25,
+   "src": "b010083b",
+   "fr": "Manteau sans col simple"
+  },
+  {
+   "off": 8672,
+   "len": 25,
+   "src": "65848910",
+   "fr": "Manteau fausse fourrure"
+  },
+  {
+   "off": 8716,
+   "len": 25,
+   "src": "d20e8365",
+   "fr": "Manteau boutons bijoux"
+  },
+  {
+   "off": 8760,
+   "len": 25,
+   "src": "c6145ad5",
+   "fr": "Manteau tweed et laine"
+  },
+  {
+   "off": 8804,
+   "len": 25,
+   "src": "f07ef53a",
+   "fr": "Manteau tweed sans col"
+  },
+  {
+   "off": 8848,
+   "len": 25,
+   "src": "62dd5757",
+   "fr": "Caban classique"
+  },
+  {
+   "off": 8892,
+   "len": 25,
+   "src": "bc58dbdc",
+   "fr": "Caban en laine"
+  },
+  {
+   "off": 8936,
+   "len": 25,
+   "src": "4f77c66f",
+   "fr": "Manteau tweed dentelle"
+  },
+  {
+   "off": 8980,
+   "len": 25,
+   "src": "8917eaae",
+   "fr": "Trench au genou"
+  },
+  {
+   "off": 9024,
+   "len": 25,
+   "src": "7d8b39df",
+   "fr": "Trench en laine"
+  },
+  {
+   "off": 9068,
+   "len": 25,
+   "src": "7dfb8af9",
+   "fr": "Trench glamour au genou"
+  },
+  {
+   "off": 9112,
+   "len": 25,
+   "src": "2d3fc28c",
+   "fr": "Trench féminin"
+  },
+  {
+   "off": 9156,
+   "len": 25,
+   "src": "11515bca",
+   "fr": "Manteau col fourrure"
+  },
+  {
+   "off": 9200,
+   "len": 25,
+   "src": "91107d8a",
+   "fr": "Fourrure ceinturée"
+  },
+  {
+   "off": 9244,
+   "len": 25,
+   "src": "d28189ff",
+   "fr": "Manteau léopard"
+  },
+  {
+   "off": 9288,
+   "len": 25,
+   "src": "dc0d70f6",
+   "fr": "Manteau en peau lainée"
+  },
+  {
+   "off": 9332,
+   "len": 25,
+   "src": "c4ef6478",
+   "fr": "Mouton retourné zébré"
+  },
+  {
+   "off": 9376,
+   "len": 25,
+   "src": "812e28ea",
+   "fr": "Parka mod"
+  },
+  {
+   "off": 9420,
+   "len": 25,
+   "src": "102f58fe",
+   "fr": "Parka mod simple"
+  },
+  {
+   "off": 9464,
+   "len": 25,
+   "src": "7cd3077b",
+   "fr": "Parka mod naturelle"
+  },
+  {
+   "off": 9508,
+   "len": 25,
+   "src": "427407ef",
+   "fr": "Doudoune basic"
+  },
+  {
+   "off": 9552,
+   "len": 25,
+   "src": "bb077881",
+   "fr": "Doudoune féminine"
+  },
+  {
+   "off": 9596,
+   "len": 25,
+   "src": "bb582bb7",
+   "fr": "Doudoune SM à capuche"
+  },
+  {
+   "off": 9640,
+   "len": 25,
+   "src": "1878112c",
+   "fr": "Blouson cuir basic"
+  },
+  {
+   "off": 9684,
+   "len": 25,
+   "src": "b6caa573",
+   "fr": "Blouson simili cuir"
+  },
+  {
+   "off": 9728,
+   "len": 25,
+   "src": "a39622bd",
+   "fr": "Blouson cuir simple"
+  },
+  {
+   "off": 9772,
+   "len": 25,
+   "src": "0e7d0fcd",
+   "fr": "Perfecto"
+  },
+  {
+   "off": 9816,
+   "len": 25,
+   "src": "81e2c214",
+   "fr": "Perfecto en jean"
+  },
+  {
+   "off": 9860,
+   "len": 25,
+   "src": "4a5c2f8d",
+   "fr": "Jean skinny"
+  },
+  {
+   "off": 9904,
+   "len": 25,
+   "src": "df54a96f",
+   "fr": "Jean skinny usé"
+  },
+  {
+   "off": 9948,
+   "len": 25,
+   "src": "1742e07a",
+   "fr": "Jean droit long"
+  },
+  {
+   "off": 9992,
+   "len": 25,
+   "src": "ecf89eec",
+   "fr": "Jean long déchiré"
+  },
+  {
+   "off": 10036,
+   "len": 25,
+   "src": "d39fea50",
+   "fr": "Jean brodé de perles"
+  },
+  {
+   "off": 10080,
+   "len": 25,
+   "src": "efcd7a7e",
+   "fr": "Jean vintage"
+  },
+  {
+   "off": 10124,
+   "len": 25,
+   "src": "a2072cde",
+   "fr": "Jean bootcut"
+  },
+  {
+   "off": 10168,
+   "len": 25,
+   "src": "d5c0abc9",
+   "fr": "Jupe-culotte simple"
+  },
+  {
+   "off": 10212,
+   "len": 25,
+   "src": "423f5d2b",
+   "fr": "Jupe-culotte à boutons"
+  },
+  {
+   "off": 10256,
+   "len": 25,
+   "src": "ce942fee",
+   "fr": "Jupe-culotte dentelle"
+  },
+  {
+   "off": 10300,
+   "len": 25,
+   "src": "fcc8c381",
+   "fr": "Jupe-culotte rayée"
+  },
+  {
+   "off": 10344,
+   "len": 25,
+   "src": "5fc83cdd",
+   "fr": "Short naturel"
+  },
+  {
+   "off": 10388,
+   "len": 25,
+   "src": "20e16f32",
+   "fr": "Short en jean"
+  },
+  {
+   "off": 10432,
+   "len": 25,
+   "src": "75774373",
+   "fr": "Short simple"
+  },
+  {
+   "off": 10476,
+   "len": 25,
+   "src": "b70a6e9b",
+   "fr": "Short en jean délavé"
+  },
+  {
+   "off": 10520,
+   "len": 25,
+   "src": "59fcb9b3",
+   "fr": "Short en soie"
+  },
+  {
+   "off": 10564,
+   "len": 25,
+   "src": "650de39c",
+   "fr": "Pantacourt cargo"
+  },
+  {
+   "off": 10608,
+   "len": 25,
+   "src": "adc24aaf",
+   "fr": "Cargo à poches zippées"
+  },
+  {
+   "off": 10652,
+   "len": 25,
+   "src": "2018d6cf",
+   "fr": "Cargo motif feuilles"
+  },
+  {
+   "off": 10696,
+   "len": 25,
+   "src": "9fd5b19c",
+   "fr": "Sarouel 3/4"
+  },
+  {
+   "off": 10740,
+   "len": 25,
+   "src": "828d1426",
+   "fr": "Sarouel simple"
+  },
+  {
+   "off": 10784,
+   "len": 25,
+   "src": "31bf237a",
+   "fr": "Sarouel ample"
+  },
+  {
+   "off": 10828,
+   "len": 25,
+   "src": "de9912eb",
+   "fr": "Sarouel en soie"
+  },
+  {
+   "off": 10872,
+   "len": 25,
+   "src": "0ae27528",
+   "fr": "Mini-short simple"
+  },
+  {
+   "off": 10916,
+   "len": 25,
+   "src": "ea9a84ee",
+   "fr": "Mini-short clouté"
+  },
+  {
+   "off": 10960,
+   "len": 25,
+   "src": "da65a237",
+   "fr": "Mini-short en cuir"
+  },
+  {
+   "off": 11004,
+   "len": 25,
+   "src": "66893331",
+   "fr": "Pantacourt droit"
+  },
+  {
+   "off": 11048,
+   "len": 25,
+   "src": "43057cc8",
+   "fr": "Pantacourt à carreaux"
+  },
+  {
+   "off": 11092,
+   "len": 25,
+   "src": "c63c5cab",
+   "fr": "Pantacourt ceinturé"
+  },
+  {
+   "off": 11136,
+   "len": 25,
+   "src": "516654ab",
+   "fr": "Pantacourt ourlet perlé"
+  },
+  {
+   "off": 11180,
+   "len": 25,
+   "src": "c0a05cbb",
+   "fr": "Pantacourt peint"
+  },
+  {
+   "off": 11224,
+   "len": 25,
+   "src": "1ea9258f",
+   "fr": "Pantalon retroussé"
+  },
+  {
+   "off": 11268,
+   "len": 25,
+   "src": "4184f02c",
+   "fr": "Pantacourt en laine"
+  },
+  {
+   "off": 11312,
+   "len": 25,
+   "src": "b576fa64",
+   "fr": "Pantalon skinny simple"
+  },
+  {
+   "off": 11356,
+   "len": 25,
+   "src": "608cedcd",
+   "fr": "Pantalon skinny en cuir"
+  },
+  {
+   "off": 11400,
+   "len": 25,
+   "src": "d75700f8",
+   "fr": "Skinny à bijoux"
+  },
+  {
+   "off": 11444,
+   "len": 25,
+   "src": "f1ec8898",
+   "fr": "Pantalon cuir à perles"
+  },
+  {
+   "off": 11488,
+   "len": 25,
+   "src": "9611f926",
+   "fr": "Pantalon soie à sequins"
+  },
+  {
+   "off": 11532,
+   "len": 25,
+   "src": "1f186d18",
+   "fr": "Pantalon très large"
+  },
+  {
+   "off": 11576,
+   "len": 25,
+   "src": "1492e223",
+   "fr": "Pantalon large en satin"
+  },
+  {
+   "off": 11620,
+   "len": 25,
+   "src": "a3c62f0a",
+   "fr": "Pantalon large brodé"
+  },
+  {
+   "off": 11664,
+   "len": 25,
+   "src": "f2a18cc9",
+   "fr": "Pantalon droit long"
+  },
+  {
+   "off": 11708,
+   "len": 25,
+   "src": "9bb0625e",
+   "fr": "Pantalon rayé"
+  },
+  {
+   "off": 11752,
+   "len": 25,
+   "src": "62b38daf",
+   "fr": "Pantalon ceinture maille"
+  },
+  {
+   "off": 11796,
+   "len": 25,
+   "src": "6e1ba4f0",
+   "fr": "Pantalon droit en laine"
+  },
+  {
+   "off": 11840,
+   "len": 25,
+   "src": "67af104f",
+   "fr": "Pantalon soie à perles"
+  },
+  {
+   "off": 11884,
+   "len": 25,
+   "src": "014fa8c2",
+   "fr": "Pantalon taille basse"
+  },
+  {
+   "off": 11928,
+   "len": 25,
+   "src": "0b588d24",
+   "fr": "Pantalon décontracté"
+  },
+  {
+   "off": 11972,
+   "len": 25,
+   "src": "aca1a1f9",
+   "fr": "Pantalon à foulard"
+  },
+  {
+   "off": 12016,
+   "len": 25,
+   "src": "0808a341",
+   "fr": "Taille basse imprimé"
+  },
+  {
+   "off": 12060,
+   "len": 25,
+   "src": "d335a8f8",
+   "fr": "Jean droit 3/4"
+  },
+  {
+   "off": 12104,
+   "len": 25,
+   "src": "441686dc",
+   "fr": "Jupe boule simple"
+  },
+  {
+   "off": 12148,
+   "len": 25,
+   "src": "92889e6e",
+   "fr": "Jupe boule en soie"
+  },
+  {
+   "off": 12192,
+   "len": 25,
+   "src": "63441ab7",
+   "fr": "Jupe boule à volants"
+  },
+  {
+   "off": 12236,
+   "len": 25,
+   "src": "16de3b94",
+   "fr": "Jupe boule dentelle"
+  },
+  {
+   "off": 12280,
+   "len": 25,
+   "src": "45c48b81",
+   "fr": "Jupe boule pied-de-poule"
+  },
+  {
+   "off": 12324,
+   "len": 25,
+   "src": "b13ba11a",
+   "fr": "Jupe boule en daim"
+  },
+  {
+   "off": 12368,
+   "len": 25,
+   "src": "f7c311c5",
+   "fr": "Jupe boule soie à lien"
+  },
+  {
+   "off": 12412,
+   "len": 25,
+   "src": "cf9e6389",
+   "fr": "Jupe boule ethnique"
+  },
+  {
+   "off": 12456,
+   "len": 25,
+   "src": "1155e9ce",
+   "fr": "Jupe boule lamée à lien"
+  },
+  {
+   "off": 12500,
+   "len": 25,
+   "src": "317e2e95",
+   "fr": "Jupe boule vintage"
+  },
+  {
+   "off": 12544,
+   "len": 25,
+   "src": "f1e376da",
+   "fr": "Jupe ballon simple"
+  },
+  {
+   "off": 12588,
+   "len": 25,
+   "src": "cbc50db4",
+   "fr": "Jupe ballon en voile"
+  },
+  {
+   "off": 12632,
+   "len": 25,
+   "src": "d97dbf54",
+   "fr": "Jupe ballon fleurie"
+  },
+  {
+   "off": 12676,
+   "len": 25,
+   "src": "e3b89a0e",
+   "fr": "Jupe ballon aquarelle"
+  },
+  {
+   "off": 12720,
+   "len": 25,
+   "src": "cc87dfe9",
+   "fr": "Jupe évasée simple"
+  },
+  {
+   "off": 12764,
+   "len": 25,
+   "src": "910a8c05",
+   "fr": "Jupe froncée au centre"
+  },
+  {
+   "off": 12808,
+   "len": 25,
+   "src": "2565a510",
+   "fr": "Jupe évasée en dentelle"
+  },
+  {
+   "off": 12852,
+   "len": 25,
+   "src": "65b73a87",
+   "fr": "Jupe fleurs aquarelle"
+  },
+  {
+   "off": 12896,
+   "len": 25,
+   "src": "9545a22a",
+   "fr": "Jupe à nœud à la taille"
+  },
+  {
+   "off": 12940,
+   "len": 25,
+   "src": "adaeba69",
+   "fr": "Jupe évasée fleurettes"
+  },
+  {
+   "off": 12984,
+   "len": 25,
+   "src": "5eaf52c7",
+   "fr": "Jupe évasée fleurie"
+  },
+  {
+   "off": 13028,
+   "len": 25,
+   "src": "23de3080",
+   "fr": "Jupe en soie lamée"
+  },
+  {
+   "off": 13072,
+   "len": 25,
+   "src": "1696c902",
+   "fr": "Jupe droite simple"
+  },
+  {
+   "off": 13116,
+   "len": 25,
+   "src": "ea558f73",
+   "fr": "Jupe droite drapée"
+  },
+  {
+   "off": 13160,
+   "len": 25,
+   "src": "b3397b8b",
+   "fr": "Jupe froncée ceinturée"
+  },
+  {
+   "off": 13204,
+   "len": 25,
+   "src": "7212b53b",
+   "fr": "Jupe droite cloutée"
+  },
+  {
+   "off": 13248,
+   "len": 25,
+   "src": "bbc4057f",
+   "fr": "Jupe droite soie drapée"
+  },
+  {
+   "off": 13292,
+   "len": 25,
+   "src": "f4a79433",
+   "fr": "Jupe droite en dentelle"
+  },
+  {
+   "off": 13336,
+   "len": 25,
+   "src": "12ebd101",
+   "fr": "Jupe droite à sequins"
+  },
+  {
+   "off": 13380,
+   "len": 25,
+   "src": "f0f7a712",
+   "fr": "Mini droite simple"
+  },
+  {
+   "off": 13424,
+   "len": 25,
+   "src": "763254f2",
+   "fr": "Mini droite ceinturée"
+  },
+  {
+   "off": 13468,
+   "len": 25,
+   "src": "5b243c36",
+   "fr": "Mini droite tricolore"
+  },
+  {
+   "off": 13512,
+   "len": 25,
+   "src": "a75aafd8",
+   "fr": "Mini cargo droite"
+  },
+  {
+   "off": 13556,
+   "len": 25,
+   "src": "48d4b509",
+   "fr": "Mini droite en tweed"
+  },
+  {
+   "off": 13600,
+   "len": 25,
+   "src": "8492811c",
+   "fr": "Jupe droite jean délavé"
+  },
+  {
+   "off": 13644,
+   "len": 25,
+   "src": "843db80e",
+   "fr": "Mini droite en satin"
+  },
+  {
+   "off": 13688,
+   "len": 25,
+   "src": "0d0ecb45",
+   "fr": "Mini droite fleurie"
+  },
+  {
+   "off": 13732,
+   "len": 25,
+   "src": "71000dd2",
+   "fr": "Mini droite soie fleurie"
+  },
+  {
+   "off": 13776,
+   "len": 25,
+   "src": "e2af86c4",
+   "fr": "Mini droite dégradée"
+  },
+  {
+   "off": 13820,
+   "len": 25,
+   "src": "394be12b",
+   "fr": "Mini droite en dentelle"
+  },
+  {
+   "off": 13864,
+   "len": 25,
+   "src": "ade8b8e9",
+   "fr": "Mini-jupe à étages"
+  },
+  {
+   "off": 13908,
+   "len": 25,
+   "src": "2d3bb919",
+   "fr": "Mini à étages ceinturée"
+  },
+  {
+   "off": 13952,
+   "len": 25,
+   "src": "4ff87a11",
+   "fr": "Mini à étages fleurie"
+  },
+  {
+   "off": 13996,
+   "len": 25,
+   "src": "2ea65190",
+   "fr": "Mini à étages léopard"
+  },
+  {
+   "off": 14040,
+   "len": 25,
+   "src": "2ede963f",
+   "fr": "Mini à étages à pois"
+  },
+  {
+   "off": 14084,
+   "len": 25,
+   "src": "ba73ea73",
+   "fr": "Mini à étages en tweed"
+  },
+  {
+   "off": 14128,
+   "len": 25,
+   "src": "611ac924",
+   "fr": "Mini à étages fleurettes"
+  },
+  {
+   "off": 14172,
+   "len": 25,
+   "src": "aa86631d",
+   "fr": "Mini à étages dentelle"
+  },
+  {
+   "off": 14216,
+   "len": 25,
+   "src": "d04fac90",
+   "fr": "Mini à étages à volants"
+  },
+  {
+   "off": 14260,
+   "len": 25,
+   "src": "e37b8b5e",
+   "fr": "Étagée coton et dentelle"
+  },
+  {
+   "off": 14304,
+   "len": 25,
+   "src": "e8c828ef",
+   "fr": "Mini ourlet de dentelle"
+  },
+  {
+   "off": 14348,
+   "len": 25,
+   "src": "586764b3",
+   "fr": "Jupe dentelle à roses"
+  },
+  {
+   "off": 14392,
+   "len": 25,
+   "src": "0cc2754c",
+   "fr": "Micro-jupe"
+  },
+  {
+   "off": 14436,
+   "len": 25,
+   "src": "a7d50a85",
+   "fr": "Micro-jupe à perles"
+  },
+  {
+   "off": 14480,
+   "len": 25,
+   "src": "898494b1",
+   "fr": "Micro-jupe rayée lamée"
+  },
+  {
+   "off": 14524,
+   "len": 25,
+   "src": "ce88c801",
+   "fr": "Mini en jean déchiré"
+  },
+  {
+   "off": 14568,
+   "len": 25,
+   "src": "734c8a67",
+   "fr": "Micro-jupe zébrée"
+  },
+  {
+   "off": 14612,
+   "len": 25,
+   "src": "658880e3",
+   "fr": "Micro-jupe fleurie"
+  },
+  {
+   "off": 14656,
+   "len": 25,
+   "src": "a297468d",
+   "fr": "Mini-jupe simple"
+  },
+  {
+   "off": 14700,
+   "len": 25,
+   "src": "21b5a385",
+   "fr": "Mini évasée à sequins"
+  },
+  {
+   "off": 14744,
+   "len": 25,
+   "src": "ce88c801",
+   "fr": "Mini en jean déchiré"
+  },
+  {
+   "off": 14788,
+   "len": 25,
+   "src": "4c2f1c68",
+   "fr": "Mini trapèze dentelle"
+  },
+  {
+   "off": 14832,
+   "len": 25,
+   "src": "87170969",
+   "fr": "Mini à volants ceinturée"
+  },
+  {
+   "off": 14876,
+   "len": 25,
+   "src": "a64e16c5",
+   "fr": "Mini-jupe en tweed"
+  },
+  {
+   "off": 14920,
+   "len": 25,
+   "src": "64829f27",
+   "fr": "Trapèze ourlet dentelle"
+  },
+  {
+   "off": 14964,
+   "len": 25,
+   "src": "d3095e83",
+   "fr": "Mini trapèze zébrée"
+  },
+  {
+   "off": 15008,
+   "len": 25,
+   "src": "c6afd4d6",
+   "fr": "Mini-jupe léopard"
+  },
+  {
+   "off": 15052,
+   "len": 25,
+   "src": "90c21f2a",
+   "fr": "Mini voile à volants"
+  },
+  {
+   "off": 15096,
+   "len": 25,
+   "src": "e0f468d0",
+   "fr": "Mini trapèze tweed été"
+  },
+  {
+   "off": 15140,
+   "len": 25,
+   "src": "2bc325f6",
+   "fr": "Mini plissée en tweed"
+  },
+  {
+   "off": 15184,
+   "len": 25,
+   "src": "6a3d6354",
+   "fr": "Jupe longue simple"
+  },
+  {
+   "off": 15228,
+   "len": 25,
+   "src": "1266f150",
+   "fr": "Longue robe dégradée"
+  },
+  {
+   "off": 15272,
+   "len": 25,
+   "src": "9ecaaad0",
+   "fr": "Robe longue et dentelle"
+  },
+  {
+   "off": 15316,
+   "len": 25,
+   "src": "ec1c8a60",
+   "fr": "Robe longue et maille"
+  },
+  {
+   "off": 15360,
+   "len": 25,
+   "src": "12acfffa",
+   "fr": "Robe longue et soie"
+  },
+  {
+   "off": 15404,
+   "len": 25,
+   "src": "0b405a4b",
+   "fr": "Chaussettes"
+  },
+  {
+   "off": 15448,
+   "len": 25,
+   "src": "0711ff32",
+   "fr": "Chaussettes côtelées"
+  },
+  {
+   "off": 15492,
+   "len": 25,
+   "src": "5e0f31ce",
+   "fr": "Collants colorés"
+  },
+  {
+   "off": 15536,
+   "len": 25,
+   "src": "9a74bb37",
+   "fr": "Collants résille"
+  },
+  {
+   "off": 15580,
+   "len": 25,
+   "src": "452672a1",
+   "fr": "Leggings colorés"
+  },
+  {
+   "off": 15624,
+   "len": 25,
+   "src": "f0734ec1",
+   "fr": "Leggings cloutés"
+  },
+  {
+   "off": 15668,
+   "len": 25,
+   "src": "8733165f",
+   "fr": "Leggings 4/5"
+  },
+  {
+   "off": 15712,
+   "len": 25,
+   "src": "39ec3daa",
+   "fr": "Leggings peints"
+  },
+  {
+   "off": 15756,
+   "len": 25,
+   "src": "d5a4cf11",
+   "fr": "Chaussettes hautes"
+  },
+  {
+   "off": 15800,
+   "len": 25,
+   "src": "a2d28cbd",
+   "fr": "Sandales unies"
+  },
+  {
+   "off": 15844,
+   "len": 25,
+   "src": "ad78a57e",
+   "fr": "Escarpins vernis"
+  },
+  {
+   "off": 15888,
+   "len": 25,
+   "src": "8072893f",
+   "fr": "Escarpins à bride"
+  },
+  {
+   "off": 15932,
+   "len": 25,
+   "src": "f6e9bc68",
+   "fr": "Escarpins en dentelle"
+  },
+  {
+   "off": 15976,
+   "len": 25,
+   "src": "ccc0a6fe",
+   "fr": "Escarpins à bijoux"
+  },
+  {
+   "off": 16020,
+   "len": 25,
+   "src": "38128356",
+   "fr": "Escarpins animaliers"
+  },
+  {
+   "off": 16064,
+   "len": 25,
+   "src": "890dcfa5",
+   "fr": "Escarpins en satin"
+  },
+  {
+   "off": 16108,
+   "len": 25,
+   "src": "310c21f2",
+   "fr": "Chaussures plates"
+  },
+  {
+   "off": 16152,
+   "len": 25,
+   "src": "31d39101",
+   "fr": "Ballerines à nœud"
+  },
+  {
+   "off": 16196,
+   "len": 25,
+   "src": "017134d2",
+   "fr": "Ballerines cloutées"
+  },
+  {
+   "off": 16240,
+   "len": 25,
+   "src": "79d1b121",
+   "fr": "Bottines simples"
+  },
+  {
+   "off": 16284,
+   "len": 25,
+   "src": "c254a22d",
+   "fr": "Bottines ceinturées"
+  },
+  {
+   "off": 16328,
+   "len": 25,
+   "src": "ed8976bf",
+   "fr": "Bottines bicolores"
+  },
+  {
+   "off": 16372,
+   "len": 25,
+   "src": "12cbc333",
+   "fr": "Mules unies"
+  },
+  {
+   "off": 16416,
+   "len": 25,
+   "src": "20007e84",
+   "fr": "Mules à strass"
+  },
+  {
+   "off": 16460,
+   "len": 25,
+   "src": "760a8303",
+   "fr": "Bottes western"
+  },
+  {
+   "off": 16504,
+   "len": 25,
+   "src": "d8697572",
+   "fr": "Cuissardes"
+  },
+  {
+   "off": 16548,
+   "len": 25,
+   "src": "569f1276",
+   "fr": "Bottes hautes simples"
+  },
+  {
+   "off": 16592,
+   "len": 25,
+   "src": "e2631af8",
+   "fr": "Bottes lacées plateforme"
+  },
+  {
+   "off": 16636,
+   "len": 25,
+   "src": "22326922",
+   "fr": "Bottes plates à boa"
+  },
+  {
+   "off": 16680,
+   "len": 25,
+   "src": "8cf79c1d",
+   "fr": "Bottes à franges"
+  },
+  {
+   "off": 16724,
+   "len": 25,
+   "src": "0f4eb719",
+   "fr": "Sandales brides croisées"
+  },
+  {
+   "off": 16768,
+   "len": 25,
+   "src": "faf14909",
+   "fr": "Sandales en python"
+  },
+  {
+   "off": 16812,
+   "len": 25,
+   "src": "1576e56a",
+   "fr": "Sandales de soirée"
+  },
+  {
+   "off": 16856,
+   "len": 25,
+   "src": "b89ee117",
+   "fr": "Sandales lamées"
+  },
+  {
+   "off": 16900,
+   "len": 25,
+   "src": "ca234fc6",
+   "fr": "Sandales compensées"
+  },
+  {
+   "off": 16944,
+   "len": 25,
+   "src": "6eca86b9",
+   "fr": "Sandales fête à volants"
+  },
+  {
+   "off": 16988,
+   "len": 25,
+   "src": "9568c9ab",
+   "fr": "Escarpins ouverts côté"
+  },
+  {
+   "off": 17032,
+   "len": 25,
+   "src": "8b43b9bf",
+   "fr": "Escarpins dégradés"
+  },
+  {
+   "off": 17076,
+   "len": 25,
+   "src": "901783bf",
+   "fr": "Escarpins lamés"
+  },
+  {
+   "off": 17120,
+   "len": 25,
+   "src": "a61ab0bf",
+   "fr": "Chaussures d'infirmière"
+  },
+  {
+   "off": 17164,
+   "len": 25,
+   "src": "7df5d913",
+   "fr": "Serre-tête simple"
+  },
+  {
+   "off": 17208,
+   "len": 25,
+   "src": "23d49e0d",
+   "fr": "Bandeau à strass"
+  },
+  {
+   "off": 17252,
+   "len": 25,
+   "src": "0c56de0c",
+   "fr": "Bandeau nœud en satin"
+  },
+  {
+   "off": 17296,
+   "len": 25,
+   "src": "dde3e4da",
+   "fr": "Coiffe à plumes"
+  },
+  {
+   "off": 17340,
+   "len": 25,
+   "src": "4720b0f7",
+   "fr": "Coiffe à fleurs"
+  },
+  {
+   "off": 17384,
+   "len": 25,
+   "src": "b2fb0ab3",
+   "fr": "Coiffe élégante"
+  },
+  {
+   "off": 17428,
+   "len": 25,
+   "src": "419252af",
+   "fr": "Coiffe de mariée"
+  },
+  {
+   "off": 17472,
+   "len": 25,
+   "src": "47183ced",
+   "fr": "Canotier paille à nœud"
+  },
+  {
+   "off": 17516,
+   "len": 25,
+   "src": "b522fa58",
+   "fr": "Casquette gavroche"
+  },
+  {
+   "off": 17560,
+   "len": 25,
+   "src": "2651bb83",
+   "fr": "Casquette marine"
+  },
+  {
+   "off": 17604,
+   "len": 25,
+   "src": "94b9ebe1",
+   "fr": "Bonnet classique"
+  },
+  {
+   "off": 17648,
+   "len": 25,
+   "src": "339f399a",
+   "fr": "Chapeau classique"
+  },
+  {
+   "off": 17692,
+   "len": 25,
+   "src": "6136e767",
+   "fr": "Chapeau à gros corsage"
+  },
+  {
+   "off": 17736,
+   "len": 25,
+   "src": "722db6cc",
+   "fr": "Béret simple"
+  },
+  {
+   "off": 17780,
+   "len": 25,
+   "src": "15ce0a99",
+   "fr": "Béret feutre à nœud"
+  },
+  {
+   "off": 17824,
+   "len": 25,
+   "src": "e2833526",
+   "fr": "Coiffe d'infirmière"
+  },
+  {
+   "off": 17868,
+   "len": 25,
+   "src": "80675d08",
+   "fr": "Sautoir à breloques"
+  },
+  {
+   "off": 17912,
+   "len": 25,
+   "src": "c4b858f5",
+   "fr": "Pendentif pierre colorée"
+  },
+  {
+   "off": 17956,
+   "len": 25,
+   "src": "3f8e6a85",
+   "fr": "Collier à gros motif"
+  },
+  {
+   "off": 18000,
+   "len": 25,
+   "src": "d59b91c4",
+   "fr": "Collier à étoile"
+  },
+  {
+   "off": 18044,
+   "len": 25,
+   "src": "55604b61",
+   "fr": "Pendentif plume"
+  },
+  {
+   "off": 18088,
+   "len": 25,
+   "src": "bea51f46",
+   "fr": "Collier perles 4 rangs"
+  },
+  {
+   "off": 18132,
+   "len": 25,
+   "src": "aa3376ae",
+   "fr": "Collier féminin 3 rangs"
+  },
+  {
+   "off": 18176,
+   "len": 25,
+   "src": "10e56462",
+   "fr": "Collier solitaire"
+  },
+  {
+   "off": 18220,
+   "len": 25,
+   "src": "ed70583e",
+   "fr": "Ras-de-cou en perles"
+  },
+  {
+   "off": 18264,
+   "len": 25,
+   "src": "a963b7d3",
+   "fr": "Collier goutte"
+  },
+  {
+   "off": 18308,
+   "len": 25,
+   "src": "43a61660",
+   "fr": "Pendentif blason"
+  },
+  {
+   "off": 18352,
+   "len": 25,
+   "src": "c1ed4c06",
+   "fr": "Sautoir de perles"
+  },
+  {
+   "off": 18396,
+   "len": 25,
+   "src": "46007b32",
+   "fr": "Gants en dentelle"
+  },
+  {
+   "off": 18440,
+   "len": 25,
+   "src": "eb0ff2a9",
+   "fr": "Gants longs en satin"
+  },
+  {
+   "off": 18484,
+   "len": 25,
+   "src": "1d1dd84c",
+   "fr": "Robe caraco simple"
+  },
+  {
+   "off": 18528,
+   "len": 25,
+   "src": "28f3ce69",
+   "fr": "Robe caraco ourlet rayé"
+  },
+  {
+   "off": 18572,
+   "len": 25,
+   "src": "52e6683e",
+   "fr": "Robe caraco fleurie"
+  },
+  {
+   "off": 18616,
+   "len": 25,
+   "src": "9e28c250",
+   "fr": "Robe caraco en satin"
+  },
+  {
+   "off": 18660,
+   "len": 25,
+   "src": "2ad6413e",
+   "fr": "Caraco fleurs aquarelle"
+  },
+  {
+   "off": 18704,
+   "len": 25,
+   "src": "6486bf76",
+   "fr": "Robe caraco ethnique"
+  },
+  {
+   "off": 18748,
+   "len": 25,
+   "src": "53074fa0",
+   "fr": "Robe caraco longue"
+  },
+  {
+   "off": 18792,
+   "len": 25,
+   "src": "46e7b430",
+   "fr": "Robe longue à feuilles"
+  },
+  {
+   "off": 18836,
+   "len": 25,
+   "src": "153c9616",
+   "fr": "Robe longue aquarelle"
+  },
+  {
+   "off": 18880,
+   "len": 25,
+   "src": "52753a69",
+   "fr": "Robe longue ethnique"
+  },
+  {
+   "off": 18924,
+   "len": 25,
+   "src": "0a190c84",
+   "fr": "Robe col U manches coude"
+  },
+  {
+   "off": 18968,
+   "len": 25,
+   "src": "0618ad2e",
+   "fr": "Robe dentelle m. coude"
+  },
+  {
+   "off": 19012,
+   "len": 25,
+   "src": "8ad174a4",
+   "fr": "Robe fleurie m. coude"
+  },
+  {
+   "off": 19056,
+   "len": 25,
+   "src": "b99a0c15",
+   "fr": "Robe simple ML"
+  },
+  {
+   "off": 19100,
+   "len": 25,
+   "src": "99198abe",
+   "fr": "Robe maille col U ML"
+  },
+  {
+   "off": 19144,
+   "len": 25,
+   "src": "c92e8bb3",
+   "fr": "Robe chemise classique"
+  },
+  {
+   "off": 19188,
+   "len": 25,
+   "src": "dda7b7bb",
+   "fr": "Robe chemise à carreaux"
+  },
+  {
+   "off": 19232,
+   "len": 25,
+   "src": "7e34c3d5",
+   "fr": "Robe col roulé"
+  },
+  {
+   "off": 19276,
+   "len": 25,
+   "src": "f14ba4be",
+   "fr": "Robe maille ceinturée"
+  },
+  {
+   "off": 19320,
+   "len": 25,
+   "src": "d8b16228",
+   "fr": "Robe ML tapisserie"
+  },
+  {
+   "off": 19364,
+   "len": 25,
+   "src": "3b4123c3",
+   "fr": "Robe moulante simple"
+  },
+  {
+   "off": 19408,
+   "len": 25,
+   "src": "86190b4f",
+   "fr": "Robe moulante fleurie"
+  },
+  {
+   "off": 19452,
+   "len": 25,
+   "src": "c64db7e7",
+   "fr": "Robe sans manches"
+  },
+  {
+   "off": 19496,
+   "len": 25,
+   "src": "693f7ab9",
+   "fr": "Robe dentelle fleurie"
+  },
+  {
+   "off": 19540,
+   "len": 25,
+   "src": "f87c5434",
+   "fr": "Robe débardeur aquarelle"
+  },
+  {
+   "off": 19584,
+   "len": 25,
+   "src": "bd9c340e",
+   "fr": "Robe rayée à étages"
+  },
+  {
+   "off": 19628,
+   "len": 25,
+   "src": "d0ae2861",
+   "fr": "Robe SM à volants"
+  },
+  {
+   "off": 19672,
+   "len": 25,
+   "src": "cd375995",
+   "fr": "Robe longue sans manches"
+  },
+  {
+   "off": 19716,
+   "len": 25,
+   "src": "8f99db69",
+   "fr": "Longue robe ethnique"
+  },
+  {
+   "off": 19760,
+   "len": 25,
+   "src": "222a9e2a",
+   "fr": "Robe à manches ballon"
+  },
+  {
+   "off": 19804,
+   "len": 25,
+   "src": "d059103f",
+   "fr": "Robe dentelle ceinturée"
+  },
+  {
+   "off": 19848,
+   "len": 25,
+   "src": "52d914d3",
+   "fr": "Robe coton superposée"
+  },
+  {
+   "off": 19892,
+   "len": 25,
+   "src": "7f09e32d",
+   "fr": "Robe ceinture à nœud"
+  },
+  {
+   "off": 19936,
+   "len": 25,
+   "src": "eda60c5a",
+   "fr": "Robe fleurie m. ballon"
+  },
+  {
+   "off": 19980,
+   "len": 25,
+   "src": "3e00845d",
+   "fr": "Robe à pois m. ballon"
+  },
+  {
+   "off": 20024,
+   "len": 25,
+   "src": "dd627c50",
+   "fr": "Robe volants m. ballon"
+  },
+  {
+   "off": 20068,
+   "len": 25,
+   "src": "e62aa803",
+   "fr": "Robe maille classique"
+  },
+  {
+   "off": 20112,
+   "len": 25,
+   "src": "90169bc1",
+   "fr": "Robe caraco au genou"
+  },
+  {
+   "off": 20156,
+   "len": 25,
+   "src": "528ff532",
+   "fr": "Robe caraco dentelle"
+  },
+  {
+   "off": 20200,
+   "len": 25,
+   "src": "03c41156",
+   "fr": "Robe ML col U profond"
+  },
+  {
+   "off": 20244,
+   "len": 25,
+   "src": "7ce642c3",
+   "fr": "Robe drapée ceinturée"
+  },
+  {
+   "off": 20288,
+   "len": 25,
+   "src": "ffd44c74",
+   "fr": "Robe ML col V profond"
+  },
+  {
+   "off": 20332,
+   "len": 25,
+   "src": "4b20dad6",
+   "fr": "Robe ML petites fleurs"
+  },
+  {
+   "off": 20376,
+   "len": 25,
+   "src": "c44fba4a",
+   "fr": "Robe plissée en soie"
+  },
+  {
+   "off": 20420,
+   "len": 25,
+   "src": "615f51cc",
+   "fr": "Robe velours brodée"
+  },
+  {
+   "off": 20464,
+   "len": 25,
+   "src": "5a6f7d82",
+   "fr": "Robe manches courtes"
+  },
+  {
+   "off": 20508,
+   "len": 25,
+   "src": "9b7080e0",
+   "fr": "Robe voile brodée"
+  },
+  {
+   "off": 20552,
+   "len": 25,
+   "src": "f9d2fb78",
+   "fr": "Robe coton fleurettes"
+  },
+  {
+   "off": 20596,
+   "len": 25,
+   "src": "5455593a",
+   "fr": "Robe motif géométrique"
+  },
+  {
+   "off": 20640,
+   "len": 25,
+   "src": "ebd5bd8c",
+   "fr": "Mini-robe bustier"
+  },
+  {
+   "off": 20684,
+   "len": 25,
+   "src": "18634f8f",
+   "fr": "Robe en jean à étages"
+  },
+  {
+   "off": 20728,
+   "len": 25,
+   "src": "d09b7ce1",
+   "fr": "Mini-robe léopard"
+  },
+  {
+   "off": 20772,
+   "len": 25,
+   "src": "35fe2afa",
+   "fr": "Robe bustier rayée"
+  },
+  {
+   "off": 20816,
+   "len": 25,
+   "src": "a4380786",
+   "fr": "Longue robe bustier"
+  },
+  {
+   "off": 20860,
+   "len": 25,
+   "src": "072dca93",
+   "fr": "Robe bustier en coton"
+  },
+  {
+   "off": 20904,
+   "len": 25,
+   "src": "4bca697f",
+   "fr": "Longue bustier à volants"
+  },
+  {
+   "off": 20948,
+   "len": 25,
+   "src": "9a42a5c8",
+   "fr": "Maxi voile fleurie"
+  },
+  {
+   "off": 20992,
+   "len": 25,
+   "src": "027d9bac",
+   "fr": "Mini-robe dos nu"
+  },
+  {
+   "off": 21036,
+   "len": 25,
+   "src": "238360c8",
+   "fr": "Mini-robe estivale"
+  },
+  {
+   "off": 21080,
+   "len": 25,
+   "src": "ac986136",
+   "fr": "Robe voile à perles"
+  },
+  {
+   "off": 21124,
+   "len": 25,
+   "src": "2b020fa0",
+   "fr": "Mini-robe asymétrique"
+  },
+  {
+   "off": 21168,
+   "len": 25,
+   "src": "ad21a34d",
+   "fr": "Mini-robe arabesques"
+  },
+  {
+   "off": 21212,
+   "len": 25,
+   "src": "23388abf",
+   "fr": "Robe asymétrique"
+  },
+  {
+   "off": 21256,
+   "len": 25,
+   "src": "85ff3157",
+   "fr": "Robe asymétrique fleurie"
+  },
+  {
+   "off": 21300,
+   "len": 25,
+   "src": "a09100b1",
+   "fr": "Robe moulante métallisée"
+  },
+  {
+   "off": 21344,
+   "len": 25,
+   "src": "1379c6f0",
+   "fr": "Robe col U profond 3/4"
+  },
+  {
+   "off": 21388,
+   "len": 25,
+   "src": "f4766181",
+   "fr": "Robe à pois m. 3/4"
+  },
+  {
+   "off": 21432,
+   "len": 25,
+   "src": "48133d2b",
+   "fr": "Robe imprimé dalmatien"
+  },
+  {
+   "off": 21476,
+   "len": 25,
+   "src": "88e119f2",
+   "fr": "Mini-robe col V profond"
+  },
+  {
+   "off": 21520,
+   "len": 25,
+   "src": "bc4ee6a9",
+   "fr": "Mini-robe rayures biais"
+  },
+  {
+   "off": 21564,
+   "len": 25,
+   "src": "897f1497",
+   "fr": "Mini-robe nœud devant"
+  },
+  {
+   "off": 21608,
+   "len": 25,
+   "src": "0d599642",
+   "fr": "Robe col V MC"
+  },
+  {
+   "off": 21652,
+   "len": 25,
+   "src": "cf81dff2",
+   "fr": "Robe MC ceinturée"
+  },
+  {
+   "off": 21696,
+   "len": 25,
+   "src": "1c2d2fe2",
+   "fr": "Uniforme clinique Hori"
+  },
+  {
+   "off": 21740,
+   "len": 25,
+   "src": "d17aa34c",
+   "fr": "Robe chemise col rond"
+  },
+  {
+   "off": 21784,
+   "len": 25,
+   "src": "e09784d3",
+   "fr": "Robe chemise à volants"
+  },
+  {
+   "off": 21828,
+   "len": 25,
+   "src": "2b2ba7af",
+   "fr": "Robe buste métallisé"
+  },
+  {
+   "off": 21872,
+   "len": 25,
+   "src": "8019c4ac",
+   "fr": "Robe couleur à corsage"
+  },
+  {
+   "off": 21916,
+   "len": 25,
+   "src": "c4d7eb7e",
+   "fr": "Robe dentelle bicolore"
+  },
+  {
+   "off": 21960,
+   "len": 25,
+   "src": "10d5af62",
+   "fr": "Robe satin à bretelles"
+  },
+  {
+   "off": 22004,
+   "len": 25,
+   "src": "f5410bc4",
+   "fr": "Robe à strass"
+  },
+  {
+   "off": 22048,
+   "len": 25,
+   "src": "fc6aef65",
+   "fr": "Robe satin à volants"
+  },
+  {
+   "off": 22092,
+   "len": 25,
+   "src": "1b3baa58",
+   "fr": "Robe à sequins"
+  },
+  {
+   "off": 22136,
+   "len": 25,
+   "src": "e0695cbf",
+   "fr": "Robe lamée à franges"
+  },
+  {
+   "off": 22180,
+   "len": 25,
+   "src": "6177dd90",
+   "fr": "Robe de princesse simple"
+  },
+  {
+   "off": 22224,
+   "len": 25,
+   "src": "fdcd169e",
+   "fr": "Robe de princesse brodée"
+  },
+  {
+   "off": 22268,
+   "len": 25,
+   "src": "af31fb47",
+   "fr": "Robe glamour"
+  },
+  {
+   "off": 22312,
+   "len": 25,
+   "src": "2d326cf1",
+   "fr": "Robe motif rosier"
+  },
+  {
+   "off": 22356,
+   "len": 25,
+   "src": "10cd0199",
+   "fr": "Mini-robe à étages"
+  },
+  {
+   "off": 22400,
+   "len": 25,
+   "src": "8c621aea",
+   "fr": "Mini-robe en tulle"
+  },
+  {
+   "off": 22444,
+   "len": 25,
+   "src": "b27ada29",
+   "fr": "Mini-robe tout sequins"
+  },
+  {
+   "off": 22488,
+   "len": 25,
+   "src": "ed1634ce",
+   "fr": "Robe bijoux et dentelle"
+  },
+  {
+   "off": 22532,
+   "len": 25,
+   "src": "0a82e192",
+   "fr": "Mini-robe soie plissée"
+  },
+  {
+   "off": 22576,
+   "len": 25,
+   "src": "f3ca84a9",
+   "fr": "Robe soie buste bijoux"
+  },
+  {
+   "off": 22620,
+   "len": 25,
+   "src": "7d9947e1",
+   "fr": "Longue robe à perles"
+  },
+  {
+   "off": 22664,
+   "len": 25,
+   "src": "55071667",
+   "fr": "Longue robe ornée"
+  },
+  {
+   "off": 22708,
+   "len": 25,
+   "src": "667ad580",
+   "fr": "Robe sirène à volants"
+  },
+  {
+   "off": 22752,
+   "len": 25,
+   "src": "09b50608",
+   "fr": "Robe fuselée fleurie"
+  },
+  {
+   "off": 22796,
+   "len": 25,
+   "src": "81780ffd",
+   "fr": "Longue robe drapée"
+  },
+  {
+   "off": 22840,
+   "len": 25,
+   "src": "7c7d2ca4",
+   "fr": "Mini-robe léopard"
+  },
+  {
+   "off": 22884,
+   "len": 25,
+   "src": "3f83a7a9",
+   "fr": "Robe corsage de fleurs"
+  },
+  {
+   "off": 22928,
+   "len": 25,
+   "src": "c810019e",
+   "fr": "Robe voile à brassière"
+  },
+  {
+   "off": 22972,
+   "len": 25,
+   "src": "94fa1f6b",
+   "fr": "Mini-robe flocons"
+  },
+  {
+   "off": 23016,
+   "len": 25,
+   "src": "e895e051",
+   "fr": "Mini-robe simple"
+  },
+  {
+   "off": 23060,
+   "len": 25,
+   "src": "720790c9",
+   "fr": "Mini-robe tout dentelle"
+  },
+  {
+   "off": 23104,
+   "len": 25,
+   "src": "4c8d756e",
+   "fr": "Robe perlée nœud au dos"
+  },
+  {
+   "off": 23148,
+   "len": 25,
+   "src": "98fbc678",
+   "fr": "Robe gothic lolita"
+  },
+  {
+   "off": 23192,
+   "len": 25,
+   "src": "0a8c623a",
+   "fr": "Salopette short"
+  },
+  {
+   "off": 23236,
+   "len": 25,
+   "src": "f796c339",
+   "fr": "Salopette fines rayures"
+  },
+  {
+   "off": 23280,
+   "len": 25,
+   "src": "f420859e",
+   "fr": "Salopette coton volants"
+  },
+  {
+   "off": 23324,
+   "len": 25,
+   "src": "4b2006f6",
+   "fr": "Salopette asiatique"
+  },
+  {
+   "off": 23368,
+   "len": 25,
+   "src": "8359cae5",
+   "fr": "Salopette soie douce"
+  },
+  {
+   "off": 23412,
+   "len": 25,
+   "src": "a0d49902",
+   "fr": "Salopette longue simple"
+  },
+  {
+   "off": 23456,
+   "len": 25,
+   "src": "c81c0e19",
+   "fr": "Salopette longue coton"
+  },
+  {
+   "off": 23500,
+   "len": 25,
+   "src": "9bdb87ae",
+   "fr": "Salopette caraco 3/4"
+  },
+  {
+   "off": 23544,
+   "len": 25,
+   "src": "63da04e6",
+   "fr": "Salopette nœud à taille"
+  },
+  {
+   "off": 23588,
+   "len": 25,
+   "src": "cd9d7893",
+   "fr": "Salopette soie 3/4"
+  },
+  {
+   "off": 23632,
+   "len": 25,
+   "src": "6ee3241f",
+   "fr": "Salopette buste dentelle"
+  },
+  {
+   "off": 23676,
+   "len": 25,
+   "src": "e5165939",
+   "fr": "Salopette lamée glamour"
+  },
+  {
+   "off": 23720,
+   "len": 25,
+   "src": "7a958f04",
+   "fr": "Lunettes en plastique"
+  },
+  {
+   "off": 23764,
+   "len": 25,
+   "src": "40829c64",
+   "fr": "Grosses lunettes soleil"
+  },
+  {
+   "off": 23808,
+   "len": 25,
+   "src": "d22ff18a",
+   "fr": "Créoles"
+  },
+  {
+   "off": 23852,
+   "len": 25,
+   "src": "2495aa1e",
+   "fr": "Boucles courbes diamant"
+  },
+  {
+   "off": 23896,
+   "len": 25,
+   "src": "d2125f28",
+   "fr": "Boucles élégantes"
+  },
+  {
+   "off": 23940,
+   "len": 25,
+   "src": "12ea87e5",
+   "fr": "Cache-oreilles"
+  },
+  {
+   "off": 23984,
+   "len": 25,
+   "src": "b90402b9",
+   "fr": "Bermuda"
+  },
+  {
+   "off": 24028,
+   "len": 25,
+   "src": "0b541a31",
+   "fr": "Robe à roses"
+  },
+  {
+   "off": 24072,
+   "len": 25,
+   "src": "08599106",
+   "fr": "Chapeau pointu de fête"
+  },
+  {
+   "off": 24116,
+   "len": 25,
+   "src": "0d0d3664",
+   "fr": "Masque de fête"
+  },
+  {
+   "off": 24160,
+   "len": 25,
+   "src": "845ebf3e",
+   "fr": "Baskets décontractées"
+  },
+  {
+   "off": 24204,
+   "len": 25,
+   "src": "210101c3",
+   "fr": "Ras-de-cou 1 rang"
+  },
+  {
+   "off": 24248,
+   "len": 25,
+   "src": "4b01b27e",
+   "fr": "Ras-de-cou 2 rangs"
+  },
+  {
+   "off": 24292,
+   "len": 25,
+   "src": "694600e9",
+   "fr": "T-shirt de Jin"
+  },
+  {
+   "off": 24336,
+   "len": 25,
+   "src": "6f2f92f3",
+   "fr": "Boucles en perles"
+  },
+  {
+   "off": 24380,
+   "len": 25,
+   "src": "d6737e76",
+   "fr": "Robe sirène à roses"
+  },
+  {
+   "off": 24424,
+   "len": 25,
+   "src": "e4cc1bc6",
+   "fr": "Barrettes rondes à nœud"
+  },
+  {
+   "off": 24468,
+   "len": 25,
+   "src": "60b9a168",
+   "fr": "Blouse de Bobby"
+  },
+  {
+   "off": 24512,
+   "len": 25,
+   "src": "b1e5afd8",
+   "fr": "Veste de Bobby"
+  },
+  {
+   "off": 24556,
+   "len": 25,
+   "src": "c015e8c8",
+   "fr": "Pantalon de Bobby"
+  },
+  {
+   "off": 24600,
+   "len": 25,
+   "src": "2a4f5cc6",
+   "fr": "Chapeau de Bobby"
+  }
+ ]
+}

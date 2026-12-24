@@ -1,0 +1,239 @@
+{
+ "file": "haircolordata.bin",
+ "fields": [
+  {
+   "off": 4,
+   "len": 25,
+   "src": "13400864",
+   "fr": "Beige lacté"
+  },
+  {
+   "off": 42,
+   "len": 25,
+   "src": "cc567eef",
+   "fr": "Thé au lait"
+  },
+  {
+   "off": 80,
+   "len": 25,
+   "src": "408952c8",
+   "fr": "Noisette"
+  },
+  {
+   "off": 118,
+   "len": 25,
+   "src": "6bdcae5a",
+   "fr": "Brun cendré"
+  },
+  {
+   "off": 156,
+   "len": 25,
+   "src": "f51a748d",
+   "fr": "Brun moka"
+  },
+  {
+   "off": 194,
+   "len": 25,
+   "src": "6784530b",
+   "fr": "Expresso"
+  },
+  {
+   "off": 232,
+   "len": 25,
+   "src": "a7c7a990",
+   "fr": "Canari"
+  },
+  {
+   "off": 270,
+   "len": 25,
+   "src": "664cd89f",
+   "fr": "Jaune vif"
+  },
+  {
+   "off": 308,
+   "len": 25,
+   "src": "36fbfa5d",
+   "fr": "Miel"
+  },
+  {
+   "off": 346,
+   "len": 25,
+   "src": "c1d86d71",
+   "fr": "Souci"
+  },
+  {
+   "off": 384,
+   "len": 25,
+   "src": "fa12e7c8",
+   "fr": "Châtain"
+  },
+  {
+   "off": 422,
+   "len": 25,
+   "src": "cfea02bf",
+   "fr": "Café au lait"
+  },
+  {
+   "off": 460,
+   "len": 25,
+   "src": "2ecc99ec",
+   "fr": "Sépia"
+  },
+  {
+   "off": 498,
+   "len": 25,
+   "src": "6ea85155",
+   "fr": "Chocolat"
+  },
+  {
+   "off": 536,
+   "len": 25,
+   "src": "1754799d",
+   "fr": "Brun érable"
+  },
+  {
+   "off": 574,
+   "len": 25,
+   "src": "cf90b633",
+   "fr": "Cacao"
+  },
+  {
+   "off": 612,
+   "len": 25,
+   "src": "811d86be",
+   "fr": "Brun naturel"
+  },
+  {
+   "off": 650,
+   "len": 25,
+   "src": "537c5c34",
+   "fr": "Brun foncé"
+  },
+  {
+   "off": 688,
+   "len": 25,
+   "src": "95886842",
+   "fr": "Cannelle"
+  },
+  {
+   "off": 726,
+   "len": 25,
+   "src": "74ae97d2",
+   "fr": "Caramel au lait"
+  },
+  {
+   "off": 764,
+   "len": 25,
+   "src": "6dd9660e",
+   "fr": "Brun orangé"
+  },
+  {
+   "off": 802,
+   "len": 25,
+   "src": "84e32e23",
+   "fr": "Orange pêche"
+  },
+  {
+   "off": 840,
+   "len": 25,
+   "src": "1f8229e0",
+   "fr": "Abricot"
+  },
+  {
+   "off": 878,
+   "len": 25,
+   "src": "798b5393",
+   "fr": "Brun rosé"
+  },
+  {
+   "off": 916,
+   "len": 25,
+   "src": "29ce0e4d",
+   "fr": "Rouge passion"
+  },
+  {
+   "off": 954,
+   "len": 25,
+   "src": "7de7e8cb",
+   "fr": "Grenat"
+  },
+  {
+   "off": 992,
+   "len": 25,
+   "src": "37bc9ee7",
+   "fr": "Cerise foncée"
+  },
+  {
+   "off": 1030,
+   "len": 25,
+   "src": "539b4b47",
+   "fr": "Rose féerique"
+  },
+  {
+   "off": 1068,
+   "len": 25,
+   "src": "980228ad",
+   "fr": "Mauve brumeux"
+  },
+  {
+   "off": 1106,
+   "len": 25,
+   "src": "3858fe61",
+   "fr": "Pourpre riche"
+  },
+  {
+   "off": 1144,
+   "len": 25,
+   "src": "f97e73af",
+   "fr": "Vieux rose gris"
+  },
+  {
+   "off": 1182,
+   "len": 25,
+   "src": "c11571da",
+   "fr": "Prune"
+  },
+  {
+   "off": 1220,
+   "len": 25,
+   "src": "db686b3d",
+   "fr": "Noir"
+  },
+  {
+   "off": 1258,
+   "len": 25,
+   "src": "31aa0093",
+   "fr": "Noir bleuté"
+  },
+  {
+   "off": 1296,
+   "len": 25,
+   "src": "c6a782bb",
+   "fr": "Bleu glacier"
+  },
+  {
+   "off": 1334,
+   "len": 25,
+   "src": "32d29116",
+   "fr": "Bleu ciel"
+  },
+  {
+   "off": 1372,
+   "len": 25,
+   "src": "f5e4cbdf",
+   "fr": "Bleu paon"
+  },
+  {
+   "off": 1410,
+   "len": 25,
+   "src": "0889d6c5",
+   "fr": "Vert clair"
+  },
+  {
+   "off": 1448,
+   "len": 25,
+   "src": "e3350dc3",
+   "fr": "Cendré vert"
+  }
+ ]
+}

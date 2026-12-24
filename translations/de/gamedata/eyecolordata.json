@@ -1,0 +1,53 @@
+{
+ "file": "eyecolordata.bin",
+ "fields": [
+  {
+   "off": 4,
+   "len": 25,
+   "src": "85163568",
+   "de": "Rauchquarz"
+  },
+  {
+   "off": 42,
+   "len": 25,
+   "src": "52eaf9d1",
+   "de": "Amber"
+  },
+  {
+   "off": 80,
+   "len": 25,
+   "src": "8a0a471b",
+   "de": "Citrin"
+  },
+  {
+   "off": 118,
+   "len": 25,
+   "src": "089d9482",
+   "de": "Jade"
+  },
+  {
+   "off": 156,
+   "len": 25,
+   "src": "a78265da",
+   "de": "Graue Perle"
+  },
+  {
+   "off": 194,
+   "len": 25,
+   "src": "58121c3f",
+   "de": "Blautopas"
+  },
+  {
+   "off": 232,
+   "len": 25,
+   "src": "230e8644",
+   "de": "Amethyst"
+  },
+  {
+   "off": 270,
+   "len": 25,
+   "src": "ee5f5cf6",
+   "de": "Rubin"
+  }
+ ]
+}

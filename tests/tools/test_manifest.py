@@ -29,7 +29,7 @@ def test_manifest_shape():
     assert args[args.index("--rom") + 1] == "{input:game}"
     assert args[args.index("--data") + 1] == "{data}"
 
-    assert prepare["done"] == ["{data}/prepared-0.4.1"]
+    assert prepare["done"] == ["{data}/prepared-0.4.5"]
 
     start = manifest["start"]
     assert start["program"] == ["zakuro/zakuro.exe", "FabStyle.app/Contents/Resources/zakuro/Zakuro.app",
@@ -53,7 +53,11 @@ def test_language_options():
     options = manifest["prepare"]["options"]
 
     assert [(o["id"], o["args"]) for o in options] == [("english", ["--english"]),
-                                                       ("italian", ["--language", "it"])]
+                                                       ("german", ["--language", "de"]),
+                                                       ("spanish", ["--language", "es"]),
+                                                       ("french", ["--language", "fr"]),
+                                                       ("italian", ["--language", "it"]),
+                                                       ("portuguese", ["--language", "pt"])]
     assert all(o["license"]["url"].startswith("https://") for o in options)
 
 

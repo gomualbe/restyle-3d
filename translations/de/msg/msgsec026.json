@@ -1,0 +1,2010 @@
+{
+ "file": "msgsec026.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "ed3656e9",
+   "de": "Wie nennt man den\nWert einer Sache?{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "ad7a1cbf",
+   "de": "Kosten{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "f8c41e98",
+   "de": "Summe{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "a29d1ee9",
+   "de": "Geld{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "80cc4631",
+   "de": "In der Wirtschaft heißt der Wert{0D}\neiner Sache Preis.{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "36eb2e67",
+   "de": "Weißt du, was\nNachfrage heißt?{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "492a1670",
+   "de": "Was Firmen bieten{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "91838821",
+   "de": "Was Käufer wollen{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "429e21ae",
+   "de": "Keines von beiden{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "56bb9e47",
+   "de": "Die Nachfrage ist die Menge, die\nzeigt, wie sehr der Markt etwas\nbraucht und wie viel Kunden davon\nkaufen wollen. Das Angebot ist,\nwas Verkäufer absetzen wollen.{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "ff194ff3",
+   "de": "Was passiert mit dem\nPreis, wenn das Angebot\ndie Nachfrage übersteigt?{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "05132d70",
+   "de": "Preise steigen{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "18926218",
+   "de": "Preise sinken{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "b25b5cf1",
+   "de": "Keine Änderung{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "ca8c5a55",
+   "de": "Übersteigt das Angebot die{0D}\nNachfrage, bleiben Waren liegen.{0D}\nSie verlieren an Wert, die Preise{0D}\nfallen. Das heißt Überangebot.{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "e1238f0d",
+   "de": "Übersteigt die Nachfrage\ndas Angebot, steigen die\nPreise. Wie heißt das?{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "98623cee",
+   "de": "Inflat.{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "26ef5fa9",
+   "de": "Rollenspiel{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "7e887d09",
+   "de": "Minflat.{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "ebba35ba",
+   "de": "Steigen die Preise über längere{0D}\nZeit, spricht man von Inflation.{0D}\nFallen sie über längere Zeit,{0D}\nheißt das Deflation.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "24f3a28b",
+   "de": "Wie heißt es, wenn es nur\neine Firma gibt? Verboten,\nweil es unfair ist...{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "b7bd099b",
+   "de": "Regel{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "13b6b4db",
+   "de": "Mono{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "bc8bbcb2",
+   "de": "Poly{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "f4de1fcb",
+   "de": "Beherrscht eine Firma den Markt,{0D}\nheißt das Monopol. Das führt etwa{0D}\nzu Preisdiktaten. Beherrschen{0D}\nihn wenige Firmen, ist es ein{0D}\nOligopol.{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "fc842e2f",
+   "de": "Das Geld der Wirtschaft\nfließt durch mehrere\nSektoren. Welche stimmt?{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "d4f8bf4e",
+   "de": "Firmen/Staat/Heim{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "96f180f3",
+   "de": "Jud./Leg./Exek.{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "91efd99c",
+   "de": "AVG/RBI/HR{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "06a131c8",
+   "de": "Die drei Hauptakteure der{0D}\nWirtschaft sind Unternehmen,{0D}\nStaat und Haushalte. Durch ihr{0D}\nHandeln fließt das Geld.{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "3cf2115a",
+   "de": "Wo werden Aktien gehandelt?{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "c8966e10",
+   "de": "Aktienlager{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "013b625d",
+   "de": "Aktienmarkt{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "60274940",
+   "de": "Aktienbasar{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "1bb16578",
+   "de": "Aktien werden am Aktienmarkt\nausgegeben und gehandelt{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "6567f205",
+   "de": "In der Wirtschaft hört\nman oft \"Aktien\". Weißt\ndu, was das ist?{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "733f8744",
+   "de": "Baumwurzeln{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "705f1c53",
+   "de": "Ruf der Firma{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "e50bb630",
+   "de": "Firmenfinanzierung{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "e95f82b2",
+   "de": "Aktien sind der wichtigste Weg einer{0D}\nKapitalgesellschaft, Geld zu{0D}\nbeschaffen. Aktionäre kaufen sie und{0D}\nerhalten als Dividende einen Teil{0D}\ndes Gewinns. Man kann sie auch am{0D}\nMarkt handeln. {05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "7a16600c",
+   "de": "Was bedeutet\n\"Dividende\"?{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "cf9fbe0a",
+   "de": "Zinsen zahlen{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "8c7ffb9f",
+   "de": "Gewinnanteil{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "45a1253a",
+   "de": "Zinsen erhalten{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "91a297ff",
+   "de": "Die Dividende ist ein Anteil am\nGewinn, der an die Aktionäre\nausgezahlt wird, meist bar.{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "9ace32ff",
+   "de": "Was bekommt man nicht als\nAktionärsvorteil?{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "73ae1023",
+   "de": "Bargeld{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "7d0868c7",
+   "de": "Ware{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "bfe0dd22",
+   "de": "Guthabenkarte{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "a07d0060",
+   "de": "Es gibt viele Aktionärs-\nprogramme, etwa Firmenprodukte\nund mehr. Anders als die\nDividende in bar.{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "4be8f2b7",
+   "de": "Wie hoch ist Japans\nKörperschaftsteuer?\n{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "ecf15fc7",
+   "de": "In Japan zahlen Firmen Steuern\nan Staat, Präfektur und Gemeinde,\nzusammen rund 40% des\nGewinns.{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "2d25d538",
+   "de": "Was ist KEINE monatliche\nLadenausgabe?{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "81f5215e",
+   "de": "Personal{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "17280be6",
+   "de": "Gesundheit{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "ce2675dc",
+   "de": "Strom{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "ec8fdb56",
+   "de": "Läden haben monatliche Kosten wie{0D}\nLöhne und Nebenkosten. Die sollte{0D}\nman vor der Eröffnung genau{0D}\nprüfen.{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "dfd880ab",
+   "de": "Was heißt \"Gewinn\"\nbei einem Laden\nrichtig?{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "938cab5d",
+   "de": "Geld zum Erhalt{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "2c7c2b50",
+   "de": "Riesige Summen{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "b54e36d2",
+   "de": "Ohne Bedeutung{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "708469f8",
+   "de": "Für einen Laden ist Gewinn das{0D}\nGeld, um ihn weiterzuführen.{0D}\nOhne stetigen Gewinn lässt sich{0D}\nein Laden nicht halten.{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "0ca9740f",
+   "de": "Welche Steuer trifft{05}{05}{05}\nFirmen oder Läden?"
+  },
+  {
+   "i": 66,
+   "src": "c43d2c78",
+   "de": "Tabaksteuer{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "05bad104",
+   "de": "Körp.-St.{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "34041b82",
+   "de": "Spritsteuer{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "88af200e",
+   "de": "Die Steuer auf juristische{0D}\nPersonen heißt Körperschaft-{0D}\nsteuer. Sie zahlen auch Umsatz-{0D}\nsteuer und mehr, daher zählt{0D}\nder Cashflow{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "4b95e9ea",
+   "de": "Wie nennt man es, wenn der\nYen mehr wert ist als\nfremde Währungen?{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "c0c53f18",
+   "de": "Kursfall{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "639abeea",
+   "de": "Yen+{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "4b3abd15",
+   "de": "USD+{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "e2b7987e",
+   "de": "Ist der Yen mehr wert als{0D}\nfremde Währungen, spricht man{0D}\nvom starken Yen: Importe werden{0D}\nbilliger. Der schwache Yen ist{0D}\ndas Gegenteil.{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "fb650fc9",
+   "de": "Welcher Begriff steht für\ndas Lenken von Geld?{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "78e1ec34",
+   "de": "Schulden{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "4296c535",
+   "de": "Tour{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "a88e8726",
+   "de": "Finanz.{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "bad6e7b0",
+   "de": "Den Geldfluss zu steuern heißt{0D}\nFinanzierung. Sie ist ein Kern{0D}\njeder Unternehmensführung.{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "6c37d49f",
+   "de": "Wie heißt \"Finanz\" auf Englisch?{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "d22b90e5",
+   "de": "Fire{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "45b4581a",
+   "de": "Finance{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "cb5da733",
+   "de": "Thermidor{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "5899483a",
+   "de": "Auf Englisch heißt Finanz{0D}\n\"finance\".{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "4ba712d9",
+   "de": "Wozu dient die\nFinanzierung?{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "e36f6944",
+   "de": "Betrieb{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "87209966",
+   "de": "Zum Borgen{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "ab31b727",
+   "de": "Gewinn{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "e55a7444",
+   "de": "Finanzierung ist wichtig, damit{0D}\nBetriebe und Läden rund laufen.{0D}\nManche Firmen haben sogar einen CFO{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "78f172a9",
+   "de": "Welcher Posten ist in\nder Finanzwelt meist\nder größte?{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "45d233ab",
+   "de": "Feierkosten{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "5fa3fe91",
+   "de": "Umsatz{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "c899595c",
+   "de": "Beiträge{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "ad3a4918",
+   "de": "Im Zentrum steht der Umsatz.{0D}\nAlle Geschäftstätigkeit führt{0D}\nletztlich zu Umsatzerlösen.{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "2471c9bf",
+   "de": "Woran orientiert man sich\nbeim Ladenbudget?{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "b3a6c588",
+   "de": "Geldprognose{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "d59c1892",
+   "de": "Bauchgefühl{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "c03d6cd1",
+   "de": "Freundestipp{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "1947bbcc",
+   "de": "Am besten plant man ein Budget{0D}\nmit datengestützten Schätzungen{0D}\nvon Ein- und Ausgaben. Mit{0D}\nBauchgefühl läuft's nicht lange.{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "d1f04ab5",
+   "de": "Ein Geschäftsbegriff ist\n\"Horenso\". Wofür steht\ndas \"So\"?{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "12822813",
+   "de": "Beraten{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "bfd547a6",
+   "de": "Putzen{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "e787caac",
+   "de": "Steuern{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "9b1fc7fd",
+   "de": "\"Hourenso\" steht für die Basis{0D}\nder Geschäftskommunikation:{0D}\n\"Berichten, Informieren, Beraten\".{0D}\nBesonders im Team ist es zur{0D}\nrechten Zeit getan der{0D}\nSchlüssel zu effizienter Arbeit{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "3080fca6",
+   "de": "Bei Entscheidungen zählt\n\"Kosteneffizienz\". Was\nbeschreibt sie am besten?{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "b07da4ad",
+   "de": "Kosten für die Wirkung zahlen{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "9167cb3f",
+   "de": "Kosten und Nutzen sind gleich{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "3a3f9e1a",
+   "de": "Verhältnis von Kosten zu Ergebnis{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "14d03fbe",
+   "de": "Kosteneffizienz ist der Nutzen,{0D}\nden man fürs Geld bekommt. Wer{0D}\nzahlt, will ihn hoch, aber was{0D}\nals Kosten und was als Nutzen{0D}\nzählt, ist mit Vorsicht zu sehen.{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "6f6d2ff1",
+   "de": "In Japan ist Höflichkeit\nwichtig. Welches Wort passt\nNICHT für die ANDERE Firma?{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "0a328521",
+   "de": "Onsha{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "f7020fe4",
+   "de": "Heisha{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "34005d89",
+   "de": "Kisha{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "5c309f40",
+   "de": "Eine andere Firma nennt man{0D}\nhöflich \"Onsha\" oder \"Kisha\",{0D}\netwa \"Ihr Haus\". Für die eigene{0D}\nnimmt man bescheidene Wörter{0D}\nwie \"Heisha\", also{0D}\n\"unser Haus\".{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "47ad3a86",
+   "de": "Weißt du, was ein \"gewinn-\norientierter Verband\" ist?{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "2a4ded75",
+   "de": "Firma{05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "37b9f7a2",
+   "de": "NPO{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "6cfd9b85",
+   "de": "{05}{05}{05} AG"
+  },
+  {
+   "i": 119,
+   "src": "f28f7692",
+   "de": "Laut Gesellschaftsgesetz sind\nHandlungen, die eine Firma in oder\nfür ihr Geschäft vornimmt,\nHandelsgeschäfte. Firmen sind\nOrganisationen mit Gewinnziel{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "e29cd88a",
+   "de": "Welche 3 Buchstaben stehen\nfür eine Community-Website\nmit vielen Diensten?{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "adca56a7",
+   "de": "SNS sind Community-Websites, die{0D}\nMenschen verbinden. Meist mit{0D}\nMitgliedschaft, man teilt sein{0D}\nProfil und schreibt anderen{0D}\nMitgliedern{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "0eb53a9c",
+   "de": "Die vier Grundpfeiler des\nMarketings heißen \"4P\". Was\nzählt NICHT dazu?{05}{05}{05}"
+  },
+  {
+   "i": 126,
+   "src": "9c6e17c3",
+   "de": "Price (Preis){05}{05}{05}"
+  },
+  {
+   "i": 127,
+   "src": "725576a4",
+   "de": "Place (Vertrieb){05}{05}{05}"
+  },
+  {
+   "i": 128,
+   "src": "1cb6aea7",
+   "de": "Presentation{05}{05}{05}"
+  },
+  {
+   "i": 129,
+   "src": "d5afd85e",
+   "de": "Die 4P des Marketings sind:{0D}\n- Product{0D}\n- Price{0D}\n- Place{0D}\n- Promotion{05}{05}{05}"
+  },
+  {
+   "i": 130,
+   "src": "36216606",
+   "de": "AIDMA beschreibt, wie\nKunden kaufen. Was steht\nNICHT für A?{05}{05}{05}"
+  },
+  {
+   "i": 131,
+   "src": "7cdb1849",
+   "de": "Attention{05}{05}{05}"
+  },
+  {
+   "i": 132,
+   "src": "0617cfa9",
+   "de": "Accept{05}{05}{05}"
+  },
+  {
+   "i": 133,
+   "src": "cefc21cb",
+   "de": "Action{05}{05}{05}"
+  },
+  {
+   "i": 134,
+   "src": "6bc67c7e",
+   "de": "AIDMA hat 5 Stufen:{0D}\n1. Attention{0D}\n2. Interest{0D}\n3. Desire{0D}\n4. Memory{0D}\n5. Action{05}{05}{05}"
+  },
+  {
+   "i": 135,
+   "src": "ed6bc010",
+   "de": "Es gibt viele Abkürzungen.\nWeißt du, wofür\nCS steht?{05}{05}{05}"
+  },
+  {
+   "i": 136,
+   "src": "577cc77a",
+   "de": "Zufriedenheit{05}{05}{05}"
+  },
+  {
+   "i": 137,
+   "src": "b402a1da",
+   "de": "24-Std.-Laden{05}{05}{05}"
+  },
+  {
+   "i": 138,
+   "src": "09ade407",
+   "de": "Cashflow{05}{05}{05}"
+  },
+  {
+   "i": 139,
+   "src": "a241c78c",
+   "de": "CS steht für Customer Satisfaction,{0D}\nalso Kundenzufriedenheit: Wer{0D}\nzufrieden ist, kauft. Macht man{0D}\nKundinnen so zu Stammkundschaft,{0D}\nsoll das am Ende mehr Gewinn{0D}\nbringen.  {05}{05}{05}"
+  },
+  {
+   "i": 140,
+   "src": "7cbe6db6",
+   "de": "Wie nennt man Produkte,\ndie nach Kundenwünschen\nund Trends entstehen?{05}{05}{05}"
+  },
+  {
+   "i": 141,
+   "src": "1a22443b",
+   "de": "Marketing{05}{05}{05}"
+  },
+  {
+   "i": 142,
+   "src": "2f52e971",
+   "de": "Market-in{05}{05}{05}"
+  },
+  {
+   "i": 143,
+   "src": "0d1f1056",
+   "de": "Product-out{05}{05}{05}"
+  },
+  {
+   "i": 144,
+   "src": "6d92b6d7",
+   "de": "Market-in heißt verstehen, was{0D}\nKunden wollen, und es liefern.{0D}\nProduct-out ist das Gegenteil:{0D}\nDie Firma bietet an, was sie{0D}\nfür gut hält{05}{05}{05}"
+  },
+  {
+   "i": 145,
+   "src": "8fee299d",
+   "de": "Preise gibt es als oberen,\nmittleren und unteren.\nWas ist der obere?{05}{05}{05}"
+  },
+  {
+   "i": 146,
+   "src": "f33d54db",
+   "de": "Ladenpreis{05}{05}{05}"
+  },
+  {
+   "i": 147,
+   "src": "d84d1849",
+   "de": "Großhandel{05}{05}{05}"
+  },
+  {
+   "i": 148,
+   "src": "d18df80c",
+   "de": "Aktionspreis{05}{05}{05}"
+  },
+  {
+   "i": 149,
+   "src": "e9f4ea4f",
+   "de": "Der Ladenpreis ist, wofür der{0D}\nLaden verkauft; der Großhandels-{0D}\npreis, was er zahlt. In der Mode{0D}\nheißt der Herstellerpreis mitunter{0D}\nGroßhandelspreis, der des{0D}\nHändlers Mittelpreis{05}{05}{05}"
+  },
+  {
+   "i": 150,
+   "src": "2e133bfa",
+   "de": "Wie nennt man den Kauf\nund Verkauf über Netze\nwie das Internet?{05}{05}{05}"
+  },
+  {
+   "i": 151,
+   "src": "79083170",
+   "de": "Fairer Handel{05}{05}{05}"
+  },
+  {
+   "i": 152,
+   "src": "38a6be2e",
+   "de": "E-Commerce{05}{05}{05}"
+  },
+  {
+   "i": 153,
+   "src": "192f29cf",
+   "de": "Ökosystem{05}{05}{05}"
+  },
+  {
+   "i": 154,
+   "src": "7bc36a4f",
+   "de": "E-Commerce ist der Handel über{0D}\nNetze wie das Internet. Er ist{0D}\nin den letzten Jahren rasant{0D}\ngewachsen{05}{05}{05}"
+  },
+  {
+   "i": 155,
+   "src": "23e0bc90",
+   "de": "Wie heißt ein Telefon\nmit Netzfunktionen\nund Apps?{05}{05}{05}"
+  },
+  {
+   "i": 157,
+   "src": "8900d026",
+   "de": "Pieper{05}{05}{05}"
+  },
+  {
+   "i": 158,
+   "src": "7b585e6f",
+   "de": "Smartphone{05}{05}{05}"
+  },
+  {
+   "i": 159,
+   "src": "6eed0a23",
+   "de": "Ein Smartphone ist ein modernes{0D}\nMobilgerät aus Handy und PDA. Es hat{0D}\nviele Funktionen und fasst in Japan{0D}\nallmählich Fuß.  {05}{05}{05}"
+  },
+  {
+   "i": 160,
+   "src": "6c53f87c",
+   "de": "Wie heißen Unterlagen zum\nErgebnis einer Firma?{05}{05}{05}"
+  },
+  {
+   "i": 161,
+   "src": "3849c860",
+   "de": "Abschlussliste{05}{05}{05}"
+  },
+  {
+   "i": 162,
+   "src": "c00fcb88",
+   "de": "Zeugnis{05}{05}{05}"
+  },
+  {
+   "i": 163,
+   "src": "ce8a1059",
+   "de": "Abschluss{05}{05}{05}"
+  },
+  {
+   "i": 164,
+   "src": "cc4f7347",
+   "de": "Unterlagen über die Leistung\neiner Firma, etwa ob Gewinn\noder Verlust entstand, nennt\nman Abschluss.\n{05}{05}{05}"
+  },
+  {
+   "i": 165,
+   "src": "80647156",
+   "de": "Ein wichtiger Begriff. Wie heißt\n\"Abschluss\" auf Japanisch?{05}{05}{05}"
+  },
+  {
+   "i": 166,
+   "src": "fcfe2b36",
+   "de": "kessansho{05}{05}{05}"
+  },
+  {
+   "i": 167,
+   "src": "3a40ea78",
+   "de": "kanjosho{05}{05}{05}"
+  },
+  {
+   "i": 168,
+   "src": "cc999583",
+   "de": "kenzansho{05}{05}{05}"
+  },
+  {
+   "i": 169,
+   "src": "5791a79d",
+   "de": "Ein Finanzbericht fasst Leistung{0D}\nund Lage einer Firma zusammen.{0D}\nMan nennt ihn auch Abschluss.{05}{05}{05}"
+  },
+  {
+   "i": 170,
+   "src": "b8a8de39",
+   "de": "\"Abschluss\" heißt auch\n\"zaimu ○ohyo\".\nWas fehlt?{05}{05}{05}"
+  },
+  {
+   "i": 171,
+   "src": "de16e2a8",
+   "de": "h{05}{05}{05}"
+  },
+  {
+   "i": 172,
+   "src": "57519152",
+   "de": "sh{05}{05}{05}"
+  },
+  {
+   "i": 173,
+   "src": "3cd02a57",
+   "de": "ch{05}{05}{05}"
+  },
+  {
+   "i": 174,
+   "src": "1b17622f",
+   "de": "Finanzberichte heißen auch\nAbschlüsse. Sie zeigen die\nFinanzen einer Firma in Zahlen\nund haben mehrere Tabellen.\nDie wichtigsten sind die\nBilanz und die GuV.{05}{05}{05}"
+  },
+  {
+   "i": 175,
+   "src": "76e554ea",
+   "de": "Was gehört zum\nAbschluss?{05}{05}{05}"
+  },
+  {
+   "i": 176,
+   "src": "2956de7c",
+   "de": "Debitkarte{05}{05}{05}"
+  },
+  {
+   "i": 177,
+   "src": "73310e33",
+   "de": "Gewinnblatt{05}{05}{05}"
+  },
+  {
+   "i": 178,
+   "src": "1b0b239c",
+   "de": "Kapitalflussrechnung{05}{05}{05}"
+  },
+  {
+   "i": 179,
+   "src": "899f9e65",
+   "de": "Zu den Finanzberichten gehören\nBilanz, GuV-Rechnung und\nKapitalflussrechnung. Im\nEnglischen endet mancher auf\n\"Statement\", mancher auf\n\"Report\": Vergleich heißt\n\"Statement\", Ergebnis \"Report\".{05}{05}{05}"
+  },
+  {
+   "i": 180,
+   "src": "f67c61d4",
+   "de": "Wie heißt das Berechnen\ndes Ergebnisses je Zeit?{05}{05}{05}"
+  },
+  {
+   "i": 181,
+   "src": "b1416c06",
+   "de": "Konto{05}{05}{05}"
+  },
+  {
+   "i": 182,
+   "src": "c5c53d0a",
+   "de": "Okay{05}{05}{05}"
+  },
+  {
+   "i": 183,
+   "src": "5fab1575",
+   "de": "Deal{05}{05}{05}"
+  },
+  {
+   "i": 184,
+   "src": "bcf125f8",
+   "de": "Einnahmen und Ausgaben eines\nZeitraums berechnen und Gewinn\noder Verlust zeigen: Abschluss.{05}{05}{05}"
+  },
+  {
+   "i": 185,
+   "src": "53667580",
+   "de": "Was heißt im Geschäft\n\"rote Zahlen\nschreiben\"?{05}{05}{05}"
+  },
+  {
+   "i": 186,
+   "src": "54a50722",
+   "de": "Einnahmen über Ausgaben{05}{05}{05}"
+  },
+  {
+   "i": 187,
+   "src": "268c94c6",
+   "de": "Ausgaben über Einnahmen{05}{05}{05}"
+  },
+  {
+   "i": 188,
+   "src": "e7cbf74a",
+   "de": "Einnahmen = Ausgaben{05}{05}{05}"
+  },
+  {
+   "i": 189,
+   "src": "afbe6612",
+   "de": "\"Rote Zahlen\" heißt, die Ausgaben\nübersteigen die Einnahmen: Verlust.\nSind die Einnahmen höher und es\nbleibt Gewinn, sind es \"schwarze\"{05}{05}{05}"
+  },
+  {
+   "i": 190,
+   "src": "3d6061e3",
+   "de": "Wie kürzt man \"Vertriebs-\nund Verwaltungskosten\" ab?{05}{05}{05}"
+  },
+  {
+   "i": 191,
+   "src": "5db0cc0b",
+   "de": "S&A{05}{05}{05}"
+  },
+  {
+   "i": 192,
+   "src": "1ac66253",
+   "de": "G&S{05}{05}{05}"
+  },
+  {
+   "i": 193,
+   "src": "4ec6901c",
+   "de": "SG&A{05}{05}{05}"
+  },
+  {
+   "i": 194,
+   "src": "ce63db01",
+   "de": "Geld, das eine Firma im Betrieb\nfür Versand oder Werbung\nausgibt, heißt \"Vertriebs-\nkosten\". Geld für die Verwaltung\nvon Geld und Vermögen heißt\n\"Verwaltungskosten\". Zusammen\nkürzt man sie oft \"SG&A\" ab{05}{05}{05}"
+  },
+  {
+   "i": 195,
+   "src": "150e4af6",
+   "de": "Weißt du, was\n\"Cashflow\" heißt?{05}{05}{05}"
+  },
+  {
+   "i": 196,
+   "src": "09ade407",
+   "de": "Geldfluss{05}{05}{05}"
+  },
+  {
+   "i": 197,
+   "src": "59011220",
+   "de": "Geld zum Ausgeben{05}{05}{05}"
+  },
+  {
+   "i": 198,
+   "src": "62d17f09",
+   "de": "Unnützes Geld{05}{05}{05}"
+  },
+  {
+   "i": 199,
+   "src": "14d0694d",
+   "de": "\"Cashflow\" heißt so viel wie{0D}\n\"Geldfluss\"{05}{05}{05}"
+  },
+  {
+   "i": 200,
+   "src": "35f184d0",
+   "de": "Wie heißt es, wenn eine\nFirma mit Gewinn aus\nGeldmangel pleitegeht?{05}{05}{05}"
+  },
+  {
+   "i": 201,
+   "src": "71b8a974",
+   "de": "Verschuldet{05}{05}{05}"
+  },
+  {
+   "i": 202,
+   "src": "548c823b",
+   "de": "Bankrott{05}{05}{05}"
+  },
+  {
+   "i": 203,
+   "src": "d34fc07a",
+   "de": "Kein Geld{05}{05}{05}"
+  },
+  {
+   "i": 204,
+   "src": "7262ee67",
+   "de": "Gewinnpleite ist, wenn eine\nFirma auf dem Papier Gewinn hat,\naber kein Bargeld, also keine\nWare kaufen kann und nicht\nweitermachen kann{05}{05}{05}"
+  },
+  {
+   "i": 205,
+   "src": "c4026f22",
+   "de": "Was ist der Wareneinsatz?{05}{05}{05}"
+  },
+  {
+   "i": 206,
+   "src": "2f2c6821",
+   "de": "Verkaufspreis{05}{05}{05}"
+  },
+  {
+   "i": 207,
+   "src": "3f234b28",
+   "de": "Einkaufskosten der Ware{05}{05}{05}"
+  },
+  {
+   "i": 208,
+   "src": "4696694e",
+   "de": "Kosten des Firmenbetriebs{05}{05}{05}"
+  },
+  {
+   "i": 209,
+   "src": "395bfbec",
+   "de": "Der \"Wareneinsatz\" sind die Kosten,\num die verkaufte Ware zu beschaffen.{05}{05}{05}"
+  },
+  {
+   "i": 210,
+   "src": "7d750a91",
+   "de": "Wie sieht eine Bilanz aus?{05}{05}{05}"
+  },
+  {
+   "i": 211,
+   "src": "f6301808",
+   "de": "Oben und unten geteilt{05}{05}{05}"
+  },
+  {
+   "i": 212,
+   "src": "b791726e",
+   "de": "Links und rechts geteilt{05}{05}{05}"
+  },
+  {
+   "i": 213,
+   "src": "2ec215f3",
+   "de": "In beide Richtungen geteilt{05}{05}{05}"
+  },
+  {
+   "i": 214,
+   "src": "d82c9c27",
+   "de": "Eine Bilanz ist links und rechts{0D}\ngeteilt. Rechts steht, woher das{0D}\nGeld kam (Schulden + Kapital).{0D}\nLinks steht, wofür es genutzt{0D}\nwurde (Aktiva).{05}{05}{05}"
+  },
+  {
+   "i": 215,
+   "src": "724fe721",
+   "de": "Was steht auf der linken\nSeite einer Bilanz?{05}{05}{05}"
+  },
+  {
+   "i": 216,
+   "src": "5befcb03",
+   "de": "Aktiva{05}{05}{05}"
+  },
+  {
+   "i": 217,
+   "src": "f0e090f8",
+   "de": "Kapital{05}{05}{05}"
+  },
+  {
+   "i": 218,
+   "src": "77c168d0",
+   "de": "Schulden{05}{05}{05}"
+  },
+  {
+   "i": 219,
+   "src": "5917cf08",
+   "de": "Eine Bilanz hat zwei Seiten.{0D}\nLinks stehen die \"Aktiva\".{0D}\n{05}{05}{05}"
+  },
+  {
+   "i": 220,
+   "src": "d9909935",
+   "de": "Was steht auf der rechten\nSeite einer Bilanz?{05}{05}{05}"
+  },
+  {
+   "i": 221,
+   "src": "5befcb03",
+   "de": "Aktiva{05}{05}{05}"
+  },
+  {
+   "i": 222,
+   "src": "a6a30a2a",
+   "de": "Ertrag{05}{05}{05}"
+  },
+  {
+   "i": 223,
+   "src": "f0e090f8",
+   "de": "Kapital{05}{05}{05}"
+  },
+  {
+   "i": 224,
+   "src": "7697cf60",
+   "de": "Eine Bilanz hat zwei Seiten.{0D}\nRechts stehen \"Schulden\"{0D}\nund \"Eigenkapital\".{05}{05}{05}"
+  },
+  {
+   "i": 225,
+   "src": "c5e23ada",
+   "de": "Wie liest man \"Bilanz\" auf\nJapanisch richtig?{05}{05}{05}"
+  },
+  {
+   "i": 226,
+   "src": "c2ca61d3",
+   "de": "kashikari{05}{05}{05}"
+  },
+  {
+   "i": 227,
+   "src": "9fce4ec6",
+   "de": "taishaku{05}{05}{05}"
+  },
+  {
+   "i": 228,
+   "src": "a3e163c6",
+   "de": "taikari{05}{05}{05}"
+  },
+  {
+   "i": 229,
+   "src": "40d4a900",
+   "de": "Eine Bilanz vergleicht, was\neine Firma besitzt (=Aktiva),\nund wie sie es finanziert hat\n(=Schulden oder Eigenkapital){05}{05}{05}"
+  },
+  {
+   "i": 230,
+   "src": "96fdda3f",
+   "de": "Wie liest man \"Schulden\"\nauf Japanisch?{05}{05}{05}"
+  },
+  {
+   "i": 231,
+   "src": "ce224b16",
+   "de": "fuseki{05}{05}{05}"
+  },
+  {
+   "i": 232,
+   "src": "f9288162",
+   "de": "fusai{05}{05}{05}"
+  },
+  {
+   "i": 233,
+   "src": "68f21cb3",
+   "de": "furyou{05}{05}{05}"
+  },
+  {
+   "i": 234,
+   "src": "76f0f119",
+   "de": "Schulden sind Geld, das man\nvon anderen geliehen hat und\nirgendwann zurückzahlen muss.{05}{05}{05}"
+  },
+  {
+   "i": 235,
+   "src": "b577d7a2",
+   "de": "Was passt ins Feld?\n\nAktiva=Schuld[]Kapital{05}{05}{05}"
+  },
+  {
+   "i": 239,
+   "src": "bdc09dc2",
+   "de": "Eine Bilanz ist in zwei Hälften{0D}\ngeteilt, links und rechts. Links{0D}\nsteht, wofür das Geld genutzt{0D}\nwurde (Aktiva), rechts, woher es{0D}\nkam (Schulden + Eigenkapital).{05}{05}{05}"
+  },
+  {
+   "i": 240,
+   "src": "2901dd7f",
+   "de": "Was stimmt über\n\"Schulden\"?{05}{05}{05}"
+  },
+  {
+   "i": 241,
+   "src": "15eb7766",
+   "de": "Verdientes Geld{05}{05}{05}"
+  },
+  {
+   "i": 242,
+   "src": "f53a5557",
+   "de": "Verlorenes Geld{05}{05}{05}"
+  },
+  {
+   "i": 243,
+   "src": "88069383",
+   "de": "Geld zum Zurückzahlen{05}{05}{05}"
+  },
+  {
+   "i": 244,
+   "src": "06b74255",
+   "de": "Schulden sind Geld, das man\nvon anderen geliehen hat und\nirgendwann zurückzahlen muss.{05}{05}{05}"
+  },
+  {
+   "i": 245,
+   "src": "fe312865",
+   "de": "Was beschreibt die\n\"Aktiva\" einer\nBilanz richtig?{05}{05}{05}"
+  },
+  {
+   "i": 246,
+   "src": "27451a6d",
+   "de": "Umsatz{05}{05}{05}"
+  },
+  {
+   "i": 247,
+   "src": "d895018f",
+   "de": "Gewinn{05}{05}{05}"
+  },
+  {
+   "i": 248,
+   "src": "c6783eb8",
+   "de": "Größe{05}{05}{05}"
+  },
+  {
+   "i": 249,
+   "src": "26ce475e",
+   "de": "Die Aktiva zeigen, welchen Wert\neine Firma etwa in Geld und\nAusstattung besitzt.{05}{05}{05}"
+  },
+  {
+   "i": 250,
+   "src": "4117b719",
+   "de": "Wie heißt die Bilanz\nnoch?{05}{05}{05}"
+  },
+  {
+   "i": 251,
+   "src": "02e610fe",
+   "de": "Balance Sheet{05}{05}{05}"
+  },
+  {
+   "i": 252,
+   "src": "2302da1a",
+   "de": "Balance Share{05}{05}{05}"
+  },
+  {
+   "i": 253,
+   "src": "d1ea048c",
+   "de": "Broadcast{05}{05}{05}"
+  },
+  {
+   "i": 254,
+   "src": "9dfb67eb",
+   "de": "Eine Bilanz hat zwei Seiten,\nlinks und rechts. Stimmen\nbeide überein, nennt man sie\n\"Balance Sheet\".\nDie Abkürzung \"B/S\" kommt\nvon Balance und Sheet.{05}{05}{05}"
+  },
+  {
+   "i": 255,
+   "src": "cfd7c785",
+   "de": "Wie heißt es, wenn die\nSchulden höher sind?{05}{05}{05}"
+  },
+  {
+   "i": 256,
+   "src": "13529c93",
+   "de": "Verlust{05}{05}{05}"
+  },
+  {
+   "i": 257,
+   "src": "548c823b",
+   "de": "Bankrott{05}{05}{05}"
+  },
+  {
+   "i": 258,
+   "src": "71b8a974",
+   "de": "Überschuld.{05}{05}{05}"
+  },
+  {
+   "i": 259,
+   "src": "84d69366",
+   "de": "Übersteigen die Schulden die{0D}\nAktiva, wird das Eigenkapital{0D}\nnegativ. Das ist Überschuldung.{0D}\nDa man mehr schuldet (Schulden){0D}\nals man besitzt (Aktiva), ist{0D}\ndas eine sehr gefährliche{0D}\nLage.{05}{05}{05}"
+  },
+  {
+   "i": 260,
+   "src": "751091ac",
+   "de": "Was ist eine\nBilanz?{05}{05}{05}"
+  },
+  {
+   "i": 261,
+   "src": "b8f2b258",
+   "de": "Beide Seiten sind gleich{05}{05}{05}"
+  },
+  {
+   "i": 262,
+   "src": "73266ee9",
+   "de": "Größte Zahl steht links{05}{05}{05}"
+  },
+  {
+   "i": 263,
+   "src": "bf356095",
+   "de": "Größte Zahl steht rechts{05}{05}{05}"
+  },
+  {
+   "i": 264,
+   "src": "c6ba652f",
+   "de": "Bilanz (B/S) bedeutet, dass die\nSummen beider Seiten im\nGleichgewicht sind. Man nennt\nsie auch Balance Sheet{05}{05}{05}"
+  },
+  {
+   "i": 265,
+   "src": "358e67ce",
+   "de": "Was ist die richtige\nAbkürzung?{05}{05}{05}"
+  },
+  {
+   "i": 269,
+   "src": "8848f8cb",
+   "de": "Eine Bilanz hat zwei Seiten,{0D}\ndie übereinstimmen müssen. Auf{0D}\nEnglisch heißt sie Balance{0D}\nSheet, kurz B/S.{05}{05}{05}"
+  },
+  {
+   "i": 270,
+   "src": "9c0193bd",
+   "de": "Wie hieß die \"Spardose\nder Firma\"? Lass dir\nZeit und überleg...{05}{05}{05}"
+  },
+  {
+   "i": 271,
+   "src": "5923f934",
+   "de": "Gewinn G{05}{05}{05}"
+  },
+  {
+   "i": 272,
+   "src": "cb950814",
+   "de": "GuV{05}{05}{05}"
+  },
+  {
+   "i": 273,
+   "src": "3b8e142b",
+   "de": "GuV-Rechnung{05}{05}{05}"
+  },
+  {
+   "i": 274,
+   "src": "2b405ee3",
+   "de": "Die GuV-Rechnung zeigt, ob eine\nFirma mit ihrem Geschäft Gewinn\noder Verlust gemacht hat. Sie\nsummiert, wie viel hereinkam und\nwie viel ausgegeben wurde, ist\nalso quasi die Spardose{05}{05}{05}"
+  },
+  {
+   "i": 275,
+   "src": "8fed28bb",
+   "de": "Was ist die richtige Abkür-\nzung für \"GuV-Rechnung\"?{05}{05}{05}"
+  },
+  {
+   "i": 279,
+   "src": "412d056b",
+   "de": "Die GuV-Rechnung heißt auch{0D}\n\"P/L\", \"Profit and Loss{0D}\nStatement\". Die Abkürzung sind{0D}\ndie Anfangsbuchstaben.{05}{05}{05}"
+  },
+  {
+   "i": 280,
+   "src": "0be2727e",
+   "de": "Wie heißt das Geld, das\nman für die Erlöse in\nder GuV ausgibt?{05}{05}{05}"
+  },
+  {
+   "i": 281,
+   "src": "5fa3fe91",
+   "de": "Umsatz{05}{05}{05}"
+  },
+  {
+   "i": 282,
+   "src": "b5376181",
+   "de": "Kosten{05}{05}{05}"
+  },
+  {
+   "i": 283,
+   "src": "a6a30a2a",
+   "de": "Ertrag{05}{05}{05}"
+  },
+  {
+   "i": 284,
+   "src": "4c7fbccf",
+   "de": "Geld, das eine Firma fürs Geschäft\nausgibt, etwa für Ware oder\nPersonal, heißt \"Aufwand\"{05}{05}{05}"
+  },
+  {
+   "i": 285,
+   "src": "31626061",
+   "de": "Wie heißt in der GuV\nder \"Ertrag\" minus\n\"Aufwand\"?{05}{05}{05}"
+  },
+  {
+   "i": 286,
+   "src": "f0ee2fdd",
+   "de": "Umsatz{05}{05}{05}"
+  },
+  {
+   "i": 287,
+   "src": "7943e8f9",
+   "de": "Plus{05}{05}{05}"
+  },
+  {
+   "i": 288,
+   "src": "a6a30a2a",
+   "de": "Ertrag{05}{05}{05}"
+  },
+  {
+   "i": 289,
+   "src": "bd3badc5",
+   "de": "In der GuV ist Umsatz minus{0D}\nAufwand der{0D}\nGewinn. Er zeigt, wie viel eine{0D}\nFirma mit ihrem Geschäft verdient{05}{05}{05}"
+  },
+  {
+   "i": 290,
+   "src": "640de327",
+   "de": "Wie heißt das Geld, das\neine Firma mit ihrem\nGeschäft verdient hat?{05}{05}{05}"
+  },
+  {
+   "i": 291,
+   "src": "5fa3fe91",
+   "de": "Umsatz{05}{05}{05}"
+  },
+  {
+   "i": 292,
+   "src": "a6a30a2a",
+   "de": "Ertrag{05}{05}{05}"
+  },
+  {
+   "i": 293,
+   "src": "b5376181",
+   "de": "Kosten{05}{05}{05}"
+  },
+  {
+   "i": 294,
+   "src": "7d5326d4",
+   "de": "Die GuV-Rechnung führt drei\nDinge: \"Umsatz\", \"Kosten\"\nund \"Gewinn\". \"Umsatz\" zeigt,\nwie viel hereinkam, \"Kosten\",\nwie viel ausgegeben wurde,\nund \"Gewinn\", wie viel\nübrig blieb\n(= verdient){05}{05}{05}"
+  },
+  {
+   "i": 295,
+   "src": "427b6297",
+   "de": "Wie heißt der Gewinn aus Umsatz\nminus Wareneinsatz?{05}{05}{05}"
+  },
+  {
+   "i": 296,
+   "src": "04c20bc5",
+   "de": "Betr.-Erg.{05}{05}{05}"
+  },
+  {
+   "i": 297,
+   "src": "66fdad63",
+   "de": "Rohertrag{05}{05}{05}"
+  },
+  {
+   "i": 298,
+   "src": "4b03696d",
+   "de": "Umsatz{05}{05}{05}"
+  },
+  {
+   "i": 299,
+   "src": "bdb0d294",
+   "de": "\"Umsatz\" zeigt, wie viel die\nFirma eingenommen hat. Der\n\"Wareneinsatz\" sind die Ausgaben\nfür den Umsatz, etwa für Ware.\nUmsatz minus Wareneinsatz\nergibt den Rohertrag. Er zeigt,\nwie gut die Ware ankommt{05}{05}{05}"
+  },
+  {
+   "i": 300,
+   "src": "13c782a1",
+   "de": "Wie viele Gewinnarten\nstanden im Unterricht\nin der GuV?{05}{05}{05}"
+  },
+  {
+   "i": 301,
+   "src": "1c6849a9",
+   "de": "3{05}{05}{05}"
+  },
+  {
+   "i": 302,
+   "src": "6dd85e8c",
+   "de": "4{05}{05}{05}"
+  },
+  {
+   "i": 303,
+   "src": "3101f87d",
+   "de": "5{05}{05}{05}"
+  },
+  {
+   "i": 304,
+   "src": "ab4e7da2",
+   "de": "Hauptgewinne der GuV sind:{0D}\n1. Rohertrag (Marge){0D}\n2. Betriebsergebnis{0D}\n3. Ordentlicher Gewinn{0D}\n4. Gewinn vor Steuern{0D}\n5. Reingewinn{0D}\nAlso fünf Arten.{05}{05}{05}"
+  },
+  {
+   "i": 305,
+   "src": "db395f0d",
+   "de": "Wie heißt der\n\"Rohertrag\" noch?{05}{05}{05}"
+  },
+  {
+   "i": 306,
+   "src": "f8b65b0f",
+   "de": "GM{05}{05}{05}"
+  },
+  {
+   "i": 307,
+   "src": "db4900a7",
+   "de": "Mix{05}{05}{05}"
+  },
+  {
+   "i": 308,
+   "src": "1d762a71",
+   "de": "Sep{05}{05}{05}"
+  },
+  {
+   "i": 309,
+   "src": "c05d68f1",
+   "de": "Der Rohertrag ist Umsatz minus{0D}\nWareneinsatz. Er heißt auch{0D}\n\"Gross Margin\".{05}{05}{05}"
+  },
+  {
+   "i": 310,
+   "src": "d08b8979",
+   "de": "Was steht in einer\nGuV-Rechnung?{05}{05}{05}"
+  },
+  {
+   "i": 311,
+   "src": "b9a15d03",
+   "de": "Umsatz x Kosten{05}{05}{05}"
+  },
+  {
+   "i": 312,
+   "src": "b2d9b8fc",
+   "de": "Umsatz+Kosten{05}{05}{05}"
+  },
+  {
+   "i": 313,
+   "src": "f59d9289",
+   "de": "Umsatz-Kosten{05}{05}{05}"
+  },
+  {
+   "i": 314,
+   "src": "63b5d8f4",
+   "de": "Eine GuV hat nur drei Posten:\nUmsatz, Aufwand und Gewinn.\nGewinn ist, was bleibt, wenn man\nden Aufwand vom Umsatz abzieht.\nAlso: \"Umsatz - Aufwand =\nGewinn\"{05}{05}{05}"
+  },
+  {
+   "i": 315,
+   "src": "b3a4ab49",
+   "de": "Wie liest man \"Rohertrag\"\nauf Japanisch?{05}{05}{05}"
+  },
+  {
+   "i": 316,
+   "src": "5e330fae",
+   "de": "sori{05}{05}{05}"
+  },
+  {
+   "i": 317,
+   "src": "98fbdc1f",
+   "de": "arari{05}{05}{05}"
+  },
+  {
+   "i": 318,
+   "src": "da574370",
+   "de": "hobori{05}{05}{05}"
+  },
+  {
+   "i": 319,
+   "src": "90cdbdce",
+   "de": "Der Rohertrag ist der Gesamtumsatz\nminus Wareneinsatz. Er zeigt den\nGewinn aus Verkäufen{05}{05}{05}"
+  },
+  {
+   "i": 320,
+   "src": "22370833",
+   "de": "Was zählt NICHT zu\nVertriebs- und\nVerwaltungskosten?{05}{05}{05}"
+  },
+  {
+   "i": 321,
+   "src": "88a7b205",
+   "de": "Gehälter{05}{05}{05}"
+  },
+  {
+   "i": 322,
+   "src": "2c25293c",
+   "de": "Warenkosten{05}{05}{05}"
+  },
+  {
+   "i": 323,
+   "src": "94a018a1",
+   "de": "Ladenmiete{05}{05}{05}"
+  },
+  {
+   "i": 324,
+   "src": "2c273603",
+   "de": "Warenkosten zählen zum Waren-{0D}\neinsatz, nicht zur Verwaltung{05}{05}{05}"
+  },
+  {
+   "i": 325,
+   "src": "ebe06905",
+   "de": "Was erhöht NICHT\ndas \"Betriebs-\nergebnis\"?{05}{05}{05}"
+  },
+  {
+   "i": 326,
+   "src": "b68e05f5",
+   "de": "Rohertrag erhöhen{05}{05}{05}"
+  },
+  {
+   "i": 327,
+   "src": "a044cf1a",
+   "de": "Verwaltung erhöhen{05}{05}{05}"
+  },
+  {
+   "i": 328,
+   "src": "3300ebce",
+   "de": "Verwaltung senken{05}{05}{05}"
+  },
+  {
+   "i": 329,
+   "src": "2a4df388",
+   "de": "Das Betriebsergebnis ist Rohertrag{0D}\nminus Verwaltung. Steigt sie,{0D}\nsinkt das Betriebsergebnis{05}{05}{05}"
+  },
+  {
+   "i": 330,
+   "src": "b4a754bc",
+   "de": "Voller Name von \"SG&A\"?{05}{05}{05}"
+  },
+  {
+   "i": 331,
+   "src": "4b9d1012",
+   "de": "SG&A und Allg. Verwaltungskosten{05}{05}{05}"
+  },
+  {
+   "i": 332,
+   "src": "16db3dc7",
+   "de": "Werbe- und Verwaltungskosten{05}{05}{05}"
+  },
+  {
+   "i": 333,
+   "src": "ca4b0358",
+   "de": "Vertriebs- und Verwaltungskosten{05}{05}{05}"
+  },
+  {
+   "i": 334,
+   "src": "3f7470a8",
+   "de": "SG&A steht für \"Selling,{0D}\nGeneral & Administrative\"{05}{05}{05}"
+  },
+  {
+   "i": 335,
+   "src": "e055c6c2",
+   "de": "Betriebsergebnis ist Umsatz\nminus Verwaltung und was noch?{05}{05}{05}"
+  },
+  {
+   "i": 336,
+   "src": "592f39b8",
+   "de": "Wareneinsatz{05}{05}{05}"
+  },
+  {
+   "i": 337,
+   "src": "81f5215e",
+   "de": "Löhne{05}{05}{05}"
+  },
+  {
+   "i": 338,
+   "src": "ce2675dc",
+   "de": "Strom{05}{05}{05}"
+  },
+  {
+   "i": 339,
+   "src": "3f2c392d",
+   "de": "Das \"Betriebsergebnis\" ist Rohertrag{0D}\nminus Verwaltung. Der Rohertrag ist{0D}\nUmsatz minus Wareneinsatz, also:{0D}\nUmsatz minus Wareneinsatz und{0D}\nVerwaltung. {05}{05}{05}"
+  },
+  {
+   "i": 340,
+   "src": "289d5522",
+   "de": "Was steht NICHT in der\nGuV-Rechnung?{05}{05}{05}"
+  },
+  {
+   "i": 341,
+   "src": "66fdad63",
+   "de": "Rohertrag{05}{05}{05}"
+  },
+  {
+   "i": 342,
+   "src": "04c20bc5",
+   "de": "Betr.-Erg.{05}{05}{05}"
+  },
+  {
+   "i": 343,
+   "src": "ae5128ec",
+   "de": "Gesamtgewinn{05}{05}{05}"
+  },
+  {
+   "i": 344,
+   "src": "8295712e",
+   "de": "Eine Zeile \"Gesamtgewinn\" gibt{0D}\nes in der GuV nicht. Merke die{0D}\n5 Arten: Rohertrag, Betriebs-{0D}\nergebnis, ordentlicher Gewinn,{0D}\nGewinn vor Steuern und{0D}\nReingewinn{05}{05}{05}"
+  },
+  {
+   "i": 345,
+   "src": "87e6ac9f",
+   "de": "Was erhöht den\nRohertrag am\nwirksamsten?{05}{05}{05}"
+  },
+  {
+   "i": 346,
+   "src": "8529a46f",
+   "de": "Warenkosten senken{05}{05}{05}"
+  },
+  {
+   "i": 347,
+   "src": "b0111d71",
+   "de": "Ladenmiete senken{05}{05}{05}"
+  },
+  {
+   "i": 348,
+   "src": "35f93769",
+   "de": "Gehälter senken{05}{05}{05}"
+  },
+  {
+   "i": 349,
+   "src": "c041fdb5",
+   "de": "Rohertrag ist Umsatz minus{0D}\nWareneinsatz, also steigt er,{0D}\nwenn die Warenkosten sinken.{0D}\nMiete und Lohn zählen zur{0D}\nVerwaltung, sie zu kürzen{0D}\nändert den Rohertrag nicht{05}{05}{05}"
+  },
+  {
+   "i": 350,
+   "src": "7ff509ba",
+   "de": "Wie heißt der Gewinn\nminus Verwaltungs-\nkosten?{05}{05}{05}"
+  },
+  {
+   "i": 351,
+   "src": "04c20bc5",
+   "de": "Betr.-Erg.{05}{05}{05}"
+  },
+  {
+   "i": 352,
+   "src": "eb1e37c2",
+   "de": "Ord. Gewinn{05}{05}{05}"
+  },
+  {
+   "i": 353,
+   "src": "f8b65b0f",
+   "de": "GM{05}{05}{05}"
+  },
+  {
+   "i": 354,
+   "src": "10c058d7",
+   "de": "Rohertrag minus Verwaltung ist{0D}\ndas \"Betriebsergebnis\". Es zeigt{0D}\nden Gewinn des Kerngeschäfts{0D}\nund ist eine wichtige Kennzahl{05}{05}{05}"
+  },
+  {
+   "i": 355,
+   "src": "11c7e952",
+   "de": "Die Rohmarge passt, aber\ndie Betriebsmarge ist\nniedrig. Warum wohl?{05}{05}{05}"
+  },
+  {
+   "i": 356,
+   "src": "5c6858a5",
+   "de": "Wenig Umsatz{05}{05}{05}"
+  },
+  {
+   "i": 357,
+   "src": "3025c3b4",
+   "de": "Hohe Warenquote{05}{05}{05}"
+  },
+  {
+   "i": 358,
+   "src": "d929f72e",
+   "de": "Zu viel Verwaltung{05}{05}{05}"
+  },
+  {
+   "i": 359,
+   "src": "9a14fbd3",
+   "de": "Zu hohe Gemeinkosten drücken die{0D}\nBetriebsmarge im Vergleich zur{0D}\nRohmarge. Kürze die Gemeinkosten,{0D}\num das zu verbessern{05}{05}{05}"
+  },
+  {
+   "i": 360,
+   "src": "62f2306e",
+   "de": "Was hilft NICHT gut\ngegen einen niedrigen\nRohertrag?{05}{05}{05}"
+  },
+  {
+   "i": 361,
+   "src": "f3b7d63a",
+   "de": "Attraktive Ware{05}{05}{05}"
+  },
+  {
+   "i": 362,
+   "src": "667aedee",
+   "de": "Wareneinsatz senken{05}{05}{05}"
+  },
+  {
+   "i": 363,
+   "src": "9b30b0cb",
+   "de": "Werbung kürzen{05}{05}{05}"
+  },
+  {
+   "i": 364,
+   "src": "6edd7b48",
+   "de": "Rohertrag ist Umsatz minus{0D}\nWareneinsatz. Um ihn zu heben,{0D}\nbringt man attraktive Ware für{0D}\nmehr Umsatz ins Sortiment oder{0D}\nwählt günstige Teile, um den{0D}\nWareneinsatz zu senken{05}{05}{05}"
+  },
+  {
+   "i": 365,
+   "src": "ab63ba17",
+   "de": "Wie heißt die \"Rohertrags-\nmarge\" noch?{05}{05}{05}"
+  },
+  {
+   "i": 366,
+   "src": "ba58b5de",
+   "de": "Rohmarge{05}{05}{05}"
+  },
+  {
+   "i": 367,
+   "src": "4f468340",
+   "de": "Gewinnmarge{05}{05}{05}"
+  },
+  {
+   "i": 368,
+   "src": "0a23462a",
+   "de": "Umsatz%{05}{05}{05}"
+  },
+  {
+   "i": 369,
+   "src": "c70a7f5e",
+   "de": "Der Rohertrag heißt auch Rohmarge,{0D}\ndaher nennt man die Rohertrags-{0D}\nquote manchmal Margensatz.{05}{05}{05}"
+  },
+  {
+   "i": 370,
+   "src": "02761243",
+   "de": "Wie heißt der Gewinn aus\ndem laufenden Geschäft?{05}{05}{05}"
+  },
+  {
+   "i": 371,
+   "src": "eb1e37c2",
+   "de": "Ord. Gewinn{05}{05}{05}"
+  },
+  {
+   "i": 372,
+   "src": "5428ba11",
+   "de": "Wirtsch. G.{05}{05}{05}"
+  },
+  {
+   "i": 373,
+   "src": "04be8352",
+   "de": "Reingewinn{05}{05}{05}"
+  },
+  {
+   "i": 374,
+   "src": "45b87d11",
+   "de": "Gewinn aus der alltäglichen,{0D}\nlaufenden Tätigkeit ist der{0D}\nordentliche Gewinn: Kerngewinn{0D}\nplus Zinsen aus Einlagen, Erträge{0D}\naus Aktien oder Grund, Mieten,{0D}\nminus Kreditzinsen.{05}{05}{05}"
+  },
+  {
+   "i": 375,
+   "src": "8aa9fdb3",
+   "de": "Was gehört in die Lücke?\n\nOrd. Gewinn = Betr.-Erg. + ____{05}{05}{05}"
+  },
+  {
+   "i": 376,
+   "src": "f1474a06",
+   "de": "Betriebs-GuV{05}{05}{05}"
+  },
+  {
+   "i": 377,
+   "src": "71ce05d2",
+   "de": "Neutrales Erg.{05}{05}{05}"
+  },
+  {
+   "i": 378,
+   "src": "66db6682",
+   "de": "A.o. Ergebnis{05}{05}{05}"
+  },
+  {
+   "i": 379,
+   "src": "6d8249c9",
+   "de": "Ordentlicher Gewinn = Betriebs-{0D}\nergebnis plus neutrales Ergebnis.{05}{05}{05}"
+  },
+  {
+   "i": 380,
+   "src": "50c2bca9",
+   "de": "\"Gewinn vor Steuern\" ist\nder \"ordentliche Gewinn\"\nplus was?{05}{05}{05}"
+  },
+  {
+   "i": 381,
+   "src": "f1474a06",
+   "de": "Betriebs-GuV{05}{05}{05}"
+  },
+  {
+   "i": 382,
+   "src": "71ce05d2",
+   "de": "Neutrales Erg.{05}{05}{05}"
+  },
+  {
+   "i": 383,
+   "src": "66db6682",
+   "de": "A.o. Ergebnis{05}{05}{05}"
+  },
+  {
+   "i": 384,
+   "src": "1c24cb07",
+   "de": "Er ist der ordentliche Gewinn plus{0D}\naußerordentliches Ergebnis.{05}{05}{05}"
+  },
+  {
+   "i": 385,
+   "src": "b65f9e51",
+   "de": "Was gehört zum\n\"neutralen Ergebnis\"?{05}{05}{05}"
+  },
+  {
+   "i": 386,
+   "src": "94577b22",
+   "de": "Zinsen{05}{05}{05}"
+  },
+  {
+   "i": 387,
+   "src": "f96a725b",
+   "de": "Schadenersatz{05}{05}{05}"
+  },
+  {
+   "i": 388,
+   "src": "a55f30d2",
+   "de": "Lebensvers. Team{05}{05}{05}"
+  },
+  {
+   "i": 389,
+   "src": "8284b2a5",
+   "de": "Neutral sind Zinsen aus Einlagen,{0D}\nErträge aus Aktien oder Grund,{0D}\nMieten und Kreditzinsen. Die{0D}\nTeam-Lebensversicherung zählt zur{0D}\nVerwaltung, Ersatz ist a.o.{05}{05}{05}"
+  },
+  {
+   "i": 390,
+   "src": "4e43d850",
+   "de": "Was steht in der\nGuV-Rechnung?{05}{05}{05}"
+  },
+  {
+   "i": 391,
+   "src": "d5ee2d75",
+   "de": "Üblicher G.{05}{05}{05}"
+  },
+  {
+   "i": 392,
+   "src": "eb1e37c2",
+   "de": "Ord. Gewinn{05}{05}{05}"
+  },
+  {
+   "i": 393,
+   "src": "9a90c077",
+   "de": "Normalgewinn{05}{05}{05}"
+  },
+  {
+   "i": 394,
+   "src": "a2dbf4b2",
+   "de": "Die GuV kennt weder \"üblichen\"{0D}\nnoch \"Normalgewinn\". Lerne die{0D}\nfünf: Rohertrag, Betriebs-{0D}\nergebnis, ordentlicher Gewinn,{0D}\nvor Steuern und Reingewinn.{0D}\n{05}{05}{05}"
+  },
+  {
+   "i": 395,
+   "src": "72df0f10",
+   "de": "Was zeigt den Geld-\nfluss anschaulich?{05}{05}{05}"
+  },
+  {
+   "i": 396,
+   "src": "4b93e894",
+   "de": "Bilanz{05}{05}{05}"
+  },
+  {
+   "i": 397,
+   "src": "3b8e142b",
+   "de": "GuV-Rechnung{05}{05}{05}"
+  },
+  {
+   "i": 398,
+   "src": "1b0b239c",
+   "de": "Kapitalflussrechnung{05}{05}{05}"
+  },
+  {
+   "i": 399,
+   "src": "fc43907b",
+   "de": "Die Übersicht, die den Geldfluss\nsichtbar verfolgt, heißt Kapital-\nflussrechnung. Sie hilft, Probleme\nfrüh zu erkennen und zu lösen{05}{05}{05}"
+  },
+  {
+   "i": 400,
+   "src": "61eed8e1",
+   "de": "Was ist die Hauptursache\nder \"Gewinnpleite\"?{05}{05}{05}"
+  },
+  {
+   "i": 401,
+   "src": "ce26694f",
+   "de": "Kein Geld{05}{05}{05}"
+  },
+  {
+   "i": 402,
+   "src": "63129b7e",
+   "de": "Wenig Gewinn{05}{05}{05}"
+  },
+  {
+   "i": 403,
+   "src": "6f955456",
+   "de": "Keine Ware{05}{05}{05}"
+  },
+  {
+   "i": 404,
+   "src": "aba37e3a",
+   "de": "Gewinnpleite heißt, dass eine{0D}\nFirma Gewinn macht, aber kein{0D}\nBargeld mehr hat und ihre{0D}\nRechnungen nicht zahlen kann.{05}{05}{05}"
+  },
+  {
+   "i": 405,
+   "src": "e7ddf9a5",
+   "de": "Was ist die richtige\nAbkürzung für die\nKapitalflussrechnung?{05}{05}{05}"
+  },
+  {
+   "i": 409,
+   "src": "3d06ecd0",
+   "de": "Auf Englisch heißt die Kapital-{0D}\nflussrechnung \"Cash Flow{0D}\nStatement\". Die Kurzform ist{0D}\n\"C/F\", manchmal auch \"C/S\"{0D}\ngeschrieben.{05}{05}{05}"
+  },
+  {
+   "i": 410,
+   "src": "56cfcd38",
+   "de": "Was zeigt die Kapital-\nflussrechnung?{05}{05}{05}"
+  },
+  {
+   "i": 411,
+   "src": "620c1173",
+   "de": "Geldfluss{05}{05}{05}"
+  },
+  {
+   "i": 412,
+   "src": "c6783eb8",
+   "de": "Firmengröße{05}{05}{05}"
+  },
+  {
+   "i": 413,
+   "src": "c625d7ee",
+   "de": "Gesamtgewinn{05}{05}{05}"
+  },
+  {
+   "i": 414,
+   "src": "beb1c049",
+   "de": "Die Kapitalflussrechnung fasst{0D}\nden Geldfluss zusammen. Den{0D}\nGesamtumsatz oder Gewinn zeigt{0D}\nsie nicht. Für die Größe schau{0D}\nin die Bilanz, für den Gewinn in{0D}\ndie GuV.{05}{05}{05}"
+  },
+  {
+   "i": 415,
+   "src": "99fbc086",
+   "de": "Was erfährt man aus der\nKapitalflussrechnung?{05}{05}{05}"
+  },
+  {
+   "i": 416,
+   "src": "1ecb989e",
+   "de": "Gesamtgewinn{05}{05}{05}"
+  },
+  {
+   "i": 417,
+   "src": "b42a0547",
+   "de": "Gesamtverlust{05}{05}{05}"
+  },
+  {
+   "i": 418,
+   "src": "2a3fa191",
+   "de": "Risiko{05}{05}{05}"
+  },
+  {
+   "i": 419,
+   "src": "26b41295",
+   "de": "Die C/F fasst den Geldfluss{0D}\nzusammen. Sie zeigt, wie das{0D}\nGeschäft läuft und wie pleitenah.{05}{05}{05}"
+  }
+ ]
+}

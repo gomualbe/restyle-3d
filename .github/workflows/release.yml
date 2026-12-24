@@ -67,7 +67,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           cat > release-notes.md <<'EOF'
-          FabStyle for Windows x64. The launcher checks your dump, writes the English or Italian (or keeps Japanese)
+          FabStyle for Windows x64. The launcher checks your dump, writes the language you pick (or keeps Japanese)
           and runs the game with the bundled Zakuro emulator (https://github.com/fearkov/zakuro, MIT), v0.2.33
           with our subtitle patch (packaging/zakuro in the repository). Our own static-recompilation runtime
           is still in development.
@@ -80,6 +80,10 @@ jobs:
 
           Italian: the same texts, included too. Machine-translated with a local Qwen model, then corrected
           with Claude; mistakes are possible, please report them.
+
+          German, Spanish, French and Brazilian Portuguese: the same texts, included too. Translated from our
+          English with Claude and, in part, a local Qwen model corrected with Claude, by meaning and within the space on the screen; not read in full by a person,
+          so please report mistakes.
 
           Thanks to No-Check9467, whose English patch served as a checklist of what needed translating
           (none of its text or pictures is used): https://github.com/No-Check9467/FabStyle-English

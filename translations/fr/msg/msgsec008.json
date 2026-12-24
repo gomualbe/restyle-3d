@@ -1,0 +1,2060 @@
+{
+ "file": "msgsec008.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "9295a96f",
+   "fr": "{01}S{02}e3Pas facile...{05}{05}{05}Lequel choisir ?{05}{05}{05}Que faire...{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "79d9b7a7",
+   "fr": "{01}S{02}e3Hmm...\nJ'hésite{05}{05}{05}Lequel ?{05}{05}{05}Vous avez un bon truc ?{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "323bdd0b",
+   "fr": "{01}S{02}e3Hm...{05}{05}{05}Oh...{05}{05}{05}Dur de choisir...{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "72aedd08",
+   "fr": "{01}S{02}e3Lequel me va le mieux...\n{05}{05}{05}Lequel prendre ?{05}{05}{05}Dur de choisir...{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "f6d3a684",
+   "fr": "{01}S{02}e3Hmm... que faire ?{05}{05}{05}Lequel ?{05}{05}{05}Et maintenant ?\nNe doute pas{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "161d2f71",
+   "fr": "{01}S{02}e3Euh... bah...{05}{05}{05}Q-que faire...{05}{05}{05}...j'hésite...{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "551684b4",
+   "fr": "{01}S{02}e3Choix cornélien !\nHmm, hmm...{05}{05}{05}Argh, j'arrive pas !{05}{05}{05}Trop de belles choses...{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "5f82c1d8",
+   "fr": "{01}S{02}e3Argh, je prends lequel ?\nJ'hésite trop !{05}{05}{05}Impossible de choisir !{05}{05}{05}Plus je regarde,\nmoins je sais !{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "19ed4044",
+   "fr": "{01}S{02}e3Oh, je n'arrive pas !\n{05}{05}{05}Hmm, quel dilemme...{05}{05}{05}Je veux trouver\nmon coup de cœur...{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "dce499e9",
+   "fr": "{01}S{02}e3Y a du bon ?{05}{05}{05}Lequel ?{05}{05}{05}J'hésite !{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "866840fb",
+   "fr": "Bienvenue !{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "8566401b",
+   "fr": "Besoin d'aide ?{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "5db6970c",
+   "fr": "Bonjour ! Puis-je\nvous aider ?{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "66b41864",
+   "fr": "Vous êtes ravissante !{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "4ba6faf7",
+   "fr": "Quelle jolie tenue !{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "2880ac6f",
+   "fr": "Votre coiffure vous\nva à ravir !{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "43c6f553",
+   "fr": "Et ceci ?{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "b14475f4",
+   "fr": "Voici notre choix du jour !{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "c99e916c",
+   "fr": "J'ai un incontournable !{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "866840fb",
+   "fr": "Bienvenue !{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "4f605058",
+   "fr": "Vous cherchez ?{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "1ce81c94",
+   "fr": "Puis-je vous aider ?{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "6a85f85c",
+   "fr": "Vous êtes superbe\naujourd'hui !{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "2615d446",
+   "fr": "Ça vous va bien !{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "dce804d7",
+   "fr": "Jolie coiffure...\nElle vous va bien !{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "8feedf4c",
+   "fr": "Et celui-ci ?{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "d83174c2",
+   "fr": "C'est mon choix du jour{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "084f0507",
+   "fr": "J'ai un coup de cœur pour vous !{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "866840fb",
+   "fr": "Bienvenue !{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "108c7cca",
+   "fr": "Vous cherchez quelque chose ?{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "e94cb77e",
+   "fr": "Puis-je vous être\nutile ?{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "fe6cd1b3",
+   "fr": "Vous êtes superbe\naujourd'hui !{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "ca48a36b",
+   "fr": "Jolie tenue !{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "0add4102",
+   "fr": "Votre coiffure vous\nsied à merveille.{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "66393741",
+   "fr": "Et celui-ci ?{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "894f1a72",
+   "fr": "Voici ce que nous\nvous conseillons.{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "107b62a3",
+   "fr": "Une nouvelle idée pour vous{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "866840fb",
+   "fr": "Bienvenue !{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "732b281b",
+   "fr": "Cherchez-vous quelque chose ?{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "9321899b",
+   "fr": "Puis-je vous rendre\nservice ?{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "26c24cdc",
+   "fr": "Vous êtes superbe\naujourd'hui !{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "52336328",
+   "fr": "Quels jolis habits...\nQuelle allure !{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "b399f9db",
+   "fr": "Votre coiffure vous va\nà la perfection !{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "ab252a05",
+   "fr": "Et quelque chose comme ça ?{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "91d8b240",
+   "fr": "Je vous conseille\ncette pièce.{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "e541ae8b",
+   "fr": "Voici une nouvelle idée.{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "3502ae97",
+   "fr": "Oh, vous me\nmontrez ?\nQuelle joie !{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "3b067f12",
+   "fr": "Bonjour !\nJ'avais un peu\nde temps libre{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "42270d3c",
+   "fr": "Ah bon ? Je la\ntrouve plutôt banale{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "d120862e",
+   "fr": "Oh, qu'est-ce ?\nMontrez-moi !{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "0b360cfd",
+   "fr": "Oh, salut,\nGérante !{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "010ac903",
+   "fr": "V-vraiment ? Je trouve\nque vous, vous l'êtes !{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "74424980",
+   "fr": "Exemple ?\nCurieuse{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "7184965b",
+   "fr": "Bonjour,\nGérante{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "4d20ecb9",
+   "fr": "Oh, ce n'est\npas grand-chose{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "aa766dc5",
+   "fr": "Héhé\nBien sûr !{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "3676f41c",
+   "fr": "C'est quoi ?\nJe peux vous montrer...{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "42925b83",
+   "fr": "Tu ignores\nles usages ?{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "a4c3d287",
+   "fr": "Vraiment ? Hihi, les\ncompliments me\ngênent !{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "ce68d80a",
+   "fr": "Hein, quoi ?\nÇa m'intrigue{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "93a93d8f",
+   "fr": "Ah oui\n...Hé{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "3106eda3",
+   "fr": "Euh, c'est... Merci\nbeaucoup...{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "720c420e",
+   "fr": "Hein ?\nQ-qu'y a-t-il... ?{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "f0e5a787",
+   "fr": "B-bonjour...{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "e5e82cad",
+   "fr": "C'est vous la\ngérante ? Bonjour !{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "85174b7f",
+   "fr": "Oh, eh bien...\nC'est vrai ?\nMerci{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "62275287",
+   "fr": "Hein ?\nAh, oui...{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "30e6f4e4",
+   "fr": "Oh,\nla gérante !\nÇa va ?{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "5c413299",
+   "fr": "Pas vrai ?\nTu vois l'idée{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "743d8c93",
+   "fr": "Hé, chef !\nÇa marche\npas comme ça !{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "284ec358",
+   "fr": "Oh ! La gérante !\nContente de vous\nvoir !{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "a4f4ae9e",
+   "fr": "Héhé\nC'est ça{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "6e450faa",
+   "fr": "Hé, la gérante\nPas besoin de\nse presser{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "ed0fc794",
+   "fr": "Pas la chef !\nQuelle mine !{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "fef6defb",
+   "fr": "C'est ça\nTant mieux{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "6c17ebd1",
+   "fr": "Toi... d'un coup !\nTu m'as fait peur !{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "f513e4c0",
+   "fr": "Oh, ça bouge dans\ncette boutique !\nJe peux regarder ?{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "0c7c82d9",
+   "fr": "Oh, bonjour\nJolie boutique\nJ'aime bien{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "8bebbf4e",
+   "fr": "C'est osé de dire ça\nà une inconnue{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "f76a4db9",
+   "fr": "Oh là, qu'est-ce...\nC'est ma première visite,\nje suis un peu intimidée{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "c972d13d",
+   "fr": "Oh, bonjour !{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "516e284b",
+   "fr": "Ah oui ?{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "ad3c7067",
+   "fr": "Oh, un coup de cœur ?\nÇa m'intrigue.\nMontrez !{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "464debe3",
+   "fr": "...Oh.\nSalut.{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "630ca572",
+   "fr": "Oh, allons...\nNe me flattez pas.{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "4fb93bbb",
+   "fr": "Ho ho ho !\nQuelle belle ambiance{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "9d1f4792",
+   "fr": "Eh bien, quel choix\ndans cette boutique.\nAllez voir !{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "fdb05787",
+   "fr": "C'est tout ? C'est\ncomme dans les\nautres boutiques.{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "0f9971c4",
+   "fr": "Héhé, merci !\nSuper boutique !\nJ'adore !{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "25987546",
+   "fr": "C'est ma première visite...\nVous avez un truc pour moi ?{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "9ee58a3f",
+   "fr": "Ah... salut.{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "ccd36100",
+   "fr": "Merci infiniment...{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "9c380676",
+   "fr": "Q-quoi...\nQ-qu'y a-t-il... ?{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "f0e5a787",
+   "fr": "B-bonjour...{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "cd3c3e05",
+   "fr": "Oh, hé !\nSalut !{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "942dedb9",
+   "fr": "Oh, salut... C'est\nvous, la gérante ?\nEnchantée !{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "f3a1b60d",
+   "fr": "Hein ?\nM-moi... ?{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "0b5178ce",
+   "fr": "Oh, c'est vous la\ngérante ? Je verrai bien{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "f04d6875",
+   "fr": "Ouais, bon... Je le\nsavais. Vous êtes la\ngérante ?{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "76650410",
+   "fr": "Hé !\nCette boutique change\nvraiment vite !{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "8aa6682e",
+   "fr": "Oh ! C'est vous la\ngérante ! Ravie de\nvous voir !{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "b0774ba1",
+   "fr": "Héhé, c'est gentil\nde dire ça.\nVous êtes un amour !{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "6f44fc31",
+   "fr": "Hein ? C'est ma\npremière visite, c'est\nsoudain !{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "b62f30ef",
+   "fr": "Hé,\nquel accueil\njoyeux !{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "d5e8a813",
+   "fr": "Merci bien !\nC'est gentil.{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "fcb0e77e",
+   "fr": "C'est rapide !\nC'est toujours comme ça ici ?{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "5f843896",
+   "fr": "Hmm... du jour,\nmontrez-moi\nvos choix{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "d444df40",
+   "fr": "Je viens aujourd'hui pour vos\ncoups de cœur !{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "e119896f",
+   "fr": "Hmm, voyons...\nUn conseil ?{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "237a8a25",
+   "fr": "Des conseils ?{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "95adb274",
+   "fr": "Il me faut de\nnouveaux habits.\nUne idée ?{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "712568b3",
+   "fr": "Je ne sais pas trop...\nvous me montrez\nvos choix ?{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "d9e136ec",
+   "fr": "Je viens voir les coups de\ncœur de la gérante !{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "0a275c7e",
+   "fr": "Je veux les choix\nde la Gérante !\nVous en avez ?{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "e3b576d0",
+   "fr": "Vos choix du jour ?{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "db888f59",
+   "fr": "Les coups de cœur du jour ?\nJe vous écoute !{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "aaf18f39",
+   "fr": "Dites, vous me\nchoisiriez un truc\nqui me va ?{05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "0457fb05",
+   "fr": "Un truc qui me va,\nvous me montrez ?{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "bc20dd1a",
+   "fr": "Dites, vous auriez\nquelque chose pour moi ?{05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "7110b2b6",
+   "fr": "Auriez-vous quelque chose\nqui me va...{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "0cb7d579",
+   "fr": "Qu'est-ce qui m'irait ? Je me fie\nà votre œil d'expert{05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "f3ea2548",
+   "fr": "Euh... aujourd'hui, choisissez\npour moi, s'il vous plaît.\nUn truc qui me va...{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "372ceddb",
+   "fr": "Quel genre d'habits\nm'irait, d'après vous ?\nVous en avez ici ?{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "c6b83c7e",
+   "fr": "Aujourd'hui, à vous\nde choisir !\nUn truc qui m'aille{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "bef746df",
+   "fr": "{02}{01}dChoisissez-moi\ndes habits !{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "7cd1d47d",
+   "fr": "Vous me choisiriez\nquelque chose ?{05}{05}{05}"
+  },
+  {
+   "i": 126,
+   "src": "14899c88",
+   "fr": "{02}- ?{05}{05}{05}"
+  },
+  {
+   "i": 127,
+   "src": "72c27e1a",
+   "fr": "Vous avez\n{02}- ?{05}{05}{05}"
+  },
+  {
+   "i": 128,
+   "src": "ec3d2e0f",
+   "fr": "Je veux {02}-.\nVous avez ?{05}{05}{05}"
+  },
+  {
+   "i": 129,
+   "src": "4ee168d6",
+   "fr": "Auriez-vous\n{02}- ?{05}{05}{05}"
+  },
+  {
+   "i": 130,
+   "src": "a6083a6e",
+   "fr": "Oh !\n{02}- !{05}{05}{05}"
+  },
+  {
+   "i": 131,
+   "src": "2a1b8f53",
+   "fr": "Euh... avez-\nvous {02}- ?{05}{05}{05}"
+  },
+  {
+   "i": 132,
+   "src": "55289693",
+   "fr": "Là, je veux\n{02}-, ok ?{05}{05}{05}"
+  },
+  {
+   "i": 133,
+   "src": "103f6cc3",
+   "fr": "Aujourd'hui,\nje cherche\n{02}-...{05}{05}{05}"
+  },
+  {
+   "i": 134,
+   "src": "ca1ffdac",
+   "fr": "Aujourd'hui,\nje viens acheter\n{02}- !{05}{05}{05}"
+  },
+  {
+   "i": 135,
+   "src": "8dd78670",
+   "fr": "Je cherche\n{02}-,\nvous avez ?{05}{05}{05}"
+  },
+  {
+   "i": 136,
+   "src": "bcfa4780",
+   "fr": "Je viens chercher\nun truc spécial{05}{05}{05}"
+  },
+  {
+   "i": 137,
+   "src": "e66517b1",
+   "fr": "Aujourd'hui, je me fais plaisir :\nje veux une très belle pièce{05}{05}{05}"
+  },
+  {
+   "i": 138,
+   "src": "c1727958",
+   "fr": "Je veux un truc\nspécial aujourd'hui.\nMontrez-moi !{05}{05}{05}"
+  },
+  {
+   "i": 139,
+   "src": "7f9571b0",
+   "fr": "Je suis d'humeur !\nMontrez-moi la plus\nbelle pièce d'ici.{05}{05}{05}"
+  },
+  {
+   "i": 140,
+   "src": "3f417427",
+   "fr": "Je veux m'offrir\nun truc spécial.\nRien de bon marché.{05}{05}{05}"
+  },
+  {
+   "i": 141,
+   "src": "1bfde04f",
+   "fr": "Euh, je voudrais voir un truc\nspécial... pour sortir.\nPeu importe le prix...{05}{05}{05}"
+  },
+  {
+   "i": 142,
+   "src": "b3b21517",
+   "fr": "Je cherche quelque chose\nde vraiment unique.\nTrouvez-moi la pièce forte !{05}{05}{05}"
+  },
+  {
+   "i": 143,
+   "src": "5e6de5f1",
+   "fr": "Je viens acheter du luxe !\nSortez-moi ce que\nvous avez de plus cool !{05}{05}{05}"
+  },
+  {
+   "i": 144,
+   "src": "afa49e47",
+   "fr": "Montrez-moi la pièce la plus\nmignonne de la boutique !\nJe veux le top du top !{05}{05}{05}"
+  },
+  {
+   "i": 145,
+   "src": "fd48b10f",
+   "fr": "Aujourd'hui, montrez-moi\nce que vous avez de mieux !\nPas de camelote !{05}{05}{05}"
+  },
+  {
+   "i": 146,
+   "src": "a700cc85",
+   "fr": "Ce n'est\npas {02}-.\nAucun {02}- ?{05}{05}{05}"
+  },
+  {
+   "i": 147,
+   "src": "edbab9c3",
+   "fr": "Joli, mais...\naujourd'hui, je veux\n{02}-, s'il vous plaît.{05}{05}{05}"
+  },
+  {
+   "i": 148,
+   "src": "b963c814",
+   "fr": "Pas de {02}- ?\nJe veux {02}-{05}{05}{05}"
+  },
+  {
+   "i": 149,
+   "src": "8e04471f",
+   "fr": "Aucun {02}- ?\nMontrez-moi {02}- ?{05}{05}{05}"
+  },
+  {
+   "i": 150,
+   "src": "129f077c",
+   "fr": "Je veux\n{02}-.\nPardon...{05}{05}{05}"
+  },
+  {
+   "i": 151,
+   "src": "d25100f1",
+   "fr": "E-excusez-moi...\nJe venais acheter\n{02}-...{05}{05}{05}"
+  },
+  {
+   "i": 152,
+   "src": "7a41c142",
+   "fr": "Je vous l'ai dit,\nje veux\n{02}- !{05}{05}{05}"
+  },
+  {
+   "i": 153,
+   "src": "169dd0ea",
+   "fr": "Enfin, ce n'est\npas {02}-...\nVous avez {02}- ?{05}{05}{05}"
+  },
+  {
+   "i": 154,
+   "src": "e121b1eb",
+   "fr": "Je veux tant\n{02}{01}d {02}-...{05}{05}{05}"
+  },
+  {
+   "i": 155,
+   "src": "e020f9d3",
+   "fr": "Pas {02}- !\nJe viens acheter\n{02}- !{05}{05}{05}"
+  },
+  {
+   "i": 156,
+   "src": "eac37650",
+   "fr": "J'ai dit que je\nvoulais {02}-...\nVous n'en avez pas ?{05}{05}{05}"
+  },
+  {
+   "i": 157,
+   "src": "99dd2055",
+   "fr": "Je viens pour {02}-\naujourd'hui...\nVous avez {02}- ?{05}{05}{05}"
+  },
+  {
+   "i": 158,
+   "src": "19732197",
+   "fr": "Je veux {02}- !\nMontrez-moi !{05}{05}{05}"
+  },
+  {
+   "i": 159,
+   "src": "c071a576",
+   "fr": "Je viens chercher\n{02}-.\nVous m'en montrez ?{05}{05}{05}"
+  },
+  {
+   "i": 160,
+   "src": "726f146e",
+   "fr": "Je viens pour {02}-, vous\nvous rappelez ?{05}{05}{05}"
+  },
+  {
+   "i": 161,
+   "src": "651bab73",
+   "fr": "Euh... il me faut\nvraiment {02}-...\nJe suis coincée...{05}{05}{05}"
+  },
+  {
+   "i": 162,
+   "src": "0045fedb",
+   "fr": "Ce n'est pas\n{02}-, ça...\nIl me faut {02}- !{05}{05}{05}"
+  },
+  {
+   "i": 163,
+   "src": "9741fd52",
+   "fr": "J'ai dit {02}- !\nÉcoutez un peu,\ngérante !{05}{05}{05}"
+  },
+  {
+   "i": 164,
+   "src": "1dc2e70d",
+   "fr": "Je veux que {02}- !\n{05}{05}{05}"
+  },
+  {
+   "i": 165,
+   "src": "ad85ce4d",
+   "fr": "Oh, je voulais ça !\nAttends, ce n'est pas {02}- !\nPas possible !{05}{05}{05}"
+  },
+  {
+   "i": 166,
+   "src": "66708e67",
+   "fr": "C'est {02}... Vous me montrez\nautre chose ?{05}{05}{05}"
+  },
+  {
+   "i": 167,
+   "src": "66708e67",
+   "fr": "C'est {02}... Vous me montrez\nautre chose ?{05}{05}{05}"
+  },
+  {
+   "i": 168,
+   "src": "66708e67",
+   "fr": "C'est {02}... Vous me montrez\nautre chose ?{05}{05}{05}"
+  },
+  {
+   "i": 169,
+   "src": "095ecbfd",
+   "fr": "Hmm... {02}. pas\nmon truc. Vous avez\nautre chose ?{05}{05}{05}"
+  },
+  {
+   "i": 170,
+   "src": "095ecbfd",
+   "fr": "Hmm... {02}. pas\nmon truc. Vous avez\nautre chose ?{05}{05}{05}"
+  },
+  {
+   "i": 171,
+   "src": "095ecbfd",
+   "fr": "Hmm... {02}. pas\nmon truc. Vous avez\nautre chose ?{05}{05}{05}"
+  },
+  {
+   "i": 172,
+   "src": "aac815d9",
+   "fr": "Oh, {02}. Je n'achète\njamais {02}. de toute\nfaçon.{05}{05}{05}"
+  },
+  {
+   "i": 173,
+   "src": "aac815d9",
+   "fr": "Oh, {02}. Je n'achète\njamais {02}. de toute\nfaçon.{05}{05}{05}"
+  },
+  {
+   "i": 174,
+   "src": "aac815d9",
+   "fr": "Oh, {02}. Je n'achète\njamais {02}. de toute\nfaçon.{05}{05}{05}"
+  },
+  {
+   "i": 175,
+   "src": "aac815d9",
+   "fr": "Oh, {02}. Je n'achète\njamais {02}. de toute\nfaçon.{05}{05}{05}"
+  },
+  {
+   "i": 176,
+   "src": "66708e67",
+   "fr": "C'est {02}... Vous me montrez\nautre chose ?{05}{05}{05}"
+  },
+  {
+   "i": 177,
+   "src": "66708e67",
+   "fr": "C'est {02}... Vous me montrez\nautre chose ?{05}{05}{05}"
+  },
+  {
+   "i": 178,
+   "src": "66708e67",
+   "fr": "C'est {02}... Vous me montrez\nautre chose ?{05}{05}{05}"
+  },
+  {
+   "i": 179,
+   "src": "095ecbfd",
+   "fr": "Hmm... {02}. pas\nmon truc. Vous avez\nautre chose ?{05}{05}{05}"
+  },
+  {
+   "i": 180,
+   "src": "095ecbfd",
+   "fr": "Hmm... j'achète peu\n{02}.\nAutre chose ?{05}{05}{05}"
+  },
+  {
+   "i": 181,
+   "src": "095ecbfd",
+   "fr": "Hmm... j'achète peu\n{02}.\nAutre chose ?{05}{05}{05}"
+  },
+  {
+   "i": 182,
+   "src": "aac815d9",
+   "fr": "Oh, {02}. ! Je\nn'achète jamais\n{02}....{05}{05}{05}"
+  },
+  {
+   "i": 183,
+   "src": "aac815d9",
+   "fr": "Oh, {02}. ! Je\nn'achète jamais\n{02}....{05}{05}{05}"
+  },
+  {
+   "i": 184,
+   "src": "aac815d9",
+   "fr": "Oh, {02}. ! Je\nn'achète jamais\n{02}....{05}{05}{05}"
+  },
+  {
+   "i": 185,
+   "src": "aac815d9",
+   "fr": "Oh, {02}. ! Je\nn'achète jamais\n{02}....{05}{05}{05}"
+  },
+  {
+   "i": 186,
+   "src": "6d95ae1d",
+   "fr": "Je veux du plus chic\naujourd'hui, pas du bas de gamme.{05}{05}{05}"
+  },
+  {
+   "i": 187,
+   "src": "433be92b",
+   "fr": "J'ai envie d'un truc\nplus chic aujourd'hui.\nPeu importe le prix...{05}{05}{05}"
+  },
+  {
+   "i": 188,
+   "src": "065d586c",
+   "fr": "C'est très basique.\nVous avez mieux ?{05}{05}{05}"
+  },
+  {
+   "i": 189,
+   "src": "44a9d73c",
+   "fr": "Vous croyez que ça\nva me suffire ?{05}{05}{05}"
+  },
+  {
+   "i": 190,
+   "src": "0065fbda",
+   "fr": "Euh, je voudrais\nplus chic.\nJ'ai les moyens{05}{05}{05}"
+  },
+  {
+   "i": 191,
+   "src": "f7f710f0",
+   "fr": "Euh... vous avez\nsûrement\nmieux...{05}{05}{05}"
+  },
+  {
+   "i": 192,
+   "src": "310cf4d7",
+   "fr": "Plutôt sobre, non ?\nJe veux bien me lâcher,\nvous avez plus cool ?{05}{05}{05}"
+  },
+  {
+   "i": 193,
+   "src": "e68b391b",
+   "fr": "Trop bon marché ! Je viens\npour du haut de gamme !{05}{05}{05}"
+  },
+  {
+   "i": 194,
+   "src": "60455faa",
+   "fr": "Hmm...\nVous auriez un peu\nplus luxueux ?{05}{05}{05}"
+  },
+  {
+   "i": 195,
+   "src": "16334ce3",
+   "fr": "C'est bien trop bon\nmarché. Ce n'est pas\nce que je cherche...{05}{05}{05}"
+  },
+  {
+   "i": 196,
+   "src": "3be7f6ad",
+   "fr": "C'est un peu...\nPeu importe si\nc'est cher...{05}{05}{05}"
+  },
+  {
+   "i": 197,
+   "src": "e630fdc7",
+   "fr": "C'est rare pour moi,\nalors j'aimerais voir\nune merveille...{05}{05}{05}"
+  },
+  {
+   "i": 198,
+   "src": "156ff8aa",
+   "fr": "Bof, c'est peu.\nJe veux mieux{05}{05}{05}"
+  },
+  {
+   "i": 199,
+   "src": "4db3b7d1",
+   "fr": "C'est loin du compte.\nCe que je cherche est\nbien plus raffiné...{05}{05}{05}"
+  },
+  {
+   "i": 200,
+   "src": "fd99d388",
+   "fr": "Hmm, voyons...\nIl doit y avoir mieux{05}{05}{05}"
+  },
+  {
+   "i": 201,
+   "src": "bf1fc804",
+   "fr": "...C'est... spécial ?\nEuh, j'aimerais voir\nautre chose...{05}{05}{05}"
+  },
+  {
+   "i": 202,
+   "src": "2f5b4a0f",
+   "fr": "C'est encore\nmoyen ! Je vise\nbien plus haut !{05}{05}{05}"
+  },
+  {
+   "i": 203,
+   "src": "4411bda7",
+   "fr": "Allez,\nil y a sûrement\nmieux que ça, non ?{05}{05}{05}"
+  },
+  {
+   "i": 204,
+   "src": "4178fca6",
+   "fr": "{02}{01}d est\nbien plus chic,\nalors ça va !{05}{05}{05}"
+  },
+  {
+   "i": 205,
+   "src": "ddb2a719",
+   "fr": "Non, non, non !\nDu bas de gamme\npareil, jamais !{05}{05}{05}"
+  },
+  {
+   "i": 206,
+   "src": "e9ede63f",
+   "fr": "C'est...\n{02}/... Vous n'avez\nrien d'autre ?{05}{05}{05}"
+  },
+  {
+   "i": 207,
+   "src": "4d415433",
+   "fr": "Je porte rarement\n{02}/. Vous me montrez\nautre chose ?{05}{05}{05}"
+  },
+  {
+   "i": 208,
+   "src": "0470e974",
+   "fr": "Pas {02}/.\nAutre ?{05}{05}{05}"
+  },
+  {
+   "i": 209,
+   "src": "2207a521",
+   "fr": "{02}/, je vois.\nSans façon.{05}{05}{05}"
+  },
+  {
+   "i": 210,
+   "src": "07843da3",
+   "fr": "C'est {02}/.\nVous me montrez\nautre chose ?{05}{05}{05}"
+  },
+  {
+   "i": 211,
+   "src": "844c1b2b",
+   "fr": "Ah... {02}/...\nEuh, je pourrais voir\nautre chose ? Pardon...{05}{05}{05}"
+  },
+  {
+   "i": 212,
+   "src": "af8933b4",
+   "fr": "{02}/ ? Euh...\nAutre chose ?{05}{05}{05}"
+  },
+  {
+   "i": 213,
+   "src": "8f86c19a",
+   "fr": "Hé, c'est un\npeu {02}/... Je\nchange !{05}{05}{05}"
+  },
+  {
+   "i": 214,
+   "src": "ea56b674",
+   "fr": "C'est {02}/...\nVous n'avez pas\nautre chose ?!{05}{05}{05}"
+  },
+  {
+   "i": 215,
+   "src": "bb18624f",
+   "fr": "{02}/... non\nJe prends pas ça.\nAutre chose !{05}{05}{05}"
+  },
+  {
+   "i": 216,
+   "src": "bdb150da",
+   "fr": "C'est {02}/, alors\nsans façon. Vous me\nmontrez autre chose ?{05}{05}{05}"
+  },
+  {
+   "i": 217,
+   "src": "021f81dc",
+   "fr": "C'est {02}/...\nSi possible, je\nverrais autre chose{05}{05}{05}"
+  },
+  {
+   "i": 218,
+   "src": "ddf91f8a",
+   "fr": "{02}/ Pas\nmon style...{05}{05}{05}"
+  },
+  {
+   "i": 219,
+   "src": "e1ceb3d9",
+   "fr": "Bof. {02}/\nça ne me va\npas du tout.{05}{05}{05}"
+  },
+  {
+   "i": 220,
+   "src": "653f12c3",
+   "fr": "Hmm, pas évident,\nc'est {02}/...\nJe peux voir autre chose ?{05}{05}{05}"
+  },
+  {
+   "i": 221,
+   "src": "11663632",
+   "fr": "C'est... {02}/, alors\nje n'aime pas\nvraiment...{05}{05}{05}"
+  },
+  {
+   "i": 222,
+   "src": "aecc4357",
+   "fr": "Hmm, mais c'est\n{02}/...\nJe voudrais autre chose...{05}{05}{05}"
+  },
+  {
+   "i": 223,
+   "src": "ece2987a",
+   "fr": "C'est {02}/, hein ?\nJe passe !\nAu suivant !{05}{05}{05}"
+  },
+  {
+   "i": 224,
+   "src": "81493929",
+   "fr": "{02}/ Hmm... pas vraiment\nmon style. Vous n'avez\nrien d'autre ?{05}{05}{05}"
+  },
+  {
+   "i": 225,
+   "src": "19490a15",
+   "fr": "C'est {02}/,\nnon.\nPardon !{05}{05}{05}"
+  },
+  {
+   "i": 226,
+   "src": "8c27a19c",
+   "fr": "Je porte exactement la même\nchose. J'aimerais voir\nautre chose.{05}{05}{05}"
+  },
+  {
+   "i": 227,
+   "src": "18327bb2",
+   "fr": "Oh, c'est comme le mien...\nJe l'adore, mais vous me\nmontrez autre chose ?{05}{05}{05}"
+  },
+  {
+   "i": 228,
+   "src": "dcbefc7b",
+   "fr": "C'est comme le mien.\nAutre chose{05}{05}{05}"
+  },
+  {
+   "i": 229,
+   "src": "3896d61c",
+   "fr": "Oh là, c'est la même\nchose que ce que je porte.\nVous n'avez rien d'autre ?{05}{05}{05}"
+  },
+  {
+   "i": 230,
+   "src": "64aa8205",
+   "fr": "Je l'ai déjà !\nTenez, là ! J'en\nveux un autre{05}{05}{05}"
+  },
+  {
+   "i": 231,
+   "src": "0ed62876",
+   "fr": "C-c'est... euh,\nje l'ai déjà...\nJe peux voir autre chose ?{05}{05}{05}"
+  },
+  {
+   "i": 232,
+   "src": "3e17e688",
+   "fr": "Bon goût ! ...Mais c'est\nle même que le mien, non ?\nJe préfère autre chose.{05}{05}{05}"
+  },
+  {
+   "i": 233,
+   "src": "7347f79e",
+   "fr": "Hé, c'est exactement\nle même que le mien !\nRien d'autre ?{05}{05}{05}"
+  },
+  {
+   "i": 234,
+   "src": "fecbdd2f",
+   "fr": "Oh ! C'est le même que celui\nde {02}{01}d, non ?\nJe veux autre chose{05}{05}{05}"
+  },
+  {
+   "i": 235,
+   "src": "a3bcf13e",
+   "fr": "Je l'ai déjà\nPas 2 fois{05}{05}{05}"
+  },
+  {
+   "i": 236,
+   "src": "199b45ac",
+   "fr": "Je l'ai déjà.\nJ'en veux un autre{05}{05}{05}"
+  },
+  {
+   "i": 237,
+   "src": "d3098da6",
+   "fr": "Il me plaît, mais\nje l'ai déjà...\nDésolée.{05}{05}{05}"
+  },
+  {
+   "i": 238,
+   "src": "7ecdf959",
+   "fr": "Je l'ai.\nPas besoin{05}{05}{05}"
+  },
+  {
+   "i": 239,
+   "src": "65dcef32",
+   "fr": "Je crains de l'avoir\ndéjà. Vous me montrez\nautre chose ?{05}{05}{05}"
+  },
+  {
+   "i": 240,
+   "src": "419287ac",
+   "fr": "Je le prendrais, s'il\nn'était pas comme\nle mien...{05}{05}{05}"
+  },
+  {
+   "i": 241,
+   "src": "945477a9",
+   "fr": "Euh, désolée...\nJe veux un truc\nque je n'ai pas...{05}{05}{05}"
+  },
+  {
+   "i": 242,
+   "src": "2b39ffd0",
+   "fr": "Patronne... pas besoin de ce que\nj'ai déjà. Autre chose ?{05}{05}{05}"
+  },
+  {
+   "i": 243,
+   "src": "59e2006f",
+   "fr": "Je l'ai déjà !\nJe le prends pas.\nSuivant !{05}{05}{05}"
+  },
+  {
+   "i": 244,
+   "src": "a467047b",
+   "fr": "{02}{01}d,\nje veux vraiment\ndu neuf...{05}{05}{05}"
+  },
+  {
+   "i": 245,
+   "src": "7589133a",
+   "fr": "Je ne vais pas le répéter,\nje l'ai déjà{05}{05}{05}"
+  },
+  {
+   "i": 246,
+   "src": "bea597da",
+   "fr": "Changer de look peut\nêtre amusant{05}{05}{05}"
+  },
+  {
+   "i": 247,
+   "src": "89ebdcf9",
+   "fr": "Si vous voulez,\nessayez-le donc !{05}{05}{05}"
+  },
+  {
+   "i": 248,
+   "src": "b29b5803",
+   "fr": "Vous avez du charme{05}{05}{05}"
+  },
+  {
+   "i": 249,
+   "src": "e6f62de3",
+   "fr": "Découvrez une nouvelle vous !{05}{05}{05}"
+  },
+  {
+   "i": 250,
+   "src": "1f79217e",
+   "fr": "Si vous voulez,\nessayez !{05}{05}{05}"
+  },
+  {
+   "i": 251,
+   "src": "b9dc4eca",
+   "fr": "Vous avez un si\njoli style{05}{05}{05}"
+  },
+  {
+   "i": 252,
+   "src": "dc202719",
+   "fr": "Changez un peu de\nlook, pour voir{05}{05}{05}"
+  },
+  {
+   "i": 253,
+   "src": "6b8017a3",
+   "fr": "Si vous voulez,\nessayez-le une fois !{05}{05}{05}"
+  },
+  {
+   "i": 254,
+   "src": "50dd9b57",
+   "fr": "Vous avez un style\nmerveilleux{05}{05}{05}"
+  },
+  {
+   "i": 255,
+   "src": "281d740f",
+   "fr": "Un nouveau look,\nça fait du bien{05}{05}{05}"
+  },
+  {
+   "i": 256,
+   "src": "e9554688",
+   "fr": "Si le cœur vous en dit,\nessayez-le donc !{05}{05}{05}"
+  },
+  {
+   "i": 257,
+   "src": "305d36e1",
+   "fr": "Vous avez un style\nvraiment remarquable{05}{05}{05}"
+  },
+  {
+   "i": 258,
+   "src": "8a9a078a",
+   "fr": "Ça vous va si bien{05}{05}{05}"
+  },
+  {
+   "i": 259,
+   "src": "00a29f5a",
+   "fr": "Il n'y a que vous pour porter\nça. Peu y arrivent{05}{05}{05}"
+  },
+  {
+   "i": 260,
+   "src": "08ec87d7",
+   "fr": "Votre goût le\nfait briller{05}{05}{05}"
+  },
+  {
+   "i": 261,
+   "src": "54c55d18",
+   "fr": "Ça vous va bien{05}{05}{05}"
+  },
+  {
+   "i": 262,
+   "src": "9f734a22",
+   "fr": "Une pièce pas facile, mais\nelle vous va très bien.{05}{05}{05}"
+  },
+  {
+   "i": 263,
+   "src": "34f497b6",
+   "fr": "Votre goût fin\nle met en valeur{05}{05}{05}"
+  },
+  {
+   "i": 264,
+   "src": "311482ca",
+   "fr": "Vous êtes absolument superbe.{05}{05}{05}"
+  },
+  {
+   "i": 265,
+   "src": "3e9739b6",
+   "fr": "Avec votre silhouette,\nvous le portez à merveille.{05}{05}{05}"
+  },
+  {
+   "i": 266,
+   "src": "079286f1",
+   "fr": "Votre bon goût\nse voit vraiment.{05}{05}{05}"
+  },
+  {
+   "i": 267,
+   "src": "5485b0c3",
+   "fr": "Sur vous, c'est magnifique.{05}{05}{05}"
+  },
+  {
+   "i": 268,
+   "src": "7acc9c3f",
+   "fr": "Avec votre belle silhouette,\nvous le portez à la perfection !{05}{05}{05}"
+  },
+  {
+   "i": 269,
+   "src": "e9d51a67",
+   "fr": "Avec votre goût, vous êtes\nencore plus éblouissante !{05}{05}{05}"
+  },
+  {
+   "i": 270,
+   "src": "04177e2f",
+   "fr": "Ça vient tout\njuste d'arriver !{05}{05}{05}"
+  },
+  {
+   "i": 271,
+   "src": "5d8d8802",
+   "fr": "C'est une\nvraie affaire !{05}{05}{05}"
+  },
+  {
+   "i": 272,
+   "src": "786e8f8e",
+   "fr": "Ça durera des années{05}{05}{05}"
+  },
+  {
+   "i": 273,
+   "src": "51fc7e42",
+   "fr": "Ça vient\nd'arriver !{05}{05}{05}"
+  },
+  {
+   "i": 274,
+   "src": "05eb7e3f",
+   "fr": "C'est une\nvraie affaire !{05}{05}{05}"
+  },
+  {
+   "i": 275,
+   "src": "1d0f33bc",
+   "fr": "Vous le garderez longtemps{05}{05}{05}"
+  },
+  {
+   "i": 276,
+   "src": "37205e71",
+   "fr": "Ceci vient\nd'arriver !{05}{05}{05}"
+  },
+  {
+   "i": 277,
+   "src": "05f6d34b",
+   "fr": "C'est une\nbelle affaire !{05}{05}{05}"
+  },
+  {
+   "i": 278,
+   "src": "0c9fd8cc",
+   "fr": "C'est une pièce\nqui durera.{05}{05}{05}"
+  },
+  {
+   "i": 279,
+   "src": "a7809057",
+   "fr": "Cette pièce est arrivée\nl'autre jour !{05}{05}{05}"
+  },
+  {
+   "i": 280,
+   "src": "e12e0c9e",
+   "fr": "Celle-ci est une vraie\naffaire !{05}{05}{05}"
+  },
+  {
+   "i": 281,
+   "src": "9287a7f5",
+   "fr": "Vous le garderez très\nlongtemps !{05}{05}{05}"
+  },
+  {
+   "i": 282,
+   "src": "aa54d862",
+   "fr": "Je cherche autre chose{05}{05}{05}"
+  },
+  {
+   "i": 283,
+   "src": "5be4044c",
+   "fr": "J'ai d'autres idées aussi !{05}{05}{05}"
+  },
+  {
+   "i": 284,
+   "src": "d8348710",
+   "fr": "J'ai d'autres pièces\nqui vous iront !{05}{05}{05}"
+  },
+  {
+   "i": 285,
+   "src": "48f6922f",
+   "fr": "Je vous trouve autre chose{05}{05}{05}"
+  },
+  {
+   "i": 286,
+   "src": "b89590ca",
+   "fr": "J'ai d'autres idées aussi !{05}{05}{05}"
+  },
+  {
+   "i": 287,
+   "src": "7c1c49a6",
+   "fr": "J'ai d'autres pièces\nqui vous iront !{05}{05}{05}"
+  },
+  {
+   "i": 288,
+   "src": "709ec9de",
+   "fr": "Je vous cherche autre\nchose, un instant{05}{05}{05}"
+  },
+  {
+   "i": 289,
+   "src": "c16d08ae",
+   "fr": "J'ai d'autres idées\npour vous{05}{05}{05}"
+  },
+  {
+   "i": 290,
+   "src": "e0ec5f81",
+   "fr": "J'ai d'autres pièces\nqui vous iraient{05}{05}{05}"
+  },
+  {
+   "i": 291,
+   "src": "6341c561",
+   "fr": "Je cherche autre chose,\nune seconde{05}{05}{05}"
+  },
+  {
+   "i": 292,
+   "src": "7ff356e0",
+   "fr": "J'ai d'autres idées\npour vous{05}{05}{05}"
+  },
+  {
+   "i": 293,
+   "src": "e27a65dc",
+   "fr": "J'ai d'autres pièces\nqui vous iraient{05}{05}{05}"
+  },
+  {
+   "i": 294,
+   "src": "b4ddfb3a",
+   "fr": "Hmm...\nBon, je vais\npeut-être essayer{05}{05}{05}"
+  },
+  {
+   "i": 295,
+   "src": "ac085156",
+   "fr": "Hmm...\nJe peux d'abord\nl'essayer ?{05}{05}{05}"
+  },
+  {
+   "i": 296,
+   "src": "2402ba2b",
+   "fr": "Hmm... je vais peut-être essayer.{05}{05}{05}"
+  },
+  {
+   "i": 297,
+   "src": "30f2189c",
+   "fr": "Hmm...\nJe l'essaie{05}{05}{05}"
+  },
+  {
+   "i": 298,
+   "src": "1a8b2fa2",
+   "fr": "Hmm...\nJe peux\nl'essayer ?{05}{05}{05}"
+  },
+  {
+   "i": 299,
+   "src": "9ab2d48b",
+   "fr": "Hmm...\nJe peux l'essayer avant\nde me décider ?{05}{05}{05}"
+  },
+  {
+   "i": 300,
+   "src": "1d034c4b",
+   "fr": "Hmm, ouais...\nJe peux l'essayer ?{05}{05}{05}"
+  },
+  {
+   "i": 301,
+   "src": "e214aead",
+   "fr": "Arf...\nJe l'essaie ?{05}{05}{05}"
+  },
+  {
+   "i": 302,
+   "src": "c3a0864c",
+   "fr": "Hmm, bon,\nje l'essaie d'abord{05}{05}{05}"
+  },
+  {
+   "i": 303,
+   "src": "7b380461",
+   "fr": "C'est vrai...\nJe vais l'essayer{05}{05}{05}"
+  },
+  {
+   "i": 304,
+   "src": "cd791643",
+   "fr": "Sympa !\nJe peux l'essayer ?{05}{05}{05}"
+  },
+  {
+   "i": 305,
+   "src": "1adbc1c8",
+   "fr": "Superbe !\nJ'adore trop\nJe peux l'essayer ?{05}{05}{05}"
+  },
+  {
+   "i": 306,
+   "src": "ab75398c",
+   "fr": "Sympa !\nJ'essaie{05}{05}{05}"
+  },
+  {
+   "i": 307,
+   "src": "c0889e14",
+   "fr": "Très bien.\nLa cabine ?{05}{05}{05}"
+  },
+  {
+   "i": 308,
+   "src": "dc283d8a",
+   "fr": "Celui-là ! Il est génial !\nJe l'essaie !{05}{05}{05}"
+  },
+  {
+   "i": 309,
+   "src": "ab185624",
+   "fr": "C'est encore mieux que prévu...\nPuis-je l'essayer... ?{05}{05}{05}"
+  },
+  {
+   "i": 310,
+   "src": "0fec51ff",
+   "fr": "Celui-là ! C'est lui !\nVous êtes la meilleure\nJe l'essaie !{05}{05}{05}"
+  },
+  {
+   "i": 311,
+   "src": "64a0d002",
+   "fr": "C'est génial !\nJe l'essaie\ntout de suite !{05}{05}{05}"
+  },
+  {
+   "i": 312,
+   "src": "b6e3bfe9",
+   "fr": "Trop mignon !\nJe l'essaie !{05}{05}{05}"
+  },
+  {
+   "i": 313,
+   "src": "3ec15f87",
+   "fr": "C'est trop bien !\nD'abord, on essaie !{05}{05}{05}"
+  },
+  {
+   "i": 314,
+   "src": "f9fb4d03",
+   "fr": "{01}S{02}e3Je prends ça{05}{05}{05}Je passe en caisse{05}{05}{05}J'adore{05}{05}{05}"
+  },
+  {
+   "i": 315,
+   "src": "c30f03cd",
+   "fr": "{01}S{02}e3Je prends ça{05}{05}{05}Héhé, j'adore\nJe peux payer ?{05}{05}{05}Waouh, quel joli\nchoix. Merci{05}{05}{05}"
+  },
+  {
+   "i": 316,
+   "src": "b8f1341f",
+   "fr": "{01}S{02}e3Je veux ça{05}{05}{05}Oui, c'est le bon{05}{05}{05}Il me plaît\nJe le prends{05}{05}{05}"
+  },
+  {
+   "i": 317,
+   "src": "ff62b665",
+   "fr": "{01}S{02}e3Je prends celui-ci\nVous l'emballez ?{05}{05}{05}J'ai trouvé ce qu'il\nme fallait{05}{05}{05}Un super achat{05}{05}{05}"
+  },
+  {
+   "i": 318,
+   "src": "25b737b1",
+   "fr": "{01}S{02}e3J'achète ça !{05}{05}{05}La plus belle pièce\nque j'aie vue... !{05}{05}{05}Si joli !\nJe le prends{05}{05}{05}"
+  },
+  {
+   "i": 319,
+   "src": "c3025821",
+   "fr": "{01}S{02}e3Je prends ceci, s'il vous plaît...{05}{05}{05}Si\njoli...{05}{05}{05}J'en prendrai soin{05}{05}{05}"
+  },
+  {
+   "i": 320,
+   "src": "a3605666",
+   "fr": "{01}S{02}e3Je prends celui-là !{05}{05}{05}C'est du bon, patronne !\nSuper choix !{05}{05}{05}Coup de foudre !{05}{05}{05}"
+  },
+  {
+   "i": 321,
+   "src": "3438e20c",
+   "fr": "{01}S{02}e3Je le prends !{05}{05}{05}Il me le faut !{05}{05}{05}L'addition !{05}{05}{05}"
+  },
+  {
+   "i": 322,
+   "src": "428180e6",
+   "fr": "{01}S{02}e3Je le veux trop !{05}{05}{05}J'adore !\nJe peux payer{05}{05}{05}C'est trop mignon !{05}{05}{05}"
+  },
+  {
+   "i": 323,
+   "src": "058b22a1",
+   "fr": "{01}S{02}e3Je le veux à fond{05}{05}{05}Il est parfait pour moi !{05}{05}{05}J'en reviens pas que\nvous l'ayez trouvé pour moi !{05}{05}{05}"
+  },
+  {
+   "i": 324,
+   "src": "a1121134",
+   "fr": "J'adore, merci !\nJe peux en voir\nd'autres ?{05}{05}{05}"
+  },
+  {
+   "i": 325,
+   "src": "a1121134",
+   "fr": "J'adore, merci !\nJe peux en voir\nd'autres ?{05}{05}{05}"
+  },
+  {
+   "i": 326,
+   "src": "a1121134",
+   "fr": "J'adore, merci !\nJe peux en voir\nd'autres ?{05}{05}{05}"
+  },
+  {
+   "i": 327,
+   "src": "9150dda6",
+   "fr": "C'est le top !\nAutre chose ?\nJ'achète beaucoup !{05}{05}{05}"
+  },
+  {
+   "i": 328,
+   "src": "9150dda6",
+   "fr": "C'est le top !\nAutre chose ?\nJ'achète beaucoup !{05}{05}{05}"
+  },
+  {
+   "i": 329,
+   "src": "9150dda6",
+   "fr": "C'est le top !\nAutre chose ?\nJ'achète beaucoup !{05}{05}{05}"
+  },
+  {
+   "i": 330,
+   "src": "cb06040c",
+   "fr": "C'est trop mignon !\nQuelle chance, montrez\nm'en encore !{05}{05}{05}"
+  },
+  {
+   "i": 331,
+   "src": "cb06040c",
+   "fr": "C'est trop mignon !\nQuelle chance, montrez\nm'en encore !{05}{05}{05}"
+  },
+  {
+   "i": 332,
+   "src": "cb06040c",
+   "fr": "C'est trop mignon !\nQuelle chance, montrez\nm'en encore !{05}{05}{05}"
+  },
+  {
+   "i": 333,
+   "src": "cb06040c",
+   "fr": "C'est trop mignon !\nQuelle chance, montrez\nm'en encore !{05}{05}{05}"
+  },
+  {
+   "i": 334,
+   "src": "6da4cc82",
+   "fr": "Je préfère\nréfléchir seule.\nJe file{05}{05}{05}"
+  },
+  {
+   "i": 335,
+   "src": "23b7cda2",
+   "fr": "Je regarde juste...\nPardon{05}{05}{05}"
+  },
+  {
+   "i": 336,
+   "src": "f01eb863",
+   "fr": "À vous de voir.\nJe file...{05}{05}{05}"
+  },
+  {
+   "i": 337,
+   "src": "f874736b",
+   "fr": "Ça ne vous gêne pas ?\nJ'y vais alors{05}{05}{05}"
+  },
+  {
+   "i": 338,
+   "src": "052c59c1",
+   "fr": "Je regarde.\nLaissez-moi.\nJe m'en vais...{05}{05}{05}"
+  },
+  {
+   "i": 339,
+   "src": "61124af2",
+   "fr": "Hii... P-pardon\nExcusez-moi... ! {05}{05}{05}"
+  },
+  {
+   "i": 340,
+   "src": "b40d561c",
+   "fr": "Q-quoi, moi ?\nJe regarde juste !\nJ'y vais !{05}{05}{05}"
+  },
+  {
+   "i": 341,
+   "src": "80e41566",
+   "fr": "Bof...\nLaissez-moi donc !\nPfff, je rentre{05}{05}{05}"
+  },
+  {
+   "i": 342,
+   "src": "a3c5b327",
+   "fr": "Oh, allons...\nJe voulais flâner...\nJe m'en vais !{05}{05}{05}"
+  },
+  {
+   "i": 343,
+   "src": "92ed8716",
+   "fr": "...Laissez tomber.\nÇa m'a coupé l'envie.\nJe rentre{05}{05}{05}"
+  },
+  {
+   "i": 344,
+   "src": "470cd1da",
+   "fr": "Je vais passer\npour aujourd'hui. La\nprochaine, promis ?{05}{05}{05}"
+  },
+  {
+   "i": 345,
+   "src": "7ccb4a8d",
+   "fr": "Je crois qu'il vaut mieux\nque je passe. Une autre\nfois, merci{05}{05}{05}"
+  },
+  {
+   "i": 346,
+   "src": "9da21562",
+   "fr": "Laissez.\nSalut{05}{05}{05}"
+  },
+  {
+   "i": 347,
+   "src": "06ed6bef",
+   "fr": "Ça suffit.\nPardon.{05}{05}{05}"
+  },
+  {
+   "i": 348,
+   "src": "2159fa6a",
+   "fr": "Hmm, ça ira.\nRefaites du stock\npour la suite !{05}{05}{05}"
+  },
+  {
+   "i": 349,
+   "src": "70db4348",
+   "fr": "Désolée...\nC'est tout{05}{05}{05}"
+  },
+  {
+   "i": 350,
+   "src": "4e0fef12",
+   "fr": "Vous vous êtes donné du mal...\nmais je pars.\nDésolée{05}{05}{05}"
+  },
+  {
+   "i": 351,
+   "src": "133fdb84",
+   "fr": "Disons non pour\naujourd'hui !\nSalut !{05}{05}{05}"
+  },
+  {
+   "i": 352,
+   "src": "9d3e4344",
+   "fr": "Pff... je rentre{05}{05}{05}"
+  },
+  {
+   "i": 353,
+   "src": "cb8aa998",
+   "fr": "Assez.\nJ'y vais{05}{05}{05}"
+  },
+  {
+   "i": 354,
+   "src": "1e974799",
+   "fr": "Dites, on raconte que cette\nboutique va très mal.\nC'est vrai ?{05}{05}{05}"
+  },
+  {
+   "i": 355,
+   "src": "f95db86e",
+   "fr": "Une rumeur dit qu'on vend\ndu vieux stock ici...\nSi c'est vrai, quelle honte{05}{05}{05}"
+  },
+  {
+   "i": 356,
+   "src": "2354ff91",
+   "fr": "On fait reprendre les invendus\naux marques en cassant les\nprix ? C'est vrai ?{05}{05}{05}"
+  },
+  {
+   "i": 357,
+   "src": "7c25a98e",
+   "fr": "On dit du mal des dépenses\nde la gérante.\nC'est impardonnable !{05}{05}{05}"
+  },
+  {
+   "i": 358,
+   "src": "417820eb",
+   "fr": "La boutique a mauvaise presse.\nJe n'en dirai pas plus, mais...\nje n'ai plus envie d'acheter...{05}{05}{05}"
+  },
+  {
+   "i": 359,
+   "src": "cb385738",
+   "fr": "Je vais rentrer.\nCes rumeurs...\nP... pardon{05}{05}{05}"
+  },
+  {
+   "i": 360,
+   "src": "98642a2c",
+   "fr": "Gérante ! Vous rachèteriez\ndes retours à bas prix pour\nles revendre ! Pas bien !{05}{05}{05}"
+  },
+  {
+   "i": 361,
+   "src": "96e9b667",
+   "fr": "Vous revendriez du stock de\nl'an passé racheté pour\nrien ? C'est vraiment bas...{05}{05}{05}"
+  },
+  {
+   "i": 362,
+   "src": "e3c843fb",
+   "fr": "Il paraît que vous vendez des\ncontrefaçons. C'est vrai ?\nCeci en est peut-être une...{05}{05}{05}"
+  },
+  {
+   "i": 363,
+   "src": "d2bb0237",
+   "fr": "J'ai eu de mauvais échos.\nGérante, arrêtez ça !\nSinon, elles partiront !{05}{05}{05}"
+  },
+  {
+   "i": 364,
+   "src": "03a4c1bf",
+   "fr": "Rien de ce qu'elle veut ici.\nLaissons-la partir et\nréapprovisionnons après.{05}{05}{05}"
+  },
+  {
+   "i": 365,
+   "src": "30f7948e",
+   "fr": "Avec assez de charme, même\nles clientes difficiles\nvous écoutent.{05}{05}{05}"
+  },
+  {
+   "i": 366,
+   "src": "8d9deccb",
+   "fr": "{01}S{02}e3La tenue du mannequin est ravissante\nJe prends tout{05}{05}{05}La tenue du mannequin\na tellement de goût\nJe peux tout avoir ?{05}{05}{05}Tout ce que porte ce\nmannequin est si joli\nJe peux tout avoir ?{05}{05}{05}"
+  },
+  {
+   "i": 367,
+   "src": "c9f2f385",
+   "fr": "{01}S{02}e3Ce mannequin est superbe\nJe peux tout avoir ?{05}{05}{05}Coup de foudre\nau premier regard\nJe prends tout !{05}{05}{05}La tenue de ce mannequin\nest si stylée\nJe peux tout avoir ?{05}{05}{05}"
+  },
+  {
+   "i": 368,
+   "src": "3b82dd7e",
+   "fr": "{01}S{02}e3Joli mannequin !\nTout ça ?{05}{05}{05}Quel goût !\nJe veux tout{05}{05}{05}J'adore ce look !\nVous emballez tout ?{05}{05}{05}"
+  },
+  {
+   "i": 369,
+   "src": "b636010b",
+   "fr": "{01}S{02}e3Les habits de ce mannequin m'ont tout à fait\nséduite. Vous m'emballez tout ?{05}{05}{05}La tenue du\nmannequin est tout simplement superbe... Je crois\nque je prends tout.{05}{05}{05}Ces habits du mannequin\nm'iraient à merveille. Vous pouvez tout emballer ?{05}{05}{05}"
+  },
+  {
+   "i": 370,
+   "src": "1a1b09b4",
+   "fr": "{01}S{02}e3J'adore la tenue du mannequin ! Je la veux en\nentier{05}{05}{05}Ce mannequin est ravissant ! J'achète tout\nl'ensemble{05}{05}{05}Il est superbe, ce mannequin ! Maintenant\nje veux tout ! Je peux payer ?{05}{05}{05}"
+  },
+  {
+   "i": 371,
+   "src": "78a7a443",
+   "fr": "{01}S{02}e3C'est si joli...\nJe veux tout...{05}{05}{05}Est-ce que ça\nm'irait... ?\nTout, s'il vous plaît{05}{05}{05}Je veux copier\nce look...\nJe peux tout avoir ?{05}{05}{05}"
+  },
+  {
+   "i": 372,
+   "src": "2d760399",
+   "fr": "{01}S{02}e3Tenue géniale !\nJe prends tout !{05}{05}{05}Ce look m'a\neue !\nJe veux tout !{05}{05}{05}Ce mannequin\nest top !\nJe prends tout !{05}{05}{05}"
+  },
+  {
+   "i": 373,
+   "src": "5cab6a38",
+   "fr": "{01}S{02}e3Les habits du mannequin sont\ntrop cool ! Je les veux tous !{05}{05}{05}La tenue de ce mannequin\na vraiment un goût fou !\nJe veux tout !{05}{05}{05}C'est vous qui avez habillé\nle mannequin ? Trop cool !\nJ'achète tout !{05}{05}{05}"
+  },
+  {
+   "i": 374,
+   "src": "4185f916",
+   "fr": "{01}S{02}e3Trooop mignon !\nEmballez tout, stp{05}{05}{05}Je veux porter\ncette tenue !\nEmballez tout !{05}{05}{05}Cette tenue est\ntrooop jolie !\nJe peux tout avoir ?{05}{05}{05}"
+  },
+  {
+   "i": 375,
+   "src": "c0493079",
+   "fr": "{01}S{02}e3Ces habits du mannequin déchirent.\nJe peux tout avoir ?{05}{05}{05}La tenue de ce mannequin est\ngéniale ! Je veux tout !{05}{05}{05}J'adore vraiment les\nhabits du mannequin !\nVous emballez tout ?{05}{05}{05}"
+  },
+  {
+   "i": 376,
+   "src": "a6ea0ee5",
+   "fr": "Vos habits sont jolis.\nIls sont à mon goût.\nPuis-je tout prendre ?{05}{05}{05}"
+  },
+  {
+   "i": 377,
+   "src": "78731e11",
+   "fr": "J'aimerais beaucoup\nce que vous portez.\nC'est possible ?{05}{05}{05}"
+  },
+  {
+   "i": 378,
+   "src": "2c9e0eaf",
+   "fr": "Jolie tenue !\nJe la veux{05}{05}{05}"
+  },
+  {
+   "i": 379,
+   "src": "35379a77",
+   "fr": "La tenue que vous portez\nest vraiment ravissante.\nPuis-je l'avoir ?{05}{05}{05}"
+  },
+  {
+   "i": 380,
+   "src": "cdf397bd",
+   "fr": "Vous avez encore ce que porte\nla gérante ? Je le veux !{05}{05}{05}"
+  },
+  {
+   "i": 381,
+   "src": "f898db77",
+   "fr": "Oh... votre tenue\nest ravissante...\nJe la voudrais...{05}{05}{05}"
+  },
+  {
+   "i": 382,
+   "src": "98417947",
+   "fr": "Je voudrais ce que porte la\ngérante... c'est possible ?{05}{05}{05}"
+  },
+  {
+   "i": 383,
+   "src": "553fbb63",
+   "fr": "La tenue de la gérante est\nsi cool ! Vous l'avez ?\nDonnez-la-moi !{05}{05}{05}"
+  },
+  {
+   "i": 384,
+   "src": "d30a689b",
+   "fr": "La tenue de la\ngérante, trop\nmignonne ! Je veux{05}{05}{05}"
+  },
+  {
+   "i": 385,
+   "src": "8e4bf08c",
+   "fr": "Jolie tenue !\nJe la veux !{05}{05}{05}"
+  },
+  {
+   "i": 386,
+   "src": "1311b72f",
+   "fr": "Glisse l'icône de l'article\nvoulu par la cliente sur sa\nsilhouette pour le vendre{05}{05}{05}"
+  },
+  {
+   "i": 387,
+   "src": "3c815f32",
+   "fr": "Ce n'est pas ce qu'elle veut.{05}{05}{05}"
+  },
+  {
+   "i": 388,
+   "src": "3147fc4d",
+   "fr": "Le temps restant est en haut\nà gauche de l'écran du bas.\nÀ 0, la journée se termine.{05}{05}{05}"
+  },
+  {
+   "i": 389,
+   "src": "efc834a7",
+   "fr": "Touche la bulle \"...\".\nElle indique ce que la\ncliente recherche.{05}{05}{05}"
+  },
+  {
+   "i": 390,
+   "src": "065f902f",
+   "fr": "Une cliente sait\nce qu'elle veut.{05}{05}{05}"
+  },
+  {
+   "i": 391,
+   "src": "e8f141be",
+   "fr": "Retiens ses envies\net propose-les-lui{05}{05}{05}"
+  },
+  {
+   "i": 392,
+   "src": "6302a5ee",
+   "fr": "Réserve\nÉtiquette factice.{05}{05}{05}"
+  },
+  {
+   "i": 393,
+   "src": "bd5efe66",
+   "fr": "Touche la bulle de la cliente\npour entendre ses autres envies{05}{05}{05}"
+  },
+  {
+   "i": 394,
+   "src": "f4735616",
+   "fr": "La silhouette rose est une\ncliente spéciale.\nNe la rate pas !{05}{05}{05}"
+  },
+  {
+   "i": 395,
+   "src": "49ce2da9",
+   "fr": "Touche la bulle \"!\" pour\nparler à la cliente{05}{05}{05}"
+  },
+  {
+   "i": 396,
+   "src": "2661f837",
+   "fr": "Touche la bulle \"Mannequin\"\npour parler à une cliente qui\naime sa tenue{05}{05}{05}"
+  },
+  {
+   "i": 397,
+   "src": "39685e05",
+   "fr": "Une vente réussie rallonge\nta journée.\nDe quoi vendre plus !{05}{05}{05}"
+  },
+  {
+   "i": 398,
+   "src": "28e54610",
+   "fr": "Aucune robe en stock.\nTu pourras en avoir\nà partir du niveau 2 !{05}{05}{05}"
+  },
+  {
+   "i": 399,
+   "src": "8bf88386",
+   "fr": "Consulte \"Infos clientes\"\npour connaître leurs goûts{05}{05}{05}"
+  },
+  {
+   "i": 400,
+   "src": "2c357a0c",
+   "fr": "Tu vois le style, les couleurs\net les atouts d'une marque aimée{05}{05}{05}"
+  },
+  {
+   "i": 401,
+   "src": "9e5e7b99",
+   "fr": "{01}S{02}e3Quel choix...{05}{05}{05}J'aime cette boutique...{05}{05}{05}Si joli...{05}{05}{05}"
+  },
+  {
+   "i": 402,
+   "src": "f4f9551d",
+   "fr": "{01}S{02}e3Tout est si joli ici...{05}{05}{05}Cette boutique...\nJ'y trouverais des merveilles.{05}{05}{05}J'adore les\nboutiques avec cette ambiance...{05}{05}{05}"
+  },
+  {
+   "i": 403,
+   "src": "a75bc79f",
+   "fr": "{01}S{02}e3Hmph... jolie boutique{05}{05}{05}Oh, cet endroit\na une belle ambiance{05}{05}{05}Leur choix est tout\nà fait mon genre{05}{05}{05}"
+  },
+  {
+   "i": 404,
+   "src": "2ac681d2",
+   "fr": "{01}S{02}e3Oh là, je crois qu'il y a des pièces\ndignes de moi...{05}{05}{05}Eh bien, tout est\nravissant...{05}{05}{05}Tant de choses me plaisent, je\nvais avoir du mal...{05}{05}{05}"
+  },
+  {
+   "i": 405,
+   "src": "45bb4e77",
+   "fr": "{01}S{02}e3Tout me plaît !{05}{05}{05}J'adore l'ambiance\nde cette boutique{05}{05}{05}Quelle boutique !\nDur de choisir...{05}{05}{05}"
+  },
+  {
+   "i": 406,
+   "src": "2c2edb0c",
+   "fr": "{01}S{02}e3Jolie boutique... Je n'arrive pas à choisir...{05}{05}{05}Quelle ambiance...{05}{05}{05}C'est très\njoli...{05}{05}{05}Tant de belles choses... Q-que faire...{05}{05}{05}"
+  },
+  {
+   "i": 407,
+   "src": "d4476eb2",
+   "fr": "{01}S{02}e3Je vais sûrement trouver un coup de cœur dans cette\nboutique !{05}{05}{05}Que des habits que j'adore !{05}{05}{05}Waouh, le choix de cette\nboutique est tout à fait mon style !{05}{05}{05}"
+  },
+  {
+   "i": 408,
+   "src": "6c2f30d4",
+   "fr": "{01}S{02}e3Oh, tout est trop beau ! Cette boutique,\nc'est mon style !{05}{05}{05}Que de belles pièces au\nmême endroit{05}{05}{05}La gérante a un goût\nincroyable ! Elle me comprend !{05}{05}{05}"
+  },
+  {
+   "i": 409,
+   "src": "567f8a3a",
+   "fr": "{01}S{02}e3Waouh... tout est si mignon, j'ai envie de\ntout essayer{05}{05}{05}Waouh, je resterais des heures dans\ncette boutique{05}{05}{05}Je crois que je vais avoir plein\nde coups de cœur ici...{05}{05}{05}"
+  },
+  {
+   "i": 410,
+   "src": "9cea5d06",
+   "fr": "{01}S{02}e3Quelle sélection...{05}{05}{05}Super boutique !\nPile mon style{05}{05}{05}Tout est bien !\nDur de choisir !{05}{05}{05}"
+  }
+ ]
+}

@@ -1,0 +1,235 @@
+{
+ "file": "msgsec132.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "f460223d",
+   "fr": "Tutoriel_Carte, 1re fois{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "a31e77a9",
+   "fr": "Essaie {1B}C9Showcase{1B}C6{1B}h0268 pour\nacheter tes propres habits,\nrien que pour toi.{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "3ebf8cea",
+   "fr": "Touche 2 fois un\nlieu pour y aller.{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "b502454b",
+   "fr": "Tutoriel_Tours de jeu{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "7f487287",
+   "fr": "Hé, %s\nTes débuts comme\n{1B}C9Gérante{1B}C1{1B}h0005 ?{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "ab881b32",
+   "fr": "Tu bosses, tu étudies et tu\nprends soin de toi, quelle\nfonceuse.{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "bfb897b7",
+   "fr": "Merveilleux !\n{1B}C9Fabulous{1B}C1{1B}h0006 !{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "45f82bc3",
+   "fr": "Dès le mois prochain, donne\ntout à l'{1B}C9Académie de mode{1B}C1{1B}h0018.{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "6ce5d34b",
+   "fr": "Arisa a fait l'{1B}C9Académie{1B}C1{1B}h0001 aussi.\nSers-t'en et tu grandiras comme\n{1B}C9Gérante{1B}C1{1B}h0005.{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "da3d6b44",
+   "fr": "En temps libre, entrer dans un\nlieu coûte 1 point d'action.{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "03a99088",
+   "fr": "4 points, mois suivant.{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "97b75013",
+   "fr": "Oh, il y a un joli café\nprès de la plage.\nTu y es allée ?{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "9121bf13",
+   "fr": "Allons\nau café.{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "bdfcda29",
+   "fr": "Rentrée{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "869e99fb",
+   "fr": "Aujourd'hui, rentrée à\nl'{1B}C9Académie{1B}C6{1B}h0001 ! Allons-y.{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "218ec4b3",
+   "fr": "Parc{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "2449a345",
+   "fr": "E-mail reçu{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "33f7db32",
+   "fr": "Objet : coucou :){05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "7308be6a",
+   "fr": "\"Patronne, et si vous alliez\nau parc un de ces jours\npour vous ressourcer ?\"{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "7ae2180f",
+   "fr": "Quand une belle rencontre\napproche, une initiale\ns'affiche sur le lieu.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "e50f26da",
+   "fr": "Boutique PT{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "1b31a563",
+   "fr": "Quand les boutiques\nbrillent, vas-y\nvendre.{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "20cb4c09",
+   "fr": "Boutique forcée_Akira non vu{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "2449a345",
+   "fr": "E-mail reçu{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "6e857897",
+   "fr": "Objet : patronne !!{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "0043989c",
+   "fr": "\"Je suis débordée...\nTu pourrais passer à\nla boutique ?\"{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "30761e8c",
+   "fr": "Va à la boutique.{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "b79fcb07",
+   "fr": "Académie forcée_Leo1 pas encore{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "2449a345",
+   "fr": "E-mail reçu{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "80b9e1fa",
+   "fr": "Objet : tu te souviens ?{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "35c36663",
+   "fr": "\"C'est Naomi, du cours.\nTu ne viens jamais,\ntout va bien ?\"{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "54b3d9e4",
+   "fr": "\"Les examens sont en juillet,\ntu es mal partie !\"{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "41b58b37",
+   "fr": "Allons à l'{1B}C9Académie{1B}C6{1B}h0001{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "d1aa4873",
+   "fr": "Avant le dîner{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "2235da34",
+   "fr": "Invitation de Jin{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "896172d1",
+   "fr": "Jin te convoque{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "40480027",
+   "fr": "Merci{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "a49e21b4",
+   "fr": "Vrai soutien{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "24f1b62b",
+   "fr": "Billet Mode Festa{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "306cb137",
+   "fr": "Robe motif hamanasu{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "0a18eb69",
+   "fr": "Inquiétude{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "ca441afb",
+   "fr": "Retrouvailles{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "49f84368",
+   "fr": "Yves te convoque{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "ba3ed0d5",
+   "fr": "Billet{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "67262473",
+   "fr": "Yves parti, à partir du ch.3{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "5acc0fa9",
+   "fr": "Clinique Hori{05}{05}{05}"
+  }
+ ]
+}

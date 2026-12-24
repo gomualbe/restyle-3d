@@ -1,0 +1,149 @@
+{
+ "file": "MailData.bin",
+ "fields": [
+  {
+   "off": 4,
+   "len": 32,
+   "src": "71837fae",
+   "es": "¿Mucho trabajo?"
+  },
+  {
+   "off": 36,
+   "len": 256,
+   "src": "e8b49faf",
+   "es": "¿Estás trabajando mucho?\nNo te esfuerces\ndemasiado,\no tu cuerpo no\naguantará.\n"
+  },
+  {
+   "off": 296,
+   "len": 32,
+   "src": "14c7c16b",
+   "es": "Tutorial 0"
+  },
+  {
+   "off": 328,
+   "len": 256,
+   "src": "a4ce9454",
+   "es": "Tutorial 0\n\nQuizá el primer día\nllegue un correo\ncon un tutorial"
+  },
+  {
+   "off": 588,
+   "len": 32,
+   "src": "094faed6",
+   "es": "Tutorial 1"
+  },
+  {
+   "off": 620,
+   "len": 256,
+   "src": "8b2241d0",
+   "es": "¿Ya te has\nacostumbrado\nal juego?\n\n(o)/"
+  },
+  {
+   "off": 880,
+   "len": 32,
+   "src": "805e9baf",
+   "es": "La tienda"
+  },
+  {
+   "off": 912,
+   "len": 256,
+   "src": "e434e151",
+   "es": "Visita la tienda y\n\npodrás hacer la fase\nde atención entre\nsemana\ny la de ventas\n¡el fin de semana!"
+  },
+  {
+   "off": 1172,
+   "len": 32,
+   "src": "767f2261",
+   "es": "Aviso rebajas 3"
+  },
+  {
+   "off": 1204,
+   "len": 256,
+   "src": "8e6e409e",
+   "es": "Hay rebajas 3"
+  },
+  {
+   "off": 1464,
+   "len": 32,
+   "src": "2367ec94",
+   "es": "Aviso rebajas 4"
+  },
+  {
+   "off": 1496,
+   "len": 256,
+   "src": "fc3251a5",
+   "es": "Hay rebajas 4"
+  },
+  {
+   "off": 2924,
+   "len": 32,
+   "src": "71837fae",
+   "es": "¿Mucho trabajo?"
+  },
+  {
+   "off": 2956,
+   "len": 256,
+   "src": "e8b49faf",
+   "es": "¿Estás trabajando mucho?\nNo te esfuerces\ndemasiado,\no tu cuerpo no\naguantará.\n"
+  },
+  {
+   "off": 3216,
+   "len": 32,
+   "src": "8f15301b",
+   "es": "Rebajas"
+  },
+  {
+   "off": 3248,
+   "len": 256,
+   "src": "7394f254",
+   "es": "Parece que hay rebajas"
+  },
+  {
+   "off": 5844,
+   "len": 32,
+   "src": "2f31967c",
+   "es": "Aviso de rebajas"
+  },
+  {
+   "off": 5876,
+   "len": 256,
+   "src": "3313f6d9",
+   "es": "Hay rebajas"
+  },
+  {
+   "off": 8764,
+   "len": 32,
+   "src": "2f31967c",
+   "es": "Aviso de rebajas"
+  },
+  {
+   "off": 8796,
+   "len": 256,
+   "src": "3313f6d9",
+   "es": "Hay rebajas"
+  },
+  {
+   "off": 11684,
+   "len": 32,
+   "src": "2f31967c",
+   "es": "Aviso de rebajas"
+  },
+  {
+   "off": 11716,
+   "len": 256,
+   "src": "3313f6d9",
+   "es": "Hay rebajas"
+  },
+  {
+   "off": 14604,
+   "len": 32,
+   "src": "2f31967c",
+   "es": "Aviso de rebajas"
+  },
+  {
+   "off": 14636,
+   "len": 256,
+   "src": "3313f6d9",
+   "es": "Hay rebajas"
+  }
+ ]
+}

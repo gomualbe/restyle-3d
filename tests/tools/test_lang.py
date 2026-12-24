@@ -16,6 +16,41 @@ def test_load_gives_any_language_under_en(tmp_path):
     assert lang.load(p) == {"strings": [{"i": 0, "en": "Sì", "tails": [{"at": 1, "en": "ì"}]}, {"i": 1, "en": "Yes"}]}
 
 
+@pytest.fixture(autouse=True)
+def italian():
+    """The language in use is set once per build: every test starts, and leaves, with Italian."""
+    lang.use("it")
+    yield
+    lang.use("it")
+
+
+@pytest.mark.parametrize("code, text, cells", [
+    ("de", "Schöne Grüße, Äpfel", 19), ("es", "¿Qué tal, señora? ¡Bien!", 24),
+    ("fr", "Ça va, Noël ? Où ça, cœur", 26), ("pt", "Você não vê: ação, avó", 22)])
+def test_every_language_is_plain_ascii_in_the_files(code, text, cells):
+    lang.use(code)
+    out = lang.narrow(text)
+    assert out.isascii() and len(out) == cells
+
+
+@pytest.mark.parametrize("code", [c for c in lang.LANGUAGES if lang.is_accented(c)])
+def test_each_letter_has_its_own_symbol(code):
+    symbols = list(lang.ACCENTS[code].values())
+    assert len(symbols) == len(set(symbols)) and "\\" not in symbols
+    assert not set(lang.ACCENTS[code]) & set(lang.PLAIN[code])
+
+
+def test_codes_are_not_letters():
+    lang.use("es")  # "{", "}" and "[" stand for letters here
+    assert msg.from_text("¡Sí!{05}\n{02}aÑ") == lang.ACCENTS["es"]["¡"].encode() + b"S" + \
+        lang.ACCENTS["es"]["í"].encode() + b"!\x05\n\x02a" + lang.ACCENTS["es"]["Ñ"].encode()
+
+
+def test_unknown_language():
+    with pytest.raises(ValueError):
+        lang.use("xx")
+
+
 def test_narrow():
     assert lang.narrow("Perché è così") == "Perch| @ cos<"
     assert lang.narrow("È qui") == "E' qui"
@@ -50,11 +85,12 @@ def test_accents_only_on_the_font_they_were_drawn_for():
 
 
 @pytest.mark.skipif(not ROM.exists(), reason="real ROM not available")
-def test_accented_font_changes_only_the_stand_ins(tmp_path):
+@pytest.mark.parametrize("code", [c for c in lang.LANGUAGES if lang.is_accented(c)])
+def test_accented_font_changes_only_the_stand_ins(tmp_path, code):
     g1t = english.read_romfs(ROM, {fontpack.FONT_PATH})[fontpack.FONT_PATH]
-    new = fontpack.accented(g1t)
+    new = fontpack.accented(g1t, code)
     assert len(new) == len(g1t)
-    slots = {ord(c) - 0x20 for c in lang.ACCENTS.values()}
+    slots = {ord(c) - 0x20 for c in lang.ACCENTS[code].values()}
     for n, (old_t, new_t) in enumerate(zip(fontpack.g1t_textures(g1t), fontpack.g1t_textures(new))):
         w, h, cell = old_t[0], old_t[1], fontpack.CELLS[n]
         a, b = (fontpack.decode_a4(t[3], w, h) for t in (old_t, new_t))

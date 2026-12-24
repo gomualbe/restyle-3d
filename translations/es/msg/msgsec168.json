@@ -1,0 +1,495 @@
+{
+ "file": "msgsec168.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "519ed7fd",
+   "es": "Especial Serv Nv3_Chigusa 3{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "c38c9d36",
+   "es": "...Gracias.\nMe llevo esto.{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "9c6739d4",
+   "es": "Oh, no...\nComo el mío...{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "50d605dc",
+   "es": "No es mi rollo...\nPues paso.{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "363b3a5d",
+   "es": "Especial Serv Nv3_Sayaka 1{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "bcd437a7",
+   "es": "Me lo llevo.{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "dca216e4",
+   "es": "Vaya... Si es el mismo que\nllevas puesto ahora.{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "f88ccca2",
+   "es": "Vaya...\nQué mal gusto.{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "5e40c653",
+   "es": "Especial Serv Nv3_Sayaka 2{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "82bf13a9",
+   "es": "Me llevo esto.{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "dca216e4",
+   "es": "Vaya... Si es el mismo que\nllevas puesto ahora.{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "6b45c6e1",
+   "es": "Lo dejo pasar.{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "22590cb7",
+   "es": "Especial Serv Nv3_Aoi 1{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "5564a055",
+   "es": "Ah... Qué ánimo.{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "f8e07303",
+   "es": "Como el mío...\nPaso.\nPero...{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "73234a43",
+   "es": "No mucho...\nPaso.\nPero...{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "c92947b5",
+   "es": "Ya volveré...\nMuchas gracias.{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "6033c8da",
+   "es": "Especial Serv Nv3_Aoi 2{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "9583505a",
+   "es": "¡Una cita! ¡Qué bien!{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "3209c3d3",
+   "es": "Como el mío...\nVoy a mirar.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "929fa382",
+   "es": "Perdona...\nVoy a mirar.{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "38492ead",
+   "es": "Especial Serv Nv3_Aoi 3{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "18953ae1",
+   "es": "Me lo llevo... Pero\nya nadie me dirá\nnada bonito... Snif.{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "8dab7c8d",
+   "es": "Paso...\nEs como el\nmío, ¿no?{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "668760d5",
+   "es": "Al final paso.\nNo tengo a quién.{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "33762205",
+   "es": "Elegí a otro.\nMi novio joven dijo\n\"no podemos vernos\".{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "0fbeb8b1",
+   "es": "No me lo creo...\nÉl, tan dulce...\nDijo que ya no me quiere...{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "8e719b53",
+   "es": "Especial Serv Nv3_Nozomi 1{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "97f92441",
+   "es": "¡Sí, sí!\n¡Precioso!{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "e2f8b1a2",
+   "es": "Mmm, ese ya lo\ntengo...{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "ad6d86e1",
+   "es": "Mmm, hoy no.{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "ae1c75a6",
+   "es": "Especial Serv Nv3_Nozomi 2{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "206f498c",
+   "es": "¡Cada vez que vengo,\ntengo más favoritos!\n¡Gracias!{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "627f1ab7",
+   "es": "Mmm, es como el\nmío...{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "54a7d1f8",
+   "es": "Mmm, miraré en\notro sitio.\nPerdona.{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "b31192e5",
+   "es": "Especial Serv Nv3_Masako 1{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "5d4754b4",
+   "es": "Precioso, ¿verdad?\nMe lo llevo.{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "2e9c1369",
+   "es": "Vaya...\nEs como el mío, ¿no?\nQué lástima.{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "adaba1b3",
+   "es": "¿No tienes\nalgo mejor?\nQué lástima.{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "a28c5442",
+   "es": "Ah, entre nosotras,\nprefiero el jazz a\nla clásica.{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "5dc43efb",
+   "es": "A veces toco en el bar de\njazz de mi tío, así que\nven.{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "3299d024",
+   "es": "Especial Serv Nv3_Elle 1{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "ba57e678",
+   "es": "Mmm... Nada mal.\nAhora me\nintrigas.{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "af3a8970",
+   "es": "¿No es el que tengo\nya? No lo quiero...{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "30a19cb7",
+   "es": "No me convence...\nYa volveré.{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "84ccb177",
+   "es": "Especial Serv Nv3_Elle 2{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "fe68742e",
+   "es": "Me gusta.\nGracias.{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "a3f18a9e",
+   "es": "¿No es el que tengo ya?\nNo lo quiero...\nMe voy a casa.{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "206345e2",
+   "es": "Sin inspiración...\nMe voy a casa.{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "5ca845cb",
+   "es": "Especial Serv Nv3_Ran 1{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "ba589f46",
+   "es": "¡Qué pasada!{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "776206fe",
+   "es": "Como el mío...\nYa volveré.{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "11868ad1",
+   "es": "No gran cosa.\nYa volveré.{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "d03aa984",
+   "es": "Especial Serv Nv3_Sui 1{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "7905143c",
+   "es": "Me lo llevo.{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "41a6b6d4",
+   "es": "Como el mío...\nPerdona, me\nvoy a casa.{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "b00d170f",
+   "es": "Perdona, me\nvoy ya.{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "f2c46ae6",
+   "es": "Especial Serv Nv3_Sui 2{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "410be009",
+   "es": "Este me gusta.{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "35929444",
+   "es": "Como el mío...\nPerdona, me voy.{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "e041c7dc",
+   "es": "Cuesta dar con uno\nque me encante...\nMe voy a casa.{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "d9e40aaa",
+   "es": "Especial Serv Nv3_Mio 1{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "73e6f4fc",
+   "es": "¡Me lo llevo!{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "661c47d8",
+   "es": "Mmm... Como el mío.\nMe voy a casa.{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "97655fdf",
+   "es": "Mmm...\nMe voy.{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "d0e065cc",
+   "es": "Muchas gracias.\n...{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "2c61312e",
+   "es": "¡Uf, por\npoco!{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "2ffbdfbc",
+   "es": "También hay {1B}C9quejicas{1B}C1{1B}h0228\nque ponen pegas a todo,\n¡ten cuidado!{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "786ea3d6",
+   "es": "Especial Serv Nv3_Rina 1{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "479e85bd",
+   "es": "¡Qué buen\ngénero!{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "e78b0140",
+   "es": "¡Qué divertido!{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "c0c75aeb",
+   "es": "He perdido fatal al tenis,\npero comprar así me hace\nolvidar las penas.{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "86be6d27",
+   "es": "...Paso.\nComo el mío.{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "a95b10c7",
+   "es": "...Paso.{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "a28dae0f",
+   "es": "Especial Serv Nv3_Rina 2{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "09ece3bd",
+   "es": "Hala, no es muy yo,\n¡pero me atreveré\na ponérmelo!{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "4657b66c",
+   "es": "...Como el mío,\nme voy a casa.{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "f96c8919",
+   "es": "...Bah.\nMe voy.{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "7e900457",
+   "es": "Especial Serv Nv3_Yulia 1{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "78ebd8d7",
+   "es": "¡Hala, supersexy!\n¡Genial!{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "05d40756",
+   "es": "El cliente de hoy es un\npez gordo del sector.{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "6724186d",
+   "es": "Toca ir ideal\ny que me pidan,\n¡chao, gracias!{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "1144f140",
+   "es": "...Este ya lo tengo.\nPaso.{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "f830b12f",
+   "es": "...No acaba de ser.\nPaso.{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "9ecb1960",
+   "es": "Especial Serv Nv3_Yulia 2{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "ee7228fc",
+   "es": "¡Genial! ¡Otra vez me\nllueven los pedidos!{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "2641dcdb",
+   "es": "Bonitos vestidos.\n¡Buen género!\n¡Volveré!{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "4fdfd2cb",
+   "es": "...Como el mío.\nPaso.{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "cde7b88f",
+   "es": "...¡Esto no vale!{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "a545180e",
+   "es": "Especial Serv Nv3_Bella 1{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "94ec719a",
+   "es": "Je, apuesta audaz.\nInteresante.{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "8dc5a8fd",
+   "es": "Leo Natsuki... ¿no?\nTe recomendó, así que\nentretenme.{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "78e9802f",
+   "es": "Tengo ganas de ver el\nAward de este año. Adiós.{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "22310748",
+   "es": "Ay, que te elogie Bella,\n¡qué bien, jefa!{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "81508ab7",
+   "es": "...Como el mío.{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "13b42526",
+   "es": "Leo Natsuki... ¿no?\nLo recomendó, esperaba\nmás... Qué pena.{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "f312e43f",
+   "es": "Muy soso, aburre.{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "13b42526",
+   "es": "Leo Natsuki... ¿no?\nLo recomendó, esperaba\nmás... Qué pena.{05}{05}{05}"
+  }
+ ]
+}

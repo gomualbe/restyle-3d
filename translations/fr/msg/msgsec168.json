@@ -1,0 +1,495 @@
+{
+ "file": "msgsec168.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "519ed7fd",
+   "fr": "Special Service Lv3_Chigusa 3rd{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "c38c9d36",
+   "fr": "...Merci.\nJe le prends.{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "9c6739d4",
+   "fr": "Oh non...\nC'est comme le mien.{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "50d605dc",
+   "fr": "Pas mon image...\nJe passe, alors.{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "363b3a5d",
+   "fr": "Special Service Lv3_Sayaka 1st{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "bcd437a7",
+   "fr": "Je le prends.{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "dca216e4",
+   "fr": "Ça alors... Vous portez\nexactement le même.{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "f88ccca2",
+   "fr": "Ça alors...{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "5e40c653",
+   "fr": "Special Service Lv3_Sayaka 2nd{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "82bf13a9",
+   "fr": "Je prends celui-ci.{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "dca216e4",
+   "fr": "Ça alors... Vous portez\nexactement le même.{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "6b45c6e1",
+   "fr": "Je m'en passe.{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "22590cb7",
+   "fr": "Special Service Lv3_Aoi 1st{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "5564a055",
+   "fr": "Ah... Ça me réconforte.{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "f8e07303",
+   "fr": "J'ai pareil...\nJe passe.\nMais...{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "73234a43",
+   "fr": "Bof...\nJe passe.\nMais...{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "c92947b5",
+   "fr": "Je reviendrai...\nMerci beaucoup.{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "6033c8da",
+   "fr": "Special Service Lv3_Aoi 2nd{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "9583505a",
+   "fr": "Un rendez-vous ! Génial !{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "3209c3d3",
+   "fr": "Comme le mien...\nJe vais fureter.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "929fa382",
+   "fr": "Désolée...\nJe vais fureter.{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "38492ead",
+   "fr": "Special Service Lv3_Aoi 3rd{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "18953ae1",
+   "fr": "Je le prends... Mais\nplus personne pour\nme louer... Snif.{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "8dab7c8d",
+   "fr": "Je passe...\nC'est le même que\nle mien, non ?{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "668760d5",
+   "fr": "Je passe. Personne\nà qui le montrer.{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "33762205",
+   "fr": "J'en ai choisi un\nautre. Mon copain\ndit \"c'est fini\".{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "0fbeb8b1",
+   "fr": "Je n'arrive pas à y croire...\nCet homme si doux... Il n'a\nplus besoin de moi...{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "8e719b53",
+   "fr": "Special Service Lv3_Nozomi 1st{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "97f92441",
+   "fr": "Oui, oui !\nRavissant !{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "e2f8b1a2",
+   "fr": "Hmm, j'ai déjà\ncelui-là...{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "ad6d86e1",
+   "fr": "Hmm, pas aujourd'hui.{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "ae1c75a6",
+   "fr": "Special Service Lv3_Nozomi 2nd{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "206f498c",
+   "fr": "Chaque fois que je viens,\nj'ai de nouveaux coups de\ncœur ! Merci !{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "627f1ab7",
+   "fr": "Hmm, c'est le même\nque le mien...{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "54a7d1f8",
+   "fr": "Hmm, je vais voir\nailleurs.\nDésolée.{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "b31192e5",
+   "fr": "Special Service Lv3_Masako 1st{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "5d4754b4",
+   "fr": "Ravissant, non ?\nJe le prends.{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "2e9c1369",
+   "fr": "Oh...\nPareil que le mien.\nDommage.{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "adaba1b3",
+   "fr": "Vous n'avez pas\nmieux ?\nDommage.{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "a28c5442",
+   "fr": "Oh, entre nous, je\npréfère le jazz au\nclassique.{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "5dc43efb",
+   "fr": "Je joue parfois au bar à jazz\nde mon oncle,\npassez donc.{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "3299d024",
+   "fr": "Special Service Lv3_Elle 1st{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "ba57e678",
+   "fr": "Hmm... Pas mal.\nVous m'intriguez\nmaintenant.{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "af3a8970",
+   "fr": "C'est celui que j'ai déjà ?\nJe n'en ai pas besoin...{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "30a19cb7",
+   "fr": "Pas de déclic...\nJe reviendrai.{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "84ccb177",
+   "fr": "Special Service Lv3_Elle 2nd{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "fe68742e",
+   "fr": "J'aime.\nMerci.{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "a3f18a9e",
+   "fr": "C'est celui que j'ai déjà ?\nJe n'en ai pas besoin...\nJe rentre.{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "206345e2",
+   "fr": "Pas d'inspiration...\nJe rentre.{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "5ca845cb",
+   "fr": "Special Service Lv3_Ran 1st{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "ba589f46",
+   "fr": "C'est génial !{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "776206fe",
+   "fr": "J'ai pareil...\nJe reviendrai.{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "11868ad1",
+   "fr": "Pas terrible.\nJe reviendrai.{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "d03aa984",
+   "fr": "Special Service Lv3_Sui 1st{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "7905143c",
+   "fr": "Je l'achète.{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "41a6b6d4",
+   "fr": "J'ai pareil...\nDésolée, je\nrentre.{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "b00d170f",
+   "fr": "Désolée, je\nrentre.{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "f2c46ae6",
+   "fr": "Special Service Lv3_Sui 2nd{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "410be009",
+   "fr": "Celui-ci me plaît.{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "35929444",
+   "fr": "J'ai pareil...\nDésolée, je rentre.{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "e041c7dc",
+   "fr": "Dur de trouver\nun coup de cœur...\nJe rentre.{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "d9e40aaa",
+   "fr": "Special Service Lv3_Mio 1st{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "73e6f4fc",
+   "fr": "Je l'achète !{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "661c47d8",
+   "fr": "Hmm... J'ai pareil.\nJe rentre.{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "97655fdf",
+   "fr": "Hmm...\nJe rentre.{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "d0e065cc",
+   "fr": "Merci beaucoup.\n...{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "2c61312e",
+   "fr": "Ouf, on l'a\néchappé belle !{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "2ffbdfbc",
+   "fr": "Il y a aussi des {1B}C9râleurs{1B}C1{1B}h0228\nqui chipotent, alors\nprudence !{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "786ea3d6",
+   "fr": "Special Service Lv3_Rina 1st{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "479e85bd",
+   "fr": "Du beau stock\nici !{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "e78b0140",
+   "fr": "On s'amuse !{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "c0c75aeb",
+   "fr": "J'ai perdu au tennis, mais\nce shopping me fait\noublier mes soucis.{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "86be6d27",
+   "fr": "...Je passe.\nJ'ai pareil.{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "a95b10c7",
+   "fr": "...Je passe.{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "a28dae0f",
+   "fr": "Special Service Lv3_Rina 2nd{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "09ece3bd",
+   "fr": "Waouh, ce n'est pas moi,\nmais je vais oser\nle porter !{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "4657b66c",
+   "fr": "...J'ai pareil,\nje rentre.{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "f96c8919",
+   "fr": "...Bof.\nJ'y vais.{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "7e900457",
+   "fr": "Special Service Lv3_Yulia 1st{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "78ebd8d7",
+   "fr": "Waouh, trop sexy !\nJoli !{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "05d40756",
+   "fr": "La cliente du jour est\nune pointure du milieu.{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "6724186d",
+   "fr": "Faut assurer pour\navoir sa demande.\nÀ plus, merci !{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "1144f140",
+   "fr": "...J'ai déjà ça.\nJe passe.{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "f830b12f",
+   "fr": "...Ce n'est pas ça.\nJe passe.{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "9ecb1960",
+   "fr": "Special Service Lv3_Yulia 2nd{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "ee7228fc",
+   "fr": "Joli ! Les demandes\naffluent encore !{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "2641dcdb",
+   "fr": "Jolies robes. Beau\nstock ! Je\nreviendrai !{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "4fdfd2cb",
+   "fr": "...C'est comme le mien.\nJe passe.{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "cde7b88f",
+   "fr": "...Ça ne va pas !{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "a545180e",
+   "fr": "Special Service Lv3_Bella 1st{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "94ec719a",
+   "fr": "Héhé, choix osé.\nIntéressant.{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "8dc5a8fd",
+   "fr": "Leo Natsuki... c'est ça ?\nIl vous recommande,\nalors surprenez-moi.{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "78e9802f",
+   "fr": "J'attends avec hâte\nl'Award de cette année.{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "22310748",
+   "fr": "Oh, des éloges de Bella, quelle\nchance, patronne !{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "81508ab7",
+   "fr": "...J'ai pareil.{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "13b42526",
+   "fr": "Leo Natsuki... c'est ça ?\nIl recommandait, j'attendais\nmieux... Dommage.{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "f312e43f",
+   "fr": "Trop sage. Ennui.{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "13b42526",
+   "fr": "Leo Natsuki... c'est ça ?\nIl recommandait, j'attendais\nmieux... Dommage.{05}{05}{05}"
+  }
+ ]
+}

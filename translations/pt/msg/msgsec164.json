@@ -1,0 +1,470 @@
+{
+ "file": "msgsec164.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "8de33d71",
+   "pt": "Special Lv1_Miho result 1st{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "7bb1146b",
+   "pt": "Uau! Adorei.\nVou levar!{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "964365b1",
+   "pt": "Obrigada pela\ncompra.{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "a1614ab7",
+   "pt": "Uau, chefe! Vendeu\numa na hora!{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "e541bdfb",
+   "pt": "Desse jeito\ntá ótimo...{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "8812c39b",
+   "pt": "Ah! Não para de\nentrar cliente...!{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "56b45a58",
+   "pt": "Hum, igual à sua\nroupa, né?\nVou passar...{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "d83cfb0e",
+   "pt": "Hum, hoje\nvou passar...{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "beec1f42",
+   "pt": "Obrigada pela\nvisita, volte!{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "84bf3a74",
+   "pt": "Bom...\nNo começo\nacontece...{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "98a1f156",
+   "pt": "Mas não dá pra\nficar pra baixo.{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "f0d6799a",
+   "pt": "Olha, vem mais\ncliente. Preciso\natender...!{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "b0cf5cd3",
+   "pt": "Special Lv1_Yuki result 1st{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "81e1aeb8",
+   "pt": "É, esta é perfeita,\nsem reclamar.{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "d2ff6d24",
+   "pt": "Igual à minha,\né a mesma!{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "b9cb3876",
+   "pt": "Vão rir de mim de\nnovo com essa!{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "3c0a95c8",
+   "pt": "Special Lv1_Yuki result 2nd{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "cb5ae316",
+   "pt": "Valeu! Será que\ndou pra Leona?{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "fa9ab143",
+   "pt": "É igual à minha,\nentão vou passar.{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "633c8ac6",
+   "pt": "Acho que não é meu\ngosto. Vou passar.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "41924727",
+   "pt": "Special Lv1_Leona result 1st{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "3c7fa5d1",
+   "pt": "Adorei!\nPosso levar?{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "01c23e88",
+   "pt": "Igual à minha...{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "d1cb1408",
+   "pt": "Meio diferente...{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "ead01266",
+   "pt": "Special Lv1_Leona result 2nd{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "680f6260",
+   "pt": "Sim, assim...\nÉ uma graça.{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "7429a939",
+   "pt": "Hum... Essa eu\njá tenho...{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "9e6c13ba",
+   "pt": "Desculpa, vou ver\nem outra loja.{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "586da26d",
+   "pt": "Special Lv1_Misao result 1st{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "0a10131c",
+   "pt": "Ah, essa!\nAdorei!{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "5bb090c4",
+   "pt": "Já tenho\numa igualzinha...{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "81a87f7c",
+   "pt": "Não é bem o que eu quero...{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "58e26e91",
+   "pt": "Special Lv1_Misao result 2nd{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "74a82d81",
+   "pt": "Ah, essa!\nAdorei!{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "5bb090c4",
+   "pt": "Já tenho\numa igualzinha...{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "81a87f7c",
+   "pt": "Não é bem o que eu quero...{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "7d7e414e",
+   "pt": "Special Lv1_Iri result 1st{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "82aef70b",
+   "pt": "Amei.\nLevo!{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "a6958110",
+   "pt": "Ah... É igual\nà minha!{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "7e2bbb84",
+   "pt": "Não achei nada bom\nhoje, volto outro\ndia.{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "938ac88b",
+   "pt": "Special Lv1_Iri result 2nd{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "e8de912d",
+   "pt": "Desestressei!\nVou levar?{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "32d1b846",
+   "pt": "Aff... Igual à\nminha, que raiva!\nTchau!{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "73688f8a",
+   "pt": "Hoje nada de bom,\nque estresse!\nTchau!{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "3a25bd63",
+   "pt": "Special Lv1_Chie result 1st{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "78f53d6a",
+   "pt": "Igualzinho %s!\nAmei na hora.{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "afa0bd7a",
+   "pt": "A sua cara!\nAmei na hora.{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "3e06377d",
+   "pt": "Não é igual à minha?\nPor ora vou passar.{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "9ac0054d",
+   "pt": "Não é muito meu tipo...\nPor ora vou passar.{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "069a4090",
+   "pt": "Ah, falando nisso, %s,\nvocê é bem famosa na\n{1B}C9Academia{1B}C1{1B}h0001.{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "4adaa037",
+   "pt": "Ser {1B}C9Dona{1B}C1{1B}h0005 na nossa idade\né incrível, todo mundo\nte admira por isso.{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "858bdbd9",
+   "pt": "Ganhe o {1B}C9Platinum Award{1B}C1{1B}h0003!\nBoa sorte!{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "9df64e0d",
+   "pt": "Special Lv1_Chie result 2nd{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "3299d8ae",
+   "pt": "%s me entende!\nSabe do que eu gosto.\nAmo essas coisas.{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "3e06377d",
+   "pt": "Não é igual à minha?\nPor ora vou passar.{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "7cd3fb36",
+   "pt": "Não curto muito\nesse tipo, desculpa.{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "af649efb",
+   "pt": "Queria bater papo com\n%s, coisa de menina!\nTe vejo na {1B}C9Academia{1B}C1{1B}h0001!{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "df4cd3f0",
+   "pt": "Special Lv1_Hitomi result 1st{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "2ecc63cd",
+   "pt": "Perfeito pra entrevista!{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "1e6b43ff",
+   "pt": "Ei, é igual ao meu!\nEscolhe algo bom!{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "5f389f0d",
+   "pt": "Ah, qual é!\nEscolhe algo melhor!{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "1f55e9a0",
+   "pt": "Special Lv1_Akiho result 1st{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "f2ecf521",
+   "pt": "Ah, legal!{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "64779994",
+   "pt": "...Não,\njá tenho.{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "4cb6d629",
+   "pt": "...Não é a minha.{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "b91fee58",
+   "pt": "Special Lv1_Miyu result 1st{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "b57bbd34",
+   "pt": "Legal, até que é bem\nmaneiro, hein!{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "700c314f",
+   "pt": "Ah, fala sério, eu já\ntenho, sabia!\nDona, capricha!{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "fa0c8ee2",
+   "pt": "Fala sério,\ndona, capricha!{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "3790b5fb",
+   "pt": "Special Lv1_Kaoru result 1st{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "11a10e8b",
+   "pt": "Ah, legal.\nVou levar.{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "ac87442e",
+   "pt": "Hum... É igual ao meu,\nentão hoje vou passar.{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "43af9c1b",
+   "pt": "Deixa eu ver,\nvolto depois.{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "96c18cbc",
+   "pt": "Special Lv1_Kaoru result 2nd{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "11a10e8b",
+   "pt": "Ah, legal.\nVou levar.{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "ac87442e",
+   "pt": "Hum... É igual ao meu,\nentão hoje vou passar.{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "43af9c1b",
+   "pt": "Deixa eu ver,\nvolto depois.{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "24042a2a",
+   "pt": "Special Lv1_Hana result 1st{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "b83522dd",
+   "pt": "Ele vai se apaixonar!{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "c06194b0",
+   "pt": "Fofo, mas não:\nnão compro um\nigual ao meu!{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "e09835c2",
+   "pt": "Acho que não\ncombina comigo...{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "11db2555",
+   "pt": "Special Lv1_Hana result 2nd{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "9bc04c10",
+   "pt": "É! Com isso posso\ncontinuar evoluindo!{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "d5c379fa",
+   "pt": "Por mais fofo,\nnão compro o que\njá tenho!{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "e09835c2",
+   "pt": "Acho que não\ncombina comigo...{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "3dd2a602",
+   "pt": "Special Lv1_Coco result 1st{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "c27fa02d",
+   "pt": "Ah, que fofo,\nmuito obrigada!{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "06cb8bbc",
+   "pt": "...Igual ao da Coco,\nnão preciso de\ndois iguais.{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "4c384b38",
+   "pt": "...Deve ficar estranho.{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "664f58fd",
+   "pt": "Special Lv1_Holly result 1st{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "f0f5846a",
+   "pt": "Uau... Essa saia\nnão é muito eu...{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "efa38c67",
+   "pt": "Ah... Igual à minha...{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "ddbec183",
+   "pt": "...Acho que não combina.{05}{05}{05}"
+  }
+ ]
+}

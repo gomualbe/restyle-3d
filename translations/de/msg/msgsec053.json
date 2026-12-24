@@ -1,0 +1,25 @@
+{
+ "file": "msgsec053.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "64ee076e",
+   "de": "Wenig Bestand fürs Umsatzziel.\nNachkaufen?{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "d356d618",
+   "de": "Alles ausverkauft.\nJetzt nachkaufen?{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "49e1f751",
+   "de": "Umsatzziel schon erreicht,\ntrotzdem nachkaufen?{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "6bb0f251",
+   "de": "Das Geld oben rechts während\nder ARBEITSZEIT ist dein\nLadenbudget für Ausgaben{05}{05}{05}"
+  }
+ ]
+}

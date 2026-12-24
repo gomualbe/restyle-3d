@@ -1,0 +1,65 @@
+{
+ "file": "eyebrowshapedata.bin",
+ "fields": [
+  {
+   "off": 4,
+   "len": 25,
+   "src": "1444a0d7",
+   "fr": "Sourcil 00"
+  },
+  {
+   "off": 42,
+   "len": 25,
+   "src": "779168d1",
+   "fr": "Sourcil 01"
+  },
+  {
+   "off": 80,
+   "len": 25,
+   "src": "c8b20f8f",
+   "fr": "Sourcil 02"
+  },
+  {
+   "off": 118,
+   "len": 25,
+   "src": "7fdc4c24",
+   "fr": "Sourcil 03"
+  },
+  {
+   "off": 156,
+   "len": 25,
+   "src": "2aade8ca",
+   "fr": "Sourcil 04"
+  },
+  {
+   "off": 194,
+   "len": 25,
+   "src": "f2f54862",
+   "fr": "Sourcil 05"
+  },
+  {
+   "off": 232,
+   "len": 25,
+   "src": "46f3c931",
+   "fr": "Sourcil 06"
+  },
+  {
+   "off": 270,
+   "len": 25,
+   "src": "5e40f082",
+   "fr": "Sourcil 07"
+  },
+  {
+   "off": 308,
+   "len": 25,
+   "src": "7fcea114",
+   "fr": "Sourcil 08"
+  },
+  {
+   "off": 346,
+   "len": 25,
+   "src": "f75cfe29",
+   "fr": "Sourcil 09"
+  }
+ ]
+}

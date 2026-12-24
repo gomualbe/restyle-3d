@@ -1,0 +1,500 @@
+{
+ "file": "msgsec160.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "d2ac9bc0",
+   "pt": "Special Lv3_Chigusa ask 3rd time{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "f846196e",
+   "pt": "Nunca levei um\nfora antes...{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "4cdccf4d",
+   "pt": "Eu o admirava desde a facul.\nQuando me declarei, ele quis\nque fôssemos só amigos.{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "76e9eedc",
+   "pt": "Ele atende numa clínica\npor perto, não supero...{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "6868e8f8",
+   "pt": "Clínica...? Você quer\ndizer o Dr. Akira?{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "9df1f4d0",
+   "pt": "Hã! Como você sabe?{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "5892bf21",
+   "pt": "Ele faz sucesso, né.\nAchei que, se eu o amasse,\nele me escolheria...{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "e560a330",
+   "pt": "Vou torcer pra você\nachar um novo amor.{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "2cf3bc74",
+   "pt": "Obrigada.\nHora de seguir...{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "7ea48d35",
+   "pt": "Calça, por favor?{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "2c389244",
+   "pt": "Special Lv3_Sayaka ask 1st time{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "d70c1edb",
+   "pt": "Procuro\num\nbolero.{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "c7e109c3",
+   "pt": "Sim, já\ntrago.{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "0bcfa861",
+   "pt": "Pra qual\nocasião vai\nusar?{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "514a4582",
+   "pt": "É o aniversário de\nquem me ajudou.{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "c7152133",
+   "pt": "Special Lv3_Sayaka ask 2nd time{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "bba51ea5",
+   "pt": "Voltei.{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "5d868b99",
+   "pt": "Na festa, uma pessoa grossa\nveio falar comigo...{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "8f56ef19",
+   "pt": "Disse que foi culpa minha\naquela moça ter fugido\nde casa anos atrás.{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "a9968c8c",
+   "pt": "O marido dela é mulherengo\ndesde a faculdade.\nEla fugiu com ele...{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "862d1f04",
+   "pt": "Ele já deu em cima de mim\ntambém, ora...{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "98590c6d",
+   "pt": "Pra me animar,\nsapatos\n{1B}C9glamour{1B}C1{1B}h0276?{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "c16c81bb",
+   "pt": "Special Lv3_Aoi ask 1st time{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "30697bf2",
+   "pt": "Ele me largou...{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "d25dfcd3",
+   "pt": "Sinto muito... Como ele pode\nlargar alguém como você?\nQue bobo.{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "0eff0238",
+   "pt": "Não consigo\nver assim...{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "33ddede9",
+   "pt": "Ninguém é mais\nincrível que você.{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "ee0c27c6",
+   "pt": "Obrigada...\nVocê é um doce.{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "14a24b04",
+   "pt": "Ele me traía. Disse que\nvai casar com outra,\nentão é melhor terminar...{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "0dd93672",
+   "pt": "Quero comprar bem\ne mudar o astral.{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "40070cae",
+   "pt": "Special Lv3_Aoi ask 2nd time{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "5cb199e9",
+   "pt": "Ah, chefe, tô\nnamorando. Mais novo e\nfofo.{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "8c329357",
+   "pt": "Pode escolher um colar\npra um encontro?{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "195acf58",
+   "pt": "Special Lv3_Aoi ask 3rd time{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "6433a95e",
+   "pt": "Hum... Tudo bem?{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "5e75874c",
+   "pt": "...Não, não é nada.\nQuero uma indicação...\nUm top... Ahn...{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "7da28401",
+   "pt": "Special Lv3_Nozomi ask 1st time{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "a7ed8626",
+   "pt": "Oi, tudo bem?\nOs looks da vitrine são\numa graça, então entrei!{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "51012234",
+   "pt": "Pode escolher algo bonito\npra mim?{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "a9aca11f",
+   "pt": "Special Lv3_Nozomi ask 2nd time{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "cf14b25a",
+   "pt": "Quero um vestido.{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "a4db8650",
+   "pt": "Special Lv3_Masako ask 1st time{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "dd680e6a",
+   "pt": "A {1B}C9vitrine{1B}C1{1B}h0027 de Natal tá\nlinda... Tive que parar\naqui.{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "16f79a8a",
+   "pt": "Preciso de um vestido longo\npra um recital de piano.{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "b1da95b2",
+   "pt": "Queria algo gracioso que\ncombine com a música.{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "579f0a47",
+   "pt": "Hum... Vocês não estão\nna {1B}C9Liquida Natal{1B}C1{1B}h0238?{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "0aa2ef52",
+   "pt": "Que grosseria.\nVou embora.{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "f25446ff",
+   "pt": "Special Lv3_El ask 1st time{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "6e33889c",
+   "pt": "Sim, lindo!\nA cara dela!{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "04b19b62",
+   "pt": "Ah, perdão.\nSou escritora.{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "552c4f8c",
+   "pt": "Você seria a heroína do\nmeu próximo livro.{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "e1ed647a",
+   "pt": "Quero te ver mais\ntrabalhando. Escolhe\nalgo pra mim?{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "07144393",
+   "pt": "Special Lv3_El ask 2nd time{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "f30d7430",
+   "pt": "Oi!\nEscrevo um romance\ninspirado em você.{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "5233eb53",
+   "pt": "Quando terminar,\nquero postar\nno site.{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "71881c55",
+   "pt": "Vamos ver você em\nação hoje. Escolhe\nalgo pra mim?{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "07b95fba",
+   "pt": "Special Lv3_Ran ask 1st time{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "96172d5a",
+   "pt": "Tem algo de verão?\nVou muito ao Havaí\na trabalho.{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "109ad7bc",
+   "pt": "Special Lv3_Sui ask 1st time{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "b74ea08c",
+   "pt": "Olá.\nTem algum top?{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "c7e109c3",
+   "pt": "Certo,\njá trago.{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "0bcfa861",
+   "pt": "Vai usar\npra quê?{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "a5acdcdd",
+   "pt": "Vou pra Europa em breve.\nQueria algo leve.{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "6f7392a4",
+   "pt": "Special Lv3_Sui ask 2nd time{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "82ce7bc2",
+   "pt": "Queria roupa íntima.{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "c7e109c3",
+   "pt": "Certo,\njá trago.{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "0bcfa861",
+   "pt": "Vai usar\npra quê?{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "d5f1ccdc",
+   "pt": "Logo vou pra Ásia.{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "d6a2e6c2",
+   "pt": "...Ah, sou\n{1B}C9comissária de bordo{1B}C1{1B}h0182.{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "8bc62722",
+   "pt": "Compro depois de\ncada voo. O gasto\nvai longe.{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "9afa15aa",
+   "pt": "Special Lv3_Mio ask 1st time{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "2e17e662",
+   "pt": "O lenço que comprei aqui\ntá desfiando. Posso\ndevolver?{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "eabb0504",
+   "pt": "Aqui está o reembolso.\nMil desculpas.{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "6925b26c",
+   "pt": "Claro, né!{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "bbcc4cc5",
+   "pt": "Não saio daqui\nsem o meu\nreembolso!{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "258046e1",
+   "pt": "Sinto muito, mas\nnão posso aceitar.{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "12e6f3eb",
+   "pt": "Por quê?!{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "a5cc3a62",
+   "pt": "Hum, senhora,\nnão vendemos\nlenços aqui...{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "6de60910",
+   "pt": "Hã? Me enganei!\nQue loja foi...{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "b8dbeda6",
+   "pt": "Bom, enfim.\nJá que tô aqui,\ntem algo bom?{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "285cee35",
+   "pt": "Special Lv3_Rina ask 1st time{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "3be3a63b",
+   "pt": "Tava por perto e\nentrei pra relaxar.{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "4568d304",
+   "pt": "Não preciso de nada em\nespecial, mas se achar\nalgo bom, eu levo.{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "88bfea0c",
+   "pt": "Special Lv3_Rina ask 2nd time{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "6e0e3d3e",
+   "pt": "Oi! O jogo de hoje foi\ndemais! Dei um saque\nincrível, sabe.{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "c17f9358",
+   "pt": "Ah, tem vestido pra eu\nir à festa?{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "29569012",
+   "pt": "Special Lv3_Yulia ask 1st time{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "95ca7cd0",
+   "pt": "Ai, tô com pressa!\nEscolhe um vestido?{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "c7e109c3",
+   "pt": "Sim, já vou buscar.{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "0bcfa861",
+   "pt": "Vai usar\npra quê?{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "1322efcc",
+   "pt": "Bem, não é bem trabalho,\né pra {1B}C9cena de festas{1B}C1{1B}h0229.{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "eeb42eb4",
+   "pt": "Só quero algo bem maneiro,\npor favor!{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "b610fa46",
+   "pt": "Special Lv3_Yulia ask 2nd time{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "24e27b10",
+   "pt": "Ando tendo mais pedidos!\nOntem ganhei minha 1ª\nde {1B}C9Dom Pérignon{1B}C1{1B}h0230!{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "f454f769",
+   "pt": "Tem vestido maneiro?{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "56b26bcf",
+   "pt": "Special Lv3_Bella ask 1st time{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "1f360937",
+   "pt": "Problema! Chefe!{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "e39fdbe6",
+   "pt": "Aquela cliente é\na Bella, a crítica!{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "117f6b69",
+   "pt": "Chefe, bem na hora! Tem alguma\npeça boa?{05}{05}{05}"
+  }
+ ]
+}

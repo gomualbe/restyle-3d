@@ -1,0 +1,565 @@
+{
+ "file": "msgsec166.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "1d784e43",
+   "de": "Spezial Lv2_Helen 1. Ergebnis{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "8a509ed3",
+   "de": "Wow, das wird ihm gefallen!{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "5c39ead0",
+   "de": "Hm, das ist doch wie meins,\noder?{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "dc368f30",
+   "de": "Hm, das ist etwas...{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "e11e348c",
+   "de": "Spezial Lv2_Helen 2. Ergebnis{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "5c3dc66d",
+   "de": "Genau das wollte ich!{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "809e9bff",
+   "de": "Auch schön, aber so eins\nhab ich schon...\nDann nicht.{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "aac218c0",
+   "de": "Auch schön...\nDann nicht.{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "8eb1906b",
+   "de": "Spezial Lv2_Aya 1. Ergebnis{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "aaabbb5e",
+   "de": "Wow, wie schön!{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "5b1eefc0",
+   "de": "Das hab ich schon...{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "c11ded04",
+   "de": "Sieht komisch aus...{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "76a7305a",
+   "de": "Spezial Lv2_Aya 2. Frage{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "10b8c0e3",
+   "de": "Wow, schön!{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "552ca91e",
+   "de": "Wie meins...{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "823fb1ec",
+   "de": "Das Outfit ist komisch{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "bef28267",
+   "de": "Spezial Lv2_Mitsuki 1. Frage{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "106d18c6",
+   "de": "Schön!\nGefällt mir{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "86285cd2",
+   "de": "Hosen stehen mir\nbesser als Röcke.\nDie sitzen gut.{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "f10459f3",
+   "de": "Danke für heute!\nIch komme wieder.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "838395dc",
+   "de": "Wie meins...\nIch frag nächstes Mal.{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "eca4491c",
+   "de": "Nicht mein Stil...\nIch frag später wieder.{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "7eb9b8c7",
+   "de": "Spezial Lv2_Mitsuki 2. Frage{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "c5a7bcce",
+   "de": "Wie erwartet, Chefin.\nGut, dass ich frag.{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "72e6a8e0",
+   "de": "Oh, ich bin Ansagerin!\nDrück mir die Daumen.{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "838395dc",
+   "de": "Wie meins...\nIch frag nächstes Mal.{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "eca4491c",
+   "de": "Nicht mein Stil...\nIch frag später wieder.{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "e4819cec",
+   "de": "Spezial Lv2_Chloe 1. Frage{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "526f357e",
+   "de": "Schön, gefällt mir.{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "d98e4c19",
+   "de": "Ein Kleid reicht\nallein, praktisch\nim Stress.{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "7ce6dae5",
+   "de": "Zurück an die\nArbeit...{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "46283143",
+   "de": "Das nicht.\nHab ich schon.{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "f47f3143",
+   "de": "Nicht sehr schmeichelhaft...{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "35d6fe5c",
+   "de": "Spezial Lv2_Urara 1. Frage{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "61295a03",
+   "de": "Wow, so cool! Mein\nHerz klopft!{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "df0537d7",
+   "de": "Hm, so eins hat Urara\nschon...{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "72a52b83",
+   "de": "Hm, Urara mag das nicht\nso...{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "b4396136",
+   "de": "Spezial Lv2_Junko 1. Frage{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "c08bfae0",
+   "de": "Das ist ja wie unseres!\nGeht nicht!{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "73e39791",
+   "de": "Was kostet das?\nGibt's keinen Rabatt?{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "26cd8717",
+   "de": "Nicht mehr...{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "429955c7",
+   "de": "Wieso? Schlechter\nService hier, was.{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "5cd083a7",
+   "de": "J-ja, das Kleingeld\nlass ich dir nach.{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "bf9963bf",
+   "de": "Ich runde ab.{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "13d261b8",
+   "de": "Das war's?{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "8f660d46",
+   "de": "A-also... Wenn du\nmehrere nimmst, gibt's\n5 % Rabatt.{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "fa0331d0",
+   "de": "Hm, Sirius ist aber\nbilliger.{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "6a73a4e7",
+   "de": "Das gefällt mir,\ndas nehm ich.{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "265150f5",
+   "de": "Na ja... Jetzt wirkt\nsie froh, gut.{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "26531313",
+   "de": "Ah, dann ist Sirius\nnämlich billiger!{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "2ba6b922",
+   "de": "Ich geh da rüber!{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "b2664f98",
+   "de": "Spezial Lv2_Junko 2. Ergebnis{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "31d95aa8",
+   "de": "Schön!\nDas nehm ich.{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "2de80401",
+   "de": "Wie meins!\nDann geh ich doch\nzu Sirius!{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "8021f2c0",
+   "de": "Nix da! Ab zu\nSirius!{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "bf619b72",
+   "de": "Spezial Lv2_Junko 3. Frage{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "d3ec3d27",
+   "de": "Wow, sieht toll aus!\nDann zur Kasse.{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "37bca198",
+   "de": "Wie meins!{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "bf1796ca",
+   "de": "...Ehrlich, das\nist echt schräg.{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "49779089",
+   "de": "Spezial Lv2_Junko 4. Frage{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "417ae6c5",
+   "de": "Danke!\nIch komm jetzt\nöfter!{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "37bca198",
+   "de": "Wie meins!{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "17554d53",
+   "de": "...Nein! Das ist\nrichtig komisch.{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "7e857407",
+   "de": "Spezial Lv2_Noel 1. Ergebnis{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "28315cfc",
+   "de": "Mir steht einfach\nalles, das ist ein\nechtes Problem!{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "9ddbb269",
+   "de": "Hä?!\nDas hab ich doch schon!{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "ce8ba831",
+   "de": "...Nicht süß!{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "cf900036",
+   "de": "Spezial Lv2_Noel 2. Ergebnis{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "8b71b623",
+   "de": "Hehe, ich im Kleid,\nso süß...{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "9ddbb269",
+   "de": "Hä?!\nDas hab ich doch schon!{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "5b955667",
+   "de": "Igitt, das nicht!{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "3853a236",
+   "de": "Spezial Lv2_Noel 3. Ergebnis{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "1adbb19b",
+   "de": "Wow, steht mir!\nAm glücklichsten bin\nich beim Shoppen!{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "9ddbb269",
+   "de": "Hä?!\nDas hab ich doch schon!{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "14378d16",
+   "de": "Heute nicht... Uff, nichts\nläuft, wie ich will{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "b802a181",
+   "de": "Spezial Lv2_Mako 1. Ergebnis{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "8a2da160",
+   "de": "Ja, gut!\nSchick!{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "d750c9ba",
+   "de": "Das hab ich schon.\nVielleicht mal ein\nanderer Laden...{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "f92c2739",
+   "de": "Vielleicht ein\nanderer Laden...{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "3b0c5165",
+   "de": "Danke fürs\nZuhören.{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "39020ba7",
+   "de": "Magst du mal mit\n%s essen gehen?\nNach Feierabend?{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "561bd4ba",
+   "de": "Gern!{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "49c1a8dd",
+   "de": "Echt? Juhu!\nIch freu mich.{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "512511cd",
+   "de": "Keine Zeit...{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "ac9ac6f3",
+   "de": "Oh... Schade.\nBis dann.{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "e40377f6",
+   "de": "Spezial Lv2_Mako 2. Ergebnis{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "74d15d95",
+   "de": "Wow...\nEin echter Profi,{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "d750c9ba",
+   "de": "Das hab ich schon.\nVielleicht mal ein\nanderer Laden...{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "a7a1ebaa",
+   "de": "Hm, nicht so mein\nGeschmack...{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "d3a18184",
+   "de": "Spezial Lv2_Naomi 1. Ergebnis{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "634a927a",
+   "de": "Oh, süß!\nGekauft!{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "3a597291",
+   "de": "Alles bereit! Jetzt\nzur Party, zu der\nich geladen bin...{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "e776bbb0",
+   "de": "Hoffentlich kommen\nviele schöne Männer!\nNur Spaß!{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "e75207b4",
+   "de": "Hä, ist das etwa wie\nmeins?! Nicht gut.{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "9b55e13c",
+   "de": "Äh, nein.\nPasst nicht.\nNicht gut.{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "4c20dad3",
+   "de": "Spezial Lv2_Naomi 2. Ergebnis{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "e997101a",
+   "de": "Oh, süß!\nDas kauf ich!{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "e08f0d26",
+   "de": "Hey, guck richtig!\nDas hab ich schon!{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "8951f4c7",
+   "de": "Uff, so ein\nSchrott! Übel!{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "07900d3e",
+   "de": "Spezial Lv2_Midori 1. Ergebnis{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "d404e23b",
+   "de": "Wow... Was %s\nso aussucht, ist\nwunderschön!{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "19757568",
+   "de": "...Wie meins, was.\nDann nicht.{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "713d9498",
+   "de": "...Heute\nnicht, sorry.{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "ddc32d11",
+   "de": "Ach, und mein Bruder Akira\nerzählt auch den Schwestern\nvon dem Laden!{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "5217288b",
+   "de": "Akira mag %s, glaub ich!\nAlso, wie findest du\nmeinen Bruder?{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "25dd6fdb",
+   "de": "Oh! Ich finde ihn\nwunderbar.{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "363443f1",
+   "de": "Oh, wie schön!\nMagst du ihn,\ndrück ich Daumen.{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "11f795c3",
+   "de": "Ich bin seine Schwester, aber\ner ist echt beliebt.{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "da9c88e3",
+   "de": "Aber er hat so viel zu tun,\ner hat gerade keine\nFreundin...{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "365fe46f",
+   "de": "Wärst du seine Freundin,\nwär ich überglücklich!\nHehe!{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "bbd18a3f",
+   "de": "Wie ich ihn finde...\nEr ist ein toller\nArzt, oder...?{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "38918646",
+   "de": "Hm, noch kein Funke...?\nSchade, ich hätte %s gern\nals seine Freundin.{05}{05}{05}"
+  }
+ ]
+}

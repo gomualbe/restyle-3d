@@ -1,0 +1,725 @@
+{
+ "file": "msgsec042.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "50da5b92",
+   "fr": "Il me faut un sous-pull.\nVous avez du joli ?{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "693ae41b",
+   "fr": "Je revois Leona au cours\nde cuisine, choisis-moi\nun truc chouette ?{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "18d836f8",
+   "fr": "Tu as des\nhauts ?{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "5e681e90",
+   "fr": "Des souliers ?{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "75b17b3c",
+   "fr": "Un conseil ?{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "105018f0",
+   "fr": "Je cherche un haut\nsport...\nTu en as ?{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "0f2bf46f",
+   "fr": "Une jupe qui\nen jette !{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "6c6e733a",
+   "fr": "Oh, j'ai tout déballé.\nDésolée. Alors, des\nsous-pulls ?{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "9d83be34",
+   "fr": "Tu me montres\ndes hauts ?{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "a16e5f51",
+   "fr": "Un sweat casual à\ncapuche ? Un truc pour\nl'Académie.{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "ab1a4db0",
+   "fr": "Ah oui ! Je venais\nprendre un sous-pull.{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "218f684c",
+   "fr": "Un haut pour moi ?{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "b09c5f4d",
+   "fr": "Je cherche un\nsous-pull casual...{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "775a1de3",
+   "fr": "Bref, tu as\nun gilet ?{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "67a972c3",
+   "fr": "Je cherche une jolie jupe\npour sortir aujourd'hui.{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "5c325df2",
+   "fr": "Je vais passer chez\nune amie. Tu as\nun truc sympa ?{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "6ef681af",
+   "fr": "Des jupes sympas ?{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "9ad574cd",
+   "fr": "C'est juste pour moi.\nUne combinaison,\net que ça saute !{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "55d5d249",
+   "fr": "Des robes qui en jettent\nsur scène ?{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "5bd99eb8",
+   "fr": "... Heu... J'hésite\nentre des jupes...{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "435c884c",
+   "fr": "Mon premier amour vient à\nla réunion d'anciens :\nil me faut un nouveau haut !{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "69fcca98",
+   "fr": "Du rose à\nconseiller ?{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "efb2bca3",
+   "fr": "Je cherche une\nrobe basic.{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "ce2aaf73",
+   "fr": "Je dîne avec mon\nfiancé. Une jolie\nrobe ?{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "26c7b400",
+   "fr": "Des habits mignons\npour changer.\nUn sous-pull ?{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "1c077793",
+   "fr": "Il faut être chic au bilan\nde santé. Une tunique ?{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "67aa00ba",
+   "fr": "Je cherche du\nblanc... Et des\naccessoires !{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "a41137e6",
+   "fr": "Heu... des jupes au\ngenou, vous avez ?{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "443159a6",
+   "fr": "Je vais\npique-niquer : il me\nfaut un pantalon.{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "f7232819",
+   "fr": "Tu as des\npantalons ?{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "084c4d4e",
+   "fr": "La jupe, c'est\nsi dépassé... Tu\nconseilles quoi ?{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "a8af66d5",
+   "fr": "Des sous-pulls ?{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "d378364f",
+   "fr": "Des pantalons ?\nJe vais au parc\nd'attractions.{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "a7cecc34",
+   "fr": "Patronne ! Pile à l'heure !\nTu as du vert à porter ?{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "cae02a99",
+   "fr": "Alors, vous avez des\narticles en cuir ?{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "abaaabbf",
+   "fr": "Je cherche un pantalon\nbrillant aujourd'hui...{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "682a9559",
+   "fr": "Heu, un haut noir ?\nQuelque chose de pas trop\nvoyant, s'il te plaît.{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "fc1e8ee1",
+   "fr": "Oh, je peux avoir\nune jupe noire ?{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "5fc44c18",
+   "fr": "Des robes pour\nune soirée ?{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "cf1b6836",
+   "fr": "Une veste\nunie ?{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "87b6653b",
+   "fr": "Il faut être chic...\nUne robe ?{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "6367e08a",
+   "fr": "J'ai un séminaire.\nUne jolie jupe ?{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "118aea06",
+   "fr": "Je veux des\nchaussures neuves.\nVous conseillez quoi ?{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "e81506e1",
+   "fr": "Vous m'aidez à choisir\nune jolie blouse ?{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "6c7d0fd4",
+   "fr": "Excusez-moi,\nvous avez des\npantalons casual ?{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "704c991e",
+   "fr": "Vous avez des hauts ?{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "11a8b297",
+   "fr": "Des robes simples ?{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "4599662b",
+   "fr": "Je veux un manteau\nbasic. Vous en avez\nun ici ?{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "b1ac80bb",
+   "fr": "Hé, montre-moi\ntes sous-pulls !{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "0a9d8f5f",
+   "fr": "Hé, toi !\nDonne-moi le meilleur\narticle de la boutique !{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "6a1a4451",
+   "fr": "Hors de question !\nHé, toi !\nMontre-moi une veste !{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "8679026a",
+   "fr": "Montre des pantalons !{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "82a5a761",
+   "fr": "... Un peu de\nshopping pour me\nvider la tête ?{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "9cbdc954",
+   "fr": "Noelle est la star,\nalors il me faut\nune robe de princesse !{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "d354dbf2",
+   "fr": "Un truc sympa ?{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "feccd2a7",
+   "fr": "Ça fait longtemps,\nje veux me faire belle.\nDes hauts ?{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "4108f690",
+   "fr": "Hmm, voyons... Des\nhauts, tu choisis ?{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "32a1d53b",
+   "fr": "Des robes mignonnes ici ?{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "53740bab",
+   "fr": "Des habits ou accessoires\nà nœuds, vous avez ?{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "39196d15",
+   "fr": "Je cherche un\njoli haut.{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "ec3bbdb2",
+   "fr": "Vous avez\ndes souliers ?{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "24f381c0",
+   "fr": "Des chapeaux ?{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "c7c6deca",
+   "fr": "Je vais me faire plus jolie,\nmoi aussi. Un imprimé animal,\nvous avez ?{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "1a074182",
+   "fr": "On se fie à mon goût, alors\nje suis venue chercher un\nsuper haut...{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "f67f2310",
+   "fr": "Je m'en remets à toi.\nTu me choisis une mini-jupe\nqui m'ira ?{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "a7e9532a",
+   "fr": "Le shopping, c'est le\nmeilleur remède, non ?\nDu jean, vous avez ?{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "65582420",
+   "fr": "Vous avez une jolie veste ?{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "8860bf53",
+   "fr": "Des hauts que je pourrais\nporter au travail ?{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "9f77f009",
+   "fr": "Des vêtements\nà volants ?{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "dd35134b",
+   "fr": "Je veux me sentir plus\nféminine... Une robe ?{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "a4da2a21",
+   "fr": "Hé, montre-moi juste\nun truc qui me plaira,\nhein ?!{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "ea97868b",
+   "fr": "Un gilet mignon qui\nplairait à Ducky ?{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "79d26a42",
+   "fr": "\"En noir.\"{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "11d3bc0e",
+   "fr": "Tu me choisis une veste ?\nIl me faut un truc pas\ngênant au boulot.{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "612e77e1",
+   "fr": "Choisis un truc\net apporte-le !{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "1b3cf4c5",
+   "fr": "Ouais, je viens acheter.\nDes pantalons ?{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "b90181a4",
+   "fr": "Des sous-pulls à montrer ?{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "18600235",
+   "fr": "Mon mari veut me voir\nen jupe. Vous m'en\nchoisissez une ?{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "02e381a2",
+   "fr": "Du neuf\naujourd'hui ?{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "f01ca5d5",
+   "fr": "Je vais à l'opéra avec des\namis. Je veux une jolie robe\npour mon béguin.{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "7ea48d35",
+   "fr": "Des pantalons ?{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "d70c1edb",
+   "fr": "Je cherche\nun joli\nboléro.{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "8a36f83c",
+   "fr": "Des souliers glamour\npour me remonter le\nmoral ? J'en ai besoin.{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "0dd93672",
+   "fr": "Une petite virée\nshopping, ça tente !{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "8c329357",
+   "fr": "Tu me choisis un collier\npour un rencard ?{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "5e75874c",
+   "fr": "... Non, ce n'est rien.\nJuste un choix...\nDes hauts... snif...{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "51012234",
+   "fr": "Tu me choisis\nun truc joli ?{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "cf14b25a",
+   "fr": "Je cherche une robe.{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "16f79a8a",
+   "fr": "Je cherche une robe\nlongue pour un concert.{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "361c8feb",
+   "fr": "J'aimerais vous voir en\ntenue de travail.\nVous choisissez ?{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "a5630a75",
+   "fr": "Montre-moi ton style de\nboulot aujourd'hui\net choisis-moi un truc.{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "96172d5a",
+   "fr": "Hé, un truc d'été ?\nJe vais souvent à\nHawaï pour le travail.{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "b74ea08c",
+   "fr": "Bonjour.\nDes hauts ?{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "82ce7bc2",
+   "fr": "Un sous-pull, SVP.{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "b8dbeda6",
+   "fr": "Bah, tant qu'à\nfaire, tu as un\ntruc sympa ?{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "4568d304",
+   "fr": "Il ne me faut rien de\nprécis, mais si je\nvois un truc joli...{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "c17f9358",
+   "fr": "Vous avez une robe\npour une soirée ?{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "95ca7cd0",
+   "fr": "Ah, je suis pressée !\nTu me choisis une robe ?{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "f454f769",
+   "fr": "Une robe chouette ?{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "117f6b69",
+   "fr": "Patronne, pile à\nl'heure ! Un truc qui\nvaut le coup ?{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "a0c06767",
+   "fr": "Du beige sympa ?\nMontrez-moi !{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "dd5a9af1",
+   "fr": "Ce taudis est toujours\naussi nul... Allez,\nje t'achète un haut.{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "5ba95eb0",
+   "fr": "Une collègue m'invite\nau ski... Vous avez\ndes manteaux ?{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "556607ae",
+   "fr": "Une vieille amie m'emmène\naux sources chaudes. Je\npeux voir des pantalons ?{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "f879772e",
+   "fr": "Tu me choisis\nune jupe droite ?{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "5560cc07",
+   "fr": "Vous avez un imprimé\nà fleurs ?{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "f55d65cd",
+   "fr": "Vous avez des robes ?{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "a8194f44",
+   "fr": "Des robes de cocktail ?{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "ee5fff91",
+   "fr": "Un joli sous-pull ?{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "1cd52398",
+   "fr": "Je cherche un\nsous-pull aujourd'hui...{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "f1eea747",
+   "fr": "Patronne, un boléro\nglamour pour moi,\ncette fois !{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "d9d362d6",
+   "fr": "Des souliers qui\nvont avec ça ?{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "ca1eb713",
+   "fr": "Je veux faire encore\nplus adulte. Que\nme conseilles-tu ?{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "34bfd34e",
+   "fr": "Bon. Ma couturière me la\nfera... Montre-moi\nune robe longue !{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "a8a1e3de",
+   "fr": "Salut.\nDes hauts ?{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "b6bedd94",
+   "fr": "Alors, laisse-moi\nchoisir un truc.{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "54865d36",
+   "fr": "Allez, je m'achète un\ntruc pour le moral ?{05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "369f0e68",
+   "fr": "Haha, oublie ce que j'ai\ndit... Tu as des sous-pulls\nà me montrer ?{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "5369404a",
+   "fr": "Hé, des hauts chics\nà me montrer ?{05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "3cb9d916",
+   "fr": "Des jupes ?{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "0fdf1ffe",
+   "fr": "Des pantalons chics ?\n{05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "34e3336a",
+   "fr": "Encore un rencard !\nUn avocat, cette fois.\nJe veux être chic.{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "266ec75f",
+   "fr": "Je vais prendre un truc\nsympa avec mes sous !{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "26ca075e",
+   "fr": "Je mets quoi à la soirée\nrencontre ? La paie est loin,\nmais tant pis !{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "6f5f5a1e",
+   "fr": "On va au concert tout à\nl'heure. Un pantalon ?{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "64421766",
+   "fr": "Un truc\nbasic ?{05}{05}{05}"
+  },
+  {
+   "i": 126,
+   "src": "05158c1e",
+   "fr": "Tu choisis pour moi ?{05}{05}{05}"
+  },
+  {
+   "i": 127,
+   "src": "9056546a",
+   "fr": "Je veux des habits ou\naccessoires à pois. Tu as ?{05}{05}{05}"
+  },
+  {
+   "i": 128,
+   "src": "480758e8",
+   "fr": "Je cherche des habits ou\naccessoires en tweed.\nVous en avez ?{05}{05}{05}"
+  },
+  {
+   "i": 129,
+   "src": "1c1ea402",
+   "fr": "Belle vitrine ! Des\npantalons sympas ?{05}{05}{05}"
+  },
+  {
+   "i": 130,
+   "src": "d7646e8c",
+   "fr": "Merci, ça m'aide\nbien. J'en\nachèterai.{05}{05}{05}"
+  },
+  {
+   "i": 131,
+   "src": "5df17612",
+   "fr": "J'ai peu de temps, un\nclient à quatre heures...\nTu me choisis un truc ?{05}{05}{05}"
+  },
+  {
+   "i": 132,
+   "src": "995cd4cc",
+   "fr": "... Ouf, débordée. Mais\nj'ai 30 minutes.\nUn pantalon à choisir ?{05}{05}{05}"
+  },
+  {
+   "i": 133,
+   "src": "ae40ae35",
+   "fr": "Bientôt des vacances\nà Paris.\nUne robe, tu choisis ?{05}{05}{05}"
+  },
+  {
+   "i": 134,
+   "src": "e05218d6",
+   "fr": "Pour le voyage, il me\nfaut aussi un haut\ncontre le soleil.{05}{05}{05}"
+  },
+  {
+   "i": 135,
+   "src": "2fd72328",
+   "fr": "Les souliers comptent...\nTu m'en choisis ?{05}{05}{05}"
+  },
+  {
+   "i": 136,
+   "src": "11bf8309",
+   "fr": "Tu me montres des pantalons ?{05}{05}{05}"
+  },
+  {
+   "i": 137,
+   "src": "a2a0355e",
+   "fr": "Tu me trouves un sous-pull ?{05}{05}{05}"
+  },
+  {
+   "i": 138,
+   "src": "c53df947",
+   "fr": "Tu choisis une robe ?\nSans en faire trop, sinon\nça fait vulgaire.{05}{05}{05}"
+  },
+  {
+   "i": 139,
+   "src": "33e3fd54",
+   "fr": "Tu choisis un truc\nqui me va\naujourd'hui ?{05}{05}{05}"
+  },
+  {
+   "i": 140,
+   "src": "f49fc7f9",
+   "fr": "Je prends un\ntruc aussi !{05}{05}{05}"
+  },
+  {
+   "i": 141,
+   "src": "ac223c1f",
+   "fr": "Vous auriez une\nveste ?{05}{05}{05}"
+  },
+  {
+   "i": 142,
+   "src": "b09e14b2",
+   "fr": "Vous me montrez\nun truc bien ?{05}{05}{05}"
+  },
+  {
+   "i": 143,
+   "src": "f5ae2eec",
+   "fr": "Je veux du jaune,\nhabits ou\naccessoires...{05}{05}{05}"
+  }
+ ]
+}

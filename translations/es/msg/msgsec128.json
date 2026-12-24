@@ -1,0 +1,735 @@
+{
+ "file": "msgsec128.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "9238b1a0",
+   "es": "Corazón de Jin{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "8c35349b",
+   "es": "Visitar a Jin{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "b8720782",
+   "es": "Cita en café{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "b974de48",
+   "es": "Top model{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "c43aac36",
+   "es": "Sangre de Rick{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "3dd6a62c",
+   "es": "Rick y gremio{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "4547fb32",
+   "es": "El dolor de Rick{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "a75aaef6",
+   "es": "Promo de Jin{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "3ffb0ed3",
+   "es": "%s,\n¡qué bien verte!{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "e778af4d",
+   "es": "Eh,\nhoy te ves bien.\nMe alegra verte.{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "d7b14754",
+   "es": "Hola,\nqué sonrisa.{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "288e9c12",
+   "es": "Pedí consejo a Jin\nsobre mi tienda.{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "4ce54486",
+   "es": "Hasta luego.{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "855d9316",
+   "es": "Promo de Leo{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "f0f78418",
+   "es": "¡%s,\nqué suerte verte\naquí!{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "d40425b5",
+   "es": "¡Eh, %s!\n¿Qué tal?{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "18392e17",
+   "es": "¡Eh!\nBuen día.{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "db576b35",
+   "es": "Pedí consejo a Leo\nsobre mi tienda.{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "ea5c8935",
+   "es": "...Es la hora.\n¡Hablamos!{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "af2230a4",
+   "es": "Promo de Yves 1{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "e94c6dca",
+   "es": "Ah, ¿has venido a\nverme? Ji, ji,\nes broma.{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "22626242",
+   "es": "{1B}C9Bonjour{1B}C1{1B}h0111, hermana.\n¡Qué casualidad!{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "06cbedb0",
+   "es": "Hola,\nhermana.{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "5c4dbda2",
+   "es": "Pedí consejo a\nYves de mi tienda.{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "0bdfbbb2",
+   "es": "Voy a un colegio\ninternacional. Todos compran\npor {1B}C9e-commerce{1B}C1{1B}h0301, ¿sabes?{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "fe2116eb",
+   "es": "¿Y si haces una web\nde la tienda?{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "18de2a37",
+   "es": "Y tu {1B}C9Blog{1B}C1{1B}h0251 también...\n¡Lo miraría cada día!{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "eccdaf73",
+   "es": "En {1B}C9Promoción{1B}C6{1B}h0071\nya puedes elegir\n\"Anuncios web\".{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "25c4d38a",
+   "es": "Ingenio +2{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "3c316705",
+   "es": "Qué bien.\n¿Nos vemos?{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "208fd85d",
+   "es": "Promo de Akira 1{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "c5af0e51",
+   "es": "Ah, ¿eres %s?\nEncantado de verte.{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "79110b42",
+   "es": "Hola,\npresentía que te vería,\nno sé por qué...{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "d6ac001c",
+   "es": "%s,\nme alegra verte bien.{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "eb249382",
+   "es": "Pedí consejo a Akira\nsobre mi tienda.{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "4adb051b",
+   "es": "En medicina también se\nusa mucho el {1B}C9DM{1B}C1{1B}h0075 por\nespecialidades.{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "a48e39e7",
+   "es": "Un {1B}C9DM{1B}C1{1B}h0075 escrito a mano,\ncon toque femenino,\ntambién iría bien.{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "74616910",
+   "es": "En {1B}C9Promoción{1B}C6{1B}h0071\nya puedes elegir\n\"{1B}C9DM{1B}C6{1B}h0075\".{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "25c4d38a",
+   "es": "Ingenio +2{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "0763d141",
+   "es": "Me quedaría un rato, pero\nparece que es la hora.\nHasta la próxima.{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "563b2101",
+   "es": "Promo de Fleming 1{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "eb7c8331",
+   "es": "¿Tú otra\nvez?{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "7f8b6ed4",
+   "es": "Hola,\núltimamente no paras.{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "4cb29da2",
+   "es": "Hola,\nbuen día.{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "7c406f1d",
+   "es": "Apetece ir\nde pícnic.{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "b1d522dc",
+   "es": "Pedí consejo a Fleming\nsobre mi tienda.{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "4adc10ca",
+   "es": "¿No va siendo hora?\nHoy ha sido divertido.\nQuedemos otra vez.{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "41174542",
+   "es": "Promo de George 1{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "5538076c",
+   "es": "Aparece Mayu{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "9b79b660",
+   "es": "Qué oportuna.\nQuería hablarte.{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "1715f7f4",
+   "es": "¿Te echo una mano\nen la tienda?{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "162692b0",
+   "es": "Dejo mi exclusiva con\n\"Belfam\". No me gustan\nlas exclusivas.{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "8ef76565",
+   "es": "Aún no he\nfirmado nada.{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "2bd7938c",
+   "es": "¿Un desfile en tu\ntienda? ¡Yo hago\nde modelo!{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "4fc97d4e",
+   "es": "En {1B}C9Promoción{1B}C6{1B}h0071\nya puedes elegir\n\"{1B}C9desfile{1B}C6{1B}h0249\".{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "21f838cd",
+   "es": "El \"{1B}C9desfile{1B}C6{1B}h0249\" puede\nhacerse una vez al año.{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "25c4d38a",
+   "es": "Ingenio +2{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "dde1e398",
+   "es": "Eh,\n%s{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "9027d83f",
+   "es": "%s, esa sonrisa...\nTe alegra verme, ¿eh?{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "3d2d3498",
+   "es": "¡Ah, la famosa {1B}C9dueña{1B}C1{1B}h0005!\n¿Qué tal te va?{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "5f5664d1",
+   "es": "Pedí consejo a George\nsobre mi tienda.{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "dfadc923",
+   "es": "Es la hora. Me voy.\nPronto nos vemos.\nLlámame cuando sea.{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "a55e41dc",
+   "es": "Promo de Rick 1{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "a6180a2c",
+   "es": "Eh, %s{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "85eaeac7",
+   "es": "Hola, buen día.{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "77f221c9",
+   "es": "Ah, ¿%s?\n¡Casualidad!{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "2d64582d",
+   "es": "Pedí consejo a Rick\nsobre mi tienda.{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "eac48486",
+   "es": "Puedes anunciarte\nen revistas de moda.{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "b3220986",
+   "es": "Llega a fans de la moda,\nasí que rinde más.{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "3e924b7d",
+   "es": "En {1B}C9Promoción{1B}C6{1B}h0071\nya puedes elegir\n\"Anuncios en revistas\".{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "25c4d38a",
+   "es": "Ingenio +2{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "c5b1458f",
+   "es": "Bueno,\n¡adiós!{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "9199c174",
+   "es": "Primer café{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "dc9e10b9",
+   "es": "¡Bienvenida!\n¡Esto es Café Pumera!{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "99ff771e",
+   "es": "Disfruta de cócteles\ny buena comida,\nrelájate aquí.{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "8e82a62c",
+   "es": "Los cafés sirven para\noír rumores y subir\ntus atributos.{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "87b23a9e",
+   "es": "Di mi nombre.{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "8567d3f8",
+   "es": "Ah... ¿eres %s?\n¿Serás, acaso,\nhermana de Arisa?{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "74bb038f",
+   "es": "Ya veo, tú también eres\n{1B}C9dueña{1B}C1{1B}h0005.{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "156ab17e",
+   "es": "Arisa también venía mucho...\n¿No está en América?{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "fae7a7b1",
+   "es": "Dicen que en América las\ndueñas son respetadas y\ntienen muchos apoyos.{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "7f1c2c90",
+   "es": "Respeto por el\ntrabajo femenino.{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "9a3fd30c",
+   "es": "Aquí en {1B}C9Harbor City{1B}C1{1B}h0273,\nsoy Kei y te apoyaré.{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "dc36686c",
+   "es": "Como amiga mayor,\ncuéntame tus penas.\nEncantada, %s.{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "e1f7b2ee",
+   "es": "¿Tomas algo conmigo?{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "b258703c",
+   "es": "Quiero un consejo laboral.{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "c9005c31",
+   "es": "¡Gracias!\nBueno, eso es\ntodo por hoy.{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "23dbbfca",
+   "es": "Adiós,\n%s{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "ca23baaf",
+   "es": "¡Dame trucos de negocio!{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "645ef99a",
+   "es": "Ingenio +1{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "1fc2a28b",
+   "es": "¿Consejo de amor?{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "b6a825ab",
+   "es": "%s, ¿qué tipo\nde chico te gusta?{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "0e3999e2",
+   "es": "Encanto +1{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "5bafd8fd",
+   "es": "¿Algo de la carta?{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "645ef99a",
+   "es": "Ingenio +1{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "53267f49",
+   "es": "Adiós, %s.\nTrabaja, pero\n¡ama también!{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "4465faf9",
+   "es": "¡Disfruta la vida!{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "68e9b614",
+   "es": "Mira \"Datos chicos\" para\nver tu romance con los\nchicos que conoces.{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "5554dea3",
+   "es": "Café varios 1{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "e1f7b2ee",
+   "es": "¿Tomas algo conmigo?{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "b258703c",
+   "es": "Quiero un consejo laboral.{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "c9005c31",
+   "es": "¡Gracias!\nBueno, eso es\ntodo por hoy.{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "23dbbfca",
+   "es": "Adiós,\n%s{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "ca23baaf",
+   "es": "¡Dame trucos de negocio!{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "645ef99a",
+   "es": "Ingenio +1{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "1fc2a28b",
+   "es": "¿Consejo de amor?{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "b6a825ab",
+   "es": "%s, ¿qué tipo\nde chico te gusta?{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "0e3999e2",
+   "es": "Encanto +1{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "5bafd8fd",
+   "es": "¿Algo de la carta?{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "645ef99a",
+   "es": "Ingenio +1{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "0feadf7a",
+   "es": "Café varios 2{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "e1f7b2ee",
+   "es": "¿Tomas algo conmigo?{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "b258703c",
+   "es": "Quiero un consejo laboral.{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "c9005c31",
+   "es": "¡Gracias!\nBueno, eso es\ntodo por hoy.{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "23dbbfca",
+   "es": "Adiós,\n%s{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "ca23baaf",
+   "es": "¡Dame trucos de negocio!{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "645ef99a",
+   "es": "Ingenio +1{05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "1fc2a28b",
+   "es": "¿Consejo de amor?{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "b6a825ab",
+   "es": "%s, ¿qué tipo\nde chico te gusta?{05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "0e3999e2",
+   "es": "Encanto +1{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "5bafd8fd",
+   "es": "¿Algo de la carta?{05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "645ef99a",
+   "es": "Ingenio +1{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "b12df155",
+   "es": "Café varios 3{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "e1f7b2ee",
+   "es": "¿Tomas algo conmigo?{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "b258703c",
+   "es": "Quiero un consejo laboral.{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "c9005c31",
+   "es": "¡Gracias!\nBueno, eso es\ntodo por hoy.{05}{05}{05}"
+  },
+  {
+   "i": 126,
+   "src": "23dbbfca",
+   "es": "Adiós,\n%s{05}{05}{05}"
+  },
+  {
+   "i": 127,
+   "src": "ca23baaf",
+   "es": "¡Dame trucos de negocio!{05}{05}{05}"
+  },
+  {
+   "i": 128,
+   "src": "645ef99a",
+   "es": "Ingenio +1{05}{05}{05}"
+  },
+  {
+   "i": 129,
+   "src": "1fc2a28b",
+   "es": "¿Consejo de amor?{05}{05}{05}"
+  },
+  {
+   "i": 130,
+   "src": "b6a825ab",
+   "es": "%s, ¿qué tipo\nde chico te gusta?{05}{05}{05}"
+  },
+  {
+   "i": 131,
+   "src": "0e3999e2",
+   "es": "Encanto +1{05}{05}{05}"
+  },
+  {
+   "i": 132,
+   "src": "5bafd8fd",
+   "es": "¿Algo de la carta?{05}{05}{05}"
+  },
+  {
+   "i": 133,
+   "src": "645ef99a",
+   "es": "Ingenio +1{05}{05}{05}"
+  },
+  {
+   "i": 134,
+   "src": "5d4783a6",
+   "es": "Café varios 4{05}{05}{05}"
+  },
+  {
+   "i": 135,
+   "src": "e1f7b2ee",
+   "es": "¿Tomas algo conmigo?{05}{05}{05}"
+  },
+  {
+   "i": 136,
+   "src": "b258703c",
+   "es": "Quiero un consejo laboral.{05}{05}{05}"
+  },
+  {
+   "i": 137,
+   "src": "c9005c31",
+   "es": "¡Gracias!\nBueno, eso es\ntodo por hoy.{05}{05}{05}"
+  },
+  {
+   "i": 138,
+   "src": "23dbbfca",
+   "es": "Adiós,\n%s{05}{05}{05}"
+  },
+  {
+   "i": 139,
+   "src": "ca23baaf",
+   "es": "¡Dame trucos de negocio!{05}{05}{05}"
+  },
+  {
+   "i": 140,
+   "src": "645ef99a",
+   "es": "Ingenio +1{05}{05}{05}"
+  },
+  {
+   "i": 141,
+   "src": "1fc2a28b",
+   "es": "¿Consejo de amor?{05}{05}{05}"
+  },
+  {
+   "i": 142,
+   "src": "b6a825ab",
+   "es": "%s, ¿qué tipo\nde chico te gusta?{05}{05}{05}"
+  },
+  {
+   "i": 143,
+   "src": "0e3999e2",
+   "es": "Encanto +1{05}{05}{05}"
+  },
+  {
+   "i": 144,
+   "src": "5bafd8fd",
+   "es": "¿Algo de la carta?{05}{05}{05}"
+  },
+  {
+   "i": 145,
+   "src": "645ef99a",
+   "es": "Ingenio +1{05}{05}{05}"
+  }
+ ]
+}

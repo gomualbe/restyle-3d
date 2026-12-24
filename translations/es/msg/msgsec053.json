@@ -1,0 +1,25 @@
+{
+ "file": "msgsec053.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "64ee076e",
+   "es": "Poco género para la meta.\n¿Reponer?{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "d356d618",
+   "es": "No quedan unidades.\n¿Reponer ya?{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "49e1f751",
+   "es": "Ya cumpliste la meta,\n¿reponer igualmente?{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "6bb0f251",
+   "es": "El dinero arriba a la derecha\nen horas de TRABAJO son los\nfondos de la tienda para gastos.{05}{05}{05}"
+  }
+ ]
+}

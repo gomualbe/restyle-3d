@@ -15,16 +15,7 @@ namespace fab {
 namespace fs = std::filesystem;
 namespace {
 
-const char* const kPrepared = "prepared-0.4.1";  // written by fabstyle_tools.build prepare
-
-std::string variant_name(GameVariant v) {
-    switch (v) {
-        case GameVariant::Jp: return "jp";
-        case GameVariant::It: return "it";
-        case GameVariant::En: break;
-    }
-    return "en";
-}
+const char* const kPrepared = "prepared-0.4.5";  // written by fabstyle_tools.build prepare
 
 void append_utf8(std::string& out, std::uint32_t cp) {
     if (cp < 0x80u) {
@@ -237,7 +228,7 @@ bool Wizard::prepared() const {
     if (!in) return false;
     std::string word;
     if (!(in >> word)) return false;
-    return word == variant_name(cfg_.game.variant);
+    return word == variant_entry(cfg_.game.variant).code;
 }
 
 bool Wizard::save() {
@@ -308,12 +299,10 @@ Command Wizard::on_dump_chosen(const fs::path& r) {
     return {};
 }
 
-Command Wizard::on_language_choice(Language language) {
+Command Wizard::on_language_choice(GameVariant language) {
     if (state_ != LauncherState::ChooseLanguage || busy()) return {};
 
-    cfg_.game.variant = language == Language::Japanese  ? GameVariant::Jp
-                        : language == Language::Italian ? GameVariant::It
-                                                        : GameVariant::En;
+    cfg_.game.variant = language;
     save();
     error_.clear();
     pending_error_.clear();
@@ -323,7 +312,7 @@ Command Wizard::on_language_choice(Language language) {
 
     return Command{CommandKind::Prepare,
                    rom(),
-                   variant_name(cfg_.game.variant),
+                   variant_entry(cfg_.game.variant).code,
                    {},
                    {}};
 }
@@ -331,9 +320,7 @@ Command Wizard::on_language_choice(Language language) {
 Command Wizard::on_language_changed() {
     if (busy() || !rom_present() || prepared()) return advance();
     state_ = LauncherState::ChooseLanguage;
-    return on_language_choice(cfg_.game.variant == GameVariant::Jp   ? Language::Japanese
-                              : cfg_.game.variant == GameVariant::It ? Language::Italian
-                                                                     : Language::English);
+    return on_language_choice(cfg_.game.variant);
 }
 
 void Wizard::on_progress(const Progress& p) {

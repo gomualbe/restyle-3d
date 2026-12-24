@@ -1,0 +1,149 @@
+{
+ "file": "MailData.bin",
+ "fields": [
+  {
+   "off": 4,
+   "len": 32,
+   "src": "71837fae",
+   "de": "Fleißig?"
+  },
+  {
+   "off": 36,
+   "len": 256,
+   "src": "e8b49faf",
+   "de": "Arbeitest du fleißig?\nÜbernimm dich nicht\nzu sehr,\nsonst macht dein Körper\nnicht mehr mit.\n"
+  },
+  {
+   "off": 296,
+   "len": 32,
+   "src": "14c7c16b",
+   "de": "Tutorial 0"
+  },
+  {
+   "off": 328,
+   "len": 256,
+   "src": "a4ce9454",
+   "de": "Tutorial 0\n\nVielleicht kommt am\nersten Tag eine\nTutorial-Mail"
+  },
+  {
+   "off": 588,
+   "len": 32,
+   "src": "094faed6",
+   "de": "Tutorial 1"
+  },
+  {
+   "off": 620,
+   "len": 256,
+   "src": "8b2241d0",
+   "de": "Hast du dich an\ndas Spiel schon\ngewöhnt?\n\n(o)/"
+  },
+  {
+   "off": 880,
+   "len": 32,
+   "src": "805e9baf",
+   "de": "Ladengeschäft"
+  },
+  {
+   "off": 912,
+   "len": 256,
+   "src": "e434e151",
+   "de": "Geh in den Laden,\n\nwerktags startest du\ndort die Service-\nphase, am Wochen-\nende die\nVerkaufsphase!"
+  },
+  {
+   "off": 1172,
+   "len": 32,
+   "src": "767f2261",
+   "de": "Sale-Hinweis 3"
+  },
+  {
+   "off": 1204,
+   "len": 256,
+   "src": "8e6e409e",
+   "de": "Es läuft Sale 3"
+  },
+  {
+   "off": 1464,
+   "len": 32,
+   "src": "2367ec94",
+   "de": "Sale-Hinweis 4"
+  },
+  {
+   "off": 1496,
+   "len": 256,
+   "src": "fc3251a5",
+   "de": "Es läuft Sale 4"
+  },
+  {
+   "off": 2924,
+   "len": 32,
+   "src": "71837fae",
+   "de": "Fleißig?"
+  },
+  {
+   "off": 2956,
+   "len": 256,
+   "src": "e8b49faf",
+   "de": "Arbeitest du fleißig?\nÜbernimm dich nicht\nzu sehr,\nsonst macht dein Körper\nnicht mehr mit.\n"
+  },
+  {
+   "off": 3216,
+   "len": 32,
+   "src": "8f15301b",
+   "de": "Sale"
+  },
+  {
+   "off": 3248,
+   "len": 256,
+   "src": "7394f254",
+   "de": "Anscheinend läuft gerade ein Sale"
+  },
+  {
+   "off": 5844,
+   "len": 32,
+   "src": "2f31967c",
+   "de": "Sale-Hinweis"
+  },
+  {
+   "off": 5876,
+   "len": 256,
+   "src": "3313f6d9",
+   "de": "Es läuft ein Sale"
+  },
+  {
+   "off": 8764,
+   "len": 32,
+   "src": "2f31967c",
+   "de": "Sale-Hinweis"
+  },
+  {
+   "off": 8796,
+   "len": 256,
+   "src": "3313f6d9",
+   "de": "Es läuft ein Sale"
+  },
+  {
+   "off": 11684,
+   "len": 32,
+   "src": "2f31967c",
+   "de": "Sale-Hinweis"
+  },
+  {
+   "off": 11716,
+   "len": 256,
+   "src": "3313f6d9",
+   "de": "Es läuft ein Sale"
+  },
+  {
+   "off": 14604,
+   "len": 32,
+   "src": "2f31967c",
+   "de": "Sale-Hinweis"
+  },
+  {
+   "off": 14636,
+   "len": 256,
+   "src": "3313f6d9",
+   "de": "Es läuft ein Sale"
+  }
+ ]
+}

@@ -1,0 +1,480 @@
+{
+ "file": "msgsec161.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "864f4609",
+   "fr": "Special Lv3_Mirei ask 1st time{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "a5701a52",
+   "fr": "Pff, du bas de gamme...\nBon, soit.{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "a0c06767",
+   "fr": "Du beige potable ?\nMontre.{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "0be4b499",
+   "fr": "Special Lv3_Mirei ask 2nd time{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "dd5a9af1",
+   "fr": "Toujours aussi miteux...\nBon, si tu as un beau haut,\nje l'achète.{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "1f501721",
+   "fr": "Special Lv3_Ruri ask 1st time{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "5ba95eb0",
+   "fr": "Des collègues m'ont\ninvitée au ski...\nAvez-vous un manteau ?{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "a666df2a",
+   "fr": "Special Lv3_Ruri ask 2nd time{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "556607ae",
+   "fr": "Une amie d'école m'invite aux\nsources chaudes. Je peux voir\ndes pantalons ?{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "95c59647",
+   "fr": "Special Lv3_Noriko ask 1st time{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "1bb187a6",
+   "fr": "À l'accueil, le fils du patron\nme salue parfois.{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "385c1cb3",
+   "fr": "Il a une éducation raffinée,\nil est charmant.{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "3498afb1",
+   "fr": "Je veux le séduire et\nfaire un beau mari !{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "00af5b0c",
+   "fr": "Si je fais tout pour être plus\njolie, me remarquera-t-il ?{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "f879772e",
+   "fr": "Tu me choisis\nune jupe droite ?{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "835331a4",
+   "fr": "Special Lv3_Noriko ask 2nd time{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "699d5735",
+   "fr": "Je crois que le fils du patron\nm'a regardée aujourd'hui...\nJ'ai rêvé ?{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "bbcf4655",
+   "fr": "Il faudrait que je fasse plus\nféminine... ?{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "5560cc07",
+   "fr": "Des motifs à fleurs\nà me conseiller ?{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "6ad706a0",
+   "fr": "Special Lv3_Sara ask 1st time{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "7357be8d",
+   "fr": "Bonjour, jolie boutique ! Pas\nétonnant que l'article de Rick\nen dise du bien !{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "b562ce78",
+   "fr": "Aujourd'hui, je sors avec mon\nmoniteur, pour la première\nfois en un mois.{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "20b77944",
+   "fr": "Nos rendez-vous sont rares,\nalors j'essaie d'être féminine\npour lui.{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "f55d65cd",
+   "fr": "Vous avez des robes ?{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "64c03004",
+   "fr": "Special Lv3_Sara ask 2nd time{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "48a65fb2",
+   "fr": "Pour qu'il ne me trompe pas,\nj'organise de temps en temps\ndes dîners romantiques.{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "a8194f44",
+   "fr": "Des robes de cocktail ?{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "7b54b491",
+   "fr": "Special Lv3_Neon ask 1st time{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "654ea9d8",
+   "fr": "Coucou ! Je suis\ntoiletteuse près\nd'ici.{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "0a0bb389",
+   "fr": "Après les toilettages, je passe\nsouvent ici.{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "ee5fff91",
+   "fr": "Tu as de beaux sous-pulls ?{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "8c807102",
+   "fr": "Special Lv3_Neon ask 2nd time{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "934d0889",
+   "fr": "Voir des chiens mignons me\nrend toujours douce.{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "1cd52398",
+   "fr": "Aujourd'hui, je voudrais un\nsous-pull, si tu en as...{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "6f219757",
+   "fr": "Special Lv3_Hitomi ask 2nd time{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "0743392b",
+   "fr": "Oh, patronne !\nÇa fait un bail{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "018e1c54",
+   "fr": "Ma boutique marche\nbien ces temps-ci...{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "9a93c11d",
+   "fr": "Je passe même à la\ntélé, je dois donc\nsoigner ma tenue.{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "7003121b",
+   "fr": "Aujourd'hui, choisis-moi\nun boléro {1B}C9glamour{1B}C1{1B}h0276 !{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "2ce340b3",
+   "fr": "Special Lv3_Tamaki ask 2nd time{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "cb0c9a9b",
+   "fr": "Contente de te voir.{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "1d5d3812",
+   "fr": "Écoute ! J'ai ouvert\nla pharmacie de\nmes rêves...{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "c61795ac",
+   "fr": "Ça marche plutôt bien, héhé...{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "d9d362d6",
+   "fr": "Des souliers assortis à cette\ntenue ?{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "ceb241d2",
+   "fr": "Special Lv3_Manami ask 2nd time{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "e7634e38",
+   "fr": "Ça marche toujours autant !\nMe voilà promue au bureau.{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "ca1eb713",
+   "fr": "Je veux m'habiller\nplus en femme. Tu\nme conseilles quoi ?{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "fb0bce6e",
+   "fr": "Special Lv4_Ange ask 1st time{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "d7699d2c",
+   "fr": "Hé ! Les habits achetés ici se\nsont décousus. Vous vérifiez\ncomment, au juste ?{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "6c052c07",
+   "fr": "Toutes mes excuses.\nJe vous l'échange.{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "ad2fae34",
+   "fr": "Je regarde ça.{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "27b54267",
+   "fr": "Regarder ? Vous ne\ncroyez donc pas la\ncliente ?!{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "8836ca36",
+   "fr": "...Patronne, cette personne est un\nvrai {1B}C9râleur{1B}C1{1B}h0228 ! Soyons prudentes\navec elle !{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "2045cf50",
+   "fr": "En l'emballant, je l'ai bien\nvérifié...{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "cc000617",
+   "fr": "Il s'est peut-être\ndécousu quand vous\nl'avez mis ?{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "46904231",
+   "fr": "...Pas faux.{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "34bfd34e",
+   "fr": "Bon, soit. Mon assistante le\nrecoudra. Montrez-moi les\nrobes longues.{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "c0a85edb",
+   "fr": "Special Lv4_Yoshino ask 1st time{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "a8a1e3de",
+   "fr": "Bonjour.\nDes hauts ?{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "70395302",
+   "fr": "Special Lv4_Yoshino ask 2nd time{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "7e9c7c49",
+   "fr": "Coucou, je t'apporte\nun cadeau.{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "a7ae2712",
+   "fr": "Mon mari est le patron, on\nnous en offre plein. Mange-le\nbien frais !{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "b7fa62fc",
+   "fr": "Oh, merci...\nQu'est-ce que ça peut être ?{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "11188262",
+   "fr": "Oh, un melon de grande marque ! Ça\nvaut 15 000 yens ! Tu es gentille,\npatronne !{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "8d218153",
+   "fr": "Hop, au frigo !{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "b6bedd94",
+   "fr": "Alors, choisis-moi\nune pièce ?{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "0b9b35b2",
+   "fr": "Special Lv4_Yoshino ask 3rd time{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "c4487b36",
+   "fr": "Hé !{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "57155cf8",
+   "fr": "Madame Yoshino,\nbienvenue !{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "8d6cefe7",
+   "fr": "J'ai su ça par la femme d'un de\nmes gars...{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "3cd9dc04",
+   "fr": "Paraît que la {1B}C9gérante{1B}C1{1B}h0005\nd'une autre boutique\nt'embête, c'est vrai ?{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "cb83022e",
+   "fr": "Mes gars peuvent\ns'en occuper ?{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "4c4a2af3",
+   "fr": "Hiii !!\nNon, pas du tout, merci de\nvous en soucier !{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "be998af3",
+   "fr": "Tout va bien, vraiment. Aucune\nboutique ne pose problème,\nvoilà !{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "9a7b66b8",
+   "fr": "Hmm, soit. Préviens-moi s'il\narrive quelque chose.{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "54865d36",
+   "fr": "Bon, de quoi me\nremonter ?{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "d56fddf4",
+   "fr": "Special Lv4_Kanoko ask 1st time{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "cf71f04b",
+   "fr": "Tu es comme moi quand\nj'étais jeune...{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "1c423d13",
+   "fr": "Si des femmes comme toi ne\nse battent pas, le monde ne\ntournera pas rond.{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "2667c17c",
+   "fr": "Tu sais ? En Suisse,\n4 ministres sur 7\nsont des femmes.{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "ce568241",
+   "fr": "Les femmes au\npouvoir : la paix.{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "5cbf1d41",
+   "fr": "Personne ne veut qu'on\ny tue des enfants.{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "369f0e68",
+   "fr": "Oh, oh, je radote...\nTu me montres des\nsous-pulls ?{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "69cf6c49",
+   "fr": "Special Lv4_Kanoko ask 2nd time{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "24744e44",
+   "fr": "Pour moi, le shopping,\nc'est ma récompense.{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "54c0e913",
+   "fr": "Plus je travaille,\nplus j'achète !{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "517d96a4",
+   "fr": "Si on ne dépense pas,\nl'économie cale aussi.{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "3b513973",
+   "fr": "Et les hommes, ils\ndépensent en quoi ?{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "2ae9df5d",
+   "fr": "Alcool, jeu,\nfemmes... beurk !{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "da08f6b5",
+   "fr": "Je tiens un restaurant, je ne\npeux pas blâmer les hommes.{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "18a6be52",
+   "fr": "Allez, je dépense pour le bien\nde tous !{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "5369404a",
+   "fr": "Montre-moi des hauts\nchics, tu veux ?{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "bbb98ff1",
+   "fr": "Special Lv4_Kanoko ask 3rd time{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "f7b347b6",
+   "fr": "Au restaurant, on sert sur les\ntatamis, non ? Je veux porter\ndes volants.{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "3cb9d916",
+   "fr": "Des jupes ?{05}{05}{05}"
+  }
+ ]
+}

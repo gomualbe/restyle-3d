@@ -1,0 +1,1615 @@
+{
+ "file": "msgsec107.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "047f15c7",
+   "de": "Ich ging zur\n{1B}C9Hori-Klinik{1B}C6{1B}h0127,\nwie Mari riet{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "18a9c703",
+   "de": "Die {1B}C9Hori-Klinik{1B}C6{1B}h0127 war so edel,\ngar nicht wie ein\nnormales Krankenhaus{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "f31196f4",
+   "de": "Nummer 7,\nbitte{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "d46fb5ee",
+   "de": "Bitte Platz nehmen{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "ee2efbbc",
+   "de": "Hallo.\nWas führt dich...{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "d6bcc9a9",
+   "de": "Oh...!{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "b7efdb1e",
+   "de": "Du bist's{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "83824437",
+   "de": "Oh, von neulich!?\nVielen Dank noch mal\n{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "eca4cbc5",
+   "de": "Keine Ursache{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "3f86bb8b",
+   "de": "Kein Fieber...{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "5f4a53f9",
+   "de": "Mir ist nicht gut, und\ndiese Praxis ist beliebt\n{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "8a9122cc",
+   "de": "Aha{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "a83a2629",
+   "de": "Ja.\nIch untersuche dich.\nOberteil hoch{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "70c83c63",
+   "de": "Ich wurde so rot, als\nwollte mir das Herz\naus der Brust springen{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "d1bbce80",
+   "de": "BH kann an bleiben.\nEs ist etwas kalt...\nNun umdrehen{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "9bc4871a",
+   "de": "Schau nach oben.\nIch prüfe die\nLidränder{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "03fa35bd",
+   "de": "Nichts Ernstes...{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "5e2f2b8e",
+   "de": "Zur Sicherheit\nmachen wir Blutbild{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "41e23373",
+   "de": "Etwas blutarm. Ich\ngeb dir Eisen{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "4c90899a",
+   "de": "Befund: Blutarmut{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "86469055",
+   "de": "Tust du, was ich sagte,\ngeht's dir bald wieder\ngut. Gute Besserung!{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "e15ab94b",
+   "de": "Die Spannung wich,\nich war erschöpft{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "feb7427e",
+   "de": "Telefon klingelt{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "a1bae8c0",
+   "de": "Hallo, Chefin?\nWie war's beim Arzt?\nIch war besorgt...{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "7436b234",
+   "de": "Hä?\nDein Helfer war\nDr. Hori?{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "c6ae2b52",
+   "de": "Den meinte ich!\nSüß und nett{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "eaa5c627",
+   "de": "Er ist berühmt und hat\nin Amerika studiert!{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "4ac90869",
+   "de": "Also, Chefin, bedank dich\noder so,{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "500ef308",
+   "de": "Fandest du einen Vorwand,\num ihn einzuladen?{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "61b5923e",
+   "de": "Ich sagte Mari, bei\nder Untersuchung war\ner zu beschäftigt.{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "aaad7b48",
+   "de": "...Das war die Chance!\nSo ein Pech.{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "7a9a6b39",
+   "de": "Und wie geht's dir\njetzt?{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "5f5cae0b",
+   "de": "Ich sagte, es sei\nnicht so wild.{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "ff831d67",
+   "de": "Zum Glück! Übernimm dich\nnicht, ja?{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "9d2568f3",
+   "de": "Du kennst jetzt Akira!\nHerrendaten aktualisiert.{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "a44e047a",
+   "de": "Akira ist da{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "e5423df0",
+   "de": "Oh, %s!\nHallo!{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "fba05854",
+   "de": "Ah... du...{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "76148e02",
+   "de": "Wie fühlst du dich\nseitdem?\nIch bin Akira Hori{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "87e0de45",
+   "de": "Ich bin Arzt in der\n\"{1B}C9Hori-Klinik{1B}C1{1B}h0127\"\ndrei Blocks von hier.{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "7e52ae84",
+   "de": "Gelbe Antworten ändern\ndein Liebesschicksal.{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "84a82448",
+   "de": "Wenn du Zeit hast,\nkommst du mit\nmir?{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "15418ed2",
+   "de": "Danke.{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "87b23a9e",
+   "de": "Ich stellte mich vor{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "dc5ba64a",
+   "de": "Du bist wohl {1B}C9Margerite{1B}C1{1B}h0129.\nIn Amerika nennt man\nmich Meg.{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "16280be1",
+   "de": "Du musst nicht Doktor\nsagen. Außerhalb der\nKlinik: Akira.{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "79e96be5",
+   "de": "...Oh, hallo.\nLass dir Zeit.{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "964dc94e",
+   "de": "Na, ich geh dann.{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "1b9017ef",
+   "de": "Akira wollte dir wohl\nnicht näherkommen.\nEr saß woanders.{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "346a1986",
+   "de": "Liebesglück vorbei{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "88700b7e",
+   "de": "Wir saßen am selben Tisch\nund sahen die Karte an.{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "eb9d4ab2",
+   "de": "Was bestellen?{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "cb09d66d",
+   "de": "Du bist etwas blutarm,\nalso nicht zu viel\nKoffein.{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "dff93cba",
+   "de": "Der Tee kam und duftete\nherrlich{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "892d73d2",
+   "de": "Ich nehm {1B}C9Earl Grey{1B}C1{1B}h0130{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "1fec3f5e",
+   "de": "{1B}C9Earl Grey{1B}C1{1B}h0130\nist mit\n{1B}C9Bergamotte{1B}C1{1B}h0131 aromatisiert.{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "feed9e10",
+   "de": "Wir tranken eine Weile\nTee zusammen.{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "48883deb",
+   "de": "Akira sah auf\nsein Telefon.{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "53b040c8",
+   "de": "Sorry, die Klinik hat\nangerufen. Ich muss\nlos.{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "9441db26",
+   "de": "Das war schön, danke!{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "bcfb2439",
+   "de": "Eine schöne Zeit mit\nAkira{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "ee9fda72",
+   "de": "Nach der Arbeit ging's mir nicht\nso gut, also ging ich\nzur {1B}C9Hori-Klinik{1B}C6{1B}h0127{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "1e7d5e3d",
+   "de": "Hallo,\ndu warst's?{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "9c551357",
+   "de": "Akira verlor\nein Blatt{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "fec82556",
+   "de": "Ich hob es auf\nund gab's zurück{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "18d96227",
+   "de": "Danke. Ein Brief von\neinem Jungen aus Fukuoka{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "76288ab2",
+   "de": "Schwer krank,\ndenkt er an andere\nund klagt nie{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "d1d168d3",
+   "de": "Ich operiere\nihn{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "621cee6a",
+   "de": "Nach Untersuchung\nund etwas Ruhe,{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "7a153472",
+   "de": "Nach der Sprechstunde redeten\nAkira und ich über Hobbys\nund Arbeit. Ein schöner Tag{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "b863563b",
+   "de": "Chefin, weißt du?\nDr. Hori hat eine\nGeliebte{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "c6fb2a10",
+   "de": "Er ist beliebt, viele\nMädchen umschwärmen ihn,{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "7c4ca924",
+   "de": "aber er soll mit einer\ntollen Blondine\nrumgeknutscht haben...{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "7e52ae84",
+   "de": "Gelbe Antworten ändern\ndein Liebesleben{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "3b5345b8",
+   "de": "Schön lohnt sich{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "cb3bd45e",
+   "de": "Echt!?\nIch schau nach...!\n{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "017f3a5c",
+   "de": "Ich ging zur\n{1B}C9Hori-Klinik{1B}C6{1B}h0127{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "8c6d5ec6",
+   "de": "Hm...\nNicht so\nmeins{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "568b459d",
+   "de": "Ich ignorierte\nes und arbeitete{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "847a34f5",
+   "de": "Ich schloss wie immer\nund ging allein heim{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "7b5adf0a",
+   "de": "Eine Liebe ging vorbei{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "c5f48858",
+   "de": "Ich suchte Akira im\nHof und hörte\nStimmen{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "7925a83a",
+   "de": "Hey, komm, bitte?\nIch will auch eine weiße Jacke{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "1aac1132",
+   "de": "Akiras sanftes Lächeln\ngalt ihr...{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "c29892de",
+   "de": "Hä?\nWas ist, Chefin?\nIch bin fertig...{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "264060df",
+   "de": "Ich erzählte Mari von der\nSache in der {1B}C9Hori-Klinik{1B}C6{1B}h0127{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "6129f42d",
+   "de": "Was!? Du sahst\nHoris Geliebte?{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "468b017f",
+   "de": "Hm... Also stimmt\ndas Gerücht...{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "2fa1443a",
+   "de": "%s, du warst\nselten im Laden{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "2df54527",
+   "de": "Ich kam, weil ich ein\nKleid wollte{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "72b96a6e",
+   "de": "Die Chefin war krank\nund ging zum Arzt{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "df3d6a02",
+   "de": "Zum Arzt? Hier muss das\ndie {1B}C9Hori-Klinik{1B}C1{1B}h0127\nsein!{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "018f619f",
+   "de": "Dort soll Doktor Akira\nsuperscharf sein!\nDen will ich sehen{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "31abac2c",
+   "de": "Schade! Dr. Hori soll\neine schöne\nFreundin haben!{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "e4cb5e50",
+   "de": "Verstehe... Ein toller\nArzt ist halt beliebt,\nnicht?{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "88d47624",
+   "de": "...wollte ihn bald sehen.\nEr ist ja noch Single{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "054b8ec2",
+   "de": "Ich komme\nmit %s!{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "0a459905",
+   "de": "Naomi drängte so lange,\ndass wir schließlich zur\n{1B}C9Hori-Klinik{1B}C6{1B}h0127 gingen{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "b324650c",
+   "de": "An der {1B}C9Hori-Klinik{1B}C6{1B}h0127\ntrafen wir Akira, der\ngerade in den Hof kam{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "7e944f3c",
+   "de": "Du siehst toll\naus heute, %s{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "e5423df0",
+   "de": "Oh, hallo!\nGrüß dich{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "541e0a7c",
+   "de": "Damit eilte Akira\ndavon{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "ee17a1a2",
+   "de": "Er ist echt so cool!{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "86190067",
+   "de": "Bei dem Aussehen ist er\nsicher sehr beliebt!{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "cfccda11",
+   "de": "Akira nachgesehen...{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "d2ca7dd2",
+   "de": "In einer Hofecke mit\neiner Frau{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "abf28909",
+   "de": "Die Frau scheint\nzu weinen{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "d9e14fdd",
+   "de": "Akira hält die\nweinende Frau und\numarmt sie sanft{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "a19c4eba",
+   "de": "%s, schau! Der Arzt ist\nso beliebt!{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "6046c5f1",
+   "de": "Was für ein Anblick!\nWär ich doch die Frau{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "866840fb",
+   "de": "Willkommen!{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "4414b763",
+   "de": "Toller Laden!{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "521357c0",
+   "de": "Bist du die {1B}C9Inhaberin{1B}C1{1B}h0005?\nIch bin Hori Midori,\nAkiras Schwester{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "0f92eb44",
+   "de": "Mein Bruder hat mir\nvon dir erzählt. Du\nwarst immer so nett{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "1c8e14d7",
+   "de": "Das war die Frau bei\nAkira. Ich sagte es\nauch Mari{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "9d0fe4f7",
+   "de": "Ach was! Sie ist die\nSchwester? Wie\nschön!{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "a8740afa",
+   "de": "Hä?{05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "3d2d8549",
+   "de": "Nein, nein!\nIst nichts!{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "7f9c788c",
+   "de": "Mein Bruder liebt seinen\nBeruf, ist aber\netwas begriffsstutzig...{05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "bb8cb7c4",
+   "de": "So lieb, ein\ntoller Bruder{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "2ece299e",
+   "de": "Kümmere dich weiter\num meinen Bruder{05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "8a758c44",
+   "de": "Er sagte, mein Geburtstags-\ngeschenk soll ich bei dir\nim Laden holen{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "e6385416",
+   "de": "Eine weiße\nJacke bitte{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "a0745a3f",
+   "de": "Gern, ich hole\neine{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "d3253f2a",
+   "de": "Ähm, eine Frage.\nDas im Hof der Klinik{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "473a93fb",
+   "de": "der Arzt umarmte eine Frau.\nDas hab ich gehört.\nIst das seine Freundin?{05}{05}{05}"
+  },
+  {
+   "i": 126,
+   "src": "c0aa6d45",
+   "de": "Was!?\nEr?{05}{05}{05}"
+  },
+  {
+   "i": 127,
+   "src": "c5773455",
+   "de": "Ich erzählte Midori,\nwas Naomi und ich\nneulich gesehen hatten{05}{05}{05}"
+  },
+  {
+   "i": 128,
+   "src": "9c321f2c",
+   "de": "Oh, Akira hatte\nes schwer.\nEin Notfall{05}{05}{05}"
+  },
+  {
+   "i": 129,
+   "src": "9f3b9c49",
+   "de": "Ein Kind wurde angefahren,\nund die Mutter\nwar in Panik...{05}{05}{05}"
+  },
+  {
+   "i": 130,
+   "src": "7df523b7",
+   "de": "Akira beruhigte\nsie, und später\nwar sie ruhiger{05}{05}{05}"
+  },
+  {
+   "i": 131,
+   "src": "e17c8594",
+   "de": "Dem Kind geht's gut,\nheißt es{05}{05}{05}"
+  },
+  {
+   "i": 132,
+   "src": "74a8484d",
+   "de": "Wow!\nChefin, wir müssen sofort\nNaomi Bescheid geben{05}{05}{05}"
+  },
+  {
+   "i": 133,
+   "src": "8db916f4",
+   "de": "Chefin, Naomi fragt ständig\nnach dem Arzt.\nSie steht auf ihn{05}{05}{05}"
+  },
+  {
+   "i": 134,
+   "src": "3b3786aa",
+   "de": "Dr. Akira? Klar\nbewundere ich ihn auch{05}{05}{05}"
+  },
+  {
+   "i": 135,
+   "src": "468382b2",
+   "de": "Midori kam rein{05}{05}{05}"
+  },
+  {
+   "i": 136,
+   "src": "273a4173",
+   "de": "%s,\nich geh zu meinem Bruder{05}{05}{05}"
+  },
+  {
+   "i": 137,
+   "src": "09868df4",
+   "de": "Wenn du magst,\nkomm doch mit{05}{05}{05}"
+  },
+  {
+   "i": 138,
+   "src": "7e52ae84",
+   "de": "Wähl die gelbe Antwort,\ndas ändert dein Liebesglück{05}{05}{05}"
+  },
+  {
+   "i": 139,
+   "src": "9686246e",
+   "de": "Akira hat\nheute frei{05}{05}{05}"
+  },
+  {
+   "i": 140,
+   "src": "89c9cb54",
+   "de": "Sehr gern!{05}{05}{05}"
+  },
+  {
+   "i": 141,
+   "src": "b1af5bf6",
+   "de": "Wie schön!\nDann gehen\nwir gleich?{05}{05}{05}"
+  },
+  {
+   "i": 142,
+   "src": "ae7381ba",
+   "de": "Heute nicht...\nEin andermal\n{05}{05}{05}"
+  },
+  {
+   "i": 143,
+   "src": "537e2e29",
+   "de": "Ach so...\nSchade{05}{05}{05}"
+  },
+  {
+   "i": 144,
+   "src": "847a34f5",
+   "de": "Ich schloss wie immer\nund ging allein heim{05}{05}{05}"
+  },
+  {
+   "i": 145,
+   "src": "1b638021",
+   "de": "Liebeschance verpasst{05}{05}{05}"
+  },
+  {
+   "i": 146,
+   "src": "98a14664",
+   "de": "Akira!\nHey, Besuch!\nRate!{05}{05}{05}"
+  },
+  {
+   "i": 147,
+   "src": "b0db10c0",
+   "de": "Ah, Midori?{05}{05}{05}"
+  },
+  {
+   "i": 148,
+   "src": "4a850c21",
+   "de": "Oh... hallo! Wieso\nmit Midori...{05}{05}{05}"
+  },
+  {
+   "i": 149,
+   "src": "95084462",
+   "de": "Hihi, überrascht?\nIch wollte eh in den\nLaden, da lud ich ein{05}{05}{05}"
+  },
+  {
+   "i": 150,
+   "src": "1778ef32",
+   "de": "Hier, die CD\nzurück. Danke{05}{05}{05}"
+  },
+  {
+   "i": 151,
+   "src": "ccd64e03",
+   "de": "Bitte,\nkomm rein{05}{05}{05}"
+  },
+  {
+   "i": 152,
+   "src": "2b354c36",
+   "de": "Ich hole dir\nwas zu trinken{05}{05}{05}"
+  },
+  {
+   "i": 153,
+   "src": "cff33273",
+   "de": "Mein erster freier Tag\nseit Langem, da wollte\nich kochen{05}{05}{05}"
+  },
+  {
+   "i": 154,
+   "src": "54e6f3ec",
+   "de": "Isst du mit?{05}{05}{05}"
+  },
+  {
+   "i": 155,
+   "src": "7c6794a7",
+   "de": "Midori stellte Getränke\nfür die beiden hin{05}{05}{05}"
+  },
+  {
+   "i": 156,
+   "src": "febef4c8",
+   "de": "Er kocht toll!\nAber ich habe leider\nschon etwas vor{05}{05}{05}"
+  },
+  {
+   "i": 157,
+   "src": "9b8ca49a",
+   "de": "Fühl dich wohl{05}{05}{05}"
+  },
+  {
+   "i": 158,
+   "src": "514faa32",
+   "de": "Midori lächelte strahlend,\nließ die beiden allein\nund ging heim{05}{05}{05}"
+  },
+  {
+   "i": 159,
+   "src": "d042123e",
+   "de": "Oh, so\neilig...{05}{05}{05}"
+  },
+  {
+   "i": 160,
+   "src": "fd42d3c5",
+   "de": "Danke, dass du immer für\nmeine Schwester da bist.{05}{05}{05}"
+  },
+  {
+   "i": 161,
+   "src": "4f36863a",
+   "de": "Midori verlor früh die\nMutter, darum sucht sie\nmanchmal Zuneigung.{05}{05}{05}"
+  },
+  {
+   "i": 162,
+   "src": "230c8e88",
+   "de": "Schön, dass du\nda bist.{05}{05}{05}"
+  },
+  {
+   "i": 163,
+   "src": "1cdc0e00",
+   "de": "Akiras Zimmer war\nordentlich, mit\nzartem Duft.{05}{05}{05}"
+  },
+  {
+   "i": 164,
+   "src": "a06b56ca",
+   "de": "Da er Arzt ist, merkte ich:\nkein Parfüm, sondern\n{1B}C9Raumduft{1B}C6{1B}h0132.{05}{05}{05}"
+  },
+  {
+   "i": 165,
+   "src": "47a39210",
+   "de": "Magst du den Duft?\nDas ist {1B}C9Bergamotte{1B}C1{1B}h0131.{05}{05}{05}"
+  },
+  {
+   "i": 166,
+   "src": "eb27f79d",
+   "de": "Er tötet Keime, hilft\nbei Akne und Ausschlag\nund macht Appetit!{05}{05}{05}"
+  },
+  {
+   "i": 167,
+   "src": "2774d628",
+   "de": "Er entspannt auch!{05}{05}{05}"
+  },
+  {
+   "i": 168,
+   "src": "87689216",
+   "de": "...Nun zum Hauptgang:\nLieber Leber\noder Thunfisch?{05}{05}{05}"
+  },
+  {
+   "i": 169,
+   "src": "5a4b7d3b",
+   "de": "Lieber Leber.{05}{05}{05}"
+  },
+  {
+   "i": 170,
+   "src": "9e2decf5",
+   "de": "Sehr gut.\nLeber hat viel Eisen,\ngut gegen Blutarmut.{05}{05}{05}"
+  },
+  {
+   "i": 171,
+   "src": "ba7b718b",
+   "de": "Gern Thunfisch.{05}{05}{05}"
+  },
+  {
+   "i": 172,
+   "src": "e01e3977",
+   "de": "Mit etwas Spinat\nals Beilage{05}{05}{05}"
+  },
+  {
+   "i": 173,
+   "src": "8a1b8b6f",
+   "de": "steigt {1B}C9Hämoglobin{1B}C1{1B}h0133,\ngut gegen Blutarmut!{05}{05}{05}"
+  },
+  {
+   "i": 174,
+   "src": "50839fd9",
+   "de": "Während er kochte,\nlegte ich eine\nCD von Midori ein,{05}{05}{05}"
+  },
+  {
+   "i": 175,
+   "src": "f5f19885",
+   "de": "Ich sah aufs Meer hinunter.\nMöwen und Jachten im\nAbendrot, wie im Film!{05}{05}{05}"
+  },
+  {
+   "i": 176,
+   "src": "906fe006",
+   "de": "Das schnelle Gericht kam\nmit Silberbesteck...{05}{05}{05}"
+  },
+  {
+   "i": 177,
+   "src": "95563843",
+   "de": "schön auf dem\nEsstisch gedeckt.{05}{05}{05}"
+  },
+  {
+   "i": 178,
+   "src": "8027d901",
+   "de": "Greif zu!\nDies Essen ist für die\nUnausgeschlafenen!{05}{05}{05}"
+  },
+  {
+   "i": 179,
+   "src": "05cc4e7e",
+   "de": "Leckeres Essen und\nAkiras Fürsorge...\nEin schönes Mahl.{05}{05}{05}"
+  },
+  {
+   "i": 180,
+   "src": "ae3d2d11",
+   "de": "Akira erzählte, wie er\nMidori großzog, die\nbeide Eltern verlor,{05}{05}{05}"
+  },
+  {
+   "i": 181,
+   "src": "9752f53d",
+   "de": "und dass Midori %s\njetzt schätzt und\nsehr gern hat{05}{05}{05}"
+  },
+  {
+   "i": 182,
+   "src": "7e52ae84",
+   "de": "Wähl die gelbe Antwort,\ndas ändert dein Liebesglück{05}{05}{05}"
+  },
+  {
+   "i": 183,
+   "src": "2e2abd32",
+   "de": "Gehen wir in die Lounge?{05}{05}{05}"
+  },
+  {
+   "i": 184,
+   "src": "3bcafc7e",
+   "de": "Okay{05}{05}{05}"
+  },
+  {
+   "i": 185,
+   "src": "3d243e4d",
+   "de": "In der Lounge...\nAkiras Hand auf meiner Schulter{05}{05}{05}"
+  },
+  {
+   "i": 186,
+   "src": "cee65378",
+   "de": "Oh, sorry.\nErschreckt?{05}{05}{05}"
+  },
+  {
+   "i": 187,
+   "src": "2e937c6c",
+   "de": "Schon gut,\nich leite auch eine\nSportpraxis. Massage kann ich{05}{05}{05}"
+  },
+  {
+   "i": 188,
+   "src": "3b82796a",
+   "de": "Ich spürte Akiras Atem\nund Wärme ganz nah{05}{05}{05}"
+  },
+  {
+   "i": 189,
+   "src": "57d8a9e8",
+   "de": "Die Knoten müssen weg.\nDer Arzt massiert billiger\nals der Masseur, weißt du{05}{05}{05}"
+  },
+  {
+   "i": 190,
+   "src": "f8f26cb7",
+   "de": "Ich dankte für die sanfte,\ngeschickte Massage{05}{05}{05}"
+  },
+  {
+   "i": 191,
+   "src": "b6374913",
+   "de": "Schön, dass es\ngefiel{05}{05}{05}"
+  },
+  {
+   "i": 192,
+   "src": "6e6a3489",
+   "de": "Gehen wir nächstes Mal\nirgendwo mit Aussicht hin?{05}{05}{05}"
+  },
+  {
+   "i": 193,
+   "src": "6c326bb8",
+   "de": "Echte Ruhe in der\nNatur baut\nStress ab{05}{05}{05}"
+  },
+  {
+   "i": 194,
+   "src": "9f5932c0",
+   "de": "Gehen hält dich\nschön und gesund{05}{05}{05}"
+  },
+  {
+   "i": 195,
+   "src": "875affd0",
+   "de": "Das bewegt Blut,\nspült Laktat\nund so weg...{05}{05}{05}"
+  },
+  {
+   "i": 196,
+   "src": "a4cc2e08",
+   "de": "Oh, sorry.\nSpiel ich den Arzt?\nDas nervt sicher{05}{05}{05}"
+  },
+  {
+   "i": 197,
+   "src": "04a31961",
+   "de": "Ich geh dann...{05}{05}{05}"
+  },
+  {
+   "i": 198,
+   "src": "e88da6d6",
+   "de": "Ah, du musst früh raus...\nIch bring dich heim{05}{05}{05}"
+  },
+  {
+   "i": 199,
+   "src": "fb1e6f2a",
+   "de": "Akira brachte mich\nheim{05}{05}{05}"
+  },
+  {
+   "i": 200,
+   "src": "39d02b57",
+   "de": "Akira hielt sich\nzurück: viel zu tun{05}{05}{05}"
+  },
+  {
+   "i": 201,
+   "src": "7690111b",
+   "de": "\"Pass auf dich auf und\ngenieß jeden Tag\", sagte\nAkira und ging...{05}{05}{05}"
+  },
+  {
+   "i": 202,
+   "src": "8fc0b48a",
+   "de": "Keine Liebe geworden{05}{05}{05}"
+  },
+  {
+   "i": 203,
+   "src": "f1927f64",
+   "de": "An der Wand lehnte\neine Gitarre, und\nich fragte danach...{05}{05}{05}"
+  },
+  {
+   "i": 204,
+   "src": "3289fe08",
+   "de": "Seit dem Tod der Mutter\nspielte Akira oft Gitarre\ngegen die Einsamkeit...{05}{05}{05}"
+  },
+  {
+   "i": 205,
+   "src": "fbfc86fc",
+   "de": "Ich bat Akira,\netwas zu spielen...{05}{05}{05}"
+  },
+  {
+   "i": 206,
+   "src": "ae7530a1",
+   "de": "Akira sang mit\nschöner Stimme{05}{05}{05}"
+  },
+  {
+   "i": 207,
+   "src": "8919f50c",
+   "de": "Diese neue Seite machte\nden Tag wunderbar...{05}{05}{05}"
+  },
+  {
+   "i": 208,
+   "src": "feb7427e",
+   "de": "Telefon klingelt{05}{05}{05}"
+  },
+  {
+   "i": 209,
+   "src": "dfac2f9d",
+   "de": "Hallo,\n%s...{05}{05}{05}"
+  },
+  {
+   "i": 210,
+   "src": "6476ed1e",
+   "de": "Wie besprochen,\nmachen wir ein Picknick,\nwenn du Zeit hast?{05}{05}{05}"
+  },
+  {
+   "i": 211,
+   "src": "acac2864",
+   "de": "Ich warte\nim Park...{05}{05}{05}"
+  },
+  {
+   "i": 212,
+   "src": "04679bc1",
+   "de": "Um Akira zu treffen, geh in\nden Park, wenn seine\nInitiale erscheint...{05}{05}{05}"
+  },
+  {
+   "i": 213,
+   "src": "d794c506",
+   "de": "Oh, hallo!{05}{05}{05}"
+  },
+  {
+   "i": 214,
+   "src": "39ff3966",
+   "de": "Hübsch wie immer{05}{05}{05}"
+  },
+  {
+   "i": 215,
+   "src": "75644c42",
+   "de": "Hallo!\nKomm, los geht's!{05}{05}{05}"
+  },
+  {
+   "i": 216,
+   "src": "ba383711",
+   "de": "Ich hab heute\nein Bento!{05}{05}{05}"
+  },
+  {
+   "i": 217,
+   "src": "30bd560f",
+   "de": "Eine leckere, ausgewogene\nBox stand für dich\nbereit...{05}{05}{05}"
+  },
+  {
+   "i": 218,
+   "src": "4ddab0fc",
+   "de": "Akira erzählte, er habe sich\nvor Regen gefürchtet und\nauf heute gefreut...{05}{05}{05}"
+  },
+  {
+   "i": 219,
+   "src": "d2751f1d",
+   "de": "...Es wird kühl.\nGehen wir heim?{05}{05}{05}"
+  },
+  {
+   "i": 220,
+   "src": "8f181ba6",
+   "de": "Ah...{05}{05}{05}"
+  },
+  {
+   "i": 221,
+   "src": "91cd5621",
+   "de": "Kalte Hände{05}{05}{05}"
+  },
+  {
+   "i": 222,
+   "src": "36bc2acc",
+   "de": "Kälte macht krank.\nKühlst du aus, sinkt\ndie Abwehrkraft{05}{05}{05}"
+  },
+  {
+   "i": 223,
+   "src": "3a2a4e0d",
+   "de": "Wärmen wir uns.\nSetz dich her.{05}{05}{05}"
+  },
+  {
+   "i": 224,
+   "src": "7bfc60bf",
+   "de": "Ich setzte mich, und Akira\nzog mir sogar die Schuhe aus\nund massierte Hände und Füße{05}{05}{05}"
+  },
+  {
+   "i": 225,
+   "src": "420083d8",
+   "de": "Siehst du? Dein\nKreislauf wird besser.\nDir wird warm.{05}{05}{05}"
+  },
+  {
+   "i": 226,
+   "src": "ad66d70c",
+   "de": "Gehen wir?{05}{05}{05}"
+  },
+  {
+   "i": 227,
+   "src": "e99a1da4",
+   "de": "Frierst du leicht,\nachte aufs Essen.{05}{05}{05}"
+  },
+  {
+   "i": 228,
+   "src": "69a33cfe",
+   "de": "Ingwertee, Wurzelgemüse\nwärmen auch.\n{1B}C9Essen ist Medizin{1B}C1{1B}h0135...{05}{05}{05}"
+  },
+  {
+   "i": 229,
+   "src": "90d42872",
+   "de": "Nach der Massage\nsah mich Akira\nernst an.{05}{05}{05}"
+  },
+  {
+   "i": 230,
+   "src": "cf12cc67",
+   "de": "...Wir sehen uns länger nicht.\nIch reise für die OP des\nKindes nach Fukuoka{05}{05}{05}"
+  },
+  {
+   "i": 231,
+   "src": "58eb9b67",
+   "de": "Ich rufe dann an{05}{05}{05}"
+  },
+  {
+   "i": 232,
+   "src": "06525cbb",
+   "de": "Auf dem Heimweg nahm Akira\ndeine Hand in die Tasche und\nstreichelte sie sanft{05}{05}{05}"
+  },
+  {
+   "i": 233,
+   "src": "333656b8",
+   "de": "Die Wellen sagten Adieu,\ndie Vögel sangen auf\ndem Heimweg...{05}{05}{05}"
+  },
+  {
+   "i": 234,
+   "src": "feb7427e",
+   "de": "Telefon klingelt{05}{05}{05}"
+  },
+  {
+   "i": 235,
+   "src": "4c92733d",
+   "de": "Hallo, hier Midori.\nAkira ist zurück von\nder Reise. Kommst du?{05}{05}{05}"
+  },
+  {
+   "i": 236,
+   "src": "9c83438a",
+   "de": "Ich sorge mich.\nEr wirkt so geknickt...\nBitte komm.{05}{05}{05}"
+  },
+  {
+   "i": 237,
+   "src": "5ab6e35d",
+   "de": "Akira angerufen.{05}{05}{05}"
+  },
+  {
+   "i": 238,
+   "src": "a325f472",
+   "de": "Mich sehen?\nJetzt?{05}{05}{05}"
+  },
+  {
+   "i": 239,
+   "src": "32baa70d",
+   "de": "...Na gut. Ich\nbin zu Hause.\nDie Tür ist auf{05}{05}{05}"
+  },
+  {
+   "i": 240,
+   "src": "a7c1da86",
+   "de": "Akira trank,\nder Blick leer{05}{05}{05}"
+  },
+  {
+   "i": 241,
+   "src": "f63e5a62",
+   "de": "Ah...{05}{05}{05}"
+  },
+  {
+   "i": 242,
+   "src": "17596e21",
+   "de": "Endlich sah Akira\nzu mir auf{05}{05}{05}"
+  },
+  {
+   "i": 243,
+   "src": "a5d9e570",
+   "de": "--10% Chance.\nOhne OP noch drei\noder vier Monate{05}{05}{05}"
+  },
+  {
+   "i": 244,
+   "src": "5652e4a4",
+   "de": "Der Junge, erst 10,\nentschied über sein\nLeben selbst...{05}{05}{05}"
+  },
+  {
+   "i": 245,
+   "src": "79cc6c45",
+   "de": "Nur ein Lächeln{05}{05}{05}"
+  },
+  {
+   "i": 246,
+   "src": "cb57ffd8",
+   "de": "\"Ich gebe mein Bestes,\nbitte\", sagte er und\nvertraute mir alles an,{05}{05}{05}"
+  },
+  {
+   "i": 247,
+   "src": "c19ffdfc",
+   "de": "und ich hab ihn\nenttäuscht{05}{05}{05}"
+  },
+  {
+   "i": 248,
+   "src": "1c09f3fa",
+   "de": "Hier muss man oft\nAbschied nehmen{05}{05}{05}"
+  },
+  {
+   "i": 249,
+   "src": "2f9ccca5",
+   "de": "Bitte hör auf!\nAlkohol ist Gift\n{05}{05}{05}"
+  },
+  {
+   "i": 250,
+   "src": "87fd11e6",
+   "de": "Du bist toll,\nDoktor. Gib dir\nnicht die Schuld{05}{05}{05}"
+  },
+  {
+   "i": 251,
+   "src": "2fdc2194",
+   "de": "Ich nahm den\nCognac weg{05}{05}{05}"
+  },
+  {
+   "i": 252,
+   "src": "d2956dda",
+   "de": "Der Junge darf mich\nnicht so sehen{05}{05}{05}"
+  },
+  {
+   "i": 253,
+   "src": "16eca144",
+   "de": "Ich weiß, Grübeln\nbringt nichts{05}{05}{05}"
+  },
+  {
+   "i": 254,
+   "src": "6fe8d3b1",
+   "de": "Und dass Vergangenes\ndie Zukunft baut{05}{05}{05}"
+  },
+  {
+   "i": 255,
+   "src": "258db5cc",
+   "de": "Aber bitte, lass mich\nfür jetzt allein{05}{05}{05}"
+  },
+  {
+   "i": 256,
+   "src": "59274c1e",
+   "de": "Was ist nur los,\nAkira? Wie lange\nwillst du so bleiben?{05}{05}{05}"
+  },
+  {
+   "i": 257,
+   "src": "c54e84bc",
+   "de": "Wer dich liebt,\nhasst dich so!{05}{05}{05}"
+  },
+  {
+   "i": 258,
+   "src": "0e9954e4",
+   "de": "...Verzeih.\nIch war nicht ich{05}{05}{05}"
+  },
+  {
+   "i": 259,
+   "src": "4c7572f5",
+   "de": "Ich bringe was Warmes{05}{05}{05}"
+  },
+  {
+   "i": 260,
+   "src": "6df4a684",
+   "de": "Danke für\ndie Sorge.\nGeht schon{05}{05}{05}"
+  },
+  {
+   "i": 261,
+   "src": "c336808a",
+   "de": "Ich verließ Akiras\nZimmer und ging heim{05}{05}{05}"
+  },
+  {
+   "i": 262,
+   "src": "ef0b83c8",
+   "de": "Selbst so willst du\nmich trösten?{05}{05}{05}"
+  },
+  {
+   "i": 263,
+   "src": "b4518eb8",
+   "de": "Ich tauge nicht\nals Arzt. So viel\nhab ich gelernt{05}{05}{05}"
+  },
+  {
+   "i": 264,
+   "src": "954590f5",
+   "de": "Und selbst das\nfühlt sich leer an{05}{05}{05}"
+  },
+  {
+   "i": 265,
+   "src": "4732f86c",
+   "de": "Eh ich dich unglücklich\nmache, vergiss mich{05}{05}{05}"
+  },
+  {
+   "i": 266,
+   "src": "184f1c79",
+   "de": "Lass mich allein.\nBitte geh{05}{05}{05}"
+  },
+  {
+   "i": 267,
+   "src": "df64dd26",
+   "de": "Auf Midoris Drängen räumte\nich die Küche auf, und als\nich gehen wollte...{05}{05}{05}"
+  },
+  {
+   "i": 268,
+   "src": "09231e4e",
+   "de": "Ich hörte Akira\nsingen{05}{05}{05}"
+  },
+  {
+   "i": 269,
+   "src": "511b040f",
+   "de": "\"Geh. Bleib\nnicht. Es ist\nmeine Schuld\"{05}{05}{05}"
+  },
+  {
+   "i": 270,
+   "src": "acdf8b39",
+   "de": "...Diese Worte\nklangen so traurig\nin meinem Herzen{05}{05}{05}"
+  },
+  {
+   "i": 271,
+   "src": "577872ad",
+   "de": "Voll bittersüßer\nTrauer schloss ich\nleise die Tür{05}{05}{05}"
+  },
+  {
+   "i": 272,
+   "src": "feb7427e",
+   "de": "Telefon klingelt{05}{05}{05}"
+  },
+  {
+   "i": 273,
+   "src": "b0cafc07",
+   "de": "Kommst du zu mir?\nIch muss reden.\nIch warte{05}{05}{05}"
+  },
+  {
+   "i": 274,
+   "src": "8e708d93",
+   "de": "Letzte Woche kam ein Paket\nvon {1B}C9Doktor Wan{1B}C1{1B}h0137{05}{05}{05}"
+  },
+  {
+   "i": 275,
+   "src": "b968d50e",
+   "de": "{1B}C9Doktor Wan{1B}C1{1B}h0137 ist ein\nberühmter Arzt für {1B}C9Ayurveda{1B}C1{1B}h0140\nund Yoga{05}{05}{05}"
+  },
+  {
+   "i": 276,
+   "src": "dd41fa05",
+   "de": "Ich war im Ausland\nsein Schüler{05}{05}{05}"
+  },
+  {
+   "i": 277,
+   "src": "71dd7e19",
+   "de": "{1B}C9Doktor Wan{1B}C1{1B}h0137 kennt mich\nnoch, aber...{05}{05}{05}"
+  },
+  {
+   "i": 278,
+   "src": "d156397d",
+   "de": "Erst verstand ich\nnicht, warum er mir\netwas schickt{05}{05}{05}"
+  },
+  {
+   "i": 279,
+   "src": "388064af",
+   "de": "Aber... es warst die\nganze Zeit du{05}{05}{05}"
+  },
+  {
+   "i": 280,
+   "src": "fc266164",
+   "de": "Er schickte mir die\nArznei und einen Brief.\nDarin stand...{05}{05}{05}"
+  },
+  {
+   "i": 281,
+   "src": "d2cd03ac",
+   "de": "\"Wie du weißt, hat der Mensch\nvon Natur {1B}C9Abwehrkraft{1B}C1{1B}h0141\nund {1B}C9Heilkraft{1B}C1{1B}h0142\"{05}{05}{05}"
+  },
+  {
+   "i": 282,
+   "src": "817bbf39",
+   "de": "\"Bleib zuversichtlich.\nLass dein Herz nicht\nder Krankheit weichen\"{05}{05}{05}"
+  },
+  {
+   "i": 283,
+   "src": "005ff645",
+   "de": "\"Zu glauben, du lebst\nnur für dich, ist falsch\"{05}{05}{05}"
+  },
+  {
+   "i": 284,
+   "src": "05e81f37",
+   "de": "\"Überlege gut,\nwarum es dich\nauf der Welt gibt\"{05}{05}{05}"
+  },
+  {
+   "i": 285,
+   "src": "db90728c",
+   "de": "\"Dr. Stanley Wan\"\nSo stand es da{05}{05}{05}"
+  },
+  {
+   "i": 286,
+   "src": "3314509d",
+   "de": "...Ich hatte sogar\nvergessen, dass ich\nLuft zum Atmen brauche,{05}{05}{05}"
+  },
+  {
+   "i": 287,
+   "src": "adf1cb55",
+   "de": "Die Sonne schenkt ihr\nLicht allen gleich{05}{05}{05}"
+  },
+  {
+   "i": 288,
+   "src": "a4a43f57",
+   "de": "Die Natur hält mich am\nLeben. Ich will so viele\nretten, wie ich kann{05}{05}{05}"
+  },
+  {
+   "i": 289,
+   "src": "37148816",
+   "de": "Endlich weiß ich,\ndas alles kam\ndurch dich...{05}{05}{05}"
+  },
+  {
+   "i": 290,
+   "src": "8a4fce04",
+   "de": "Danke{05}{05}{05}"
+  },
+  {
+   "i": 291,
+   "src": "410e897c",
+   "de": "Akira nahm sanft\nmeine Hand{05}{05}{05}"
+  },
+  {
+   "i": 292,
+   "src": "c727147d",
+   "de": "Liebe Hände...{05}{05}{05}"
+  },
+  {
+   "i": 293,
+   "src": "71106568",
+   "de": "Damit diese Hände nie\nwieder kalt werden,\nwill ich sie schützen...{05}{05}{05}"
+  },
+  {
+   "i": 294,
+   "src": "61bbd6d1",
+   "de": "Ich war eine Weile\nbei Akira{05}{05}{05}"
+  },
+  {
+   "i": 295,
+   "src": "ef2562e8",
+   "de": "Midori und Akira\nkamen{05}{05}{05}"
+  },
+  {
+   "i": 296,
+   "src": "079f2435",
+   "de": "Oh, %s!{05}{05}{05}"
+  },
+  {
+   "i": 297,
+   "src": "b788ad95",
+   "de": "Oh, hallo{05}{05}{05}"
+  },
+  {
+   "i": 298,
+   "src": "4e0a1c89",
+   "de": "Geht ihr aus?{05}{05}{05}"
+  },
+  {
+   "i": 299,
+   "src": "af4492dc",
+   "de": "Ja, sie bestanden darauf,\ndass wir im Hotelgarten\nTee trinken{05}{05}{05}"
+  },
+  {
+   "i": 300,
+   "src": "6d5b230d",
+   "de": "Ihr seid so innig!{05}{05}{05}"
+  },
+  {
+   "i": 301,
+   "src": "147f1c1a",
+   "de": "Tee in der tollen\nGartenlounge,\ndachte ich{05}{05}{05}"
+  },
+  {
+   "i": 302,
+   "src": "9060183e",
+   "de": "Teuer, also zahlt\nder Bruder{05}{05}{05}"
+  },
+  {
+   "i": 303,
+   "src": "7e52ae84",
+   "de": "Wähl die gelbe Antwort,\ndas ändert dein Liebesglück{05}{05}{05}"
+  },
+  {
+   "i": 304,
+   "src": "2db5b17b",
+   "de": "Oh, möchtest du,\n%s, nicht auch\nmitkommen?{05}{05}{05}"
+  },
+  {
+   "i": 305,
+   "src": "bb734e81",
+   "de": "Darf ich wirklich mit?{05}{05}{05}"
+  },
+  {
+   "i": 306,
+   "src": "b3a4cf43",
+   "de": "Klar doch!\nDu bist willkommen.\nMein Bruder ist so öde{05}{05}{05}"
+  },
+  {
+   "i": 307,
+   "src": "57b07163",
+   "de": "Sehr gern!{05}{05}{05}"
+  },
+  {
+   "i": 308,
+   "src": "1ee69b44",
+   "de": "Muss was erledigen...{05}{05}{05}"
+  },
+  {
+   "i": 309,
+   "src": "cc345274",
+   "de": "Oh... wie\nschade{05}{05}{05}"
+  },
+  {
+   "i": 310,
+   "src": "f9f40a67",
+   "de": "Schönen\nfreien Tag!{05}{05}{05}"
+  },
+  {
+   "i": 311,
+   "src": "1ae5e805",
+   "de": "Allein den Tag\nverbracht{05}{05}{05}"
+  },
+  {
+   "i": 312,
+   "src": "7b5adf0a",
+   "de": "Eine Liebe ging vorbei{05}{05}{05}"
+  },
+  {
+   "i": 313,
+   "src": "05cd2280",
+   "de": "%s,\ndu bist so tüchtig! Toll!\nSo ein Stil, ich bewundere dich{05}{05}{05}"
+  },
+  {
+   "i": 314,
+   "src": "03d7384f",
+   "de": "Midori ist jetzt\nFan von %s{05}{05}{05}"
+  },
+  {
+   "i": 315,
+   "src": "f67915d9",
+   "de": "%s soll ja auch\nganz oben im\nAward-Ranking sein...{05}{05}{05}"
+  },
+  {
+   "i": 316,
+   "src": "3915e7c4",
+   "de": "Sie wirkt sanft, aber hat\neinen starken Willen...\nFinde ich auch{05}{05}{05}"
+  },
+  {
+   "i": 317,
+   "src": "de9a45f3",
+   "de": "...Ich dachte, Akira behandelt\nFrauen rein sachlich, aber er\nkann schöne Dinge sagen{05}{05}{05}"
+  },
+  {
+   "i": 318,
+   "src": "ccc7b4b8",
+   "de": "Ist %s wohl\nbesonders...{05}{05}{05}"
+  },
+  {
+   "i": 319,
+   "src": "e5c592fd",
+   "de": "Zu dritt hatten wir\neine tolle Zeit{05}{05}{05}"
+  },
+  {
+   "i": 320,
+   "src": "01979b0b",
+   "de": "Du und Akira seid euch näher!\nHerrendaten aktualisiert{05}{05}{05}"
+  },
+  {
+   "i": 321,
+   "src": "b219dd40",
+   "de": "Charme plus 5!{05}{05}{05}"
+  }
+ ]
+}

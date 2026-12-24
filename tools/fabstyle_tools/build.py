@@ -336,7 +336,7 @@ def run_game(variant: str, data: Path, sdk_dir: Path, toolchain: Path, jobs: int
     return 0
 
 
-PREPARED = "prepared-0.4.1"
+PREPARED = "prepared-0.4.5"
 TITLE = "0004000000071D00"
 
 

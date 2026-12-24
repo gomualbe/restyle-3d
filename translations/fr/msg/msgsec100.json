@@ -1,0 +1,410 @@
+{
+ "file": "msgsec100.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "59e22139",
+   "fr": "Essai photo,\nà vous, patronne !\n{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "5dadf8b0",
+   "fr": "Waouh !\nLes clientes vont\nadorer !{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "5dadf8b0",
+   "fr": "Waouh !\nLes clientes vont\nadorer !{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "718c968a",
+   "fr": "Super, je\nprends ça !{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "9583505a",
+   "fr": "Un rencard ! Sympa !{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "97f92441",
+   "fr": "Super, super !\nTrop mignon !{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "ba57e678",
+   "fr": "Oh... bravo.\nÇa m'intéresse\nencore plus.{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "ba589f46",
+   "fr": "C'est superbe !{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "37dc387f",
+   "fr": "Génial !\nUrgent !{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "338d7c28",
+   "fr": "Oh, c'est joli !\nJe peux l'avoir ?{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "ce3c4174",
+   "fr": "Waouh... ravissant.\nJe le prends.{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "aaabbb5e",
+   "fr": "Waouh, ravissant !{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "634a927a",
+   "fr": "Trop chou !\nJe prends !{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "09bbe29b",
+   "fr": "Voilà pour la soirée clientes.\nBeau travail aujourd'hui !\n{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "e3d5617f",
+   "fr": "Bravo, tu ouvres !{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "c5447c1d",
+   "fr": "Ça ne vient pas de la {1B}C9Banque principale{1B}C1{1B}h0000,\nc'est un cadeau de ma part !{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "3d4678f1",
+   "fr": "Tu vas à l'{1B}C9Académie{1B}C1{1B}h0001\nà partir d'avril, non ?{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "4270bcac",
+   "fr": "Bravo.\nSœur d'Arisa.{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "2267711f",
+   "fr": "Arisa... elle rêvait tant du\n{1B}C9Business Award{1B}C1{1B}h0002 {1B}C9Platinum{1B}C1{1B}h0003...\nsi fort...{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "0f5f9ee7",
+   "fr": "Elle te le confie.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "02a839cd",
+   "fr": "Pour gagner le {1B}C9Platinum Award{1B}C1{1B}h0003\naux Awards, il te faudra...{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "3d43b6d8",
+   "fr": "Il faut rénover la boutique\net réassortir.{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "53e4f02b",
+   "fr": "J'ai vraiment besoin d'{1B}C9un prêt{1B}C1{1B}h0004.{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "f474f616",
+   "fr": "Oh, coucou ! Je peux te\nproposer un truc, nouvelle\n{1B}C9Gérante{1B}C1{1B}h0005 ?{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "5a78c074",
+   "fr": "Dans un mois.\nSi tu atteins ton objectif,\nje t'invite à dîner !{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "bd90e071",
+   "fr": "Voici le {1B}C9Business Award{1B}C1{1B}h0002\nde cette année.{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "d0a7cd14",
+   "fr": "Je vais annoncer le\n{1B}C9Platinum Award{1B}C1{1B}h0003.{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "7fee57b6",
+   "fr": "\"{1B}C9Fabulous{1B}C1{1B}h0006\"{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "a8d138ff",
+   "fr": "Félicitations !\nBravo ! Incroyable !\nMerveilleux... Bravo !!{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "6f4d5e68",
+   "fr": "Félicitations !{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "312aa99b",
+   "fr": "Incroyable !{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "8f1531d6",
+   "fr": "J'ai écrit à ma sœur,\nArisa.{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "2449a345",
+   "fr": "Un mail est arrivé.{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "04ae74be",
+   "fr": "\"Re : Bravo\"{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "721019f9",
+   "fr": "\"Gagner le\n{1B}C9Platinum Award{1B}C1{1B}h0003...\nTu t'es vraiment démenée.\"{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "0fc5d96d",
+   "fr": "\"Telle que tu es, tu pourrais viser\nune {1B}C9gérante{1B}C1{1B}h0005 de premier plan,\nmême au niveau mondial.\"{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "25117935",
+   "fr": "\"Envie de l'étranger ?\"{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "2319b74d",
+   "fr": "\"Rien ne presse, hein ?\nQuand tu voudras\nviser encore plus haut.\"{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "4b85e5fb",
+   "fr": "\"Appelle-moi.\nJe t'aiderai.\"{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "79605446",
+   "fr": "\"Héhé, vivement\nça !\"{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "34433db4",
+   "fr": "%s !\nBravo pour le {1B}C9Bronze{1B}C1{1B}h0020.\nBien mérité.{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "b1306d95",
+   "fr": "Bravo pour le {1B}C9Argent{1B}C1{1B}h0022.\nTu es formidable...{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "a7c04404",
+   "fr": "Au niveau 3, tu viseras sans doute\nles {1B}C9célébrités{1B}C1{1B}h0026.{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "ddaa2ea9",
+   "fr": "Relève un\nnouveau défi.\nC'est super !{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "86694e16",
+   "fr": "Avec toi.\nÀ plus !{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "262657e8",
+   "fr": "Incroyable ! Tu as eu le\n{1B}C9Gold Award{1B}C1{1B}h0023... !{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "89475364",
+   "fr": "Ensuite, le sommet rêvé :\nle {1B}C9Platinum Award{1B}C1{1B}h0003.\nFonce !{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "546f7a92",
+   "fr": "Repose-toi bien ce\nsoir, pour demain.{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "1c7b3926",
+   "fr": "Un beau jeune homme, les yeux\nplissés au doux parfum, s'est\narrêté devant la boutique.{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "63f1a4d1",
+   "fr": "Oh là là...{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "22439884",
+   "fr": "Il a vu un vélo et des sacs\npoubelles devant\n\"%s\" et les a rangés.{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "0e14f5c9",
+   "fr": "La devanture désordonnée\nétait rangée, et il est\nparti d'un bon pas.{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "14c716b8",
+   "fr": "Noël : Leo{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "9fe8e67b",
+   "fr": "%s,\ntrop classe !\nÇa te va bien.{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "3b842951",
+   "fr": "Et puis...\nLeo, par là...{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "4e47257c",
+   "fr": "Ah, je peux pas...{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "0641b35a",
+   "fr": "Mais non... Tout le\nmonde en met !{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "4e67a95d",
+   "fr": "En voyant Leo, Kei et\nmoi n'avons pu nous\nretenir de rire.{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "eee6ffb1",
+   "fr": "J'avais dit non...\nAh, il s'amuse.{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "2d32ba8f",
+   "fr": "Saya arrive !{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "4da16d0f",
+   "fr": "Oh ! Quelle bonne surprise...\nSaya, de \"Gelpin\".\nÇa te va vraiment bien !{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "28ded211",
+   "fr": "J'ai bossé dur toute l'année,\nalors je viens à cette fête\nme faire plaisir.{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "c607ba4c",
+   "fr": "Tu veux venir\nt'amuser aussi ?{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "c3c31bef",
+   "fr": "Ouf... super !{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "c3665542",
+   "fr": "Quel super Noël !\nPeut-être parce que tu étais là.\nCe sourire, le mieux !{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "50007a95",
+   "fr": "... Joyeux Noël.{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "71bd2721",
+   "fr": "Voici ton cadeau\nde Noël.{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "f40fd22b",
+   "fr": "Tu as obtenu le\nlegging peint (rouge) !{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "be49e8ea",
+   "fr": "Tu peux le porter à\nl'\"{1B}C9Armoire{1B}C6{1B}h0288\"\ndu boudoir.{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "40299a5a",
+   "fr": "La main de Leo a frôlé la tienne.{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "d5cf6bd8",
+   "fr": "Tes mains sont\nfroides... Prends\nles miennes !{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "5ede6ff8",
+   "fr": "Leo a pris tes mains\ndans les siennes.{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "4c2d6754",
+   "fr": "... Au fait, c'est de\nquel côté, chez toi ?\nJe te raccompagne.{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "904be602",
+   "fr": "Allez !\nOn y va !{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "03d9493c",
+   "fr": "J'ai passé un joli Noël\navec Leo.{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "9fe8e67b",
+   "fr": "%s,\ntrop classe !\nÇa te va bien.{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "2d32ba8f",
+   "fr": "Saya apparaît !{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "4da16d0f",
+   "fr": "Oh ! Quelle bonne surprise...\nSaya, de \"Gelpin\".\nÇa te va vraiment bien !{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "28ded211",
+   "fr": "J'ai bossé dur toute l'année,\nalors je viens à cette fête\nme faire plaisir.{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "c607ba4c",
+   "fr": "Tu veux venir\nt'amuser aussi ?{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "097f94ed",
+   "fr": "On a bien profité.{05}{05}{05}"
+  }
+ ]
+}

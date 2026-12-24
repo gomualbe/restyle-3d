@@ -1,0 +1,725 @@
+{
+ "file": "msgsec042.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "50da5b92",
+   "de": "Ich brauche Basics.\nHast du was Schönes?{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "693ae41b",
+   "de": "Ich treffe Leona wieder beim\nKochkurs, such mir was\nCooles aus, ja?{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "18d836f8",
+   "de": "Hast du heute\nTops da?{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "5e681e90",
+   "de": "Habt ihr Schuhe?{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "75b17b3c",
+   "de": "Hast du Empfehlungen?{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "105018f0",
+   "de": "Ich suche ein\nsportliches Top...\nhast du eins?{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "0f2bf46f",
+   "de": "Ich brauche einen\nRock, was Gewagtes!{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "6c6e733a",
+   "de": "Oh, ich hab alles rausgelassen.\nSorry. Also, hast du\nBasics für mich?{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "9d83be34",
+   "de": "Zeigst du mir\nein paar Tops?{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "a16e5f51",
+   "de": "Hast du einen Casual-Hoodie?\nWas, das ich an der\nAkademie tragen kann{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "ab1a4db0",
+   "de": "Ach ja! Ich wollte\nheute Basics holen{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "218f684c",
+   "de": "Hast du Tops für mich?{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "b09c5f4d",
+   "de": "Ich suche ein paar\nlässige Basics...{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "775a1de3",
+   "de": "Egal, hast du\neine Weste?{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "67a972c3",
+   "de": "Ich suche heute einen\nschönen Ausgehrock{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "5c325df2",
+   "de": "Ich geh zu einer\nFreundin. Hast du\nwas Schönes?{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "6ef681af",
+   "de": "Hast du schöne Röcke?{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "9ad574cd",
+   "de": "Nur so für mich\nzur Pflege. Einen\nJumpsuit, aber flott!{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "55d5d249",
+   "de": "Kleider, die auf der\nBühne richtig wirken?{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "5bd99eb8",
+   "de": "...Äh... ich überlege noch,\nwelchen Rock...{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "435c884c",
+   "de": "Meine erste Liebe kommt\nzum Klassentreffen, ich\nbrauche ein neues Top!{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "69fcca98",
+   "de": "Irgendwas\nin Pink?{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "efb2bca3",
+   "de": "Ich suche ein\nschlichtes Kleid{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "ce2aaf73",
+   "de": "Ich gehe mit meinem\nVerlobten essen. Hast du\nein schönes Kleid?{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "26c7b400",
+   "de": "Ich will was Süßes\nzur Abwechslung.\nHast du Basics?{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "1c077793",
+   "de": "Muss zum Check-up schick sein.\nHast du eine Tunika?{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "67aa00ba",
+   "de": "Ich suche was\nWeißes...\nauch Accessoires!{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "a41137e6",
+   "de": "Äh... hast du\nknielange Röcke?{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "443159a6",
+   "de": "Ich gehe zum\nPicknick und\nbrauche eine Hose{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "f7232819",
+   "de": "Hey, gute Hosen\nda?{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "084c4d4e",
+   "de": "Röcke sind so\nvon gestern...\nEmpfehlungen?{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "a8af66d5",
+   "de": "Hey, Basics da?{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "d378364f",
+   "de": "Hosen da? Ich geh\nin den Freizeit-\npark{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "a7cecc34",
+   "de": "Oh, Chefin! Gutes Timing!\nHast du was in Grün?{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "cae02a99",
+   "de": "Sag, hast du heute\nSachen aus Leder?{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "abaaabbf",
+   "de": "Ich suche heute\neine Glanzhose...{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "682a9559",
+   "de": "Äh, hast du ein schwarzes\nTop? Nichts zu\nAuffälliges, bitte.{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "fc1e8ee1",
+   "de": "Oh, hast du\neinen schwarzen Rock?{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "5fc44c18",
+   "de": "Hast du Kleider\nfür eine Party?{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "cf1b6836",
+   "de": "Hast du eine\nschlichte Jacke?{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "87b6653b",
+   "de": "Ich muss mich schick machen...\nHast du ein Kleid?{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "6367e08a",
+   "de": "Ich muss zum Seminar.\nHast du einen schönen Rock?{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "118aea06",
+   "de": "Ich kauf neue Schuhe.\nMan sagte, du weißt,\nwas gut ist?{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "e81506e1",
+   "de": "Hilfst du mir, eine\nschöne Bluse zu finden?{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "6c7d0fd4",
+   "de": "Oh, entschuldige.\nHast du lässige\nHosen?{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "704c991e",
+   "de": "Hast du Tops?{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "11a8b297",
+   "de": "Einteiler da?{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "4599662b",
+   "de": "Ich möchte eine\nschlichte Jacke.\nHast du so was hier?{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "b1ac80bb",
+   "de": "He, zeig mir\ndeine Basics!{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "0a9d8f5f",
+   "de": "He, Mädel!\nGib mir das Beste,\nwas du hast!{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "6a1a4451",
+   "de": "Ohne mich! He,\nMädel, zeig mir\neine Jacke!{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "8679026a",
+   "de": "Zeig mir Hosen!{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "82a5a761",
+   "de": "...Vielleicht ein\nEinkauf für den\nKopf. Was da?{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "9cbdc954",
+   "de": "Noelle ist der Star,\nalso brauche ich ein\nPrinzessinnenkleid!{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "d354dbf2",
+   "de": "Hast du was Gutes?{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "feccd2a7",
+   "de": "Lange her, ich will\nmich mal schick machen.\nHast du Tops?{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "4108f690",
+   "de": "Hm, mal sehen...\nSuchst du Tops aus?{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "32a1d53b",
+   "de": "Süße Kleider hier?{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "53740bab",
+   "de": "Hast du Kleidung oder\nAccessoires mit Schleifen?{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "39196d15",
+   "de": "Ich suche heute\nein schönes Top.{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "ec3bbdb2",
+   "de": "Habt ihr\nSchuhe?{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "24f381c0",
+   "de": "Habt ihr Hüte?{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "c7c6deca",
+   "de": "Ich will auch hübscher\nwerden. Hast du was mit\nTiermuster?{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "1a074182",
+   "de": "Alle loben mein Auge für\nOutfits, also such ich hier\nein tolles Top...{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "f67f2310",
+   "de": "Ich überlass dir alles.\nSuchst du mir einen\nMinirock aus, der passt?{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "a7e9532a",
+   "de": "Shoppen ist doch die\nbeste Medizin, oder?\nHast du was aus Denim?{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "65582420",
+   "de": "Hast du eine schöne Jacke?{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "8860bf53",
+   "de": "Hast du Tops, die ich zur\nArbeit tragen kann?{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "9f77f009",
+   "de": "Hast du was\nmit Rüschen?{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "dd35134b",
+   "de": "Ich will femininer wirken...\nHast du ein Kleid?{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "a4da2a21",
+   "de": "He, zeig mir einfach\nwas, das mir gefällt,\nokay?!{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "ea97868b",
+   "de": "Hast du eine süße Strickjacke,\ndie Ducky lieben würde?{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "79d26a42",
+   "de": "\"In Schwarz.\"{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "11d3bc0e",
+   "de": "Suchst du mir eine Jacke aus?\nEtwas, für das ich mich im\nJob nicht schämen muss.{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "612e77e1",
+   "de": "Such einfach was aus\nund bring es her!{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "1b3cf4c5",
+   "de": "Ja, ich bin zum Shoppen da.\nHosen?{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "b90181a4",
+   "de": "Zeigst du mir Basics?{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "18600235",
+   "de": "Mein Mann will mich im\nRock sehen. Suchst du\nmir einen aus?{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "02e381a2",
+   "de": "Hast du heute\nwas Gutes?{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "f01ca5d5",
+   "de": "Ich geh mit Freunden in die\nOper und will ein schönes\nKleid für meinen Schwarm.{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "7ea48d35",
+   "de": "Hast du Hosen?{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "d70c1edb",
+   "de": "Ich suche\neinen\nBolero{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "8a36f83c",
+   "de": "Glamour-Schuhe,\ndie mich aufheitern?\nIch brauche die.{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "0dd93672",
+   "de": "Ich will heute\nschön shoppen{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "8c329357",
+   "de": "Suchst du mir eine\nKette für ein Date aus?{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "5e75874c",
+   "de": "...Ach, nichts.\nSuch mir nur was aus...\nTops... schnief...{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "51012234",
+   "de": "Suchst du mir was\nSchönes aus?{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "cf14b25a",
+   "de": "Ich suche ein Kleid{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "16f79a8a",
+   "de": "Ich suche ein langes\nKleid für ein Konzert.{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "361c8feb",
+   "de": "Ich will dich mal in\nArbeitskleidung sehen.\nSuch was aus?{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "a5630a75",
+   "de": "Zeig mir heute wieder\ndeinen Arbeitsstil und\nsuch mir was aus.{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "96172d5a",
+   "de": "Hey, was Sommerliches?\nIch bin beruflich oft\nauf Hawaii{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "b74ea08c",
+   "de": "Hallo.\nHast du Tops?{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "82ce7bc2",
+   "de": "Ich brauche Basics{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "b8dbeda6",
+   "de": "Na ja, was soll's.\nWo ich schon da bin,\nwas Gutes da?{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "4568d304",
+   "de": "Ich brauche nichts\nBestimmtes, aber wenn ich\nwas Schönes sehe...{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "c17f9358",
+   "de": "Oh, hast du ein\nKleid für eine Party?{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "95ca7cd0",
+   "de": "Ah, ich hab's eilig!\nSuchst du mir ein Kleid?{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "f454f769",
+   "de": "Ein cooles Kleid?{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "117f6b69",
+   "de": "Chefin, gutes Timing!\nIrgendwas, das sich\nzu sehen lohnt?{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "a0c06767",
+   "de": "Was Schönes in Beige?\nZeig mal, bitte!{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "dd5a9af1",
+   "de": "Der Laden ist mies wie\nimmer... Na gut, ich kauf\ndir ein schönes Top ab.{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "5ba95eb0",
+   "de": "Eine Kollegin lädt\nmich zum Skifahren\nein... Hast du Jacken?{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "556607ae",
+   "de": "Eine alte Freundin lädt\nmich zum Thermentrip ein.\nZeigst du mir Hosen?{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "f879772e",
+   "de": "Suchst du mir\neinen engen Rock?{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "5560cc07",
+   "de": "Hast du was mit\nBlumenmuster?{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "f55d65cd",
+   "de": "Hast du Kleider?{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "a8194f44",
+   "de": "Habt ihr Cocktailkleider?{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "ee5fff91",
+   "de": "Hast du schöne Basics?{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "1cd52398",
+   "de": "Ich suche heute\nein paar Basics...{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "f1eea747",
+   "de": "Chefin, such mir\ndiesmal einen edlen\nBolero aus!{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "d9d362d6",
+   "de": "Hast du Schuhe,\ndie dazu passen?{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "ca1eb713",
+   "de": "Ich will noch\nerwachsener wirken.\nWas rätst du?{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "34bfd34e",
+   "de": "Na gut, ich lass es eben\nschneidern... Zeig mir\nein langes Kleid!{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "a8a1e3de",
+   "de": "Hey.\nHast du Tops?{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "b6bedd94",
+   "de": "Na, dann suche ich\nmir was aus{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "54865d36",
+   "de": "Soll ich was kaufen,\num mich aufzuheitern?{05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "369f0e68",
+   "de": "Haha, vergiss, was ich\ngesagt hab... Zeigst du\nmir heute Basics?{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "5369404a",
+   "de": "Hey, zeigst du mir\nschicke Tops?{05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "3cb9d916",
+   "de": "Hast du Röcke?{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "0fdf1ffe",
+   "de": "Hast du schicke Hosen?\n{05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "34e3336a",
+   "de": "Noch ein Date!\nDiesmal... ein Anwalt.\nIch will schick sein{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "266ec75f",
+   "de": "Von meinem Taschengeld\nkauf ich mir was Schönes!{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "26ca075e",
+   "de": "Was zieh ich zum Treffen\nheute Abend an? Noch kein\nGehalt, aber ich gönn mir was!{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "6f5f5a1e",
+   "de": "Ich geh später mit dir zum\nKonzert. Suchst du mir Hosen aus?{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "64421766",
+   "de": "Irgendwas\nSchlichtes da?{05}{05}{05}"
+  },
+  {
+   "i": 126,
+   "src": "05158c1e",
+   "de": "Suchst du mir was aus?{05}{05}{05}"
+  },
+  {
+   "i": 127,
+   "src": "9056546a",
+   "de": "Ich will was mit Punkten,\nKleidung oder Accessoires?{05}{05}{05}"
+  },
+  {
+   "i": 128,
+   "src": "480758e8",
+   "de": "Ich suche heute Kleidung\noder Accessoires aus Tweed.\nHast du so was?{05}{05}{05}"
+  },
+  {
+   "i": 129,
+   "src": "1c1ea402",
+   "de": "Schöne Auslage! Hast du\ngute Hosen?{05}{05}{05}"
+  },
+  {
+   "i": 130,
+   "src": "d7646e8c",
+   "de": "Danke, das hat\nsehr geholfen.\nIch kauf wohl was{05}{05}{05}"
+  },
+  {
+   "i": 131,
+   "src": "5df17612",
+   "de": "Ich hab's etwas eilig.\nUm vier kommt ein Klient...\nSuchst du mir was aus?{05}{05}{05}"
+  },
+  {
+   "i": 132,
+   "src": "995cd4cc",
+   "de": "...Uff, so viel los. Aber\n30 Minuten hab ich noch.\nSuchst du mir Hosen aus?{05}{05}{05}"
+  },
+  {
+   "i": 133,
+   "src": "ae40ae35",
+   "de": "Ich mache bald Urlaub\nin Paris. Suchst du\nmir ein Kleid aus?{05}{05}{05}"
+  },
+  {
+   "i": 134,
+   "src": "e05218d6",
+   "de": "Für die Reise brauch\nich auch ein Top\ngegen die Sonne.{05}{05}{05}"
+  },
+  {
+   "i": 135,
+   "src": "2fd72328",
+   "de": "Schuhe zählen auch...\nSuchst du welche aus?{05}{05}{05}"
+  },
+  {
+   "i": 136,
+   "src": "11bf8309",
+   "de": "Zeigst du mir heute Hosen?{05}{05}{05}"
+  },
+  {
+   "i": 137,
+   "src": "a2a0355e",
+   "de": "Findest du mir Basics?{05}{05}{05}"
+  },
+  {
+   "i": 138,
+   "src": "c53df947",
+   "de": "Suchst du mir ein Kleid aus?\nAber nicht übertreiben,\nsonst wirkt's billig.{05}{05}{05}"
+  },
+  {
+   "i": 139,
+   "src": "33e3fd54",
+   "de": "Suchst du mir\nheute was aus,\ndas mir steht?{05}{05}{05}"
+  },
+  {
+   "i": 140,
+   "src": "f49fc7f9",
+   "de": "Ich greif auch\nzu!{05}{05}{05}"
+  },
+  {
+   "i": 141,
+   "src": "ac223c1f",
+   "de": "Ob du wohl eine\nJacke hast?{05}{05}{05}"
+  },
+  {
+   "i": 142,
+   "src": "b09e14b2",
+   "de": "Zeigst du mir was\nSchönes?{05}{05}{05}"
+  },
+  {
+   "i": 143,
+   "src": "f5ae2eec",
+   "de": "Ich will was\nGelbes, Kleidung\noder Accessoires...{05}{05}{05}"
+  }
+ ]
+}

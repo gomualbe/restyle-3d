@@ -1,0 +1,690 @@
+{
+ "file": "msgsec178.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "8286cad5",
+   "de": "Treffen: Yumiko{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "f4d93140",
+   "de": "Mit so nahem Laden\nkonkurrieren? Wie\nleichtsinnig.{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "ec9fadb4",
+   "de": "Ohne Arisa war ich\nerleichtert, doch\ndirekt vor mir.{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "606eb44d",
+   "de": "Yumiko könnte den\nLaden plattmachen.{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "c3d5bb5c",
+   "de": "Ich gewinne!{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "a970459d",
+   "de": "Sie starrte den\nLaden an und\nging dann.{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "f8f8403c",
+   "de": "Yumiko Shima, du weißt, ist\ndie Chefin von \"U&A\".{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "349b454f",
+   "de": "Der Laden soll beliebt sein...\nChefin, wir dürfen nicht\nverlieren...{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "33d9b082",
+   "de": "Rivalin Allg. 1-V{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "7990644f",
+   "de": "Entschuldigung, kennst du\ndie {1B}C9Inhaberin{1B}C1{1B}h0005 von \"%s\"?{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "912e55b8",
+   "de": "Ich sagte, ich bin die\n{1B}C9Inhaberin{1B}C6{1B}h0005 des Ladens.{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "68ad3c90",
+   "de": "Hä? Du bist die\n{1B}C9Inhaberin{1B}C1{1B}h0005?{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "b8d6c580",
+   "de": "Hm, ein Problem...\nSo wird das nichts\nmit dem Spähen...{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "1f9e0730",
+   "de": "Oh, ich hab mich nicht\nvorgestellt: Elizabeth Garland.\nNenn mich Betty!{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "6bce4524",
+   "de": "Ich führe den Laden \"V\",\nals {1B}C9Inhaberin{1B}C1{1B}h0005, weißt du.{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "df6b039a",
+   "de": "Den {1B}C9Bronze Award{1B}C1{1B}h0020\nwill ich unbedingt...\nAlso...{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "153c7134",
+   "de": "Wir verlieren gegen\nkeine Rivalen. Mit\nallen Tricks!{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "202cab45",
+   "de": "Egal, bleib bitte\nnett zu mir, ok!\nBis bald!{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "07f1d7a4",
+   "de": "Rivalin Allg. Lv 2{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "cd9a3e1f",
+   "de": "Du bist %s von\n\"%s\", oder? Ich bin\nTsubasa von Sirius.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "0343cd91",
+   "de": "Du bist ja jung.{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "0b5a3291",
+   "de": "Wir wollen den {1B}C9Silver Award{1B}C1{1B}h0022,\nalso schonen wir dich nicht.\nTschüss!{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "89a8abc3",
+   "de": "Rivalin Allg. 3{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "1f8b75aa",
+   "de": "Verzeih, bist du die\n{1B}C9Inhaberin{1B}C1{1B}h0005 von \"%s\"...\n%s%s?{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "7150bdc0",
+   "de": "Oh, du bist viel\nbodenständiger...{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "a1f8317c",
+   "de": "Na, %s?\nLevel 3 ist dir doch\nsicher zu hoch?{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "3fe164fb",
+   "de": "Man sagt ja, kenne deinen\nPlatz, Liebes, unsere\nKundschaft ist anders.{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "0a2c5c1d",
+   "de": "Ohohoho.\nIch bin Luna.{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "7b449dd2",
+   "de": "Meine Familie führt seit der\nEdo-Zeit ein Kimonogeschäft.{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "10930b98",
+   "de": "Heute haben wir überall\n{1B}C9Select Shops{1B}C1{1B}h0092.\nMerk dir meinen Namen.{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "793bbc15",
+   "de": "Rivalin Allg. 4{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "a3e7aefc",
+   "de": "Hallo, hallo.\nDu bist %s\nvon \"%s\", ja?{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "877fb3e3",
+   "de": "Ich hörte, wie gut du letztes\nJahr warst. Alle nennen dich\neinen Star.{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "05febf5d",
+   "de": "Ja... Schade um\n\"G-Fashion\", nicht\nwahr, Liebes?{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "c4b2e11a",
+   "de": "Große Blüten,\ngepresst, platt, hehe.{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "d4e731ea",
+   "de": "Zur Sache...{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "aad0af9c",
+   "de": "Dieses Jahr hat \"%s\"\nden Platinum Award\nim Blick?{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "ad4746b7",
+   "de": "Ja, natürlich.{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "f9d9f258",
+   "de": "Hoho, wie gruselig.\nJunge Leute sind so furchtlos,\naber...{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "d13dfe86",
+   "de": "Nein... Gar nicht...{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "d0baf5df",
+   "de": "Hm, du bist doch\nein kluges Ding.{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "320b78ea",
+   "de": "Dann verrate ich dir\netwas Nützliches.{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "e6b9318a",
+   "de": "Dieses Jahr schlagen wir\n\"Belfam\". Unsere \"Zaida\"\nholt den Hauptpreis!{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "cb62431d",
+   "de": "Beim {1B}C9Erstbesuch{1B}C1{1B}h0073 hält\nman still... sonst\ntut's weh.{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "c4067919",
+   "de": "Du bist gewarnt, also seien\nwir Freunde, ja?{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "793bbc15",
+   "de": "Rivalin Allg. 4{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "487ece30",
+   "de": "Ein Mann redet\nvor dem Laden.{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "3482138c",
+   "de": "-Nein, er kommt mit\ndem Auto zum Termin.{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "885e17a4",
+   "de": "...Oh.{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "800ac15a",
+   "de": "Oh...\nDie {1B}C9Inhaberin{1B}C1{1B}h0005 von \"%s\".\nSehr erfreut.{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "b95d65e1",
+   "de": "Ich bin George Rogers.\nIch führe den Laden\n\"Belfam\".{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "2072ff67",
+   "de": "Ich hätte nicht gedacht, gegen\neine süße {1B}C9Inhaberin{1B}C1{1B}h0005 zu\nkämpfen, aber...{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "b2e55563",
+   "de": "Na, sei bitte\nmild mit mir.\nMach's gut.{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "cb1222c4",
+   "de": "Oh...\nDie {1B}C9Inhaberin{1B}C1{1B}h0005 von \"%s\",\n%s, wie geht's dir?{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "16417f18",
+   "de": "Gegen dich wollte ich nicht\nantreten, aber... Sei bitte\nnachsichtig.{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "e0155fa5",
+   "de": "Ach, das sagte ich nie:\nIch führe auch ein\n{1B}C9Modegeschäft{1B}C1{1B}h0019.{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "642ff666",
+   "de": "Der Laden heißt\nBelfam. Merk ihn dir.{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "d82fb854",
+   "de": "Bis bald.\nViel Glück!{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "909d50a0",
+   "de": "Story_Zielcheck 1{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "6d73b8dc",
+   "de": "Hey, das Rennen um den\n{1B}C9Business Award{1B}C1{1B}h0002\nist fast vorbei, was?{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "5748ca83",
+   "de": "Wie steht \"%s\"\nbeim Umsatzziel\nbisher...?{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "5ffe8f55",
+   "de": "Ja! Läuft gut,\nbleib so dran,\ndann klappt's!{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "973a658f",
+   "de": "Läuft nicht so?\nHm...{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "89b4568c",
+   "de": "Aber du schaffst das.\nViel unterwegs sein\nist auch wichtig...{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "627eeff2",
+   "de": "Verfehlst du Ziele, kümmere\ndich mehr um deinen\nLaden, ja?{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "d64096d8",
+   "de": "Noch vier Monate,\nbleib dran!\nIch glaub an dich!{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "e4beb5df",
+   "de": "Story_Zielcheck 2{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "a105d7a5",
+   "de": "Hey, %s,\nvor dem {1B}C9Business Award{1B}C1{1B}h0002 gibt\njeder Laden alles.{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "e69a00ff",
+   "de": "Erreicht \"%s\"\nbisher das\nUmsatzziel...?{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "96c808c3",
+   "de": "Oh, du bist fleißig.\nMach so weiter, dann winkt\nder {1B}C9Silver Award{1B}C1{1B}h0022.{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "34629cb4",
+   "de": "...Die Zahlen sind\ngerade niedrig.{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "0e06c7ce",
+   "de": "Aber es ist noch Zeit\nzum Aufholen. Geh öfter\nin den Laden.{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "80623e95",
+   "de": "Ich steh auch zu dir.\nDu packst das.{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "f3d106db",
+   "de": "Story_Zielcheck 3{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "6ae7f89d",
+   "de": "Hallo,\nwie läuft's mit dem\n{1B}C9Business Award{1B}C1{1B}h0002?{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "af2f7acf",
+   "de": "Ich prüfe, wie \"%s\"\nbeim Umsatzziel steht.\nMal sehen...{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "c08289d8",
+   "de": "Wow, gute Zahlen!\nHalte den Laden so, dann\nwinkt der {1B}C9Gold Award{1B}C1{1B}h0023.{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "591d6e2a",
+   "de": "...Noch nicht am Ziel,\njetzt wird's ernst.{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "b9a26953",
+   "de": "Du schaffst das.\nGeh in den Laden\nund führ ihn gut.{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "f08209cb",
+   "de": "Fast geschafft, also\nGas geben bis zum Ergebnis!{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "5b95ccf8",
+   "de": "Story_Zielcheck 4{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "b3d5878b",
+   "de": "Hallo,\nbis zum {1B}C9Business Award{1B}C1{1B}h0002\nsind's nur noch vier Monate.{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "4d272bae",
+   "de": "Wie steht \"%s\"\njetzt beim Umsatzziel?\nMal sehen... Hm.{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "4b3511cc",
+   "de": "Ja, du arbeitest hart.\nSo wirst du sicher für den\n{1B}C9Platinum Award{1B}C1{1B}h0003 gewählt.{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "81b7dc96",
+   "de": "...Hm, noch nicht ganz\nso weit.{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "55887a77",
+   "de": "Du hast vier Monate.\nIch glaub an dich,\ndu gibst alles.{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "81007a9a",
+   "de": "Los, der {1B}C9Platinum Award{1B}C1{1B}h0003\nist in Sicht.\nGeben wir alles, %s.{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "21110a66",
+   "de": "Tutorial_Aktion erhalten{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "f42123b4",
+   "de": "Hey, %s,\nschön fleißig.{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "8dbf328d",
+   "de": "Bald ist der Award...\nMachen die Rivalen\ngerade eine {1B}C9Aktion{1B}C1{1B}h0071?{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "1b6eecd4",
+   "de": "%s, du willst sicher\nauch eine neue Art von\n{1B}C9Aktion{1B}C1{1B}h0071, oder?{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "a6fb0784",
+   "de": "Lerne dazu...\nUnd misch dich unter Leute\naus anderen Branchen.{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "a374f090",
+   "de": "Ist im Cafe was los, lernst du\nleicht neue Wege für\n{1B}C9Aktionen{1B}C6{1B}h0071.{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "92a89f7d",
+   "de": "Infos von einem Mann:\n{1B}C9Aktions{1B}C6{1B}h0071-Infos.\nHerrendaten aktualisiert.{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "5d1117f3",
+   "de": "Umsatzziel da!{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "86f6654e",
+   "de": "Hey, Chefin!\nHalbjahresziel geschafft!{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "98eb3cab",
+   "de": "Klasse!\nHalte das Tempo auch im\nzweiten Halbjahr!{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "ffb8a4be",
+   "de": "Wow, das Halbjahresziel so\nschnell, da bin ich als\n{1B}C9Kredit{1B}C1{1B}h0004betreuer stolz!{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "28547411",
+   "de": "Ich berichte das\ndem Filialleiter.{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "5d1117f3",
+   "de": "Umsatzziel da!{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "86f6654e",
+   "de": "Hey, Chefin!\nHalbjahresziel geschafft!{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "98eb3cab",
+   "de": "Klasse!\nHalte das Tempo auch im\nzweiten Halbjahr!{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "ffb8a4be",
+   "de": "Wow, das Halbjahresziel so\nschnell, da bin ich als\n{1B}C9Kredit{1B}C1{1B}h0004betreuer stolz!{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "28547411",
+   "de": "Ich berichte das\ndem Filialleiter.{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "5d1117f3",
+   "de": "Umsatzziel da!{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "86f6654e",
+   "de": "Hey, Chefin!\nHalbjahresziel geschafft!{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "98eb3cab",
+   "de": "Klasse!\nHalte das Tempo auch im\nzweiten Halbjahr!{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "ffb8a4be",
+   "de": "Wow, das Halbjahresziel so\nschnell, da bin ich als\n{1B}C9Kredit{1B}C1{1B}h0004betreuer stolz!{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "28547411",
+   "de": "Ich berichte das\ndem Filialleiter.{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "5d1117f3",
+   "de": "Umsatzziel da!{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "86f6654e",
+   "de": "Hey, Chefin!\nHalbjahresziel geschafft!{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "98eb3cab",
+   "de": "Klasse!\nHalte das Tempo auch im\nzweiten Halbjahr!{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "ffb8a4be",
+   "de": "Wow, das Halbjahresziel so\nschnell, da bin ich als\n{1B}C9Kredit{1B}C1{1B}h0004betreuer stolz!{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "28547411",
+   "de": "Ich berichte das\ndem Filialleiter.{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "5d1117f3",
+   "de": "Umsatzziel da!{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "9cab4d0e",
+   "de": "Glückwunsch, Chefin!\nZweites Halbjahr geschafft.{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "586ec7dd",
+   "de": "Wow, super!\nDamit kannst du sicher\num einen Award kämpfen.{05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "67e14c48",
+   "de": "Auch %ss Einsatz melde ich\ndem Filialleiter.\nIch bin so froh.{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "5e42f10d",
+   "de": "Bleib wachsam, damit die\nRivalen dir nichts klauen.\nWeiter so!{05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "5d1117f3",
+   "de": "Umsatzziel da!{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "9cab4d0e",
+   "de": "Glückwunsch, Chefin!\nZweites Halbjahr geschafft.{05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "586ec7dd",
+   "de": "Wow, super!\nDamit ist auch ein\nAward drin!{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "67e14c48",
+   "de": "Auch %ss Einsatz melde ich\ndem Filialleiter. Ich\nfreu mich sehr für dich.{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "5e42f10d",
+   "de": "Bleib wachsam, damit die\nRivalen dir nichts klauen.\nWeiter so!{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "5d1117f3",
+   "de": "Umsatzziel da!{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "9cab4d0e",
+   "de": "Glückwunsch, Chefin!\nZweites Halbjahr geschafft.{05}{05}{05}"
+  },
+  {
+   "i": 126,
+   "src": "586ec7dd",
+   "de": "Wow, super!\nDamit ist auch ein\nAward drin!{05}{05}{05}"
+  },
+  {
+   "i": 127,
+   "src": "67e14c48",
+   "de": "Auch %ss Einsatz melde ich\ndem Filialleiter. Ich\nfreu mich sehr für dich.{05}{05}{05}"
+  },
+  {
+   "i": 128,
+   "src": "5e42f10d",
+   "de": "Bleib wachsam, damit die\nRivalen dir nichts klauen.\nWeiter so!{05}{05}{05}"
+  },
+  {
+   "i": 129,
+   "src": "5d1117f3",
+   "de": "Umsatzziel da!{05}{05}{05}"
+  },
+  {
+   "i": 130,
+   "src": "9cab4d0e",
+   "de": "Glückwunsch, Chefin!\nZweites Halbjahr geschafft.{05}{05}{05}"
+  },
+  {
+   "i": 131,
+   "src": "586ec7dd",
+   "de": "Wow, super!\nDamit ist auch ein\nAward drin!{05}{05}{05}"
+  },
+  {
+   "i": 132,
+   "src": "67e14c48",
+   "de": "Auch %ss Einsatz melde ich\ndem Filialleiter. Ich\nfreu mich sehr für dich.{05}{05}{05}"
+  },
+  {
+   "i": 133,
+   "src": "5e42f10d",
+   "de": "Bleib wachsam, damit die\nRivalen dir nichts klauen.\nWeiter so!{05}{05}{05}"
+  },
+  {
+   "i": 134,
+   "src": "90d0a52a",
+   "de": "Kapitel Ende{05}{05}{05}"
+  },
+  {
+   "i": 135,
+   "src": "eb0d320f",
+   "de": "Bald kommen die\nErgebnisse des\n{1B}C9Business Award{1B}C1{1B}h0002, ja?{05}{05}{05}"
+  },
+  {
+   "i": 136,
+   "src": "c4e8edfd",
+   "de": "Endspurt...!\nGeben wir alles!{05}{05}{05}"
+  }
+ ]
+}
