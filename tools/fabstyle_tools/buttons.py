@@ -13,7 +13,7 @@ import struct
 import zlib
 from pathlib import Path
 
-from . import pica
+from . import lang, pica
 
 SCALE = 3  # Zakuro's default resolution: a texel per screen pixel
 FONT_JSON = Path(__file__).with_name("labelfont.json")
@@ -260,7 +260,7 @@ def png_rgba(w: int, h: int, rows: list[bytearray]) -> bytes:
 
 
 def load_labels(path: Path) -> list[dict]:
-    return json.loads(path.read_text(encoding="utf-8"))["buttons"]
+    return lang.load(path)["buttons"]
 
 
 def write_pack(files: dict[str, bytes], labels: list[dict], textures_dir: Path,

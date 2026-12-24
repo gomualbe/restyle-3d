@@ -15,9 +15,16 @@ namespace fab {
 namespace fs = std::filesystem;
 namespace {
 
-const char* const kPrepared = "prepared-0.4.0";  // written by fabstyle_tools.build prepare
+const char* const kPrepared = "prepared-0.4.1";  // written by fabstyle_tools.build prepare
 
-std::string variant_name(GameVariant v) { return v == GameVariant::Jp ? "jp" : "en"; }
+std::string variant_name(GameVariant v) {
+    switch (v) {
+        case GameVariant::Jp: return "jp";
+        case GameVariant::It: return "it";
+        case GameVariant::En: break;
+    }
+    return "en";
+}
 
 void append_utf8(std::string& out, std::uint32_t cp) {
     if (cp < 0x80u) {
@@ -276,7 +283,8 @@ bool Wizard::recompiled_current() const {
     // A marker without the library (deleted by hand or by a cleaner) means build again.
     std::error_code ec;
     for (fs::directory_iterator it(recompiled_dir(dirs_), ec), end; !ec && it != end; it.increment(ec))
-        if (it->path().extension() == ".dll" || it->path().extension() == ".dylib") return true;
+        if (it->path().extension() == ".dll" || it->path().extension() == ".dylib" ||
+            it->path().extension() == ".so") return true;
     return false;
 }
 
@@ -303,7 +311,9 @@ Command Wizard::on_dump_chosen(const fs::path& r) {
 Command Wizard::on_language_choice(Language language) {
     if (state_ != LauncherState::ChooseLanguage || busy()) return {};
 
-    cfg_.game.variant = (language == Language::Japanese) ? GameVariant::Jp : GameVariant::En;
+    cfg_.game.variant = language == Language::Japanese  ? GameVariant::Jp
+                        : language == Language::Italian ? GameVariant::It
+                                                        : GameVariant::En;
     save();
     error_.clear();
     pending_error_.clear();
@@ -321,7 +331,9 @@ Command Wizard::on_language_choice(Language language) {
 Command Wizard::on_language_changed() {
     if (busy() || !rom_present() || prepared()) return advance();
     state_ = LauncherState::ChooseLanguage;
-    return on_language_choice(cfg_.game.variant == GameVariant::Jp ? Language::Japanese : Language::English);
+    return on_language_choice(cfg_.game.variant == GameVariant::Jp   ? Language::Japanese
+                              : cfg_.game.variant == GameVariant::It ? Language::Italian
+                                                                     : Language::English);
 }
 
 void Wizard::on_progress(const Progress& p) {
@@ -348,7 +360,7 @@ Command Wizard::on_process_exited(int code) {
             std::vector<fs::path> junk;
             for (fs::directory_iterator it(recompiled_dir(dirs_), ec), end; !ec && it != end; it.increment(ec)) {
                 const fs::path ext = it->path().extension();
-                if (it->is_regular_file(ec) && ext != ".dll" && ext != ".dylib" && ext != ".hints")
+                if (it->is_regular_file(ec) && ext != ".dll" && ext != ".dylib" && ext != ".so" && ext != ".hints")
                     junk.push_back(it->path());
             }
             for (const auto& f : junk) fs::remove(f, ec);

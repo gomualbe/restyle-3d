@@ -1,0 +1,53 @@
+{
+ "file": "skincolordata.bin",
+ "fields": [
+  {
+   "off": 4,
+   "len": 25,
+   "src": "1f37320f",
+   "it": "Beige chiaro"
+  },
+  {
+   "off": 42,
+   "len": 25,
+   "src": "050f11b8",
+   "it": "Beige naturale"
+  },
+  {
+   "off": 80,
+   "len": 25,
+   "src": "17c77428",
+   "it": "Beige"
+  },
+  {
+   "off": 118,
+   "len": 25,
+   "src": "159f80c4",
+   "it": "Ocra calda"
+  },
+  {
+   "off": 156,
+   "len": 25,
+   "src": "a3a5c4d1",
+   "it": "Ocra media"
+  },
+  {
+   "off": 194,
+   "len": 25,
+   "src": "24227d73",
+   "it": "Ocra scura"
+  },
+  {
+   "off": 232,
+   "len": 25,
+   "src": "5a3e65bd",
+   "it": "Rosa naturale"
+  },
+  {
+   "off": 270,
+   "len": 25,
+   "src": "f56e4d4d",
+   "it": "Verde caldo"
+  }
+ ]
+}

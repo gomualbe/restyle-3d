@@ -218,7 +218,7 @@ def test_package_zakuro_layout(tmp_path):
             license=license_file,
             readme=readme,
             manifest=manifest,
-            translations=tr,
+            translations=tr.parent,
         ),
     )
 
@@ -378,7 +378,7 @@ def test_package_macos_layout(tmp_path):
 
     pkg = pk.assemble_macos(build, tmp_path / "out", "0.4.0", pk.Sources(
         third_party=tp, tools=tools / "fabstyle_tools", versions=versions,
-        license=tmp_path / "LICENSE", readme=tmp_path / "README.txt", translations=tr,
+        license=tmp_path / "LICENSE", readme=tmp_path / "README.txt", translations=tr.parent,
         manifest=REPO / "recomplauncher.json"))
 
     assert pkg.name == "FabStyle-v0.4.0-macOS-arm64"
@@ -406,6 +406,54 @@ def test_package_macos_layout(tmp_path):
     assert "LLVM" not in notices  # Windows-only artifact
     assert (tmp_path / "out" / "FabStyle-v0.4.0-macOS-arm64.zip").exists()
     # Bundled Python may hold .bin files; the exemption follows it into Contents/Resources.
+    assert load_check().main([str(pkg), "--repo-root", str(tmp_path / "empty")]) == 0
+
+
+def test_package_linux_layout(tmp_path):
+    pk = load_package()
+    build = make_tree(tmp_path / "build", {"FabStyle": b"\x7fELF"})
+    tp = make_tree(tmp_path / "tp", {
+        "zakuro-linux/zakuro": b"\x7fELF",
+        "zakuro-linux/LICENSE": b"ZAKURO MIT",
+        "cpython-linux/bin/python3.13": b"\x7fELF",
+        "cpython-linux/lib/python3.13/LICENSE.txt": b"PSF LINUX",
+        "cpython-linux/lib/python3.13/site-packages/README.txt": b"r",
+        "cpython-linux/.sha256": b"x",
+        "capstone-linux/capstone/__init__.py": b"",
+        "mplus-rounded/MPLUSRounded1c-Medium.ttf": b"TTF",
+        "mplus-rounded/OFL.txt": b"OFL TEXT",
+        "3dsrecomp/bin/3dsrecomp": b"\x7fELF",
+        "3dsrecomp/LICENSE": b"RECOMP MIT",
+    })
+    tools = make_tree(tmp_path / "tools", {"fabstyle_tools/__init__.py": b""})
+    arts = [{"name": n, "version": "1", "url": "https://example.invalid/x", "sha256": "0" * 64,
+             "license": "MIT", "license_file": f, "platform": "linux-x64"}
+            for n, f in (("zakuro-linux", "LICENSE"), ("cpython-linux", "lib/python3.13/LICENSE.txt"))]
+    versions = tmp_path / "versions.json"
+    versions.write_text(json.dumps({"artifacts": arts}), encoding="utf-8")
+    (tmp_path / "LICENSE").write_text("FabStyle license\n", encoding="utf-8")
+    (tmp_path / "README.txt").write_text("FabStyle\n", encoding="utf-8")
+    tr = make_tree(tmp_path / "tr", {"it/persondata.json": b"{}", "it/guide.md": b"g", "en/glossary.json": b"{}"})
+
+    pkg = pk.assemble_linux(build, tmp_path / "out", "0.4.1", pk.Sources(
+        third_party=tp, tools=tools / "fabstyle_tools", versions=versions,
+        license=tmp_path / "LICENSE", readme=tmp_path / "README.txt", translations=tr,
+        manifest=REPO / "recomplauncher.json"))
+
+    assert pkg.name == "FabStyle-v0.4.1-Linux-x64"
+    site = "python/lib/python3.13/site-packages/"
+    for rel in ("FabStyle", "zakuro/zakuro", "zakuro/LICENSE", "python/bin/python3.13", "recomp/3dsrecomp",
+                site + "fabstyle_tools/translations/it/persondata.json", site + "capstone/__init__.py",
+                "fonts/MPLUSRounded1c-Medium.ttf", "README.txt", "LICENSE.txt"):
+        assert (pkg / rel).exists(), rel
+    assert not list(pkg.rglob("guide.md")) and not list(pkg.rglob("glossary.json"))
+    assert not (pkg / "python/.sha256").exists()
+    manifest = json.loads((pkg / "recomplauncher.json").read_text(encoding="utf-8"))
+    for step in ("prepare", "start"):
+        assert (pkg / manifest[step]["program"][-1]).exists(), step
+    notices = (pkg / "THIRD_PARTY_NOTICES.txt").read_text(encoding="utf-8")
+    assert "ZAKURO MIT" in notices and "PSF LINUX" in notices
+    assert (tmp_path / "out" / "FabStyle-v0.4.1-Linux-x64.zip").exists()
     assert load_check().main([str(pkg), "--repo-root", str(tmp_path / "empty")]) == 0
 
 

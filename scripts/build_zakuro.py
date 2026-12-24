@@ -1,10 +1,10 @@
 """Build the Zakuro we ship: fearkov/zakuro at the pinned tag with packaging/zakuro/*.patch on top.
 
-Usage: python scripts/build_zakuro.py [--platform windows|macos-arm64] [--src DIR] [--dest DIR]
+Usage: python scripts/build_zakuro.py [--platform windows|macos-arm64|linux-x64] [--src DIR] [--dest DIR]
 
 The patches add what the English needs from the emulator (subtitles over the movies and voiced
 scenes, read from mods/<title>/subtitles/). The result replaces the release binary fetch_deps put
-in third_party/: zakuro/zakuro.exe on Windows, the program in zakuro-macos/Contents/MacOS on macOS,
+in third_party/: zakuro/zakuro.exe on Windows, zakuro-linux/zakuro on Linux, the program in zakuro-macos/Contents/MacOS on macOS,
 which is then signed ad hoc again. Run it after scripts/fetch_deps.py. Needs git and cargo; on a
 windows-gnu Rust it links with third_party/llvm-mingw.
 """
@@ -96,6 +96,13 @@ def install(program: Path, target: str, dest: Path) -> Path:
             raise BuildError(f"{place.parent} is missing: run scripts/fetch_deps.py first")
         shutil.copyfile(program, place)
         return place
+    if target == "linux-x64":
+        place = dest / "zakuro-linux" / "zakuro"
+        if not place.parent.is_dir():
+            raise BuildError(f"{place.parent} is missing: run scripts/fetch_deps.py first")
+        shutil.copyfile(program, place)
+        os.chmod(place, 0o755)
+        return place
     bundle = dest / "zakuro-macos"
     programs = [p for p in (bundle / "Contents" / "MacOS").glob("*") if p.is_file()]
     if len(programs) != 1:
@@ -114,8 +121,9 @@ def install(program: Path, target: str, dest: Path) -> Path:
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    host = "macos-arm64" if sys.platform == "darwin" and platform.machine() == "arm64" else "windows"
-    ap.add_argument("--platform", default=host, choices=["windows", "macos-arm64"])
+    host = "macos-arm64" if sys.platform == "darwin" and platform.machine() == "arm64" else \
+        "linux-x64" if sys.platform == "linux" else "windows"
+    ap.add_argument("--platform", default=host, choices=["windows", "macos-arm64", "linux-x64"])
     ap.add_argument("--src", type=Path, default=REPO / "build" / "zakuro-src")
     ap.add_argument("--dest", type=Path, default=REPO / "third_party")
     args = ap.parse_args(argv)

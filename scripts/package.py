@@ -1,8 +1,10 @@
-"""Assemble the Windows x64 or macOS arm64 release package (spec 4.1).
+"""Assemble the Windows x64, macOS arm64 or Linux x64 release package (spec 4.1).
 
 Usage: python -I scripts/package.py --build build/win-mingw --out dist [--version X.Y.Z]
        python3 -I scripts/package.py --platform macos-arm64 --build build/macos-arm64 --out dist
+       python3 -I scripts/package.py --platform linux-x64 --build build/linux-x64 --out dist
 
+Linux: dist/FabStyle-v<ver>-Linux-x64/ has the Windows layout with Linux programs and no compiler.
 macOS: dist/FabStyle-v<ver>-macOS-arm64/ holds FabStyle.app (zakuro/Zakuro.app, python/, recomp/,
 fonts/ under Contents/Resources, where SDL_GetBasePath points), README.txt, LICENSE.txt,
 recomplauncher.json and THIRD_PARTY_NOTICES.txt; symlinks and exec bits survive in the zip.
@@ -53,7 +55,7 @@ class Sources:
     license: Path
     readme: Path
     manifest: Path | None = None
-    translations: Path | None = None  # translations/en, shipped inside fabstyle_tools
+    translations: Path | None = None  # translations/, shipped inside fabstyle_tools
 
 
 def default_sources(repo: Path) -> Sources:
@@ -64,7 +66,7 @@ def default_sources(repo: Path) -> Sources:
         license=repo / "LICENSE",
         readme=repo / "packaging" / "README.txt",
         manifest=repo / "recomplauncher.json",
-        translations=repo / "translations" / "en",
+        translations=repo / "translations",
     )
 
 
@@ -90,9 +92,11 @@ def assemble_python(src_embed: Path, tools: Path, capstone_pkg: Path, dst: Path)
 
 
 def copy_translations(translations: Path | None, fabstyle_tools: Path) -> None:
-    """Place translations/en where english.default_translations() finds it in a package."""
+    """Place translations/ where english.default_translations() finds it in a package."""
     if translations is not None:
-        shutil.copytree(translations, fabstyle_tools / "translations" / "en", ignore=IGNORE)
+        # guide.md and glossary.json only serve the translators
+        shutil.copytree(translations, fabstyle_tools / "translations",
+                        ignore=shutil.ignore_patterns("guide.md", "glossary.json"))
 
 
 def assemble_recomp(tp: Path, dst: Path) -> None:
@@ -269,6 +273,47 @@ def assemble_macos(build: Path, out: Path, version: str, src: Sources) -> Path:
     return pkg
 
 
+def assemble_linux(build: Path, out: Path, version: str, src: Sources) -> Path:
+    pkg = out / f"FabStyle-v{version}-Linux-x64"
+    if pkg.exists():
+        shutil.rmtree(pkg)
+    pkg.mkdir(parents=True)
+    tp = src.third_party
+
+    shutil.copy2(build / "FabStyle", pkg / "FabStyle")
+    linux_readme = src.readme.with_name("README-Linux.txt")
+    shutil.copy2(linux_readme if linux_readme.exists() else src.readme, pkg / "README.txt")
+    shutil.copy2(src.license, pkg / "LICENSE.txt")
+    if src.manifest is not None:
+        shutil.copy2(src.manifest, pkg / "recomplauncher.json")
+
+    (pkg / "zakuro").mkdir()
+    shutil.copy2(tp / "zakuro-linux" / "zakuro", pkg / "zakuro" / "zakuro")
+    shutil.copy2(tp / "zakuro-linux" / "LICENSE", pkg / "zakuro" / "LICENSE")
+
+    (pkg / "fonts").mkdir()
+    for name in ("MPLUSRounded1c-Medium.ttf", "OFL.txt"):
+        shutil.copy2(tp / "mplus-rounded" / name, pkg / "fonts" / name)
+
+    py = pkg / "python"
+    shutil.copytree(tp / "cpython-linux", py, symlinks=True, ignore=shutil.ignore_patterns(".sha256"))
+    site = next(py.glob("lib/python3.*/site-packages"))
+    shutil.copytree(src.tools, site / "fabstyle_tools", ignore=IGNORE)
+    copy_translations(src.translations, site / "fabstyle_tools")
+    shutil.copytree(tp / "capstone-linux" / "capstone", site / "capstone", ignore=IGNORE)
+
+    (pkg / "recomp").mkdir()
+    shutil.copy2(tp / "3dsrecomp" / "bin" / "3dsrecomp", pkg / "recomp" / "3dsrecomp")
+    shutil.copy2(tp / "3dsrecomp" / "LICENSE", pkg / "recomp" / "LICENSE-3dsrecomp.txt")
+
+    entries = json.loads(src.versions.read_text(encoding="utf-8"))["artifacts"]
+    (pkg / "THIRD_PARTY_NOTICES.txt").write_text(
+        build_notices(for_platform(entries, "linux-x64"), tp, None), encoding="utf-8")
+
+    zip_tree(pkg, out / f"{pkg.name}.zip")
+    return pkg
+
+
 def run_guard(pkg: Path) -> int:
     return subprocess.run(
         [sys.executable, "-I", str(Path(__file__).with_name("check_package.py")), str(pkg)]
@@ -285,7 +330,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--out", type=Path, default=REPO / "dist",
                         help=f"Output directory (default: {REPO / 'dist'})")
     parser.add_argument("--version", type=str, default=None, help="Package version")
-    parser.add_argument("--platform", default="windows", choices=["windows", "macos-arm64"])
+    parser.add_argument("--platform", default="windows", choices=["windows", "macos-arm64", "linux-x64"])
     args = parser.parse_args(argv)
 
     if args.version is None:
@@ -294,7 +339,7 @@ def main(argv: list[str] | None = None) -> int:
     else:
         version = args.version
 
-    build_pkg = assemble_macos if args.platform == "macos-arm64" else assemble
+    build_pkg = {"macos-arm64": assemble_macos, "linux-x64": assemble_linux}.get(args.platform, assemble)
     pkg = build_pkg(args.build, args.out, version, default_sources(REPO))
     zip_file = args.out / f"{pkg.name}.zip"
 

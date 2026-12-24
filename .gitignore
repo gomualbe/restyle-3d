@@ -42,3 +42,6 @@ CMakeUserPresets.json
 
 # --- Translation work output (game text) ---
 /work/
+
+# Translators' glossary: holds Japanese game terms
+/translations/en/glossary.json

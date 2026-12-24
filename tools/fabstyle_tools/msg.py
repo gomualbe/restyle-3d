@@ -16,6 +16,8 @@ import re
 import struct
 import unicodedata
 
+from . import lang
+
 MAX_SIZE = 0xFFFF
 _PH = re.compile(r"\{[0-9A-F]{2}(?:[0-9A-F]{2})?\}")
 
@@ -109,7 +111,12 @@ def to_text(raw: bytes) -> str:
 
 def from_text(text: str) -> bytes:
     """For English: placeholders back to bytes, "\\n" -> 0x0A, ASCII 0x20..0x7E as is,
-    any other char as full-width cp932 (never half-width kana); MsgError if not encodable."""
+    any other char as full-width cp932 (never half-width kana); accented letters as the symbols
+    of lang.py; MsgError if not encodable."""
+    try:
+        text = lang.narrow(text)
+    except ValueError as e:
+        raise MsgError(str(e)) from e
     result = bytearray()
     i = 0
     while i < len(text):

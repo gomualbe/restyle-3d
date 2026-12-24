@@ -1,0 +1,1526 @@
+{
+ "comment": "The phone's glossary (GameData/dictionarystrdata.bin): entry i, a hash of the Japanese it replaces, the English. Machine-translated, checked by sample.",
+ "file": "dictionarystrdata.bin",
+ "entries": [
+  {
+   "i": 0,
+   "src": "1c8e06c1",
+   "it": "Banca principale\nLa banca con cui un'azienda o un\nnegozio lavora di più."
+  },
+  {
+   "i": 1,
+   "src": "5c0e8462",
+   "it": "Accademia\nLa tua scuola, la Fashion\nAcademy. Insegna il business\ndella moda, con corsi di economia\ne design."
+  },
+  {
+   "i": 2,
+   "src": "4c4b4c90",
+   "it": "Business Award\nPremia ogni anno i migliori\nnegozianti di moda: Bronzo,\nArgento, Oro e Gran Premio\nPlatino."
+  },
+  {
+   "i": 3,
+   "src": "a7448936",
+   "it": "Gran Premio Platino\nIl massimo del Business Award.\nVa al negozio con la quota più\nalta al livello 4. Un grande\nonore."
+  },
+  {
+   "i": 4,
+   "src": "61fc9d26",
+   "it": "Prestito\nDenaro raccolto o dato in\nprestito. Per gestire un negozio\nne serve molto, quindi si\nchiedono prestiti."
+  },
+  {
+   "i": 5,
+   "src": "35a79c5e",
+   "it": "Titolare\nChi possiede un'azienda o un\nnegozio. Può esserne anche il\npresidente o il direttore."
+  },
+  {
+   "i": 6,
+   "src": "77c8bcff",
+   "it": "Fabulous\nParola inglese che vuol dire\n\"davvero meraviglioso\". Si\nabbrevia in \"fab\"."
+  },
+  {
+   "i": 7,
+   "src": "15d95d60",
+   "it": "Branding\nAccrescere il valore di una marca\nper i clienti con una strategia,\nper esempio distinguendola dalle\nrivali."
+  },
+  {
+   "i": 8,
+   "src": "6057a669",
+   "it": "Romanee-Conti\nPregiato vino francese di\nBorgogna, da uve Pinot Nero.\nMolto costoso."
+  },
+  {
+   "i": 9,
+   "src": "51eca5d9",
+   "it": "Gadget promozionale\nGadget distribuiti a eventi o\ncampagne promozionali. Spesso\nhanno il nome di una marca o di\nun prodotto."
+  },
+  {
+   "i": 10,
+   "src": "c3a36272",
+   "it": "Ne m'oubliez pas\nFrancese: non dimenticarmi."
+  },
+  {
+   "i": 11,
+   "src": "ad12a431",
+   "it": "Ma cherie\nFrancese: mia cara."
+  },
+  {
+   "i": 12,
+   "src": "a178c810",
+   "it": "Adieu\nFrancese: addio, non ci rivedremo\nmai più."
+  },
+  {
+   "i": 13,
+   "src": "c9611d4d",
+   "it": "Je reviens\nFrancese: ci rivediamo."
+  },
+  {
+   "i": 14,
+   "src": "b8574f9a",
+   "it": "Au revoir\nFrancese: arrivederci, a presto."
+  },
+  {
+   "i": 15,
+   "src": "9db7ce25",
+   "it": "Outfit Oji\nLook da gentiluomo inglese\ntradizionale, con un tocco\nfemminile."
+  },
+  {
+   "i": 16,
+   "src": "de87d4a8",
+   "it": "Rendez-vous\nFrancese: un incontro. Un\nappuntamento."
+  },
+  {
+   "i": 17,
+   "src": "9f8b8a5c",
+   "it": "Comment allez-vous\nFrancese: come stai?"
+  },
+  {
+   "i": 18,
+   "src": "f8e54b96",
+   "it": "Fashion Academy\nLa tua scuola. Insegna il\nbusiness della moda, con corsi di\neconomia e design. Molti vogliono\naprire un negozio."
+  },
+  {
+   "i": 19,
+   "src": "a06ccfac",
+   "it": "Negozio di abbigliamento\nVende moda, anche accessori e\nscarpe: per questo ne esistono di\nmolti tipi."
+  },
+  {
+   "i": 20,
+   "src": "1dfe2e19",
+   "it": "Premio Bronzo\nBusiness Award per i negozi\nnuovi, il primo traguardo. Va a\nchi ha la quota più alta al\nlivello 1."
+  },
+  {
+   "i": 21,
+   "src": "064d7be6",
+   "it": "Alessandrite\nGemma verde-azzurra alla luce del\ngiorno e rosso-viola a quella a\nincandescenza. Molto rara e\npreziosa."
+  },
+  {
+   "i": 22,
+   "src": "6a859515",
+   "it": "Premio Argento\nIl terzo Business Award per\nimportanza. Va al negozio con la\nquota più alta al livello 2."
+  },
+  {
+   "i": 23,
+   "src": "eca58d2d",
+   "it": "Premio Oro\nIl secondo Business Award per\nimportanza. Va al negozio con la\nquota più alta al livello 3."
+  },
+  {
+   "i": 24,
+   "src": "ce2f658e",
+   "it": "Astuto\nCapace di sbrigare le cose presto\ne bene. Si dice di una persona\nmolto abile."
+  },
+  {
+   "i": 25,
+   "src": "b8060014",
+   "it": "Marca d'importazione\nSoprattutto marche tradizionali\neuropee e americane, o di\nstilisti famosi. Contano anche\nnella moda giapponese."
+  },
+  {
+   "i": 26,
+   "src": "05e98ad3",
+   "it": "Celeb\nUna persona famosa. Anche\nqualcuno dell'alta società."
+  },
+  {
+   "i": 27,
+   "src": "61e56e0c",
+   "it": "Esposizione\nVetrine e allestimenti. I capi\ncreano atmosfera, attirano lo\nsguardo e aiutano a scegliere."
+  },
+  {
+   "i": 28,
+   "src": "8057bc45",
+   "it": "Mode Festa\nGrande evento di moda annuale al\nmunicipio di Harbor City. Gli\nstudenti di design mostrano e\nvendono abiti."
+  },
+  {
+   "i": 29,
+   "src": "8c108e24",
+   "it": "Ryutsu Times\nGiornale economico della città.\nForte sull'abbigliamento,\npubblica spesso speciali."
+  },
+  {
+   "i": 30,
+   "src": "bbc48446",
+   "it": "Musa\nUna dea. Nel mito greco, una\ndelle dee che proteggono le arti."
+  },
+  {
+   "i": 31,
+   "src": "fc45685b",
+   "it": "Cliente\nUn cliente abituale di\nun'attività."
+  },
+  {
+   "i": 32,
+   "src": "22cbae03",
+   "it": "Nel commercio ci vuole calma\nProverbio: gli affari chiedono\npazienza, come la bava di una\nmucca, che cola lenta, lunga e\nsottile."
+  },
+  {
+   "i": 33,
+   "src": "0623b797",
+   "it": "Hard Cash\nGergo per \"tangente\". Qui indica\nle campagne di regali ai clienti,\nquindi non è reato."
+  },
+  {
+   "i": 34,
+   "src": "c9b451b2",
+   "it": "Marketing\nStudiare il mercato, creare ciò\nche i clienti vogliono,\npubblicizzarlo e offrire ciò che\nserve davvero."
+  },
+  {
+   "i": 35,
+   "src": "3b4824a5",
+   "it": "Pianifica entrate e uscite\nProverbio: calcola prima le\nentrate, poi spendi entro quei\nlimiti. Dai classici cinesi."
+  },
+  {
+   "i": 36,
+   "src": "0e796e13",
+   "it": "Gestione marketing\nMetodo per creare e far crescere\nnuovi mercati e clienti. Il\ntermine è di F. Kotler, padre del\nmarketing."
+  },
+  {
+   "i": 37,
+   "src": "6ed0a9e6",
+   "it": "Consulenza\nDare pareri e indicazioni su\nquestioni di gestione o di\naffari."
+  },
+  {
+   "i": 38,
+   "src": "2be5803e",
+   "it": "Ultimogenito\nIl figlio più piccolo. Si legge\nbasshi o masshi."
+  },
+  {
+   "i": 39,
+   "src": "6e38c813",
+   "it": "Chip\nQuadratino che contiene un\ncircuito integrato, il cervello\ndel computer. Per Suezou vuol\ndire cambiare testa."
+  },
+  {
+   "i": 40,
+   "src": "e3fa14ff",
+   "it": "Accademia Newstar\nScuola di business della moda in\nuna città diversa da Harbor City."
+  },
+  {
+   "i": 41,
+   "src": "d2d1183a",
+   "it": "Shimizu no Jirocho\nBandito cavalleresco del tardo\nperiodo Edo, leale e generoso.\nPoi aiutò la sua città. Cantato\nin ballate."
+  },
+  {
+   "i": 42,
+   "src": "d0f6a7b9",
+   "it": "Kinokuniya Bunzaemon\nRicco mercante di Edo. Sfidò una\ntempesta per portarvi arance e\nfece fortuna. Cantato in ballate."
+  },
+  {
+   "i": 43,
+   "src": "05bedaa4",
+   "it": "Taki no Shiraito\nDramma di Izumi Kyoka, autore\nMeiji. Tragedia di un'artista che\nmantiene per amore uno studente\npovero."
+  },
+  {
+   "i": 44,
+   "src": "a8dcad3f",
+   "it": "Hannya\nMaschera del teatro Noh: una\ndonna demone dal volto feroce.\nIndica un viso spaventoso."
+  },
+  {
+   "i": 45,
+   "src": "454edd78",
+   "it": "Capo di punta\nProdotto sempre richiesto, che\nnon dipende dalle mode. Spesso è\nsemplice e basic."
+  },
+  {
+   "i": 46,
+   "src": "bbb1abeb",
+   "it": "Puntuale\nIn inglese: punctual. Che\nrispetta l'orario preciso."
+  },
+  {
+   "i": 47,
+   "src": "0094c59e",
+   "it": "Bambola Suezou\nBambola con le fattezze di\nSuezou, il titolare di G-Fashion."
+  },
+  {
+   "i": 48,
+   "src": "332af693",
+   "it": "Pubblicità\nAnnunci per promuovere un'azienda\no i suoi prodotti. In Giappone la\nspesa è di migliaia di miliardi."
+  },
+  {
+   "i": 49,
+   "src": "d020de12",
+   "it": "Impara dai migliori\nProverbio: bevi un po' di sporco\ndelle unghie di chi vale per\nsomigliargli. Imita chi ammiri."
+  },
+  {
+   "i": 50,
+   "src": "83f88088",
+   "it": "Fondo rilancio moda\nLo stesso che Tanic Innovation."
+  },
+  {
+   "i": 51,
+   "src": "28319219",
+   "it": "Fondo rilancio Tanic\nLo stesso che Tanic Innovation."
+  },
+  {
+   "i": 52,
+   "src": "512f7d77",
+   "it": "M&A\nFusioni e acquisizioni di\naziende, da \"Merger and\nAcquisition\". Importanti per\nrafforzare un'attività."
+  },
+  {
+   "i": 53,
+   "src": "93c48226",
+   "it": "Tanic Innovation\nSocietà di Yoshikuni. Rinnova e\nrivende vecchi immobili a poco\nprezzo, e risana o vende attività\nlasciate."
+  },
+  {
+   "i": 54,
+   "src": "9e18075d",
+   "it": "Creditore\nChi ha diritto di riavere denaro\no beni prestati. Chi deve\nrestituirli è il debitore."
+  },
+  {
+   "i": 55,
+   "src": "b2177905",
+   "it": "Salita Masaka\nLa vita ha tre salite: su, giù e\nl'imprevisto, \"masaka\". Si cita\nspesso nei discorsi di nozze."
+  },
+  {
+   "i": 56,
+   "src": "044ca7c9",
+   "it": "Flusso di cassa\nGestire il denaro in modo che\nl'azienda non resti mai senza\nfondi per andare avanti."
+  },
+  {
+   "i": 57,
+   "src": "cad6b527",
+   "it": "Shirogane\nZona di Minato, a Tokyo.\nQuartiere residenziale di lusso\ndove vivono molte celebrità."
+  },
+  {
+   "i": 58,
+   "src": "6edbdbad",
+   "it": "Boutique\nNegozietto con capi di stilisti o\neleganti. Dal francese per\n\"piccola bottega\". Oggi si usa\npoco."
+  },
+  {
+   "i": 59,
+   "src": "47ce06f9",
+   "it": "Shinji\nAmico di Leo. All'Accademia\nstudia design della moda. È nel\nclub di basket."
+  },
+  {
+   "i": 60,
+   "src": "6a432991",
+   "it": "Fondo estero\nFondo che investe capitali\nstranieri in aziende giapponesi.\nCompra a poco: per questo è detto\navvoltoio."
+  },
+  {
+   "i": 61,
+   "src": "31c65489",
+   "it": "Acconto\nLa prima somma versata per un\nprestito o un acquisto a rate."
+  },
+  {
+   "i": 62,
+   "src": "1bf1640e",
+   "it": "Pagamento in contanti\nPagare la merce subito in\ncontanti. Conviene al venditore,\nche incassa all'istante."
+  },
+  {
+   "i": 63,
+   "src": "ab935b16",
+   "it": "Clienti soddisfatti\nIndica quanto i clienti sono\ncontenti di un'azienda o di un\nnegozio."
+  },
+  {
+   "i": 64,
+   "src": "82dcd320",
+   "it": "Investimento\nMettere soldi in attività,\nimmobili o titoli per guadagnare.\nAnche impegnarsi per il futuro."
+  },
+  {
+   "i": 65,
+   "src": "5ba6e309",
+   "it": "Rendimento\nIl guadagno che si ottiene da un\ninvestimento."
+  },
+  {
+   "i": 66,
+   "src": "f0bdbcd5",
+   "it": "Contratto\nAccordo che fissa le condizioni.\nQui vuol dire che l'affare\nimmobiliare è concluso."
+  },
+  {
+   "i": 67,
+   "src": "fb1dd2f8",
+   "it": "Vendita simultanea\nLe rate partono alla firma del\ncontratto dell'immobile. Si\nevitano i costi extra\ndell'attesa."
+  },
+  {
+   "i": 68,
+   "src": "481e5d64",
+   "it": "Profitto\nIl denaro guadagnato come utile.\nUn profitto del 40 per cento è un\ntasso piuttosto alto."
+  },
+  {
+   "i": 69,
+   "src": "1170424f",
+   "it": "Immobile di pregio\nImmobile con buone condizioni.\nPer un negozio: bella posizione,\nspazi ampi, edificio nuovo."
+  },
+  {
+   "i": 70,
+   "src": "70887d25",
+   "it": "Passività\nDebiti e prestiti. Se non si\nripagano, l'azienda fallisce.\nControllali prima di investire."
+  },
+  {
+   "i": 71,
+   "src": "ab6169b1",
+   "it": "Promozione\nPromozione delle vendite: saldi,\npubblicità e organizzazione di\neventi."
+  },
+  {
+   "i": 72,
+   "src": "e00658b9",
+   "it": "CS\nCustomer Satisfaction: quanto i\nclienti sono soddisfatti di\nun'azienda o di un negozio."
+  },
+  {
+   "i": 73,
+   "src": "d641d07c",
+   "it": "Nuovo cliente\nChi visita un negozio per la\nprima volta. Qui: la prima\niscrizione."
+  },
+  {
+   "i": 74,
+   "src": "62e6374e",
+   "it": "Mangia radice di loto\nÈ un cibo. I suoi tanti buchi\nfanno pensare a \"vedere lontano\":\nè un piatto augurale di\nCapodanno."
+  },
+  {
+   "i": 75,
+   "src": "3d52a44d",
+   "it": "DM\nDirect mail. Pubblicità o lettere\ndi vendita inviate per posta o\ne-mail a persone scelte."
+  },
+  {
+   "i": 76,
+   "src": "96a361b1",
+   "it": "Pubblicità di massa\nPubblicità su larga scala:\ncartelloni, spot TV e giornali.\nSi pianifica a lungo termine."
+  },
+  {
+   "i": 77,
+   "src": "405206dd",
+   "it": "Ricerca di mercato\nStudiare gusti, potere d'acquisto\ne vendite prima di lanciare un\nprodotto, per capire i clienti."
+  },
+  {
+   "i": 78,
+   "src": "a36d22ea",
+   "it": "Costa del Sol\nCosta mediterranea\ndell'Andalusia, nel sud della\nSpagna. In spagnolo è la \"costa\ndel sole\"."
+  },
+  {
+   "i": 79,
+   "src": "0855fd25",
+   "it": "Imperial Hotel\nHotel con oltre 120 anni di\nstoria e un ottimo servizio. Vi\nalloggiano spesso celebrità di\ntutto il mondo."
+  },
+  {
+   "i": 80,
+   "src": "26850b12",
+   "it": "Imperial Plaza\nZona negozi dentro l'Imperial\nHotel. Offre articoli di prima\nqualità da tutto il mondo."
+  },
+  {
+   "i": 81,
+   "src": "7d25249a",
+   "it": "Fornitore\nChi rifornisce di merci. Qui sono\ni negozi che offrono prodotti e\npasti di alta qualità."
+  },
+  {
+   "i": 82,
+   "src": "049707d4",
+   "it": "Private Banking\nUn istituto gestisce i beni dei\nclienti ricchi. Nato per i\nnobili, ora è in tutto il mondo."
+  },
+  {
+   "i": 83,
+   "src": "b63b1591",
+   "it": "Persona ricca\nChi possiede molti beni. Spesso\nsono famiglie con redditi alti.\nIn Giappone sono poche."
+  },
+  {
+   "i": 84,
+   "src": "bdb27414",
+   "it": "Imprenditore\nChi avvia una nuova attività, di\nsolito una start-up. Servono\nflessibilità e decisione."
+  },
+  {
+   "i": 85,
+   "src": "2d0f13d2",
+   "it": "Celebrity\nUna persona famosa. Anche\nqualcuno dell'alta società."
+  },
+  {
+   "i": 86,
+   "src": "8d14d9e8",
+   "it": "Forza economica\nIl denaro con cui si parte e che\nsi può raccogliere. Chi ne ha\nmolto batte i rivali in prezzi e\nspot."
+  },
+  {
+   "i": 87,
+   "src": "0c4b9a49",
+   "it": "Ma cherie mon amour\nFrancese: mia cara, amore mio."
+  },
+  {
+   "i": 88,
+   "src": "790c8805",
+   "it": "Costo\nLe spese necessarie per produrre\nun bene."
+  },
+  {
+   "i": 89,
+   "src": "d883afd6",
+   "it": "Prezzo d'acquisto\nQuanto si paga per merci o\nmateriali. Più è basso, più si\nguadagna a parità di prezzo di\nvendita."
+  },
+  {
+   "i": 90,
+   "src": "3f8a1113",
+   "it": "Margine\nL'ampiezza del guadagno. Con meno\ncosti e più incassi il margine\ncresce."
+  },
+  {
+   "i": 91,
+   "src": "ff61124a",
+   "it": "Decanter\nCaraffa di vetro per alcolici. Ci\nsi versa il vino per lasciare il\ndeposito e servirlo a tavola."
+  },
+  {
+   "i": 92,
+   "src": "55a70f51",
+   "it": "Negozio multimarca\nNegozio che sceglie i suoi\narticoli senza legarsi a una sola\nmarca."
+  },
+  {
+   "i": 93,
+   "src": "8c34e558",
+   "it": "Hamanasu\nPianta simile alla rosa che\ncresce sulla costa. Fiori rossi\nin estate e bacche rosse."
+  },
+  {
+   "i": 94,
+   "src": "adb9002a",
+   "it": "Autista\nChi guida per lavoro un'auto\nprivata."
+  },
+  {
+   "i": 95,
+   "src": "60a688e7",
+   "it": "Lago scarlatto\nPigmento rosso vivo tendente al\ngiallo."
+  },
+  {
+   "i": 96,
+   "src": "cf2b3f2a",
+   "it": "Manor House\nResidenza del signore di un\nfeudo. In Inghilterra la\ncostruivano i piccoli nobili o i\nproprietari terrieri."
+  },
+  {
+   "i": 97,
+   "src": "29b44b1d",
+   "it": "Presentare\nIn inglese: introduce (una\npersona). Presentami."
+  },
+  {
+   "i": 98,
+   "src": "9222bfe5",
+   "it": "Gaudi\nArchitetto spagnolo del\nNovecento, dalle opere fantasiose\ne uniche. La più famosa: la\nSagrada Familia."
+  },
+  {
+   "i": 99,
+   "src": "af1094df",
+   "it": "Picasso\nPittore spagnolo, tra i più\ncelebri artisti moderni. Fondò il\ncubismo. Sua è Guernica."
+  },
+  {
+   "i": 100,
+   "src": "457f7d9f",
+   "it": "Miro\nPittore spagnolo, maestro del\nsurrealismo. Stile fantastico;\nfece anche stampe, sculture e\nceramiche."
+  },
+  {
+   "i": 101,
+   "src": "c16a57c3",
+   "it": "Dali\nPittore spagnolo, surrealista\ncome Miro. Dipinse visioni strane\ncon precisione. Celebre: La\npersistenza della memoria."
+  },
+  {
+   "i": 102,
+   "src": "56309bf4",
+   "it": "Snap clip\nUn tipo di fermaglio per capelli,\nchiamato anche clic clac."
+  },
+  {
+   "i": 103,
+   "src": "a399ba95",
+   "it": "Weile\nTedesco: per un po'. Oh, è\npassato un po' di tempo, Rick."
+  },
+  {
+   "i": 104,
+   "src": "a1e3dc59",
+   "it": "Critico di moda\nGiudica la moda: partecipa a\neventi e scrive articoli."
+  },
+  {
+   "i": 105,
+   "src": "6452886d",
+   "it": "Fascia obiettivo\nI clienti a cui si mira. Qui: le\netà o i gusti per cui si crea un\ndesign."
+  },
+  {
+   "i": 106,
+   "src": "a2580c1e",
+   "it": "Moda totale\nAbbinare tutto ciò che si\nindossa, dalla giacca alle scarpe\ne agli accessori."
+  },
+  {
+   "i": 107,
+   "src": "698c3aa4",
+   "it": "Cucito\nFare abiti cucendone le parti. Va\ndalla sartoria su misura alla\nproduzione in grandi fabbriche."
+  },
+  {
+   "i": 108,
+   "src": "6a7ad21b",
+   "it": "Jose Rita\nCelebre marca spagnola,\nsoprattutto da donna, lodata nel\nmondo per i suoi design che\nincantano."
+  },
+  {
+   "i": 109,
+   "src": "259da9c3",
+   "it": "Giappone\nTedesco: Japan. Questo è davvero\nil Giappone?"
+  },
+  {
+   "i": 110,
+   "src": "3529ee1b",
+   "it": "S'il vous plait\nFrancese: per favore."
+  },
+  {
+   "i": 111,
+   "src": "032ff4c1",
+   "it": "Bonjour\nFrancese: buongiorno."
+  },
+  {
+   "i": 112,
+   "src": "5bb948f7",
+   "it": "Je t'aime\nFrancese: ti amo."
+  },
+  {
+   "i": 113,
+   "src": "ee79b692",
+   "it": "Finanza\nQuestioni finanziarie.\nSoprattutto il reperimento di\nfondi per aziende e negozi."
+  },
+  {
+   "i": 114,
+   "src": "6717f35f",
+   "it": "Sayaka Minami\nNome di un'artista. Attrice molto\npopolare e in rapida ascesa,\ndall'immagine pulita."
+  },
+  {
+   "i": 115,
+   "src": "4658b6c3",
+   "it": "Was\nTedesco: cosa? Come mai? Che caso\nincontrarti qui!"
+  },
+  {
+   "i": 116,
+   "src": "50640f1e",
+   "it": "Bashing\nCritica o attacco duro. Spesso di\nun gruppo contro un solo\nbersaglio."
+  },
+  {
+   "i": 117,
+   "src": "5da0e44f",
+   "it": "Merci beaucoup\nFrancese: grazie mille."
+  },
+  {
+   "i": 118,
+   "src": "a8405164",
+   "it": "Virtuale\nDetto di un mondo creato al\ncomputer, come un gioco o\ninternet. Il contrario è reale."
+  },
+  {
+   "i": 119,
+   "src": "f9740878",
+   "it": "Que sera sera\nFrancese: sarà quel che sarà."
+  },
+  {
+   "i": 120,
+   "src": "cb851ff3",
+   "it": "Coucou\nFrancese: ciao (al telefono)."
+  },
+  {
+   "i": 121,
+   "src": "8922f880",
+   "it": "Froh\nTedesco: contento. Che bello\nsentirlo!"
+  },
+  {
+   "i": 122,
+   "src": "22669042",
+   "it": "C'est pour toi\nFrancese: questo è per te."
+  },
+  {
+   "i": 123,
+   "src": "069b71a7",
+   "it": "Gothic Lolita\nStile che unisce design gotici\nneri o cremisi a pizzi e volant."
+  },
+  {
+   "i": 124,
+   "src": "da8b690f",
+   "it": "Silent Majority\nLa maggioranza che non si esprime\ne accetta le cose come stanno."
+  },
+  {
+   "i": 125,
+   "src": "3c7c483e",
+   "it": "Je te veux\nCanzone di Erik Satie, celebre\ncompositore francese."
+  },
+  {
+   "i": 126,
+   "src": "23593d27",
+   "it": "A bientot\nFrancese: a presto."
+  },
+  {
+   "i": 127,
+   "src": "dc2dc136",
+   "it": "Clinica Hori\nNota clinica di Harbor City.\nSpaziosa, con un bel cortile\ninterno."
+  },
+  {
+   "i": 128,
+   "src": "ac9557df",
+   "it": "Bronzo\nTedesco: Bronze. Ehi, il titolare\nha vinto il Premio Bronzo?"
+  },
+  {
+   "i": 129,
+   "src": "3a781074",
+   "it": "Margherita\nPianta perenne ornamentale.\nArrivò in Giappone dall'Europa a\nfine era Meiji. Significa amore\nsegreto."
+  },
+  {
+   "i": 130,
+   "src": "a89b795c",
+   "it": "Earl Grey\nTè nero aromatizzato al\nbergamotto. Ha un profumo unico e\nsi usa per il tè freddo."
+  },
+  {
+   "i": 131,
+   "src": "02f18582",
+   "it": "Bergamotto\nAgrume. L'olio del frutto si usa\nper profumare: fresco, sta nel tè\nEarl Grey e nelle colonie."
+  },
+  {
+   "i": 132,
+   "src": "a5fc8e5b",
+   "it": "Profumo d'ambiente\nProfuma una stanza, con oli\naromatici o incenso. Rilassa o\ntira su il morale."
+  },
+  {
+   "i": 133,
+   "src": "7e4a1aa6",
+   "it": "Emoglobina\nÈ nei globuli rossi e porta\nl'ossigeno. Se è poca si ha\nanemia, con palpitazioni e fiato\ncorto."
+  },
+  {
+   "i": 134,
+   "src": "8886fd92",
+   "it": "Bonsoir\nFrancese: buonasera. Buonasera,\nYves!"
+  },
+  {
+   "i": 135,
+   "src": "230e75a9",
+   "it": "Il cibo cura\nMalattie e alimentazione sono\nlegate. Pasti equilibrati\nprevengono e curano."
+  },
+  {
+   "i": 136,
+   "src": "f1ab7826",
+   "it": "Gufo di rame\nPremio agli studenti migliori\nnegli ultimi esami del primo anno\ndi Accademia."
+  },
+  {
+   "i": 137,
+   "src": "0c3b8884",
+   "it": "Doctor Wan\nFamoso medico che cura con la\nmedicina orientale e le erbe.\nConosce anche lo yoga e altro."
+  },
+  {
+   "i": 138,
+   "src": "2327802e",
+   "it": "Medicina alternativa\nNiente farmaci né bisturi:\nstimola l'energia del corpo.\nInclude agopuntura, erbe e\nchiropratica."
+  },
+  {
+   "i": 139,
+   "src": "869e06fb",
+   "it": "Medicina orientale\nNata in Cina, sviluppata in\nGiappone: erbe, chiropratica e\nagopuntura. Affatica poco il\ncorpo."
+  },
+  {
+   "i": 140,
+   "src": "ee1d6660",
+   "it": "Ayurveda\nMedicina tradizionale indiana di\ncirca 5000 anni. Punta a\nprevenire: corpo e mente che si\nammalano poco."
+  },
+  {
+   "i": 141,
+   "src": "a1a42d82",
+   "it": "Immunità\nLa capacità di difendere il corpo\nda virus e batteri. Se è debole\nci si ammala spesso."
+  },
+  {
+   "i": 142,
+   "src": "a9aa80cc",
+   "it": "Potere curativo\nLa capacità innata di guarire da\nferite e malattie."
+  },
+  {
+   "i": 143,
+   "src": "52da90d4",
+   "it": "Globale\nChe riguarda il mondo intero. Il\ncontrario, per una sola zona, è\n\"locale\"."
+  },
+  {
+   "i": 144,
+   "src": "f0ed131a",
+   "it": "Gestione\nGuidare bene un'azienda, un club\no una squadra per ottenere buoni\nrisultati."
+  },
+  {
+   "i": 145,
+   "src": "41e6bf22",
+   "it": "Roma non fu fatta in un giorno\nNiente si ottiene senza un lungo\ne costante impegno."
+  },
+  {
+   "i": 146,
+   "src": "13b1d054",
+   "it": "Ogni minuto conta\nProverbio: il tempo vola, non\nsprecarne neanche un po'. Da un\nclassico cinese sullo studio."
+  },
+  {
+   "i": 147,
+   "src": "4f1446c1",
+   "it": "Concept\nL'idea che unisce la disposizione\ndi un negozio e la scelta dei\nprodotti."
+  },
+  {
+   "i": 148,
+   "src": "767d8128",
+   "it": "Prima impressione\nLa prima impressione."
+  },
+  {
+   "i": 149,
+   "src": "4c4b7be1",
+   "it": "Al dettaglio\nVendere ai consumatori merce\npresa dai grossisti. I negozi di\nmoda possono anche produrne di\npropria."
+  },
+  {
+   "i": 150,
+   "src": "9ae4bf47",
+   "it": "Globalizzazione\nLegami economici e culturali\noltre regioni e nazioni, che\nfanno del mondo uno solo."
+  },
+  {
+   "i": 151,
+   "src": "fd331b26",
+   "it": "Promozione vendite\nSpingere le vendite con\npubblicità, PR e sconti. Come lo\nsi fa pesa molto sui risultati."
+  },
+  {
+   "i": 152,
+   "src": "aea4093b",
+   "it": "Finanze\nTutto ciò che riguarda il denaro:\nprestiti, pagamenti e gestione\ndei fondi."
+  },
+  {
+   "i": 153,
+   "src": "eeabd24d",
+   "it": "Lord\nTitolo nobiliare britannico\n(marchese, conte, visconte,\nbarone). È ereditario."
+  },
+  {
+   "i": 154,
+   "src": "8cfb741a",
+   "it": "Festa di beneficenza\nFesta per raccogliere fondi. Nata\nin Occidente, ora è comune anche\nin Giappone."
+  },
+  {
+   "i": 155,
+   "src": "f3eaaa97",
+   "it": "Dancing Joe\nIl cavallo da corsa di Fleming."
+  },
+  {
+   "i": 156,
+   "src": "1d0793e2",
+   "it": "Dancing Mill\nCavallo da corsa di Fleming,\nfiglio di Dancing Joe. Gli\nsomiglia in tutto."
+  },
+  {
+   "i": 157,
+   "src": "d730763f",
+   "it": "Nobiltà\nClasse alta con titoli e terre\nereditati. I suoi privilegi\nstanno svanendo."
+  },
+  {
+   "i": 158,
+   "src": "e1ff1377",
+   "it": "Cotswolds\nZona collinare dell'Inghilterra\ncentrale, con antichi villaggi di\npietra. Molto rurale."
+  },
+  {
+   "i": 159,
+   "src": "f020e054",
+   "it": "Villa\nTenuta nobiliare, un tempo comune\nin Giappone e in Europa. Qui, le\nterre di una famiglia."
+  },
+  {
+   "i": 160,
+   "src": "57a75c59",
+   "it": "Gestione investimenti\nImpiegare fondi in attività e\nfarli crescere."
+  },
+  {
+   "i": 161,
+   "src": "63e02c4a",
+   "it": "Noblesse Oblige\nEspressione francese: un alto\nrango comporta il dovere di\nservire gli altri."
+  },
+  {
+   "i": 162,
+   "src": "013516f6",
+   "it": "Host\nIl padrone di casa, che accoglie\ne intrattiene gli ospiti."
+  },
+  {
+   "i": 163,
+   "src": "a93e61b8",
+   "it": "Aristocrazia\nIl mondo chiuso e tradizionale\ndei nobili. Spesso ha un senso\nnegativo."
+  },
+  {
+   "i": 164,
+   "src": "df02a9e6",
+   "it": "Usanze antiche\nRestare attaccati alle vecchie\nabitudini e rifiutare di\ncambiare."
+  },
+  {
+   "i": 165,
+   "src": "5d11694d",
+   "it": "Darwin\nBiologo inglese che propose la\nteoria dell'evoluzione. Scrisse\nL'origine delle specie."
+  },
+  {
+   "i": 166,
+   "src": "1e6b4beb",
+   "it": "Mariage\nMarca francese di tè di lusso,\nnota per i tè aromatizzati. Molto\npiù cara del normale."
+  },
+  {
+   "i": 167,
+   "src": "61fee9a4",
+   "it": "Ricevimento\nFesta ufficiale per accogliere\nospiti speciali, spesso in grandi\nhotel."
+  },
+  {
+   "i": 168,
+   "src": "28eae576",
+   "it": "VIP\nPersona molto importante, di alto\nlivello. Sta per Very Important\nPerson."
+  },
+  {
+   "i": 169,
+   "src": "59a69305",
+   "it": "Uomo d'affari\nChi dirige un'attività o\nun'azienda; un leader d'impresa."
+  },
+  {
+   "i": 170,
+   "src": "b8d0394f",
+   "it": "Suite presidenziale\nLa suite d'albergo più lussuosa,\nper i VIP. Molto ampia e con il\nservizio migliore."
+  },
+  {
+   "i": 171,
+   "src": "8a2ed60c",
+   "it": "Bilancio\nDocumenti che mostrano i\nrisultati e la situazione\nfinanziaria di un'azienda."
+  },
+  {
+   "i": 172,
+   "src": "1c58ee10",
+   "it": "Merveilles\nFrancese: \"Meraviglioso!\nFantastico!\". Si usa per lodare\nun ottimo lavoro."
+  },
+  {
+   "i": 173,
+   "src": "436f6fd4",
+   "it": "Contratto esclusivo\nContratto con una sola azienda o\nemittente. Violarlo può costare\npenali."
+  },
+  {
+   "i": 174,
+   "src": "fc0a4847",
+   "it": "Trattativa\nColloqui o contrattazioni con\naltri."
+  },
+  {
+   "i": 175,
+   "src": "bd95c65b",
+   "it": "Fondatore\nChi ha fondato un'azienda o un\nnegozio."
+  },
+  {
+   "i": 176,
+   "src": "8a1329c9",
+   "it": "Ricerca\nInformarsi su qualcosa prima di\ncominciare a lavorarci."
+  },
+  {
+   "i": 177,
+   "src": "6bea9ff5",
+   "it": "Affiliata\nSotto il controllo di una forza\npotente. Come un grande albero,\nattira a sé persone e cose."
+  },
+  {
+   "i": 178,
+   "src": "ec1cac1b",
+   "it": "Post\nUn incarico o una posizione, di\nsolito di livello alto."
+  },
+  {
+   "i": 179,
+   "src": "c2d07b08",
+   "it": "Milano\nCittà industriale del nord\nItalia, centro della moda che\ndetta le tendenze."
+  },
+  {
+   "i": 180,
+   "src": "b57915ec",
+   "it": "Montenapoleone\nVia della moda di Milano, come\nGinza a Tokyo. Piena di negozi\ndelle grandi marche italiane."
+  },
+  {
+   "i": 181,
+   "src": "cd40b216",
+   "it": "Bisoin\nFrancese per \"bisogno\". Anche:\nsuonerò al tuo spettacolo!"
+  },
+  {
+   "i": 182,
+   "src": "319f3728",
+   "it": "Assistente di volo\nMembro dell'equipaggio di un\naereo. Si diceva hostess; in\nGiappone ora si dice CA."
+  },
+  {
+   "i": 183,
+   "src": "a76c8204",
+   "it": "Gufo d'argento\nPremio ai voti migliori negli\nultimi esami del secondo anno di\nAccademia."
+  },
+  {
+   "i": 184,
+   "src": "0957f0d8",
+   "it": "Welcome Drink\nBevanda offerta per dare il\nbenvenuto agli ospiti."
+  },
+  {
+   "i": 185,
+   "src": "bb6e1c3e",
+   "it": "Lampone\nFrutto asprigno di una pianta\ndella famiglia del rovo."
+  },
+  {
+   "i": 186,
+   "src": "436f8b31",
+   "it": "Dom Perignon Rosé\nIl più pregiato champagne Dom\nPerignon. Rarissimo, costa decine\ndi migliaia a bottiglia."
+  },
+  {
+   "i": 187,
+   "src": "69e9e7e0",
+   "it": "Camera comunicante\nDue camere d'albergo unite da una\nporta interna. Di solito per\nfamiglie o gruppi."
+  },
+  {
+   "i": 188,
+   "src": "4ce0c2ce",
+   "it": "Colosseo\nArena rotonda dell'antica Roma,\ndove i gladiatori lottavano fino\nalla morte."
+  },
+  {
+   "i": 189,
+   "src": "ce568e25",
+   "it": "Duomo\nLa cattedrale di una città\nitaliana. Dal latino per \"casa di\nDio\"."
+  },
+  {
+   "i": 190,
+   "src": "39664ea1",
+   "it": "Zaanse Schans\nZona olandese con case antiche e\nmulini, vicino ad Amsterdam. Nota\nper le crociere sui canali."
+  },
+  {
+   "i": 191,
+   "src": "7732c7c4",
+   "it": "Reporter\nSegue fatti e temi sociali e ne\nscrive in articoli o libri."
+  },
+  {
+   "i": 192,
+   "src": "45f08ad4",
+   "it": "Demo\nProtesta di gruppo per chiedere\nqualcosa: cortei e sit-in, a\nvolte con scontri con la polizia."
+  },
+  {
+   "i": 193,
+   "src": "74fae1b4",
+   "it": "Patate alla tedesca\nPiatto tedesco: patate lesse\nsaltate con pancetta e cipolla,\nsale e pepe. Un classico da pub."
+  },
+  {
+   "i": 194,
+   "src": "b950fb2d",
+   "it": "Eisbein\nPiatto tedesco: stinco di maiale\nsalato o marinato, lessato con\nverdure. Si serve con senape."
+  },
+  {
+   "i": 195,
+   "src": "7ed64503",
+   "it": "Birra tedesca\nBirra prodotta in Germania, con\noltre 5.000 marche."
+  },
+  {
+   "i": 196,
+   "src": "1e699fdb",
+   "it": "Brahms\nCompositore tedesco di quattro\nsinfonie, concerti e musica per\npiano. Una delle \"tre B\"."
+  },
+  {
+   "i": 197,
+   "src": "287a9749",
+   "it": "Bach\nCompositore tedesco, detto \"padre\ndella musica\" per la sua\ninfluenza. Una delle \"tre B\"."
+  },
+  {
+   "i": 198,
+   "src": "cff77aee",
+   "it": "Beethoven\nCompositore tedesco, detto \"il\nmaestro della musica\". Una delle\n\"tre B\"."
+  },
+  {
+   "i": 199,
+   "src": "247f71d2",
+   "it": "Francoforte\nCittà della Germania ovest,\ncentro economico (Berlino è\nquello politico). È\ninternazionale."
+  },
+  {
+   "i": 200,
+   "src": "fab79610",
+   "it": "Goethe House\nLa casa natale dello scrittore\ntedesco Goethe. Qui nacquero il\nFaust e il Werther."
+  },
+  {
+   "i": 201,
+   "src": "b2ef81b0",
+   "it": "Faust\nLungo dramma fantastico di\nGoethe. Si ispira alla leggenda\ndel dottor Faust, che vendette\nl'anima."
+  },
+  {
+   "i": 202,
+   "src": "2866e7e9",
+   "it": "Piuma\nPiuma d'uccello. Qui indica un\npendente a forma di piuma."
+  },
+  {
+   "i": 203,
+   "src": "0e9a9bcf",
+   "it": "Lapis Lazuli\nPietra preziosa amata fin\ndall'antichità. Blu intenso con\npagliuzze d'oro. Pietra di\ndicembre."
+  },
+  {
+   "i": 204,
+   "src": "12f1d09c",
+   "it": "Tunica\nCapo casual da donna: un vestito\ncorto e ampio che arriva al\nginocchio."
+  },
+  {
+   "i": 205,
+   "src": "1727d606",
+   "it": "Dire\nFrancese per \"dire\". Non\ntrattenerti, dimmelo e basta!"
+  },
+  {
+   "i": 206,
+   "src": "88b35861",
+   "it": "There Is Always A Better Way\nIn inglese: \"c'è sempre un modo\nmigliore\"."
+  },
+  {
+   "i": 207,
+   "src": "53a7f0ff",
+   "it": "Una zuppa, tre contorni\nPasto tradizionale giapponese:\nzuppa e tre piatti (uno\nprincipale, due contorni). Sano."
+  },
+  {
+   "i": 208,
+   "src": "f0378923",
+   "it": "Pasticciere\nChi prepara torte e altri dolci\noccidentali."
+  },
+  {
+   "i": 209,
+   "src": "40fa8913",
+   "it": "AK84B\nGruppo di idol di Akasaka,\nquartiere di ristoranti di lusso.\nHa 84 membri e gruppi gemelli."
+  },
+  {
+   "i": 210,
+   "src": "1c0dab06",
+   "it": "Bilancio semestrale\nI conti dei primi sei mesi\ndell'esercizio. Si confronta col\nbilancio annuale."
+  },
+  {
+   "i": 211,
+   "src": "1f9c8aef",
+   "it": "Skincare\nLa cura della pelle. Anche\ndetergenti, sieri e altri\nprodotti."
+  },
+  {
+   "i": 212,
+   "src": "98636b69",
+   "it": "Feminine\nStile che mette in risalto\nfemminilità e dolcezza."
+  },
+  {
+   "i": 213,
+   "src": "f57ebcae",
+   "it": "Quanto tempo!\nIn inglese: \"Long time no see\".\nVuol dire \"quanto tempo che non\nci vediamo!\""
+  },
+  {
+   "i": 214,
+   "src": "198aaa29",
+   "it": "Gufo d'oro\nPremio ai voti migliori negli\nultimi esami del terzo anno di\nAccademia."
+  },
+  {
+   "i": 215,
+   "src": "0dc16cdd",
+   "it": "Tessuto lucido\nNella moda, materiali che\nbrillano, come lamé, elastan o\nperline."
+  },
+  {
+   "i": 216,
+   "src": "1ab1c680",
+   "it": "Gufo di diamante\nPremio ai voti migliori negli\nultimi esami del quarto anno di\nAccademia."
+  },
+  {
+   "i": 217,
+   "src": "8e764143",
+   "it": "Capo scontato\nArticolo in saldo. Ha un\ncartellino rosso che segnala lo\nsconto."
+  },
+  {
+   "i": 218,
+   "src": "6fba7662",
+   "it": "Bilancio annuale\nI conti dell'intero esercizio, 12\nmesi. Si confronta col bilancio\nsemestrale."
+  },
+  {
+   "i": 219,
+   "src": "c77f257b",
+   "it": "Biita (Trip)\nParola gergale per \"trip\"\n(viaggio), usata da alcuni."
+  },
+  {
+   "i": 220,
+   "src": "c685cdf7",
+   "it": "Baiya (Yabai)\nGergo per \"yabai\" (terribile,\nfortissimo), usato da alcuni."
+  },
+  {
+   "i": 221,
+   "src": "085608be",
+   "it": "Maiu (Jozu)\nGergo per \"jozu\" (bravo), usato\nda alcuni."
+  },
+  {
+   "i": 222,
+   "src": "a599513a",
+   "it": "Dorio (Odori)\nGergo per \"odori\" (danza), usato\nda alcuni."
+  },
+  {
+   "i": 223,
+   "src": "83f471ac",
+   "it": "Buini (Nibui)\nGergo per \"nibui\" (tonto), usato\nda alcuni."
+  },
+  {
+   "i": 224,
+   "src": "76457cb3",
+   "it": "Volant\nBalza ondulata che decora l'orlo,\nil colletto o i polsini di un\ncapo."
+  },
+  {
+   "i": 225,
+   "src": "7c40ad73",
+   "it": "Ducky\nSoprannome di un famoso idol.\nRecita in scena e in TV; è in duo\ncon Zubasa, dai concerti\nesauriti."
+  },
+  {
+   "i": 226,
+   "src": "86e50bcc",
+   "it": "Consulente aziendale\nConsiglia le aziende sui loro\nproblemi. Detto anche consulente\ndi direzione."
+  },
+  {
+   "i": 227,
+   "src": "9f9018b8",
+   "it": "Cliente\nChi si affida a un consulente;\nqui, un'azienda."
+  },
+  {
+   "i": 228,
+   "src": "a71b363b",
+   "it": "Lamentone\nChi si lamenta di prodotti o\nservizi. Le aziende si preparano\ncon cura a gestirlo."
+  },
+  {
+   "i": 229,
+   "src": "dda45c8c",
+   "it": "Mondo delle feste\nRitrovo di molte persone, come\nfeste o ricevimenti. Vanno gli\nabiti eleganti."
+  },
+  {
+   "i": 230,
+   "src": "e236bd89",
+   "it": "Dom Perignon\nMarca di champagne francese,\nfatto solo con uve di una stessa\nannata. Molto costoso."
+  },
+  {
+   "i": 231,
+   "src": "de6773a0",
+   "it": "Boss\nIl capo di un gruppo. Di solito\nindica il capo di una banda."
+  },
+  {
+   "i": 232,
+   "src": "323c72f3",
+   "it": "Manbikiya\nStorica frutteria con frutta di\nprima qualità da tutto il mondo.\nPrende il nome dal paese del\nfondatore."
+  },
+  {
+   "i": 233,
+   "src": "af6ed4c4",
+   "it": "Moda\nStile che insegue le ultime\ntendenze, con un look raffinato e\ndeciso."
+  },
+  {
+   "i": 234,
+   "src": "3c58a517",
+   "it": "Sheraton Hotel\nCatena mondiale di hotel di\nlusso, nata in America, con oltre\n100 alberghi."
+  },
+  {
+   "i": 235,
+   "src": "3f96e4c7",
+   "it": "Presentazione\nEsporre un piano o una proposta\nin riunione, spesso con\ndiapositive o materiali."
+  },
+  {
+   "i": 236,
+   "src": "9a0fee38",
+   "it": "Rich Casual\nStile casual con un'aria di\nlusso. Capi semplici con\nmateriali pregiati e belle\ndecorazioni."
+  },
+  {
+   "i": 237,
+   "src": "da567715",
+   "it": "Saldi estivi\nSaldi prima dell'estate, di\nsolito verso luglio."
+  },
+  {
+   "i": 238,
+   "src": "3139b905",
+   "it": "Saldi di Natale\nSaldi del periodo natalizio, di\nsolito da fine novembre a Natale."
+  },
+  {
+   "i": 239,
+   "src": "0e544f3a",
+   "it": "Saldi finali\nSaldi prima della chiusura\ndell'esercizio, di solito verso\nfebbraio."
+  },
+  {
+   "i": 240,
+   "src": "6a9c8906",
+   "it": "Zaibatsu\nEnorme gruppo di aziende\ncontrollato da una famiglia. Vuol\ndire anche ricchissimo."
+  },
+  {
+   "i": 241,
+   "src": "4bcba752",
+   "it": "Erede\nFiglio di una famiglia nobile o\nfamosa, di solito quello che\nerediterà."
+  },
+  {
+   "i": 242,
+   "src": "962a08c4",
+   "it": "TPO\nTempo, luogo e occasione:\nadattare abiti e parole alla\nsituazione."
+  },
+  {
+   "i": 243,
+   "src": "c2d260cb",
+   "it": "Tendenza\nLa moda o l'umore del momento."
+  },
+  {
+   "i": 244,
+   "src": "d048ee5b",
+   "it": "Coordinate\nComporre un outfit curando\ncolori, materiali e fantasie."
+  },
+  {
+   "i": 245,
+   "src": "f2790748",
+   "it": "Gufo\nTrofeo a forma di gufo per i voti\nmigliori agli esami finali di\ngennaio. Ne esistono quattro."
+  },
+  {
+   "i": 246,
+   "src": "d0261d07",
+   "it": "Bali\nIsola indonesiana con belle\nspiagge e resort. Detta \"isola\ndegli dei\" per le sue danze."
+  },
+  {
+   "i": 247,
+   "src": "5972c1d4",
+   "it": "Matador\nCocktail di tequila, ananas e\nlime, shakerato e servito freddo.\nVuol dire \"torero\"."
+  },
+  {
+   "i": 248,
+   "src": "6ab3df1e",
+   "it": "Cocktail di gamberi\nGamberetti lessi e sgusciati sul\nbordo di un bicchiere. Si\nintingono in una salsa."
+  },
+  {
+   "i": 249,
+   "src": "5d11278e",
+   "it": "Floor Show\nTipo di sfilata in uno spazio più\npiccolo di un palco."
+  },
+  {
+   "i": 250,
+   "src": "bbdb6deb",
+   "it": "Onde alfa\nOnde cerebrali che compaiono\nquando si è rilassati."
+  },
+  {
+   "i": 251,
+   "src": "ada84610",
+   "it": "Blog\nSito a forma di diario. Facile da\naggiornare e commentabile, si è\nmolto diffuso."
+  },
+  {
+   "i": 252,
+   "src": "48dc7914",
+   "it": "Operaio\nTermine gergale per chi fa lavori\nmanuali."
+  },
+  {
+   "i": 253,
+   "src": "25e85b12",
+   "it": "Qualità/prezzo\nLa resa di ciò che si spende. Più\nè alta, più la spesa è utile."
+  },
+  {
+   "i": 254,
+   "src": "4aa246c7",
+   "it": "Numero di clic\nQuante volte si clicca un\nannuncio online. Più clic, più\nl'annuncio funziona."
+  },
+  {
+   "i": 255,
+   "src": "481c7d63",
+   "it": "Pagina speciale\nSpazio di una rivista che salta\nall'occhio, come la copertina o\nle pagine centrali."
+  },
+  {
+   "i": 256,
+   "src": "0c4d915f",
+   "it": "Walking\nLa camminata delle modelle in\npasserella per mostrare gli\nabiti. Sguardo avanti, schiena\ndritta."
+  },
+  {
+   "i": 257,
+   "src": "8ff8a848",
+   "it": "Scorte giuste\nIl livello di scorte che riduce\nal minimo le perdite. Troppe o\ntroppo poche fanno perdere soldi."
+  },
+  {
+   "i": 258,
+   "src": "c4398742",
+   "it": "Ciclo virale\nDiffondersi in fretta tra le\npersone, come batteri, specie col\npassaparola online."
+  },
+  {
+   "i": 259,
+   "src": "7570efec",
+   "it": "Virus\nQui, un virus informatico. Passa\nad altri computer e cancella o\nrovina i dati. Usa un antivirus."
+  },
+  {
+   "i": 260,
+   "src": "e63322e2",
+   "it": "Tasso di sconto\nQuanto si paga un articolo\nrispetto al listino. Con un tasso\ndi 80, uno da 100 costa 80."
+  },
+  {
+   "i": 261,
+   "src": "4d03f983",
+   "it": "Bisogni\nEsigenze, necessità."
+  },
+  {
+   "i": 262,
+   "src": "f5f94e0b",
+   "it": "Innovazione\nTecnologia o idea nuova che\ncambia la società o un settore.\nNella moda, per esempio il fast\nfashion."
+  },
+  {
+   "i": 263,
+   "src": "c43bdefb",
+   "it": "Rana nel pozzo\nPersona di vedute strette che sa\npoco del mondo. Dal proverbio \"la\nrana nel pozzo ignora il mare\"."
+  },
+  {
+   "i": 264,
+   "src": "b7f35ebb",
+   "it": "Rotazione\nLa velocità di vendita. Se è alta\nsi compra altra merce; se è bassa\nla merce resta invenduta."
+  },
+  {
+   "i": 265,
+   "src": "ec34eccc",
+   "it": "Facing\nIl modo di esporre i prodotti.\nL'essenziale è attirare\nl'interesse di chi compra."
+  },
+  {
+   "i": 266,
+   "src": "1a8cafdd",
+   "it": "Strumenti digitali\nApparecchi come PC e telefoni. Il\ncontrario sono quelli analogici,\ncome i quaderni."
+  },
+  {
+   "i": 267,
+   "src": "3ee7bc6e",
+   "it": "Cliente abituale\nChi apprezza un negozio e ci\ntorna più e più volte."
+  },
+  {
+   "i": 268,
+   "src": "6ab322b4",
+   "it": "Mostra\nEvento per presentare prodotti e\nraccogliere ordini, vendere e\nfare promozione."
+  },
+  {
+   "i": 269,
+   "src": "c4474b51",
+   "it": "Livello negozio\nGrado di un negozio per servizio\ne assortimento. Si parte da 1 e\nsi sale a 2, 3 e 4, il massimo."
+  },
+  {
+   "i": 270,
+   "src": "1d814c32",
+   "it": "Inago no Shonben\nGioco di parole: la pipì di\ncavalletta \"fa la risaia\" ed è\n\"grandiosa\". Qui è uno scherno."
+  },
+  {
+   "i": 271,
+   "src": "b338597a",
+   "it": "Colombo\nNavigatore italiano finanziato\ndalla Spagna. Nel 1492 raggiunse\nl'America. Grande esploratore."
+  },
+  {
+   "i": 272,
+   "src": "950c239b",
+   "it": "Casual\nUno stile rilassato, di tutti i\ngiorni."
+  },
+  {
+   "i": 273,
+   "src": "6ee3303b",
+   "it": "Harbor City\nLa città del tuo negozio. Ha\nspiagge e negozi. La amano tutti,\ngente comune e celebrità."
+  },
+  {
+   "i": 274,
+   "src": "694a576f",
+   "it": "Agenzia Harbor\nAgenzia pubblicitaria di Harbor\nCity. Cura pubblicità, eventi e\naltro."
+  },
+  {
+   "i": 275,
+   "src": "5a17d17c",
+   "it": "Stile Gal\nStile di moda che punta su\nsensualità e grinta."
+  },
+  {
+   "i": 276,
+   "src": "a09dc7e6",
+   "it": "Gorgeous\nStile che punta su lusso e\nglamour. Ha un'aria solenne."
+  },
+  {
+   "i": 277,
+   "src": "8b58ac29",
+   "it": "Fab\nAbbreviazione di \"fabulous\", cioè\ndavvero fantastico."
+  },
+  {
+   "i": 278,
+   "src": "dabf8c36",
+   "it": "Basic\nStile che valorizza colori e\nlinee classiche, mai fuori moda."
+  },
+  {
+   "i": 279,
+   "src": "9d44a0d8",
+   "it": "Lontano dagli occhi...\nProverbio: anche i cari amici si\nallontanano se stanno lontani. Da\nun classico cinese."
+  },
+  {
+   "i": 280,
+   "src": "3edf20e5",
+   "it": "Toni sorbetto\nColori pastello, dolci e freschi\ncome un sorbetto, di tono\nmedio-chiaro."
+  },
+  {
+   "i": 281,
+   "src": "2c81bc76",
+   "it": "Fitoncidi\nSostanze delle piante con effetto\nsterilizzante."
+  },
+  {
+   "i": 282,
+   "src": "53a07733",
+   "it": "Il buio dell'amore\nCome nel buio pesto: perdere la\nragione per amore."
+  },
+  {
+   "i": 283,
+   "src": "1ed27a57",
+   "it": "Hermes\nGiovane dio greco, protettore del\ncommercio e dei pastori."
+  },
+  {
+   "i": 284,
+   "src": "1806deca",
+   "it": "Garofano\nFiore della festa della mamma,\namato nel mondo. Nel linguaggio\ndei fiori è amore appassionato."
+  },
+  {
+   "i": 285,
+   "src": "66bc5e77",
+   "it": "Pasqua\nFesta cristiana della\nresurrezione di Gesù, la più\nimportante. Celebri le uova di\nPasqua."
+  },
+  {
+   "i": 286,
+   "src": "02070e66",
+   "it": "Scusa\nIn inglese \"excuse\". Vuol dire\nspiegazione o giustificazione."
+  },
+  {
+   "i": 287,
+   "src": "5bb13321",
+   "it": "Bilancio\nIl conto di entrate e uscite di\nun periodo, per trovare utile o\nperdita. In Giappone si fa a\nmarzo."
+  },
+  {
+   "i": 288,
+   "src": "fe3747af",
+   "it": "Armadio\nSpazio dove riporre i vestiti,\ncome un armadio o un ripiano del\nguardaroba."
+  },
+  {
+   "i": 289,
+   "src": "3ef8e90a",
+   "it": "Toeletta\nMobile da trucco con lo\nspecchio."
+  },
+  {
+   "i": 290,
+   "src": "c9fb868a",
+   "it": "Feroce\nDi una ferocia e forza tali che\nniente lo può fermare."
+  },
+  {
+   "i": 291,
+   "src": "ed4c09df",
+   "it": "Come va?\nIn inglese: \"How are things?\".\nVuol dire \"come stai?\""
+  },
+  {
+   "i": 292,
+   "src": "7bdaa786",
+   "it": "Drucker\nStudioso di management e società.\nIl suo libro sull'azienda fece\ncapire quanto conti la gestione."
+  },
+  {
+   "i": 293,
+   "src": "dc6ab709",
+   "it": "Royal Ascot\nCorsa di cavalli ad Ascot, in\nInghilterra, della famiglia\nreale. Grande evento sportivo e\nmondano."
+  },
+  {
+   "i": 294,
+   "src": "0f747bc5",
+   "it": "Un caso disperato\nGioco tra \"doo nimo naranai\" (non\nc'è verso) e \"nara nai kaki\"\n(cachi che non dà frutti)."
+  },
+  {
+   "i": 295,
+   "src": "e96f5582",
+   "it": "Eleganza\nParola che indica raffinatezza e\ngrazia."
+  },
+  {
+   "i": 296,
+   "src": "d712f57b",
+   "it": "Costa Azzurra\nLa bella costa del sud della\nFrancia e i dintorni, con Nizza,\nCannes e Monaco."
+  },
+  {
+   "i": 297,
+   "src": "81876cea",
+   "it": "Nizza\nCittà del sud della Francia,\ngrande località di villeggiatura\ndella Costa Azzurra."
+  },
+  {
+   "i": 298,
+   "src": "e4240c98",
+   "it": "Vedere per credere\nProverbio: vedere con i propri\nocchi vale più che sentirlo dire\ntante volte."
+  },
+  {
+   "i": 299,
+   "src": "f1b2b262",
+   "it": "Agonia\nContorcersi dal dolore fino a\nsvenire."
+  },
+  {
+   "i": 300,
+   "src": "1c81ef4e",
+   "it": "Archivio\nOrdinare e conservare documenti\nsecondo regole, smistando e\nscartando per gestirne molti."
+  },
+  {
+   "i": 301,
+   "src": "a7a59cc9",
+   "it": "e-Commerce\nCommercio in rete, con contratti\ne pagamenti via internet. Quello\nal consumatore cresce in fretta."
+  },
+  {
+   "i": 302,
+   "src": "5f0cd292",
+   "it": "Culatello\nSalume crudo italiano. La carne\ndi maiale è salata e stagionata\nalmeno 10 mesi. È raro."
+  },
+  {
+   "i": 303,
+   "src": "3bf14952",
+   "it": "Mimolette\nFormaggio francese, arancione per\nil colorante. Più stagiona, più\ndiventa duro e saporito."
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "file": "eyecolordata.bin",
+ "fields": [
+  {
+   "off": 4,
+   "len": 25,
+   "src": "85163568",
+   "it": "Quarzo fumé"
+  },
+  {
+   "off": 42,
+   "len": 25,
+   "src": "52eaf9d1",
+   "it": "Ambra"
+  },
+  {
+   "off": 80,
+   "len": 25,
+   "src": "8a0a471b",
+   "it": "Citrino"
+  },
+  {
+   "off": 118,
+   "len": 25,
+   "src": "089d9482",
+   "it": "Giada"
+  },
+  {
+   "off": 156,
+   "len": 25,
+   "src": "a78265da",
+   "it": "Perla grigia"
+  },
+  {
+   "off": 194,
+   "len": 25,
+   "src": "58121c3f",
+   "it": "Topazio blu"
+  },
+  {
+   "off": 232,
+   "len": 25,
+   "src": "230e8644",
+   "it": "Ametista"
+  },
+  {
+   "off": 270,
+   "len": 25,
+   "src": "ee5f5cf6",
+   "it": "Rubino"
+  }
+ ]
+}

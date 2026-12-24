@@ -2,7 +2,7 @@
 
 Usage: .venv/Scripts/python -I scripts/fetch_deps.py [--only name,...] [--platform P] [--dest DIR]
 
-An artifact's "platform" is "windows" (the default), "macos-arm64" or "any"; --platform (default:
+An artifact's "platform" is "windows" (the default), "macos-arm64", "linux-x64" or "any"; --platform (default:
 this machine) fetches that platform's artifacts plus the "any" ones.
 
 Each artifact is downloaded to a .part file, verified against its pinned SHA-256, extracted
@@ -18,6 +18,8 @@ import stat
 import subprocess
 import sys
 import tarfile
+import time
+import urllib.error
 import urllib.request
 import zipfile
 from pathlib import Path
@@ -104,7 +106,23 @@ def extract_tar(archive: Path, dest: Path) -> None:
         shutil.rmtree(tmp, ignore_errors=True)
 
 
+RETRY_WAITS = (10, 30, 60)  # seconds; CI runners share addresses and get 429 now and then
+
+
 def download(url: str, part: Path) -> None:
+    """download_once, tried again when the server is busy (429 or 5xx) or the connection drops."""
+    for wait in (*RETRY_WAITS, None):
+        try:
+            return download_once(url, part)
+        except OSError as exc:
+            busy = not isinstance(exc, urllib.error.HTTPError) or exc.code == 429 or exc.code >= 500
+            if wait is None or not busy:
+                raise
+            print(f"{url}: {exc}; trying again in {wait} s", file=sys.stderr, flush=True)
+            time.sleep(wait)
+
+
+def download_once(url: str, part: Path) -> None:
     req = urllib.request.Request(url, headers={"User-Agent": "fabstyle-fetch-deps/1"})
     try:
         with urllib.request.urlopen(req, timeout=120) as resp, open(part, "wb") as fh:
@@ -211,7 +229,7 @@ def load_entries() -> list:
 
 
 def host_platform() -> str:
-    return "macos-arm64" if sys.platform == "darwin" else "windows"
+    return {"darwin": "macos-arm64", "linux": "linux-x64"}.get(sys.platform, "windows")
 
 
 def for_platform(entries: list, platform: str) -> list:
@@ -221,7 +239,7 @@ def for_platform(entries: list, platform: str) -> list:
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--only", default="", help="comma-separated artifact names")
-    ap.add_argument("--platform", default=host_platform(), choices=["windows", "macos-arm64"])
+    ap.add_argument("--platform", default=host_platform(), choices=["windows", "macos-arm64", "linux-x64"])
     ap.add_argument("--dest", default=str(REPO / "third_party"))
     args = ap.parse_args(argv)
 

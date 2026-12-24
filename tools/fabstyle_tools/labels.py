@@ -11,7 +11,7 @@ import json
 import struct
 from pathlib import Path
 
-from . import buttons, layout, pica
+from . import buttons, lang, layout, pica
 
 SCALE = buttons.SCALE
 TEXT_DIST = 90     # RGBA distance from the background that counts as text
@@ -258,7 +258,7 @@ def draw(tex: pica.Texture, labels: list[dict], font: dict) -> tuple[int, int, l
 
 
 def load(path: Path) -> list[dict]:
-    return json.loads(path.read_text(encoding="utf-8"))["textures"]
+    return lang.load(path)["textures"]
 
 
 def write_pack(files: dict[str, bytes], textures: list[dict], textures_dir: Path,

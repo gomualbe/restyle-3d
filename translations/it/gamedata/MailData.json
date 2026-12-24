@@ -1,0 +1,149 @@
+{
+ "file": "MailData.bin",
+ "fields": [
+  {
+   "off": 4,
+   "len": 32,
+   "src": "71837fae",
+   "it": "Lavori sodo?"
+  },
+  {
+   "off": 36,
+   "len": 256,
+   "src": "e8b49faf",
+   "it": "Stai lavorando sodo?\nNon esagerare\ntroppo,\no il tuo corpo non\nreggerà.\n"
+  },
+  {
+   "off": 296,
+   "len": 32,
+   "src": "14c7c16b",
+   "it": "Tutorial 0"
+  },
+  {
+   "off": 328,
+   "len": 256,
+   "src": "a4ce9454",
+   "it": "Tutorial 0\n\nForse il primo giorno\nti manderanno\nuna mail di tutorial"
+  },
+  {
+   "off": 588,
+   "len": 32,
+   "src": "094faed6",
+   "it": "Tutorial 1"
+  },
+  {
+   "off": 620,
+   "len": 256,
+   "src": "8b2241d0",
+   "it": "Ormai ti sei\nambientata\nnel gioco?\n\nForza!"
+  },
+  {
+   "off": 880,
+   "len": 32,
+   "src": "805e9baf",
+   "it": "Gestire il negozio"
+  },
+  {
+   "off": 912,
+   "len": 256,
+   "src": "e434e151",
+   "it": "Vai al negozio e\n\npotrai fare la\nFase Servizio nei\ngiorni feriali,\ne la Fase Vendite\nnel weekend!"
+  },
+  {
+   "off": 1172,
+   "len": 32,
+   "src": "767f2261",
+   "it": "Avviso saldi 3"
+  },
+  {
+   "off": 1204,
+   "len": 256,
+   "src": "8e6e409e",
+   "it": "C'è un saldo 3"
+  },
+  {
+   "off": 1464,
+   "len": 32,
+   "src": "2367ec94",
+   "it": "Avviso saldi 4"
+  },
+  {
+   "off": 1496,
+   "len": 256,
+   "src": "fc3251a5",
+   "it": "C'è un saldo 4"
+  },
+  {
+   "off": 2924,
+   "len": 32,
+   "src": "71837fae",
+   "it": "Lavori sodo?"
+  },
+  {
+   "off": 2956,
+   "len": 256,
+   "src": "e8b49faf",
+   "it": "Stai lavorando sodo?\nNon esagerare\ntroppo,\no il tuo corpo non\nreggerà.\n"
+  },
+  {
+   "off": 3216,
+   "len": 32,
+   "src": "8f15301b",
+   "it": "Saldi"
+  },
+  {
+   "off": 3248,
+   "len": 256,
+   "src": "7394f254",
+   "it": "Pare che ci siano i saldi"
+  },
+  {
+   "off": 5844,
+   "len": 32,
+   "src": "2f31967c",
+   "it": "Avviso saldi"
+  },
+  {
+   "off": 5876,
+   "len": 256,
+   "src": "3313f6d9",
+   "it": "Ci sono i saldi"
+  },
+  {
+   "off": 8764,
+   "len": 32,
+   "src": "2f31967c",
+   "it": "Avviso saldi"
+  },
+  {
+   "off": 8796,
+   "len": 256,
+   "src": "3313f6d9",
+   "it": "Ci sono i saldi"
+  },
+  {
+   "off": 11684,
+   "len": 32,
+   "src": "2f31967c",
+   "it": "Avviso saldi"
+  },
+  {
+   "off": 11716,
+   "len": 256,
+   "src": "3313f6d9",
+   "it": "Ci sono i saldi"
+  },
+  {
+   "off": 14604,
+   "len": 32,
+   "src": "2f31967c",
+   "it": "Avviso saldi"
+  },
+  {
+   "off": 14636,
+   "len": 256,
+   "src": "3313f6d9",
+   "it": "Ci sono i saldi"
+  }
+ ]
+}

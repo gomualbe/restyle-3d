@@ -1,0 +1,1740 @@
+{
+ "file": "persondata.bin",
+ "fields": [
+  {
+   "off": "0x80",
+   "src": "0ebd4493",
+   "it": "Meg"
+  },
+  {
+   "off": "0x8d",
+   "src": "42b573c3",
+   "it": "Titolare di Fabulous"
+  },
+  {
+   "off": "0x130",
+   "src": "0706cf8a",
+   "it": "Jin"
+  },
+  {
+   "off": "0x13d",
+   "src": "29b21024",
+   "it": "Banchiere"
+  },
+  {
+   "off": "0x1e0",
+   "src": "3e88e887",
+   "it": "Leo"
+  },
+  {
+   "off": "0x1ed",
+   "src": "e42e6795",
+   "it": "Studente dell'Accademia"
+  },
+  {
+   "off": "0x290",
+   "src": "4bad0def",
+   "it": "Yves"
+  },
+  {
+   "off": "0x29d",
+   "src": "7e7f9f0c",
+   "it": "Modello"
+  },
+  {
+   "off": "0x340",
+   "src": "a1d08dd2",
+   "it": "Akira"
+  },
+  {
+   "off": "0x34d",
+   "src": "85f8bd90",
+   "it": "Medico della Clinica Hori"
+  },
+  {
+   "off": "0x3f0",
+   "src": "d5708909",
+   "it": "Fleming"
+  },
+  {
+   "off": "0x3fd",
+   "src": "bb3394f7",
+   "it": "Professore dell'Accademia"
+  },
+  {
+   "off": "0x4a0",
+   "src": "58d5c70d",
+   "it": "George"
+  },
+  {
+   "off": "0x4ad",
+   "src": "d87c8e00",
+   "it": "Imprenditore"
+  },
+  {
+   "off": "0x550",
+   "src": "35776792",
+   "it": "Rick"
+  },
+  {
+   "off": "0x55d",
+   "src": "94a82726",
+   "it": "Giornalista"
+  },
+  {
+   "off": "0x600",
+   "src": "85c4e4ed",
+   "it": "Arisa"
+  },
+  {
+   "off": "0x60d",
+   "src": "918a197b",
+   "it": "Ex titolare di negozio"
+  },
+  {
+   "off": "0x6b0",
+   "src": "3d7114a2",
+   "it": "Mari"
+  },
+  {
+   "off": "0x6bd",
+   "src": "ee426245",
+   "it": "Commessa di Fabulous"
+  },
+  {
+   "off": "0x760",
+   "src": "de3f58a1",
+   "it": "Naomi"
+  },
+  {
+   "off": "0x76d",
+   "src": "e42e6795",
+   "it": "Studente dell'Accademia"
+  },
+  {
+   "off": "0x810",
+   "src": "8df99cd4",
+   "it": "Yumiko"
+  },
+  {
+   "off": "0x81d",
+   "src": "82cd284c",
+   "it": "Titolare di U&A"
+  },
+  {
+   "off": "0x8c0",
+   "src": "9e49b89a",
+   "it": "Suezou"
+  },
+  {
+   "off": "0x8cd",
+   "src": "809cb27e",
+   "it": "Titolare di G-Fashion"
+  },
+  {
+   "off": "0x970",
+   "src": "968cf5a0",
+   "it": "Yoshikuni"
+  },
+  {
+   "off": "0x97d",
+   "src": "7b27bc5a",
+   "it": "Presidente d'azienda"
+  },
+  {
+   "off": "0xa20",
+   "src": "325644e6",
+   "it": "Hekiru"
+  },
+  {
+   "off": "0xa2d",
+   "src": "9f84bbab",
+   "it": "Titolare di negozio"
+  },
+  {
+   "off": "0xad0",
+   "src": "897c92cb",
+   "it": "Moe"
+  },
+  {
+   "off": "0xadd",
+   "src": "9f84bbab",
+   "it": "Titolare di negozio"
+  },
+  {
+   "off": "0xb80",
+   "src": "895b2e54",
+   "it": "Minori"
+  },
+  {
+   "off": "0xb8d",
+   "src": "9f84bbab",
+   "it": "Titolare di negozio"
+  },
+  {
+   "off": "0xc30",
+   "src": "4203dd8c",
+   "it": "Hiromi"
+  },
+  {
+   "off": "0xc3d",
+   "src": "9f84bbab",
+   "it": "Titolare di negozio"
+  },
+  {
+   "off": "0xce0",
+   "src": "4d8dda9f",
+   "it": "Rinko"
+  },
+  {
+   "off": "0xced",
+   "src": "9f84bbab",
+   "it": "Titolare di negozio"
+  },
+  {
+   "off": "0xd90",
+   "src": "d1830eea",
+   "it": "Jasmine"
+  },
+  {
+   "off": "0xd9d",
+   "src": "9f84bbab",
+   "it": "Titolare di negozio"
+  },
+  {
+   "off": "0xe40",
+   "src": "1f8181f1",
+   "it": "Kayo"
+  },
+  {
+   "off": "0xe4d",
+   "src": "9f84bbab",
+   "it": "Titolare di negozio"
+  },
+  {
+   "off": "0xef0",
+   "src": "7e3cd78e",
+   "it": "Tsubasa"
+  },
+  {
+   "off": "0xefd",
+   "src": "e0a951c7",
+   "it": "Titolare di Sirius"
+  },
+  {
+   "off": "0xfa0",
+   "src": "918b94d4",
+   "it": "Saya"
+  },
+  {
+   "off": "0xfad",
+   "src": "f285a2cc",
+   "it": "Titolare di Gelpin"
+  },
+  {
+   "off": "0x1050",
+   "src": "c9820750",
+   "it": "Haruki"
+  },
+  {
+   "off": "0x105d",
+   "src": "9f84bbab",
+   "it": "Titolare di negozio"
+  },
+  {
+   "off": "0x1100",
+   "src": "ad0a61e2",
+   "it": "Suzu"
+  },
+  {
+   "off": "0x110d",
+   "src": "9f84bbab",
+   "it": "Titolare di negozio"
+  },
+  {
+   "off": "0x11b0",
+   "src": "77ac9347",
+   "it": "Kate"
+  },
+  {
+   "off": "0x11bd",
+   "src": "9f84bbab",
+   "it": "Titolare di negozio"
+  },
+  {
+   "off": "0x1260",
+   "src": "7433a1e8",
+   "it": "Maki"
+  },
+  {
+   "off": "0x126d",
+   "src": "9f84bbab",
+   "it": "Titolare di negozio"
+  },
+  {
+   "off": "0x1310",
+   "src": "0c0b9c76",
+   "it": "Nanako"
+  },
+  {
+   "off": "0x131d",
+   "src": "9f84bbab",
+   "it": "Titolare di negozio"
+  },
+  {
+   "off": "0x13c0",
+   "src": "d387d592",
+   "it": "Wakana"
+  },
+  {
+   "off": "0x13cd",
+   "src": "9f84bbab",
+   "it": "Titolare di negozio"
+  },
+  {
+   "off": "0x1470",
+   "src": "a12ff415",
+   "it": "Yayoi"
+  },
+  {
+   "off": "0x147d",
+   "src": "4e1d7b08",
+   "it": "Titolare di Pepel"
+  },
+  {
+   "off": "0x1520",
+   "src": "911a9ee1",
+   "it": "Betty"
+  },
+  {
+   "off": "0x152d",
+   "src": "2d13f0ce",
+   "it": "Titolare di V"
+  },
+  {
+   "off": "0x15d0",
+   "src": "0d6ad98e",
+   "it": "Terumi"
+  },
+  {
+   "off": "0x15dd",
+   "src": "9f84bbab",
+   "it": "Titolare di negozio"
+  },
+  {
+   "off": "0x1680",
+   "src": "b7df7413",
+   "it": "Kazuha"
+  },
+  {
+   "off": "0x168d",
+   "src": "9f84bbab",
+   "it": "Titolare di negozio"
+  },
+  {
+   "off": "0x1730",
+   "src": "9f482bd8",
+   "it": "Chelsea"
+  },
+  {
+   "off": "0x173d",
+   "src": "9f84bbab",
+   "it": "Titolare di negozio"
+  },
+  {
+   "off": "0x17e0",
+   "src": "1e151590",
+   "it": "Sora"
+  },
+  {
+   "off": "0x17ed",
+   "src": "9f84bbab",
+   "it": "Titolare di negozio"
+  },
+  {
+   "off": "0x1890",
+   "src": "0a817c18",
+   "it": "Kozue"
+  },
+  {
+   "off": "0x189d",
+   "src": "9f84bbab",
+   "it": "Titolare di negozio"
+  },
+  {
+   "off": "0x1940",
+   "src": "8c6e86f3",
+   "it": "Yuka"
+  },
+  {
+   "off": "0x194d",
+   "src": "9f84bbab",
+   "it": "Titolare di negozio"
+  },
+  {
+   "off": "0x19f0",
+   "src": "4dc50156",
+   "it": "Ryo"
+  },
+  {
+   "off": "0x19fd",
+   "src": "9f84bbab",
+   "it": "Titolare di negozio"
+  },
+  {
+   "off": "0x1aa0",
+   "src": "43b3e8f0",
+   "it": "Luna"
+  },
+  {
+   "off": "0x1aad",
+   "src": "8b3d3c92",
+   "it": "Titolare di Hikari"
+  },
+  {
+   "off": "0x1b50",
+   "src": "72887988",
+   "it": "Fumie"
+  },
+  {
+   "off": "0x1b5d",
+   "src": "9f84bbab",
+   "it": "Titolare di negozio"
+  },
+  {
+   "off": "0x1c00",
+   "src": "798b0f9b",
+   "it": "Tony"
+  },
+  {
+   "off": "0x1c0d",
+   "src": "9f84bbab",
+   "it": "Titolare di negozio"
+  },
+  {
+   "off": "0x1cb0",
+   "src": "533426fc",
+   "it": "Takana"
+  },
+  {
+   "off": "0x1cbd",
+   "src": "9f84bbab",
+   "it": "Titolare di negozio"
+  },
+  {
+   "off": "0x1d60",
+   "src": "e33f95d9",
+   "it": "Matilda"
+  },
+  {
+   "off": "0x1d6d",
+   "src": "9f84bbab",
+   "it": "Titolare di negozio"
+  },
+  {
+   "off": "0x1e10",
+   "src": "92d651be",
+   "it": "Kirari"
+  },
+  {
+   "off": "0x1e1d",
+   "src": "9f84bbab",
+   "it": "Titolare di negozio"
+  },
+  {
+   "off": "0x1ec0",
+   "src": "b0d1637b",
+   "it": "Sato"
+  },
+  {
+   "off": "0x1ecd",
+   "src": "9f84bbab",
+   "it": "Titolare di negozio"
+  },
+  {
+   "off": "0x1f70",
+   "src": "1556c286",
+   "it": "Miyabi"
+  },
+  {
+   "off": "0x1f7d",
+   "src": "9f84bbab",
+   "it": "Titolare di negozio"
+  },
+  {
+   "off": "0x2020",
+   "src": "9159644c",
+   "it": "Ekko"
+  },
+  {
+   "off": "0x202d",
+   "src": "b953f227",
+   "it": "Titolare di Zaida"
+  },
+  {
+   "off": "0x20d0",
+   "src": "b8a71fb1",
+   "it": "Extra 28"
+  },
+  {
+   "off": "0x2180",
+   "src": "a4b51c02",
+   "it": "Extra 29"
+  },
+  {
+   "off": "0x2230",
+   "src": "2bebd72c",
+   "it": "Extra 30"
+  },
+  {
+   "off": "0x2390",
+   "src": "a4f2ff80",
+   "it": "Mayu"
+  },
+  {
+   "off": "0x239d",
+   "src": "1454ea14",
+   "it": "Artista di punta"
+  },
+  {
+   "off": "0x2440",
+   "src": "77cb42dd",
+   "it": "Nozomi"
+  },
+  {
+   "off": "0x244d",
+   "src": "fc81d14f",
+   "it": "Studentessa universitaria"
+  },
+  {
+   "off": "0x24f0",
+   "src": "4e2950f7",
+   "it": "Maria"
+  },
+  {
+   "off": "0x24fd",
+   "src": "06efc9b3",
+   "it": "Hostess di night club"
+  },
+  {
+   "off": "0x25a0",
+   "src": "faaffcff",
+   "it": "Coco"
+  },
+  {
+   "off": "0x25ad",
+   "src": "f1e1dc88",
+   "it": "Liceale"
+  },
+  {
+   "off": "0x2650",
+   "src": "5c5a2adb",
+   "it": "Ran"
+  },
+  {
+   "off": "0x265d",
+   "src": "7b27bc5a",
+   "it": "Presidente d'azienda"
+  },
+  {
+   "off": "0x2700",
+   "src": "35fadaf2",
+   "it": "Sachiko"
+  },
+  {
+   "off": "0x270d",
+   "src": "cbb1a060",
+   "it": "Agente pubblicitaria"
+  },
+  {
+   "off": "0x27b0",
+   "src": "90c5e5db",
+   "it": "Ellie"
+  },
+  {
+   "off": "0x27bd",
+   "src": "1bedbe6c",
+   "it": "Modella"
+  },
+  {
+   "off": "0x2860",
+   "src": "62f69357",
+   "it": "Bella"
+  },
+  {
+   "off": "0x286d",
+   "src": "132730a6",
+   "it": "Critica di moda"
+  },
+  {
+   "off": "0x2910",
+   "src": "d3cd3e79",
+   "it": "Minako"
+  },
+  {
+   "off": "0x291d",
+   "src": "1bedbe6c",
+   "it": "Modella"
+  },
+  {
+   "off": "0x29c0",
+   "src": "2a04dd2c",
+   "it": "Emi"
+  },
+  {
+   "off": "0x29cd",
+   "src": "9686e27e",
+   "it": "Designer d'arredo"
+  },
+  {
+   "off": "0x2a70",
+   "src": "503a68eb",
+   "it": "Sakura"
+  },
+  {
+   "off": "0x2a7d",
+   "src": "e6953ccd",
+   "it": "DJ"
+  },
+  {
+   "off": "0x2b20",
+   "src": "c089b359",
+   "it": "Saki"
+  },
+  {
+   "off": "0x2b2d",
+   "src": "d8f4ecdb",
+   "it": "Aiuta in casa"
+  },
+  {
+   "off": "0x2bd0",
+   "src": "4c181016",
+   "it": "Karen"
+  },
+  {
+   "off": "0x2bdd",
+   "src": "1bedbe6c",
+   "it": "Modella"
+  },
+  {
+   "off": "0x2c80",
+   "src": "641cdd05",
+   "it": "Junko"
+  },
+  {
+   "off": "0x2c8d",
+   "src": "71ad1e89",
+   "it": "Architetta"
+  },
+  {
+   "off": "0x2d30",
+   "src": "20257f85",
+   "it": "Cathy"
+  },
+  {
+   "off": "0x2d3d",
+   "src": "4a2de1e1",
+   "it": "Titolare di un ranch"
+  },
+  {
+   "off": "0x2de0",
+   "src": "05ec60bd",
+   "it": "Sayaka"
+  },
+  {
+   "off": "0x2ded",
+   "src": "67eb574e",
+   "it": "Cantante d'opera"
+  },
+  {
+   "off": "0x2e90",
+   "src": "3e167c3f",
+   "it": "Sara"
+  },
+  {
+   "off": "0x2e9d",
+   "src": "a021ed05",
+   "it": "Caporedattrice"
+  },
+  {
+   "off": "0x2f40",
+   "src": "e48539f6",
+   "it": "Asuka"
+  },
+  {
+   "off": "0x2f4d",
+   "src": "2a4c4e5f",
+   "it": "Chitarrista"
+  },
+  {
+   "off": "0x2ff0",
+   "src": "bad20c78",
+   "it": "Noel"
+  },
+  {
+   "off": "0x2ffd",
+   "src": "2dd5a128",
+   "it": "Cartomante"
+  },
+  {
+   "off": "0x30a0",
+   "src": "40ba3e0b",
+   "it": "Mitsuki"
+  },
+  {
+   "off": "0x30ad",
+   "src": "78cc10d1",
+   "it": "Annunciatrice"
+  },
+  {
+   "off": "0x3150",
+   "src": "8c312994",
+   "it": "Airi"
+  },
+  {
+   "off": "0x315d",
+   "src": "d80c93a5",
+   "it": "Sommelier"
+  },
+  {
+   "off": "0x3200",
+   "src": "3331c5a6",
+   "it": "Yuki"
+  },
+  {
+   "off": "0x320d",
+   "src": "313bf38d",
+   "it": "Rappresentante"
+  },
+  {
+   "off": "0x32b0",
+   "src": "576617fe",
+   "it": "Manami"
+  },
+  {
+   "off": "0x32bd",
+   "src": "5741f672",
+   "it": "Cronista"
+  },
+  {
+   "off": "0x3360",
+   "src": "e4985445",
+   "it": "Tomoyo"
+  },
+  {
+   "off": "0x336d",
+   "src": "fbc88f95",
+   "it": "Illustratrice"
+  },
+  {
+   "off": "0x3410",
+   "src": "c7e37340",
+   "it": "Leona"
+  },
+  {
+   "off": "0x341d",
+   "src": "07138082",
+   "it": "Ragazza dei box"
+  },
+  {
+   "off": "0x34c0",
+   "src": "7101a9d7",
+   "it": "Akane"
+  },
+  {
+   "off": "0x34cd",
+   "src": "fd0744b9",
+   "it": "Surfista professionista"
+  },
+  {
+   "off": "0x3570",
+   "src": "60ef576d",
+   "it": "Satsuki"
+  },
+  {
+   "off": "0x357d",
+   "src": "ff26a892",
+   "it": "Fantina"
+  },
+  {
+   "off": "0x3620",
+   "src": "499154e3",
+   "it": "Kaoru"
+  },
+  {
+   "off": "0x362d",
+   "src": "fc97d5e3",
+   "it": "Estetista"
+  },
+  {
+   "off": "0x36d0",
+   "src": "1a994d06",
+   "it": "Mako"
+  },
+  {
+   "off": "0x36dd",
+   "src": "02429610",
+   "it": "Parrucchiera"
+  },
+  {
+   "off": "0x3780",
+   "src": "de3f58a1",
+   "it": "Naomi"
+  },
+  {
+   "off": "0x378d",
+   "src": "e42e6795",
+   "it": "Studente dell'Accademia"
+  },
+  {
+   "off": "0x3830",
+   "src": "5345237f",
+   "it": "Rei"
+  },
+  {
+   "off": "0x383d",
+   "src": "63ef2483",
+   "it": "Trader finanziaria"
+  },
+  {
+   "off": "0x38e0",
+   "src": "719fa91d",
+   "it": "Ange"
+  },
+  {
+   "off": "0x38ed",
+   "src": "9a02657a",
+   "it": "Casalinga"
+  },
+  {
+   "off": "0x3990",
+   "src": "e58d6eca",
+   "it": "Yulia"
+  },
+  {
+   "off": "0x399d",
+   "src": "ad970cda",
+   "it": "Hostess di cabaret"
+  },
+  {
+   "off": "0x3a40",
+   "src": "ac5d528b",
+   "it": "Rina"
+  },
+  {
+   "off": "0x3a4d",
+   "src": "0f0323c0",
+   "it": "Tennista"
+  },
+  {
+   "off": "0x3af0",
+   "src": "09950050",
+   "it": "Yoshino"
+  },
+  {
+   "off": "0x3afd",
+   "src": "9a02657a",
+   "it": "Casalinga"
+  },
+  {
+   "off": "0x3ba0",
+   "src": "5ea4d287",
+   "it": "Mirei"
+  },
+  {
+   "off": "0x3bad",
+   "src": "ca8217ce",
+   "it": "Maestra del tè"
+  },
+  {
+   "off": "0x3c50",
+   "src": "46e1569c",
+   "it": "Aki"
+  },
+  {
+   "off": "0x3c5d",
+   "src": "ce1c48e5",
+   "it": "Cameriera"
+  },
+  {
+   "off": "0x3d00",
+   "src": "584ca834",
+   "it": "Seira"
+  },
+  {
+   "off": "0x3d0d",
+   "src": "8fe9e3e5",
+   "it": "Scrittrice"
+  },
+  {
+   "off": "0x3db0",
+   "src": "50d3a209",
+   "it": "Yasuko"
+  },
+  {
+   "off": "0x3dbd",
+   "src": "6d25aff4",
+   "it": "Padrona di un ryotei"
+  },
+  {
+   "off": "0x3e60",
+   "src": "da22ba00",
+   "it": "Ruri"
+  },
+  {
+   "off": "0x3e6d",
+   "src": "31915483",
+   "it": "Chef"
+  },
+  {
+   "off": "0x3f10",
+   "src": "305a55e7",
+   "it": "Aoi"
+  },
+  {
+   "off": "0x3f1d",
+   "src": "18815bb8",
+   "it": "Bibliotecaria"
+  },
+  {
+   "off": "0x3fc0",
+   "src": "b14fb3fa",
+   "it": "Kazumi"
+  },
+  {
+   "off": "0x3fcd",
+   "src": "8087274d",
+   "it": "Assistente di volo"
+  },
+  {
+   "off": "0x4070",
+   "src": "2a7b64ec",
+   "it": "Noriko"
+  },
+  {
+   "off": "0x407d",
+   "src": "1d68faad",
+   "it": "Receptionist"
+  },
+  {
+   "off": "0x4120",
+   "src": "c9ed91a8",
+   "it": "Himeko"
+  },
+  {
+   "off": "0x412d",
+   "src": "aebe9316",
+   "it": "Toelettatrice"
+  },
+  {
+   "off": "0x41d0",
+   "src": "ee2c2966",
+   "it": "Chisa"
+  },
+  {
+   "off": "0x41dd",
+   "src": "e42e6795",
+   "it": "Studente dell'Accademia"
+  },
+  {
+   "off": "0x4280",
+   "src": "7a2aa7d6",
+   "it": "Miho"
+  },
+  {
+   "off": "0x428d",
+   "src": "e42e6795",
+   "it": "Studente dell'Accademia"
+  },
+  {
+   "off": "0x4330",
+   "src": "dff5ee3d",
+   "it": "Mami"
+  },
+  {
+   "off": "0x433d",
+   "src": "d98521a5",
+   "it": "Maestra di asilo nido"
+  },
+  {
+   "off": "0x43e0",
+   "src": "d573bdd8",
+   "it": "Midori"
+  },
+  {
+   "off": "0x43ed",
+   "src": "fc81d14f",
+   "it": "Studentessa universitaria"
+  },
+  {
+   "off": "0x4490",
+   "src": "cc4e3362",
+   "it": "Hana"
+  },
+  {
+   "off": "0x449d",
+   "src": "873b4d12",
+   "it": "Web designer"
+  },
+  {
+   "off": "0x4540",
+   "src": "3f92ac0d",
+   "it": "Chigusa"
+  },
+  {
+   "off": "0x454d",
+   "src": "4f969139",
+   "it": "Chirurga del pronto soccorso"
+  },
+  {
+   "off": "0x45f0",
+   "src": "d7ced3d0",
+   "it": "Izumi"
+  },
+  {
+   "off": "0x45fd",
+   "src": "73d70dbf",
+   "it": "Guida turistica"
+  },
+  {
+   "off": "0x46a0",
+   "src": "5858b8ff",
+   "it": "Chie"
+  },
+  {
+   "off": "0x46ad",
+   "src": "e42e6795",
+   "it": "Studente dell'Accademia"
+  },
+  {
+   "off": "0x4750",
+   "src": "dcf47a85",
+   "it": "Sonoko"
+  },
+  {
+   "off": "0x475d",
+   "src": "d69cbbdb",
+   "it": "Impiegata di cinema"
+  },
+  {
+   "off": "0x4800",
+   "src": "7652ead7",
+   "it": "Kimi"
+  },
+  {
+   "off": "0x480d",
+   "src": "4f4d6c41",
+   "it": "Impiegata assicurativa"
+  },
+  {
+   "off": "0x48b0",
+   "src": "a5f39878",
+   "it": "Chihiro"
+  },
+  {
+   "off": "0x48bd",
+   "src": "4f4d6c41",
+   "it": "Impiegata assicurativa"
+  },
+  {
+   "off": "0x4960",
+   "src": "c5fb01c2",
+   "it": "Aya"
+  },
+  {
+   "off": "0x496d",
+   "src": "0c610e23",
+   "it": "Aromaterapista"
+  },
+  {
+   "off": "0x4a10",
+   "src": "938687c8",
+   "it": "Sanae"
+  },
+  {
+   "off": "0x4a1d",
+   "src": "8e6f45cc",
+   "it": "Copywriter"
+  },
+  {
+   "off": "0x4ac0",
+   "src": "612b5d29",
+   "it": "Yoko"
+  },
+  {
+   "off": "0x4acd",
+   "src": "82397327",
+   "it": "Fotografa"
+  },
+  {
+   "off": "0x4b70",
+   "src": "68a956e3",
+   "it": "Kana"
+  },
+  {
+   "off": "0x4b7d",
+   "src": "d7492c58",
+   "it": "Psicologa"
+  },
+  {
+   "off": "0x4c20",
+   "src": "b5cd6f44",
+   "it": "Haruka"
+  },
+  {
+   "off": "0x4c2d",
+   "src": "0e8bd514",
+   "it": "Avvocata"
+  },
+  {
+   "off": "0x4cd0",
+   "src": "b2609492",
+   "it": "Rie"
+  },
+  {
+   "off": "0x4cdd",
+   "src": "9a45c8d5",
+   "it": "Coreografa"
+  },
+  {
+   "off": "0x4d80",
+   "src": "aaccaf7f",
+   "it": "Kyoko"
+  },
+  {
+   "off": "0x4d8d",
+   "src": "541c3be7",
+   "it": "Buyer di gioielli"
+  },
+  {
+   "off": "0x4e30",
+   "src": "92e01c8c",
+   "it": "Yukari"
+  },
+  {
+   "off": "0x4e3d",
+   "src": "ac8417aa",
+   "it": "Analista finanziaria"
+  },
+  {
+   "off": "0x4ee0",
+   "src": "47de92bd",
+   "it": "Senri"
+  },
+  {
+   "off": "0x4eed",
+   "src": "e42e6795",
+   "it": "Studente dell'Accademia"
+  },
+  {
+   "off": "0x4f90",
+   "src": "4a319ca6",
+   "it": "Urara"
+  },
+  {
+   "off": "0x4f9d",
+   "src": "cfb913db",
+   "it": "Fumettista"
+  },
+  {
+   "off": "0x5040",
+   "src": "659c6a19",
+   "it": "Saori"
+  },
+  {
+   "off": "0x504d",
+   "src": "4030f029",
+   "it": "Consulente"
+  },
+  {
+   "off": "0x50f0",
+   "src": "a1271074",
+   "it": "Sumire"
+  },
+  {
+   "off": "0x50fd",
+   "src": "f96a43d0",
+   "it": "Scrittrice freelance"
+  },
+  {
+   "off": "0x51a0",
+   "src": "c7fc8eec",
+   "it": "Natsu"
+  },
+  {
+   "off": "0x51ad",
+   "src": "e42e6795",
+   "it": "Studente dell'Accademia"
+  },
+  {
+   "off": "0x5250",
+   "src": "545f506d",
+   "it": "Honoka"
+  },
+  {
+   "off": "0x525d",
+   "src": "f775e4b2",
+   "it": "Curatrice"
+  },
+  {
+   "off": "0x5300",
+   "src": "c7feeda5",
+   "it": "Hitomi"
+  },
+  {
+   "off": "0x530d",
+   "src": "a8276eed",
+   "it": "Pasticciera"
+  },
+  {
+   "off": "0x53b0",
+   "src": "e8072399",
+   "it": "Momoka"
+  },
+  {
+   "off": "0x53bd",
+   "src": "684e139d",
+   "it": "Impiegata d'ufficio"
+  },
+  {
+   "off": "0x5460",
+   "src": "ecc49d8d",
+   "it": "Ichiko"
+  },
+  {
+   "off": "0x546d",
+   "src": "5de73f57",
+   "it": "Poliziotta"
+  },
+  {
+   "off": "0x5510",
+   "src": "257d5de5",
+   "it": "Yui"
+  },
+  {
+   "off": "0x551d",
+   "src": "f1e1dc88",
+   "it": "Liceale"
+  },
+  {
+   "off": "0x55c0",
+   "src": "58466a94",
+   "it": "Akiho"
+  },
+  {
+   "off": "0x55cd",
+   "src": "ec712f2f",
+   "it": "Aiuto regista"
+  },
+  {
+   "off": "0x5670",
+   "src": "d57c23f4",
+   "it": "Itsuki"
+  },
+  {
+   "off": "0x567d",
+   "src": "c1dcd5c9",
+   "it": "Dottoranda"
+  },
+  {
+   "off": "0x5720",
+   "src": "a13b7bdb",
+   "it": "Tamaki"
+  },
+  {
+   "off": "0x572d",
+   "src": "546f5b74",
+   "it": "Farmacista"
+  },
+  {
+   "off": "0x57d0",
+   "src": "9c4e9209",
+   "it": "Shizuka"
+  },
+  {
+   "off": "0x57dd",
+   "src": "df5b481b",
+   "it": "Assistente domiciliare"
+  },
+  {
+   "off": "0x5880",
+   "src": "e37d601f",
+   "it": "Chloe"
+  },
+  {
+   "off": "0x588d",
+   "src": "098cd271",
+   "it": "Titolare di ristorante"
+  },
+  {
+   "off": "0x5930",
+   "src": "cd8efefb",
+   "it": "Maika"
+  },
+  {
+   "off": "0x593d",
+   "src": "64d67731",
+   "it": "Game designer"
+  },
+  {
+   "off": "0x59e0",
+   "src": "c12d83d7",
+   "it": "Riho"
+  },
+  {
+   "off": "0x59ed",
+   "src": "31915483",
+   "it": "Chef"
+  },
+  {
+   "off": "0x5a90",
+   "src": "d4c291ac",
+   "it": "Yuri"
+  },
+  {
+   "off": "0x5a9d",
+   "src": "a8a3307f",
+   "it": "Commessa di minimarket"
+  },
+  {
+   "off": "0x5b40",
+   "src": "98359210",
+   "it": "Hinano"
+  },
+  {
+   "off": "0x5b4d",
+   "src": "476cf04c",
+   "it": "Maestra elementare"
+  },
+  {
+   "off": "0x5bf0",
+   "src": "629d5421",
+   "it": "Kaho"
+  },
+  {
+   "off": "0x5bfd",
+   "src": "1309a324",
+   "it": "Barista"
+  },
+  {
+   "off": "0x5ca0",
+   "src": "f17ca7bd",
+   "it": "Nene"
+  },
+  {
+   "off": "0x5cad",
+   "src": "831fb358",
+   "it": "Operatrice assistenziale"
+  },
+  {
+   "off": "0x5d50",
+   "src": "b81886b9",
+   "it": "Hikari"
+  },
+  {
+   "off": "0x5d5d",
+   "src": "c83e42bb",
+   "it": "Grafica 3D"
+  },
+  {
+   "off": "0x5e00",
+   "src": "f3dbbc30",
+   "it": "Miyu"
+  },
+  {
+   "off": "0x5e0d",
+   "src": "8891545f",
+   "it": "Lavoratrice part-time"
+  },
+  {
+   "off": "0x5eb0",
+   "src": "c1d76c79",
+   "it": "Kumi"
+  },
+  {
+   "off": "0x5ebd",
+   "src": "fdf73231",
+   "it": "Infermiera"
+  },
+  {
+   "off": "0x5f60",
+   "src": "1e52ed43",
+   "it": "Mio"
+  },
+  {
+   "off": "0x5f6d",
+   "src": "20cf139d",
+   "it": "Istruttrice"
+  },
+  {
+   "off": "0x6010",
+   "src": "e9bcfb45",
+   "it": "Nagisa"
+  },
+  {
+   "off": "0x601d",
+   "src": "e77ced4f",
+   "it": "Giocatrice di shogi"
+  },
+  {
+   "off": "0x60c0",
+   "src": "4762dbdc",
+   "it": "Risa"
+  },
+  {
+   "off": "0x60cd",
+   "src": "7b100852",
+   "it": "Contabile"
+  },
+  {
+   "off": "0x6170",
+   "src": "d47b4547",
+   "it": "Masako"
+  },
+  {
+   "off": "0x617d",
+   "src": "89bd95d7",
+   "it": "Pianista"
+  },
+  {
+   "off": "0x6220",
+   "src": "12e7bde7",
+   "it": "Barbara"
+  },
+  {
+   "off": "0x622d",
+   "src": "7b27bc5a",
+   "it": "Presidente d'azienda"
+  },
+  {
+   "off": "0x62d0",
+   "src": "458b51b3",
+   "it": "Yuzu"
+  },
+  {
+   "off": "0x62dd",
+   "src": "9376c48b",
+   "it": "Blogger"
+  },
+  {
+   "off": "0x6380",
+   "src": "e373d041",
+   "it": "Madoka"
+  },
+  {
+   "off": "0x638d",
+   "src": "3d655e75",
+   "it": "Pubblico ministero"
+  },
+  {
+   "off": "0x6430",
+   "src": "37ccbd3b",
+   "it": "Rika"
+  },
+  {
+   "off": "0x643d",
+   "src": "5c3880ec",
+   "it": "Dentista"
+  },
+  {
+   "off": "0x64e0",
+   "src": "630d17de",
+   "it": "Erika"
+  },
+  {
+   "off": "0x64ed",
+   "src": "cacb0e49",
+   "it": "Titolare di una spa"
+  },
+  {
+   "off": "0x6590",
+   "src": "4c8caa1a",
+   "it": "Layla"
+  },
+  {
+   "off": "0x659d",
+   "src": "a7cbb630",
+   "it": "Esperta di cucina"
+  },
+  {
+   "off": "0x6640",
+   "src": "466dcdcb",
+   "it": "Mika"
+  },
+  {
+   "off": "0x664d",
+   "src": "4eb581bd",
+   "it": "Stylist"
+  },
+  {
+   "off": "0x66f0",
+   "src": "666022dd",
+   "it": "Kei"
+  },
+  {
+   "off": "0x66fd",
+   "src": "ee700128",
+   "it": "Titolare di un caffè"
+  },
+  {
+   "off": "0x67a0",
+   "src": "a08a0f1f",
+   "it": "Romi"
+  },
+  {
+   "off": "0x67ad",
+   "src": "f1e1dc88",
+   "it": "Liceale"
+  },
+  {
+   "off": "0x6850",
+   "src": "dbbdd080",
+   "it": "Misao"
+  },
+  {
+   "off": "0x685d",
+   "src": "a77b45a4",
+   "it": "Ingegnera"
+  },
+  {
+   "off": "0x6900",
+   "src": "9cdb9d70",
+   "it": "Rui"
+  },
+  {
+   "off": "0x690d",
+   "src": "e42e6795",
+   "it": "Studente dell'Accademia"
+  },
+  {
+   "off": "0x69b0",
+   "src": "04451385",
+   "it": "Azusa"
+  },
+  {
+   "off": "0x69bd",
+   "src": "cd2a029f",
+   "it": "Onicotecnica"
+  },
+  {
+   "off": "0x6a60",
+   "src": "58466a94",
+   "it": "Akiho"
+  },
+  {
+   "off": "0x6a6d",
+   "src": "9a02657a",
+   "it": "Casalinga"
+  },
+  {
+   "off": "0x6b10",
+   "src": "c7feeda5",
+   "it": "Hitomi"
+  },
+  {
+   "off": "0x6b1d",
+   "src": "a8276eed",
+   "it": "Pasticciera"
+  },
+  {
+   "off": "0x6bc0",
+   "src": "faaffcff",
+   "it": "Coco"
+  },
+  {
+   "off": "0x6bcd",
+   "src": "12031480",
+   "it": "Idol"
+  },
+  {
+   "off": "0x6c70",
+   "src": "f3dbbc30",
+   "it": "Miyu"
+  },
+  {
+   "off": "0x6c7d",
+   "src": "8891545f",
+   "it": "Lavoratrice part-time"
+  },
+  {
+   "off": "0x6d20",
+   "src": "576617fe",
+   "it": "Manami"
+  },
+  {
+   "off": "0x6d2d",
+   "src": "5741f672",
+   "it": "Cronista"
+  },
+  {
+   "off": "0x6dd0",
+   "src": "a13b7bdb",
+   "it": "Tamaki"
+  },
+  {
+   "off": "0x6ddd",
+   "src": "546f5b74",
+   "it": "Farmacista"
+  },
+  {
+   "off": "0x6e80",
+   "src": "e37d601f",
+   "it": "Chloe"
+  },
+  {
+   "off": "0x6e8d",
+   "src": "098cd271",
+   "it": "Titolare di ristorante"
+  },
+  {
+   "off": "0x6f30",
+   "src": "503a68eb",
+   "it": "Sakura"
+  },
+  {
+   "off": "0x6f3d",
+   "src": "e6953ccd",
+   "it": "DJ"
+  },
+  {
+   "off": "0x6fe0",
+   "src": "c089b359",
+   "it": "Saki"
+  },
+  {
+   "off": "0x6fed",
+   "src": "d8f4ecdb",
+   "it": "Aiuta in casa"
+  },
+  {
+   "off": "0x7090",
+   "src": "659c6a19",
+   "it": "Saori"
+  },
+  {
+   "off": "0x709d",
+   "src": "4030f029",
+   "it": "Consulente"
+  },
+  {
+   "off": "0x7140",
+   "src": "5ea4d287",
+   "it": "Mirei"
+  },
+  {
+   "off": "0x714d",
+   "src": "fa6e4fbe",
+   "it": "Titolare di hotel"
+  },
+  {
+   "off": "0x71f0",
+   "src": "b5cd6f44",
+   "it": "Haruka"
+  },
+  {
+   "off": "0x71fd",
+   "src": "0e8bd514",
+   "it": "Avvocata"
+  },
+  {
+   "off": "0x72a0",
+   "src": "4762dbdc",
+   "it": "Risa"
+  },
+  {
+   "off": "0x72ad",
+   "src": "7b100852",
+   "it": "Contabile"
+  },
+  {
+   "off": "0x7350",
+   "src": "918b94d4",
+   "it": "Saya"
+  },
+  {
+   "off": "0x735d",
+   "src": "9f84bbab",
+   "it": "Titolare di negozio"
+  },
+  {
+   "off": "0x7400",
+   "src": "d47b4547",
+   "it": "Masako"
+  },
+  {
+   "off": "0x740d",
+   "src": "89bd95d7",
+   "it": "Pianista"
+  },
+  {
+   "off": "0x74b0",
+   "src": "3d7114a2",
+   "it": "Mari"
+  },
+  {
+   "off": "0x74bd",
+   "src": "d60c836c",
+   "it": "Mari Tachibana"
+  },
+  {
+   "off": "0x7560",
+   "src": "3d7114a2",
+   "it": "Mari"
+  },
+  {
+   "off": "0x756d",
+   "src": "d60c836c",
+   "it": "Mari Tachibana"
+  },
+  {
+   "off": "0x7610",
+   "src": "3d7114a2",
+   "it": "Mari"
+  },
+  {
+   "off": "0x761d",
+   "src": "d60c836c",
+   "it": "Mari Tachibana"
+  },
+  {
+   "off": "0x76c0",
+   "src": "75371810",
+   "it": "Mary"
+  },
+  {
+   "off": "0x76cd",
+   "src": "1759298b",
+   "it": "Aristocratica"
+  },
+  {
+   "off": "0x7770",
+   "src": "d8c500ac",
+   "it": "Bobby"
+  },
+  {
+   "off": "0x777d",
+   "src": "ce391018",
+   "it": "Musicista"
+  },
+  {
+   "off": "0x7820",
+   "src": "d8c500ac",
+   "it": "Bobby"
+  },
+  {
+   "off": "0x782d",
+   "src": "ce391018",
+   "it": "Musicista"
+  },
+  {
+   "off": "0x78d0",
+   "src": "d8c500ac",
+   "it": "Bobby"
+  },
+  {
+   "off": "0x78dd",
+   "src": "ce391018",
+   "it": "Musicista"
+  }
+ ]
+}

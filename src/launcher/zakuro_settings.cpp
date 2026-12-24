@@ -155,8 +155,10 @@ std::filesystem::path zakuro_appdata_dir(const std::filesystem::path& data_dir) 
 std::pair<std::string, std::string> zakuro_env(const std::filesystem::path& data_dir) {
 #ifdef __APPLE__
     return {"HOME", path_to_utf8(data_dir / "zakuro-home")};
-#else
+#elif defined(_WIN32)
     return {"APPDATA", path_to_utf8(data_dir / "zakuro-appdata")};
+#else
+    return {"XDG_CONFIG_HOME", path_to_utf8(data_dir / "zakuro-appdata")};
 #endif
 }
 

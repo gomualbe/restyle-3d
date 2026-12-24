@@ -1,0 +1,215 @@
+{
+ "file": "msgsec146.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "f97e588b",
+   "it": "Fine 1{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "0966ae91",
+   "it": "Un mese dall'apertura,\nma le vendite sono...{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "8c24737b",
+   "it": "Evviva! Obiettivo\ncentrato!{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "c829bbf0",
+   "it": "Ora puoi riferire a Jin\ncon orgoglio. Congratulazioni!{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "07d6ba3d",
+   "it": "...Mi dispiace. Non abbiamo\nraggiunto l'obiettivo...{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "f1172eab",
+   "it": "Non posso più farmi\nvedere da Jin...{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "6f188904",
+   "it": "Fine Cap.1{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "932743ab",
+   "it": "La segreteria del {1B}C9Business\nAward{1B}C1{1B}h0002 ha inviato i risultati.\nCome azienda sponsor...{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "f8009287",
+   "it": "Congratulazioni! Pare che tu\nabbia superato le preliminari.\nIl tuo impegno è premiato!{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "aab969f1",
+   "it": "Non hai passato...\nNon scoraggiarti,\nriproviamo.{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "727d85be",
+   "it": "Il premio è a portata di mano!\nPrego che tu ottenga il\n{1B}C9Premio Bronzo{1B}C1{1B}h0020!{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "437e8501",
+   "it": "Ho sentito da Mari, non hai\nraggiunto l'obiettivo, è vero?{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "f0451e31",
+   "it": "Peccato, ma l'anno prossimo\nriproviamo...{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "955a8744",
+   "it": "Fine Cap.2{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "9948118b",
+   "it": "Ciao.\nHo una notizia per te.{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "71e9aa35",
+   "it": "Congratulazioni! In questa\nclassifica del Premio hai\nraggiunto l'obiettivo!{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "e65e1575",
+   "it": "Diventi più forte di giorno\nin giorno. Mi stupisce che\nsia arrivata fin qui.{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "ffc18098",
+   "it": "Nella classifica dei Premi\nnon hai raggiunto l'obiettivo.{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "cffd9997",
+   "it": "Pare che non ce l'abbia fatta.\nPeccato, ma l'anno prossimo\nriproviamo...{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "5c0d470e",
+   "it": "E ora la cerimonia dei Premi.\nSono sicura che ti porterai a casa\nil {1B}C9Premio Argento{1B}C1{1B}h0022!{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "7e7209a7",
+   "it": "Non hai raggiunto l'obiettivo\nquest'anno...?{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "f0451e31",
+   "it": "Peccato, ma l'anno prossimo\nriproviamo...{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "470676be",
+   "it": "Fine del Cap. 3{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "94c39283",
+   "it": "Brava! Ce\nl'hai fatta!{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "4bd1494a",
+   "it": "Davvero?{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "c1d80e98",
+   "it": "Ah, l'{1B}C9astuto{1B}C1{1B}h0024 presidente che\nsi è fatto da sé è crollato da\nsolo: la fortuna gira per noi.{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "5c2e32cd",
+   "it": "Peccato... Stavolta\nnon hai superato la\nselezione.{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "aa27929d",
+   "it": "Eh?\nMa no...{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "abff49f4",
+   "it": "Con G-Fashion fallita, credevo\nche il rivale forte fosse\nsparito... Peccato.{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "1d22ab23",
+   "it": "{1B}C9Premio Oro{1B}C1{1B}h0023...\nCon %s andrà\ncerto tutto bene.{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "e56e9962",
+   "it": "Ah, l'{1B}C9astuto{1B}C1{1B}h0024 presidente che\nsi è fatto da sé è crollato da\nsolo: la fortuna gira per noi.{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "2057ef64",
+   "it": "Prego tanto che tu\nvinca il premio.{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "b3249bc2",
+   "it": "Peccato... Pare che non\nabbiamo raggiunto l'obiettivo...{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "abff49f4",
+   "it": "Con G-Fashion fallita, credevo\nche il rivale forte fosse\nsparito... Peccato.{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "78d58bf2",
+   "it": "L'anno prossimo ci riproviamo!{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "49ec71f4",
+   "it": "Fine del Cap. 4{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "060d9d33",
+   "it": "%s... Incredibile!\nSiamo finalmente\narrivate fin qui!{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "06c128cd",
+   "it": "Ce l'hai\nfatta, capo!!{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "a819df36",
+   "it": "Ora dipende dai\nrisultati di Belfam.{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "a007e196",
+   "it": "Non vedo l'ora della cerimonia\nper i risultati finali.\nCredo che vincerai!{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "b3249bc2",
+   "it": "Peccato... Pare che non\nabbiamo raggiunto l'obiettivo...{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "6c9327f1",
+   "it": "Il {1B}C9Platino{1B}C1{1B}h0003 era un\nobiettivo troppo alto, pare.\nRiproviamo ancora un anno...{05}{05}{05}"
+  }
+ ]
+}

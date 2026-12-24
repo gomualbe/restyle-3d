@@ -1,0 +1,580 @@
+{
+ "file": "msgsec167.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "94c080db",
+   "it": "Servizio Spec. Lv2_Midori 2a{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "a20cc392",
+   "it": "È proprio questo\nche volevo!{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "19757568",
+   "it": "...Oh, uguale al mio.\nNo, grazie.{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "035316eb",
+   "it": "Non sembra proprio\nfare per me...{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "7bfe1d4c",
+   "it": "Servizio Spec. Lv2_Sanae 1a{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "0e96a205",
+   "it": "Adoro!\nPosso averlo?{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "1c2c33cb",
+   "it": "Uguale al mio...?\nTornerò.{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "07394893",
+   "it": "Ci ripenserò.\nTornerò.{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "18b862fb",
+   "it": "Servizio Spec. Lv2_Sanae 2a{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "7ed94706",
+   "it": "È stupendo...\nPosso pagare, per favore?{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "1c2c33cb",
+   "it": "Uguale al mio...?\nTornerò.{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "fe0b182b",
+   "it": "Non oggi, grazie.\nArrivederci.{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "d73e543e",
+   "it": "Servizio Spec. Lv2_Natsu 1a{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "607a7c35",
+   "it": "Oh, questo è di {1B}C9Buyer{1B}C1{1B}h0220!\nDavvero figo!{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "3e01dbe3",
+   "it": "Uguale al mio?!\n{1B}C9Buyer{1B}C1{1B}h0220!{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "d96f5ad2",
+   "it": "Un po' scialbo...\nCerco altrove.{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "b35385e9",
+   "it": "Servizio Spec. Lv2_Kana 1a{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "7b31276b",
+   "it": "Sarà il mio outfit da battaglia.\nLo adoro!{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "d5682e74",
+   "it": "È uguale al mio...\nMi spiace, ma\noggi passo.{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "f937d346",
+   "it": "Mi spiace, ma\noggi passo.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "1dd3f1f2",
+   "it": "Servizio Spec. Lv2_Kana 2a{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "85e33873",
+   "it": "Indossare ciò che mi piace\nmi rende più radiosa...\nGrazie mille.{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "d5682e74",
+   "it": "È uguale al mio...\nMi spiace, ma\noggi passo.{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "160eb036",
+   "it": "...Non è proprio\nfatto per me.{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "0edfce1d",
+   "it": "Servizio Spec. Lv2_Kio 1a{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "95347455",
+   "it": "Oh... che sollievo!\nMi hai salvata!{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "4197d4cf",
+   "it": "Eh? Allora non cambia niente\nrispetto al mio {1B}C9Outfit{1B}C1{1B}h0244!\nCi vado vestita come sono!{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "529c3daa",
+   "it": "Uffa, così non va!\nCi vado vestita come sono!{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "f0ec2486",
+   "it": "Servizio Spec. Lv2_Kio 2a{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "ef05e5d7",
+   "it": "Lo voglio questo! Wow,\nho trovato qualcosa di\nbello...!{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "5e7ec440",
+   "it": "Eh? Allora non cambia niente\nrispetto al mio {1B}C9Outfit{1B}C1{1B}h0244!\nOggi passo...{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "fb28e678",
+   "it": "Niente di bello\noggi...{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "5744dbd2",
+   "it": "Servizio Spec. Lv2_Chihiro 1a{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "bb38c912",
+   "it": "Proprio quello che\nvolevo! Evviva!{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "8e34a6b1",
+   "it": "Uguale al mio...\nCercherò altrove.{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "0000d117",
+   "it": "Non è questo che cerco...\nCercherò altrove.{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "86b5835b",
+   "it": "Servizio Spec. Lv2_Chihiro 2a{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "92f9ffc6",
+   "it": "Con questo farò del mio meglio\nsia al lavoro che nella vita!{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "8e34a6b1",
+   "it": "Uguale al mio...\nCercherò altrove.{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "17238aca",
+   "it": "Non credo ci sia un capo che\nrisponda ai miei gusti... Peccato.{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "ca24ad20",
+   "it": "Servizio Spec. Lv2_Miyu 2a{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "77005e7c",
+   "it": "Bello,\nè fantastico!{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "e4e466b8",
+   "it": "Eh? Uguale al mio, no?\nEhi, ehi~ titolare,\ndai, impegnati sul serio~{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "fa0c8ee2",
+   "it": "Ehi, ehi~ titolare,\nimpegnati di più~{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "5f316afc",
+   "it": "Servizio Spec. Lv2_Coco 2a{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "c27fa02d",
+   "it": "Oh, che carino!\nGrazie mille!{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "69c3c9c0",
+   "it": "...Credo sia uguale\na quello di Coco.{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "4c384b38",
+   "it": "...Secondo me è strano.{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "256db86b",
+   "it": "Serv. Spec_George rich. 2 Ris.{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "62609770",
+   "it": "Sorridendo, Mayu\nmi mostra di nuovo\nil telefono...{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "5d341c82",
+   "it": "\"Bello! Posso vedere\nle altre cose del\nnegozio?\"{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "d850275d",
+   "it": "Mentre tenevo d'occhio Mayu\nche curiosava nel negozio,\nGeorge mi si è avvicinato.{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "12ea8f6c",
+   "it": "Sto lavorando al\n{1B}C9Contratto esclusivo{1B}C1{1B}h0173 di Mayu:\nè in corso la {1B}C9trattativa{1B}C1{1B}h0174.{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "abad9a2f",
+   "it": "Scusa il caos. Volevo\ndare un'occhiata\nal tuo negozio.{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "e775aa0e",
+   "it": "La donna ci ha notati\ne si è avvicinata.{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "a14333d0",
+   "it": "Zio, presentami!{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "03f1563b",
+   "it": "Mia nipote, Nozomi.{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "ce1f378b",
+   "it": "Nozomi Davis.\nPiacere!{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "8135ca87",
+   "it": "Voglio lavorare nel mondo\ndella moda un giorno,\ncome te...{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "bec4b0c0",
+   "it": "Nozomi ha notato Mayu\nche l'aveva provato.{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "817bf548",
+   "it": "Mayu, ti sta\nbene~{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "ae4aea48",
+   "it": "Ah, pago\nio.{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "69d5b9fa",
+   "it": "Comunque, convincere Mayu\ncon un look e metterla\ncosì di buonumore...{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "0c786cf4",
+   "it": "Sì, va bene.\nGrazie.\nTi richiamo io.{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "b3aee570",
+   "it": "George se n'è andato con Mayu,\nNozomi e le altre,\ntutte soddisfatte.{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "4ed2009c",
+   "it": "Grazie mille.{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "94ce1f4d",
+   "it": "Fiu, è passata la bufera!\nTitolare, che vendite!\nGeorge è proprio un figo!{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "eb53bac4",
+   "it": "Mayu, accigliata,\nmi mostra di nuovo\nil telefono...{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "b98a8bdf",
+   "it": "\"Uguale al mio.\nOggi passo.\"{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "75ed4e4d",
+   "it": "\"Oggi passo.\"{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "abad9a2f",
+   "it": "Scusa il caos. Volevo\ndare un'occhiata\nal tuo negozio.{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "a14333d0",
+   "it": "Zio, presentami!{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "03f1563b",
+   "it": "Mia nipote, Nozomi.{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "ce1f378b",
+   "it": "Nozomi Davis.\nPiacere!{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "30ad2c7c",
+   "it": "Ora faccio la\nmodella, ma...{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "8135ca87",
+   "it": "Voglio lavorare nel mondo\ndella moda un giorno,\ncome te...{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "bf5234fe",
+   "it": "Nozomi tiene un capo\nin una mano.{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "ae4aea48",
+   "it": "Ah, pago\nio.{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "af3c567d",
+   "it": "George se n'è andato con\nMayu, Nozomi e le altre,\nlasciando il negozio.{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "4ed2009c",
+   "it": "Grazie mille.{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "94ce1f4d",
+   "it": "Fiu, è passata la bufera!\nTitolare, che vendite!\nGeorge è proprio un figo!{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "17ca95e9",
+   "it": "Servizio Spec. Lv3_Saori 1a{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "12bb8b3c",
+   "it": "Oh, carino.\nPosso pagare?{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "6851c9a8",
+   "it": "Uguale al mio...\nMeglio cercare\naltrove.{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "8ee6117d",
+   "it": "Meglio cercare\naltrove.{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "b2c1b457",
+   "it": "Servizio Spec. Lv3_Saki 1a{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "fe2f4361",
+   "it": "Hmm, niente male,\npassi!{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "fb98d677",
+   "it": "Quello ce l'ho già,\nsai? Così non va.{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "54911669",
+   "it": "Stranissimo!\nDevi impegnarti di più,\ncosì non va proprio.{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "7ff853c3",
+   "it": "È tutto per oggi.{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "c3c02288",
+   "it": "La catena di ramen di qui\nè di mio padre, quindi\nvieni a mangiarci!{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "b92e3703",
+   "it": "Mi sa che in questo negozio\nci torno anch'io.{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "eb95ac4b",
+   "it": "Servizio Spec. Lv3_Yoko 1a{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "e32c5977",
+   "it": "Wow, che bello!\nGrazie!{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "29ff559d",
+   "it": "...Ehi, sorella,\nnon mi fai un po'\ndi sconto?{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "d573a0f1",
+   "it": "Sto scherzando,\nscherzo!{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "d13439d0",
+   "it": "Ma no...\n...Come il mio.{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "59cfa8ea",
+   "it": "Scusa~ Non è proprio\nil mio gusto.{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "e500679a",
+   "it": "Servizio Spec. Lv3_Yoko 2a{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "29b8e1ae",
+   "it": "Bellissimo!\nGrazie!{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "d13439d0",
+   "it": "Ma no...\n...Come il mio.{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "a901fb8f",
+   "it": "Sei stata gentile a\nsceglierlo, ma passo.{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "6ab70c79",
+   "it": "Servizio Spec. Lv3_Yoko 3a{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "2a31136e",
+   "it": "Sai, quando faccio acquisti\nnel tuo negozio mi sento\nmolto rilassata.{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "a1d0b77c",
+   "it": "Fai un bel lavoro,\nrendi felice la gente!\nContinua così!{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "d13439d0",
+   "it": "Ma no...\n...Come il mio.{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "7df8af4a",
+   "it": "Oggi pare non ci sia niente\ndi bello... pazienza!{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "8eeaf77d",
+   "it": "Servizio Spec. Lv3_Chigusa 1a{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "718c968a",
+   "it": "Prendo questo!{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "9c6739d4",
+   "it": "Oh no... È uguale\nal mio, eh...{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "45549879",
+   "it": "Non mi convince proprio...{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "f822723f",
+   "it": "Servizio Spec. Lv3_Chigusa 2a{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "653ff045",
+   "it": "Lo prendo!{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "9c6739d4",
+   "it": "Oh no... È uguale\nal mio, eh...{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "50d605dc",
+   "it": "Non è il mio stile\nAllora passo.{05}{05}{05}"
+  }
+ ]
+}

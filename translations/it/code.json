@@ -1,0 +1,3450 @@
+{
+ "comment": "Strings in the game's program; the Italian build turns them into exefs/code.ips for Zakuro.",
+ "file": "code.bin",
+ "fields": [
+  {
+   "off": 523080,
+   "len": 5,
+   "src": "cf14eb38",
+   "it": "Acc."
+  },
+  {
+   "off": 558728,
+   "len": 5,
+   "src": "d4e98300",
+   "it": "Tot."
+  },
+  {
+   "off": 558736,
+   "len": 5,
+   "src": "3bf2891f",
+   "it": "Cad."
+  },
+  {
+   "off": 581504,
+   "len": 38,
+   "src": "79456e87",
+   "it": "Puoi cambiarti\nnell'Armadio"
+  },
+  {
+   "off": 651228,
+   "len": 6,
+   "src": "adc7713e",
+   "it": "%5upz"
+  },
+  {
+   "off": 664204,
+   "len": 8,
+   "src": "7f96a390",
+   "it": "%4utipi"
+  },
+  {
+   "off": 665160,
+   "len": 6,
+   "src": "adc7713e",
+   "it": "%5upz"
+  },
+  {
+   "off": 666692,
+   "len": 12,
+   "src": "da1df51a",
+   "it": "%2u: ???"
+  },
+  {
+   "off": 672652,
+   "len": 9,
+   "src": "1c70ae23",
+   "it": "5-%2u%"
+  },
+  {
+   "off": 673560,
+   "len": 12,
+   "src": "da1df51a",
+   "it": "%2u: ???"
+  },
+  {
+   "off": 684060,
+   "len": 6,
+   "src": "adc7713e",
+   "it": "%5upz"
+  },
+  {
+   "off": 689188,
+   "len": 6,
+   "src": "adc7713e",
+   "it": "%5upz"
+  },
+  {
+   "off": 694772,
+   "len": 7,
+   "src": "5d5b28c8",
+   "it": "%s %s"
+  },
+  {
+   "off": 701128,
+   "len": 9,
+   "src": "ac66423c",
+   "it": "Annuo"
+  },
+  {
+   "off": 713712,
+   "len": 13,
+   "src": "2fe90d65",
+   "it": "Fabulous"
+  },
+  {
+   "off": 725180,
+   "len": 6,
+   "src": "adc7713e",
+   "it": "%5upz"
+  },
+  {
+   "off": 961788,
+   "len": 11,
+   "src": "414fb645",
+   "it": "?????"
+  },
+  {
+   "off": 964320,
+   "len": 11,
+   "src": "6fedd61b",
+   "it": "Raggiunto!"
+  },
+  {
+   "off": 964332,
+   "len": 9,
+   "src": "b7327bfb",
+   "it": "Mancano"
+  },
+  {
+   "off": 972536,
+   "len": 8,
+   "src": "dabe3a97",
+   "it": "Mese%2u"
+  },
+  {
+   "off": 972548,
+   "len": 5,
+   "src": "bf749c4f",
+   "it": "Cash"
+  },
+  {
+   "off": 972556,
+   "len": 5,
+   "src": "3530dcde",
+   "it": "Inv."
+  },
+  {
+   "off": 972564,
+   "len": 13,
+   "src": "25b6b2e3",
+   "it": "Investimenti"
+  },
+  {
+   "off": 972580,
+   "len": 7,
+   "src": "0ffb758d",
+   "it": "Debiti"
+  },
+  {
+   "off": 972588,
+   "len": 7,
+   "src": "918b0c3c",
+   "it": "Capit."
+  },
+  {
+   "off": 972596,
+   "len": 11,
+   "src": "7241d536",
+   "it": "Riserve"
+  },
+  {
+   "off": 986520,
+   "len": 17,
+   "src": "a31596cb",
+   "it": "Vendite negozio"
+  },
+  {
+   "off": 986544,
+   "len": 11,
+   "src": "b37b50ab",
+   "it": "Acquisti"
+  },
+  {
+   "off": 986556,
+   "len": 17,
+   "src": "c59f7da5",
+   "it": "Vendite - Costi"
+  },
+  {
+   "off": 986576,
+   "len": 7,
+   "src": "366a6400",
+   "it": "Salari"
+  },
+  {
+   "off": 986584,
+   "len": 11,
+   "src": "6e8dc7b1",
+   "it": "Utenze"
+  },
+  {
+   "off": 986596,
+   "len": 5,
+   "src": "340dbffa",
+   "it": "Vari"
+  },
+  {
+   "off": 986604,
+   "len": 17,
+   "src": "bfe7d8aa",
+   "it": "Promozione"
+  },
+  {
+   "off": 986624,
+   "len": 7,
+   "src": "59dc1560",
+   "it": "Lavori"
+  },
+  {
+   "off": 987420,
+   "len": 21,
+   "src": "a908f63b",
+   "it": "Premio negozio"
+  },
+  {
+   "off": 987444,
+   "len": 11,
+   "src": "bafb3724",
+   "it": "Immobili"
+  },
+  {
+   "off": 987456,
+   "len": 11,
+   "src": "8baedfb5",
+   "it": "Perdite"
+  },
+  {
+   "off": 987468,
+   "len": 21,
+   "src": "af496195",
+   "it": "Utile op. - Altro"
+  },
+  {
+   "off": 987492,
+   "len": 9,
+   "src": "c4bc5766",
+   "it": "Imposte"
+  },
+  {
+   "off": 988744,
+   "len": 10,
+   "src": "bc626a9c",
+   "it": "Mese %2u"
+  },
+  {
+   "off": 1008728,
+   "len": 5,
+   "src": "d4e98300",
+   "it": "Tot."
+  },
+  {
+   "off": 1008736,
+   "len": 5,
+   "src": "3bf2891f",
+   "it": "Cad."
+  },
+  {
+   "off": 1014544,
+   "len": 11,
+   "src": "a29772ad",
+   "it": "Rata mese"
+  },
+  {
+   "off": 1030252,
+   "len": 25,
+   "src": "7d07b018",
+   "it": "Nessun capo trovato"
+  },
+  {
+   "off": 1031652,
+   "len": 5,
+   "src": "d4e98300",
+   "it": "Tot."
+  },
+  {
+   "off": 1031660,
+   "len": 5,
+   "src": "3bf2891f",
+   "it": "Cad."
+  },
+  {
+   "off": 1049748,
+   "len": 7,
+   "src": "7866b899",
+   "it": "Vend."
+  },
+  {
+   "off": 1069656,
+   "len": 5,
+   "src": "6533573a",
+   "it": "Seno"
+  },
+  {
+   "off": 1087268,
+   "len": 7,
+   "src": "7866b899",
+   "it": "Vend."
+  },
+  {
+   "off": 1091228,
+   "len": 5,
+   "src": "b1a28c99",
+   "it": "Perf"
+  },
+  {
+   "off": 1091236,
+   "len": 5,
+   "src": "1185ac8c",
+   "it": "OK"
+  },
+  {
+   "off": 1091244,
+   "len": 7,
+   "src": "6e93c6dc",
+   "it": "Fatto"
+  },
+  {
+   "off": 1105036,
+   "len": 5,
+   "src": "007e5daa",
+   "it": "Cash"
+  },
+  {
+   "off": 1105048,
+   "len": 5,
+   "src": "26868135",
+   "it": "Usc."
+  },
+  {
+   "off": 1105056,
+   "len": 7,
+   "src": "366a6400",
+   "it": "Salari"
+  },
+  {
+   "off": 1105064,
+   "len": 11,
+   "src": "6e8dc7b1",
+   "it": "Utenze"
+  },
+  {
+   "off": 1105076,
+   "len": 7,
+   "src": "59dc1560",
+   "it": "Lavori"
+  },
+  {
+   "off": 1106099,
+   "len": 10,
+   "src": "bff397f6",
+   "it": "Imposte"
+  },
+  {
+   "off": 1106112,
+   "len": 15,
+   "src": "3b690923",
+   "it": "Vendita usato"
+  },
+  {
+   "off": 1106128,
+   "len": 13,
+   "src": "6c585eff",
+   "it": "Saldo finale"
+  },
+  {
+   "off": 1106144,
+   "len": 13,
+   "src": "72977207",
+   "it": "Saldo prev."
+  },
+  {
+   "off": 1106160,
+   "len": 5,
+   "src": "c69014f7",
+   "it": "Tu"
+  },
+  {
+   "off": 1106168,
+   "len": 7,
+   "src": "e6c5086b",
+   "it": "Paga"
+  },
+  {
+   "off": 1106176,
+   "len": 9,
+   "src": "33a0be25",
+   "it": "Bonus"
+  },
+  {
+   "off": 1106188,
+   "len": 5,
+   "src": "d4e98300",
+   "it": "Tot."
+  },
+  {
+   "off": 1109164,
+   "len": 13,
+   "src": "121bf7a3",
+   "it": "Raggiunto"
+  },
+  {
+   "off": 1110716,
+   "len": 11,
+   "src": "33d7849a",
+   "it": "Nel mese"
+  },
+  {
+   "off": 1110728,
+   "len": 7,
+   "src": "6e93c6dc",
+   "it": "Fatto"
+  },
+  {
+   "off": 1111876,
+   "len": 10,
+   "src": "34cb3736",
+   "it": "Sc. %5upz"
+  },
+  {
+   "off": 1111888,
+   "len": 5,
+   "src": "d4e98300",
+   "it": "Tot."
+  },
+  {
+   "off": 1127200,
+   "len": 7,
+   "src": "46cd0ec2",
+   "it": "[%s]"
+  },
+  {
+   "off": 1129068,
+   "len": 52,
+   "src": "4b59039c",
+   "it": "Per i gusti, guarda\n'Info cliente'"
+  },
+  {
+   "off": 1143240,
+   "len": 5,
+   "src": "d4e98300",
+   "it": "Tot."
+  },
+  {
+   "off": 1143904,
+   "len": 21,
+   "src": "7c4a476f",
+   "it": "Valore scorte"
+  },
+  {
+   "off": 1143928,
+   "len": 19,
+   "src": "b327e5ce",
+   "it": "Obiettivo 1o sem."
+  },
+  {
+   "off": 1143948,
+   "len": 21,
+   "src": "90ffbb53",
+   "it": "Obiettivo annuale"
+  },
+  {
+   "off": 1143976,
+   "len": 33,
+   "src": "78bc1027",
+   "it": "Obiettivo 1o sem. raggiunto"
+  },
+  {
+   "off": 1144012,
+   "len": 35,
+   "src": "5316285d",
+   "it": "Obiettivo annuale raggiunto"
+  },
+  {
+   "off": 1146072,
+   "len": 42,
+   "src": "95d878b7",
+   "it": "Magazzino pieno.\nNon puoi comprare altro."
+  },
+  {
+   "off": 1235844,
+   "len": 5,
+   "src": "d4e98300",
+   "it": "Tot."
+  },
+  {
+   "off": 1235852,
+   "len": 19,
+   "src": "b327e5ce",
+   "it": "Obiettivo 1o sem."
+  },
+  {
+   "off": 1235872,
+   "len": 21,
+   "src": "90ffbb53",
+   "it": "Obiettivo annuale"
+  },
+  {
+   "off": 1237080,
+   "len": 15,
+   "src": "1bad37fe",
+   "it": "Obiettivo mese"
+  },
+  {
+   "off": 1237096,
+   "len": 29,
+   "src": "2f96e872",
+   "it": "Obiettivo mese raggiunto"
+  },
+  {
+   "off": 1237128,
+   "len": 33,
+   "src": "78bc1027",
+   "it": "Obiettivo 1o sem. raggiunto"
+  },
+  {
+   "off": 1237164,
+   "len": 35,
+   "src": "5316285d",
+   "it": "Obiettivo annuale raggiunto"
+  },
+  {
+   "off": 1237200,
+   "len": 29,
+   "src": "2473118d",
+   "it": "Obiettivo mese 2o sem."
+  },
+  {
+   "off": 1237232,
+   "len": 29,
+   "src": "f8b10707",
+   "it": "Obiettivo mese prossimo"
+  },
+  {
+   "off": 1237264,
+   "len": 21,
+   "src": "7c4a476f",
+   "it": "Valore scorte"
+  },
+  {
+   "off": 1237296,
+   "len": 9,
+   "src": "ea5cc919",
+   "it": "Prezzo"
+  },
+  {
+   "off": 1238275,
+   "len": 12,
+   "src": "a7ec579d",
+   "it": "Costo"
+  },
+  {
+   "off": 1238288,
+   "len": 13,
+   "src": "1e750852",
+   "it": "Vend. finora"
+  },
+  {
+   "off": 1241220,
+   "len": 33,
+   "src": "1b5d3be4",
+   "it": "Scegli le marche principali"
+  },
+  {
+   "off": 1635440,
+   "len": 78,
+   "src": "fdc5c154",
+   "it": "Grazie per il sostegno.\nAccetta questo campione."
+  },
+  {
+   "off": 1638012,
+   "len": 9,
+   "src": "f838a8e6",
+   "it": "Inizia"
+  },
+  {
+   "off": 1776712,
+   "len": 3,
+   "src": "afd284a6",
+   "it": "Autunno"
+  },
+  {
+   "off": 1776715,
+   "len": 11,
+   "src": "4b45bad9",
+   "it": "Basic"
+  },
+  {
+   "off": 1776726,
+   "len": 11,
+   "src": "434f5877",
+   "it": "Chic"
+  },
+  {
+   "off": 1776737,
+   "len": 11,
+   "src": "221bafe3",
+   "it": "Gorgeous"
+  },
+  {
+   "off": 1776748,
+   "len": 9,
+   "src": "996ecbb7",
+   "it": "Gal"
+  },
+  {
+   "off": 1776757,
+   "len": 3,
+   "src": "afedd19d",
+   "it": "Primavera"
+  },
+  {
+   "off": 1776760,
+   "len": 3,
+   "src": "04e37f31",
+   "it": "Inverno"
+  },
+  {
+   "off": 1776763,
+   "len": 17,
+   "src": "103bd41e",
+   "it": "Rich Casual",
+   "tails": [
+    {
+     "at": 6,
+     "it": "Casual"
+    }
+   ]
+  },
+  {
+   "off": 1776780,
+   "len": 7,
+   "src": "055a8455",
+   "it": "Liscio"
+  },
+  {
+   "off": 1776787,
+   "len": 11,
+   "src": "875c0d99",
+   "it": "Feminine"
+  },
+  {
+   "off": 1776798,
+   "len": 3,
+   "src": "a79a54dc",
+   "it": "Estate"
+  },
+  {
+   "off": 1776801,
+   "len": 17,
+   "src": "138a687f",
+   "it": "Accademia Newstar"
+  },
+  {
+   "off": 1776818,
+   "len": 11,
+   "src": "d7c92436",
+   "it": "Skincare"
+  },
+  {
+   "off": 1776829,
+   "len": 9,
+   "src": "30d8b695",
+   "it": "Dia"
+  },
+  {
+   "off": 1776838,
+   "len": 15,
+   "src": "3120d95b",
+   "it": "Harbor City"
+  },
+  {
+   "off": 1776853,
+   "len": 13,
+   "src": "e829e2d6",
+   "it": "Celebrity"
+  },
+  {
+   "off": 1776866,
+   "len": 25,
+   "src": "0baadc3f",
+   "it": "Silent Majority"
+  },
+  {
+   "off": 1776891,
+   "len": 11,
+   "src": "7679358e",
+   "it": "Gadget promozionale"
+  },
+  {
+   "off": 1776902,
+   "len": 15,
+   "src": "600ccb32",
+   "it": "Romanee Conti"
+  },
+  {
+   "off": 1776917,
+   "len": 9,
+   "src": "2454b710",
+   "it": "Gaudi"
+  },
+  {
+   "off": 1776926,
+   "len": 19,
+   "src": "6e85535c",
+   "it": "A Better Way"
+  },
+  {
+   "off": 1776945,
+   "len": 13,
+   "src": "c2b26434",
+   "it": "Earl Grey"
+  },
+  {
+   "off": 1776958,
+   "len": 13,
+   "src": "d3ad0397",
+   "it": "Esposizione"
+  },
+  {
+   "off": 1776971,
+   "len": 11,
+   "src": "a8276eed",
+   "it": "Pasticciere"
+  },
+  {
+   "off": 1776982,
+   "len": 11,
+   "src": "31576984",
+   "it": "Colosseo"
+  },
+  {
+   "off": 1776993,
+   "len": 5,
+   "src": "e7ef8205",
+   "it": "Usanze antiche"
+  },
+  {
+   "off": 1776998,
+   "len": 19,
+   "src": "90df96c9",
+   "it": "Lago scarlatto"
+  },
+  {
+   "off": 1777017,
+   "len": 11,
+   "src": "33a1e780",
+   "it": "Boutique"
+  },
+  {
+   "off": 1777028,
+   "len": 11,
+   "src": "77e209ba",
+   "it": "Tunica"
+  },
+  {
+   "off": 1777039,
+   "len": 15,
+   "src": "3097ae7e",
+   "it": "Clinica Hori"
+  },
+  {
+   "off": 1777054,
+   "len": 13,
+   "src": "458c8a2c",
+   "it": "Banca principale"
+  },
+  {
+   "off": 1777067,
+   "len": 15,
+   "src": "031f2584",
+   "it": "Dom Perignon Rosé",
+   "tails": [
+    {
+     "at": 8,
+     "it": "Rosa"
+    }
+   ]
+  },
+  {
+   "off": 1777082,
+   "len": 19,
+   "src": "21747666",
+   "it": "Welcome Drink"
+  },
+  {
+   "off": 1777101,
+   "len": 7,
+   "src": "be444d36",
+   "it": "Blog"
+  },
+  {
+   "off": 1777108,
+   "len": 15,
+   "src": "d2310bc2",
+   "it": "Marketing"
+  },
+  {
+   "off": 1777123,
+   "len": 15,
+   "src": "de3f2c2e",
+   "it": "Branding"
+  },
+  {
+   "off": 1777138,
+   "len": 13,
+   "src": "6de6d5fd",
+   "it": "Walking"
+  },
+  {
+   "off": 1777151,
+   "len": 23,
+   "src": "cbdb0ee1",
+   "it": "Private Banking"
+  },
+  {
+   "off": 1777174,
+   "len": 13,
+   "src": "cde4b42d",
+   "it": "Facing"
+  },
+  {
+   "off": 1777187,
+   "len": 11,
+   "src": "d1c8fe76",
+   "it": "Bashing"
+  },
+  {
+   "off": 1777198,
+   "len": 13,
+   "src": "f08d61a0",
+   "it": "Archivio"
+  },
+  {
+   "off": 1777211,
+   "len": 5,
+   "src": "8dbfc8b2",
+   "it": "Trattativa"
+  },
+  {
+   "off": 1777216,
+   "len": 19,
+   "src": "935b3689",
+   "it": "Imperial Plaza"
+  },
+  {
+   "off": 1777235,
+   "len": 7,
+   "src": "a133c99f",
+   "it": "Shinji"
+  },
+  {
+   "off": 1777242,
+   "len": 7,
+   "src": "c7d8ab3b",
+   "it": "Vas"
+  },
+  {
+   "off": 1777249,
+   "len": 13,
+   "src": "b1fa8d36",
+   "it": "Manor House"
+  },
+  {
+   "off": 1777262,
+   "len": 13,
+   "src": "898f07ec",
+   "it": "Goethe House"
+  },
+  {
+   "off": 1777275,
+   "len": 15,
+   "src": "e5b4e3b5",
+   "it": "Come va?"
+  },
+  {
+   "off": 1777290,
+   "len": 7,
+   "src": "d1476670",
+   "it": "Nizza"
+  },
+  {
+   "off": 1777297,
+   "len": 11,
+   "src": "b11fda55",
+   "it": "E-commerce"
+  },
+  {
+   "off": 1777308,
+   "len": 17,
+   "src": "3e6dd2a8",
+   "it": "Presentare"
+  },
+  {
+   "off": 1777325,
+   "len": 9,
+   "src": "8ba85494",
+   "it": "Hamanasu"
+  },
+  {
+   "off": 1777334,
+   "len": 11,
+   "src": "b897699d",
+   "it": "Colombo"
+  },
+  {
+   "off": 1777345,
+   "len": 13,
+   "src": "cbd4452f",
+   "it": "Ryutsu Times"
+  },
+  {
+   "off": 1777358,
+   "len": 11,
+   "src": "c2c48ae0",
+   "it": "Brahms"
+  },
+  {
+   "off": 1777369,
+   "len": 9,
+   "src": "2d0549b6",
+   "it": "Hermes"
+  },
+  {
+   "off": 1777378,
+   "len": 13,
+   "src": "2fe90d65",
+   "it": "Fabulous"
+  },
+  {
+   "off": 1777391,
+   "len": 9,
+   "src": "7dd470ed",
+   "it": "Virus"
+  },
+  {
+   "off": 1777400,
+   "len": 11,
+   "src": "3499e218",
+   "it": "Eleganza"
+  },
+  {
+   "off": 1777411,
+   "len": 13,
+   "src": "f4a8c215",
+   "it": "Finanza"
+  },
+  {
+   "off": 1777424,
+   "len": 19,
+   "src": "023ac601",
+   "it": "Profumo d'ambiente"
+  },
+  {
+   "off": 1777443,
+   "len": 7,
+   "src": "f1d40bcf",
+   "it": "Bisogni"
+  },
+  {
+   "off": 1777450,
+   "len": 15,
+   "src": "61563085",
+   "it": "Scusa"
+  },
+  {
+   "off": 1777465,
+   "len": 9,
+   "src": "9a7c4524",
+   "it": "Musa"
+  },
+  {
+   "off": 1777474,
+   "len": 15,
+   "src": "7097a8c2",
+   "it": "Cotswolds"
+  },
+  {
+   "off": 1777489,
+   "len": 7,
+   "src": "6c8ef889",
+   "it": "Bilancio annuale"
+  },
+  {
+   "off": 1777496,
+   "len": 9,
+   "src": "d567cd36",
+   "it": "Bilancio semestrale",
+   "tails": [
+    {
+     "at": 4,
+     "it": "Bilancio"
+    }
+   ]
+  },
+  {
+   "off": 1777505,
+   "len": 13,
+   "src": "0b17b6ec",
+   "it": "Autista",
+   "tails": [
+    {
+     "at": 6,
+     "it": "Pelliccia"
+    }
+   ]
+  },
+  {
+   "off": 1777518,
+   "len": 13,
+   "src": "453ab096",
+   "it": "C'est pour toi"
+  },
+  {
+   "off": 1777531,
+   "len": 23,
+   "src": "c3922539",
+   "it": "Festa di beneficenza"
+  },
+  {
+   "off": 1777554,
+   "len": 23,
+   "src": "2d8f97db",
+   "it": "Ricevimento"
+  },
+  {
+   "off": 1777577,
+   "len": 11,
+   "src": "5d880ca9",
+   "it": "Drucker"
+  },
+  {
+   "off": 1777588,
+   "len": 9,
+   "src": "8b269895",
+   "it": "Ducky"
+  },
+  {
+   "off": 1777597,
+   "len": 7,
+   "src": "16e5be41",
+   "it": "Kuku"
+  },
+  {
+   "off": 1777604,
+   "len": 17,
+   "src": "0fa69c8f",
+   "it": "Merci Beaucoup"
+  },
+  {
+   "off": 1777621,
+   "len": 11,
+   "src": "467eed6a",
+   "it": "Toeletta"
+  },
+  {
+   "off": 1777632,
+   "len": 9,
+   "src": "33ae95f1",
+   "it": "Piuma"
+  },
+  {
+   "off": 1777641,
+   "len": 21,
+   "src": "a65a84e2",
+   "it": "Quanto tempo!"
+  },
+  {
+   "off": 1777662,
+   "len": 23,
+   "src": "f44d1c7f",
+   "it": "Agenzia Harbor"
+  },
+  {
+   "off": 1777685,
+   "len": 13,
+   "src": "ca71bd78",
+   "it": "Reporter"
+  },
+  {
+   "off": 1777698,
+   "len": 11,
+   "src": "08e88211",
+   "it": "Pasqua"
+  },
+  {
+   "off": 1777709,
+   "len": 11,
+   "src": "d4f1e991",
+   "it": "Cliente abituale"
+  },
+  {
+   "off": 1777720,
+   "len": 13,
+   "src": "737f4210",
+   "it": "Fondatore"
+  },
+  {
+   "off": 1777733,
+   "len": 11,
+   "src": "5a06a417",
+   "it": "Rendezvous"
+  },
+  {
+   "off": 1777744,
+   "len": 11,
+   "src": "1dc2a9ea",
+   "it": "Lamentone"
+  },
+  {
+   "off": 1777755,
+   "len": 25,
+   "src": "3267aac9",
+   "it": "Accademia di Moda",
+   "tails": [
+    {
+     "at": 14,
+     "it": "Accademia"
+    }
+   ]
+  },
+  {
+   "off": 1777780,
+   "len": 13,
+   "src": "72cb81e2",
+   "it": "Fornitore"
+  },
+  {
+   "off": 1777793,
+   "len": 9,
+   "src": "b479edc5",
+   "it": "Adieu"
+  },
+  {
+   "off": 1777802,
+   "len": 13,
+   "src": "9e370be2",
+   "it": "Floor Show"
+  },
+  {
+   "off": 1777815,
+   "len": 17,
+   "src": "0511a6db",
+   "it": "Dancing Joe"
+  },
+  {
+   "off": 1777832,
+   "len": 11,
+   "src": "3f729d7d",
+   "it": "Lampone"
+  },
+  {
+   "off": 1777843,
+   "len": 7,
+   "src": "37883aa0",
+   "it": "Flusso"
+  },
+  {
+   "off": 1777850,
+   "len": 9,
+   "src": "09366edf",
+   "it": "Bronzo"
+  },
+  {
+   "off": 1777859,
+   "len": 7,
+   "src": "e01ed4a5",
+   "it": "Picasso"
+  },
+  {
+   "off": 1777866,
+   "len": 17,
+   "src": "5bc6e820",
+   "it": "Mode Festa"
+  },
+  {
+   "off": 1777883,
+   "len": 11,
+   "src": "ee30bda8",
+   "it": "Joselita"
+  },
+  {
+   "off": 1777894,
+   "len": 11,
+   "src": "b0adf24d",
+   "it": "Decanter"
+  },
+  {
+   "off": 1777905,
+   "len": 11,
+   "src": "1236088e",
+   "it": "Rana nel pozzo"
+  },
+  {
+   "off": 1777916,
+   "len": 17,
+   "src": "ed76c10c",
+   "it": "Ayurveda"
+  },
+  {
+   "off": 1777933,
+   "len": 7,
+   "src": "11cb7f6c",
+   "it": "M&A"
+  },
+  {
+   "off": 1777940,
+   "len": 9,
+   "src": "73cfd4a3",
+   "it": "Ricerca"
+  },
+  {
+   "off": 1777949,
+   "len": 13,
+   "src": "c36293e5",
+   "it": "Bambola Suezou"
+  },
+  {
+   "off": 1777962,
+   "len": 9,
+   "src": "7acb36d9",
+   "it": "AK84B"
+  },
+  {
+   "off": 1777971,
+   "len": 5,
+   "src": "34fd137a",
+   "it": "Contanti"
+  },
+  {
+   "off": 1777976,
+   "len": 11,
+   "src": "148fec8d",
+   "it": "Outfit Oji",
+   "tails": [
+    {
+     "at": 4,
+     "it": "Outfit"
+    }
+   ]
+  },
+  {
+   "off": 1777987,
+   "len": 19,
+   "src": "eec741d7",
+   "it": "Alessandrite"
+  },
+  {
+   "off": 1778006,
+   "len": 7,
+   "src": "e53e88f7",
+   "it": "Costo"
+  },
+  {
+   "off": 1778013,
+   "len": 7,
+   "src": "ac9f2d7e",
+   "it": "Host"
+  },
+  {
+   "off": 1778020,
+   "len": 7,
+   "src": "1d3e1705",
+   "it": "Post"
+  },
+  {
+   "off": 1778027,
+   "len": 27,
+   "src": "a4e5aaa4",
+   "it": "Suite presidenziale"
+  },
+  {
+   "off": 1778054,
+   "len": 13,
+   "src": "cf46789f",
+   "it": "Armadio"
+  },
+  {
+   "off": 1778067,
+   "len": 13,
+   "src": "d4bd0e10",
+   "it": "Bergamotto"
+  },
+  {
+   "off": 1778080,
+   "len": 13,
+   "src": "f917cc7a",
+   "it": "Margherita"
+  },
+  {
+   "off": 1778093,
+   "len": 11,
+   "src": "abef3c13",
+   "it": "Mimolette"
+  },
+  {
+   "off": 1778104,
+   "len": 17,
+   "src": "89d7419a",
+   "it": "Patate alla tedesca"
+  },
+  {
+   "off": 1778121,
+   "len": 11,
+   "src": "b3a4586b",
+   "it": "Concept"
+  },
+  {
+   "off": 1778132,
+   "len": 15,
+   "src": "f01c65dc",
+   "it": "Frankfurt"
+  },
+  {
+   "off": 1778147,
+   "len": 13,
+   "src": "bb6855ec",
+   "it": "Cliente"
+  },
+  {
+   "off": 1778160,
+   "len": 11,
+   "src": "104b89c5",
+   "it": "Abiant"
+  },
+  {
+   "off": 1778171,
+   "len": 23,
+   "src": "6febee0a",
+   "it": "Consulente aziendale"
+  },
+  {
+   "off": 1778194,
+   "len": 21,
+   "src": "6903a4e8",
+   "it": "Assistente di volo"
+  },
+  {
+   "off": 1778215,
+   "len": 27,
+   "src": "49c751d9",
+   "it": "Gestione marketing",
+   "tails": [
+    {
+     "at": 14,
+     "it": "Gestione"
+    }
+   ]
+  },
+  {
+   "off": 1778242,
+   "len": 5,
+   "src": "5fbe3acd",
+   "it": "Onde alfa"
+  },
+  {
+   "off": 1778247,
+   "len": 7,
+   "src": "71402949",
+   "it": "Moda"
+  },
+  {
+   "off": 1778254,
+   "len": 7,
+   "src": "fe22aa83",
+   "it": "Carico"
+  },
+  {
+   "off": 1778261,
+   "len": 19,
+   "src": "11ed0079",
+   "it": "Business Award"
+  },
+  {
+   "off": 1778280,
+   "len": 15,
+   "src": "a4c2893c",
+   "it": "Fitoncidi"
+  },
+  {
+   "off": 1778295,
+   "len": 15,
+   "src": "e4d73bf5",
+   "it": "Fondo estero"
+  },
+  {
+   "off": 1778310,
+   "len": 21,
+   "src": "bfa7370e",
+   "it": "Fondo rilancio Tanic"
+  },
+  {
+   "off": 1778331,
+   "len": 25,
+   "src": "5bb12e78",
+   "it": "Fondo rilancio moda"
+  },
+  {
+   "off": 1778356,
+   "len": 19,
+   "src": "bf51695e",
+   "it": "Marca d'importazione"
+  },
+  {
+   "off": 1778375,
+   "len": 9,
+   "src": "f5a2f498",
+   "it": "Tendenza"
+  },
+  {
+   "off": 1778384,
+   "len": 7,
+   "src": "bf08881f",
+   "it": "Erede"
+  },
+  {
+   "off": 1778391,
+   "len": 9,
+   "src": "19b42eb3",
+   "it": "Capo scontato"
+  },
+  {
+   "off": 1778400,
+   "len": 9,
+   "src": "f98ccb73",
+   "it": "Capo di punta"
+  },
+  {
+   "off": 1778409,
+   "len": 17,
+   "src": "f94b8086",
+   "it": "Buyer (Yabai)"
+  },
+  {
+   "off": 1778426,
+   "len": 17,
+   "src": "82453c3f",
+   "it": "Buini (Nibui)"
+  },
+  {
+   "off": 1778443,
+   "len": 13,
+   "src": "af301f0b",
+   "it": "Beeta (Tabi)"
+  },
+  {
+   "off": 1778456,
+   "len": 15,
+   "src": "ce728656",
+   "it": "Dorio (Odori)"
+  },
+  {
+   "off": 1778471,
+   "len": 15,
+   "src": "69404290",
+   "it": "Maiu (Jouzu)"
+  },
+  {
+   "off": 1778486,
+   "len": 5,
+   "src": "c63c7352",
+   "it": "DM"
+  },
+  {
+   "off": 1778491,
+   "len": 19,
+   "src": "c11c2210",
+   "it": "Monte Napoleone"
+  },
+  {
+   "off": 1778510,
+   "len": 9,
+   "src": "65eedf2d",
+   "it": "Prezzo d'acquisto"
+  },
+  {
+   "off": 1778519,
+   "len": 7,
+   "src": "1f280098",
+   "it": "Milano"
+  },
+  {
+   "off": 1778526,
+   "len": 7,
+   "src": "2c83d710",
+   "it": "TPO"
+  },
+  {
+   "off": 1778533,
+   "len": 7,
+   "src": "c5c99759",
+   "it": "Bach"
+  },
+  {
+   "off": 1778540,
+   "len": 9,
+   "src": "2c79e236",
+   "it": "Operaio"
+  },
+  {
+   "off": 1778549,
+   "len": 23,
+   "src": "d5573343",
+   "it": "Corse di Ascot"
+  },
+  {
+   "off": 1778572,
+   "len": 7,
+   "src": "760522bd",
+   "it": "VIP"
+  },
+  {
+   "off": 1778579,
+   "len": 11,
+   "src": "ba8970c4",
+   "it": "Ne m'oubliez pas"
+  },
+  {
+   "off": 1778590,
+   "len": 9,
+   "src": "961aedb5",
+   "it": "Gestione investimenti"
+  },
+  {
+   "off": 1778599,
+   "len": 5,
+   "src": "168b8433",
+   "it": "Cliente"
+  },
+  {
+   "off": 1778604,
+   "len": 5,
+   "src": "71a97024",
+   "it": "Ultimogenito"
+  },
+  {
+   "off": 1778609,
+   "len": 5,
+   "src": "5b85e375",
+   "it": "CS"
+  },
+  {
+   "off": 1778614,
+   "len": 5,
+   "src": "16b4f838",
+   "it": "Astuto"
+  },
+  {
+   "off": 1778619,
+   "len": 7,
+   "src": "8c5163a7",
+   "it": "Fab"
+  },
+  {
+   "off": 1778626,
+   "len": 7,
+   "src": "adb8019a",
+   "it": "Celeb"
+  },
+  {
+   "off": 1778633,
+   "len": 13,
+   "src": "c976cc6f",
+   "it": "Comment allez-vous"
+  },
+  {
+   "off": 1778646,
+   "len": 15,
+   "src": "5b7c6eab",
+   "it": "\"Faust\""
+  },
+  {
+   "off": 1778661,
+   "len": 13,
+   "src": "1298c016",
+   "it": "\"Taki no Shiraito\""
+  },
+  {
+   "off": 1778674,
+   "len": 19,
+   "src": "f31e0f5f",
+   "it": "\"Je te veux\""
+  },
+  {
+   "off": 1778693,
+   "len": 17,
+   "src": "04de29c6",
+   "it": "Ciclo virale"
+  },
+  {
+   "off": 1778710,
+   "len": 7,
+   "src": "9c81ca04",
+   "it": "Mancia"
+  },
+  {
+   "off": 1778717,
+   "len": 17,
+   "src": "fea1363b",
+   "it": "Negozio multimarca"
+  },
+  {
+   "off": 1778734,
+   "len": 17,
+   "src": "6f42d859",
+   "it": "Negozio di abbigliamento"
+  },
+  {
+   "off": 1778751,
+   "len": 9,
+   "src": "79b8c441",
+   "it": "Medicina orientale"
+  },
+  {
+   "off": 1778760,
+   "len": 11,
+   "src": "3538c175",
+   "it": "Clienti soddisfatti"
+  },
+  {
+   "off": 1778771,
+   "len": 11,
+   "src": "f17c6d7e",
+   "it": "Je t'aime"
+  },
+  {
+   "off": 1778782,
+   "len": 21,
+   "src": "6974fa56",
+   "it": "Camera comunicante"
+  },
+  {
+   "off": 1778803,
+   "len": 5,
+   "src": "12a88212",
+   "it": "Villa"
+  },
+  {
+   "off": 1778808,
+   "len": 9,
+   "src": "edc151c7",
+   "it": "Duomo"
+  },
+  {
+   "off": 1778817,
+   "len": 5,
+   "src": "177f1a41",
+   "it": "Demo"
+  },
+  {
+   "off": 1778822,
+   "len": 9,
+   "src": "62a1964f",
+   "it": "Vendita simultanea"
+  },
+  {
+   "off": 1778831,
+   "len": 13,
+   "src": "033b4635",
+   "it": "Mariage"
+  },
+  {
+   "off": 1778844,
+   "len": 23,
+   "src": "f7420fcc",
+   "it": "Noblesse Oblige"
+  },
+  {
+   "off": 1778867,
+   "len": 13,
+   "src": "2d5627f3",
+   "it": "Merveille"
+  },
+  {
+   "off": 1778880,
+   "len": 15,
+   "src": "acd77cf2",
+   "it": "Ku Sura Sura"
+  },
+  {
+   "off": 1778895,
+   "len": 9,
+   "src": "daa21902",
+   "it": "Ma cherie"
+  },
+  {
+   "off": 1778904,
+   "len": 13,
+   "src": "c5e27a0f",
+   "it": "Lapis Lazuli"
+  },
+  {
+   "off": 1778917,
+   "len": 5,
+   "src": "d1041f7c",
+   "it": "Dali"
+  },
+  {
+   "off": 1778922,
+   "len": 5,
+   "src": "fd633597",
+   "it": "Bali"
+  },
+  {
+   "off": 1778927,
+   "len": 9,
+   "src": "fde7b8d7",
+   "it": "Dom Perignon"
+  },
+  {
+   "off": 1778936,
+   "len": 9,
+   "src": "df6f5a64",
+   "it": "Gothic Lolita"
+  },
+  {
+   "off": 1778945,
+   "len": 15,
+   "src": "84919dc3",
+   "it": "Puntuale"
+  },
+  {
+   "off": 1778960,
+   "len": 13,
+   "src": "1a755973",
+   "it": "Gufo Diamante"
+  },
+  {
+   "off": 1778973,
+   "len": 9,
+   "src": "8e129086",
+   "it": "Gufo Bronzo"
+  },
+  {
+   "off": 1778982,
+   "len": 9,
+   "src": "fe13d881",
+   "it": "Gufo Oro"
+  },
+  {
+   "off": 1778991,
+   "len": 9,
+   "src": "cf5ae429",
+   "it": "Gufo Argento",
+   "tails": [
+    {
+     "at": 2,
+     "it": "Gufo"
+    }
+   ]
+  },
+  {
+   "off": 1779000,
+   "len": 9,
+   "src": "ae21942f",
+   "it": "Consulenza"
+  },
+  {
+   "off": 1779009,
+   "len": 17,
+   "src": "2db0f8c6",
+   "it": "Saldi di Natale"
+  },
+  {
+   "off": 1779026,
+   "len": 13,
+   "src": "d04247e1",
+   "it": "Saldi estivi"
+  },
+  {
+   "off": 1779039,
+   "len": 17,
+   "src": "8f11c500",
+   "it": "Saldi finali"
+  },
+  {
+   "off": 1779056,
+   "len": 15,
+   "src": "1f5e1952",
+   "it": "Strumenti digitali"
+  },
+  {
+   "off": 1779071,
+   "len": 11,
+   "src": "6318d838",
+   "it": "Matador"
+  },
+  {
+   "off": 1779082,
+   "len": 13,
+   "src": "666c540c",
+   "it": "Birra tedesca"
+  },
+  {
+   "off": 1779095,
+   "len": 21,
+   "src": "f5c7951c",
+   "it": "Ma Cherie Mon Amour"
+  },
+  {
+   "off": 1779116,
+   "len": 17,
+   "src": "554dc1a9",
+   "it": "Cote d'Azur"
+  },
+  {
+   "off": 1779133,
+   "len": 13,
+   "src": "4aa0438f",
+   "it": "Bonjour"
+  },
+  {
+   "off": 1779146,
+   "len": 15,
+   "src": "2a960ca6",
+   "it": "Au Revoir"
+  },
+  {
+   "off": 1779161,
+   "len": 19,
+   "src": "54721591",
+   "it": "Costa del Sol"
+  },
+  {
+   "off": 1779180,
+   "len": 19,
+   "src": "2733439f",
+   "it": "Cocktail di gamberi"
+  },
+  {
+   "off": 1779199,
+   "len": 11,
+   "src": "cebd3030",
+   "it": "Imperial Hotel"
+  },
+  {
+   "off": 1779210,
+   "len": 17,
+   "src": "d51970b8",
+   "it": "Sheraton Hotel"
+  },
+  {
+   "off": 1779227,
+   "len": 11,
+   "src": "46e5cc17",
+   "it": "Globale"
+  },
+  {
+   "off": 1779238,
+   "len": 15,
+   "src": "953f322d",
+   "it": "Livello negozio"
+  },
+  {
+   "off": 1779253,
+   "len": 15,
+   "src": "74ac4e05",
+   "it": "Dancing Mill"
+  },
+  {
+   "off": 1779268,
+   "len": 11,
+   "src": "38c5b60f",
+   "it": "Virtuale"
+  },
+  {
+   "off": 1779279,
+   "len": 7,
+   "src": "e93dc06b",
+   "it": "Volant"
+  },
+  {
+   "off": 1779286,
+   "len": 9,
+   "src": "49920fe5",
+   "it": "Vaire"
+  },
+  {
+   "off": 1779295,
+   "len": 11,
+   "src": "48acf870",
+   "it": "S'il vous plait"
+  },
+  {
+   "off": 1779306,
+   "len": 11,
+   "src": "1fe4845e",
+   "it": "Culatello"
+  },
+  {
+   "off": 1779317,
+   "len": 5,
+   "src": "6af77076",
+   "it": "Miro"
+  },
+  {
+   "off": 1779322,
+   "len": 9,
+   "src": "24b74b8f",
+   "it": "Bonsoir"
+  },
+  {
+   "off": 1779331,
+   "len": 9,
+   "src": "de8b38c1",
+   "it": "Immobile di pregio"
+  },
+  {
+   "off": 1779340,
+   "len": 9,
+   "src": "3382a2f8",
+   "it": "Pubblicità"
+  },
+  {
+   "off": 1779349,
+   "len": 11,
+   "src": "79cebea9",
+   "it": "Pubblicità di massa"
+  },
+  {
+   "off": 1779360,
+   "len": 5,
+   "src": "53506f06",
+   "it": "Prestito"
+  },
+  {
+   "off": 1779365,
+   "len": 5,
+   "src": "90cba307",
+   "it": "Investimento"
+  },
+  {
+   "off": 1779370,
+   "len": 7,
+   "src": "7fd3d838",
+   "it": "Bilancio"
+  },
+  {
+   "off": 1779377,
+   "len": 15,
+   "src": "aeef13a0",
+   "it": "Jourvian"
+  },
+  {
+   "off": 1779392,
+   "len": 9,
+   "src": "4a9e773f",
+   "it": "Buzoan"
+  },
+  {
+   "off": 1779401,
+   "len": 11,
+   "src": "09cfc0fb",
+   "it": "Darwin"
+  },
+  {
+   "off": 1779412,
+   "len": 13,
+   "src": "ec22f58b",
+   "it": "Eisbein"
+  },
+  {
+   "off": 1779425,
+   "len": 29,
+   "src": "55567596",
+   "it": "Medicina alternativa"
+  },
+  {
+   "off": 1779454,
+   "len": 17,
+   "src": "dcac69bf",
+   "it": "Mondo delle feste"
+  },
+  {
+   "off": 1779471,
+   "len": 17,
+   "src": "e59bf219",
+   "it": "Fascia obiettivo"
+  },
+  {
+   "off": 1779488,
+   "len": 9,
+   "src": "66f0f712",
+   "it": "Rendimento"
+  },
+  {
+   "off": 1779497,
+   "len": 19,
+   "src": "5a22e206",
+   "it": "Toni sorbetto"
+  },
+  {
+   "off": 1779516,
+   "len": 9,
+   "src": "b4e46e79",
+   "it": "Presentazione"
+  },
+  {
+   "off": 1779525,
+   "len": 7,
+   "src": "ba6fda53",
+   "it": "Giappone"
+  },
+  {
+   "off": 1779532,
+   "len": 13,
+   "src": "42f0230a",
+   "it": "Emoglobina"
+  },
+  {
+   "off": 1779545,
+   "len": 11,
+   "src": "7e0da5d3",
+   "it": "Sleepin"
+  },
+  {
+   "off": 1779556,
+   "len": 13,
+   "src": "05c4c644",
+   "it": "Beethoven"
+  },
+  {
+   "off": 1779569,
+   "len": 19,
+   "src": "ab58033c",
+   "it": "Grasshopper Piss"
+  },
+  {
+   "off": 1779588,
+   "len": 21,
+   "src": "dac6c36e",
+   "it": "Globalizzazione"
+  },
+  {
+   "off": 1779609,
+   "len": 15,
+   "src": "8895dd13",
+   "it": "Garofano"
+  },
+  {
+   "off": 1779624,
+   "len": 23,
+   "src": "bd28a384",
+   "it": "Tanic Innovation",
+   "tails": [
+    {
+     "at": 8,
+     "it": "Innovazione"
+    }
+   ]
+  },
+  {
+   "off": 1779647,
+   "len": 23,
+   "src": "bb5b0e8d",
+   "it": "Promozione vendite",
+   "tails": [
+    {
+     "at": 8,
+     "it": "Promozione"
+    }
+   ]
+  },
+  {
+   "off": 1779670,
+   "len": 21,
+   "src": "58d8b8f6",
+   "it": "Moda totale"
+  },
+  {
+   "off": 1779691,
+   "len": 27,
+   "src": "4f58cc27",
+   "it": "Prima impressione"
+  },
+  {
+   "off": 1779718,
+   "len": 15,
+   "src": "863404fe",
+   "it": "Doctor Wan"
+  },
+  {
+   "off": 1779733,
+   "len": 11,
+   "src": "72b422fb",
+   "it": "Numero di clic"
+  },
+  {
+   "off": 1779744,
+   "len": 5,
+   "src": "476532c0",
+   "it": "Margine"
+  },
+  {
+   "off": 1779749,
+   "len": 7,
+   "src": "756a5592",
+   "it": "Rotazione"
+  },
+  {
+   "off": 1779756,
+   "len": 7,
+   "src": "a7b56a97",
+   "it": "Tasso di sconto"
+  },
+  {
+   "off": 1779763,
+   "len": 9,
+   "src": "28729dea",
+   "it": "Sayaka Minami"
+  },
+  {
+   "off": 1779772,
+   "len": 5,
+   "src": "1759298b",
+   "it": "Nobiltà"
+  },
+  {
+   "off": 1779777,
+   "len": 5,
+   "src": "76d4bec7",
+   "it": "Finanze"
+  },
+  {
+   "off": 1779782,
+   "len": 5,
+   "src": "59be0586",
+   "it": "Zaibatsu"
+  },
+  {
+   "off": 1779787,
+   "len": 21,
+   "src": "9670b420",
+   "it": "Lontano dagli occhi..."
+  },
+  {
+   "off": 1779808,
+   "len": 27,
+   "src": "372f26fe",
+   "it": "Pianifica entrate e uscite"
+  },
+  {
+   "off": 1779835,
+   "len": 13,
+   "src": "3876d4f3",
+   "it": "Jirocho di Shimizu"
+  },
+  {
+   "off": 1779848,
+   "len": 5,
+   "src": "eb8a0d55",
+   "it": "Boss"
+  },
+  {
+   "off": 1779853,
+   "len": 19,
+   "src": "56dfa6ab",
+   "it": "Vedere per credere"
+  },
+  {
+   "off": 1779872,
+   "len": 27,
+   "src": "e82da894",
+   "it": "Ogni minuto conta"
+  },
+  {
+   "off": 1779899,
+   "len": 25,
+   "src": "bb410178",
+   "it": "Roma non fu fatta in un giorno"
+  },
+  {
+   "off": 1779924,
+   "len": 9,
+   "src": "f8e8ad72",
+   "it": "Ricerca di mercato"
+  },
+  {
+   "off": 1779933,
+   "len": 9,
+   "src": "3ea09623",
+   "it": "Il cibo cura"
+  },
+  {
+   "off": 1779942,
+   "len": 5,
+   "src": "cef889bb",
+   "it": "Affiliata"
+  },
+  {
+   "off": 1779947,
+   "len": 25,
+   "src": "b86d180c",
+   "it": "Mulini di Zaanse Schans"
+  },
+  {
+   "off": 1779972,
+   "len": 5,
+   "src": "610741c9",
+   "it": "Cucito"
+  },
+  {
+   "off": 1779977,
+   "len": 5,
+   "src": "01ad73c5",
+   "it": "Passività"
+  },
+  {
+   "off": 1779982,
+   "len": 15,
+   "src": "0ed5f979",
+   "it": "Mangia radice di loto"
+  },
+  {
+   "off": 1779997,
+   "len": 7,
+   "src": "51573ace",
+   "it": "Il buio dell'amore"
+  },
+  {
+   "off": 1780004,
+   "len": 7,
+   "src": "3f0c2f08",
+   "it": "Manbikiya"
+  },
+  {
+   "off": 1780011,
+   "len": 7,
+   "src": "f56ff3ad",
+   "it": "Persona ricca"
+  },
+  {
+   "off": 1780018,
+   "len": 11,
+   "src": "132730a6",
+   "it": "Critico di moda"
+  },
+  {
+   "off": 1780029,
+   "len": 7,
+   "src": "5190a28a",
+   "it": "Imprenditore"
+  },
+  {
+   "off": 1780036,
+   "len": 7,
+   "src": "d87c8e00",
+   "it": "Uomo d'affari"
+  },
+  {
+   "off": 1780043,
+   "len": 7,
+   "src": "a6c439ad",
+   "it": "Al dettaglio"
+  },
+  {
+   "off": 1780050,
+   "len": 9,
+   "src": "ef19a060",
+   "it": "Scorte giuste"
+  },
+  {
+   "off": 1780059,
+   "len": 11,
+   "src": "649e277a",
+   "it": "Qualità/prezzo"
+  },
+  {
+   "off": 1780070,
+   "len": 7,
+   "src": "711a8e96",
+   "it": "Pagina speciale"
+  },
+  {
+   "off": 1780077,
+   "len": 7,
+   "src": "2f0ee0d9",
+   "it": "Immunità"
+  },
+  {
+   "off": 1780084,
+   "len": 7,
+   "src": "4e055870",
+   "it": "Forza economica"
+  },
+  {
+   "off": 1780091,
+   "len": 7,
+   "src": "c4ad81e5",
+   "it": "Potere curativo"
+  },
+  {
+   "off": 1780098,
+   "len": 9,
+   "src": "cae29b53",
+   "it": "In contanti"
+  },
+  {
+   "off": 1780107,
+   "len": 7,
+   "src": "0231e409",
+   "it": "Creditore"
+  },
+  {
+   "off": 1780114,
+   "len": 9,
+   "src": "cbdb919e",
+   "it": "Una zuppa, tre contorni"
+  },
+  {
+   "off": 1780123,
+   "len": 27,
+   "src": "6ec7e1d7",
+   "it": "Un caso disperato"
+  },
+  {
+   "off": 1780150,
+   "len": 11,
+   "src": "3e469d24",
+   "it": "Premio Bronzo"
+  },
+  {
+   "off": 1780161,
+   "len": 11,
+   "src": "ad4c1f8f",
+   "it": "Premio Argento"
+  },
+  {
+   "off": 1780172,
+   "len": 11,
+   "src": "d687b1af",
+   "it": "Premio Oro"
+  },
+  {
+   "off": 1780183,
+   "len": 13,
+   "src": "4b8cb0a8",
+   "it": "Gran Premio Platino"
+  },
+  {
+   "off": 1780196,
+   "len": 15,
+   "src": "8808e4a5",
+   "it": "Tessuto lucido"
+  },
+  {
+   "off": 1780211,
+   "len": 21,
+   "src": "c5b0f1b5",
+   "it": "Impara dai migliori"
+  },
+  {
+   "off": 1780232,
+   "len": 5,
+   "src": "a5961efe",
+   "it": "Utile"
+  },
+  {
+   "off": 1780237,
+   "len": 5,
+   "src": "21d1c920",
+   "it": "Shirogane"
+  },
+  {
+   "off": 1780242,
+   "len": 5,
+   "src": "11262d49",
+   "it": "Acconto"
+  },
+  {
+   "off": 1780247,
+   "len": 5,
+   "src": "7b0f42a9",
+   "it": "Hannya"
+  },
+  {
+   "off": 1780252,
+   "len": 15,
+   "src": "4703d5e9",
+   "it": "Salita Masaka"
+  },
+  {
+   "off": 1780267,
+   "len": 5,
+   "src": "ba61c621",
+   "it": "Agonia"
+  },
+  {
+   "off": 1780272,
+   "len": 17,
+   "src": "a078317f",
+   "it": "Kinokuniya Bunzaemon"
+  },
+  {
+   "off": 1780289,
+   "len": 9,
+   "src": "1859ae3e",
+   "it": "Flusso di cassa"
+  },
+  {
+   "off": 1780298,
+   "len": 5,
+   "src": "9c5cba5a",
+   "it": "Contratto"
+  },
+  {
+   "off": 1780303,
+   "len": 19,
+   "src": "a0bb1696",
+   "it": "Nel commercio ci vuole calma"
+  },
+  {
+   "off": 1780322,
+   "len": 7,
+   "src": "d1e98127",
+   "it": "Mostra"
+  },
+  {
+   "off": 1780329,
+   "len": 9,
+   "src": "28e7e5e9",
+   "it": "Aristocrazia"
+  },
+  {
+   "off": 1780338,
+   "len": 9,
+   "src": "73b631a4",
+   "it": "Nuovo cliente"
+  },
+  {
+   "off": 1780347,
+   "len": 9,
+   "src": "968a4151",
+   "it": "Contratto esclusivo"
+  },
+  {
+   "off": 1780356,
+   "len": 5,
+   "src": "128ea9cf",
+   "it": "Feroce"
+  },
+  {
+   "off": 1780361,
+   "len": 3,
+   "src": "c553f569",
+   "it": "Scarpe"
+  },
+  {
+   "off": 1780364,
+   "len": 5,
+   "src": "ea6f0af2",
+   "it": "Marrone"
+  },
+  {
+   "off": 1780369,
+   "len": 5,
+   "src": "133d5ccd",
+   "it": "Azzurro"
+  },
+  {
+   "off": 1780374,
+   "len": 5,
+   "src": "94199d7b",
+   "it": "Giallo"
+  },
+  {
+   "off": 1780379,
+   "len": 9,
+   "src": "2bc586f3",
+   "it": "Quadri"
+  },
+  {
+   "off": 1780388,
+   "len": 7,
+   "src": "03389275",
+   "it": "Borsa"
+  },
+  {
+   "off": 1780395,
+   "len": 9,
+   "src": "a8c850f9",
+   "it": "Arancione"
+  },
+  {
+   "off": 1780404,
+   "len": 7,
+   "src": "26b378f4",
+   "it": "Orecchini"
+  },
+  {
+   "off": 1780411,
+   "len": 9,
+   "src": "a27d3f04",
+   "it": "Camicetta"
+  },
+  {
+   "off": 1780420,
+   "len": 9,
+   "src": "0b405a4b",
+   "it": "Calzini"
+  },
+  {
+   "off": 1780429,
+   "len": 23,
+   "src": "ae4fe58f",
+   "it": "Vestito maniche a sbuffo",
+   "tails": [
+    {
+     "at": 12,
+     "it": "Vestito"
+    }
+   ]
+  },
+  {
+   "off": 1780452,
+   "len": 7,
+   "src": "1cae7cb0",
+   "it": "Pizzo"
+  },
+  {
+   "off": 1780459,
+   "len": 23,
+   "src": "14299df0",
+   "it": "Top spalle scoperte",
+   "tails": [
+    {
+     "at": 14,
+     "it": "Top"
+    }
+   ]
+  },
+  {
+   "off": 1780482,
+   "len": 9,
+   "src": "0055ee6a",
+   "it": "Décolleté"
+  },
+  {
+   "off": 1780491,
+   "len": 11,
+   "src": "57174ecf",
+   "it": "Occhiali da sole"
+  },
+  {
+   "off": 1780502,
+   "len": 11,
+   "src": "f1fd0fd4",
+   "it": "Collana"
+  },
+  {
+   "off": 1780513,
+   "len": 19,
+   "src": "748702de",
+   "it": "Abito da sposa"
+  },
+  {
+   "off": 1780532,
+   "len": 13,
+   "src": "a174e1be",
+   "it": "Vestito lungo"
+  },
+  {
+   "off": 1780545,
+   "len": 13,
+   "src": "35ec3118",
+   "it": "Copricapo"
+  },
+  {
+   "off": 1780558,
+   "len": 15,
+   "src": "acf35db9",
+   "it": "Vestito da cocktail",
+   "tails": [
+    {
+     "at": 8,
+     "it": "Vestito"
+    }
+   ]
+  },
+  {
+   "off": 1780573,
+   "len": 9,
+   "src": "e0f35245",
+   "it": "Leggings"
+  },
+  {
+   "off": 1780582,
+   "len": 13,
+   "src": "1d84cbdc",
+   "it": "Scarpe speciali"
+  },
+  {
+   "off": 1780595,
+   "len": 9,
+   "src": "36e6cd7b",
+   "it": "Jeans"
+  },
+  {
+   "off": 1780604,
+   "len": 9,
+   "src": "ce3a3958",
+   "it": "Parka"
+  },
+  {
+   "off": 1780613,
+   "len": 7,
+   "src": "1547d275",
+   "it": "Pelle"
+  },
+  {
+   "off": 1780620,
+   "len": 19,
+   "src": "08db0099",
+   "it": "Maglia di design"
+  },
+  {
+   "off": 1780639,
+   "len": 17,
+   "src": "398bff82",
+   "it": "Capospalla lungo"
+  },
+  {
+   "off": 1780656,
+   "len": 13,
+   "src": "0c0ee58f",
+   "it": "Capospalla speciale",
+   "tails": [
+    {
+     "at": 4,
+     "it": "Capospalla"
+    }
+   ]
+  },
+  {
+   "off": 1780669,
+   "len": 19,
+   "src": "2e88b75f",
+   "it": "Base a collo alto"
+  },
+  {
+   "off": 1780688,
+   "len": 21,
+   "src": "589418e7",
+   "it": "Base maniche a sbuffo"
+  },
+  {
+   "off": 1780709,
+   "len": 15,
+   "src": "b9393b24",
+   "it": "Base fuori dai pantaloni",
+   "tails": [
+    {
+     "at": 6,
+     "it": "Capo base"
+    }
+   ]
+  },
+  {
+   "off": 1780724,
+   "len": 9,
+   "src": "a796f0f2",
+   "it": "Argento"
+  },
+  {
+   "off": 1780733,
+   "len": 9,
+   "src": "02a811b5",
+   "it": "Bijou"
+  },
+  {
+   "off": 1780742,
+   "len": 7,
+   "src": "46ecf71d",
+   "it": "Grigio"
+  },
+  {
+   "off": 1780749,
+   "len": 7,
+   "src": "af49c8d1",
+   "it": "Collant"
+  },
+  {
+   "off": 1780756,
+   "len": 15,
+   "src": "d8697572",
+   "it": "Stivali al ginocchio",
+   "tails": [
+    {
+     "at": 8,
+     "it": "Stivali"
+    }
+   ]
+  },
+  {
+   "off": 1780771,
+   "len": 9,
+   "src": "38982c6f",
+   "it": "T-Shirt",
+   "tails": [
+    {
+     "at": 2,
+     "it": "Camicia"
+    }
+   ]
+  },
+  {
+   "off": 1780780,
+   "len": 15,
+   "src": "738c7667",
+   "it": "Pantaloni skinny"
+  },
+  {
+   "off": 1780795,
+   "len": 17,
+   "src": "e320634b",
+   "it": "Pantaloncini"
+  },
+  {
+   "off": 1780812,
+   "len": 13,
+   "src": "8189affa",
+   "it": "Pantaloni lunghi"
+  },
+  {
+   "off": 1780825,
+   "len": 13,
+   "src": "a51394f1",
+   "it": "Pantaloni 3/4",
+   "tails": [
+    {
+     "at": 6,
+     "it": "Pantaloni"
+    }
+   ]
+  },
+  {
+   "off": 1780838,
+   "len": 7,
+   "src": "e1356e97",
+   "it": "Gilet"
+  },
+  {
+   "off": 1780845,
+   "len": 15,
+   "src": "1738d83e",
+   "it": "Gonna lunga"
+  },
+  {
+   "off": 1780860,
+   "len": 15,
+   "src": "0e77ed5f",
+   "it": "Gonna aderente"
+  },
+  {
+   "off": 1780875,
+   "len": 13,
+   "src": "3bc63dd2",
+   "it": "Minigonna"
+  },
+  {
+   "off": 1780888,
+   "len": 19,
+   "src": "f516b41a",
+   "it": "Gonna con cintura"
+  },
+  {
+   "off": 1780907,
+   "len": 13,
+   "src": "b614a49e",
+   "it": "Gonna al ginocchio",
+   "tails": [
+    {
+     "at": 4,
+     "it": "Gonna"
+    }
+   ]
+  },
+  {
+   "off": 1780920,
+   "len": 7,
+   "src": "424da708",
+   "it": "Cappotto"
+  },
+  {
+   "off": 1780927,
+   "len": 11,
+   "src": "8d3908b0",
+   "it": "Giacca"
+  },
+  {
+   "off": 1780938,
+   "len": 7,
+   "src": "94734c8b",
+   "it": "Pois"
+  },
+  {
+   "off": 1780945,
+   "len": 7,
+   "src": "0c06dceb",
+   "it": "Maglia"
+  },
+  {
+   "off": 1780952,
+   "len": 17,
+   "src": "abab45fd",
+   "it": "Salopette 3/4",
+   "tails": [
+    {
+     "at": 6,
+     "it": "Salopette"
+    }
+   ]
+  },
+  {
+   "off": 1780969,
+   "len": 7,
+   "src": "fbe038c8",
+   "it": "Cintura"
+  },
+  {
+   "off": 1780976,
+   "len": 9,
+   "src": "d3359f99",
+   "it": "Tweed"
+  },
+  {
+   "off": 1780985,
+   "len": 9,
+   "src": "0dd7c53b",
+   "it": "Oro"
+  },
+  {
+   "off": 1780994,
+   "len": 17,
+   "src": "634949e0",
+   "it": "Senza forma (intimo)"
+  },
+  {
+   "off": 1781011,
+   "len": 11,
+   "src": "888d8832",
+   "it": "Intimo (sotto)"
+  },
+  {
+   "off": 1781022,
+   "len": 11,
+   "src": "1396a2b7",
+   "it": "Intimo (sopra)"
+  },
+  {
+   "off": 1781033,
+   "len": 7,
+   "src": "8af66d8c",
+   "it": "Occhiali"
+  },
+  {
+   "off": 1781040,
+   "len": 5,
+   "src": "e148c9b3",
+   "it": "Tinta unita"
+  },
+  {
+   "off": 1781045,
+   "len": 9,
+   "src": "eea12484",
+   "it": "Cappello speciale",
+   "tails": [
+    {
+     "at": 4,
+     "it": "Cappello"
+    }
+   ]
+  },
+  {
+   "off": 1781054,
+   "len": 11,
+   "src": "12ea87e5",
+   "it": "Paraorecchie"
+  },
+  {
+   "off": 1781065,
+   "len": 11,
+   "src": "a8d83e65",
+   "it": "Righe"
+  },
+  {
+   "off": 1781076,
+   "len": 11,
+   "src": "9ca74f0f",
+   "it": "Top a fascia"
+  },
+  {
+   "off": 1781087,
+   "len": 13,
+   "src": "72339eb3",
+   "it": "Canottiera"
+  },
+  {
+   "off": 1781100,
+   "len": 7,
+   "src": "342b3e29",
+   "it": "Denim"
+  },
+  {
+   "off": 1781107,
+   "len": 13,
+   "src": "fff3a4f4",
+   "it": "Cerchietto"
+  },
+  {
+   "off": 1781120,
+   "len": 11,
+   "src": "4a6085dc",
+   "it": "Corsage"
+  },
+  {
+   "off": 1781131,
+   "len": 9,
+   "src": "17c77428",
+   "it": "Beige"
+  },
+  {
+   "off": 1781140,
+   "len": 3,
+   "src": "f2c13b32",
+   "it": "Viola"
+  },
+  {
+   "off": 1781143,
+   "len": 13,
+   "src": "e545cacc",
+   "it": "Canotta"
+  },
+  {
+   "off": 1781156,
+   "len": 11,
+   "src": "08ff1281",
+   "it": "Tacchi alti"
+  },
+  {
+   "off": 1781167,
+   "len": 7,
+   "src": "caa2fdfb",
+   "it": "Metallo"
+  },
+  {
+   "off": 1781174,
+   "len": 9,
+   "src": "41019874",
+   "it": "Sandali"
+  },
+  {
+   "off": 1781183,
+   "len": 7,
+   "src": "711e515f",
+   "it": "Bolero"
+  },
+  {
+   "off": 1781190,
+   "len": 3,
+   "src": "f6141df9",
+   "it": "Bianco"
+  },
+  {
+   "off": 1781193,
+   "len": 7,
+   "src": "bb826aac",
+   "it": "Piumino"
+  },
+  {
+   "off": 1781200,
+   "len": 13,
+   "src": "85d604b2",
+   "it": "Cardigan"
+  },
+  {
+   "off": 1781213,
+   "len": 9,
+   "src": "2c7c7c78",
+   "it": "Blouson"
+  },
+  {
+   "off": 1781222,
+   "len": 7,
+   "src": "7eabc556",
+   "it": "Fiocco"
+  },
+  {
+   "off": 1781229,
+   "len": 3,
+   "src": "5672b283",
+   "it": "Nero"
+  },
+  {
+   "off": 1781232,
+   "len": 7,
+   "src": "d11d2710",
+   "it": "Acquerello"
+  },
+  {
+   "off": 1781239,
+   "len": 13,
+   "src": "0cc9c2f1",
+   "it": "Stile etnico"
+  },
+  {
+   "off": 1781252,
+   "len": 17,
+   "src": "c3186314",
+   "it": "Stampa geometrica"
+  },
+  {
+   "off": 1781269,
+   "len": 11,
+   "src": "f7d85b6a",
+   "it": "Stampa pittura"
+  },
+  {
+   "off": 1781280,
+   "len": 11,
+   "src": "461d806e",
+   "it": "Stampa animalier"
+  },
+  {
+   "off": 1781291,
+   "len": 5,
+   "src": "3355df8c",
+   "it": "Fiori"
+  },
+  {
+   "off": 1781296,
+   "len": 3,
+   "src": "fd840c8e",
+   "it": "Blu"
+  },
+  {
+   "off": 1781299,
+   "len": 5,
+   "src": "33cf946c",
+   "it": "Verde lime",
+   "tails": [
+    {
+     "at": 2,
+     "it": "Verde"
+    }
+   ]
+  },
+  {
+   "off": 1781304,
+   "len": 3,
+   "src": "3113de7b",
+   "it": "Rosso"
+  },
+  {
+   "off": 1781307,
+   "len": 5,
+   "src": "a30f07f6",
+   "it": "Guanti"
+  },
+  {
+   "off": 1781312,
+   "len": 9,
+   "src": "438d5376",
+   "it": "Logo"
+  },
+  {
+   "off": 1781321,
+   "len": 13,
+   "src": "8d223bed",
+   "it": "Illustrato"
+  },
+  {
+   "off": 1781334,
+   "len": 9,
+   "src": "f663522f",
+   "it": "Amica"
+  },
+  {
+   "off": 1781343,
+   "len": 9,
+   "src": "3afa02d0",
+   "it": "Amore"
+  },
+  {
+   "off": 1781352,
+   "len": 11,
+   "src": "28acc173",
+   "it": "Cotta"
+  },
+  {
+   "off": 1781479,
+   "len": 9,
+   "src": "08f10649",
+   "it": "Conoscente"
+  },
+  {
+   "off": 1781488,
+   "len": 3,
+   "src": "4749f356",
+   "it": "0"
+  },
+  {
+   "off": 1781491,
+   "len": 3,
+   "src": "59703b99",
+   "it": "1"
+  },
+  {
+   "off": 1781494,
+   "len": 3,
+   "src": "7d7ae283",
+   "it": "2"
+  },
+  {
+   "off": 1781497,
+   "len": 3,
+   "src": "470aa9d4",
+   "it": "3"
+  },
+  {
+   "off": 1781500,
+   "len": 3,
+   "src": "061004da",
+   "it": "4"
+  },
+  {
+   "off": 1781503,
+   "len": 3,
+   "src": "a8c82370",
+   "it": "5"
+  },
+  {
+   "off": 1781506,
+   "len": 3,
+   "src": "6b9d9534",
+   "it": "6"
+  },
+  {
+   "off": 1781509,
+   "len": 3,
+   "src": "0a06f1c4",
+   "it": "7"
+  },
+  {
+   "off": 1781512,
+   "len": 3,
+   "src": "d1314f42",
+   "it": "8"
+  },
+  {
+   "off": 1781515,
+   "len": 3,
+   "src": "32cd3b50",
+   "it": "9"
+  },
+  {
+   "off": 1781518,
+   "len": 5,
+   "src": "09c6bc36",
+   "it": "Hamai"
+  },
+  {
+   "off": 1781523,
+   "len": 3,
+   "src": "edcd9222",
+   "it": "Megumi"
+  },
+  {
+   "off": 1781526,
+   "len": 5,
+   "src": "95873ac6",
+   "it": "Vendite"
+  },
+  {
+   "off": 1781531,
+   "len": 5,
+   "src": "8724392e",
+   "it": "Ing."
+  },
+  {
+   "off": 1781536,
+   "len": 5,
+   "src": "ac705a46",
+   "it": "Fascino"
+  },
+  {
+   "off": 1781541,
+   "len": 19,
+   "src": "c1a466a6",
+   "it": "%s: aumento di %s"
+  },
+  {
+   "off": 1781560,
+   "len": 9,
+   "src": "12e92ff0",
+   "it": "Livello %s"
+  },
+  {
+   "off": 1781569,
+   "len": 44,
+   "src": "3f062229",
+   "it": "Spesi %u in scorte\nComprati %u capi"
+  },
+  {
+   "off": 1781613,
+   "len": 52,
+   "src": "644ffa77",
+   "it": "Troppe scorte:\nnessun acquisto"
+  },
+  {
+   "off": 1781665,
+   "len": 52,
+   "src": "aa3b841d",
+   "it": "Nessun capo comprato\ncon questo budget."
+  },
+  {
+   "off": 1781717,
+   "len": 69,
+   "src": "3aeb252f",
+   "it": "Non hai i fondi per i\nconti di fine mese:\nnon puoi comprare."
+  },
+  {
+   "off": 1781786,
+   "len": 36,
+   "src": "e3cd4847",
+   "it": "Finire gli acquisti?"
+  },
+  {
+   "off": 1781822,
+   "len": 17,
+   "src": "adc67f23",
+   "it": "Nome: %s%s"
+  },
+  {
+   "off": 1781839,
+   "len": 11,
+   "src": "6e35f124",
+   "it": "Titolare %s",
+   "tails": [
+    {
+     "at": 2,
+     "it": "Titolare"
+    }
+   ]
+  },
+  {
+   "off": 1781850,
+   "len": 7,
+   "src": "e4ce7b3f",
+   "it": "Staff %s"
+  },
+  {
+   "off": 1781877,
+   "len": 34,
+   "src": "ed031bdd",
+   "it": "Rimettere i vestiti\ndi prima?"
+  },
+  {
+   "off": 1781911,
+   "len": 38,
+   "src": "543c198f",
+   "it": "Usare questo outfit?"
+  },
+  {
+   "off": 1781949,
+   "len": 44,
+   "src": "b24e20fa",
+   "it": "Ti servono le scarpe\nper uscire..."
+  },
+  {
+   "off": 1781993,
+   "len": 29,
+   "src": "51fa8c35",
+   "it": "Non puoi uscire così..."
+  },
+  {
+   "off": 1782022,
+   "len": 69,
+   "src": "1cd0355b",
+   "it": "Tocca di nuovo per togliere.\n(I capi non abbinabili\nsi tolgono da soli.)"
+  },
+  {
+   "off": 1782091,
+   "len": 48,
+   "src": "11fb6bec",
+   "it": "Non puoi uscire così...\nMetti qualcosa sopra."
+  },
+  {
+   "off": 1782139,
+   "len": 61,
+   "src": "57a2881a",
+   "it": "Non puoi uscire così...\nMetti pantaloni o gonna."
+  },
+  {
+   "off": 1782200,
+   "len": 42,
+   "src": "b8bf6593",
+   "it": "Tocca i capi che\nvuoi indossare."
+  },
+  {
+   "off": 1782242,
+   "len": 47,
+   "src": "1169f5d2",
+   "it": "Zoom con i tasti -/+\nR per ruotare."
+  },
+  {
+   "off": 1782289,
+   "len": 61,
+   "src": "f8712a65",
+   "it": "Hai messo gli stivali con\nzeppa e lacci adatti al\nvestito Gothic Lolita."
+  },
+  {
+   "off": 1782350,
+   "len": 60,
+   "src": "565dfe8d",
+   "it": "I capi in grigio non vanno\ncon questa acconciatura."
+  },
+  {
+   "off": 1782410,
+   "len": 67,
+   "src": "9872b0f8",
+   "it": "Questo vestito non va\ncon le scarpe basse."
+  },
+  {
+   "off": 1782477,
+   "len": 63,
+   "src": "6cc58858",
+   "it": "I pantaloni 3/4 non vanno\ncon gli stivali alti."
+  },
+  {
+   "off": 1782540,
+   "len": 67,
+   "src": "c1eb3ca3",
+   "it": "La salopette 3/4 non va\ncon gli stivali alti."
+  },
+  {
+   "off": 1782607,
+   "len": 73,
+   "src": "eae45f60",
+   "it": "Su questo vestito va solo\nun bolero, niente altro."
+  },
+  {
+   "off": 1782680,
+   "len": 52,
+   "src": "37208ee6",
+   "it": "La salopette non va\ncon i top."
+  },
+  {
+   "off": 1782732,
+   "len": 52,
+   "src": "b8df8c81",
+   "it": "La tunica non va\ncon la gonna."
+  },
+  {
+   "off": 1783347,
+   "len": 17,
+   "src": "99b0ecf8",
+   "it": "Magari dopo"
+  },
+  {
+   "off": 1783364,
+   "len": 9,
+   "src": "e6e83c6f",
+   "it": "Prova"
+  },
+  {
+   "off": 1783373,
+   "len": 48,
+   "src": "4447665a",
+   "it": "Il manichino è nudo.\nVa bene così?"
+  },
+  {
+   "off": 1783421,
+   "len": 50,
+   "src": "e9d44aca",
+   "it": "Le modifiche al manichino\nandranno perse. Sicura?"
+  },
+  {
+   "off": 1783471,
+   "len": 23,
+   "src": "6564941e",
+   "it": "Va bene così?"
+  },
+  {
+   "off": 1783494,
+   "len": 11,
+   "src": "3312eac4",
+   "it": "Utile netto"
+  },
+  {
+   "off": 1783505,
+   "len": 11,
+   "src": "51865bfd",
+   "it": "Utile lordo"
+  },
+  {
+   "off": 1783516,
+   "len": 9,
+   "src": "968a0ad9",
+   "it": "Utile operativo"
+  },
+  {
+   "off": 1783525,
+   "len": 9,
+   "src": "cce67dc8",
+   "it": "Utile ordinario"
+  },
+  {
+   "off": 1783534,
+   "len": 11,
+   "src": "8aab7e85",
+   "it": "Extra operativo"
+  },
+  {
+   "off": 1783545,
+   "len": 7,
+   "src": "3721a14f",
+   "it": "Vendite"
+  },
+  {
+   "off": 1783552,
+   "len": 9,
+   "src": "c4bc5766",
+   "it": "Imposte"
+  },
+  {
+   "off": 1783561,
+   "len": 95,
+   "src": "662b6962",
+   "it": "Per vincere un Business Award\nbatti tanti negozi rivali e\npunta alla quota più alta."
+  },
+  {
+   "off": 1783656,
+   "len": 38,
+   "src": "838d3c6f",
+   "it": "La quota di mercato si vede\na fine mese."
+  },
+  {
+   "off": 1783694,
+   "len": 9,
+   "src": "6d3b9bff",
+   "it": "Costo merce"
+  },
+  {
+   "off": 1783703,
+   "len": 7,
+   "src": "36850951",
+   "it": "Spese gen."
+  }
+ ]
+}

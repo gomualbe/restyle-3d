@@ -1,0 +1,455 @@
+{
+ "file": "msgsec165.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "08927d73",
+   "it": "Spec. Lv1_Holly risultato 2{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "05ec823a",
+   "it": "Wow... Non sembro\nneanche io.{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "efa38c67",
+   "it": "Oh, uguale al mio...{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "34adc30f",
+   "it": "...Non credo che mi stia bene.{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "5eb7503a",
+   "it": "Spec. Lv1_Momoka risultato 1{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "37a5f136",
+   "it": "Mi piace un sacco!{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "0657e845",
+   "it": "Eh?! Ne ho già\nuno così...{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "21ae8093",
+   "it": "Non fa per me...{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "52a7a039",
+   "it": "Spec. Lv1_Kumi risultato 1{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "5873982a",
+   "it": "Wow... Che bello!\nGrazie di cuore.{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "dbddc2c7",
+   "it": "Ehm, sono un'infermiera\ndella {1B}C9Clinica Hori{1B}C1{1B}h0127.{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "b80886b2",
+   "it": "Conosci il dottor Akira,\nvero, titolare?\nTornerò.{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "b5948bd0",
+   "it": "È uguale al mio,\nquindi passo.{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "dbddc2c7",
+   "it": "Ehm, sono un'infermiera\ndella {1B}C9Clinica Hori{1B}C1{1B}h0127.{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "b80886b2",
+   "it": "Conosci il dottor Akira,\nvero, titolare?\nTornerò.{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "e777256f",
+   "it": "Mmm... Questo\nnon è il mio stile.{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "dbddc2c7",
+   "it": "Ehm, sono un'infermiera\ndella {1B}C9Clinica Hori{1B}C1{1B}h0127.{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "b80886b2",
+   "it": "Conosci il dottor Akira,\nvero, titolare?\nTornerò.{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "163b055a",
+   "it": "Spec. Lv1_Kumi risultato 2{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "bc20cfa3",
+   "it": "Wow... titolare,\nsei bravissima!\nGrazie mille.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "b5948bd0",
+   "it": "È uguale al mio,\nquindi passo.{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "e777256f",
+   "it": "Mmm... Questo\nnon è il mio stile.{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "3f975cfb",
+   "it": "Spec. Lv1_Shizuka risultato 1{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "3e7b7c31",
+   "it": "Wow... che bello.{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "c7c9b7d8",
+   "it": "È uguale al mio.\nLascio stare.{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "37aeb240",
+   "it": "Lascio perdere.{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "1d2fcd08",
+   "it": "Spec. Lv1_Shizuka risultato 2{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "3e7b7c31",
+   "it": "Wow... che bello.{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "c7c9b7d8",
+   "it": "È uguale al mio.\nLascio stare.{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "37aeb240",
+   "it": "Lascio perdere.{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "d1667707",
+   "it": "Spec. Lv1_Mika risultato 1{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "b5cf3668",
+   "it": "Oh, questo!\nSembra figo.{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "2ad99cd6",
+   "it": "È uguale al mio, giusto?{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "dbcade28",
+   "it": "Peccato... Oggi\nnon c'è niente\nche volevo.{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "2707cabb",
+   "it": "Spec. Lv1_Ichiko risultato 1{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "a673a905",
+   "it": "Bella gonna...\nMi piace.{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "2fcca84a",
+   "it": "Sembra uguale\nal mio...{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "d320b99f",
+   "it": "Oggi passo.{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "3e2e6b77",
+   "it": "Spec. Lv1_Ichiko risultato 2{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "05634ca3",
+   "it": "Pantaloni così\nsono femminili.{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "2fcca84a",
+   "it": "Sembra proprio\nuguale al mio...{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "fa32d63f",
+   "it": "Scusa, non mi\nha convinto...{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "b6115885",
+   "it": "Speciale Lv1_Kei domanda 1{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "9bda83c6",
+   "it": "È proprio il mio stile!{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "fd826543",
+   "it": "Trovati di belli!\nDi pantaloni non\nne ho mai abbastanza{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "a71ce08c",
+   "it": "Mmm, è uguale\na quello mio, vero?\nPasso.{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "24493052",
+   "it": "Mmm, non è proprio\nquello che cercavo.{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "40e921a0",
+   "it": "Speciale Lv1_Kei domanda 2{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "676a7446",
+   "it": "Wow, bello! Magari\nlo metto e vado a\nsfoggiarlo...{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "a71ce08c",
+   "it": "Mmm, è uguale\na quello mio, vero?\nPasso.{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "053c04a0",
+   "it": "Ugh... no, proprio\nnon ti sta bene!{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "f67d4850",
+   "it": "Speciale Lv1_Tina domanda 1{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "f59b0416",
+   "it": "Questo? È proprio\nfigo, vero!{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "d0b6b0a0",
+   "it": "Il mio ex è venuto\na vedere la bimba\ne ha visto casa...{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "193943ea",
+   "it": "Dice che sono ancora\nuna disordinata!\nChe cafone!{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "98ee7200",
+   "it": "Però fare shopping qui\nmi ha fatto bene!\nVado, mia figlia aspetta.{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "ea4f3e53",
+   "it": "Uguale al mio! Che\ndelusione!{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "62d9c202",
+   "it": "Che delusione!{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "af9bb955",
+   "it": "Speciale Lv1_Tina domanda 2{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "6d2436ac",
+   "it": "Questo va benissimo!\nMia figlia lo adorerà!{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "2c7b62b2",
+   "it": "Uguale al mio! Ma no,\nnon esiste!{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "188af643",
+   "it": "Eh? Non ti pare\nun po' forzato?{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "a9888e0d",
+   "it": "Spec. Lv2_Tamaki risultato 1{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "ce3c4174",
+   "it": "Wow... Bellissimo,\nlo prendo.{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "bb913fab",
+   "it": "Oh, uguale al mio...\nOggi passo.{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "e1926f3a",
+   "it": "Uhm, è un po'...\nOggi no.{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "60918ec4",
+   "it": "Spec. Lv2_Sakura risultato 1{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "37dc387f",
+   "it": "Questo è figo!\nGrazie!{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "b0ec7eb3",
+   "it": "...Ma questo ce\nl'ho già, sai!{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "8b27a5d5",
+   "it": "...Questo è una bomba!{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "332440a3",
+   "it": "Spec. Lv2_Manami risultato 1{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "b5aaf04f",
+   "it": "Perfetto!\nPrendo questo.{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "24f4f333",
+   "it": "Oh, è uguale\nal mio...{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "2f4d063d",
+   "it": "Non mi convince\nper niente...{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "cd8dbf88",
+   "it": "Spec. Lv2_Minako risultato 1{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "338d7c28",
+   "it": "Ah, bello!\nPosso averlo?{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "64761eef",
+   "it": "...Come il mio.\nNo, grazie.{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "42ac76fc",
+   "it": "...Non è il mio\nstile, scusa.{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "5baf7532",
+   "it": "Speciale Lv2_Minako risultato 2{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "6ffb43b9",
+   "it": "Mi piace questo stile.\nPosso prenderlo?{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "64761eef",
+   "it": "...Uguale al mio.\nLascio stare.{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "2896dc14",
+   "it": "...Fammi vedere gli altri.{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "1c559c4d",
+   "it": "Speciale Lv2_Tomoyo risultato 1{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "1559ce54",
+   "it": "Questo è splendido!{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "ed033bf3",
+   "it": "Ce l'ho già.\nOggi passo.{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "ef4ffca7",
+   "it": "...Così così.\nOggi passo.{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "dc4fbb9a",
+   "it": "Speciale Lv2_Tomoyo risultato 2{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "b016c84b",
+   "it": "Questo è bello!{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "ed033bf3",
+   "it": "Ce l'ho già.\nOggi passo.{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "f8317e28",
+   "it": "...Mi sembra strano.{05}{05}{05}"
+  }
+ ]
+}

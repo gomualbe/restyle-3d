@@ -40,8 +40,7 @@ namespace {
 enum class UiAction {
     None,
     PickDump,
-    ChooseEnglish,
-    ChooseJapanese,
+    ConfirmLanguage,
     Cancel,
     Play,
     OpenSettings,
@@ -53,11 +52,14 @@ enum class UiAction {
     SkipMovies
 };
 
-// macOS: "xcode-select -p" fails until Apple's compiler tools are installed. Elsewhere the
-// shipped compiler is always there.
+// macOS: "xcode-select -p" fails until Apple's compiler tools are installed. Linux: 3dsrecomp uses
+// the system's cc, gcc or clang. On Windows the shipped compiler is always there.
 bool compiler_tools_present() {
 #ifdef __APPLE__
     return std::system("xcode-select -p >/dev/null 2>&1") == 0;
+#elif !defined(_WIN32)
+    return std::system("command -v cc >/dev/null 2>&1 || command -v gcc >/dev/null 2>&1 || "
+                       "command -v clang >/dev/null 2>&1") == 0;
 #else
     return true;
 #endif
@@ -97,6 +99,7 @@ struct App {
     bool proc_cancelled = false;      // cancel requested; its exit must not reach the wizard
     Command queued;                   // started once the previous child is gone
     GameLog game_log;                 // <data>/logs/game.log while the game runs
+    Language language = Language::English;  // the one picked in the language list
     Fonts fonts;
 };
 
@@ -157,7 +160,7 @@ void start_command(App& app, const Command& c) {
             if (old_path && *old_path) path += ";" + path_to_utf8(std::filesystem::path(old_path));
             started = app.proc->start(argv, {}, {{"PATH", path}});
 #else
-            started = app.proc->start(argv);  // macOS: Apple's clang from the Command Line Tools
+            started = app.proc->start(argv);  // the system's compiler (macOS: Apple's Command Line Tools)
 #endif
         } else {
             started = app.proc->start(argv);
@@ -236,11 +239,8 @@ void handle_action(App& app, UiAction a) {
             static const SDL_DialogFileFilter f[] = {{"Game dumps", "3ds;cci"}};
             SDL_ShowOpenFileDialog(on_dialog_result, dialog_userdata(a), app.win, f, 1, nullptr, false);
         } break;
-        case UiAction::ChooseEnglish:
-            start_command(app, app.wiz->on_language_choice(Language::English));
-            break;
-        case UiAction::ChooseJapanese:
-            start_command(app, app.wiz->on_language_choice(Language::Japanese));
+        case UiAction::ConfirmLanguage:
+            start_command(app, app.wiz->on_language_choice(app.language));
             break;
         case UiAction::Cancel:
             if (app.proc && app.proc->running()) {
@@ -331,7 +331,20 @@ UiAction draw_need_dump(const Wizard& w, const Fonts& f) {
     return act;
 }
 
-UiAction draw_choose_language(const Wizard& w, const Fonts& f) {
+// One entry per Language, in the enum's order.
+struct LanguageText {
+    const char* name;
+    const char* about;
+    const char* confirm;
+};
+constexpr LanguageText kLanguages[] = {
+    {"English", "The game's text in English, made from your own dump. Included, no download.", "Continue in English"},
+    {"Italiano", "I testi del gioco in italiano, creati dalla tua copia. Inclusi, niente da scaricare.",
+     "Continua in italiano"},
+    {"Japanese (original)", "The original game, as it is.", "Continue in Japanese"},
+};
+
+UiAction draw_choose_language(const Wizard& w, const Fonts& f, Language& language) {
     header(f, 2);
 
     UiAction act = UiAction::None;
@@ -340,15 +353,19 @@ UiAction draw_choose_language(const Wizard& w, const Fonts& f) {
 
         if (!w.rom().empty()) dim_wrapped(("Dump: " + path_to_utf8(w.rom())).c_str());
 
-        ImGui::TextUnformatted("English");
-        dim_wrapped("The game's text in English, made from your own dump. Included, no download.");
-        if (big_button("Play in English", -FLT_MIN)) act = UiAction::ChooseEnglish;
+        ImGui::SetNextItemWidth(-FLT_MIN);
+        if (ImGui::BeginCombo("##language", kLanguages[static_cast<int>(language)].name)) {
+            for (int i = 0; i < IM_ARRAYSIZE(kLanguages); ++i) {
+                const bool selected = i == static_cast<int>(language);
+                if (ImGui::Selectable(kLanguages[i].name, selected)) language = static_cast<Language>(i);
+                if (selected) ImGui::SetItemDefaultFocus();
+            }
+            ImGui::EndCombo();
+        }
 
-        ImGui::Separator();
-
-        ImGui::TextUnformatted("Japanese");
-        dim_wrapped("The original game, as it is.");
-        if (soft_button("Play in Japanese", -FLT_MIN)) act = UiAction::ChooseJapanese;
+        const LanguageText& text = kLanguages[static_cast<int>(language)];
+        dim_wrapped(text.about);
+        if (big_button(text.confirm, -FLT_MIN)) act = UiAction::ConfirmLanguage;
 
         error_text(w.error());
     }
@@ -401,9 +418,10 @@ UiAction draw_home(const Wizard& w, const Fonts& f) {
     if (begin_card("home", kCardWidth)) {
         draw_title(f, "Ready to play");
 
-        dim_wrapped(const_cast<Wizard&>(w).config().game.variant == GameVariant::En
-                        ? "English translation installed. Runs with the Zakuro emulator."
-                        : "Japanese original. Runs with the Zakuro emulator.");
+        const GameVariant variant = const_cast<Wizard&>(w).config().game.variant;
+        dim_wrapped(variant == GameVariant::En   ? "English translation installed. Runs with the Zakuro emulator."
+                    : variant == GameVariant::It ? "Traduzione italiana installata. Usa l'emulatore Zakuro."
+                                                 : "Japanese original. Runs with the Zakuro emulator.");
 
         if (big_button("Play", -FLT_MIN)) act = UiAction::Play;
 
@@ -453,11 +471,18 @@ UiAction draw_need_compiler(const Fonts& f) {
 
     UiAction act = UiAction::None;
     if (begin_card("cc", kCardWidth)) {
+#ifdef __APPLE__
         draw_title(f, "Smooth movies need Apple's compiler tools");
         dim_wrapped("FabStyle builds the smooth movies once, on your Mac. That needs Apple's "
                     "free compiler tools. Install them, then press Check again. Or skip: the "
                     "game runs anyway, with slower movies.");
         if (big_button("Install compiler tools", -FLT_MIN)) act = UiAction::InstallCompiler;
+#else
+        draw_title(f, "Smooth movies need a C compiler");
+        dim_wrapped("FabStyle builds the smooth movies once, on your computer. That needs gcc or clang: "
+                    "install one with your package manager (Debian and Ubuntu: sudo apt install gcc), then "
+                    "press Check again. Or skip: the game runs anyway, with slower movies.");
+#endif
         if (soft_button("Check again", -FLT_MIN)) act = UiAction::CheckCompiler;
         if (soft_button("Skip", -FLT_MIN)) act = UiAction::SkipMovies;
     }
@@ -471,7 +496,7 @@ UiAction draw_screen(App& app) {
         return draw_progress(*app.wiz, app.fonts);
     switch (app.wiz->state()) {
         case LauncherState::NeedDump:    return draw_need_dump(*app.wiz, app.fonts);
-        case LauncherState::ChooseLanguage: return draw_choose_language(*app.wiz, app.fonts);
+        case LauncherState::ChooseLanguage: return draw_choose_language(*app.wiz, app.fonts, app.language);
         case LauncherState::Preparing:   return draw_progress(*app.wiz, app.fonts);
         case LauncherState::Ready:       return draw_home(*app.wiz, app.fonts);
         case LauncherState::Running:     return draw_running(app.fonts);
@@ -510,17 +535,22 @@ int main(int argc, char** argv) {
     app->paths.python = path_arg("--python", exe_dir / "python" / "bin" / "python3");
     app->paths.zakuro = path_arg("--zakuro", exe_dir / "zakuro" / "Zakuro.app" / "Contents" / "MacOS" / "zakuro");
     app->paths.recomp = path_arg("--recomp", exe_dir / "recomp" / "3dsrecomp");
-#else
+#elif defined(_WIN32)
     app->paths.python = path_arg("--python", exe_dir / "python" / "python.exe");
     app->paths.zakuro = path_arg("--zakuro", exe_dir / "zakuro" / "zakuro.exe");
+    app->paths.recomp = path_arg("--recomp", exe_dir / "recomp" / "3dsrecomp.exe");
+#else
+    app->paths.python = path_arg("--python", exe_dir / "python" / "bin" / "python3");
+    app->paths.zakuro = path_arg("--zakuro", exe_dir / "zakuro" / "zakuro");
+    app->paths.recomp = path_arg("--recomp", exe_dir / "recomp" / "3dsrecomp");
 #endif
     app->paths.data = dirs.root;
-#ifndef __APPLE__
-    app->paths.recomp = path_arg("--recomp", exe_dir / "recomp" / "3dsrecomp.exe");
-#endif
     app->paths.cc_bin = path_arg("--cc-bin", exe_dir / "recomp" / "llvm-mingw" / "bin");
     app->config_file = dirs.config_file;
     app->notices_dir = exe_dir;
+    app->language = cfg.game.variant == fab::GameVariant::Jp   ? fab::Language::Japanese
+                    : cfg.game.variant == fab::GameVariant::It ? fab::Language::Italian
+                                                               : fab::Language::English;
     app->wiz = std::make_unique<fab::Wizard>(cfg, dirs);
     {
         std::error_code ec;

@@ -1,0 +1,1270 @@
+{
+ "file": "msgsec116.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "834f0335",
+   "it": "Ehi, oggi fammi\nfare un giro nell'{1B}C9Accademia{1B}C1{1B}h0001?\nVa bene?{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "bdd205b7",
+   "it": "Che campus bellissimo!\nÈ qui che studi\nper il Premio.{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "ea792ed2",
+   "it": "Vai anche a scuola tu?{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "96306749",
+   "it": "Sì, vado a una scuola\ninternazionale.{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "a8c266d2",
+   "it": "Sono un ragazzo normale,\ncon verifiche e compiti.{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "7fb0c864",
+   "it": "L'autunno mi carica.\nHo bei voti.{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "23b59be7",
+   "it": "In classe che posto?{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "78f64d40",
+   "it": "Indovina!{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "91dd29e9",
+   "it": "Primo?{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "e6ac4057",
+   "it": "Sì, esatto!{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "09b8d731",
+   "it": "Secondo?{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "0e6080cc",
+   "it": "Sbagliato.{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "d8bbdbef",
+   "it": "Quinto?{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "0e6080cc",
+   "it": "Sbagliato.{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "a75e91f5",
+   "it": "Occupato ma bravo!{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "55ac4bab",
+   "it": "Merci.\nMi fa piacere\nche tu lo dica.{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "297d6eac",
+   "it": "Sì. L'Accademia è\ndivertente.{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "da032d5a",
+   "it": "Forte, studiare cose\ndi moda.{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "7271266f",
+   "it": "Vorrei studiare con te,\ncalpestando le foglie secche.{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "1a3a7ea6",
+   "it": "Prendiamo un tè in un posto\ntranquillo? In un appuntamento\nconta l'atmosfera, no?{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "02509b19",
+   "it": "A volte qui incontro\ncelebrità. Come la modella\nNozomi o l'artista Mayu.{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "1d226295",
+   "it": "Esci spesso con modelle\ne attrici, Yves?{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "cfc3ce19",
+   "it": "Fufù, gelosa?\nMi fa piacere.{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "ba749dad",
+   "it": "...Ma vederle\nè solo per lavoro.{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "7ef81a31",
+   "it": "In privato vedo solo\nte, sorellona.{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "04fac8c8",
+   "it": "Raccontami del tuo lavoro.{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "5caf3fdb",
+   "it": "Ho avuto più lavori di recita\nultimamente. Adoro l'aria tesa\ndelle prove invernali...{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "7e4cc755",
+   "it": "Sorellona, quando fu\nil tuo primo amore?{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "51ec6db0",
+   "it": "Non sapevo\nche dire...{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "0d84dbab",
+   "it": "Dai, raccontami.\nIo ti dico il mio.{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "44e3a4db",
+   "it": "Com'era il tuo primo amore?{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "9513fd53",
+   "it": "Un amico più grande?{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "f0d02375",
+   "it": "...Eh, sembra così vero.\nSentirlo è un colpo.{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "80af6b6f",
+   "it": "Il primo sei tu.{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "9718340c",
+   "it": "Per questo vorrei averti\nincontrata prima. Tutto qui.{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "edd68219",
+   "it": "Amare qualcuno\nè dolceamaro.{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "355cde32",
+   "it": "Non ancora...{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "9832689e",
+   "it": "Sul serio?\nNon mentire.{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "71280913",
+   "it": "Il mio primo amore sei tu,\nma tu avrai visto altre\npersone meravigliose.{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "7ea3662f",
+   "it": "Mi stringe il cuore.\nAmare è dolceamaro.{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "b989d5b8",
+   "it": "Yves si è appoggiato a me.{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "b1fafa1e",
+   "it": "Ehi, fammi viziarti\nun po' oggi? Restiamo\ncosì ancora un po'...{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "b89160ef",
+   "it": "Bella uscita\ncon Yves!{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "f3632770",
+   "it": "Ehi, cosa vorresti di più\nin questo momento?{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "881cd025",
+   "it": "Vestiti, scarpe?{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "916ebdaf",
+   "it": "Eh?\nQuelle cose le puoi trovare\nda sola, no?{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "84208c2c",
+   "it": "Dev'essere qualcosa che\nposso darti subito!{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "5aa5c360",
+   "it": "Tipo un mio bacio.{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "6eb3f47a",
+   "it": "Il tempo con Yves?{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "752dbca2",
+   "it": "Sorellona...\nWow, che emozione!\nAllora...{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "fc9f3d81",
+   "it": "Così Yves mi ha\nbaciata sulla\nmano.{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "31026eac",
+   "it": "Un bacio come regalo,\nsubito? Che ne dici?{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "8ef56e83",
+   "it": "Con Yves, dolci\nmomenti da\ninnamorati.{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "b5f68ea4",
+   "it": "Nelle pause mi\nallungo e mi\nrilasso.{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "c884f219",
+   "it": "Non passeggi?{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "493aaaa2",
+   "it": "In questa città ci sono\nmolte belle strade per camminare.{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "b39846d4",
+   "it": "Con te camminerei\nall'infinito.{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "8930759a",
+   "it": "Che fai in camera?{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "7013f165",
+   "it": "Beh, suono il\npiano e leggo dei\nlibri.{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "0d8a8fca",
+   "it": "Navigo molto sul web,\nma soprattutto gioco.{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "653bf461",
+   "it": "Bella chiacchierata con Yves.{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "b0b206c7",
+   "it": "Ah, dopo ho un servizio\nper una rivista, vero?{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "673b45e4",
+   "it": "È per la copertina\ndi FOGUE, pare...{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "27a79c65",
+   "it": "Wow! La compro!{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "ccc2d613",
+   "it": "Vuoi che te ne mandi uno?\nSe devi guardarlo,\nci vorrà la foto migliore.{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "758627f7",
+   "it": "Ti emozioni sul set?{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "8b338a66",
+   "it": "Sì. Faccio il\nmodello da quando\nero piccolo, però...{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "e4050287",
+   "it": "Eppure davanti\nall'obiettivo mi sento teso.{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "dc8e048b",
+   "it": "Anche in posa non\nposso distrarmi,\nfino alle dita.{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "653bf461",
+   "it": "Ho parlato con Yves.{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "9a755c1b",
+   "it": "L'ultima volta mi ha\nfotografato una donna.\nToshiko... mi pare?{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "0f111c5f",
+   "it": "Brava, crea l'atmosfera,\nmi ha preso moltissimo,\ne tutto è filato liscio.{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "4201b04a",
+   "it": "Yves, a te piacciono\nle donne che lavorano?{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "94e085c5",
+   "it": "Sorellona, sei forse\ngelosa? Mi fa\npiacere...{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "ae178a40",
+   "it": "Va tutto bene.\nToshiko ha 60 anni,\ne ha figli e nipoti.{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "660749fc",
+   "it": "Oh, che bello.\nChe persona\nstraordinaria!{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "a29ac1df",
+   "it": "Lo stesso vale\nper te,\nsorellona.{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "46a72897",
+   "it": "Sei studentessa e già\nhai successo nel lavoro.\nSei davvero brava.{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "653bf461",
+   "it": "Bella chiacchierata con Yves.{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "98ee2038",
+   "it": "Avevo il raffreddore, sono\nandato alla {1B}C9Clinica Hori{1B}C1{1B}h0127.\nChe bel giardino interno.{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "86cb1290",
+   "it": "Stai meglio?{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "ba776a81",
+   "it": "Grazie per esserti preoccupata, sei\ndolce.{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "99adcda9",
+   "it": "Sì, la medicina che mi\nha dato il dottor Akira\nmi ha rimesso in sesto.{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "f133abe2",
+   "it": "C'era folla, ma mi hanno\ntrattato da {1B}C9VIP{1B}C1{1B}h0168: stanza\nprivata e visita immediata.{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "da774f8c",
+   "it": "Mi hanno curato bene.{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "d9f94dba",
+   "it": "Il dottor Akira come sta?{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "d9ae83ec",
+   "it": "Ti interessa, sorellona?{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "888efe48",
+   "it": "È bravo, piace ai\npazienti e poi è un\nuomo maturo...{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "49abede5",
+   "it": "Argh...\nCome rivale è\ntroppo forte!{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "c59a2894",
+   "it": "Ma non mi arrendo.\nTi piacciono più giovani, no?{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "0f8e51c6",
+   "it": "Mi sono divertita con Yves.{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "e714799d",
+   "it": "Ogni anno controllo i negozi\nvincitori del {1B}C9Business\nAward{1B}C1{1B}h0002.{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "6af6b991",
+   "it": "Sono anche modello, faccio\nparte del mondo della\nmoda.{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "ac58e42e",
+   "it": "Soprattutto, voglio che tu\nvinca il Premio Platino.{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "4dde8af5",
+   "it": "Vincerò il Platino!{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "326b80da",
+   "it": "Se è il tuo sogno,\nanch'io voglio aiutarti.\nTu ce la farai di sicuro!{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "b2043a9c",
+   "it": "Studio ogni giorno\nper vincere il\nPremio.{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "6f59dd6c",
+   "it": "Devo avere bei voti\nall'{1B}C9Accademia{1B}C1{1B}h0001\ne ho anche da lavorare.{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "7ac33a29",
+   "it": "Migliorarsi è dura, ma le donne\nche si impegnano sono\nle migliori. Sei fantastica!{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "06dc70e7",
+   "it": "Incoraggiata da Yves,\nche momento dolce.{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "7a5eba7d",
+   "it": "Ah, sai se qui vicino\nvendono cartoline?{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "12322baf",
+   "it": "Raccolgo belle\ncartoline.{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "bdb4d819",
+   "it": "Per qualcuno?{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "ec5e7e2e",
+   "it": "Sì, alla famiglia\nin Francia.{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "ce21702d",
+   "it": "Scrivo solo piccole novità\nquotidiane, ma...{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "839f4d11",
+   "it": "Una cartolina fa\npiacere, no?{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "c6bd78cb",
+   "it": "Le collezioni?{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "85a0d06b",
+   "it": "No.\nLe compro da mandare alla\nmia famiglia in Francia.{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "475c2e0b",
+   "it": "Scrivo solo piccole novità\nquotidiane, ma...{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "68551fe7",
+   "it": "Ogni cartolina fa\nfelici, vero?{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "652fa268",
+   "it": "Ho ascoltato Yves\ne mi sono riposata.{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "47f4e07b",
+   "it": "Ah, dopo... devo\ncontrollare il programma\ndegli spettacoli.{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "fce4b463",
+   "it": "Uno lo volevo vedere.{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "dedeb8e5",
+   "it": "Vai spesso a teatro?{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "95f66f30",
+   "it": "Sì. Il palcoscenico è\nsemplicemente\nbellissimo.{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "34a585ee",
+   "it": "I miei mi portavano spesso a\nvederli, e io ero sempre\nincantata...{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "2e0e919d",
+   "it": "Che spettacolo vuoi?{05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "548b4242",
+   "it": "Una nuova opera al City Hall, una\nraccolta di corti, dicono che le\nscenografie sono splendide.{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "ea8581ff",
+   "it": "Il teatro ti trascina via...{05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "652fa268",
+   "it": "Ho ascoltato Yves\ne mi sono riposata.{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "da64d365",
+   "it": "Hai fratelli?{05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "f838b1cc",
+   "it": "Che sorella ho!{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "473128ea",
+   "it": "Oh, dev'essere un bel legame!\nTua sorella dev'essere\nmeravigliosa.{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "6f8e199f",
+   "it": "Sì, però... si è\ntrasferita in America.{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "bcd8c089",
+   "it": "Capisco... Anche noi\nsiamo lontani.{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "8871279c",
+   "it": "Ho un fratello. Per il\nlavoro di papà, da bambini\nsiamo venuti in Giappone...{05}{05}{05}"
+  },
+  {
+   "i": 126,
+   "src": "8c6322ce",
+   "it": "Ma ora mio fratello è in\nFrancia per lavoro.{05}{05}{05}"
+  },
+  {
+   "i": 127,
+   "src": "9e15ba7a",
+   "it": "Ma non mi sento solo,\nperché ho te.{05}{05}{05}"
+  },
+  {
+   "i": 128,
+   "src": "4aa03755",
+   "it": "Ho parlato con Yves\ne mi sono rilassata.{05}{05}{05}"
+  },
+  {
+   "i": 129,
+   "src": "891b867a",
+   "it": "Eh... Non sarà\nmica Yves?{05}{05}{05}"
+  },
+  {
+   "i": 131,
+   "src": "b12cbe73",
+   "it": "Andiamo in un altro posto?\nSe facciamo baccano\nqui, sarebbe un guaio.{05}{05}{05}"
+  },
+  {
+   "i": 132,
+   "src": "a77180af",
+   "it": "Ci siamo nascosti\nfinché le donne non\nse ne sono andate.{05}{05}{05}"
+  },
+  {
+   "i": 133,
+   "src": "217c6b50",
+   "it": "Le sfilate però sono\nspeciali. Sono il meglio\ndel fare il modello.{05}{05}{05}"
+  },
+  {
+   "i": 134,
+   "src": "e15bf168",
+   "it": "Vuoi venire a vedere\nla mia sfilata?{05}{05}{05}"
+  },
+  {
+   "i": 135,
+   "src": "6bb91bf6",
+   "it": "Sorellona, hai un\n{1B}C9blog{1B}C1{1B}h0251 o roba simile?{05}{05}{05}"
+  },
+  {
+   "i": 136,
+   "src": "9b34d0e8",
+   "it": "Sui siti dei fan dicono che\ndovrei aprire un {1B}C9blog{1B}C1{1B}h0251,\nma non so bene cosa fare...{05}{05}{05}"
+  },
+  {
+   "i": 137,
+   "src": "98178d33",
+   "it": "Siamo nello stesso mondo\ndella moda, raccontami\ndel tuo negozio.{05}{05}{05}"
+  },
+  {
+   "i": 138,
+   "src": "40c8e2bd",
+   "it": "Mi sono divertita\ncon Yves.{05}{05}{05}"
+  },
+  {
+   "i": 139,
+   "src": "b51d1bf8",
+   "it": "Nelle interviste mi\nchiedono spesso il\nmio tipo ideale.{05}{05}{05}"
+  },
+  {
+   "i": 140,
+   "src": "60b9a7cb",
+   "it": "Per ora rispondo:\n\"Una persona più\ngrande e dolce.\"{05}{05}{05}"
+  },
+  {
+   "i": 141,
+   "src": "d2144958",
+   "it": "Troppo sincero?{05}{05}{05}"
+  },
+  {
+   "i": 142,
+   "src": "603c9af8",
+   "it": "Ah, vero, devo fare i\ncompiti di matematica...{05}{05}{05}"
+  },
+  {
+   "i": 143,
+   "src": "7afe26be",
+   "it": "Vederti mi fa pensare\nche anch'io dovrei\nconciliare lo studio.{05}{05}{05}"
+  },
+  {
+   "i": 144,
+   "src": "dfffed51",
+   "it": "Anche io!{05}{05}{05}"
+  },
+  {
+   "i": 145,
+   "src": "515ec6c8",
+   "it": "Mangio spesso fuori, e\ncerco sempre posti buoni\ne sani.{05}{05}{05}"
+  },
+  {
+   "i": 146,
+   "src": "d46e02e0",
+   "it": "Vuoi venire con me\noggi?{05}{05}{05}"
+  },
+  {
+   "i": 147,
+   "src": "173e3414",
+   "it": "Per recitare bene,\ndevi ascoltare tante voci...{05}{05}{05}"
+  },
+  {
+   "i": 148,
+   "src": "8f881130",
+   "it": "La mia prof. dice di\naprire la mente.{05}{05}{05}"
+  },
+  {
+   "i": 149,
+   "src": "374107b8",
+   "it": "Ehi, com'è avere\nun negozio? Raccontami\ndel tuo lavoro.{05}{05}{05}"
+  },
+  {
+   "i": 150,
+   "src": "7d912502",
+   "it": "Ho passato momenti\nsereni con Yves.{05}{05}{05}"
+  },
+  {
+   "i": 151,
+   "src": "92f4e0c5",
+   "it": "Ci vediamo.{05}{05}{05}"
+  },
+  {
+   "i": 152,
+   "src": "295f531a",
+   "it": "Arrivederci.{05}{05}{05}"
+  },
+  {
+   "i": 153,
+   "src": "ada36bfc",
+   "it": "Oh, è ora.\nA presto!{05}{05}{05}"
+  },
+  {
+   "i": 154,
+   "src": "93219539",
+   "it": "Torno a casa.\nAlla prossima.{05}{05}{05}"
+  },
+  {
+   "i": 155,
+   "src": "4c347183",
+   "it": "{1B}C9Avian{1B}C1{1B}h0126!\nA dopo, sorellona!{05}{05}{05}"
+  },
+  {
+   "i": 156,
+   "src": "3c316705",
+   "it": "È stato bello.\nCi rivediamo?{05}{05}{05}"
+  },
+  {
+   "i": 157,
+   "src": "7e46ea76",
+   "it": "Bene, sorellona,\nalla prossima.{05}{05}{05}"
+  },
+  {
+   "i": 158,
+   "src": "e72b14a8",
+   "it": "Continuiamo poi...\nTi aspetto.{05}{05}{05}"
+  },
+  {
+   "i": 159,
+   "src": "e3f26904",
+   "it": "È già tardi...\nTi accompagno a casa?{05}{05}{05}"
+  },
+  {
+   "i": 160,
+   "src": "5480814f",
+   "it": "Il tempo vola quando sono\ncon te... Peccato, ma\ndobbiamo tornare a casa.{05}{05}{05}"
+  },
+  {
+   "i": 161,
+   "src": "1d614aad",
+   "it": "Già te ne vai?\nTi accompagno.{05}{05}{05}"
+  },
+  {
+   "i": 162,
+   "src": "14ca5f4b",
+   "it": "Ora vado... Vorrei\nparlare, ma pazienza.{05}{05}{05}"
+  },
+  {
+   "i": 163,
+   "src": "b615e41b",
+   "it": "Oh no, i bei momenti\nvolano sempre.\nCi rivediamo presto?{05}{05}{05}"
+  },
+  {
+   "i": 164,
+   "src": "ae066573",
+   "it": "È ora di salutarci\nper oggi... Ti accompagno.\nNon voglio lasciarti la mano.{05}{05}{05}"
+  },
+  {
+   "i": 165,
+   "src": "c7a06501",
+   "it": "Di già? È troppo presto...\nNon vedo l'ora di rivederti.\n...Ti accompagno a casa.{05}{05}{05}"
+  },
+  {
+   "i": 166,
+   "src": "178e11ad",
+   "it": "Devo andare, ma non\nvoglio lasciarti.{05}{05}{05}"
+  },
+  {
+   "i": 167,
+   "src": "2f351639",
+   "it": "Ho chiamato Rick\nal telefono.{05}{05}{05}"
+  },
+  {
+   "i": 168,
+   "src": "0652b2ed",
+   "it": "Ehi, %s.\nChe bello il tuo invito.\nArrivo, aspettami.{05}{05}{05}"
+  },
+  {
+   "i": 169,
+   "src": "c3957a07",
+   "it": "Ciao, %s.\nPensi davvero che rifiuterei\nun appuntamento con te?{05}{05}{05}"
+  },
+  {
+   "i": 170,
+   "src": "af5fc59b",
+   "it": "Al parco,\nallora. Grazie!{05}{05}{05}"
+  },
+  {
+   "i": 171,
+   "src": "8f517964",
+   "it": "Ciao, %s, come stai?\nBene. Stavo per chiamarti,\nvoglio vederti.{05}{05}{05}"
+  },
+  {
+   "i": 172,
+   "src": "de94145f",
+   "it": "Al parco, eh.\nNon vedo l'ora.{05}{05}{05}"
+  },
+  {
+   "i": 173,
+   "src": "ff4472c5",
+   "it": "Ehi, ciao! Che bello ricevere una\ntua chiamata. Oggi sono fortunato.{05}{05}{05}"
+  },
+  {
+   "i": 174,
+   "src": "fa473194",
+   "it": "Il parco... arrivo subito.\nNon farti abbordare\nda tipi strani, okay?{05}{05}{05}"
+  },
+  {
+   "i": 175,
+   "src": "92fbdbef",
+   "it": "È venuto Rick da me.{05}{05}{05}"
+  },
+  {
+   "i": 176,
+   "src": "7e6a215a",
+   "it": "È arrivato Rick!{05}{05}{05}"
+  },
+  {
+   "i": 177,
+   "src": "db639a9a",
+   "it": "Ehi, %s.\nBel tempo.{05}{05}{05}"
+  },
+  {
+   "i": 178,
+   "src": "e4d0624f",
+   "it": "%s,\naspetti molto?{05}{05}{05}"
+  },
+  {
+   "i": 179,
+   "src": "93b40445",
+   "it": "Come stai, %s?{05}{05}{05}"
+  },
+  {
+   "i": 180,
+   "src": "e07399f1",
+   "it": "Ehi, %s. Sono\ncosì felice.{05}{05}{05}"
+  },
+  {
+   "i": 181,
+   "src": "78f9e7c6",
+   "it": "%s, ciao.\nTi vedo bene.{05}{05}{05}"
+  },
+  {
+   "i": 182,
+   "src": "4c7a9f5c",
+   "it": "%s!\nSei splendida anche oggi.{05}{05}{05}"
+  },
+  {
+   "i": 183,
+   "src": "bb96374a",
+   "it": "Che bel\noutfit.{05}{05}{05}"
+  },
+  {
+   "i": 184,
+   "src": "26255448",
+   "it": "Mi piace quel genere\ndi outfit. Ti dona.{05}{05}{05}"
+  },
+  {
+   "i": 185,
+   "src": "e2979892",
+   "it": "Oh, che stile! Per una\n{1B}C9Titolare{1B}C1{1B}h0005 famosa come te\nè naturale, no?{05}{05}{05}"
+  },
+  {
+   "i": 186,
+   "src": "7abb728d",
+   "it": "Questo stile è fantastico!\nGuarda, tutti si\nvoltano a guardarti.{05}{05}{05}"
+  },
+  {
+   "i": 187,
+   "src": "9132a935",
+   "it": "Sei bellissima...\nMi innamoro di te di nuovo.{05}{05}{05}"
+  },
+  {
+   "i": 188,
+   "src": "580dd4b3",
+   "it": "Carisma +2!{05}{05}{05}"
+  },
+  {
+   "i": 189,
+   "src": "27aefd92",
+   "it": "È il trend di\nquest'anno? La vedo\nspesso!{05}{05}{05}"
+  },
+  {
+   "i": 190,
+   "src": "0e3999e2",
+   "it": "Carisma +1!{05}{05}{05}"
+  },
+  {
+   "i": 191,
+   "src": "3ed3672d",
+   "it": "Ideale in primavera,\ne ti sta bene.{05}{05}{05}"
+  },
+  {
+   "i": 192,
+   "src": "55af8d6c",
+   "it": "Sempre alla moda!\nUn bellissimo look primaverile.{05}{05}{05}"
+  },
+  {
+   "i": 193,
+   "src": "070d943c",
+   "it": "Sei splendida oggi.\nLa primavera\nti dona!{05}{05}{05}"
+  },
+  {
+   "i": 194,
+   "src": "41eeee18",
+   "it": "Oh...\nLook da primavera.{05}{05}{05}"
+  },
+  {
+   "i": 195,
+   "src": "3224fc8a",
+   "it": "Moda che sa di primavera,\nti sta davvero bene.{05}{05}{05}"
+  },
+  {
+   "i": 196,
+   "src": "c8cf2d63",
+   "it": "Look da primavera,\nti sta benissimo.{05}{05}{05}"
+  },
+  {
+   "i": 197,
+   "src": "0e3999e2",
+   "it": "Carisma +1!{05}{05}{05}"
+  },
+  {
+   "i": 198,
+   "src": "3e62e1fc",
+   "it": "Perfetto per l'estate,\nti sta davvero bene.{05}{05}{05}"
+  },
+  {
+   "i": 199,
+   "src": "dd6b4dcf",
+   "it": "Molto chic, come sempre!\nUn bellissimo look estivo.{05}{05}{05}"
+  },
+  {
+   "i": 200,
+   "src": "f68f5e72",
+   "it": "Sei splendida anche\noggi. Quell'abito\nestivo ti sta bene!{05}{05}{05}"
+  },
+  {
+   "i": 201,
+   "src": "85d94358",
+   "it": "Oh...\nLook estivo.{05}{05}{05}"
+  },
+  {
+   "i": 202,
+   "src": "b8f88869",
+   "it": "Una moda che sa di estate,\nti sta davvero bene.{05}{05}{05}"
+  },
+  {
+   "i": 203,
+   "src": "c2e1fa8e",
+   "it": "Uno stile estivo,\nti sta davvero bene.{05}{05}{05}"
+  },
+  {
+   "i": 204,
+   "src": "0e3999e2",
+   "it": "Carisma +1!{05}{05}{05}"
+  },
+  {
+   "i": 205,
+   "src": "3d5af5b8",
+   "it": "Perfetto per\nl'autunno, ti dona.{05}{05}{05}"
+  },
+  {
+   "i": 206,
+   "src": "1b485e7c",
+   "it": "Che stile, come sempre!\nUn bel look autunnale.{05}{05}{05}"
+  },
+  {
+   "i": 207,
+   "src": "3d2c6c15",
+   "it": "Anche oggi sei\nsplendida. L'autunno\nti dona.{05}{05}{05}"
+  },
+  {
+   "i": 208,
+   "src": "a61f4f56",
+   "it": "Oh...\nLook autunnale.{05}{05}{05}"
+  },
+  {
+   "i": 209,
+   "src": "c863fa2a",
+   "it": "Una moda che sa di autunno,\nti sta davvero bene.{05}{05}{05}"
+  },
+  {
+   "i": 210,
+   "src": "3d6056c1",
+   "it": "Un look autunnale,\nti sta davvero bene.{05}{05}{05}"
+  },
+  {
+   "i": 211,
+   "src": "0e3999e2",
+   "it": "Carisma +1!{05}{05}{05}"
+  },
+  {
+   "i": 212,
+   "src": "1791c130",
+   "it": "Perfetto per\nl'inverno, ti dona.{05}{05}{05}"
+  },
+  {
+   "i": 213,
+   "src": "ba9d6893",
+   "it": "Che stile, come sempre!\nUn bel look invernale.{05}{05}{05}"
+  },
+  {
+   "i": 214,
+   "src": "69952b1f",
+   "it": "Anche oggi sei\nsplendida. L'inverno\nti dona.{05}{05}{05}"
+  },
+  {
+   "i": 215,
+   "src": "4e739d89",
+   "it": "Oh...\nLook invernale.{05}{05}{05}"
+  },
+  {
+   "i": 216,
+   "src": "1e6fec08",
+   "it": "Un look da inverno,\nti sta davvero bene.{05}{05}{05}"
+  },
+  {
+   "i": 217,
+   "src": "6da51655",
+   "it": "Uno stile invernale,\nti sta benissimo.{05}{05}{05}"
+  },
+  {
+   "i": 218,
+   "src": "0e3999e2",
+   "it": "Carisma +1!{05}{05}{05}"
+  },
+  {
+   "i": 219,
+   "src": "76db874f",
+   "it": "%s, sei sempre\nalla moda, sai.{05}{05}{05}"
+  },
+  {
+   "i": 220,
+   "src": "c99df4e7",
+   "it": "Ci sono un mucchio\ndi vestiti che ti\nstarebbero bene.{05}{05}{05}"
+  },
+  {
+   "i": 221,
+   "src": "29230974",
+   "it": "Ti piacciono i\nvestiti? Allora\nne metto uno.{05}{05}{05}"
+  },
+  {
+   "i": 222,
+   "src": "c528e7b7",
+   "it": "Haha.\nNon vedo l'ora\ndi rivederti.{05}{05}{05}"
+  },
+  {
+   "i": 223,
+   "src": "91f03975",
+   "it": "Vestiti adatti a me.{05}{05}{05}"
+  },
+  {
+   "i": 224,
+   "src": "d339cea5",
+   "it": "Capisco...\nHai già deciso il tuo\nstile personale.{05}{05}{05}"
+  },
+  {
+   "i": 225,
+   "src": "ff6e01f3",
+   "it": "Ho avuto info sullo stile\ndi Rick. Dati uomini\naggiornati.{05}{05}{05}"
+  },
+  {
+   "i": 226,
+   "src": "5d584ffa",
+   "it": "A proposito, nella mia\nrubrica posso parlare\ndel tuo negozio?{05}{05}{05}"
+  },
+  {
+   "i": 227,
+   "src": "18c1fd39",
+   "it": "Sì, volentieri.{05}{05}{05}"
+  },
+  {
+   "i": 228,
+   "src": "addb1c1f",
+   "it": "Certo, allora ti\nintervisto subito?{05}{05}{05}"
+  },
+  {
+   "i": 229,
+   "src": "c3734919",
+   "it": "Su cosa scrivi nella rubrica?{05}{05}{05}"
+  },
+  {
+   "i": 230,
+   "src": "7cb8f43d",
+   "it": "Una rubrica sulle donne che\nlavorano. Farà bene al negozio.{05}{05}{05}"
+  },
+  {
+   "i": 231,
+   "src": "6f7aefde",
+   "it": "Tu mi dai ottimi\nspunti. Due piccioni\ncon una fava...{05}{05}{05}"
+  },
+  {
+   "i": 232,
+   "src": "b94c6bd8",
+   "it": "Intervistata da Rick.{05}{05}{05}"
+  },
+  {
+   "i": 233,
+   "src": "3aeeaed7",
+   "it": "Intelligenza +10!{05}{05}{05}"
+  },
+  {
+   "i": 234,
+   "src": "fe85dedb",
+   "it": "Ho scritto di te nella\nrubrica e ha avuto un\nottimo riscontro.{05}{05}{05}"
+  },
+  {
+   "i": 235,
+   "src": "c47fb702",
+   "it": "Scrivo ancora di te?{05}{05}{05}"
+  },
+  {
+   "i": 236,
+   "src": "18c1fd39",
+   "it": "Per favore, sì!{05}{05}{05}"
+  },
+  {
+   "i": 237,
+   "src": "26497183",
+   "it": "Sì. Se penso di poterti\naiutare, le parole\nvengono fuori da sole.{05}{05}{05}"
+  },
+  {
+   "i": 238,
+   "src": "5da51d35",
+   "it": "Vedrai.{05}{05}{05}"
+  },
+  {
+   "i": 239,
+   "src": "9bebd09b",
+   "it": "Meglio di no.{05}{05}{05}"
+  },
+  {
+   "i": 240,
+   "src": "e6f3e577",
+   "it": "Capisco... Allora il\nmese prossimo cambierò\nargomento.{05}{05}{05}"
+  },
+  {
+   "i": 241,
+   "src": "fb455db9",
+   "it": "Cosa potrebbe andare?{05}{05}{05}"
+  },
+  {
+   "i": 242,
+   "src": "b94c6bd8",
+   "it": "Intervistata da Rick.{05}{05}{05}"
+  },
+  {
+   "i": 243,
+   "src": "3aeeaed7",
+   "it": "Intelligenza +10!{05}{05}{05}"
+  },
+  {
+   "i": 244,
+   "src": "85e1ddfc",
+   "it": "\"La dea della vittoria che guiderà\nil futuro di {1B}C9Harbor City{1B}C1{1B}h0273...\"{05}{05}{05}"
+  },
+  {
+   "i": 245,
+   "src": "dcd81c24",
+   "it": "No, pensavo a un\ntitolo per l'articolo.{05}{05}{05}"
+  },
+  {
+   "i": 246,
+   "src": "fbbcd454",
+   "it": "Voglio scrivere di nuovo\ndi te sulla rivista.{05}{05}{05}"
+  },
+  {
+   "i": 247,
+   "src": "1194d2af",
+   "it": "Conto su di te.{05}{05}{05}"
+  },
+  {
+   "i": 248,
+   "src": "dabdbd34",
+   "it": "Mi aiuti molto.\nQuando ti vedo, mi\nvien voglia di farlo.{05}{05}{05}"
+  },
+  {
+   "i": 249,
+   "src": "ba4874c6",
+   "it": "Perché il tuo approccio\nal lavoro è davvero ammirevole.{05}{05}{05}"
+  },
+  {
+   "i": 250,
+   "src": "efe52ac7",
+   "it": "Va bene\ncosì,\ngrazie.{05}{05}{05}"
+  },
+  {
+   "i": 251,
+   "src": "6baedd9b",
+   "it": "No? Essere al centro\ndell'attenzione ti dà\nfastidio? Scusa.{05}{05}{05}"
+  },
+  {
+   "i": 252,
+   "src": "b94c6bd8",
+   "it": "Intervistata da Rick.{05}{05}{05}"
+  },
+  {
+   "i": 253,
+   "src": "3aeeaed7",
+   "it": "Intelligenza +10!{05}{05}{05}"
+  }
+ ]
+}

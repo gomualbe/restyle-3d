@@ -1,0 +1,2065 @@
+{
+ "file": "msgsec025.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "4d759fce",
+   "it": "Qual è un buon esempio\ndi capo stagionale?{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "7477a492",
+   "it": "Berretto di lana{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "5e09e5c0",
+   "it": "Abito cocktail{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "419cb981",
+   "it": "Décolleté{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "233c04c3",
+   "it": "Un berretto di lana lavorata è un{0D}\ntipico capo stagionale invernale.{0D}\nAbiti da cocktail e décolleté si{0D}\nindossano tutto l'anno.{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "d53dfb63",
+   "it": "Come si chiamano i capi che\nvendono sempre bene?{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "01cd0da2",
+   "it": "Vendita certa{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "61b9832c",
+   "it": "Scelta sicura{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "9048abb0",
+   "it": "Capo base{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "885b32a0",
+   "it": "I capi che vendono bene in modo{0D}\nstabile, senza seguire la moda, si{0D}\nchiamano capi base. In genere è un{0D}\nmodello classico o un capo che non{0D}\ndipende dalla stagione.{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "54cded48",
+   "it": "Quale materiale NON è adatto\nai vestiti invernali?{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "a3e7efdc",
+   "it": "Pile{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "bfec1596",
+   "it": "Lino{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "d7782129",
+   "it": "Lana{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "31547e34",
+   "it": "Il lino assorbe bene e traspira,{0D}\nquindi è adatto ai capi estivi. Per{0D}\nl'inverno sono meglio materiali{0D}\ncaldi come il pile o il rayon.{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "bc19bc05",
+   "it": "Qual è la campagna giapponese che\ninvita a vestire leggero d'estate,\nad esempio senza cravatta?{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "3b62823e",
+   "it": "Cool Biz{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "eddb1c3c",
+   "it": "Fashion Check{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "2543d369",
+   "it": "Warm Biz{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "defb725a",
+   "it": "\"Cool Biz\" è una recente campagna{0D}\ngiapponese: d'estate ci si veste{0D}\nleggeri. Senza cravatta e giacca si{0D}\nsente meno caldo e si risparmia{0D}\nsul condizionatore.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "2da4af3f",
+   "it": "Quale di queste NON è\nuna fibra di capra usata\nnell'abbigliamento invernale?{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "6cf9b783",
+   "it": "Cachemire{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "47408213",
+   "it": "Angora{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "e15aace1",
+   "it": "Mohair{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "d04b2f45",
+   "it": "L'angora è il pelo del coniglio{0D}\nangora. Leggero e caldo, si usa{0D}\nnell'alta moda femminile. Esiste{0D}\nanche la capra angora; il suo{0D}\npelo è detto mohair.{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "1bb844bd",
+   "it": "A quale tipo di moda si\nriferisce il termine \"Casual\"?{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "74f2b74f",
+   "it": "Abiti formali{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "633c884a",
+   "it": "Abbigliamento casual{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "6f9b8a5f",
+   "it": "Abiti di lusso{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "8774cd6e",
+   "it": "Casual indica abiti quotidiani{0D}\ne informali.{0D}\nL'opposto, l'abito da cerimonia,{0D}\nè detto formale.{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "94479671",
+   "it": "Quale stile usa colori e modelli\nbase che non seguono le tendenze?{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "2da1a78c",
+   "it": "Hip-Hop{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "a95c72f2",
+   "it": "Avant-Garde{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "92bcd199",
+   "it": "Basic{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "57930577",
+   "it": "La moda Basic punta su colori e\nmodelli base. Non segue stagioni né\ntendenze.{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "71c0e986",
+   "it": "Qual è il target dello stile Gal?{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "d538daf8",
+   "it": "Età matura{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "373988f2",
+   "it": "Bambine{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "1d978565",
+   "it": "Ragazze{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "2560a588",
+   "it": "Lo stile Gal punta, appunto, sulle{0D}\n\"gal\": le ragazze. I look sexy e{0D}\nvivaci sono il suo punto di forza.{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "83b140ef",
+   "it": "Cosa sottolinea lo stile\n\"Feminine\"?{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "de078a65",
+   "it": "Femminilità{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "deb3c7f8",
+   "it": "Lusso{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "91a21e13",
+   "it": "Gioventù{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "5b3875dd",
+   "it": "Feminine è uno stile di moda che{0D}\nesalta la gentilezza e la morbidezza{0D}\nfemminili.{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "01a0c564",
+   "it": "Cosa significa \"GothLoli\"?{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "0da5f2e4",
+   "it": "GothLoli Action{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "70f11f72",
+   "it": "Gothic & Lolita{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "94e52637",
+   "it": "Gospel & Rolling{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "5f615667",
+   "it": "\"GothLoli\", o Gothic Lolita, è uno{0D}\nstile: design gotici in nero o{0D}\ncremisi, con pizzo, volant e altri{0D}\nornamenti.{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "88c71e76",
+   "it": "Come si chiamano i\ncolori di tendenza\nstagionali mondiali?{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "fb415fd3",
+   "it": "Colore Speciale{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "09628368",
+   "it": "InterColor{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "00505295",
+   "it": "Colore stag.{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "e0d2df55",
+   "it": "Il colore di tendenza globale è{0D}\nl'Intercolor, deciso circa due anni{0D}\nprima da un'assemblea mondiale.{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "b15412b2",
+   "it": "Quale colore NON si addice a un\nlook pulito?{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "d2048fef",
+   "it": "Rosa fluo{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "780ae58f",
+   "it": "Bianco{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "fc5170b1",
+   "it": "Nero{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "a9f56f85",
+   "it": "I colori fluo danno un'impressione{0D}\naudace. Per un look pulito, meglio{0D}\nil bianco o il nero.{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "4dc2a23e",
+   "it": "Quali sono i\ncolori \"base\"?{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "f332adbf",
+   "it": "Colori del momento{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "87fb67bb",
+   "it": "Base molto usata{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "12d523b3",
+   "it": "Colore inatteso{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "c5f33463",
+   "it": "I colori che si indossano più{0D}\nspesso sono detti colori base.{0D}\nNon seguono le tendenze. Nero,{0D}\nbianco e beige sono tipici{0D}\nesempi.{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "7662c76e",
+   "it": "Che effetto si ottiene usando\ncolori della stessa famiglia?{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "66d74275",
+   "it": "Unità{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "9345dff6",
+   "it": "Farsi notare{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "6c22b90a",
+   "it": "Freddezza{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "7f459c61",
+   "it": "Usare lo stesso colore dà un senso{0D}\ndi unità e vicinanza. Per mettere in{0D}\nrisalto la personalità, invece,{0D}\nsi usano le differenze di colore{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "bcd0ecc3",
+   "it": "Cosa sono i \"colori caldi\"?{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "5423c8a1",
+   "it": "Colori roventi{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "57e8460d",
+   "it": "Assorbono il sole{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "b7159788",
+   "it": "Danno calore{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "89507699",
+   "it": "I colori caldi, come rosso, arancio{0D}\ne giallo, danno un'impressione di{0D}\ncalore. Quelli freddi, come il blu,{0D}\ndanno un'impressione di freddo.{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "d64355d9",
+   "it": "Quale di queste combinazioni\ndi colori è \"monocromatica\"?{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "2fc6b793",
+   "it": "Rosso/Verde{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "1df7bb3c",
+   "it": "Oro/Argento{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "4234f25a",
+   "it": "Bianco/Nero{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "0bd41528",
+   "it": "Una palette di soli bianco e nero{0D}\nsi chiama monocromatica.{0D}\nIl monocromo dà un'immagine{0D}\nurbana e raffinata{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "927dc905",
+   "it": "Come si chiama un negozio di moda{0D}\nche vende capi scelti{0D}\ncon il suo stile unico?{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "00062765",
+   "it": "Flagship store{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "84f8024a",
+   "it": "Antenna shop{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "ff3a2747",
+   "it": "Select shop{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "3bc2b74c",
+   "it": "Si chiama select shop un negozio{0D}\nche vende non solo i capi di una{0D}\nmarca o di un designer, ma anche{0D}\narticoli scelti dalla titolare o{0D}\ndai buyer.{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "347e6e7f",
+   "it": "Come si chiama chi acquista{0D}\nla merce{0D}\nper un negozio di moda?{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "2fdb6910",
+   "it": "Manichino{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "ccce74fd",
+   "it": "Buyer{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "eddcc521",
+   "it": "Grader{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "399a0ad7",
+   "it": "Un buyer si occupa degli acquisti{0D}\nin base al concept e al budget{0D}\ndel negozio, selezionando i capi{0D}\ne negoziando le condizioni{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "d9971a6c",
+   "it": "Nell'industria della moda,{0D}\nche tipo di negozio{0D}\nsi chiama SPA?{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "f5aa76bf",
+   "it": "Negozio con punti vendita multipli{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "128a5d66",
+   "it": "Vende capi trendy a poco prezzo{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "5abc73df",
+   "it": "Negozio che produce i suoi capi{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "d806850e",
+   "it": "SPA sta per{0D}\n\"Specialty store{0D}\nretailer of{0D}\nPrivate label{0D}\nApparel\". Un negozio che progetta,{0D}\nproduce e vende i propri capi,{0D}\ntutto internamente.{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "cd76bd77",
+   "it": "Nell'industria della moda,{0D}\ncosa significa \"propa\"?{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "a7fb78aa",
+   "it": "A prezzo pieno{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "c3ebe023",
+   "it": "Neoassunta{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "edcb9e5d",
+   "it": "Pubblicità{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "a6506f9f",
+   "it": "\"Propa\" significa \"regolare\".{0D}\nNella moda indica i capi{0D}\nvenduti a prezzo pieno.{0D}\nPiù alta è la percentuale{0D}\ndi capi venduti così,{0D}\npiù il negozio guadagna{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "10592259",
+   "it": "Cos'è un \"torso\" esposto{0D}\nnei negozi di moda?{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "d11035d2",
+   "it": "Cucito{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "6f72d1c8",
+   "it": "Manichino senza testa{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "53c90fa9",
+   "it": "Mobile con ante{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "b7c98ec0",
+   "it": "Un torso è un tipo di manichino{0D}\nusato per esporre i vestiti.{0D}\nHa solo il corpo, senza testa.{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "75fbe225",
+   "it": "Tipi di abiti: il pret-a-porter è{0D}\nl'abito di lusso già pronto.{0D}\nE l'haute couture cos'è?{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "3e25fcbc",
+   "it": "Abito di serie{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "845093ab",
+   "it": "Lusso su misura{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "446acd99",
+   "it": "Abito di lusso{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "6a3199cd",
+   "it": "Haute couture è francese per{0D}\n\"alta sartoria di lusso\".{0D}\nIndica capi unici e lussuosi{0D}\nfatti su ordinazione{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "0cd7061b",
+   "it": "Come si chiamano i capi prodotti{0D}\nin serie per il grande pubblico?{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "95c34454",
+   "it": "Ready-to-Wear{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "923a43b0",
+   "it": "Easy-to-Wear{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "7e6cad4a",
+   "it": "Su misura{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "a1f1f199",
+   "it": "\"Ready-made\" significa pronto da{0D}\nindossare: abiti confezionati.{0D}\nQuelli di alta moda presentati{0D}\nalle sfilate e simili si chiamano{0D}\n\"pret-a-porter.\"{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "cc0f9f8a",
+   "it": "Quale NON è tra le 5 grandi\nsfilate in cui i marchi mondiali\npresentano le nuove linee?{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "753e1c11",
+   "it": "Sfilate di Roma{05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "8c9c4dc6",
+   "it": "Sfilate di Parigi{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "c69d9659",
+   "it": "Sfilate di Tokyo{05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "4da2a61a",
+   "it": "Le 5 grandi sfilate si tengono a{0D}\nParigi, Milano, Tokyo, Londra e{0D}\nNew York. La più grande e influente{0D}\nè quella di Parigi.{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "a15867eb",
+   "it": "Nel mondo della moda,{0D}\ncosa significa \"tessile\"?{05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "aad40cba",
+   "it": "Capi classici{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "28447e5b",
+   "it": "Tessuti intrecciati{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "1c36fd79",
+   "it": "Stili nuovi e di tendenza{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "ed7e7c74",
+   "it": "Tessile è il termine che indica i\ntessuti e le loro fibre, in\nparticolare i tessuti intrecciati.{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "c9913d2e",
+   "it": "Nel brand DC, D sta per\nDesigner. E la C?{05}{05}{05}"
+  },
+  {
+   "i": 126,
+   "src": "c4b9143d",
+   "it": "Concept{05}{05}{05}"
+  },
+  {
+   "i": 127,
+   "src": "22fc46b7",
+   "it": "Collaborazione{05}{05}{05}"
+  },
+  {
+   "i": 128,
+   "src": "2e51c3c0",
+   "it": "Character{05}{05}{05}"
+  },
+  {
+   "i": 129,
+   "src": "99e708b5",
+   "it": "Il brand DC sta per\n\"Designer & Character.\" Unisce i\nbrand di designer che mettono in\nrisalto la loro identità e i\nbrand di personaggi che la usano\nin modo più discreto.{05}{05}{05}"
+  },
+  {
+   "i": 130,
+   "src": "f757912a",
+   "it": "Nel mondo della moda,{0D}\ncosa si intende con{0D}\n\"real clothes\"?{05}{05}{05}"
+  },
+  {
+   "i": 131,
+   "src": "b87dfcca",
+   "it": "Abiti realistici{05}{05}{05}"
+  },
+  {
+   "i": 132,
+   "src": "f754b3a5",
+   "it": "Cose irreali{05}{05}{05}"
+  },
+  {
+   "i": 133,
+   "src": "a28d3912",
+   "it": "Fallimento{05}{05}{05}"
+  },
+  {
+   "i": 134,
+   "src": "414dd125",
+   "it": "\"Real clothes\" significa{0D}\ncapi con design pratici{0D}\nche si possono indossare{0D}\nnella vita quotidiana,{0D}\nnon stili folli da passerella.{05}{05}{05}"
+  },
+  {
+   "i": 135,
+   "src": "bd784782",
+   "it": "Quale di questi è un termine{0D}\nper una moda passeggera?{05}{05}{05}"
+  },
+  {
+   "i": 136,
+   "src": "7ba176dd",
+   "it": "Fad{05}{05}{05}"
+  },
+  {
+   "i": 137,
+   "src": "48798467",
+   "it": "Moda{05}{05}{05}"
+  },
+  {
+   "i": 138,
+   "src": "eefd45a8",
+   "it": "Stile{05}{05}{05}"
+  },
+  {
+   "i": 139,
+   "src": "1c1e93cd",
+   "it": "Un fad è una moda breve che si{0D}\ndiffonde in fretta tra poche{0D}\npersone e poi svanisce presto.{05}{05}{05}"
+  },
+  {
+   "i": 140,
+   "src": "6621c87e",
+   "it": "Come si chiama{0D}\nchi dà il via{0D}\na una moda?{05}{05}{05}"
+  },
+  {
+   "i": 141,
+   "src": "cad68367",
+   "it": "Trend Batter{05}{05}{05}"
+  },
+  {
+   "i": 142,
+   "src": "1fffdc5d",
+   "it": "Trend Killer{05}{05}{05}"
+  },
+  {
+   "i": 143,
+   "src": "4da4c76c",
+   "it": "Trend Setter{05}{05}{05}"
+  },
+  {
+   "i": 144,
+   "src": "5f7bc14b",
+   "it": "Ogni moda, dopo un po', cambia e{0D}\nne nascono di nuove. Chi lancia{0D}\nuna tendenza è un \"trendsetter\";{0D}\nchi la adotta presto è un{0D}\n\"innovatore\".{05}{05}{05}"
+  },
+  {
+   "i": 145,
+   "src": "7369d9ed",
+   "it": "Come si chiama un brand che{0D}\nproduce e vende in fretta abiti{0D}\ntrendy a basso prezzo?{05}{05}{05}"
+  },
+  {
+   "i": 146,
+   "src": "be619aed",
+   "it": "Short Fashion{05}{05}{05}"
+  },
+  {
+   "i": 147,
+   "src": "1010b0d9",
+   "it": "Fast Fashion{05}{05}{05}"
+  },
+  {
+   "i": 148,
+   "src": "ba571656",
+   "it": "Smart Fashion{05}{05}{05}"
+  },
+  {
+   "i": 149,
+   "src": "a62e5e78",
+   "it": "\"Fast fashion\" è un neologismo che{0D}\nparagona la vendita rapida e a basso{0D}\nprezzo delle ultime tendenze al fast{0D}\nfood.{05}{05}{05}"
+  },
+  {
+   "i": 150,
+   "src": "5e4552f2",
+   "it": "Cosa significa\n\"trend\"?{05}{05}{05}"
+  },
+  {
+   "i": 151,
+   "src": "ce6370b0",
+   "it": "Caratteristica{05}{05}{05}"
+  },
+  {
+   "i": 152,
+   "src": "64a78af7",
+   "it": "Realtà{05}{05}{05}"
+  },
+  {
+   "i": 153,
+   "src": "cb181f10",
+   "it": "Moda{05}{05}{05}"
+  },
+  {
+   "i": 154,
+   "src": "0103af67",
+   "it": "\"Trend\" significa tendenza o\ndirezione popolare. Chi dà il via\nalle tendenze si chiama \"Trend\nSetter.\" {05}{05}{05}"
+  },
+  {
+   "i": 155,
+   "src": "542140dd",
+   "it": "Come si chiama il denaro per\navviare un'attività? Senza non si\nfa nulla{05}{05}{05}"
+  },
+  {
+   "i": 156,
+   "src": "53a6793d",
+   "it": "Fondi{05}{05}{05}"
+  },
+  {
+   "i": 157,
+   "src": "0d378181",
+   "it": "Yen{05}{05}{05}"
+  },
+  {
+   "i": 158,
+   "src": "b5376181",
+   "it": "Costo{05}{05}{05}"
+  },
+  {
+   "i": 159,
+   "src": "5058d1e0",
+   "it": "Il denaro per avviare e{0D}\ngestire un'attività si chiama{0D}\nfondi. I costi invece sono il{0D}\ndenaro speso per uno scopo.{05}{05}{05}"
+  },
+  {
+   "i": 160,
+   "src": "03d7140c",
+   "it": "I prestiti da famiglia e amici non\nbastano. Cosa vai a fare in banca?{05}{05}{05}"
+  },
+  {
+   "i": 161,
+   "src": "773f41ae",
+   "it": "Deposito{05}{05}{05}"
+  },
+  {
+   "i": 162,
+   "src": "563bff69",
+   "it": "Saldare debiti{05}{05}{05}"
+  },
+  {
+   "i": 163,
+   "src": "cbdb4cfb",
+   "it": "Prestito{05}{05}{05}"
+  },
+  {
+   "i": 164,
+   "src": "25a280d3",
+   "it": "Quando una banca o un ente\nfinanziario presta denaro a persone\no aziende, è un prestito. Chi lo\nriceve deve rimborsare il capitale\ncon gli interessi.{05}{05}{05}"
+  },
+  {
+   "i": 165,
+   "src": "ae986298",
+   "it": "Un'attività deve fare\nutili. Fissa un ____\ndi vendita!{05}{05}{05}"
+  },
+  {
+   "i": 166,
+   "src": "54db9486",
+   "it": "Obiettivo{05}{05}{05}"
+  },
+  {
+   "i": 167,
+   "src": "9f454205",
+   "it": "Lavori{05}{05}{05}"
+  },
+  {
+   "i": 168,
+   "src": "2f0d6e76",
+   "it": "Socio{05}{05}{05}"
+  },
+  {
+   "i": 169,
+   "src": "fd7dae7c",
+   "it": "Per fare utili devi fissare{0D}\nobiettivi di vendita chiari e{0D}\ngestire il negozio di conseguenza.{0D}\nObiettivi vaghi = guai dopo.{05}{05}{05}"
+  },
+  {
+   "i": 170,
+   "src": "761d1055",
+   "it": "Trovata la sede del negozio,\nscegli l'arredo in base allo stile.\nQuale NON è arredo d'interni?{05}{05}{05}"
+  },
+  {
+   "i": 171,
+   "src": "b29ef0a3",
+   "it": "Illuminazione{05}{05}{05}"
+  },
+  {
+   "i": 172,
+   "src": "2de0ac60",
+   "it": "Mensole/divani{05}{05}{05}"
+  },
+  {
+   "i": 173,
+   "src": "997aeecb",
+   "it": "Staff{05}{05}{05}"
+  },
+  {
+   "i": 174,
+   "src": "1b83f330",
+   "it": "\"Arredamento\" indica tutto ciò che{0D}\ndecora gli interni: decorazioni,{0D}\nilluminazione, mobili e così via.{05}{05}{05}"
+  },
+  {
+   "i": 175,
+   "src": "4b94fcce",
+   "it": "La titolare decide il\nconcept del negozio.\nSai cosa vuol dire concept, vero?{05}{05}{05}"
+  },
+  {
+   "i": 176,
+   "src": "cd12b480",
+   "it": "Contatti{05}{05}{05}"
+  },
+  {
+   "i": 177,
+   "src": "01c9d1da",
+   "it": "Linea guida{05}{05}{05}"
+  },
+  {
+   "i": 178,
+   "src": "93de4409",
+   "it": "Info{05}{05}{05}"
+  },
+  {
+   "i": 179,
+   "src": "c2e1067a",
+   "it": "La linea di fondo di un negozio,{0D}\neconomico, di lusso o originale, è{0D}\nil suo concept. Incide molto su{0D}\nlayout e assortimento.{05}{05}{05}"
+  },
+  {
+   "i": 180,
+   "src": "f65ebce6",
+   "it": "Quale di queste è la mansione\nprincipale del titolare?{05}{05}{05}"
+  },
+  {
+   "i": 181,
+   "src": "c8987cc3",
+   "it": "Disegnare capi{05}{05}{05}"
+  },
+  {
+   "i": 182,
+   "src": "7bb46742",
+   "it": "Gestire il negozio{05}{05}{05}"
+  },
+  {
+   "i": 183,
+   "src": "c3a57cb0",
+   "it": "Stare in cassa{05}{05}{05}"
+  },
+  {
+   "i": 184,
+   "src": "de179ab5",
+   "it": "La mansione principale del titolare{0D}\nè gestire e far funzionare il{0D}\nnegozio. Invece di fare vendite o{0D}\nlavori specializzati, il titolare{0D}\nsupervisiona tutto e si occupa{0D}\ndella gestione generale.{05}{05}{05}"
+  },
+  {
+   "i": 185,
+   "src": "9b6b2e44",
+   "it": "Cos'è più importante\nnegli acquisti?{05}{05}{05}"
+  },
+  {
+   "i": 186,
+   "src": "73f9cab7",
+   "it": "Scorte giuste?{05}{05}{05}"
+  },
+  {
+   "i": 187,
+   "src": "ddea4db0",
+   "it": "È il tuo stile?{05}{05}{05}"
+  },
+  {
+   "i": 188,
+   "src": "33ddecea",
+   "it": "Puoi fare acquisti in fretta?{05}{05}{05}"
+  },
+  {
+   "i": 189,
+   "src": "ef7f0705",
+   "it": "Negli acquisti, la cosa più{0D}\nimportante è mantenere le{0D}\nscorte al livello giusto.{0D}\nTroppe o troppo poche scorte{0D}\ncausano perdite, quindi devi{05}{05}{05}"
+  },
+  {
+   "i": 190,
+   "src": "e59977b2",
+   "it": "Per una titolare di negozio,\na cosa serve una fiera?{05}{05}{05}"
+  },
+  {
+   "i": 191,
+   "src": "0642eee0",
+   "it": "Assumere{05}{05}{05}"
+  },
+  {
+   "i": 192,
+   "src": "f25d860a",
+   "it": "Cercare modelle{05}{05}{05}"
+  },
+  {
+   "i": 193,
+   "src": "c808153b",
+   "it": "Fare acquisti{05}{05}{05}"
+  },
+  {
+   "i": 194,
+   "src": "cc889209",
+   "it": "Alle fiere puoi negoziare{0D}\ncon i marchi e comprare capi{0D}\nche ti piacciono. Ci sono{0D}\nmarchi di ogni dimensione,{0D}\ncosì puoi scoprire gli ultimi trend.{05}{05}{05}"
+  },
+  {
+   "i": 195,
+   "src": "e97497e7",
+   "it": "Che ruolo ha un\nmanichino nel negozio?{05}{05}{05}"
+  },
+  {
+   "i": 196,
+   "src": "a384c457",
+   "it": "Esporre capi{05}{05}{05}"
+  },
+  {
+   "i": 197,
+   "src": "5b86017f",
+   "it": "Far sembrare il negozio più pieno{05}{05}{05}"
+  },
+  {
+   "i": 198,
+   "src": "92369710",
+   "it": "Fare compagnia allo staff{05}{05}{05}"
+  },
+  {
+   "i": 199,
+   "src": "45a24fb0",
+   "it": "Un manichino è una figura usata{0D}\nper esporre outfit nel negozio.{0D}\nCurando il suo look, puoi mostrare{0D}\nai clienti il concept del negozio{0D}\ne le ultime tendenze.{05}{05}{05}"
+  },
+  {
+   "i": 200,
+   "src": "299a1ac4",
+   "it": "Cosa fa un negozio quando\ncambiano le stagioni? {05}{05}{05}"
+  },
+  {
+   "i": 201,
+   "src": "7dfc309a",
+   "it": "Cambiare nome{05}{05}{05}"
+  },
+  {
+   "i": 202,
+   "src": "89f21814",
+   "it": "Cambiare merce{05}{05}{05}"
+  },
+  {
+   "i": 203,
+   "src": "745355ca",
+   "it": "Cambiare staff{05}{05}{05}"
+  },
+  {
+   "i": 204,
+   "src": "13d45aa8",
+   "it": "Tra inverno e primavera, e{0D}\ntra estate e autunno, i negozi{0D}\ncambiano la merce. I capi di moda{0D}\ndifferiscono molto tra primavera/{0D}\nestate e autunno/inverno, quindi{05}{05}{05}"
+  },
+  {
+   "i": 205,
+   "src": "0afd3653",
+   "it": "Cosa significano Natale e fine\nanno per un negozio? {05}{05}{05}"
+  },
+  {
+   "i": 206,
+   "src": "7e8b4564",
+   "it": "Riposo{05}{05}{05}"
+  },
+  {
+   "i": 207,
+   "src": "b54e36d2",
+   "it": "Niente di che{05}{05}{05}"
+  },
+  {
+   "i": 208,
+   "src": "17ec5ba8",
+   "it": "Saldi{05}{05}{05}"
+  },
+  {
+   "i": 209,
+   "src": "c9415d51",
+   "it": "Natale e fine anno sono un ottimo{0D}\nperiodo per i negozi: la gente ha{0D}\nvoglia di comprare. Per aumentare le{0D}\nvendite, i negozi fanno saldi{05}{05}{05}"
+  },
+  {
+   "i": 210,
+   "src": "592c8b24",
+   "it": "Quale di queste descrive\nmeglio la \"promozione\"?{05}{05}{05}"
+  },
+  {
+   "i": 211,
+   "src": "c0522ef3",
+   "it": "Saldi di fine anno{05}{05}{05}"
+  },
+  {
+   "i": 212,
+   "src": "134c20f6",
+   "it": "Promozione{05}{05}{05}"
+  },
+  {
+   "i": 213,
+   "src": "ca268c01",
+   "it": "Il nuovo video di un musicista{05}{05}{05}"
+  },
+  {
+   "i": 214,
+   "src": "3266ad8a",
+   "it": "La promozione è l'insieme delle{0D}\nattività che aumentano le vendite.{0D}\nPubblicità, saldi, eventi:{0D}\ntutto ciò che serve a vendere di più{0D}\nrientra nella promozione.{05}{05}{05}"
+  },
+  {
+   "i": 215,
+   "src": "6dc0b433",
+   "it": "Dove conviene fare pubblicità per\nun negozio di moda?{05}{05}{05}"
+  },
+  {
+   "i": 216,
+   "src": "33868c77",
+   "it": "Rivista manga{05}{05}{05}"
+  },
+  {
+   "i": 217,
+   "src": "327a805b",
+   "it": "Sport in tv{05}{05}{05}"
+  },
+  {
+   "i": 218,
+   "src": "93c39bab",
+   "it": "Rivista moda{05}{05}{05}"
+  },
+  {
+   "i": 219,
+   "src": "196d8340",
+   "it": "Per la pubblicità devi scegliere{0D}\nposti dove il tuo pubblico la veda.{0D}\nPer un negozio, le riviste di moda{0D}\nraggiungono chi ama lo stile.{05}{05}{05}"
+  },
+  {
+   "i": 220,
+   "src": "2b786d7b",
+   "it": "Quale metodo di\npromozione è il più\nefficace?{05}{05}{05}"
+  },
+  {
+   "i": 221,
+   "src": "499a14bb",
+   "it": "Autopromo{05}{05}{05}"
+  },
+  {
+   "i": 222,
+   "src": "306c0afc",
+   "it": "Staff porta a porta{05}{05}{05}"
+  },
+  {
+   "i": 223,
+   "src": "e92a6c25",
+   "it": "Usa lettere o il web{05}{05}{05}"
+  },
+  {
+   "i": 224,
+   "src": "7116b2e3",
+   "it": "Se la titolare o lo staff fanno{0D}\nvendita diretta, costi e{0D}\ntempo crescono: non è pratico.{0D}\nCon lettere e internet puoi fare{0D}\npromozioni efficienti.{05}{05}{05}"
+  },
+  {
+   "i": 225,
+   "src": "1f176434",
+   "it": "Ogni quanto fare promozione?{05}{05}{05}"
+  },
+  {
+   "i": 226,
+   "src": "7b853179",
+   "it": "Una sola volta{05}{05}{05}"
+  },
+  {
+   "i": 227,
+   "src": "7b42e942",
+   "it": "Farla con regolarità{05}{05}{05}"
+  },
+  {
+   "i": 228,
+   "src": "fdd46e09",
+   "it": "Agire d'impulso{05}{05}{05}"
+  },
+  {
+   "i": 229,
+   "src": "4d5e9b18",
+   "it": "La promozione non è una cosa che si{0D}\nfa e basta: va fatta regolarmente.{0D}\nPer questo serve un piano di{0D}\npromozione che guardi avanti.{05}{05}{05}"
+  },
+  {
+   "i": 230,
+   "src": "3c2a2ac5",
+   "it": "Qual è l'approccio giusto per un\npiccolo negozio che fa Promozione?{05}{05}{05}"
+  },
+  {
+   "i": 231,
+   "src": "df033785",
+   "it": "Spendere tanto{05}{05}{05}"
+  },
+  {
+   "i": 232,
+   "src": "66486605",
+   "it": "Essere creative per spendere meno{05}{05}{05}"
+  },
+  {
+   "i": 233,
+   "src": "4c1941a6",
+   "it": "Affidare tutto ad altri{05}{05}{05}"
+  },
+  {
+   "i": 234,
+   "src": "536ff204",
+   "it": "I negozi piccoli non hanno{0D}\nmolto denaro. Quindi non è{0D}\nsaggio spendere troppo per la{0D}\npromozione. Serve ingegno per{0D}\navere grandi risultati{0D}\na basso costo.{05}{05}{05}"
+  },
+  {
+   "i": 235,
+   "src": "5513cf1d",
+   "it": "A cosa badare prima di tutto\nscrivendo ai clienti?{05}{05}{05}"
+  },
+  {
+   "i": 236,
+   "src": "9c9c80e6",
+   "it": "Non irritare il cliente{05}{05}{05}"
+  },
+  {
+   "i": 237,
+   "src": "72296099",
+   "it": "Scegliere il meno caro{05}{05}{05}"
+  },
+  {
+   "i": 238,
+   "src": "fad5da63",
+   "it": "Mettere più info possibili{05}{05}{05}"
+  },
+  {
+   "i": 239,
+   "src": "5bb44a6d",
+   "it": "Quando invii lettere{0D}\npromozionali, fai attenzione a non{0D}\nurtare i clienti. Evita di mandarne{0D}\ntroppe o di rendere il testo troppo{0D}\nlungo.{05}{05}{05}"
+  },
+  {
+   "i": 240,
+   "src": "79790800",
+   "it": "Nell'abbinamento dei{0D}\ncolori in moda, come si{0D}\nchiama il colore base?{05}{05}{05}"
+  },
+  {
+   "i": 241,
+   "src": "ce685c3f",
+   "it": "Colore base{05}{05}{05}"
+  },
+  {
+   "i": 242,
+   "src": "637ef555",
+   "it": "Colore assortito{05}{05}{05}"
+  },
+  {
+   "i": 243,
+   "src": "27ed465d",
+   "it": "Colore d'accento{05}{05}{05}"
+  },
+  {
+   "i": 244,
+   "src": "22d3c714",
+   "it": "Il colore base è il colore{0D}\nprincipale che fa da fondamento{0D}\nall'outfit. I colori abbinati{0D}\nsi chiamano colori di{0D}\nassortimento, e quelli usati{0D}\ncome dettaglio sono accenti.{05}{05}{05}"
+  },
+  {
+   "i": 245,
+   "src": "dcd75bbd",
+   "it": "Il colore ha tre attributi.\nQuale di questi NON è\nuno di essi?{05}{05}{05}"
+  },
+  {
+   "i": 246,
+   "src": "7e474e2f",
+   "it": "Luminosità{05}{05}{05}"
+  },
+  {
+   "i": 247,
+   "src": "eb588aab",
+   "it": "Saturazione{05}{05}{05}"
+  },
+  {
+   "i": 248,
+   "src": "5230a951",
+   "it": "Densità{05}{05}{05}"
+  },
+  {
+   "i": 249,
+   "src": "1825bb90",
+   "it": "I colori hanno tre proprietà:{0D}\ntonalità, luminosità e saturazione.{0D}\nLa tonalità è il tipo di colore,{0D}\nla luminosità è la brillantezza{0D}\ne la saturazione è l'intensità{05}{05}{05}"
+  },
+  {
+   "i": 250,
+   "src": "a6737672",
+   "it": "Nel cerchio cromatico, i colori{0D}\nopposti si chiamano colori...?{05}{05}{05}"
+  },
+  {
+   "i": 251,
+   "src": "a2bd1459",
+   "it": "Opposti{05}{05}{05}"
+  },
+  {
+   "i": 252,
+   "src": "c8e504e2",
+   "it": "Complementari{05}{05}{05}"
+  },
+  {
+   "i": 253,
+   "src": "ccff8e8e",
+   "it": "Inversi{05}{05}{05}"
+  },
+  {
+   "i": 254,
+   "src": "79fb9952",
+   "it": "I colori opposti sul cerchio{0D}\ncromatico, come rosso e{0D}\nverde-azzurro o giallo e viola, sono{0D}\ncomplementari. Accostati si esaltano{0D}\na vicenda e sembrano più intensi{05}{05}{05}"
+  },
+  {
+   "i": 255,
+   "src": "9225ac0e",
+   "it": "Come chiamiamo i colori{0D}\ncome il bianco e il nero{0D}\nche non hanno tinta?{05}{05}{05}"
+  },
+  {
+   "i": 256,
+   "src": "903014d8",
+   "it": "Cromatici{05}{05}{05}"
+  },
+  {
+   "i": 257,
+   "src": "52fd6f67",
+   "it": "Semiacromatici{05}{05}{05}"
+  },
+  {
+   "i": 258,
+   "src": "62067277",
+   "it": "Acromatici{05}{05}{05}"
+  },
+  {
+   "i": 259,
+   "src": "b2220793",
+   "it": "I colori senza tonalità, come{0D}\nbianco, nero e grigio, sono{0D}\nacromatici. Il bianco è il più{0D}\nluminoso, il nero il più scuro, con{0D}\ngrigi di ogni luminosità in mezzo. I{0D}\ncolori con tonalità, come rosso, blu{0D}\no giallo, sono cromatici.{05}{05}{05}"
+  },
+  {
+   "i": 260,
+   "src": "5b3e4206",
+   "it": "Metti in ordine questi colori,{0D}\ndal più luminoso al meno.{05}{05}{05}"
+  },
+  {
+   "i": 261,
+   "src": "fc5170b1",
+   "it": "Nero{05}{05}{05}"
+  },
+  {
+   "i": 262,
+   "src": "780ae58f",
+   "it": "Bianco{05}{05}{05}"
+  },
+  {
+   "i": 263,
+   "src": "69f2e7c5",
+   "it": "Giallo{05}{05}{05}"
+  },
+  {
+   "i": 264,
+   "src": "abafab82",
+   "it": "Il colore più luminoso, con il{0D}\nvalore più alto, è il bianco; il più{0D}\nscuro è il nero. Il valore dipende{0D}\nda quanta luce un colore riflette.{0D}\nIl bianco riflette quasi tutta la{0D}\nluce visibile, quindi appare bianco.{05}{05}{05}"
+  },
+  {
+   "i": 265,
+   "src": "be849959",
+   "it": "Di quanti anni si anticipa{0D}\nl'annuncio dei colori di tendenza{0D}\nIntercolor?{05}{05}{05}"
+  },
+  {
+   "i": 266,
+   "src": "ef055e34",
+   "it": "1 anno{05}{05}{05}"
+  },
+  {
+   "i": 267,
+   "src": "68046909",
+   "it": "2 anni{05}{05}{05}"
+  },
+  {
+   "i": 268,
+   "src": "617af575",
+   "it": "3 anni{05}{05}{05}"
+  },
+  {
+   "i": 269,
+   "src": "a6fc94c0",
+   "it": "Intercolor è l'unica organizzazione\ninternazionale che seleziona i\ncolori di tendenza. Li sceglie circa\n2 anni prima della stagione.{05}{05}{05}"
+  },
+  {
+   "i": 270,
+   "src": "be53bd18",
+   "it": "Nell'abbinare i colori, come si dà{0D}\nun'impressione di calma?{05}{05}{05}"
+  },
+  {
+   "i": 271,
+   "src": "dcb07421",
+   "it": "Armonizzare i toni{05}{05}{05}"
+  },
+  {
+   "i": 272,
+   "src": "b547864c",
+   "it": "Più contrasto{05}{05}{05}"
+  },
+  {
+   "i": 273,
+   "src": "822c8e38",
+   "it": "Usare tanti colori{05}{05}{05}"
+  },
+  {
+   "i": 274,
+   "src": "a37d3280",
+   "it": "Combinare toni uguali o{0D}\nsimili crea un look unito{0D}\ne calmo.{0D}\nToni distanti danno invece{0D}\nun'immagine forte e{0D}\ncontrastata.{05}{05}{05}"
+  },
+  {
+   "i": 275,
+   "src": "c0072a8c",
+   "it": "Quale colore dà l'impressione{0D}\npiù calda?{05}{05}{05}"
+  },
+  {
+   "i": 276,
+   "src": "69f2e7c5",
+   "it": "Giallo{05}{05}{05}"
+  },
+  {
+   "i": 277,
+   "src": "22ffdb9a",
+   "it": "Grigio{05}{05}{05}"
+  },
+  {
+   "i": 278,
+   "src": "ea4aa84f",
+   "it": "Blu{05}{05}{05}"
+  },
+  {
+   "i": 279,
+   "src": "995516bd",
+   "it": "I colori caldi danno una{0D}\nsensazione di calore, quelli{0D}\nfreddi di freddo. Ma nella moda{0D}\ncontano molto anche il tessuto, non{0D}\nsolo la tinta: attenzione.{05}{05}{05}"
+  },
+  {
+   "i": 280,
+   "src": "df5444e4",
+   "it": "Alcuni colori ingrassano,{0D}\naltri snelliscono.{0D}\nQuale di questi ingrassa?{05}{05}{05}"
+  },
+  {
+   "i": 281,
+   "src": "fc5170b1",
+   "it": "Nero{05}{05}{05}"
+  },
+  {
+   "i": 282,
+   "src": "75d169f4",
+   "it": "Blu{05}{05}{05}"
+  },
+  {
+   "i": 283,
+   "src": "780ae58f",
+   "it": "Bianco{05}{05}{05}"
+  },
+  {
+   "i": 284,
+   "src": "48dc21b2",
+   "it": "I colori espansivi sembrano più{0D}\ngrandi del reale, quindi addosso{0D}\nti fanno sembrare più grassa. Sono{0D}\nsoprattutto tinte calde e accese{0D}\ncome rosso e giallo, ma anche i{0D}\nchiari come il bianco.{05}{05}{05}"
+  },
+  {
+   "i": 285,
+   "src": "0855f26b",
+   "it": "Come si chiama la tecnica{0D}\ndi mettere un altro colore{0D}\ntra top e bottom?{05}{05}{05}"
+  },
+  {
+   "i": 286,
+   "src": "2808f608",
+   "it": "Sfumatura{05}{05}{05}"
+  },
+  {
+   "i": 287,
+   "src": "527fe4d9",
+   "it": "Separazione{05}{05}{05}"
+  },
+  {
+   "i": 288,
+   "src": "c90aac73",
+   "it": "Rivoluzione{05}{05}{05}"
+  },
+  {
+   "i": 289,
+   "src": "c834494d",
+   "it": "La separazione consiste nel{0D}\nmettere un altro colore tra due{0D}\ncolori, per ammorbidire o esaltare{0D}\nla cromia dell'abbinamento.{05}{05}{05}"
+  },
+  {
+   "i": 290,
+   "src": "a43af198",
+   "it": "Come si chiama la sottogonna usata\nper dare più volume a una gonna?{05}{05}{05}"
+  },
+  {
+   "i": 291,
+   "src": "23a66db4",
+   "it": "Panier{05}{05}{05}"
+  },
+  {
+   "i": 292,
+   "src": "2dee9de1",
+   "it": "Corsetto{05}{05}{05}"
+  },
+  {
+   "i": 293,
+   "src": "e55f8074",
+   "it": "Spacco{05}{05}{05}"
+  },
+  {
+   "i": 294,
+   "src": "9018625d",
+   "it": "Il panier è una sottogonna che si\nindossa sotto un vestito o una gonna\nper dargli una forma piena e bella.\nIl corsetto è un indumento che\nsnellisce il girovita. Lo spacco è\nun'apertura su una gonna.{05}{05}{05}"
+  },
+  {
+   "i": 295,
+   "src": "6ad0b337",
+   "it": "Le gonne hanno molti nomi{0D}\nin base alla lunghezza.{0D}\nMettile in ordine dalla più corta.{05}{05}{05}"
+  },
+  {
+   "i": 296,
+   "src": "a25fceea",
+   "it": "Mini{05}{05}{05}"
+  },
+  {
+   "i": 297,
+   "src": "73cd8386",
+   "it": "Midi{05}{05}{05}"
+  },
+  {
+   "i": 298,
+   "src": "253566c2",
+   "it": "Maxi{05}{05}{05}"
+  },
+  {
+   "i": 299,
+   "src": "6eda467d",
+   "it": "Dalle lunghezze più corte:{0D}\nmicro-mini, mini, natural,{0D}\nmidi, maxi, long e via così.{05}{05}{05}"
+  },
+  {
+   "i": 300,
+   "src": "b993cfd2",
+   "it": "Come si chiama l'apertura{0D}\nfatta su una gonna per{0D}\npermettere più movimento?{05}{05}{05}"
+  },
+  {
+   "i": 301,
+   "src": "50bca691",
+   "it": "Slat{05}{05}{05}"
+  },
+  {
+   "i": 302,
+   "src": "e55f8074",
+   "it": "Spacco{05}{05}{05}"
+  },
+  {
+   "i": 303,
+   "src": "215886f7",
+   "it": "Srut{05}{05}{05}"
+  },
+  {
+   "i": 304,
+   "src": "fffc268b",
+   "it": "\"Slit\" in inglese significa\n\"fendere\". Lo spacco su una gonna\nlascia muovere libere le gambe\ne le valorizza.{05}{05}{05}"
+  },
+  {
+   "i": 305,
+   "src": "9627eaa7",
+   "it": "Quali di questi si chiamano{0D}\n\"leggings con la staffa\"?{05}{05}{05}"
+  },
+  {
+   "i": 309,
+   "src": "4e68c267",
+   "it": "I leggings con la staffa prendono il{0D}\nnome da \"trekker\", cioè \"tirare\".{0D}\nHanno un passante sotto il tallone{0D}\nche fa sembrare le gambe più snelle.{05}{05}{05}"
+  },
+  {
+   "i": 310,
+   "src": "ef8e7f40",
+   "it": "Come si chiama una gonna{0D}\ncon strati di tessuto sovrapposti?{05}{05}{05}"
+  },
+  {
+   "i": 311,
+   "src": "84da46db",
+   "it": "Gonna a balze{05}{05}{05}"
+  },
+  {
+   "i": 312,
+   "src": "4beb427b",
+   "it": "Gonna a cascata{05}{05}{05}"
+  },
+  {
+   "i": 313,
+   "src": "f3ef241d",
+   "it": "Gonna a bozzolo{05}{05}{05}"
+  },
+  {
+   "i": 314,
+   "src": "a419a0b6",
+   "it": "Le gonne a balze prendono il nome{0D}\nda \"tiered\", cioè a strati.{0D}\nLe gonne a cascata hanno volant{0D}\nche scendono come una cascata.{0D}\nLe gonne a bozzolo hanno un volume{0D}\ntondo sui fianchi.{05}{05}{05}"
+  },
+  {
+   "i": 315,
+   "src": "69ddecb8",
+   "it": "Sai qual è il giusto{0D}\nsignificato di \"cut and{0D}\nsewn\"?{05}{05}{05}"
+  },
+  {
+   "i": 316,
+   "src": "e78bec2c",
+   "it": "Taglio speciale{05}{05}{05}"
+  },
+  {
+   "i": 317,
+   "src": "8d514da3",
+   "it": "Nome ideatore{05}{05}{05}"
+  },
+  {
+   "i": 318,
+   "src": "b5985524",
+   "it": "Sta per cut&sewn{05}{05}{05}"
+  },
+  {
+   "i": 319,
+   "src": "86f522c9",
+   "it": "Cut and sew indica i top in{0D}\nmaglia tagliati e cuciti. Copre{0D}\ntipi diversi di indumenti,{0D}\nnon una sola forma.{05}{05}{05}"
+  },
+  {
+   "i": 320,
+   "src": "2829e67d",
+   "it": "Quale di questi top non è{0D}\ndi solito considerato cut{0D}\nand sewn?{05}{05}{05}"
+  },
+  {
+   "i": 321,
+   "src": "007550dd",
+   "it": "T-shirt{05}{05}{05}"
+  },
+  {
+   "i": 322,
+   "src": "10de4b36",
+   "it": "Maglione{05}{05}{05}"
+  },
+  {
+   "i": 323,
+   "src": "d940460a",
+   "it": "Felpa{05}{05}{05}"
+  },
+  {
+   "i": 324,
+   "src": "b476b1ca",
+   "it": "Cut and sew indica i top fatti\ntagliando e cucendo la stoffa:\nT-shirt, canotte, top a spalline,\npolo e altro, ma non i maglioni\nlavorati a maglia.{05}{05}{05}"
+  },
+  {
+   "i": 325,
+   "src": "919b90a8",
+   "it": "Metti in ordine questi top{0D}\nper quanta spalla scoprono.{05}{05}{05}"
+  },
+  {
+   "i": 326,
+   "src": "007550dd",
+   "it": "T-Shirt{05}{05}{05}"
+  },
+  {
+   "i": 327,
+   "src": "63c74498",
+   "it": "Canotta{05}{05}{05}"
+  },
+  {
+   "i": 328,
+   "src": "607ed018",
+   "it": "Bare top{05}{05}{05}"
+  },
+  {
+   "i": 329,
+   "src": "8aaa8502",
+   "it": "Il bare top lascia scoperti petto,\nspalle, braccia e schiena. Il tube\ntop è quasi uguale. La canotta è\nsenza maniche, la T-shirt è senza\ncolletto e a forma di T.{05}{05}{05}"
+  },
+  {
+   "i": 330,
+   "src": "0af66719",
+   "it": "Ordina i vestiti partendo da{0D}\nquello per l'ora più presto.{05}{05}{05}"
+  },
+  {
+   "i": 331,
+   "src": "5e09e5c0",
+   "it": "Abito cocktail{05}{05}{05}"
+  },
+  {
+   "i": 332,
+   "src": "322dabb1",
+   "it": "Abito pomeriggio{05}{05}{05}"
+  },
+  {
+   "i": 333,
+   "src": "6a3c167f",
+   "it": "Abito da sera{05}{05}{05}"
+  },
+  {
+   "i": 334,
+   "src": "4cce89e0",
+   "it": "Un vestito da pomeriggio è per{0D}\neventi formali del pomeriggio. Il{0D}\nvestito da cocktail nasce per le{0D}\nfeste con cocktail pre-cena. Il{0D}\nvestito da sera è l'abito da{0D}\ncerimonia per la sera{05}{05}{05}"
+  },
+  {
+   "i": 335,
+   "src": "f73aa4d8",
+   "it": "Ordina i nomi dei pois dal{0D}\npiù grande al più piccolo.{05}{05}{05}"
+  },
+  {
+   "i": 336,
+   "src": "446b1e7b",
+   "it": "Polka dot{05}{05}{05}"
+  },
+  {
+   "i": 337,
+   "src": "5481835e",
+   "it": "Coin dot{05}{05}{05}"
+  },
+  {
+   "i": 338,
+   "src": "e1732ae6",
+   "it": "Pin dot{05}{05}{05}"
+  },
+  {
+   "i": 339,
+   "src": "52d6f13e",
+   "it": "I classici pois misurano{0D}\ntra 5 mm e 1 cm. Quelli{0D}\npiù grandi si chiamano{0D}\ncoin dot, quelli più{0D}\npiccoli pin dot.{05}{05}{05}"
+  },
+  {
+   "i": 340,
+   "src": "1404a720",
+   "it": "Quale di questi è il tessuto{0D}\nchiamato \"silk\"?{05}{05}{05}"
+  },
+  {
+   "i": 341,
+   "src": "bfec1596",
+   "it": "Lino{05}{05}{05}"
+  },
+  {
+   "i": 342,
+   "src": "77462409",
+   "it": "Seta{05}{05}{05}"
+  },
+  {
+   "i": 343,
+   "src": "05fa2151",
+   "it": "Cotone{05}{05}{05}"
+  },
+  {
+   "i": 344,
+   "src": "bc5bd29d",
+   "it": "La seta è una fibra naturale\ndei bozzoli del baco da seta,\npregiata fin dall'antichità\nper la sua lucentezza unica.\nMa teme l'acqua e si rovina\ncon sudore, sole e tarme:\nva trattata con cura.{05}{05}{05}"
+  },
+  {
+   "i": 345,
+   "src": "26613cb3",
+   "it": "Il \"cachemire\" è la lana{0D}\ndi quale animale?{05}{05}{05}"
+  },
+  {
+   "i": 346,
+   "src": "14ad03cf",
+   "it": "Capra{05}{05}{05}"
+  },
+  {
+   "i": 347,
+   "src": "c66a4e1a",
+   "it": "Cammello{05}{05}{05}"
+  },
+  {
+   "i": 348,
+   "src": "b9731282",
+   "it": "Alpaca{05}{05}{05}"
+  },
+  {
+   "i": 349,
+   "src": "60afc7b7",
+   "it": "Il cachemire è il pelo delle capre{0D}\ncashmere, o la lana che se ne fa.{0D}\nÈ fine, leggero e caldo e trattiene{0D}\nl'umidità. Essendo raro, è un{0D}\nmateriale pregiatissimo.{05}{05}{05}"
+  },
+  {
+   "i": 350,
+   "src": "8e9c9bdb",
+   "it": "Tessuto morbido e{0D}\ngarzato: il pile.{0D}\nCon cosa è fatto?{05}{05}{05}"
+  },
+  {
+   "i": 351,
+   "src": "d7782129",
+   "it": "Lana{05}{05}{05}"
+  },
+  {
+   "i": 352,
+   "src": "fdf09625",
+   "it": "Rayon{05}{05}{05}"
+  },
+  {
+   "i": 353,
+   "src": "bdb57aed",
+   "it": "Poliestere{05}{05}{05}"
+  },
+  {
+   "i": 354,
+   "src": "8ca38364",
+   "it": "Il pile indicava un tempo la lana{0D}\ndi una sola pecora, ora ogni tessuto{0D}\ncon superficie morbida e garzata.{0D}\nQuasi sempre è in fibra di{0D}\npoliestere, sempre più spesso{0D}\nricavata da bottiglie di plastica{0D}\nriciclate.{05}{05}{05}"
+  },
+  {
+   "i": 355,
+   "src": "261cbdcf",
+   "it": "La pelle vellutata, levigata con{0D}\ncarta vetrata, è il suede.{0D}\nDa dove viene il nome?{05}{05}{05}"
+  },
+  {
+   "i": 356,
+   "src": "eb2f77ef",
+   "it": "Un nome{05}{05}{05}"
+  },
+  {
+   "i": 357,
+   "src": "cfd6e633",
+   "it": "Un Paese{05}{05}{05}"
+  },
+  {
+   "i": 358,
+   "src": "33346233",
+   "it": "Un materiale{05}{05}{05}"
+  },
+  {
+   "i": 359,
+   "src": "37248e1d",
+   "it": "\"Suède\" in francese vuol dire{0D}\n\"Svezia\". I guanti fatti così, i{0D}\n\"gants de Suède\", ebbero successo{0D}\nin Francia e la tecnica prese il{0D}\nnome dalla Svezia, dove nacque,{0D}\nsi dice.{05}{05}{05}"
+  },
+  {
+   "i": 360,
+   "src": "e543264d",
+   "it": "Come si cura la pelle: quale\nconsiglio è \"sbagliato\"?{05}{05}{05}"
+  },
+  {
+   "i": 361,
+   "src": "d07f7003",
+   "it": "Asciugarla a caldo se è bagnata{05}{05}{05}"
+  },
+  {
+   "i": 362,
+   "src": "b715b742",
+   "it": "Togliere subito le macchie{05}{05}{05}"
+  },
+  {
+   "i": 363,
+   "src": "9ccb143e",
+   "it": "Conservare lontano dalla luce{05}{05}{05}"
+  },
+  {
+   "i": 364,
+   "src": "0289074e",
+   "it": "Se la pelle bagnata si asciuga col{0D}\nferro o l'asciugatrice, si restringe{0D}\ne si indurisce. Asciugala all'ombra,{0D}\nin un luogo arieggiato.{05}{05}{05}"
+  },
+  {
+   "i": 365,
+   "src": "f6fd6e74",
+   "it": "La \"Y\" di \"Y-shirt\"{0D}\ndi cosa è l'abbreviazione?{05}{05}{05}"
+  },
+  {
+   "i": 366,
+   "src": "55bf80fb",
+   "it": "Bianco{05}{05}{05}"
+  },
+  {
+   "i": 367,
+   "src": "f7cca8dc",
+   "it": "Selvaggio{05}{05}{05}"
+  },
+  {
+   "i": 368,
+   "src": "7086ca0e",
+   "it": "A forma di Y{05}{05}{05}"
+  },
+  {
+   "i": 369,
+   "src": "2bf47776",
+   "it": "La Y-shirt è la camicia con{0D}\ncolletto portata dagli uomini{0D}\nsotto la giacca. Il nome viene{0D}\ndall'inglese \"white shirt\". È un{0D}\ntermine giapponese: in inglese si{0D}\ndice \"dress shirt\".{05}{05}{05}"
+  },
+  {
+   "i": 370,
+   "src": "c55d2fa4",
+   "it": "Quale di queste parole deriva{0D}\ndal latino per{0D}\n\"non fare faccende domestiche\"?{05}{05}{05}"
+  },
+  {
+   "i": 371,
+   "src": "33d1061e",
+   "it": "Pigiama{05}{05}{05}"
+  },
+  {
+   "i": 372,
+   "src": "d93688d5",
+   "it": "Négligé{05}{05}{05}"
+  },
+  {
+   "i": 373,
+   "src": "0342f8f8",
+   "it": "Flanella{05}{05}{05}"
+  },
+  {
+   "i": 374,
+   "src": "cae90f18",
+   "it": "Négligé viene dal francese per \"non\nfa i lavori di casa\", cioè\n\"abbigliamento trascurato\". Indica\nuna camicia da notte a vestito o un\ncapo da casa. Pigiama viene da una\nparola hindi per pantaloni larghi\nlunghi alle caviglie.{05}{05}{05}"
+  },
+  {
+   "i": 375,
+   "src": "12ee0043",
+   "it": "Sai in quale città si è tenuta{0D}\nla prima sfilata di moda{0D}\nin Giappone?{05}{05}{05}"
+  },
+  {
+   "i": 376,
+   "src": "1a386586",
+   "it": "Yokohama{05}{05}{05}"
+  },
+  {
+   "i": 377,
+   "src": "f6eaaa34",
+   "it": "Kobe{05}{05}{05}"
+  },
+  {
+   "i": 378,
+   "src": "b78ba28f",
+   "it": "Nihonbashi{05}{05}{05}"
+  },
+  {
+   "i": 379,
+   "src": "54ddf883",
+   "it": "Il 21 settembre 1927 si tenne la{0D}\nprima sfilata di moda in Giappone,{0D}\nda Mitsukoshi, a Nihonbashi. Il{0D}\nkimono era ancora la norma: tre{0D}\nattrici ne indossarono i modelli{0D}\ndavanti al pubblico.{05}{05}{05}"
+  },
+  {
+   "i": 380,
+   "src": "2712c4b3",
+   "it": "Hamatora era uno stile elegante\nanni '70 di Yokohama Motomachi.\nDov'era di moda il Nyutora?{05}{05}{05}"
+  },
+  {
+   "i": 381,
+   "src": "c2821f3b",
+   "it": "Shinbashi{05}{05}{05}"
+  },
+  {
+   "i": 382,
+   "src": "f6eaaa34",
+   "it": "Kobe{05}{05}{05}"
+  },
+  {
+   "i": 383,
+   "src": "4e4544eb",
+   "it": "New York{05}{05}{05}"
+  },
+  {
+   "i": 384,
+   "src": "8fed6ac5",
+   "it": "\"Nyutora\" sta per \"New\nTraditional\", lo stile da signora\ndi Kobe in voga tra la fine degli\nanni '70 e l'inizio degli anni '80.\nLe riviste di moda femminili\nnate negli anni '70 accesero\nla miccia: fu un boom.{05}{05}{05}"
+  },
+  {
+   "i": 385,
+   "src": "785f2897",
+   "it": "Qual è l'origine di \"jersey\"?{05}{05}{05}"
+  },
+  {
+   "i": 386,
+   "src": "d61aa3f7",
+   "it": "Tessuto{05}{05}{05}"
+  },
+  {
+   "i": 387,
+   "src": "cebab3cf",
+   "it": "Nome{05}{05}{05}"
+  },
+  {
+   "i": 388,
+   "src": "05d2ce87",
+   "it": "Luogo{05}{05}{05}"
+  },
+  {
+   "i": 389,
+   "src": "f992b0eb",
+   "it": "Il \"jersey\" è un tessuto a maglia{0D}\nnato sull'isola di Jersey, in Gran{0D}\nBretagna. Leggero ed elastico, si{0D}\nusava per i vestiti da lavoro dei{0D}\npescatori locali. Col tempo, anche i{0D}\ncapi sportivi fatti con questo{0D}\ntessuto furono chiamati jersey.{05}{05}{05}"
+  },
+  {
+   "i": 390,
+   "src": "d4d606ec",
+   "it": "Quale di questi nomi deriva{0D}\nda una persona reale?{05}{05}{05}"
+  },
+  {
+   "i": 391,
+   "src": "4151db13",
+   "it": "Cesto{05}{05}{05}"
+  },
+  {
+   "i": 392,
+   "src": "4254f44f",
+   "it": "Tote bag{05}{05}{05}"
+  },
+  {
+   "i": 393,
+   "src": "ebaa5a06",
+   "it": "Borsa Kelly{05}{05}{05}"
+  },
+  {
+   "i": 394,
+   "src": "96be48a1",
+   "it": "La borsa Kelly divenne famosa quando{0D}\nGrace Kelly, star di Hollywood e poi{0D}\nprincipessa di Monaco, apparve in{0D}\ncopertina usandola per nascondere il{0D}\npancione. Aveva un altro nome, ma{0D}\nfu ribattezzata Kelly ed è amata in{0D}\ntutto il mondo.{05}{05}{05}"
+  },
+  {
+   "i": 395,
+   "src": "7c008787",
+   "it": "Che cosa significa il nome{0D}\ndel colore \"cachi\"?{05}{05}{05}"
+  },
+  {
+   "i": 396,
+   "src": "bf7237d1",
+   "it": "Verde scuro{05}{05}{05}"
+  },
+  {
+   "i": 397,
+   "src": "220e3236",
+   "it": "Polvere{05}{05}{05}"
+  },
+  {
+   "i": 398,
+   "src": "44bb10e9",
+   "it": "Fieno{05}{05}{05}"
+  },
+  {
+   "i": 399,
+   "src": "7afe6847",
+   "it": "\"Khaki\" viene dal persiano e{0D}\ndall'hindi: significa \"polvere\".{0D}\nNell'800 l'esercito britannico in{0D}\nIndia lo adottò per le uniformi{0D}\ne il nome locale rimase al colore.{05}{05}{05}"
+  },
+  {
+   "i": 400,
+   "src": "a933290f",
+   "it": "Quale di questi prende il nome{0D}\ndall'inventore?{05}{05}{05}"
+  },
+  {
+   "i": 401,
+   "src": "247944c6",
+   "it": "Bolero{05}{05}{05}"
+  },
+  {
+   "i": 402,
+   "src": "10de4b36",
+   "it": "Maglione{05}{05}{05}"
+  },
+  {
+   "i": 403,
+   "src": "eb1b3eb2",
+   "it": "Cardigan{05}{05}{05}"
+  },
+  {
+   "i": 404,
+   "src": "1f3042b7",
+   "it": "Si dice che il nome cardigan{0D}\nderivi dal Conte di Cardigan, un{0D}\ninglese che lo inventò. Vide soldati{0D}\ndella guerra di Crimea indossare{0D}\nmaglioni a V per stare al caldo e li{0D}\nmodificò con apertura frontale e{0D}\nbottoni per una vestibilità{0D}\nmigliore.{05}{05}{05}"
+  },
+  {
+   "i": 405,
+   "src": "03f8316b",
+   "it": "Quale prende il nome{0D}\nda un vero luogo?{05}{05}{05}"
+  },
+  {
+   "i": 406,
+   "src": "047ed254",
+   "it": "Duffle coat{05}{05}{05}"
+  },
+  {
+   "i": 407,
+   "src": "72148322",
+   "it": "Trench{05}{05}{05}"
+  },
+  {
+   "i": 408,
+   "src": "8f029ef0",
+   "it": "Cappotto raglan{05}{05}{05}"
+  },
+  {
+   "i": 409,
+   "src": "364e590c",
+   "it": "Il duffle coat è un cappotto\ninvernale con cappuccio. Prende il\nnome dallo spesso tessuto prodotto a\nDuffel, in Belgio.{05}{05}{05}"
+  },
+  {
+   "i": 410,
+   "src": "3e4f2371",
+   "it": "Le chiusure a scorrimento hanno{0D}\ndiversi nomi. Quale viene{0D}\ndal giapponese?{05}{05}{05}"
+  },
+  {
+   "i": 411,
+   "src": "b87ac2f7",
+   "it": "Zipper{05}{05}{05}"
+  },
+  {
+   "i": 412,
+   "src": "51a2b2f8",
+   "it": "Chuck{05}{05}{05}"
+  },
+  {
+   "i": 413,
+   "src": "1b37b194",
+   "it": "Fastener{05}{05}{05}"
+  },
+  {
+   "i": 414,
+   "src": "01fac02b",
+   "it": "\"Chuck\" viene da un marchio{0D}\ngiapponese che deformava la parola{0D}\nper la borsa con cordino. Il nome{0D}\nformale è slide fastener. \"Zipper\"{0D}\nè il termine americano, preso dal{0D}\nsuono che fa.{05}{05}{05}"
+  }
+ ]
+}

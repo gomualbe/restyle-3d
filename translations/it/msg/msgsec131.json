@@ -1,0 +1,240 @@
+{
+ "file": "msgsec131.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "467b1abb",
+   "it": "Riempire scorte{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "cb82b269",
+   "it": "Titolare!\nLe scorte sono\nfinite!{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "517a7667",
+   "it": "Vai a fare\nacquisti!{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "503f6660",
+   "it": "Con Mari, sono venuta al\n{1B}C9Showcase{1B}C6{1B}h0268.{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "bae2f92a",
+   "it": "Incontro rivale 1{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "b6714b11",
+   "it": "Come va \"%s\"?\nAnche Gelpin si sta\nimpegnando!{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "ff7d631d",
+   "it": "Oh, %s\nSo bene che \"%s\"\nsta dando il massimo.{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "3d14c5fe",
+   "it": "È una bella spinta\nanche per Gelpin!{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "561a9e61",
+   "it": "%s, impegniamoci\nentrambe per aumentare\nle vendite!{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "eaee4ec3",
+   "it": "Oh! Arriva un rivale di\n\"V\", eh? La roba buona\nla compriamo tutta noi!{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "85e2fb35",
+   "it": "Ehi, %s,\nche fai? Riassortire\nadesso non ti servirà!{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "81437ecd",
+   "it": "Impossibile vincere\nil Premio, eh eh!{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "6f6f0ea3",
+   "it": "Mi sono presa io\nla merce migliore!\nChe sfortuna! Eh eh!{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "73af46a6",
+   "it": "Scontro con rivale 2{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "f2eaade5",
+   "it": "Oh, sei tu?\nFino a quando vuoi\ninseguirci?{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "389d1f08",
+   "it": "Oh, ciao.\nFare acquisti dopo di noi\nnon sarà troppo tardi?{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "8a104b57",
+   "it": "Certo, U&A ha già i\ncapi trendy. Perfetto!{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "fce6296d",
+   "it": "Siamo ben altro che\ndilettanti!{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "964f5b91",
+   "it": "Ho preso della bella roba,\nquindi le vendite di Sirius\ncresceranno di sicuro!{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "36441f4d",
+   "it": "Preparati a noi!{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "4fdd46f9",
+   "it": "Non è ancora presto per\nsfidare Sirius?\nTi serve più esperienza.{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "1a169470",
+   "it": "Le giacenze sono scorte\nmorte. Non lo capisci?{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "4d46dcc1",
+   "it": "Incontro rivali 3{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "50f615fa",
+   "it": "{1B}C9Nulla da fare, caco mio{1B}C1{1B}h0294\nArrenditi in fretta.{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "a3d7c015",
+   "it": "Oh!\n\"%s\"?!{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "1d8f6116",
+   "it": "Una ragazza non si affanni!\nSposati presto: è quella\nla felicità!{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "40334385",
+   "it": "Punti ancora al\nPremio? Ma va,\nscordatelo!{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "e87b67c4",
+   "it": "Ah, incrociarti... proprio\nuna giornata storta.{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "4c0f13f1",
+   "it": "Non dimenticare che Hikari\nè di ben altro livello per\ngusto e affidabilità.{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "d747c810",
+   "it": "\"%s\", perché non ti\ndecidi\nuna volta per tutte?{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "efd510a9",
+   "it": "Hikari ha già vinto,\nè cosa fatta.{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "8830098f",
+   "it": "Vuoi ancora sfidare il\nPremio? Non hai proprio\nvisto chi è Hikari.{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "a270d752",
+   "it": "Scontro con rivale 4{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "857386b6",
+   "it": "Vanno bene gli affari?\nBel sorriso.\n...Ma quanto durerà?{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "e6daa36c",
+   "it": "Ehi, buongiorno!\nOh... non fare una faccia\nterribile, non volevi vedermi?{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "ecdfce36",
+   "it": "Voglio vederti sorridere,\nl'ho detto, no?{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "0be0c5eb",
+   "it": "Perché non\ngetti la spugna?{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "97aaf66a",
+   "it": "Riempisci le scorte?\nSe ti va, ti\ndò un consiglio.{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "57a5f67a",
+   "it": "Oh, di cattivo umore?\nSorridi! Voglio vedere\nil tuo sorriso.{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "c1401e11",
+   "it": "Ehi, sei carina.{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "d6c3f3a8",
+   "it": "Haha, che faccia triste.\nMostrami un sorriso e ti\naiuto con qualsiasi cosa.{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "9a73bedb",
+   "it": "Ciao, vai a fare acquisti?\nTi accompagno?{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "e6ac98fc",
+   "it": "Haha, non fare quella\nfaccia, sorridi!{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "37829af1",
+   "it": "\"%s\"...\nNon serve strafare.\nRilassati, ok?{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "2700ff11",
+   "it": "\"%s\", ultimamente\nsei stata bella\ntranquilla, eh?{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "da5d75f5",
+   "it": "Eheh, brava...{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "ea3e9950",
+   "it": "Oh, \"%s\"\nVado avanti io.{05}{05}{05}"
+  }
+ ]
+}

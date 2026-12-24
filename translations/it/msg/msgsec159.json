@@ -1,0 +1,650 @@
+{
+ "file": "msgsec159.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "e47bf4b6",
+   "it": "Speciale Lv2_Midori domanda 2{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "8614e27f",
+   "it": "Voglio vedere il film del\nmomento, e mi faccio offrire\nanche la cena da Akira.{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "dc57fd62",
+   "it": "Vuoi venire con me,\n%s?{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "cfabb558",
+   "it": "Oh, se non sono\ndi troppo,\nvero...?{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "b296eaed",
+   "it": "Oggi avete delle\nscarpe?{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "82a38784",
+   "it": "Speciale Lv2_Sanae domanda 1{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "c8bb65de",
+   "it": "Ciao, bella! Ho parlato di\nquesto negozio in un'intervista.{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "dcd7d95d",
+   "it": "Spero funzioni!\nBeh, io vado.{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "0e679e24",
+   "it": "È arrivata una cliente!{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "d5e57ff2",
+   "it": "Ehm... poco fa mi è\nsembrato di vedere davanti\nal negozio uno come Yves.{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "43036142",
+   "it": "Ho scoperto questo negozio\ngrazie all'intervista di Yves.{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "c1a1e82d",
+   "it": "Ma per caso Yves abita\nqui dalle parti?{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "b30b0be1",
+   "it": "Non ne sono sicura.{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "0f2f0fd4",
+   "it": "Gli somigliava tanto,\nperò... Mi sbaglio?{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "054fe83c",
+   "it": "Eh? Davvero?{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "d0c67819",
+   "it": "Beh... è raro che\nuna celebrità sia nella\nstessa città, vero?{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "171733f0",
+   "it": "Ma magari lo incontro di\nnuovo da queste parti, quindi\ndevo curare sempre il look.{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "24f381c0",
+   "it": "Hai dei cappelli?{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "ec6e657c",
+   "it": "Speciale Lv2_Sanae domanda 2{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "5bd1a70f",
+   "it": "Hai visto la pubblicità\ndi Yves? È un ragazzo\nbellissimo, è fantastico!{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "fe375765",
+   "it": "Come fa a essere\ncosì bello...?{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "c7c6deca",
+   "it": "Cercherò di diventare\nbella anch'io. Avete capi\ncon stampe animalier?{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "6004bc91",
+   "it": "Speciale Lv2_Natsu domanda 1{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "756ff7f5",
+   "it": "Vado ad Aomori in {1B}C9Beeta{1B}C1{1B}h0219\ncon le compagne più grandi.\nAvete un bel top?{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "49d874ee",
+   "it": "Se non scelgo bene è {1B}C9Buyer{1B}C1{1B}h0220:\ngli abiti di scena della band\nli curo io.{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "f702f492",
+   "it": "La senpai canta che è {1B}C9Maiu{1B}C1{1B}h0221,\ne il suo {1B}C9Doria{1B}C1{1B}h0222 è\nfighissimo!{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "e03d2510",
+   "it": "Io sono {1B}C9Buini{1B}C1{1B}h0223, così mi\ntocca sempre provare di più.{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "1a074182",
+   "it": "Poiché il mio gusto per la moda\nè rispettato, voglio trovare\nun bel top qui...{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "cc4b96c6",
+   "it": "Speciale Lv2_Kana domanda 1{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "96170976",
+   "it": "Mi affido a te.\nMi scegli una minigonna\nche mi stia bene?{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "c7e109c3",
+   "it": "Sì,\nte lo porto subito.{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "1face975",
+   "it": "Mi dici almeno a\ncosa ti serve?{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "25e508e4",
+   "it": "Per cosa ti serve?{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "a052c797",
+   "it": "Beh... in realtà...{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "acc8dfda",
+   "it": "Cerco l'amore,\nho trent'anni e anche i miei\ngenitori sono in pensiero.{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "ddef9ce9",
+   "it": "Non me ne va bene una...\nQuest'anno voglio farcela,\nquindi voglio più stile.{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "fe188d39",
+   "it": "Speciale Lv2_Kana domanda 2{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "4caaa734",
+   "it": "Uff, ultimamente in famiglia\nmi chiedono solo\nquando mi sposo... Stress...{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "c860c868",
+   "it": "Fare shopping è il modo\nmigliore per sfogarsi,\nvero? Avete del denim?{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "d707d435",
+   "it": "Speciale Lv2_Kio domanda 1{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "65582420",
+   "it": "Avete belle giacche?{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "c7e109c3",
+   "it": "Sì,\nte lo porto subito.{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "25e508e4",
+   "it": "Per cosa ti serve?{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "f3bb067f",
+   "it": "Per cosa? Si va a\nbere... Voglio solo\nessere alla moda!{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "7f074590",
+   "it": "Oggi alla bevuta viene\nanche la collega Chihiro!{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "260adedf",
+   "it": "È la collega che adoro.\nOrganizzo io, quindi mi\nserve una giacca perfetta...{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "59009e53",
+   "it": "Speciale Lv2_Kio domanda 2{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "b46dfe21",
+   "it": "Alla festa ho rovesciato\nda bere sui vestiti di\nChihiro... Che pasticciona.{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "8913b954",
+   "it": "Mi impegnerò per diventare\nbrava quanto la mia\ncollega Chihiro.{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "8860bf53",
+   "it": "Hai dei top adatti\nanche al lavoro?{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "034f9979",
+   "it": "Speciale Lv2_Chihiro domanda 1{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "5846398a",
+   "it": "Alla mia età i volant si\npossono portare eccome. Prima\ndi tutto, sembrare giovani!{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "26b999d6",
+   "it": "...Ah, certo, purché\nnon sembri troppo infantile.{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "8d3c9b17",
+   "it": "Avete vestiti con\n{1B}C9volant{1B}C1{1B}h0224?{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "3fe5db7e",
+   "it": "Speciale Lv2_Chihiro domanda 2{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "d18113ed",
+   "it": "Ho una collega più giovane con\ncui ogni tanto pranzo.{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "18ae7afe",
+   "it": "È matura per la sua età e\ncucina benissimo. Porta\nperfino pranzetti carini.{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "5d9e6b02",
+   "it": "Anche quando provo a cucinare,\nfinisco per usare i surgelati...{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "dd35134b",
+   "it": "Vorrei un vestito che mi\nfaccia sentire più femminile.{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "998f6f0a",
+   "it": "Speciale Lv2_Miyu domanda 2{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "8790d02d",
+   "it": "Ehi, titolare!\nMi hanno pagata,\nsono qui per spese!{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "6a8c3576",
+   "it": "Mi hanno spostata\nal turno di notte\nall'izakaya...{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "b7904252",
+   "it": "Mi hanno alzato un\npo' lo stipendio,\nsai. Davvero.{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "a4da2a21",
+   "it": "Comunque, fammi\nvedere prima qualcosa\nche mi piace!{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "4453e411",
+   "it": "Speciale Lv2_Coco domanda 2{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "3b545caf",
+   "it": "Coco ha passato\nun'audizione\nda idol!{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "a3fe12af",
+   "it": "Ora che sono un'idol,\nvoglio conquistare il cuore di\n{1B}C9Ducky{1B}C1{1B}h0225 e sposarlo!{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "c55a56f6",
+   "it": "Avete un cardigan carino che\npiaccia a {1B}C9Ducky{1B}C1{1B}h0225?{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "023653b7",
+   "it": "Speciale_Amore George 2{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "1f9e1807",
+   "it": "Ehi, ho parlato del tuo\nnegozio a queste signore\ne sembrano molto incuriosite.{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "372fec5c",
+   "it": "Te le ho portate{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "cc4abb17",
+   "it": "Donne bellissime\nentrano dietro\nGeorge...{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "2772ce2a",
+   "it": "Meraviglioso! Esattamente\ncome diceva George,\nquesto negozio è di gran gusto!{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "2772ce2a",
+   "it": "Meraviglioso! Esattamente\ncome diceva George,\nquesto negozio è di gran gusto!{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "350286d9",
+   "it": "Titolare! Ma non è\nMayu? L'artista più\nfamosa!{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "7bb4f1d1",
+   "it": "Seguendo lo sguardo di Mari...{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "37624883",
+   "it": "Là c'era proprio Mayu,\nl'artista più famosa\ndi tutto il paese.{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "5ee2f078",
+   "it": "È annoiata, gioca\ncol telefonino.{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "7e52ae84",
+   "it": "Scegli le opzioni gialle\ne il tuo destino amoroso cambia.{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "040c63ad",
+   "it": "...Forse è meglio\nlasciarla in pace...{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "76952908",
+   "it": "Non le rivolgi\nla parola?{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "da7a87aa",
+   "it": "Ah... se n'è\nandata.{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "0edd40b6",
+   "it": "Beh, me ne\nvado. Grazie,\n%s.{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "ad6b1aed",
+   "it": "\"Non si può far aspettare\ncosì una cliente\",\ndisse George, e...{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "3baf7c04",
+   "it": "Com'erano venuti, se ne andò\ncon leggerezza, portandosi\ndietro le signore.{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "7b5adf0a",
+   "it": "Un amore è finito.{05}{05}{05}"
+  },
+  {
+   "i": 86,
+   "src": "4f605058",
+   "it": "Cerchi qualcosa?{05}{05}{05}"
+  },
+  {
+   "i": 87,
+   "src": "726d761c",
+   "it": "Mayu mi ha mostrato il telefono.{05}{05}{05}"
+  },
+  {
+   "i": 88,
+   "src": "79d26a42",
+   "it": "\"Vai col nero.\"{05}{05}{05}"
+  },
+  {
+   "i": 89,
+   "src": "64cc88b9",
+   "it": "Dopo il concerto\nho perso la voce.{05}{05}{05}"
+  },
+  {
+   "i": 90,
+   "src": "f47825ad",
+   "it": "Speciale Lv3_Saori domanda 1{05}{05}{05}"
+  },
+  {
+   "i": 91,
+   "src": "f1aee25d",
+   "it": "Lavoro come\n{1B}C9consulente aziendale{1B}C1{1B}h0226.{05}{05}{05}"
+  },
+  {
+   "i": 92,
+   "src": "91a4c451",
+   "it": "Per questo do consigli a tutti,\nma sui vestiti vorrei aiuto io.{05}{05}{05}"
+  },
+  {
+   "i": 93,
+   "src": "c29c5033",
+   "it": "Una giacca... la scegli tu?\nUna che non mi faccia sfigurare\ncol mio {1B}C9cliente{1B}C1{1B}h0227.{05}{05}{05}"
+  },
+  {
+   "i": 94,
+   "src": "e07a3615",
+   "it": "Spec. Lv3_Saki domanda 1{05}{05}{05}"
+  },
+  {
+   "i": 95,
+   "src": "f90431c1",
+   "it": "Oh, qui ci sono\ncose carine, eh.{05}{05}{05}"
+  },
+  {
+   "i": 96,
+   "src": "1f39bc9d",
+   "it": "Shhh!{05}{05}{05}"
+  },
+  {
+   "i": 97,
+   "src": "7b734492",
+   "it": "...? Non dirmi che non mi conosci?\nSono apparsa nel servizio \"padre e\nfiglia\" sulla rivista!{05}{05}{05}"
+  },
+  {
+   "i": 98,
+   "src": "b4332e47",
+   "it": "Mh...\ncurioso.{05}{05}{05}"
+  },
+  {
+   "i": 99,
+   "src": "ee883e1a",
+   "it": "Allora scegli qualcosa\ne portamelo!{05}{05}{05}"
+  },
+  {
+   "i": 100,
+   "src": "0b742c25",
+   "it": "Guarda che sulla moda\nsono molto esigente, sai.{05}{05}{05}"
+  },
+  {
+   "i": 101,
+   "src": "85535a17",
+   "it": "Spec. Lv3_Youko domanda 1{05}{05}{05}"
+  },
+  {
+   "i": 102,
+   "src": "7caff841",
+   "it": "Sei proprio una sorellona\nin gamba, sai.{05}{05}{05}"
+  },
+  {
+   "i": 103,
+   "src": "e80345bc",
+   "it": "Adoro le ragazze che si\ndanno da fare, davvero!{05}{05}{05}"
+  },
+  {
+   "i": 104,
+   "src": "ae2aa702",
+   "it": "Anch'io faccio foto\nper lavoro, ma non\nstacco mai.{05}{05}{05}"
+  },
+  {
+   "i": 105,
+   "src": "664618b0",
+   "it": "Il riposo è quando non c'è lavoro,\nma le fatiche non si raccontano:\nquesto è essere professionisti.{05}{05}{05}"
+  },
+  {
+   "i": 106,
+   "src": "1b3cf4c5",
+   "it": "Ah, già, sono qui per i vestiti.\nAvete dei pantaloni?{05}{05}{05}"
+  },
+  {
+   "i": 107,
+   "src": "229ee7f0",
+   "it": "Spec. Lv3_Youko domanda 2{05}{05}{05}"
+  },
+  {
+   "i": 108,
+   "src": "b957506f",
+   "it": "Dopo il lavoro\nesco col maritino,\nmi serve un look.{05}{05}{05}"
+  },
+  {
+   "i": 109,
+   "src": "90244970",
+   "it": "Per quanto sia impegnata,\nuna donna deve essere bella!{05}{05}{05}"
+  },
+  {
+   "i": 110,
+   "src": "e6268bf0",
+   "it": "Complimenti o no,\nconta l'impegno.{05}{05}{05}"
+  },
+  {
+   "i": 111,
+   "src": "5510cd0e",
+   "it": "Ops, scusa!\nMi sono entusiasmata.{05}{05}{05}"
+  },
+  {
+   "i": 112,
+   "src": "b90181a4",
+   "it": "Mi fai vedere l'intimo?{05}{05}{05}"
+  },
+  {
+   "i": 113,
+   "src": "1344f579",
+   "it": "Spec. Lv3_Youko domanda 3{05}{05}{05}"
+  },
+  {
+   "i": 114,
+   "src": "4f7334d2",
+   "it": "Non sto bene se\nnon è tutto\nal 100%.{05}{05}{05}"
+  },
+  {
+   "i": 115,
+   "src": "ea12e8ea",
+   "it": "Forse anche per questo, alla\nfine ho rotto con il mio\nex promesso sposo.{05}{05}{05}"
+  },
+  {
+   "i": 116,
+   "src": "e55ce05b",
+   "it": "...Non c'è niente da fare.\nNon posso battere la fiacca.{05}{05}{05}"
+  },
+  {
+   "i": 117,
+   "src": "61bf21f3",
+   "it": "Ora ho trovato un\nmarito che mi capisce,\ncosì sono felice.{05}{05}{05}"
+  },
+  {
+   "i": 118,
+   "src": "18600235",
+   "it": "Mio marito vuole vedermi\ncon una gonna. Mi aiuti\na sceglierne una?{05}{05}{05}"
+  },
+  {
+   "i": 119,
+   "src": "29799321",
+   "it": "Spec. Lv3_Chigusa domanda 1{05}{05}{05}"
+  },
+  {
+   "i": 120,
+   "src": "02e381a2",
+   "it": "Oggi avete qualcosa\ndi bello?{05}{05}{05}"
+  },
+  {
+   "i": 121,
+   "src": "c7e109c3",
+   "it": "Sì,\nte lo porto subito.{05}{05}{05}"
+  },
+  {
+   "i": 122,
+   "src": "0bcfa861",
+   "it": "A cosa ti\nservirà?{05}{05}{05}"
+  },
+  {
+   "i": 123,
+   "src": "fe0a11a6",
+   "it": "Un congresso medico a Sapporo...{05}{05}{05}"
+  },
+  {
+   "i": 124,
+   "src": "d17679f9",
+   "it": "Mh? Perché tanta sorpresa?{05}{05}{05}"
+  },
+  {
+   "i": 125,
+   "src": "2880c557",
+   "it": "Eheh, nessuno mi aveva mai\npresa per un medico.{05}{05}{05}"
+  },
+  {
+   "i": 126,
+   "src": "aba96053",
+   "it": "Spec. Lv3_Chigusa domanda 2{05}{05}{05}"
+  },
+  {
+   "i": 127,
+   "src": "4ad24e5a",
+   "it": "Congresso a Roma tra una settimana.{05}{05}{05}"
+  },
+  {
+   "i": 128,
+   "src": "f01ca5d5",
+   "it": "Vado all'opera con le amiche,\nma voglio un bel vestito per\nil ragazzo che mi piace.{05}{05}{05}"
+  }
+ ]
+}

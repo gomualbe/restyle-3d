@@ -145,7 +145,30 @@ def test_fetch_extracts_tar_gz_strips_root(served, tmp_path):
     assert (dest / "LICENSE.txt").exists()
 
 
+def test_download_tries_again_when_busy(tmp_path, monkeypatch):
+    import urllib.error
+    fd = load_fetch_module()
+    codes, waits = [429, 503], []
+
+    def once(url, part):
+        if codes:
+            raise urllib.error.HTTPError(url, codes.pop(0), "busy", None, None)
+        part.write_bytes(b"ok")
+
+    monkeypatch.setattr(fd, "download_once", once)
+    monkeypatch.setattr(fd.time, "sleep", waits.append)
+    fd.download("https://example.invalid/x", tmp_path / "x")
+    assert (tmp_path / "x").read_bytes() == b"ok" and waits == [10, 30]
+
+    codes[:] = [404]
+    with pytest.raises(urllib.error.HTTPError):
+        fd.download("https://example.invalid/x", tmp_path / "y")
+    assert waits == [10, 30]
+
+
 def test_mac_artifacts_are_pinned():
     data = json.loads((REPO / "deps" / "versions.json").read_text(encoding="utf-8"))
     mac = {e["name"] for e in data["artifacts"] if e.get("platform") == "macos-arm64"}
     assert mac == {"zakuro-macos", "cpython-macos", "capstone-macos"}
+    linux = {e["name"] for e in data["artifacts"] if e.get("platform") == "linux-x64"}
+    assert linux == {"zakuro-linux", "cpython-linux", "capstone-linux"}

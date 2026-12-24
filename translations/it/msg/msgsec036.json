@@ -1,0 +1,25 @@
+{
+ "file": "msgsec036.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "db6851e8",
+   "it": "{02}{01}d ora è\nfan di {02}\nd!{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "7d86b9ec",
+   "it": "{02}{01}d e amiche ora\nsono fan di {02}\nd!{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "0d95ec5d",
+   "it": "{02}{01}d non è più\nfan di {02}\nd{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "f05b30d2",
+   "it": "{02}{01}d e amiche non\nsono più fan di {02}\nd{05}{05}{05}"
+  }
+ ]
+}

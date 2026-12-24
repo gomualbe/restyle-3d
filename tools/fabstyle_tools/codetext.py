@@ -33,12 +33,6 @@ def _words(code: bytes, lo: int, hi: int) -> dict[int, list[int]]:
     return out
 
 
-def _ascii(text: str, off: int) -> bytes:
-    if not text.isascii():
-        raise tables.TableError(f"field {off:#x} is not plain ASCII")
-    return text.encode("ascii")
-
-
 def pack(code: bytes, fields: list[dict], area: tuple[int, int] = POINTERS,
          extra: list[tuple[int, bytes]] = ()) -> bytes:
     """The IPS patch for these fields, and for the bytes of extra ((offset, bytes): changed
@@ -64,10 +58,10 @@ def pack(code: bytes, fields: list[dict], area: tuple[int, int] = POINTERS,
         for k in range(1, size):
             if (BASE + off + k in inside or BASE + off + k in outside) and k not in tails:
                 raise tables.TableError(f"field {off:#x} has a pointer to +{k}: give it a tail")
-        data = _ascii(f["en"], off) + b"\0"
+        data = tables.narrow(f["en"], off) + b"\0"
         shared = []  # a tail the English ends with points into it, like the linker did
         for k, en in tails.items():
-            tail = _ascii(en, off) + b"\0"
+            tail = tables.narrow(en, off) + b"\0"
             if data.endswith(tail):
                 shared.append((BASE + off + k, len(data) - len(tail), f"{off:#x}+{k}"))
             else:

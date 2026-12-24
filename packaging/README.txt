@@ -1,4 +1,4 @@
-FabStyle (Windows) v0.4.0
+FabStyle (Windows) v0.4.1
 
 Free project, made in spare time. If you enjoy it: https://ko-fi.com/gomualbe
 
@@ -12,32 +12,33 @@ REQUIREMENTS
 - Windows 10 or 11, 64-bit.
 - Your own DECRYPTED Japanese dump of the game, product code CTR-P-AFVJ, as a .3ds or .cci file.
   Encrypted dumps are rejected. No game data is included in this package.
-- Disk space: the zip is about 106 MB and unpacks to about 390 MB. The data folder needs about
-  40 MB (English text and font about 3 MB, the movie build about 36 MB), plus your save data.
+- Disk space: the zip is about 113 MB and unpacks to about 412 MB. The data folder needs about
+  40 MB (text, pictures and font a few MB, the movie build about 36 MB), plus your save data.
 
-ENGLISH
+LANGUAGES
 
-The English translation is part of this project and included in the package: no download. At setup
-it is written from your own dump into the data folder. What is in English: all dialogue and menu
-text, character names and titles. Not yet: text drawn as pictures (buttons such as Skip/OK/Yes/No,
-the title menu, some tabs), and cutscenes have no subtitles. These come in later releases.
+English and Italian are part of this project and included in the package: no download. At setup the
+text is written from your own dump into the data folder: dialogue, menus, names, the glossary, text
+in pictures (buttons, labels, the title menu), month names, and subtitles for the movies and voiced
+scenes. Japanese is the original game. The Italian was machine-translated and then corrected:
+if you find a mistake, please report it on the project page.
 
 FIRST RUN
 
 1. Start FabStyle.exe.
 2. Choose dump... and pick your .3ds or .cci file. The dump stays where it is: nothing is copied,
    it is only checked.
-3. Language screen: Play in English or Play in Japanese.
+3. Language screen: pick English, Italiano or Japanese from the list, then press the button below it.
 4. Setup screen with a progress bar; Cancel is available at any time. It takes a few seconds.
 5. Ready to play screen: Play starts the game in Zakuro, plus Settings, About and Quit. The window
    mode and scale you set in the launcher settings are passed on to Zakuro. The launcher comes back
-   when you close the game window. To change language later, open Settings and choose the other
+   when you close the game window. To change language later, open Settings and choose another
    language; the launcher sets it up again.
 
 RECOMPLAUNCHER
 
 The package contains recomplauncher.json, so RecompLauncher (https://recomplauncher.com) can install
-and run FabStyle for you: it asks for your dump, offers the English option, runs the setup and starts Zakuro. In
+and run FabStyle for you: it asks for your dump, offers English and Italian, runs the setup and starts Zakuro. In
 that case RecompLauncher chooses the data folder.
 
 DATA FOLDER AND PORTABLE MODE
@@ -48,8 +49,8 @@ Portable mode: put a file named portable.txt next to FabStyle.exe and everything
 
 Layout of the data folder:
   config.ini                 settings and the dump path
-  prepared-0.4.0             setup done marker
-  mods\0004000000071D00\     English text and font, if English is chosen
+  prepared-0.4.1             setup done marker
+  mods\0004000000071D00\     the chosen language's text, pictures and font
   user\savedata\             save data
   zakuro.log                 emulator log
   logs\                      launcher logs
@@ -85,7 +86,7 @@ The dump is rejected
 "Your game dump was moved or deleted"
   The path in config.ini no longer points at the file. Choose it again.
 
-English setup fails ("differs from the text it was translated from")
+English or Italian setup fails ("differs from the text it was translated from")
   Your dump is not the exact revision the translation was made for. Japanese still works.
 
 The game closed with an error
@@ -106,7 +107,7 @@ If you enjoy FabStyle, you can support its development: https://ko-fi.com/gomual
 
 CREDITS AND LEGAL
 
-English translation by the restyle-3d project, MIT license — https://github.com/gomualbe/restyle-3d
+English and Italian translations by the restyle-3d project, MIT license — https://github.com/gomualbe/restyle-3d
 
 Zakuro by fearkov, MIT license, see zakuro\LICENSE.
 Font M PLUS Rounded 1c, SIL Open Font License 1.1, see fonts\OFL.txt.
@@ -119,10 +120,11 @@ affiliated with, endorsed by, or sponsored by the rights holders.
 
 Italiano (riassunto)
 
-La v0.4.0 usa l'emulatore Zakuro incluso nel pacchetto.
+La v0.4.1 usa l'emulatore Zakuro incluso nel pacchetto.
 Filmati fluidi: dopo la preparazione FabStyle compila da solo il codice del gioco, una volta (circa 4 minuti).
 Serve il proprio dump giapponese decrittato di CTR-P-AFVJ (.3ds o .cci).
 Il pacchetto non contiene dati di gioco.
-La traduzione inglese è inclusa, senza download: dialoghi, menu e nomi. Pulsanti disegnati e sottotitoli
-dei filmati arriveranno in seguito.
+Le traduzioni inglese e italiana sono incluse, senza download: dialoghi, menu, nomi, scritte nelle
+immagini e sottotitoli. Per l'italiano scegli Italiano dal menu a tendina e premi il pulsante.
+La traduzione italiana è automatica e poi corretta: se trovi errori, segnalali.
 La documentazione completa è in inglese qui sopra.

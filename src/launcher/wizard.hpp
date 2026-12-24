@@ -14,7 +14,7 @@ namespace fab {
 
 enum class LauncherState { NeedDump, ChooseLanguage, Preparing, Ready, Running, Error, NeedCompiler };
 
-enum class Language { English, Japanese };
+enum class Language { English, Italian, Japanese };
 
 enum class CommandKind { None, Prepare, Launch, Recompile };
 struct Command {
@@ -100,7 +100,7 @@ public:
 
 private:
     bool rom_present() const;
-    bool prepared() const;  // <data>/prepared-0.4.0 names the configured variant
+    bool prepared() const;  // <data>/prepared-0.4.1 names the configured variant
     bool save();
     Command advance();
     Command launch_command() const;

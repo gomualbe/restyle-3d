@@ -1,0 +1,430 @@
+{
+ "file": "msgsec158.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "5f5aa6df",
+   "it": "Speciale Lv2_Helen domanda 1{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "13e6c7e1",
+   "it": "Mi porterà al musical\nche ho sempre voluto vedere!{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "87b6653b",
+   "it": "Devo vestirmi elegante...\nAvete un vestito?{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "160d44db",
+   "it": "Speciale Lv2_Helen domanda 2{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "6367e08a",
+   "it": "Vado a un seminario.\nHai una bella gonna?{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "2ae9a393",
+   "it": "Speciale Lv2_Aya domanda 1{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "c1a7085d",
+   "it": "Sei del Leone, vero?\nQuest'anno al Leone va bene\nqualsiasi cosa faccia.{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "c65b150c",
+   "it": "L'oroscopo dice che per\nessere ancora più unita\nal mio ragazzo devo...{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "118aea06",
+   "it": "Pare servano scarpe nuove.\nQuali mi consigli?{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "76a7305a",
+   "it": "Speciale Lv2_Aya domanda 2{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "17c06135",
+   "it": "Oggi sono giù di corda...\nHo seguito l'oroscopo, ma\nabbiamo finito per litigare...{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "ac1ad65e",
+   "it": "Credo che smetterò con\nl'oroscopo per un po'.{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "ad71235e",
+   "it": "Oggi riparto da zero,\nsono venuta a comprare vestiti.{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "4b53ee32",
+   "it": "Mi scegli una bella\ncamicetta?{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "bef28267",
+   "it": "Speciale Lv2_Mitsuki domanda 1{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "1401ba2f",
+   "it": "Ah, scusa... Avete\npantaloni {1B}C9casual{1B}C1{1B}h0272?{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "7eb9b8c7",
+   "it": "Speciale Lv2_Mitsuki domanda 2{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "704c991e",
+   "it": "Avete dei top?{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "e4819cec",
+   "it": "Speciale Lv2_Chloe domanda 1{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "11a8b297",
+   "it": "Avete dei vestiti?{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "35d6fe5c",
+   "it": "Speciale Lv2_Urara domanda 1{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "0d9df4e1",
+   "it": "La vostra {1B}C9esposizione{1B}C1{1B}h0027\nè piena di aria natalizia,\nè così bella...!{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "1ed42850",
+   "it": "Urara vorrebbe un capospalla\n{1B}C9Basic{1B}C1{1B}h0278, ne avete?{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "7712705c",
+   "it": "Ehm... Ma qui non fate i\n{1B}C9Saldi di Natale{1B}C1{1B}h0238?{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "7cd58f36",
+   "it": "Che delusione...\nTorno a casa così.{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "b4396136",
+   "it": "Speciale Lv2_Junko domanda 1{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "b1ac80bb",
+   "it": "Ehi bella, fammi\nvedere l'intimo!{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "34460e9e",
+   "it": "Speciale Lv2_Junko domanda 2{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "16ecc612",
+   "it": "Ehi, bella!\nFammi vedere il capo\nche mi sta meglio!{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "ab1548ac",
+   "it": "Budget?{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "3a7d0844",
+   "it": "Costi quel che costi, va\nbene, va bene. Mi stai a\nsentire?{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "25e508e4",
+   "it": "Per cosa ti serve?{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "906bbc87",
+   "it": "Meno male che me l'hai chiesto!{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "8e10535e",
+   "it": "Ultimamente c'è una tipa\nche ci prova col mio ragazzo...{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "1f7a087c",
+   "it": "E il mio ragazzo non sembra\nper niente dispiaciuto.{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "eeb6ee5b",
+   "it": "Dicono che esca con chiunque,\nche squallore!{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "693bd8a5",
+   "it": "Gli farò aprire gli occhi!{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "bf619b72",
+   "it": "Speciale Lv2_Junko domanda 3{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "6a1a4451",
+   "it": "Non gliela faccio passare!\nBella, fammi vedere\nqualche giacca!{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "12bbb342",
+   "it": "Quella che ci\nha provato...{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "c1d0fd3a",
+   "it": "\"C'è una festa presto,\nvieni anche tu!\", mi fa.{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "a28473a6",
+   "it": "Ma no, ma perché mai\ndovrei andare in un posto così?{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "de2d9b91",
+   "it": "Il mio ragazzo non è da meno.\nSolo perché è bella,\nha accettato subito!{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "0d7448df",
+   "it": "Scommetto che vuole battermi\ncon un vestito tutto volant.\nMa non le andrà bene!{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "d1181546",
+   "it": "L'armatura di una donna\nè la giacca. Look impeccabile\ne la festa è mia!{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "49779089",
+   "it": "Speciale Lv2_Junko domanda 4{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "b9d4b586",
+   "it": "Sai... In realtà sono\nandata a una festa\ncol mio ragazzo.{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "f6889881",
+   "it": "Quando è finita,\nsi è fatto serio\ne ha detto...{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "4f521317",
+   "it": "\"Alla fine sei tu che amo.\"\n...Questo mi ha detto!\nChe imbarazzo!{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "8679026a",
+   "it": "Fammi vedere i pantaloni, oggi!{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "a092604b",
+   "it": "Speciale Lv2_Noel domanda 1{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "3c297b03",
+   "it": "Uffa, la gelosia tra\ndonne fa paura!{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "0b0e636d",
+   "it": "Sei stanca, eh?{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "459bcff2",
+   "it": "Sì, un po'...{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "b41960ce",
+   "it": "Nuovi arrivi!{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "c934265b",
+   "it": "Oh, fammi vedere! Lo\nshopping mi calma.{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "cfd94a18",
+   "it": "Oh, c'è un tipo fidanzato\nche ha un debole per Noel...{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "1b6e49e4",
+   "it": "La sua ragazza è gelosa e\nse la prende con Noel.{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "1bd7a029",
+   "it": "Per forza le\ncarine piacciono.{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "82a5a761",
+   "it": "...Faccio shopping\nper tirarmi su.\nC'è qualcosa?{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "52032ee9",
+   "it": "Speciale Lv2_Noel domanda 2{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "d6899bec",
+   "it": "Alla mia prossima\nfesta inviterò tanti\nragazzi!{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "e5d190eb",
+   "it": "Noel è la star, ci vuole\nper forza un vestito\nda principessa.{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "61af5585",
+   "it": "Speciale Lv2_Noel domanda 3{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "b238afe9",
+   "it": "Uff, che noia.\nFaccio shopping per\ndistrarmi.{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "d354dbf2",
+   "it": "Hai niente di bello~?{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "97465db8",
+   "it": "Speciale Lv2_Mako domanda 1{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "15927264",
+   "it": "L'altro giorno mi è arrivata\nuna mail. Non sapevo\nche Kei fosse in città!{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "344a8185",
+   "it": "Da piccole\ngiocavamo insieme.{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "10b56283",
+   "it": "Ceno con Kei,\ndopo tanto tempo!{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "feccd2a7",
+   "it": "Non ci vediamo da tanto,\nquindi voglio vestirmi bene.\nAvete dei top?{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "60359e4f",
+   "it": "Speciale Lv2_Mako domanda 2{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "77e40812",
+   "it": "%s, sei sempre\ncosì elegante!{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "9e965217",
+   "it": "Puoi usare il tuo talento\nanche sul mio look?{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "4108f690",
+   "it": "Mh... Mi scegli\nun top, per favore?{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "34973584",
+   "it": "Speciale Lv2_Naomi domanda 1{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "0b7bb2d6",
+   "it": "Ah, eccoti, %s!\nEhi, avete\nvestiti carini?{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "503bb68b",
+   "it": "Aspetta qui,\nlo prendo.{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "5af991df",
+   "it": "Per quale occasione?{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "677d0474",
+   "it": "Nooo, è un segreto!\nS-E-G-R-E-T-O!{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "cfaae8cb",
+   "it": "Speciale Lv2_Naomi domanda 2{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "6f4e8384",
+   "it": "Ah, %s!\nAvete capi o accessori\ncon fiocchi?{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "03a113b8",
+   "it": "Speciale Lv2_Midori domanda 1{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "1dcfab97",
+   "it": "Ciao,\n%s.{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "39196d15",
+   "it": "Spero di trovare\nun bel top oggi.{05}{05}{05}"
+  }
+ ]
+}

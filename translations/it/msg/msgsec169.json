@@ -1,0 +1,435 @@
+{
+ "file": "msgsec169.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "edad0e50",
+   "it": "Servizio Spec. Lv3_Mirei 1a{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "0321a540",
+   "it": "Oh... Elegante.\nNe prendo uno.{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "b5c73460",
+   "it": "...Orrendo, uguale al\nmio. Me ne vado.{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "43149439",
+   "it": "...Non granché.\nMe ne vado.{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "0d4c947c",
+   "it": "Servizio Spec. Lv3_Mirei 2a{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "86865471",
+   "it": "Che bello.\nLo compro.\nRingraziami.{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "b08bbde3",
+   "it": "Deludente.\nCome il mio.\nMe ne vado.{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "52bc8bcd",
+   "it": "Deludente.\nMe ne vado.{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "9492f405",
+   "it": "Servizio Spec. Lv3_Ruri 1a{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "a172efbf",
+   "it": "...Secondo me va bene.\nGrazie mille.{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "a762b975",
+   "it": "...Sembra uguale al mio,\nposso rifiutare?{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "e4a24fd8",
+   "it": "...Posso rifiutare?{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "bcb53597",
+   "it": "Servizio Spec. Lv3_Ruri 2a{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "90aa35c4",
+   "it": "Ah, questo...\nMi piace davvero.{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "8e1b0085",
+   "it": "...Uguale al mio.\nMeglio cercare\nin altri negozi?{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "2380515c",
+   "it": "...Meglio cercare\nin altri negozi?{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "3bf80214",
+   "it": "Servizio Spec. Lv3_Noriko 1a{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "5e67b859",
+   "it": "Ah!\nChe bello!{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "065dbabb",
+   "it": "...Questo è\nuguale al mio.{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "5a2454de",
+   "it": "...Questo non\nmi sta bene.{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "e86031d0",
+   "it": "Servizio Spec. Lv3_Noriko 2a{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "1ac016c2",
+   "it": "Eheh, così\nce la farò!{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "c30b407e",
+   "it": "È uguale al mio...\nVolevo che trovassi\nqualcosa che non ho...{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "3c5acd09",
+   "it": "Vorrei che cercassi\nqualcosa più adatto a me.{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "1a641140",
+   "it": "Servizio Spec. Lv3_Sara 1a{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "03da70a4",
+   "it": "Sì, prendo questo.{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "ba7607e4",
+   "it": "...Ce l'ho già.{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "896a420c",
+   "it": "...Non è il mio stile.{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "258e6af8",
+   "it": "Servizio Spec. Lv3_Sara 2a{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "911fe3ea",
+   "it": "Bene. Lo vedrò\nvestita così.{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "50e3fcc6",
+   "it": "...Non va bene.\nUguale al mio!{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "41662d61",
+   "it": "...Non va bene.{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "e86699b7",
+   "it": "Servizio Spec. Lv3_Neon 1a{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "ed02f62b",
+   "it": "Che stile!\nPrendo questo.{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "2e731885",
+   "it": "È uguale\nal mio...{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "2ae4eb3c",
+   "it": "Non è proprio il mio stile...{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "adcc590b",
+   "it": "Servizio Spec. Lv3_Neon 2a{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "90faa572",
+   "it": "Adoro queste cose!\nTe ne intendi, titolare!{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "1c900e31",
+   "it": "Meglio no,\nè uguale al mio...{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "769c465a",
+   "it": "Meglio di no.{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "ad322798",
+   "it": "Servizio Spec. Lv3_Hitomi 2a{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "5fe67c2c",
+   "it": "Questo è perfetto!{05}{05}{05}"
+  },
+  {
+   "i": 42,
+   "src": "98b18061",
+   "it": "È uguale al mio!\nScegli sul serio!{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "5f389f0d",
+   "it": "Uffa,\nscegli sul serio!{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "9c50e676",
+   "it": "Servizio Spec. Lv3_Tamaki 2a{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "5447838c",
+   "it": "Wow... incantevole.\nPrendo questo.{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "44211a2b",
+   "it": "Hmm, ce l'ho già uguale...\nNon oggi.{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "e1926f3a",
+   "it": "Ah, un po' no...\nNon oggi.{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "7e8daded",
+   "it": "Servizio Spec. Lv3_Manami 2a{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "b5aaf04f",
+   "it": "Ideale!\nPrendo questo.{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "41c89098",
+   "it": "Ce l'ho già...{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "2f4d063d",
+   "it": "Chissà perché, non\nmi convince...{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "79f09ce3",
+   "it": "Servizio Spec. Lv4_Ange 1a{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "9cec244a",
+   "it": "Lo prendo.{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "0bba65cc",
+   "it": "Oh, ce l'ho già...{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "7bb8fda1",
+   "it": "L'assortimento qui\nnon è granché...{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "3df07fce",
+   "it": "Servizio Spec. Lv4_Yoshino 1a{05}{05}{05}"
+  },
+  {
+   "i": 57,
+   "src": "f4016983",
+   "it": "Ma che bei top! A questo\nprezzo ne prenderei due.{05}{05}{05}"
+  },
+  {
+   "i": 58,
+   "src": "649eca44",
+   "it": "Ne ho già uno, quindi...\nAvrei preso due top se ne\navessi trovati di belli.{05}{05}{05}"
+  },
+  {
+   "i": 59,
+   "src": "715facde",
+   "it": "Mh, non mi piace molto. Avrei preso\ndue top se avessi trovato qualcosa\ndi bello.{05}{05}{05}"
+  },
+  {
+   "i": 60,
+   "src": "bbcc6c9a",
+   "it": "Mio marito ora è un\nboss: è dura, ma\ngirano più soldi...{05}{05}{05}"
+  },
+  {
+   "i": 61,
+   "src": "4c449d83",
+   "it": "Beh, tornerò.{05}{05}{05}"
+  },
+  {
+   "i": 62,
+   "src": "e9d0c31b",
+   "it": "Ehi, titolare, hai\nsentito? È un boss!{05}{05}{05}"
+  },
+  {
+   "i": 63,
+   "src": "f9bb6e08",
+   "it": "La moglie di un boss, eh!\nSe trova da ridire, che paura!{05}{05}{05}"
+  },
+  {
+   "i": 64,
+   "src": "4dfa70d8",
+   "it": "Servizio Spec. Lv4_Yoshino 2a{05}{05}{05}"
+  },
+  {
+   "i": 65,
+   "src": "b4e551cf",
+   "it": "Mi piace!{05}{05}{05}"
+  },
+  {
+   "i": 66,
+   "src": "4fddb68e",
+   "it": "Ne ho già uno,\nnon mi serve.{05}{05}{05}"
+  },
+  {
+   "i": 67,
+   "src": "8a164350",
+   "it": "Non fa per me...\nPeccato.{05}{05}{05}"
+  },
+  {
+   "i": 68,
+   "src": "22438872",
+   "it": "Servizio Spec. Lv4_Yoshino 3a{05}{05}{05}"
+  },
+  {
+   "i": 69,
+   "src": "ba08c06b",
+   "it": "Bello... prendo questo.{05}{05}{05}"
+  },
+  {
+   "i": 70,
+   "src": "a7142ba8",
+   "it": "Ne ho già uno,\nnon mi serve...{05}{05}{05}"
+  },
+  {
+   "i": 71,
+   "src": "37d5f242",
+   "it": "Non fa per me...\nPeccato, passo\noggi.{05}{05}{05}"
+  },
+  {
+   "i": 72,
+   "src": "4848d0ac",
+   "it": "Servizio Spec. Lv4_Kanoko 1a{05}{05}{05}"
+  },
+  {
+   "i": 73,
+   "src": "e861e508",
+   "it": "Fai un gran lavoro, eh?\nGrazie mille!{05}{05}{05}"
+  },
+  {
+   "i": 74,
+   "src": "3b2f9750",
+   "it": "È uguale al\nmio... Oggi passo.{05}{05}{05}"
+  },
+  {
+   "i": 75,
+   "src": "631cee9d",
+   "it": "Non è nel mio\nstile... Passo.{05}{05}{05}"
+  },
+  {
+   "i": 76,
+   "src": "c281bc90",
+   "it": "Servizio Spec. Lv4_Kanoko 2a{05}{05}{05}"
+  },
+  {
+   "i": 77,
+   "src": "a68f4940",
+   "it": "Che divertimento!\nCosì si fa shopping!{05}{05}{05}"
+  },
+  {
+   "i": 78,
+   "src": "264f610d",
+   "it": "Uguale al mio...\nTorno a casa.{05}{05}{05}"
+  },
+  {
+   "i": 79,
+   "src": "620a4336",
+   "it": "Non posso metterlo!\nDovresti studiare\ni gusti dei clienti.{05}{05}{05}"
+  },
+  {
+   "i": 80,
+   "src": "3536bd79",
+   "it": "Servizio Spec. Lv4_Kanoko 3a{05}{05}{05}"
+  },
+  {
+   "i": 81,
+   "src": "1b8eeeaa",
+   "it": "Sì, è questo!\nTu capisci\ni miei gusti!{05}{05}{05}"
+  },
+  {
+   "i": 82,
+   "src": "d3ca9a8d",
+   "it": "Con la crisi, servono proprio\nnegozi scintillanti\ncome questo!{05}{05}{05}"
+  },
+  {
+   "i": 83,
+   "src": "de85a75d",
+   "it": "Tornerò spesso qui!\nLe donne sono\npiene di energia!{05}{05}{05}"
+  },
+  {
+   "i": 84,
+   "src": "fa33c26d",
+   "it": "Come il mio...{05}{05}{05}"
+  },
+  {
+   "i": 85,
+   "src": "8030119b",
+   "it": "No, no...\nHai ancora da imparare.{05}{05}{05}"
+  }
+ ]
+}

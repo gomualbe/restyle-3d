@@ -1,0 +1,285 @@
+{
+ "file": "msgsec129.dat",
+ "strings": [
+  {
+   "i": 0,
+   "src": "c9ef238f",
+   "it": "Caffè{05}{05}{05}"
+  },
+  {
+   "i": 1,
+   "src": "fa789fef",
+   "it": "{1B}C9Accademia di Moda{1B}C6{1B}h0018 --\nprestigiosa scuola di moda e affari{05}{05}{05}"
+  },
+  {
+   "i": 2,
+   "src": "a10dae90",
+   "it": "Con un elegante vestito\nnero, sono uscita.{05}{05}{05}"
+  },
+  {
+   "i": 3,
+   "src": "ee4e4ab9",
+   "it": "Col caffè in mano,\ncontrollo le vendite\nandando a scuola.{05}{05}{05}"
+  },
+  {
+   "i": 4,
+   "src": "697b927e",
+   "it": "Naomi & Leo 1{05}{05}{05}"
+  },
+  {
+   "i": 5,
+   "src": "45b4581a",
+   "it": "Finanza{05}{05}{05}"
+  },
+  {
+   "i": 6,
+   "src": "58be868f",
+   "it": "Naomi & Leo 2{05}{05}{05}"
+  },
+  {
+   "i": 7,
+   "src": "4d07868d",
+   "it": "Naomi & Leo 4{05}{05}{05}"
+  },
+  {
+   "i": 8,
+   "src": "5ddc7177",
+   "it": "Naomi & Leo 5{05}{05}{05}"
+  },
+  {
+   "i": 9,
+   "src": "4e1bdb71",
+   "it": "Campus di Leo 1{05}{05}{05}"
+  },
+  {
+   "i": 10,
+   "src": "4e1bdb71",
+   "it": "Campus di Leo 1{05}{05}{05}"
+  },
+  {
+   "i": 11,
+   "src": "4e1bdb71",
+   "it": "Campus di Leo 1{05}{05}{05}"
+  },
+  {
+   "i": 12,
+   "src": "cce6577d",
+   "it": "%s! Quando Leo si allena\na basket si muove proprio\ndiversamente dagli altri.{05}{05}{05}"
+  },
+  {
+   "i": 13,
+   "src": "4134ffac",
+   "it": "Ehi, di cosa state\nparlando?{05}{05}{05}"
+  },
+  {
+   "i": 14,
+   "src": "d2014db2",
+   "it": "Campus di Leo 4{05}{05}{05}"
+  },
+  {
+   "i": 15,
+   "src": "108daf3b",
+   "it": "Critiche{05}{05}{05}"
+  },
+  {
+   "i": 16,
+   "src": "21c0bc26",
+   "it": "Compiti{05}{05}{05}"
+  },
+  {
+   "i": 17,
+   "src": "66264346",
+   "it": "Sostituta modella{05}{05}{05}"
+  },
+  {
+   "i": 18,
+   "src": "40ddfd1c",
+   "it": "Voci sull'assistente{05}{05}{05}"
+  },
+  {
+   "i": 19,
+   "src": "67737ae1",
+   "it": "Verifica assistente{05}{05}{05}"
+  },
+  {
+   "i": 20,
+   "src": "e0e56df4",
+   "it": "Parere studenti{05}{05}{05}"
+  },
+  {
+   "i": 21,
+   "src": "12b5be82",
+   "it": "Dopo Leo fallito 2{05}{05}{05}"
+  },
+  {
+   "i": 22,
+   "src": "75341e49",
+   "it": "Curiosità Accademia 1{05}{05}{05}"
+  },
+  {
+   "i": 23,
+   "src": "b4d86e9b",
+   "it": "Oh, ciao.\nSono Chie Ogawa.{05}{05}{05}"
+  },
+  {
+   "i": 24,
+   "src": "1ee4a326",
+   "it": "Sei {1B}C9titolare{1B}C1{1B}h0005 di un negozio? Ho\nsentito bene?{05}{05}{05}"
+  },
+  {
+   "i": 25,
+   "src": "710d8cba",
+   "it": "L'ho sentito a lezione\ndi Fleming. Che forte!{05}{05}{05}"
+  },
+  {
+   "i": 26,
+   "src": "9c8edb82",
+   "it": "Tante nel corso di Business\nvogliono diventare\n{1B}C9titolari{1B}C1{1B}h0005, sai.{05}{05}{05}"
+  },
+  {
+   "i": 27,
+   "src": "263f7739",
+   "it": "Sarai di sicuro\nl'idolo di tutte,\neh?{05}{05}{05}"
+  },
+  {
+   "i": 28,
+   "src": "2c111146",
+   "it": "Posso chiamarti %s?\nPiacere di\nconoscerti!{05}{05}{05}"
+  },
+  {
+   "i": 29,
+   "src": "c3813000",
+   "it": "Info Accademia 2{05}{05}{05}"
+  },
+  {
+   "i": 30,
+   "src": "f7f63f93",
+   "it": "Ehi, %s\nvolevo chiederti\nuna cosa.{05}{05}{05}"
+  },
+  {
+   "i": 31,
+   "src": "dd9c00f4",
+   "it": "\"%s\" Arisa è\ntua sorella?{05}{05}{05}"
+  },
+  {
+   "i": 32,
+   "src": "c07e78d9",
+   "it": "Oh, vero? Stesso\ncognome, ecco perché.{05}{05}{05}"
+  },
+  {
+   "i": 33,
+   "src": "4ad0a04a",
+   "it": "In biblioteca c'è una foto\ndi tutti i vincitori\ndel {1B}C9Gufo{1B}C1{1B}h0245, sai.{05}{05}{05}"
+  },
+  {
+   "i": 34,
+   "src": "9bbfa49a",
+   "it": "Tua sorella ha preso il\n{1B}C9Gufo Oro{1B}C1{1B}h0214, giusto?{05}{05}{05}"
+  },
+  {
+   "i": 35,
+   "src": "c092ccea",
+   "it": "Il {1B}C9Gufo{1B}C6{1B}h0245 ha quattro tipi:\n{1B}C9Gufo Bronzo{1B}C6{1B}h0136, {1B}C9Gufo Argento{1B}C6{1B}h0183,\n{1B}C9Gufo Oro{1B}C6{1B}h0214, {1B}C9Gufo Diamante{1B}C6{1B}h0216.{05}{05}{05}"
+  },
+  {
+   "i": 36,
+   "src": "9acd8328",
+   "it": "Primo anno, gennaio:\n{1B}C9Gufo Bronzo{1B}C6{1B}h0136.{05}{05}{05}"
+  },
+  {
+   "i": 37,
+   "src": "dc23ad54",
+   "it": "E ho sentito che al\n{1B}C9Business Award{1B}C1{1B}h0002 hai vinto\nil {1B}C9Premio Oro{1B}C1{1B}h0023, eh?{05}{05}{05}"
+  },
+  {
+   "i": 38,
+   "src": "4c965cd1",
+   "it": "Bella e, onestamente,\nperfetta. Devi impegnarti\ndi più anche tu!{05}{05}{05}"
+  },
+  {
+   "i": 39,
+   "src": "bd5da997",
+   "it": "Io punto al Premio\nPlatino, quindi\nnessun problema!{05}{05}{05}"
+  },
+  {
+   "i": 40,
+   "src": "05410cd5",
+   "it": "{1B}C9Premio Platino{1B}C1{1B}h0003?\nPunti in alto, eh...{05}{05}{05}"
+  },
+  {
+   "i": 41,
+   "src": "ee671df1",
+   "it": "Brava te.\nForza, dai!{05}{05}{05}"
+  },
+  {
+   "i": 43,
+   "src": "0302a50d",
+   "it": "Ehi! Non farti\nintimidire!{05}{05}{05}"
+  },
+  {
+   "i": 44,
+   "src": "998453f0",
+   "it": "Per battere tua sorella\nbasta il\n{1B}C9Premio Platino{1B}C1{1B}h0003, no?{05}{05}{05}"
+  },
+  {
+   "i": 45,
+   "src": "163e54dc",
+   "it": "Ma allora all'{1B}C9Accademia{1B}C1{1B}h0001\nci tocca almeno il {1B}C9Gufo Diamante{1B}C1{1B}h0216.\nImpegniamoci entrambi!{05}{05}{05}"
+  },
+  {
+   "i": 46,
+   "src": "13bd36b2",
+   "it": "Info Accademia 3{05}{05}{05}"
+  },
+  {
+   "i": 47,
+   "src": "deec4e00",
+   "it": "Permetti un attimo?\nTu sei %s,\nvero?{05}{05}{05}"
+  },
+  {
+   "i": 48,
+   "src": "ff1122ce",
+   "it": "Per caso sei\n%s, sorella\ndi Arisa?{05}{05}{05}"
+  },
+  {
+   "i": 49,
+   "src": "57a7a452",
+   "it": "Ecco... Avete lo\nstesso cognome.{05}{05}{05}"
+  },
+  {
+   "i": 50,
+   "src": "92916db9",
+   "it": "In biblioteca sono esposte\nle foto di tutti i vincitori\ndel {1B}C9Gufo{1B}C1{1B}h0245.{05}{05}{05}"
+  },
+  {
+   "i": 51,
+   "src": "e88e5e70",
+   "it": "Anche tua sorella Arisa è\ntra i vincitori del\n{1B}C9Gufo Oro{1B}C1{1B}h0214.{05}{05}{05}"
+  },
+  {
+   "i": 52,
+   "src": "c092ccea",
+   "it": "Il {1B}C9Gufo{1B}C6{1B}h0245 ha quattro tipi:\n{1B}C9Gufo Bronzo{1B}C6{1B}h0136, {1B}C9Gufo Argento{1B}C6{1B}h0183,\n{1B}C9Gufo Oro{1B}C6{1B}h0214, {1B}C9Gufo Diamante{1B}C6{1B}h0216.{05}{05}{05}"
+  },
+  {
+   "i": 53,
+   "src": "9acd8328",
+   "it": "Primo anno, gennaio:\n{1B}C9Gufo Bronzo{1B}C6{1B}h0136.{05}{05}{05}"
+  },
+  {
+   "i": 54,
+   "src": "22597453",
+   "it": "Per vincere al {1B}C9Business Award{1B}C1{1B}h0002\nil {1B}C9Premio Oro{1B}C1{1B}h0023\nservono voti così, pare.{05}{05}{05}"
+  },
+  {
+   "i": 55,
+   "src": "9228716a",
+   "it": "Con una sorella così brava\ndev'essere davvero dura\nper te.{05}{05}{05}"
+  },
+  {
+   "i": 56,
+   "src": "94830f2e",
+   "it": "Oh, cara...\nCon permesso.{05}{05}{05}"
+  }
+ ]
+}
