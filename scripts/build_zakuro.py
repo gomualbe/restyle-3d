@@ -3,12 +3,13 @@
 Usage: python scripts/build_zakuro.py [--platform windows|macos-arm64|linux-x64] [--src DIR] [--dest DIR]
 
 The patches add what the English needs from the emulator (subtitles over the movies and voiced
-scenes, read from mods/<title>/subtitles/). The result replaces the release binary fetch_deps put
+scenes, read from mods/<title>/subtitles/) and the hook our own menus use (window.patch). The result replaces the release binary fetch_deps put
 in third_party/: zakuro/zakuro.exe on Windows, zakuro-linux/zakuro on Linux, the program in zakuro-macos/Contents/MacOS on macOS,
 which is then signed ad hoc again. Run it after scripts/fetch_deps.py. Needs git and cargo; on a
 windows-gnu Rust it links with third_party/llvm-mingw.
 """
 import argparse
+import hashlib
 import os
 import platform
 import shutil
@@ -36,6 +37,11 @@ def run(cmd, cwd=None, env=None, check=True):
     return done.returncode
 
 
+def host_platform() -> str:
+    return "macos-arm64" if sys.platform == "darwin" and platform.machine() == "arm64" else \
+        "linux-x64" if sys.platform == "linux" else "windows"
+
+
 def cargo() -> str:
     exe = "cargo.exe" if os.name == "nt" else "cargo"
     return shutil.which("cargo") or str(Path.home() / ".cargo" / "bin" / exe)
@@ -49,13 +55,18 @@ def checkout(src: Path) -> None:
     head = subprocess.run(["git", "rev-parse", "HEAD"], cwd=src, capture_output=True, text=True).stdout.strip()
     if head != REV:
         raise BuildError(f"{src} is at {head}, not {TAG} ({REV})")
-    if all(run(["git", "apply", "--reverse", "--check", patch], cwd=src, check=False) == 0 for patch in PATCHES):
+    # the patches build on each other, so a note of which ones are in instead of trying them backwards
+    stamp = src / ".git" / "fabstyle-patches"
+    wanted = hashlib.sha256(b"".join(patch.read_bytes().replace(b"\r\n", b"\n") for patch in PATCHES)).hexdigest()
+    if stamp.is_file() and stamp.read_text().strip() == wanted:
         return  # all in already
+    stamp.unlink(missing_ok=True)
     # an older version of the patches: back to the pinned tree, then the patches as they are now
     run(["git", "reset", "--hard", "--quiet", REV], cwd=src)
     run(["git", "clean", "-fdq", "--exclude=target"], cwd=src)
     for patch in PATCHES:
         run(["git", "apply", "--whitespace=nowarn", patch], cwd=src)
+    stamp.write_text(wanted + "\n")
 
 
 def gnu_env(src: Path, env: dict) -> dict:
@@ -121,9 +132,7 @@ def install(program: Path, target: str, dest: Path) -> Path:
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    host = "macos-arm64" if sys.platform == "darwin" and platform.machine() == "arm64" else \
-        "linux-x64" if sys.platform == "linux" else "windows"
-    ap.add_argument("--platform", default=host, choices=["windows", "macos-arm64", "linux-x64"])
+    ap.add_argument("--platform", default=host_platform(), choices=["windows", "macos-arm64", "linux-x64"])
     ap.add_argument("--src", type=Path, default=REPO / "build" / "zakuro-src")
     ap.add_argument("--dest", type=Path, default=REPO / "third_party")
     args = ap.parse_args(argv)

@@ -1,0 +1,501 @@
+diff --git a/crates/zakuro/src/cli.rs b/crates/zakuro/src/cli.rs
+index c1278b1..066da32 100644
+--- a/crates/zakuro/src/cli.rs
++++ b/crates/zakuro/src/cli.rs
+@@ -2,7 +2,7 @@
+ 
+ use zakuro_gpu::RendererKind;
+ 
+-#[derive(Debug, Clone)]
++#[derive(Debug, Clone, Default)]
+ pub struct Options {
+     /// the game to start, none to open the library
+     pub rom: Option<String>,
+diff --git a/crates/zakuro/src/gamepad.rs b/crates/zakuro/src/gamepad.rs
+index 8547446..e54201e 100644
+--- a/crates/zakuro/src/gamepad.rs
++++ b/crates/zakuro/src/gamepad.rs
+@@ -18,6 +18,8 @@ pub struct Gamepads {
+     pro: Controllers,
+     /// the buttons they held at the last poll, to tell which got pressed since
+     pro_held: Vec<Button>,
++    /// the name of the controller a button was last pressed on
++    last: Option<String>,
+ }
+ 
+ /// is gilrs's reading of a controller left out, a Pro Controller's while one is read from its reports
+@@ -30,7 +32,24 @@ impl Gamepads {
+         let gilrs = Gilrs::new()
+             .inspect_err(|error| log::warn!("controllers are not available, {error}"))
+             .ok();
+-        Gamepads { gilrs, buttons, pro: Controllers::new(), pro_held: Vec::new() }
++        Gamepads { gilrs, buttons, pro: Controllers::new(), pro_held: Vec::new(), last: None }
++    }
++
++    /// the name of the controller used last
++    pub fn last(&self) -> Option<&str> {
++        self.last.as_deref()
++    }
++
++    /// where the left stick leans, past the deadzone, up positive
++    pub fn lean(&self) -> [f32; 2] {
++        let mut state = InputState::default();
++        for report in self.pro.reports() {
++            sticks(&mut state, report.left, [0.0; 2]);
++        }
++        for (_, pad) in self.gilrs.iter().flat_map(Gilrs::gamepads) {
++            sticks(&mut state, [pad.value(Axis::LeftStickX), pad.value(Axis::LeftStickY)], [0.0; 2]);
++        }
++        [state.circle_x, state.circle_y]
+     }
+ 
+     pub fn set_buttons(&mut self, buttons: PadButtons) {
+@@ -44,7 +63,10 @@ impl Gamepads {
+         if let Some(gilrs) = &mut self.gilrs {
+             while let Some(event) = gilrs.next_event() {
+                 match event.event {
+-                    EventType::ButtonPressed(button, _) if !left_out(&gilrs.gamepad(event.id), &reports) => pressed.push(button),
++                    EventType::ButtonPressed(button, _) if !left_out(&gilrs.gamepad(event.id), &reports) => {
++                        self.last = Some(gilrs.gamepad(event.id).name().to_owned());
++                        pressed.push(button);
++                    }
+                     EventType::Connected => {
+                         log::info!("controller connected, {}", gilrs.gamepad(event.id).name());
+                     }
+@@ -54,6 +76,9 @@ impl Gamepads {
+             }
+         }
+         let held: Vec<Button> = reports.iter().flat_map(|report| report.buttons.iter().copied()).collect();
++        if held.iter().any(|button| !self.pro_held.contains(button)) {
++            self.last = Some("Pro Controller".to_owned());
++        }
+         pressed.extend(held.iter().filter(|button| !self.pro_held.contains(button)));
+         self.pro_held = held;
+         pressed
+diff --git a/crates/zakuro/src/lib.rs b/crates/zakuro/src/lib.rs
+index 54d3b1a..3e93485 100644
+--- a/crates/zakuro/src/lib.rs
++++ b/crates/zakuro/src/lib.rs
+@@ -14,7 +14,8 @@ mod present;
+ mod pro_controller;
+ mod recompile;
+ mod report;
+-mod settings;
++pub mod settings;
++mod shell;
+ mod subtitles;
+ mod zig;
+ 
+@@ -27,6 +28,10 @@ use winit::event_loop::{ActiveEventLoop, ControlFlow, EventLoop};
+ use winit::keyboard::{KeyCode, PhysicalKey};
+ use winit::window::{Fullscreen, Window, WindowId};
+ 
++pub use egui;
++pub use gilrs;
++pub use shell::{Shell, ShellAction, ShellOptions, ShellState};
++
+ use zakuro_common::Screen;
+ use zakuro_core::{loader, Config, FrameOutcome, System};
+ use zakuro_gpu::{layout, GpuScreen, Overlay, PresentError, RendererKind, ScreenImage};
+@@ -77,6 +82,38 @@ pub fn run_with(linked: Option<Linked>, overlay: Option<Box<dyn GameOverlay>>) {
+             std::process::exit(2);
+         }
+     };
++    launch(options, linked, overlay, None);
++}
++
++/// runs Zakuro w/ a program's own menus in place of the library and the pause menu
++pub fn run_shell(shell: Box<dyn Shell>, start: ShellOptions) {
++    report::init();
++    let _ = settings::FILE.set(start.settings);
++    if let Some(first) = start.first {
++        let mut settings = Settings::load();
++        first(&mut settings);
++        settings.save();
++    }
++    let options = cli::Options {
++        data: Some(start.data.to_string_lossy().into_owned()),
++        fullscreen: start.fullscreen,
++        focus_pad: true,
++        ..cli::Options::default()
++    };
++    launch(options, None, None, Some(Hosted { shell, data: start.data, size: start.size, play: start.play, pressed: Vec::new(), icon: None }));
++}
++
++/// a shell and what it needs between frames
++struct Hosted {
++    shell: Box<dyn Shell>,
++    data: PathBuf,
++    size: (f64, f64),
++    play: Option<(PathBuf, Option<PathBuf>)>,
++    pressed: Vec<gilrs::Button>,
++    icon: Option<winit::window::Icon>,
++}
++
++fn launch(options: cli::Options, linked: Option<Linked>, overlay: Option<Box<dyn GameOverlay>>, hosted: Option<Hosted>) {
+     let mut settings = Settings::load();
+     // the console's own number, made the first time and kept, it tells this one apart from others over local wireless
+     if settings.console_id == 0 {
+@@ -87,12 +124,14 @@ pub fn run_with(linked: Option<Linked>, overlay: Option<Box<dyn GameOverlay>>) {
+         settings.save();
+     }
+ 
+-    let data_dir = options.data.clone().map(PathBuf::from).or_else(default_data_dir);
++    // a shell's folder as it is, the options only hold text
++    let data_dir = hosted.as_ref().map(|hosted| hosted.data.clone()).or_else(|| options.data.clone().map(PathBuf::from)).or_else(default_data_dir);
+     if let Some(dir) = &data_dir {
+         report::to_file(dir);
+         bring_saves(dir);
+     }
+ 
++    let shell = hosted.is_some();
+     let mut app = App {
+         keyboard: Keyboard::new(settings.keys.clone()),
+         gamepads: gamepad::Gamepads::new(settings.pad.clone()),
+@@ -104,6 +143,7 @@ pub fn run_with(linked: Option<Linked>, overlay: Option<Box<dyn GameOverlay>>) {
+         active: settings.clone(),
+         settings,
+         linked,
++        hosted,
+         overlay,
+         overlay_corner: None,
+         library: Library::new(data_dir.clone()),
+@@ -112,6 +152,7 @@ pub fn run_with(linked: Option<Linked>, overlay: Option<Box<dyn GameOverlay>>) {
+         menus: {
+             let mut menus = Menus::default();
+             menus.slot = 1;
++            menus.shell = shell;
+             menus
+         },
+         jobs: Vec::new(),
+@@ -401,6 +442,8 @@ struct App {
+     /// the settings in force, what the running game has of its own over the general ones, which is all there is w/o a game
+     active: Settings,
+     linked: Option<Linked>,
++    /// the program's own menus, in place of Zakuro's
++    hosted: Option<Hosted>,
+     /// what the program built on Zakuro shows over the game, and the line it keeps in the corner now
+     overlay: Option<Box<dyn GameOverlay>>,
+     overlay_corner: Option<String>,
+@@ -527,6 +570,15 @@ Games run much slower that way, and texture packs are left out. Updating the gra
+ what went wrong. To draw in software without this message, turn off \"Draw the 3D on the GPU\" in Settings, Graphics.";
+ 
+ impl ApplicationHandler for App {
++    fn exiting(&mut self, _event_loop: &ActiveEventLoop) {
++        if self.hosted.is_some() {
++            let state = self.shell_state();
++            if let Some(hosted) = &mut self.hosted {
++                hosted.shell.closing(&state);
++            }
++        }
++    }
++
+     fn resumed(&mut self, event_loop: &ActiveEventLoop) {
+         if self.window.is_some() {
+             return;
+@@ -537,6 +589,10 @@ impl ApplicationHandler for App {
+         if let Some((x, y)) = self.options.at {
+             attributes = attributes.with_position(winit::dpi::PhysicalPosition::new(x, y));
+         }
++        if let Some(hosted) = &mut self.hosted {
++            hosted.icon = hosted.shell.icon().and_then(|(pixels, width, height)| winit::window::Icon::from_rgba(pixels, width, height).ok());
++            attributes = attributes.with_title(hosted.shell.title()).with_window_icon(hosted.icon.clone());
++        }
+         let renderer = self.options.renderer.unwrap_or(match self.settings.renderer {
+             Renderer::Vulkan => RendererKind::Vulkan,
+             Renderer::OpenGl => RendererKind::OpenGl,
+@@ -558,7 +614,11 @@ impl ApplicationHandler for App {
+                 backend.set_top_width(self.active.top_shape.width());
+                 backend.set_scaling(self.active.filter.screens(), self.active.integer_scale);
+                 backend.set_stereo(self.active.stereo());
+-                self.gui = Some(Gui::new(&window));
++                let gui = Gui::new(&window);
++                if let Some(hosted) = &mut self.hosted {
++                    hosted.shell.setup(&gui.ctx);
++                }
++                self.gui = Some(gui);
+                 self.window = Some(window);
+                 self.backend = Some(backend);
+                 if self.options.fullscreen {
+@@ -566,6 +626,9 @@ impl ApplicationHandler for App {
+                 }
+                 // the game the command line names starts on the device the presenter may lend the renderer, once there's one
+                 self.start();
++                if let Some((path, recompiled)) = self.hosted.as_mut().and_then(|hosted| hosted.play.take()) {
++                    self.act_for_shell(ShellAction::Play { path, recompiled }, event_loop);
++                }
+             }
+             Err(error) => {
+                 eprintln!("zakuro: could not start the {renderer:?} backend: {error}");
+@@ -594,6 +657,9 @@ impl ApplicationHandler for App {
+             WindowEvent::Focused(true) => self.focused = true,
+             WindowEvent::Focused(false) => {
+                 self.focused = false;
++                if let Some(hosted) = &mut self.hosted {
++                    hosted.pressed.clear();
++                }
+                 self.fast_forward_key = false;
+                 self.blow(false);
+                 self.keyboard.release();
+@@ -855,6 +921,8 @@ impl App {
+         }
+         if pressed && !event.repeat {
+             match code {
++                // a shell closes its own menu, it may have pages to go back from first
++                KeyCode::Escape if self.hosted.is_some() && (self.menus.menu_open || self.game.is_none()) => return,
+                 KeyCode::Escape if self.game.is_some() => {
+                     self.menus.menu_open = !self.menus.menu_open;
+                     self.keyboard.release();
+@@ -889,12 +957,15 @@ impl App {
+     /// takes in the controllers' buttons, a binding waiting for one takes it, and Home opens and closes the menu over the game
+     fn poll_gamepads(&mut self) {
+         for button in self.gamepads.poll() {
++            if let Some(hosted) = self.hosted.as_mut().filter(|_| self.focused && self.menus.rebinding_pad.is_none()) {
++                hosted.pressed.push(button);
++            }
+             if let Some(index) = self.menus.rebinding_pad.take() {
+                 if let Some((_, bound)) = self.settings.pad.all_mut().into_iter().nth(index) {
+                     *bound = button;
+                 }
+                 self.apply_settings();
+-            } else if button == gilrs::Button::Mode && self.game.is_some() {
++            } else if button == gilrs::Button::Mode && self.game.is_some() && !(self.hosted.is_some() && (self.menus.menu_open || !self.focused)) {
+                 self.menus.menu_open = !self.menus.menu_open;
+                 self.keyboard.release();
+             }
+@@ -1061,6 +1132,8 @@ impl App {
+             }
+             // a full screen or maximized window keeps its size, resizing it would take it out of that, full screen fits it on leaving
+             match &self.window {
++                // a shell's window keeps the player's size
++                _ if self.hosted.is_some() => {}
+                 Some(window) if window.fullscreen().is_some() => self.resize_after_full_screen = true,
+                 Some(window) if !window.is_maximized() => {
+                     let _ = window.request_inner_size(self.window_size());
+@@ -1072,6 +1145,9 @@ impl App {
+ 
+     /// the window size that fits the screens at the chosen scale
+     fn window_size(&self) -> winit::dpi::Size {
++        if let Some(hosted) = &self.hosted {
++            return winit::dpi::LogicalSize::new(hosted.size.0, hosted.size.1).into();
++        }
+         let (width, height) = self.layout.screens().size(self.top_shape.width());
+         let (width, height) = match self.orientation.screen_orientation().is_portrait() {
+             true => (height, width),
+@@ -1430,6 +1506,7 @@ impl App {
+             }
+             if let Some(window) = &self.window {
+                 let title = match &self.game {
++                    _ if self.hosted.is_some() => self.hosted.as_ref().map(|hosted| hosted.shell.title()).unwrap_or_default(),
+                     Some(game) => format!("Zakuro - {} - {}", game.name, game.system.status_line()),
+                     None => "Zakuro".to_owned(),
+                 };
+@@ -1692,7 +1769,50 @@ impl App {
+     }
+ 
+     /// the menus, and the actions they asked for, done
++    /// does what a shell asks for
++    fn act_for_shell(&mut self, action: ShellAction, event_loop: &ActiveEventLoop) {
++        match action {
++            ShellAction::Play { path, recompiled } => {
++                self.options.recompiled = recompiled.map(|path| path.to_string_lossy().into_owned());
++                if let (Err(error), Some(hosted)) = (self.play(&path), &mut self.hosted) {
++                    log::error!("{error}");
++                    hosted.shell.failed(error);
++                }
++            }
++            ShellAction::Resume => self.act(Action::Resume, event_loop),
++            ShellAction::Stop => self.back_to_library(),
++            ShellAction::SaveState => self.save_state(),
++            ShellAction::LoadState => self.load_state(),
++            ShellAction::Slot(slot) => self.menus.slot = slot.clamp(1, 9),
++            ShellAction::Fullscreen => self.toggle_fullscreen(),
++            ShellAction::Settings => self.apply_settings(),
++            ShellAction::RebindKey(index) => self.menus.rebinding = Some(index),
++            ShellAction::RebindPad(index) => self.menus.rebinding_pad = Some(index),
++            ShellAction::Quit => event_loop.exit(),
++        }
++    }
++
++    fn shell_state(&mut self) -> ShellState {
++        let saved = self.state_path(self.menus.slot).and_then(|path| std::fs::metadata(path).ok()?.modified().ok());
++        let (size, fullscreen) = self.window.as_ref().map_or(((0.0, 0.0), false), |window| {
++            let size = window.inner_size().to_logical::<f64>(window.scale_factor());
++            ((size.width, size.height), window.fullscreen().is_some())
++        });
++        ShellState {
++            paused: self.game.is_some(),
++            pressed: self.hosted.as_mut().map(|hosted| std::mem::take(&mut hosted.pressed)).unwrap_or_default(),
++            stick: if self.focused { self.gamepads.lean() } else { [0.0; 2] },
++            pad: self.gamepads.last().map(str::to_owned),
++            rebinding: self.menus.rebinding.is_some() || self.menus.rebinding_pad.is_some(),
++            slot: self.menus.slot,
++            saved,
++            fullscreen,
++            size,
++        }
++    }
++
+     fn interface(&mut self, event_loop: &ActiveEventLoop) -> Overlay {
++        let shell_state = self.hosted.is_some().then(|| self.shell_state());
+         // when the chosen slot was saved to, while the menu shows it
+         let saved = self
+             .menus
+@@ -1730,7 +1850,14 @@ impl App {
+         });
+         let (menus, library, settings, jobs, waiting) = (&mut self.menus, &self.library, &mut self.settings, &self.jobs, &self.waiting);
+         let mut actions = Vec::new();
++        let mut asked = Vec::new();
++        let mut shell = self.hosted.as_mut().map(|hosted| &mut hosted.shell);
+         let overlay = gui.frame(window, |ui| {
++            if let (Some(shell), Some(state)) = (&mut shell, &shell_state) {
++                if !state.paused || menus.menu_open {
++                    asked.extend(shell.frame(ui, state, settings));
++                }
++            }
+             match &game {
+                 Some((name, fps, recompiled)) => {
+                     actions.extend(menus.game(ui, name, program_id, show_fps.then_some(*fps), *recompiled, fast, jobs, waiting.len(), saved.as_deref()));
+@@ -1741,6 +1868,7 @@ impl App {
+                         subtitles::show(ui.ctx(), top, text);
+                     }
+                 }
++                None if shell.is_some() => {}
+                 None => actions.extend(menus.library(ui, library, settings, jobs, waiting)),
+             }
+             let own = program_id.is_some_and(|id| settings.has_own(id));
+@@ -1762,6 +1890,9 @@ impl App {
+         for action in actions {
+             self.act(action, event_loop);
+         }
++        for action in asked {
++            self.act_for_shell(action, event_loop);
++        }
+         overlay
+     }
+ 
+diff --git a/crates/zakuro/src/menus.rs b/crates/zakuro/src/menus.rs
+index d3478f8..406a29e 100644
+--- a/crates/zakuro/src/menus.rs
++++ b/crates/zakuro/src/menus.rs
+@@ -67,6 +67,8 @@ pub enum Action {
+ 
+ #[derive(Default)]
+ pub struct Menus {
++    /// a shell draws the menu over the game
++    pub shell: bool,
+     /// the menu over a running game
+     pub menu_open: bool,
+     /// the cheats window, and the cheat being written in it
+@@ -432,7 +434,7 @@ impl Menus {
+                 });
+             });
+         }
+-        if !self.menu_open {
++        if !self.menu_open || self.shell {
+             return actions;
+         }
+         egui::Window::new("Paused")
+diff --git a/crates/zakuro/src/settings.rs b/crates/zakuro/src/settings.rs
+index 5f8d429..9bd8a8c 100644
+--- a/crates/zakuro/src/settings.rs
++++ b/crates/zakuro/src/settings.rs
+@@ -732,8 +732,14 @@ fn write(path: &Path, text: &str) -> std::io::Result<()> {
+     std::fs::write(path, text)
+ }
+ 
++/// a file for the settings instead of the system's place, set once by a program w/ its own menus
++pub(crate) static FILE: std::sync::OnceLock<PathBuf> = std::sync::OnceLock::new();
++
+ /// the system's place for a program's settings
+ fn path() -> Option<PathBuf> {
++    if let Some(file) = FILE.get() {
++        return Some(file.clone());
++    }
+     let var = |name: &str| std::env::var_os(name).filter(|value| !value.is_empty()).map(PathBuf::from);
+     let dir = if cfg!(windows) {
+         var("APPDATA")
+diff --git a/crates/zakuro/src/shell.rs b/crates/zakuro/src/shell.rs
+new file mode 100644
+index 0000000..e42358d
+--- /dev/null
++++ b/crates/zakuro/src/shell.rs
+@@ -0,0 +1,78 @@
++//! a program built on Zakuro that brings its own menus, drawn in Zakuro's window in place of the library and the pause menu
++
++use std::path::PathBuf;
++
++use crate::settings::Settings;
++
++/// how a program w/ its own menus starts
++#[derive(Default)]
++pub struct ShellOptions {
++    /// where saves live
++    pub data: PathBuf,
++    /// the settings file, instead of the system's place for Zakuro's
++    pub settings: PathBuf,
++    /// the window's size in points, games fit in it instead of sizing it
++    pub size: (f64, f64),
++    pub fullscreen: bool,
++    /// play this right away, on this recompiled code
++    pub play: Option<(PathBuf, Option<PathBuf>)>,
++    /// changes the settings as they're loaded, they're saved after
++    pub first: Option<Box<dyn FnOnce(&mut Settings)>>,
++}
++
++/// what a shell asks for
++pub enum ShellAction {
++    /// start the game at path, on the recompiled code there when there's some
++    Play { path: PathBuf, recompiled: Option<PathBuf> },
++    /// close the menu over the game
++    Resume,
++    /// end the game, back to the shell's own menu
++    Stop,
++    SaveState,
++    LoadState,
++    /// the slot states go to, 1 to 9
++    Slot(u8),
++    Fullscreen,
++    /// the settings changed, to save and apply
++    Settings,
++    /// the next key goes to this binding, by its place in Keys::all_mut, or the next button in PadButtons::all_mut
++    RebindKey(usize),
++    RebindPad(usize),
++    Quit,
++}
++
++/// what a shell draws from
++pub struct ShellState {
++    /// a game is there, w/ the menu open over it
++    pub paused: bool,
++    /// controller buttons pressed since the last frame, and where the left stick leans, up positive
++    pub pressed: Vec<gilrs::Button>,
++    pub stick: [f32; 2],
++    /// the controller used last, its name
++    pub pad: Option<String>,
++    /// a binding waits for its key or button
++    pub rebinding: bool,
++    pub slot: u8,
++    /// when the slot was saved to
++    pub saved: Option<std::time::SystemTime>,
++    pub fullscreen: bool,
++    /// the window's size in points
++    pub size: (f64, f64),
++}
++
++pub trait Shell {
++    /// the window's title
++    fn title(&self) -> String;
++    /// the window's icon, RGBA
++    fn icon(&self) -> Option<(Vec<u8>, u32, u32)> {
++        None
++    }
++    /// called once w/ the window there, for fonts and style
++    fn setup(&mut self, ctx: &egui::Context);
++    /// draws the menu, called while no game runs or the menu is open over one
++    fn frame(&mut self, ui: &mut egui::Ui, state: &ShellState, settings: &mut Settings) -> Vec<ShellAction>;
++    /// a game didn't start
++    fn failed(&mut self, error: String);
++    /// the window is closing
++    fn closing(&mut self, _state: &ShellState) {}
++}
