@@ -133,17 +133,14 @@ def test_check_flags_hash_match_and_zip_members(tmp_path, capsys):
     assert "copy.dat" in out
 
 
-def test_package_zakuro_layout(tmp_path):
+def test_package_windows_layout(tmp_path):
     import zipfile
 
     pk = load_package()
-    build = make_tree(tmp_path / "build", {"FabStyle.exe": b"MZ"})
+    build = make_tree(tmp_path / "build", {"FabStyle.exe": b"MZ", "crates-notices.txt": b"zakuro 0.2.33 ZAKURO MIT"})
     tp = make_tree(
         tmp_path / "tp",
         {
-            "zakuro/zakuro.exe": b"MZ",
-            "zakuro/LICENSE": b"ZAKURO MIT",
-            "zakuro/README.md": b"r",
             "mplus-rounded/MPLUSRounded1c-Medium.ttf": b"TTF",
             "mplus-rounded/OFL.txt": b"OFL TEXT",
             "cpython-embed/python.exe": b"MZ",
@@ -185,7 +182,6 @@ def test_package_zakuro_layout(tmp_path):
                         "license_file": lic_file,
                     }
                     for name, lic, lic_file in (
-                        ("zakuro", "MIT", "LICENSE"),
                         ("mplus-rounded", "OFL-1.1", "OFL.txt"),
                         ("cpython-embed", "PSF-2.0", "LICENSE.txt"),
                         ("capstone", "BSD-3-Clause", "LICENSE.TXT"),
@@ -228,8 +224,6 @@ def test_package_zakuro_layout(tmp_path):
     for rel in (
         "FabStyle.exe",
         "recomplauncher.json",
-        "zakuro/zakuro.exe",
-        "zakuro/LICENSE",
         "fonts/MPLUSRounded1c-Medium.ttf",
         "fonts/OFL.txt",
         "python/python.exe",
@@ -249,7 +243,7 @@ def test_package_zakuro_layout(tmp_path):
     ):
         assert (pkg / rel).exists(), rel
 
-    for rel in ("toolchain", "sdk", "zakuro/README.md",
+    for rel in ("toolchain", "sdk", "zakuro",
                 "recomp/llvm-mingw/bin/clangd.exe",
                 "recomp/llvm-mingw/i686-w64-mingw32",
                 "recomp/llvm-mingw/include/c++",
@@ -325,28 +319,28 @@ def test_zip_has_files_at_top_level(tmp_path):
     import zipfile
 
     src = tmp_path / "FabStyle-v1-Windows-x64"
-    (src / "zakuro").mkdir(parents=True)
+    (src / "recomp").mkdir(parents=True)
     (src / "FabStyle.exe").write_bytes(b"MZ")
-    (src / "zakuro" / "zakuro.exe").write_bytes(b"MZ")
+    (src / "recomp" / "3dsrecomp.exe").write_bytes(b"MZ")
 
     load_package().zip_tree(src, tmp_path / "p.zip")
 
     with zipfile.ZipFile(tmp_path / "p.zip") as zf:
-        assert sorted(zf.namelist()) == ["FabStyle.exe", "zakuro/zakuro.exe"]
+        assert sorted(zf.namelist()) == ["FabStyle.exe", "recomp/3dsrecomp.exe"]
 
 
-def test_package_macos_layout(tmp_path):
+def test_package_macos_layout(tmp_path, monkeypatch):
+    import plistlib
+
     pk = load_package()
+    monkeypatch.setattr(pk.sys, "platform", "linux")  # no codesign on the made-up program
     build = make_tree(tmp_path / "build", {
-        "FabStyle.app/Contents/MacOS/FabStyle": b"\xcf\xfa\xed\xfe",
-        "FabStyle.app/Contents/Info.plist": b"<plist/>",
-        "FabStyle.app/Contents/Resources/icon.icns": b"icns",
+        "FabStyle": b"\xcf\xfa\xed\xfe",
+        "crates-notices.txt": b"zakuro 0.2.33 ZAKURO MIT",
     })
     tp = make_tree(tmp_path / "tp", {
-        "zakuro-macos/Contents/MacOS/zakuro": b"\xcf\xfa\xed\xfe",
-        "zakuro-macos/Contents/Info.plist": b"<plist/>",
-        "zakuro-macos/LICENSE": b"ZAKURO MIT",
-        "zakuro-macos/.sha256": b"x",
+        "moltenvk/MoltenVK/dynamic/dylib/macOS/libMoltenVK.dylib": b"\xcf\xfa\xed\xfe",
+        "moltenvk/LICENSE": b"MOLTENVK APACHE",
         "cpython-macos/bin/python3.13": b"\xcf\xfa\xed\xfe",
         "cpython-macos/lib/python3.13/LICENSE.txt": b"PSF MAC",
         "cpython-macos/lib/python3.13/data.bin": b"b",
@@ -362,7 +356,7 @@ def test_package_macos_layout(tmp_path):
     tools = make_tree(tmp_path / "tools", {"fabstyle_tools/__init__.py": b""})
     arts = [{"name": n, "version": "1", "url": "https://example.invalid/x", "sha256": "0" * 64,
              "license": "MIT", "license_file": f, **({"platform": pl} if pl else {})}
-            for n, f, pl in (("zakuro-macos", "LICENSE", "macos-arm64"),
+            for n, f, pl in (("moltenvk", "LICENSE", "macos-arm64"),
                              ("cpython-macos", "lib/python3.13/LICENSE.txt", "macos-arm64"),
                              ("capstone-macos", "capstone-5.0.9.dist-info/LICENSE.TXT", "macos-arm64"),
                              ("mplus-rounded", "OFL.txt", "any"),
@@ -379,9 +373,11 @@ def test_package_macos_layout(tmp_path):
     pkg = pk.assemble_macos(build, tmp_path / "out", "0.4.0", pk.Sources(
         third_party=tp, tools=tools / "fabstyle_tools", versions=versions,
         license=tmp_path / "LICENSE", readme=tmp_path / "README.txt", translations=tr.parent,
-        manifest=REPO / "recomplauncher.json"))
+        manifest=REPO / "recomplauncher.json"), icns=lambda png, out: out.write_bytes(b"icns"))
 
     assert pkg.name == "FabStyle-v0.4.0-macOS-arm64"
+    plist = plistlib.loads((pkg / "FabStyle.app/Contents/Info.plist").read_bytes())
+    assert (plist["CFBundleExecutable"], plist["CFBundleShortVersionString"]) == ("FabStyle", "0.4.0")
     # RecompLauncher reads the manifest beside the .app and runs the first non-Windows program.
     manifest = json.loads((pkg / "recomplauncher.json").read_text(encoding="utf-8"))
     for step in ("prepare", "start"):
@@ -389,7 +385,7 @@ def test_package_macos_layout(tmp_path):
         assert mac and (pkg / mac[0]).exists(), (step, mac)
     res = "FabStyle.app/Contents/Resources/"
     for rel in ("FabStyle.app/Contents/MacOS/FabStyle", res + "icon.icns",
-                res + "zakuro/Zakuro.app/Contents/MacOS/zakuro", res + "zakuro/LICENSE",
+                res + "THIRD_PARTY_NOTICES.txt", "FabStyle.app/Contents/Frameworks/libMoltenVK.dylib",
                 res + "python/bin/python3.13",
                 res + "python/lib/python3.13/site-packages/fabstyle_tools/__init__.py",
                 res + "python/lib/python3.13/site-packages/fabstyle_tools/translations/en/persondata.json",
@@ -399,10 +395,10 @@ def test_package_macos_layout(tmp_path):
                 "README.txt", "LICENSE.txt", "THIRD_PARTY_NOTICES.txt"):
         assert (pkg / rel).exists(), rel
     # A file at a bundle root breaks the signature; the marker never ships.
-    assert sorted(p.name for p in (pkg / res / "zakuro/Zakuro.app").iterdir()) == ["Contents"]
+    assert sorted(p.name for p in (pkg / "FabStyle.app").iterdir()) == ["Contents"]
     assert not (pkg / res / "python/.sha256").exists()
     notices = (pkg / "THIRD_PARTY_NOTICES.txt").read_text(encoding="utf-8")
-    assert "ZAKURO MIT" in notices and "PSF MAC" in notices and "RECOMP MIT" in notices
+    assert "ZAKURO MIT" in notices and "MOLTENVK" in notices and "PSF MAC" in notices and "RECOMP MIT" in notices
     assert "LLVM" not in notices  # Windows-only artifact
     assert (tmp_path / "out" / "FabStyle-v0.4.0-macOS-arm64.zip").exists()
     # Bundled Python may hold .bin files; the exemption follows it into Contents/Resources.
@@ -411,10 +407,13 @@ def test_package_macos_layout(tmp_path):
 
 def test_package_linux_layout(tmp_path):
     pk = load_package()
-    build = make_tree(tmp_path / "build", {"FabStyle": b"\x7fELF"})
+    build = make_tree(tmp_path / "build", {"FabStyle": b"\x7fELF", "crates-notices.txt": b"zakuro 0.2.33 ZAKURO MIT"})
     tp = make_tree(tmp_path / "tp", {
-        "zakuro-linux/zakuro": b"\x7fELF",
-        "zakuro-linux/LICENSE": b"ZAKURO MIT",
+        "zig-linux/zig": b"\x7fELF",
+        "zig-linux/LICENSE": b"ZIG MIT",
+        "zig-linux/lib/libc/glibc/abilists": b"a",
+        "zig-linux/lib/libc/mingw/x.c": b"c",
+        "zig-linux/lib/libcxx/x.cpp": b"c",
         "cpython-linux/bin/python3.13": b"\x7fELF",
         "cpython-linux/lib/python3.13/LICENSE.txt": b"PSF LINUX",
         "cpython-linux/lib/python3.13/site-packages/README.txt": b"r",
@@ -428,7 +427,7 @@ def test_package_linux_layout(tmp_path):
     tools = make_tree(tmp_path / "tools", {"fabstyle_tools/__init__.py": b""})
     arts = [{"name": n, "version": "1", "url": "https://example.invalid/x", "sha256": "0" * 64,
              "license": "MIT", "license_file": f, "platform": "linux-x64"}
-            for n, f in (("zakuro-linux", "LICENSE"), ("cpython-linux", "lib/python3.13/LICENSE.txt"))]
+            for n, f in (("zig-linux", "LICENSE"), ("cpython-linux", "lib/python3.13/LICENSE.txt"))]
     versions = tmp_path / "versions.json"
     versions.write_text(json.dumps({"artifacts": arts}), encoding="utf-8")
     (tmp_path / "LICENSE").write_text("FabStyle license\n", encoding="utf-8")
@@ -442,17 +441,20 @@ def test_package_linux_layout(tmp_path):
 
     assert pkg.name == "FabStyle-v0.4.5-Linux-x64"
     site = "python/lib/python3.13/site-packages/"
-    for rel in ("FabStyle", "zakuro/zakuro", "zakuro/LICENSE", "python/bin/python3.13", "recomp/3dsrecomp",
+    for rel in ("FabStyle", "recomp/zig/zig", "recomp/zig/cc", "recomp/zig/LICENSE", "recomp/zig/lib/libc/glibc/abilists", "python/bin/python3.13", "recomp/3dsrecomp",
                 site + "fabstyle_tools/translations/it/persondata.json", site + "capstone/__init__.py",
                 "fonts/MPLUSRounded1c-Medium.ttf", "README.txt", "LICENSE.txt"):
         assert (pkg / rel).exists(), rel
+    for rel in ("zakuro", "recomp/zig/lib/libc/mingw", "recomp/zig/lib/libcxx"):
+        assert not (pkg / rel).exists(), rel
+    assert b"\r" not in (pkg / "recomp/zig/cc").read_bytes()
     assert not list(pkg.rglob("guide.md")) and not list(pkg.rglob("glossary.json"))
     assert not (pkg / "python/.sha256").exists()
     manifest = json.loads((pkg / "recomplauncher.json").read_text(encoding="utf-8"))
     for step in ("prepare", "start"):
         assert (pkg / manifest[step]["program"][-1]).exists(), step
     notices = (pkg / "THIRD_PARTY_NOTICES.txt").read_text(encoding="utf-8")
-    assert "ZAKURO MIT" in notices and "PSF LINUX" in notices
+    assert "ZAKURO MIT" in notices and "ZIG MIT" in notices and "PSF LINUX" in notices
     assert (tmp_path / "out" / "FabStyle-v0.4.5-Linux-x64.zip").exists()
     assert load_check().main([str(pkg), "--repo-root", str(tmp_path / "empty")]) == 0
 
@@ -473,3 +475,45 @@ def test_zip_keeps_exec_bit_and_symlinks(tmp_path):
         assert exe & 0o111
         assert stat.S_ISLNK(link.external_attr >> 16)
         assert zf.read(link) == b"python3.13"
+
+
+@pytest.mark.skipif(sys.platform == "win32", reason="symlinks")
+def test_appdir_has_what_an_appimage_needs(tmp_path):
+    pk = load_package()
+    pkg = make_tree(tmp_path / "pkg", {"FabStyle": b"x", "recomplauncher.json": b"{}", "fonts/a.ttf": b"f"})
+    app = pk.make_appdir(pkg, tmp_path / "FabStyle.AppDir")
+    assert (app / "AppRun").resolve() == (app / "FabStyle").resolve()
+    entry = (app / "fabstyle.desktop").read_text(encoding="utf-8")
+    assert "Icon=fabstyle\n" in entry and (app / "fabstyle.png").exists() and (app / ".DirIcon").exists()
+    assert (app / "fonts/a.ttf").exists() and not (app / "recomplauncher.json").exists()
+
+
+def test_versions_agree():
+    """The program, the runtime and the READMEs of the packages."""
+    version = load_package().project_version((REPO / "app" / "Cargo.toml").read_text(encoding="utf-8"))
+    assert f"VERSION {version})" in (REPO / "CMakeLists.txt").read_text(encoding="utf-8")
+    for name in ("README.txt", "README-Linux.txt", "README-macOS.txt"):
+        first = (REPO / "packaging" / name).read_text(encoding="utf-8").splitlines()[0]
+        assert first.endswith(f"v{version}"), name
+
+
+def test_crate_notices(tmp_path):
+    build_app = load_script("build_app")
+    make_tree(tmp_path, {"n/Cargo.toml": b"", "a/LICENSE-MIT": b"SAME TEXT\n", "b/LICENSE": b"SAME TEXT\r\n", "w/LICENSE": b"W TEXT", "w/crates/z/src/l.rs": b""})
+
+    def crate(name, folder, source="registry"):
+        return {"id": name, "name": name, "version": "1.0", "license": "MIT", "repository": None, "source": source, "authors": [],
+                "manifest_path": str(tmp_path / folder / "Cargo.toml")}
+
+    def dep(name, kind=None):
+        return {"pkg": name, "dep_kinds": [{"kind": kind}]}
+
+    metadata = {"packages": [crate("app", "app"), crate("a", "a"), crate("b", "b"), crate("z", "w/crates/z", None), crate("t", "t"), crate("n", "n")],
+                "resolve": {"root": "app", "nodes": [
+                    {"id": "app", "deps": [dep("z"), dep("n"), dep("t", "dev")]}, {"id": "z", "deps": [dep("a"), dep("b"), dep("t", "build")]},
+                    *({"id": n, "deps": []} for n in "abnt")]}}
+    crates = build_app.crates_in(metadata)
+    assert [c["name"] for c in crates] == ["a", "b", "n", "z"]
+    text = build_app.crate_notices(crates)
+    assert text.count("SAME TEXT") == 1 and "a 1.0, b 1.0" in text and "W TEXT" in text
+    assert "n 1.0   by its contributors" in text

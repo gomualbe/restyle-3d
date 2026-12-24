@@ -1,18 +1,16 @@
-"""Assemble the Windows x64, macOS arm64 or Linux x64 release package (spec 4.1).
+"""Assemble the Windows x64, macOS arm64 or Linux x64 release package.
 
-Usage: python -I scripts/package.py --build build/win-mingw --out dist [--version X.Y.Z]
-       python3 -I scripts/package.py --platform macos-arm64 --build build/macos-arm64 --out dist
-       python3 -I scripts/package.py --platform linux-x64 --build build/linux-x64 --out dist
+Usage: python -I scripts/package.py [--platform windows|macos-arm64|linux-x64] [--build build/app/release]
+           [--out dist] [--version X.Y.Z]
+       python -I scripts/package.py --print-version
 
-Linux: dist/FabStyle-v<ver>-Linux-x64/ has the Windows layout with Linux programs and no compiler.
-macOS: dist/FabStyle-v<ver>-macOS-arm64/ holds FabStyle.app (zakuro/Zakuro.app, python/, recomp/,
-fonts/ under Contents/Resources, where SDL_GetBasePath points), README.txt, LICENSE.txt,
-recomplauncher.json and THIRD_PARTY_NOTICES.txt; symlinks and exec bits survive in the zip.
-
-Writes dist/FabStyle-v<ver>-Windows-x64/ (FabStyle.exe, README.txt, LICENSE.txt,
-THIRD_PARTY_NOTICES.txt, recomplauncher.json, zakuro/, fonts/, python/, recomp/) and the matching
-.zip next to it.
-Stdlib only. Run scripts/check_package.py on the result before shipping it.
+Takes the program scripts/build_app.py built and what scripts/fetch_deps.py put in third_party/.
+Windows: dist/FabStyle-v<ver>-Windows-x64/ (FabStyle.exe, README.txt, LICENSE.txt, THIRD_PARTY_NOTICES.txt,
+recomplauncher.json, fonts/, python/, recomp/) and the matching .zip next to it.
+Linux: the same layout with Linux programs, plus the same files as one .AppImage.
+macOS: FabStyle.app holds fonts/, python/ and recomp/ in Contents/Resources and MoltenVK in
+Contents/Frameworks; the papers are next to it. Symlinks and exec bits survive in the zips.
+Stdlib only. Every package goes through scripts/check_package.py here.
 """
 from __future__ import annotations
 
@@ -24,6 +22,7 @@ import shutil
 import stat
 import subprocess
 import sys
+import tempfile
 import zipfile
 from dataclasses import dataclass
 from pathlib import Path
@@ -70,14 +69,11 @@ def default_sources(repo: Path) -> Sources:
     )
 
 
-def project_version(cmake_text: str) -> str:
-    """Extract the fabstyle project version from CMakeLists text."""
-    match = re.search(
-        r"project\(\s*fabstyle[^)]*?VERSION\s+(\d+(?:\.\d+)*)",
-        cmake_text,
-    )
+def project_version(cargo_text: str) -> str:
+    """The version in app/Cargo.toml, which the program shows."""
+    match = re.search(r'^version = "(\d+(?:\.\d+)*)"', cargo_text, re.MULTILINE)
     if not match:
-        raise ValueError("no project version in CMakeLists.txt")
+        raise ValueError("no version in app/Cargo.toml")
     return match.group(1)
 
 
@@ -178,140 +174,161 @@ def dir_size(path: Path) -> int:
     return sum(p.stat().st_size for p in path.rglob("*") if p.is_file())
 
 
+def new_folder(path: Path) -> Path:
+    if path.exists():
+        shutil.rmtree(path)
+    path.mkdir(parents=True)
+    return path
+
+
 def assemble(build: Path, out: Path, version: str, src: Sources) -> Path:
-    pkg = out / f"FabStyle-v{version}-Windows-x64"
-    if pkg.exists():
-        shutil.rmtree(pkg)
-    pkg.mkdir(parents=True)
-
+    pkg = new_folder(out / f"FabStyle-v{version}-Windows-x64")
     tp = src.third_party
-
     shutil.copy2(build / "FabStyle.exe", pkg / "FabStyle.exe")
-    shutil.copy2(src.readme, pkg / "README.txt")
-    shutil.copy2(src.license, pkg / "LICENSE.txt")
-
-    if src.manifest is not None:
-        shutil.copy2(src.manifest, pkg / "recomplauncher.json")
-
-    zakuro = pkg / "zakuro"
-    zakuro.mkdir()
-    shutil.copy2(tp / "zakuro" / "zakuro.exe", zakuro / "zakuro.exe")
-    shutil.copy2(tp / "zakuro" / "LICENSE", zakuro / "LICENSE")
-
-    fonts = pkg / "fonts"
-    fonts.mkdir()
-    shutil.copy2(
-        tp / "mplus-rounded" / "MPLUSRounded1c-Medium.ttf",
-        fonts / "MPLUSRounded1c-Medium.ttf",
-    )
-    shutil.copy2(tp / "mplus-rounded" / "OFL.txt", fonts / "OFL.txt")
-
-    assemble_python(
-        tp / "cpython-embed", src.tools, tp / "capstone" / "capstone", pkg / "python"
-    )
+    copy_papers(pkg, src, "README.txt")
+    copy_fonts(tp, pkg / "fonts")
+    assemble_python(tp / "cpython-embed", src.tools, tp / "capstone" / "capstone", pkg / "python")
     copy_translations(src.translations, pkg / "python" / "fabstyle_tools")
-
     assemble_recomp(tp, pkg / "recomp")
-
-    entries = json.loads(src.versions.read_text(encoding="utf-8"))["artifacts"]
-    (pkg / "THIRD_PARTY_NOTICES.txt").write_text(
-        build_notices(for_platform(entries, "windows"), tp, tp / "llvm-mingw"), encoding="utf-8"
-    )
+    write_notices(pkg, build, src, "windows")
 
     zip_tree(pkg, out / f"{pkg.name}.zip")
     return pkg
 
 
 def for_platform(entries: list[dict], platform: str) -> list[dict]:
-    return [e for e in entries if e.get("platform", "windows") in (platform, "any")]
+    """What goes in that platform's package; "shipped": false marks what only builds things."""
+    return [e for e in entries if e.get("platform", "windows") in (platform, "any") and e.get("shipped", True)]
 
 
-def assemble_macos(build: Path, out: Path, version: str, src: Sources) -> Path:
-    pkg = out / f"FabStyle-v{version}-macOS-arm64"
-    if pkg.exists():
-        shutil.rmtree(pkg)
-    pkg.mkdir(parents=True)
-    tp = src.third_party
+def write_notices(pkg: Path, build: Path, src: Sources, platform: str) -> None:
+    entries = json.loads(src.versions.read_text(encoding="utf-8"))["artifacts"]
+    llvm = src.third_party / "llvm-mingw" if platform == "windows" else None
+    text = build_notices(for_platform(entries, platform), src.third_party, llvm)
+    crates = (build / "crates-notices.txt").read_text(encoding="utf-8")  # from scripts/build_app.py, Zakuro included
+    (pkg / "THIRD_PARTY_NOTICES.txt").write_text(text + "\n" + crates, encoding="utf-8")
 
-    app = pkg / "FabStyle.app"
-    shutil.copytree(build / "FabStyle.app", app, symlinks=True)
-    res = app / "Contents" / "Resources"
-    mac_readme = src.readme.with_name("README-macOS.txt")
-    shutil.copy2(mac_readme if mac_readme.exists() else src.readme, pkg / "README.txt")
-    shutil.copy2(src.license, pkg / "LICENSE.txt")
-    if src.manifest is not None:
-        shutil.copy2(src.manifest, pkg / "recomplauncher.json")  # beside the .app, for RecompLauncher
 
-    # Zakuro.app keeps only Contents/: a file at a bundle root breaks its code signature.
-    zakuro = res / "zakuro"
-    shutil.copytree(tp / "zakuro-macos" / "Contents", zakuro / "Zakuro.app" / "Contents", symlinks=True)
-    shutil.copy2(tp / "zakuro-macos" / "LICENSE", zakuro / "LICENSE")
+def copy_fonts(tp: Path, dst: Path) -> None:
+    dst.mkdir()
+    for name in ("MPLUSRounded1c-Medium.ttf", "OFL.txt"):
+        shutil.copy2(tp / "mplus-rounded" / name, dst / name)
 
-    fonts = res / "fonts"
-    fonts.mkdir()
-    shutil.copy2(tp / "mplus-rounded" / "MPLUSRounded1c-Medium.ttf", fonts / "MPLUSRounded1c-Medium.ttf")
-    shutil.copy2(tp / "mplus-rounded" / "OFL.txt", fonts / "OFL.txt")
 
-    py = res / "python"
-    shutil.copytree(tp / "cpython-macos", py, symlinks=True, ignore=shutil.ignore_patterns(".sha256"))
+def assemble_unix_tools(src: Sources, system: str, dst: Path) -> None:
+    """python/ with fabstyle_tools and capstone, and recomp/3dsrecomp, for macOS or Linux."""
+    tp, py = src.third_party, dst / "python"
+    shutil.copytree(tp / f"cpython-{system}", py, symlinks=True, ignore=shutil.ignore_patterns(".sha256"))
     # site-packages stays on sys.path under python -I (only the user site is dropped).
     site = next(py.glob("lib/python3.*/site-packages"))
     shutil.copytree(src.tools, site / "fabstyle_tools", ignore=IGNORE)
     copy_translations(src.translations, site / "fabstyle_tools")
-    shutil.copytree(tp / "capstone-macos" / "capstone", site / "capstone", ignore=IGNORE)
+    shutil.copytree(tp / f"capstone-{system}" / "capstone", site / "capstone", ignore=IGNORE)
 
-    recomp = res / "recomp"
+    recomp = dst / "recomp"
     recomp.mkdir()
     shutil.copy2(tp / "3dsrecomp" / "bin" / "3dsrecomp", recomp / "3dsrecomp")
     shutil.copy2(tp / "3dsrecomp" / "LICENSE", recomp / "LICENSE-3dsrecomp.txt")
 
-    entries = json.loads(src.versions.read_text(encoding="utf-8"))["artifacts"]
-    (pkg / "THIRD_PARTY_NOTICES.txt").write_text(
-        build_notices(for_platform(entries, "macos-arm64"), tp, None), encoding="utf-8")
+
+def copy_papers(pkg: Path, src: Sources, readme: str) -> None:
+    own = src.readme.with_name(readme)
+    shutil.copy2(own if own.exists() else src.readme, pkg / "README.txt")
+    shutil.copy2(src.license, pkg / "LICENSE.txt")
+    if src.manifest is not None:  # beside the program, for RecompLauncher
+        shutil.copy2(src.manifest, pkg / "recomplauncher.json")
+
+
+def make_icns(png: Path, out: Path) -> None:
+    """The Mac icon at every size, with the system's own sips and iconutil."""
+    with tempfile.TemporaryDirectory() as tmp:
+        icons = Path(tmp) / "icon.iconset"
+        icons.mkdir()
+        for size in (16, 32, 128, 256, 512):
+            for name, px in ((f"icon_{size}x{size}.png", size), (f"icon_{size}x{size}@2x.png", size * 2)):
+                subprocess.run(["sips", "-z", str(px), str(px), str(png), "--out", str(icons / name)],
+                               check=True, stdout=subprocess.DEVNULL)
+        subprocess.run(["iconutil", "-c", "icns", str(icons), "-o", str(out)], check=True)
+
+
+def mac_bundle(build: Path, version: str, src: Sources, app: Path, icns=make_icns) -> Path:
+    """FabStyle.app with the program, its icon and MoltenVK (Vulkan on a Mac), where Zakuro looks for it."""
+    contents = app / "Contents"
+    for name in ("MacOS", "Resources", "Frameworks"):
+        (contents / name).mkdir(parents=True)
+    shutil.copy2(build / "FabStyle", contents / "MacOS" / "FabStyle")
+    shutil.copy2(src.third_party / "moltenvk" / "MoltenVK" / "dynamic" / "dylib" / "macOS" / "libMoltenVK.dylib",
+                 contents / "Frameworks" / "libMoltenVK.dylib")
+    plist = (REPO / "packaging" / "Info.plist.in").read_text(encoding="utf-8").replace("@VERSION@", version)
+    (contents / "Info.plist").write_text(plist, encoding="utf-8")
+    icns(REPO / "packaging" / "icon.png", contents / "Resources" / "icon.icns")
+    return contents / "Resources"
+
+
+def assemble_macos(build: Path, out: Path, version: str, src: Sources, icns=make_icns) -> Path:
+    pkg = new_folder(out / f"FabStyle-v{version}-macOS-arm64")
+    res = mac_bundle(build, version, src, pkg / "FabStyle.app", icns)
+    copy_papers(pkg, src, "README-macOS.txt")
+    copy_fonts(src.third_party, res / "fonts")
+    assemble_unix_tools(src, "macos", res)
+    write_notices(pkg, build, src, "macos-arm64")
+    shutil.copy2(pkg / "THIRD_PARTY_NOTICES.txt", res / "THIRD_PARTY_NOTICES.txt")  # the About page opens it
+
+    if sys.platform == "darwin":  # for nobody, but sealed whole: Open Anyway then works
+        subprocess.run(["codesign", "--force", "--sign", "-", str(res.parent / "Frameworks" / "libMoltenVK.dylib")], check=True)
+        subprocess.run(["codesign", "--force", "--sign", "-", str(res.parents[1])], check=True)
 
     zip_tree(pkg, out / f"{pkg.name}.zip")
     return pkg
+
+
+# Other systems' C libraries, C++ and the manual: 3dsrecomp's C needs none of them.
+ZIG_LEFT_OUT = {".sha256", "doc", "lib/docs", "lib/libcxx", "lib/libcxxabi", "lib/libtsan",
+                *(f"lib/libc/{n}" for n in ("darwin", "freebsd", "mingw", "musl", "netbsd", "openbsd", "wasi"))}
 
 
 def assemble_linux(build: Path, out: Path, version: str, src: Sources) -> Path:
-    pkg = out / f"FabStyle-v{version}-Linux-x64"
-    if pkg.exists():
-        shutil.rmtree(pkg)
-    pkg.mkdir(parents=True)
+    pkg = new_folder(out / f"FabStyle-v{version}-Linux-x64")
     tp = src.third_party
-
     shutil.copy2(build / "FabStyle", pkg / "FabStyle")
-    linux_readme = src.readme.with_name("README-Linux.txt")
-    shutil.copy2(linux_readme if linux_readme.exists() else src.readme, pkg / "README.txt")
-    shutil.copy2(src.license, pkg / "LICENSE.txt")
-    if src.manifest is not None:
-        shutil.copy2(src.manifest, pkg / "recomplauncher.json")
-
-    (pkg / "zakuro").mkdir()
-    shutil.copy2(tp / "zakuro-linux" / "zakuro", pkg / "zakuro" / "zakuro")
-    shutil.copy2(tp / "zakuro-linux" / "LICENSE", pkg / "zakuro" / "LICENSE")
-
-    (pkg / "fonts").mkdir()
-    for name in ("MPLUSRounded1c-Medium.ttf", "OFL.txt"):
-        shutil.copy2(tp / "mplus-rounded" / name, pkg / "fonts" / name)
-
-    py = pkg / "python"
-    shutil.copytree(tp / "cpython-linux", py, symlinks=True, ignore=shutil.ignore_patterns(".sha256"))
-    site = next(py.glob("lib/python3.*/site-packages"))
-    shutil.copytree(src.tools, site / "fabstyle_tools", ignore=IGNORE)
-    copy_translations(src.translations, site / "fabstyle_tools")
-    shutil.copytree(tp / "capstone-linux" / "capstone", site / "capstone", ignore=IGNORE)
-
-    (pkg / "recomp").mkdir()
-    shutil.copy2(tp / "3dsrecomp" / "bin" / "3dsrecomp", pkg / "recomp" / "3dsrecomp")
-    shutil.copy2(tp / "3dsrecomp" / "LICENSE", pkg / "recomp" / "LICENSE-3dsrecomp.txt")
-
-    entries = json.loads(src.versions.read_text(encoding="utf-8"))["artifacts"]
-    (pkg / "THIRD_PARTY_NOTICES.txt").write_text(
-        build_notices(for_platform(entries, "linux-x64"), tp, None), encoding="utf-8")
+    copy_papers(pkg, src, "README-Linux.txt")
+    copy_fonts(tp, pkg / "fonts")
+    assemble_unix_tools(src, "linux", pkg)
+    # Zig's C compiler with its own libc, for the smooth movies: a Steam Deck has none
+    zig, src_zig = pkg / "recomp" / "zig", tp / "zig-linux"
+    shutil.copytree(src_zig, zig, symlinks=True, ignore=lambda folder, names: {
+        n for n in names if (Path(folder) / n).relative_to(src_zig).as_posix() in ZIG_LEFT_OUT})
+    (zig / "cc").write_bytes((REPO / "packaging" / "linux" / "cc").read_bytes().replace(b"\r\n", b"\n"))
+    (zig / "cc").chmod(0o755)
+    write_notices(pkg, build, src, "linux-x64")
 
     zip_tree(pkg, out / f"{pkg.name}.zip")
     return pkg
+
+
+def make_appdir(pkg: Path, dst: Path) -> Path:
+    """The Linux package as an AppDir: the same files, plus what an AppImage needs at its top."""
+    shutil.copytree(pkg, new_folder(dst), symlinks=True, dirs_exist_ok=True)
+    (dst / "recomplauncher.json").unlink(missing_ok=True)  # RecompLauncher installs the zip
+    (dst / "AppRun").symlink_to("FabStyle")
+    shutil.copy2(REPO / "packaging" / "linux" / "fabstyle.desktop", dst / "fabstyle.desktop")
+    shutil.copy2(REPO / "packaging" / "icon.png", dst / "fabstyle.png")
+    (dst / ".DirIcon").symlink_to("fabstyle.png")
+    return dst
+
+
+def make_appimage(pkg: Path, work: Path, tp: Path) -> Path:
+    """dist/FabStyle-v<ver>-Linux-x64.AppImage from the assembled package."""
+    image = pkg.with_name(pkg.name + ".AppImage")
+    image.unlink(missing_ok=True)
+    tool = next((tp / "appimagetool").glob("*.AppImage"))
+    tool.chmod(0o755)
+    runtime = tp / "appimage-runtime" / "runtime-x86_64"
+    env = dict(os.environ, ARCH="x86_64", APPIMAGE_EXTRACT_AND_RUN="1")  # no FUSE needed to build
+    subprocess.run([str(tool), "--no-appstream", "--runtime-file", str(runtime),
+                    str(make_appdir(pkg, work / "FabStyle.AppDir")), str(image)], check=True, env=env)
+    image.chmod(0o755)
+    return image
 
 
 def run_guard(pkg: Path) -> int:
@@ -326,18 +343,18 @@ def zip_within_limit(zip_path: Path, limit: int = 500 * 1024 * 1024) -> bool:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Build and package fabstyle.")
-    parser.add_argument("--build", type=Path, required=True, help="Build directory")
+    parser.add_argument("--build", type=Path, default=REPO / "build" / "app" / "release", help="Folder with the built program")
     parser.add_argument("--out", type=Path, default=REPO / "dist",
                         help=f"Output directory (default: {REPO / 'dist'})")
     parser.add_argument("--version", type=str, default=None, help="Package version")
     parser.add_argument("--platform", default="windows", choices=["windows", "macos-arm64", "linux-x64"])
+    parser.add_argument("--print-version", action="store_true", help="Print the program's version and stop")
     args = parser.parse_args(argv)
 
-    if args.version is None:
-        cmake_text = (REPO / "CMakeLists.txt").read_text(encoding="utf-8")
-        version = project_version(cmake_text)
-    else:
-        version = args.version
+    version = args.version or project_version((REPO / "app" / "Cargo.toml").read_text(encoding="utf-8"))
+    if args.print_version:
+        print(version)
+        return 0
 
     build_pkg = {"macos-arm64": assemble_macos, "linux-x64": assemble_linux}.get(args.platform, assemble)
     pkg = build_pkg(args.build, args.out, version, default_sources(REPO))
@@ -349,6 +366,11 @@ def main(argv: list[str] | None = None) -> int:
     if not zip_within_limit(zip_file):
         print("error: zip is over 500 MiB", file=sys.stderr)
         return 1
+
+    if args.platform == "linux-x64":
+        with tempfile.TemporaryDirectory(dir=args.out) as work:
+            image = make_appimage(pkg, Path(work), REPO / "third_party")
+        print(f"AppImage: {image} {image.stat().st_size} bytes")
 
     print(f"package: {pkg}")
     print(f"zip: {zip_file} {zip_file.stat().st_size} bytes")

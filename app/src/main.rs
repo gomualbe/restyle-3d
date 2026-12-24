@@ -9,7 +9,7 @@ mod process;
 mod setup;
 mod text;
 
-use std::path::PathBuf;
+use std::path::{Path, PathBuf};
 
 use ini::Ini;
 use setup::Tools;
@@ -44,7 +44,19 @@ fn bring_settings(config: &Ini, settings: &mut Settings) {
     }
 }
 
+/// Another launcher chose the dump and set the game up: the language is the one it's set up in.
+fn hand_over(data: &Path, rom: &Path, config: &mut Ini) {
+    config.set("game", "rom", &rom.to_string_lossy());
+    if let Some(language) = std::fs::read_to_string(data.join(data::PREPARED)).ok().as_deref().and_then(|done| done.split_whitespace().next()) {
+        config.set("game", "variant", language);
+    }
+}
+
 fn main() {
+    // the checks run the game with no window, that's all Zakuro's own command line
+    if std::env::args().any(|arg| arg == "--headless") {
+        return zakuro::run(None);
+    }
     let program = std::env::current_exe().ok().and_then(|exe| Some(exe.parent()?.to_owned())).unwrap_or_default();
     // inside a Mac app the rest is in Resources, next to the program's own folder
     let resources = if cfg!(target_os = "macos") { program.join("../Resources") } else { program.clone() };
@@ -54,7 +66,7 @@ fn main() {
     let tools = Tools {
         python: flag("--python").unwrap_or_else(|| resources.join(python)),
         recomp: flag("--recomp").unwrap_or_else(|| resources.join("recomp").join(if cfg!(windows) { "3dsrecomp.exe" } else { "3dsrecomp" })),
-        compiler: flag("--cc-bin").unwrap_or_else(|| resources.join("recomp/llvm-mingw/bin")),
+        compiler: flag("--cc-bin").unwrap_or_else(|| resources.join(if cfg!(windows) { "recomp/llvm-mingw/bin" } else { "recomp/zig/cc" })),
     };
     let mut config = match Ini::load(&data.join("config.ini")) {
         Ok(config) => config,
@@ -63,6 +75,10 @@ fn main() {
             std::process::exit(1);
         }
     };
+
+    if let Some(rom) = flag("--rom") {
+        hand_over(&data, &rom, &mut config);
+    }
 
     let size = |key, usual: f64, least: f64| config.number("video", key).unwrap_or(usual).clamp(least, 16384.0);
     let mut start = ShellOptions {
@@ -86,6 +102,21 @@ fn main() {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn another_launcher_hands_over_the_dump_and_its_language() {
+        let data = std::env::temp_dir().join(format!("fabstyle-hand-{}", std::process::id()));
+        std::fs::create_dir_all(&data).unwrap();
+        let rom = data.join("game.3ds");
+        std::fs::write(&rom, "").unwrap();
+        let mut config = Ini::load(&data.join("config.ini")).unwrap();
+        hand_over(&data, &rom, &mut config);
+        assert_eq!((data::ready(&data, &config), config.get("game", "variant")), (None, None));
+        std::fs::write(data.join(data::PREPARED), "de\n").unwrap();
+        hand_over(&data, &rom, &mut config);
+        assert_eq!(data::ready(&data, &config), Some(rom));
+        std::fs::remove_dir_all(&data).unwrap();
+    }
 
     #[test]
     fn the_older_launchers_settings_come_over() {

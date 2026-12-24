@@ -93,7 +93,7 @@ def test_workflow_yaml_valid():
 
     # The Windows job creates the release; the others upload to it, only for a tag.
     for name, runner, zip_end in (("macos", "macos-latest", "macOS-arm64.zip"),
-                                  ("linux", "ubuntu-22.04", "Linux-x64.zip")):
+                                  ("linux", "ubuntu-22.04", "Linux-x64.AppImage")):
         job = jobs[name]
         assert job["runs-on"] == runner and "if" not in job
         assert job["needs"] == "windows" and job["permissions"]["contents"] == "write"
@@ -107,6 +107,8 @@ def test_workflow_yaml_valid():
     configure_idx = [i for i, r in enumerate(runs) if "cmake --preset win-mingw" in r][0]
     assert venv_idx < configure_idx, "virtualenv must be created before cmake configure"
 
+    for name in jobs:
+        assert any("scripts/build_app.py" in s.get("run", "") for s in jobs[name]["steps"]), name
     assert any("fetch_deps.py" in r for r in runs), "missing fetch_deps.py step"
     assert any("ctest --preset win-mingw" in r for r in runs), "missing ctest run step"
     assert any("-m pytest" in r for r in runs), "missing pytest run step"
@@ -137,7 +139,7 @@ def test_acceptance_dry_run_lists_steps(tmp_path):
 
     assert proc.returncode == 0, f"dry run failed (rc={proc.returncode}):\n{proc.stderr}"
 
-    for needle in ("prepare jp", "prepare en --english", "zakuro --headless", "--mute"):
+    for needle in ("prepare jp", "prepare en --english", "FabStyle --headless", "--mute"):
         assert needle in proc.stdout, f"missing step {needle!r} in dry-run output:\n{proc.stdout}"
 
     assert str(tmp_path / "pkg.zip") in proc.stdout, (
@@ -170,30 +172,11 @@ def test_acceptance_missing_zip_is_clean_error(tmp_path, capsys):
     assert "Traceback" not in captured.err, f"unexpected traceback in stderr: {captured.err!r}"
 
 
-def test_placeholder_presets_are_hidden_and_windows_presets_list():
+def test_presets_are_the_windows_ones():
     data = json.loads((REPO / "CMakePresets.json").read_text(encoding="utf-8"))
     by_name = {p["name"]: p for p in data["configurePresets"]}
 
-    for name in ("macos-x64",):
-        assert name in by_name, f"missing preset {name}"
-        assert by_name[name].get("hidden") is True, f"{name} should be hidden"
-        desc = str(by_name[name].get("description", "")).lower()
-        assert "not yet supported" in desc, f"{name} description missing note"
-
-    for name in ("win-clang", "win-mingw"):
-        assert name in by_name, f"missing preset {name}"
-        assert by_name[name].get("hidden", False) is False, f"{name} should be visible"
-
-    mac = by_name["macos-arm64"]  # real preset, only offered on a Mac host
-    assert mac.get("hidden", False) is False
-    assert mac["condition"]["rhs"] == "Darwin"
-    assert mac["cacheVariables"]["CMAKE_OSX_ARCHITECTURES"] == "arm64"
-    assert mac["cacheVariables"]["FAB_LAUNCHER_ONLY"] == "ON"
-
-    linux = by_name["linux-x64"]  # real preset, only offered on a Linux host
-    assert linux.get("hidden", False) is False
-    assert linux["condition"]["rhs"] == "Linux"
-    assert linux["cacheVariables"]["FAB_LAUNCHER_ONLY"] == "ON"
+    assert set(by_name) == {"win-clang", "win-mingw"}
 
     cmake = shutil.which("cmake")
     if cmake is None:
@@ -210,7 +193,6 @@ def test_placeholder_presets_are_hidden_and_windows_presets_list():
     assert proc.returncode == 0, f"cmake --list-presets failed: {proc.stderr}"
     assert "win-clang" in proc.stdout, "win-clang not listed"
     assert "win-mingw" in proc.stdout, "win-mingw not listed"
-    assert "macos-x64" not in proc.stdout, "hidden macos-x64 was listed"
 
 
 def _acceptance():

@@ -86,7 +86,7 @@ def test_versions_json_complete():
     data = json.loads((REPO / "deps" / "versions.json").read_text(encoding="utf-8"))
     entries = data["artifacts"] if isinstance(data, dict) else data
     names = {e["name"] for e in entries}
-    assert {"llvm-mingw", "sdl3", "imgui", "cpython-embed", "capstone", "zakuro", "mplus-rounded", "3dsrecomp"} <= names
+    assert {"llvm-mingw", "sdl3", "imgui", "cpython-embed", "capstone", "mplus-rounded", "3dsrecomp"} <= names
     for e in entries:
         if e.get("kind") == "cargo":  # built from a pinned git commit, not downloaded
             assert REQUIRED - {"sha256"} | {"rev", "crate"} <= set(e), e["name"]
@@ -169,6 +169,6 @@ def test_download_tries_again_when_busy(tmp_path, monkeypatch):
 def test_mac_artifacts_are_pinned():
     data = json.loads((REPO / "deps" / "versions.json").read_text(encoding="utf-8"))
     mac = {e["name"] for e in data["artifacts"] if e.get("platform") == "macos-arm64"}
-    assert mac == {"zakuro-macos", "cpython-macos", "capstone-macos"}
+    assert mac == {"moltenvk", "cpython-macos", "capstone-macos"}
     linux = {e["name"] for e in data["artifacts"] if e.get("platform") == "linux-x64"}
-    assert linux == {"zakuro-linux", "cpython-linux", "capstone-linux"}
+    assert linux == {"zig-linux", "cpython-linux", "capstone-linux", "appimagetool", "appimage-runtime"}

@@ -32,9 +32,8 @@ def test_manifest_shape():
     assert prepare["done"] == ["{data}/prepared-0.4.5"]
 
     start = manifest["start"]
-    assert start["program"] == ["zakuro/zakuro.exe", "FabStyle.app/Contents/Resources/zakuro/Zakuro.app",
-                                "zakuro/zakuro"]
-    assert start["args"] == ["{input:game}", "--data", "{data}"]
+    assert start["program"] == ["FabStyle.exe", "FabStyle.app", "FabStyle"]
+    assert start["args"] == ["--rom", "{input:game}", "--data", "{data}"]
 
     assert manifest["saves"] == ["{data}/user/savedata"]
 

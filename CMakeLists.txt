@@ -1,18 +1,16 @@
 cmake_minimum_required(VERSION 3.25)
-project(fabstyle LANGUAGES C CXX VERSION 0.4.5)
+project(fabstyle LANGUAGES C CXX VERSION 0.5.0)
 
-# Windows: exe icon (packaging/icon.rc); SDL also uses it for the window.
+# Icon of the game exe (packaging/icon.rc); SDL also uses it for the window.
 set(FAB_ICON_RC "")
 if(WIN32)
   enable_language(RC)
   set(FAB_ICON_RC "${CMAKE_SOURCE_DIR}/packaging/icon.rc")
 endif()
 
-# macOS/Linux: only the launcher (FabStyle.app) is built; the recompiled runtime is Windows-only.
-if(WIN32)
-  option(FAB_LAUNCHER_ONLY "Build only the launcher and its tests" OFF)
-else()
-  option(FAB_LAUNCHER_ONLY "Build only the launcher and its tests" ON)
+# This builds our own runtime, on Windows. The FabStyle program is Rust: scripts/build_app.py.
+if(NOT WIN32)
+  message(FATAL_ERROR "The runtime builds on Windows only. For the FabStyle program: python scripts/build_app.py")
 endif()
 
 set(CMAKE_C_STANDARD 11)
@@ -58,59 +56,16 @@ add_library(fab_imgui STATIC
 target_include_directories(fab_imgui PUBLIC third_party/imgui third_party/imgui/backends)
 target_link_libraries(fab_imgui PUBLIC fab_sdl3)
 
-# Input mapping and screen layout (SDL event types only): shared by the game and the launcher.
+# Input mapping and screen layout (SDL event types only).
 add_library(fabstyle_input STATIC src/game/screens.cpp src/game/input.cpp)
 target_include_directories(fabstyle_input PUBLIC include src)
 target_link_libraries(fabstyle_input PUBLIC fabstyle_platform fab_sdl3)
 
-# Settings screens and button glyphs, without the guest (launcher and game).
+# Settings screens and button glyphs, without the guest.
 add_library(fabstyle_ui_core STATIC src/ui/glyphs.cpp src/ui/settings_ui.cpp)
 target_include_directories(fabstyle_ui_core PUBLIC include src)
 target_link_libraries(fabstyle_ui_core PUBLIC fabstyle_input fabstyle_platform fab_imgui)
 
-# Launcher core: first-run wizard state machine and child process runner (no UI).
-add_library(fab_launcher_core STATIC src/launcher/wizard.cpp src/launcher/process.cpp
-  src/launcher/commands.cpp src/launcher/game_log.cpp src/launcher/zakuro_settings.cpp)
-target_include_directories(fab_launcher_core PUBLIC src)
-target_link_libraries(fab_launcher_core PUBLIC fabstyle_platform)
-
-# Launcher window (FabStyle.exe / FabStyle.app): first-run wizard, build progress, game start.
-# WIN32: no console window next to the launcher (SDL_main.h provides WinMain).
-if(APPLE)
-  # icon.icns is made from packaging/icon.png with the system's sips and iconutil.
-  set(FAB_ICNS "${CMAKE_BINARY_DIR}/icon.icns")
-  set(FAB_ICONSET "${CMAKE_BINARY_DIR}/icon.iconset")
-  set(FAB_ICON_CMDS COMMAND ${CMAKE_COMMAND} -E make_directory "${FAB_ICONSET}")
-  foreach(sz 16 32 128 256 512)
-    math(EXPR sz2 "${sz} * 2")
-    list(APPEND FAB_ICON_CMDS
-      COMMAND sips -z ${sz} ${sz} "${CMAKE_SOURCE_DIR}/packaging/icon.png" --out "${FAB_ICONSET}/icon_${sz}x${sz}.png"
-      COMMAND sips -z ${sz2} ${sz2} "${CMAKE_SOURCE_DIR}/packaging/icon.png" --out "${FAB_ICONSET}/icon_${sz}x${sz}@2x.png")
-  endforeach()
-  add_custom_command(OUTPUT "${FAB_ICNS}" ${FAB_ICON_CMDS}
-    COMMAND iconutil -c icns "${FAB_ICONSET}" -o "${FAB_ICNS}"
-    DEPENDS "${CMAKE_SOURCE_DIR}/packaging/icon.png" VERBATIM)
-  set_source_files_properties("${FAB_ICNS}" PROPERTIES MACOSX_PACKAGE_LOCATION Resources)
-  add_executable(FabStyle MACOSX_BUNDLE src/launcher/main.cpp src/launcher/theme.cpp "${FAB_ICNS}")
-  set_target_properties(FabStyle PROPERTIES
-    MACOSX_BUNDLE_INFO_PLIST "${CMAKE_SOURCE_DIR}/packaging/Info.plist.in"
-    MACOSX_BUNDLE_GUI_IDENTIFIER "io.github.gomualbe.fabstyle"
-    MACOSX_BUNDLE_BUNDLE_NAME "FabStyle"
-    MACOSX_BUNDLE_ICON_FILE "icon"
-    MACOSX_BUNDLE_SHORT_VERSION_STRING "${PROJECT_VERSION}"
-    MACOSX_BUNDLE_BUNDLE_VERSION "${PROJECT_VERSION}")
-else()
-  add_executable(FabStyle WIN32 src/launcher/main.cpp src/launcher/theme.cpp ${FAB_ICON_RC})
-endif()
-target_include_directories(FabStyle PRIVATE src)
-target_link_libraries(FabStyle PRIVATE fab_launcher_core fabstyle_ui_core fabstyle_platform fab_imgui fab_sdl3)
-
-add_executable(launcher_tests tests/cpp/launcher_test.cpp)
-target_include_directories(launcher_tests PRIVATE src ${doctest_SOURCE_DIR})
-target_link_libraries(launcher_tests PRIVATE fab_launcher_core)
-add_test(NAME launcher_tests COMMAND launcher_tests)
-
-if(NOT FAB_LAUNCHER_ONLY)
 # Shell logic: guest thread, SVC trap, frame loop.
 add_library(fabstyle_game STATIC src/game/guest.cpp src/game/frame_loop.cpp)
 target_include_directories(fabstyle_game PUBLIC include src)
@@ -172,7 +127,7 @@ target_include_directories(game_shell_tests PRIVATE include src ${doctest_SOURCE
 target_link_libraries(game_shell_tests PRIVATE fabstyle_game)
 add_test(NAME game_shell_tests COMMAND game_shell_tests)
 
-# Shared UI (settings overlay, button glyphs): used by the game now and by the launcher later.
+# Shared UI (settings overlay, button glyphs).
 add_library(fabstyle_ui STATIC src/ui/overlay_pause.cpp)
 target_include_directories(fabstyle_ui PUBLIC src)
 target_link_libraries(fabstyle_ui PUBLIC fabstyle_ui_core fabstyle_game fabstyle_platform fab_imgui)
@@ -317,12 +272,3 @@ add_custom_target(fab_sdk ALL
   COMMENT "Writing SDK tree to ${FAB_SDK}"
   VERBATIM)
 add_dependencies(fab_sdk ${FAB_SDK_LIBS})
-
-endif()  # NOT FAB_LAUNCHER_ONLY
-
-# Release package install tree (scripts/package.py reads the build tree directly; these rules let
-# `cmake --install` produce the same FabStyle.exe + sdk/ layout for ad-hoc installs).
-install(TARGETS FabStyle RUNTIME DESTINATION . BUNDLE DESTINATION .)
-if(NOT FAB_LAUNCHER_ONLY)
-  install(DIRECTORY "${FAB_SDK}/" DESTINATION sdk)
-endif()

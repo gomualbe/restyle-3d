@@ -1,4 +1,4 @@
-# FabStyle in your language, on your PC and Mac
+# FabStyle in your language, on your PC, Mac and Steam Deck
 
 [![Support on Ko-fi](https://img.shields.io/badge/Ko--fi-support%20the%20project-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/gomualbe)
 [![Latest release](https://img.shields.io/github/v/release/gomualbe/restyle-3d?include_prereleases&label=download)](https://github.com/gomualbe/restyle-3d/releases)
@@ -14,8 +14,9 @@ and Linux, in English, German, Spanish, French, Italian or Portuguese. Bring you
 - **The whole game in six languages** (English, Deutsch, Español, Français, Italiano, Português do Brasil): dialogue, menus, names, the glossary, buttons and labels, month names.
 - **Subtitles** in the same language on movies and voiced scenes.
 - **One-click setup**: the launcher checks your copy and writes the translation. Nothing else to download.
+- **One window**: menu, settings, controls, saved states and the game itself, in your language. Keyboard, mouse, touch and controllers.
 - **Smooth movies**: the game's code is built once for your computer (a few minutes, optional).
-- **Windows x64**, **macOS on Apple Silicon** (macOS 12 or later) and **Linux x64**.
+- **Windows x64**, **macOS on Apple Silicon** (macOS 12 or later), **Linux x64** and **Steam Deck** (AppImage).
 - The original Japanese is in the same list.
 
 You need your own **decrypted** dump of the Japanese cartridge (CTR-P-AFVJ, `.3ds` or `.cci`). No game
@@ -43,16 +44,19 @@ That's it. Controls and troubleshooting are in `README.txt` inside the zip.
 
 Data, saves and logs are in `~/Library/Application Support/FabStyle/`.
 
-### Linux (x64)
+### Linux (x64) and Steam Deck
 
-1. Download `FabStyle-v<version>-Linux-x64.zip` from the
-   [Releases page](https://github.com/gomualbe/restyle-3d/releases) and unzip it (`unzip` keeps the
-   programs executable).
-2. Run `./FabStyle` in the unzipped folder and follow the same steps as on Windows.
+1. Download `FabStyle-v<version>-Linux-x64.AppImage` from the
+   [Releases page](https://github.com/gomualbe/restyle-3d/releases) and make it executable
+   (Properties, or `chmod +x`).
+2. Open it and follow the same steps as on Windows.
 
-It needs glibc 2.35 or later (Ubuntu 22.04, Debian 12, Fedora 36 or newer), the ALSA library and, for
-smooth movies, `gcc` or `clang`. Data, saves and logs are in `~/.local/share/fabstyle/`. The Linux
-version is new: please report problems.
+On a **Steam Deck** do this in desktop mode, setup included, then add the AppImage to Steam as a
+non-Steam game: from then on it starts in gaming mode too.
+
+It needs glibc 2.35 or later (SteamOS 3, Ubuntu 22.04, Debian 12, Fedora 36 or newer) and the ALSA
+library. The same files are also in a zip. Data, saves and logs are in `~/.local/share/fabstyle/`. The
+Linux version is new: please report problems.
 
 ### RecompLauncher
 
@@ -64,14 +68,15 @@ FabStyle can also be installed from [RecompLauncher](https://recomplauncher.com)
 After setup FabStyle offers to build the game's code once with the bundled
 [3dsrecomp](https://github.com/fearkov/3dsrecomp) (MIT): about four minutes on Windows (with a trimmed
 llvm-mingw C compiler) or one on a Mac (with Apple's Command Line Tools, which it offers to install).
-On Linux it uses your system's compiler.
+On Linux the compiler ([Zig](https://ziglang.org)) is included.
 Movies then play about ten times faster. You can skip it; the game still runs.
 
 ## Releases
 
 | Version | What's new |
 |---------|------------|
-| **v0.4.5** | German, Spanish, French and Brazilian Portuguese. |
+| **v0.5.0** | Menu and game in one window, controls page, saved states, everything in your language; AppImage for Linux and Steam Deck. |
+| v0.4.5 | German, Spanish, French and Brazilian Portuguese. |
 | v0.4.1 | Italian, a language list in the launcher, a first Linux version, glossary entries under the right letter, about a hundred English corrections. |
 | v0.4.0 | Our own English translation, included (no download, no third-party patch), English subtitles, month names, English sound menu. |
 | v0.3.3 | macOS on Apple Silicon. |
@@ -83,8 +88,8 @@ All downloads: https://github.com/gomualbe/restyle-3d/releases
 
 ## Credits
 
-- **[Zakuro](https://github.com/fearkov/zakuro)** by fearkov (MIT) runs the game. We ship v0.2.33 with a
-  small patch of ours that draws the subtitles (`packaging/zakuro/`).
+- **[Zakuro](https://github.com/fearkov/zakuro)** by fearkov (MIT) runs the game. v0.2.33 is inside
+  our program, with small patches of ours for the subtitles and the menus (`packaging/zakuro/`).
 - **[3dsrecomp](https://github.com/fearkov/3dsrecomp)** by fearkov (MIT) builds the smooth-movie code.
 - **The English text** was translated with Claude and fixed by hand. The subtitles were transcribed from
   the game's audio with whisper.cpp and translated the same way.
@@ -114,7 +119,7 @@ See `AGENT.md` for contributor rules.
 
 ### Build (Windows)
 
-Requires Visual Studio 2022 (clang-cl), CMake >= 3.25 and Ninja on PATH.
+This is our own runtime, still in development. Requires Visual Studio 2022 (clang-cl), CMake >= 3.25 and Ninja on PATH.
 
     scripts\build.cmd
     ctest --preset win-clang
@@ -129,10 +134,6 @@ No Visual Studio needed. Fetch the pinned toolchain and libraries first (into th
 `third_party\`, SHA-256 verified against `deps\versions.json`):
 
     .venv\Scripts\python -I scripts\fetch_deps.py [--only llvm-mingw,sdl3,...]
-    .venv\Scripts\python -I scripts\build_zakuro.py
-
-`build_zakuro.py` builds Zakuro v0.2.33 with our patches in `packaging/zakuro/` (subtitles) into
-`third_party\zakuro\`; it needs Rust (rustup, `stable-x86_64-pc-windows-gnu`).
 
 Then:
 
@@ -146,38 +147,29 @@ The executables link statically (libc++, libunwind, compiler-rt), so they need n
 The list of generated `funcs_NNN.c` chunks is read at configure time. After a recompiler change
 that adds or removes a chunk, run `scripts\build.cmd` a second time.
 
+### The FabStyle program
+
+`app/` is the program players open: our menus in Rust with Zakuro v0.2.33 inside. The same commands work
+on Windows, macOS (Xcode Command Line Tools) and Linux (gcc, `libasound2-dev`, `libudev-dev`, `pkg-config`);
+they need Python 3.10+, git and Rust (rustup; on Windows `stable-x86_64-pc-windows-gnu` needs no Visual Studio).
+
+    python scripts/fetch_deps.py --platform windows|macos-arm64|linux-x64
+    python scripts/build_app.py
+    python scripts/build_app.py --no-checkout --test
+
+`build_app.py` puts Zakuro's pinned source with the patches in `packaging/zakuro/` into `build/zakuro-src`
+and builds into `build/app/release`.
+
 ### Package and acceptance
 
-    .venv\Scripts\python -I scripts\package.py --build build\win-mingw --out dist
-    .venv\Scripts\python -I scripts\check_package.py dist\FabStyle-v0.4.5-Windows-x64.zip
-    .venv\Scripts\python -I scripts\acceptance.py --zip dist\FabStyle-v0.4.5-Windows-x64.zip --rom "<dump.3ds>"
+    python -I scripts/package.py --platform windows|macos-arm64|linux-x64
+    python -I scripts/check_package.py dist/FabStyle-v0.5.0-Windows-x64.zip
+    python -I scripts/acceptance.py --zip dist/FabStyle-v0.5.0-Windows-x64.zip --rom "<dump.3ds>"
 
-`acceptance.py` unpacks the zip into a temporary folder (with spaces and non-ASCII characters),
-runs the manifest's prepare command for Japanese and English with the packaged Python and a reduced
-PATH, then runs Zakuro headless and checks that the game draws.
-The CMake placeholder preset `macos-x64` is hidden and not yet supported.
-
-### Build and package (macOS, Apple Silicon)
-
-Requires Xcode Command Line Tools, CMake >= 3.25, Ninja, Python 3.10+ and Rust (cargo, for 3dsrecomp).
-The `macos-arm64` preset builds the launcher only (`FAB_LAUNCHER_ONLY`).
-
-    python3 scripts/fetch_deps.py --platform macos-arm64
-    python3 scripts/build_zakuro.py --platform macos-arm64
-    cmake --preset macos-arm64 && cmake --build --preset macos-arm64
-    ./build/macos-arm64/launcher_tests
-    python3 -I scripts/package.py --platform macos-arm64 --build build/macos-arm64 --out dist --version 0.4.5
-
-### Build and package (Linux x64)
-
-Requires gcc or clang, CMake >= 3.25, Ninja, Python 3.10+, Rust and the development packages listed in
-`.github/workflows/release.yml`. The `linux-x64` preset builds the launcher only.
-
-    python3 scripts/fetch_deps.py --platform linux-x64
-    python3 scripts/build_zakuro.py --platform linux-x64
-    cmake --preset linux-x64 && cmake --build --preset linux-x64
-    ./build/linux-x64/launcher_tests
-    python3 -I scripts/package.py --platform linux-x64 --build build/linux-x64 --out dist
+Each package is made on its own system; Linux also gets an AppImage. `acceptance.py` (Windows) unpacks the
+zip into a temporary folder (with spaces and non-ASCII characters), runs the manifest's prepare command for
+Japanese and English with the packaged Python and a reduced PATH, then runs the game in `FabStyle.exe`
+with no window and checks that it draws.
 
 ### Run
 

@@ -1,0 +1,3 @@
+# The C runtime goes in the program: players have no Visual C++ package to install.
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]

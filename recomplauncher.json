@@ -86,8 +86,8 @@
     ]
   },
   "start": {
-    "program": ["zakuro/zakuro.exe", "FabStyle.app/Contents/Resources/zakuro/Zakuro.app", "zakuro/zakuro"],
-    "args": ["{input:game}", "--data", "{data}"]
+    "program": ["FabStyle.exe", "FabStyle.app", "FabStyle"],
+    "args": ["--rom", "{input:game}", "--data", "{data}"]
   },
   "saves": ["{data}/user/savedata"],
   "exit_codes": {

@@ -10,6 +10,9 @@ pub const PREPARED: &str = "prepared-0.4.5";
 /// The folder of the older launchers: portable next to the program, or the user's own.
 pub fn folder(program: &Path) -> PathBuf {
     let var = |name: &str| std::env::var_os(name).filter(|value| !value.is_empty()).map(PathBuf::from);
+    // an AppImage runs from a read-only place, what's next to it is next to the file itself
+    let image = var("APPIMAGE").filter(|_| cfg!(target_os = "linux")).and_then(|file| Some(file.parent()?.to_owned()));
+    let program = image.as_deref().unwrap_or(program);
     if program.join("portable.txt").exists() {
         return program.join("data");
     }

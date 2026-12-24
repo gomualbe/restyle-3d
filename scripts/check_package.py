@@ -79,7 +79,9 @@ def name_reasons(rel: str) -> list[str]:
         top = parts[3]
     last = parts[-1].lower()
 
-    if top not in EXEMPT_TOP and any(
+    # Zig brings its own C libraries, with names of all kinds
+    bundled = top in EXEMPT_TOP or "recomp/zig/" in rel
+    if not bundled and any(
         last.endswith(ext) and len(last) > len(ext) for ext in FORBIDDEN_EXT
     ):
         reasons.append("forbidden extension")

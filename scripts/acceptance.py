@@ -1,13 +1,13 @@
 """Acceptance run for the packaged release.
 
 Usage:
-    python -I scripts/acceptance.py --zip dist/FabStyle-v0.3.2-Windows-x64.zip \
+    python -I scripts/acceptance.py --zip dist/FabStyle-v0.5.0-Windows-x64.zip \
         --rom "FabStyle (Japan).3ds" [--keep] [--dry-run]
 
 Unzips the package into a temp dir whose path has spaces and non-ASCII characters, then with a
 reduced PATH (Windows system directories only) runs the manifest's prepare command for Japanese
-and for English (checking that an English string landed in the built message file), and runs Zakuro headless on the English data. Passes when
-Zakuro reports more than MIN_DRAWS draws. Stdlib only.
+and for English (checking that an English string landed in the built message file), and runs the game in FabStyle.exe with no window on the
+English data. Passes when the emulator reports more than MIN_DRAWS draws. Stdlib only.
 """
 from __future__ import annotations
 
@@ -29,17 +29,17 @@ DRAWS_RE = re.compile(r"(\d+) draws")
 
 
 def build_plan(pkg: Path, rom: Path, work: Path) -> list[tuple[str, list[str]]]:
-    """Return the (label, argv) steps: prepare jp, prepare en, and Zakuro headless on the en data."""
+    """Return the (label, argv) steps: prepare jp, prepare en, and the game with no window on the en data."""
     py = str(pkg / "python" / "python.exe")
-    zakuro = str(pkg / "zakuro" / "zakuro.exe")
+    program = str(pkg / "FabStyle.exe")
     jp = work / "Fab Niccolò jp"
     en = work / "Fab Niccolò en"
     build = [py, "-I", "-m", "fabstyle_tools.build", "prepare", "--rom", str(rom)]
     return [
         ("prepare jp", build + ["--data", str(jp)]),
         ("prepare en --english", build + ["--data", str(en), "--english"]),
-        ("zakuro --headless",
-         [zakuro, str(rom), "--data", str(en), "--headless", str(HEADLESS_FRAMES), "--mute"]),
+        ("FabStyle --headless",
+         [program, str(rom), "--data", str(en), "--headless", str(HEADLESS_FRAMES), "--mute"]),
     ]
 
 

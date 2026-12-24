@@ -2,8 +2,8 @@
 # workflow_dispatch. The release upload only runs for a tag ref, so a manual run builds,
 # tests and packages without publishing.
 # The Windows job builds and creates the release; the macOS (Apple Silicon) and Linux x64 jobs wait
-# for it and upload their zips to the same release.
-# Package version: the tag without "v", or CMakeLists.txt's version on a manual run.
+# for it and upload their packages to the same release.
+# Package version: app/Cargo.toml's, which the program shows; a tag must be the same.
 name: release
 
 on:
@@ -30,8 +30,10 @@ jobs:
       - name: Fetch pinned toolchain and libraries
         run: python scripts/fetch_deps.py
 
-      - name: Build our Zakuro (v0.2.33 with packaging/zakuro patches)
-        run: python scripts/build_zakuro.py
+      - name: Build and test the FabStyle program (with the patched Zakuro v0.2.33 inside)
+        run: |
+          python scripts/build_app.py
+          python scripts/build_app.py --no-checkout --test
 
       # The recompiler fixture step (CMakeLists.txt FABSTYLE_PYTHON) runs .venv/Scripts/python,
       # so the venv with fabstyle_tools and the dev extras must exist before configure.
@@ -54,12 +56,17 @@ jobs:
 
       - name: Assemble and check the package
         run: |
-          VERSION="$(sed -nE 's/.*project\(fabstyle.*VERSION ([0-9.]+).*/\1/p' CMakeLists.txt | head -1)"
-          if [[ "$GITHUB_REF" == refs/tags/v* ]]; then VERSION="${GITHUB_REF_NAME#v}"; fi
+          VERSION="$(python -I scripts/package.py --print-version)"
+          if [[ "$GITHUB_REF" == refs/tags/v* && "$GITHUB_REF_NAME" != "v$VERSION" ]]; then echo "the program is $VERSION"; exit 1; fi
           echo "VERSION=$VERSION" >> "$GITHUB_ENV"
-          python -I scripts/package.py --build build/win-mingw --out dist --version "$VERSION"
+          python -I scripts/package.py --out dist
           python -I scripts/check_package.py "dist/FabStyle-v${VERSION}-Windows-x64"
           python -I scripts/check_package.py "dist/FabStyle-v${VERSION}-Windows-x64.zip"
+
+      - name: Unzipped program runs
+        run: |
+          python -m zipfile -e "dist/FabStyle-v${VERSION}-Windows-x64.zip" "$RUNNER_TEMP/pkg"
+          "$RUNNER_TEMP/pkg/FabStyle.exe" --test-pattern --headless 1 --mute
 
       - name: Publish pre-release
         if: startsWith(github.ref, 'refs/tags/v')
@@ -67,10 +74,12 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           cat > release-notes.md <<'EOF'
-          FabStyle for Windows x64. The launcher checks your dump, writes the language you pick (or keeps Japanese)
-          and runs the game with the bundled Zakuro emulator (https://github.com/fearkov/zakuro, MIT), v0.2.33
-          with our subtitle patch (packaging/zakuro in the repository). Our own static-recompilation runtime
-          is still in development.
+          FabStyle for Windows, macOS and Linux (Steam Deck too). The menu and the game are now one program and one
+          window: settings, keys and controller buttons, saved states and languages, all in your language.
+          The Zakuro emulator (https://github.com/fearkov/zakuro, MIT), v0.2.33 with our patches (packaging/zakuro
+          in the repository), is inside the program. Our own static-recompilation runtime is still in development.
+
+          Coming from an older version: your saves, settings and setup stay where they are.
 
           Also installable from RecompLauncher (recomplauncher.json is in the zip).
 
@@ -98,8 +107,9 @@ jobs:
           The smooth-movies build uses Apple's compiler tools; if they are missing the launcher offers to
           install them, or you can skip.
 
-          Linux (x64, glibc 2.35 or later): FabStyle-v<version>-Linux-x64.zip, also uploaded a few minutes
-          later. Unzip it and run ./FabStyle. The smooth-movies build uses your system's gcc or clang.
+          Linux (x64, glibc 2.35 or later) and Steam Deck: FabStyle-v<version>-Linux-x64.AppImage, also uploaded a
+          few minutes later. Make it executable and open it; on a Steam Deck do that in desktop mode, then add it to
+          Steam as a non-Steam game. The compiler for the smooth movies is included. The same files are in the zip.
 
           No game data included. You need your own decrypted Japanese dump (CTR-P-AFVJ).
 
@@ -123,28 +133,18 @@ jobs:
         with:
           python-version: "3.10"
 
-      # SDL3 loads these at run time; the headers decide what it is built with.
       - name: Install build packages
         run: |
           sudo apt-get update
-          sudo apt-get install -y ninja-build pkg-config libasound2-dev libudev-dev libpulse-dev \
-            libpipewire-0.3-dev libx11-dev libxext-dev libxrandr-dev libxcursor-dev libxfixes-dev \
-            libxi-dev libxss-dev libxtst-dev libxkbcommon-dev libwayland-dev libdecor-0-dev \
-            libdrm-dev libgbm-dev libgl1-mesa-dev libgles2-mesa-dev libegl1-mesa-dev libdbus-1-dev
+          sudo apt-get install -y libasound2-dev libudev-dev pkg-config desktop-file-utils
 
       - name: Fetch dependencies (Linux set; 3dsrecomp built with cargo)
         run: python scripts/fetch_deps.py --platform linux-x64
 
-      - name: Build our Zakuro (v0.2.33 with packaging/zakuro patches)
-        run: python scripts/build_zakuro.py --platform linux-x64
-
-      - name: Configure, build
+      - name: Build and test the FabStyle program (with the patched Zakuro v0.2.33 inside)
         run: |
-          cmake --preset linux-x64
-          cmake --build --preset linux-x64
-
-      - name: Launcher tests
-        run: ./build/linux-x64/launcher_tests
+          python scripts/build_app.py
+          python scripts/build_app.py --no-checkout --test
 
       - name: Package tests
         run: |
@@ -153,29 +153,39 @@ jobs:
 
       - name: Package
         run: |
-          VERSION="$(sed -nE 's/.*project\(fabstyle.*VERSION ([0-9.]+).*/\1/p' CMakeLists.txt | head -1)"
-          if [[ "$GITHUB_REF" == refs/tags/v* ]]; then VERSION="${GITHUB_REF_NAME#v}"; fi
+          VERSION="$(python -I scripts/package.py --print-version)"
+          if [[ "$GITHUB_REF" == refs/tags/v* && "$GITHUB_REF_NAME" != "v$VERSION" ]]; then echo "the program is $VERSION"; exit 1; fi
           echo "VERSION=$VERSION" >> "$GITHUB_ENV"
-          python -I scripts/package.py --platform linux-x64 --build build/linux-x64 --out dist --version "$VERSION"
+          python -I scripts/package.py --platform linux-x64 --out dist
 
-      - name: Unzipped package runs
+      # From the zip and from inside the AppImage: the program, Python, and the shipped C compiler alone.
+      - name: Packages run
         run: |
-          unzip -q dist/FabStyle-*-Linux-x64.zip -d /tmp/pkg
-          /tmp/pkg/python/bin/python3 -I -c "import fabstyle_tools, capstone; print('ok')"
-          /tmp/pkg/zakuro/zakuro --help | head -3
-          test -x /tmp/pkg/FabStyle && test -x /tmp/pkg/recomp/3dsrecomp
+          unzip -q "dist/FabStyle-v${VERSION}-Linux-x64.zip" -d "$RUNNER_TEMP/a zip"
+          (cd "$RUNNER_TEMP" && "$GITHUB_WORKSPACE/dist/FabStyle-v${VERSION}-Linux-x64.AppImage" --appimage-extract > /dev/null)
+          printf '#include <math.h>\n#include <stdint.h>\n#include <string.h>\nfloat f(float x) { return sqrtf(x); }\n' > "$RUNNER_TEMP/t.c"
+          for P in "$RUNNER_TEMP/a zip" "$RUNNER_TEMP/squashfs-root"; do
+            "$P/FabStyle" --test-pattern --headless 1 --mute
+            "$P/python/bin/python3" -I -c "import fabstyle_tools.build, capstone; print('ok')"
+            "$P/recomp/3dsrecomp" --help > /dev/null
+            "$P/recomp/zig/cc" -O2 -shared -fPIC -o "$RUNNER_TEMP/t.so" "$RUNNER_TEMP/t.c" -lm
+          done
+          python -c "import ctypes, sys; f = ctypes.CDLL(sys.argv[1]).f; f.restype = ctypes.c_float; f.argtypes = [ctypes.c_float]; assert f(9) == 3" "$RUNNER_TEMP/t.so"
+          APPIMAGE_EXTRACT_AND_RUN=1 "dist/FabStyle-v${VERSION}-Linux-x64.AppImage" --test-pattern --headless 1 --mute
 
       - uses: actions/upload-artifact@v4
         with:
           name: FabStyle-Linux-x64
-          path: dist/FabStyle-*-Linux-x64.zip
+          path: |
+            dist/FabStyle-*-Linux-x64.zip
+            dist/FabStyle-*-Linux-x64.AppImage
           if-no-files-found: error
 
       - name: Upload to the release
         if: startsWith(github.ref, 'refs/tags/v')
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release upload "$GITHUB_REF_NAME" "dist/FabStyle-v${VERSION}-Linux-x64.zip"
+        run: gh release upload "$GITHUB_REF_NAME" "dist/FabStyle-v${VERSION}-Linux-x64.zip" "dist/FabStyle-v${VERSION}-Linux-x64.AppImage"
 
   # macOS Apple Silicon: builds, tests and packages FabStyle.app; on a tag it uploads the zip to
   # the release the Windows job created.
@@ -194,24 +204,10 @@ jobs:
       - name: Fetch dependencies (macOS set; 3dsrecomp built with cargo)
         run: python scripts/fetch_deps.py --platform macos-arm64
 
-      - name: Build our Zakuro (v0.2.33 with packaging/zakuro patches)
-        run: python scripts/build_zakuro.py --platform macos-arm64
-
-      - name: Install Ninja
-        run: brew install ninja
-
-      - name: Configure, build
+      - name: Build and test the FabStyle program (with the patched Zakuro v0.2.33 inside)
         run: |
-          cmake --preset macos-arm64
-          cmake --build --preset macos-arm64
-
-      - name: Launcher tests
-        run: ./build/macos-arm64/launcher_tests
-
-      - name: Check the app bundle
-        run: |
-          ls -R build/macos-arm64/FabStyle.app
-          plutil -lint build/macos-arm64/FabStyle.app/Contents/Info.plist
+          python scripts/build_app.py
+          python scripts/build_app.py --no-checkout --test
 
       - name: Package tests
         run: |
@@ -220,17 +216,20 @@ jobs:
 
       - name: Package
         run: |
-          VERSION="$(sed -nE 's/.*project\(fabstyle.*VERSION ([0-9.]+).*/\1/p' CMakeLists.txt | head -1)"
-          if [[ "$GITHUB_REF" == refs/tags/v* ]]; then VERSION="${GITHUB_REF_NAME#v}"; fi
+          VERSION="$(python -I scripts/package.py --print-version)"
+          if [[ "$GITHUB_REF" == refs/tags/v* && "$GITHUB_REF_NAME" != "v$VERSION" ]]; then echo "the program is $VERSION"; exit 1; fi
           echo "VERSION=$VERSION" >> "$GITHUB_ENV"
-          python -I scripts/package.py --platform macos-arm64 --build build/macos-arm64 --out dist --version "$VERSION"
+          python -I scripts/package.py --platform macos-arm64 --out dist
 
-      - name: Bundled Python imports the tools
+      - name: Unzipped app runs
         run: |
-          R=dist/FabStyle-*-macOS-arm64/FabStyle.app/Contents/Resources
-          $R/python/bin/python3 -I -c "import fabstyle_tools, capstone; print('ok')"
-          $R/zakuro/Zakuro.app/Contents/MacOS/zakuro --help | head -3 || true
-          codesign --verify --deep --strict $R/zakuro/Zakuro.app && echo "zakuro signature ok"
+          ditto -x -k "dist/FabStyle-v${VERSION}-macOS-arm64.zip" "$RUNNER_TEMP/pkg"
+          APP="$RUNNER_TEMP/pkg/FabStyle.app"
+          plutil -lint "$APP/Contents/Info.plist"
+          codesign --verify --strict "$APP"
+          "$APP/Contents/MacOS/FabStyle" --test-pattern --headless 1 --mute
+          "$APP/Contents/Resources/python/bin/python3" -B -I -c "import fabstyle_tools.build, capstone; print('ok')"
+          codesign --verify --strict "$APP"
 
       - uses: actions/upload-artifact@v4
         with:

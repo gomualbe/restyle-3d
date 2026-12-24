@@ -18,7 +18,7 @@ const GRACE: Duration = Duration::from_secs(3);
 pub struct Tools {
     pub python: PathBuf,
     pub recomp: PathBuf,
-    /// The C compiler's folder, on Windows; the other systems have their own.
+    /// The C compiler's folder on Windows, the compiler itself on Linux; a Mac has Apple's.
     pub compiler: PathBuf,
 }
 
@@ -68,8 +68,8 @@ pub struct Setup {
     has_compiler: bool,
 }
 
-/// Does the system have a C compiler; Windows always has the shipped one.
-fn compiler_there() -> bool {
+/// Is there a C compiler: the one we ship, or the system's.
+fn compiler_there(tools: &Tools) -> bool {
     let quiet = |program: &str, args: &[&str]| {
         let mut command = std::process::Command::new(program);
         command.args(args).stdout(std::process::Stdio::null()).stderr(std::process::Stdio::null());
@@ -80,7 +80,7 @@ fn compiler_there() -> bool {
     } else if cfg!(target_os = "macos") {
         quiet("xcode-select", &["-p"])
     } else {
-        ["cc", "gcc", "clang"].iter().any(|name| quiet(name, &["--version"]))
+        tools.compiler.is_file() || ["cc", "gcc", "clang"].iter().any(|name| quiet(name, &["--version"]))
     }
 }
 
@@ -93,6 +93,7 @@ fn compiled(line: &str) -> Option<f32> {
 
 impl Setup {
     pub fn new(data: PathBuf, tools: Tools, config: &Ini) -> Setup {
+        let has_compiler = compiler_there(&tools);
         let mut setup = Setup {
             data,
             tools,
@@ -105,7 +106,7 @@ impl Setup {
             log: None,
             said: None,
             skip_movies: false,
-            has_compiler: compiler_there(),
+            has_compiler,
         };
         setup.advance(config);
         setup
@@ -171,7 +172,7 @@ impl Setup {
     }
 
     pub fn look_for_compiler(&mut self, config: &Ini) {
-        self.has_compiler = compiler_there();
+        self.has_compiler = compiler_there(&self.tools);
         self.advance(config);
     }
 
@@ -192,6 +193,8 @@ impl Setup {
         match job {
             Job::Prepare => {
                 let mut line: Vec<OsString> = vec![self.tools.python.clone().into()];
+                // nothing gets written inside the Mac app, that would break its signature
+                line.extend(cfg!(target_os = "macos").then(|| OsString::from("-B")));
                 line.extend(["-I", "-m", "fabstyle_tools.build", "prepare", "--rom"].map(OsString::from));
                 line.extend([rom.into(), "--data".into(), self.data.clone().into()]);
                 let language = config.get("game", "variant").unwrap_or("en");
@@ -215,6 +218,13 @@ impl Setup {
                         path.push(old);
                     }
                     variables.push(("PATH", path));
+                }
+                if cfg!(target_os = "linux") && self.tools.compiler.is_file() {
+                    // ours comes first: a Steam Deck may have a gcc without the C library's headers
+                    let cache = self.data.join("zig-cache");
+                    variables.push(("CC", self.tools.compiler.clone().into_os_string()));
+                    variables.push(("ZIG_GLOBAL_CACHE_DIR", cache.clone().into_os_string()));
+                    variables.push(("ZIG_LOCAL_CACHE_DIR", cache.into_os_string()));
                 }
                 Running::start(&line, &variables)
             }
@@ -294,6 +304,7 @@ impl Setup {
                 self.problem = Some(Problem::Prepare(words, log));
             }
             (Job::Movies, 0) => {
+                let _ = std::fs::remove_dir_all(self.data.join("zig-cache"));
                 if let Err(error) = std::fs::write(self.data.join("recompiled.txt"), format!("{MOVIES}\n")) {
                     log::warn!("recompiled.txt is not written, {error}");
                 }

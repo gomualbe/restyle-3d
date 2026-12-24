@@ -1,12 +1,13 @@
-"""Build the Zakuro we ship: fearkov/zakuro at the pinned tag with packaging/zakuro/*.patch on top.
+"""The Zakuro inside FabStyle: fearkov/zakuro at the pinned tag with packaging/zakuro/*.patch on top.
 
-Usage: python scripts/build_zakuro.py [--platform windows|macos-arm64|linux-x64] [--src DIR] [--dest DIR]
+scripts/build_app.py uses this to put its source in build/zakuro-src. Run by itself it builds plain
+Zakuro from it too, into build/zakuro-src/target/release, which scripts/acceptance.py runs headless.
 
-The patches add what the English needs from the emulator (subtitles over the movies and voiced
-scenes, read from mods/<title>/subtitles/) and the hook our own menus use (window.patch). The result replaces the release binary fetch_deps put
-in third_party/: zakuro/zakuro.exe on Windows, zakuro-linux/zakuro on Linux, the program in zakuro-macos/Contents/MacOS on macOS,
-which is then signed ad hoc again. Run it after scripts/fetch_deps.py. Needs git and cargo; on a
-windows-gnu Rust it links with third_party/llvm-mingw.
+Usage: python scripts/build_zakuro.py
+
+The patches add what the translations need from the emulator (subtitles over the movies and voiced
+scenes, read from mods/<title>/subtitles/) and the hook our own menus use (window.patch). Needs git
+and cargo; on a windows-gnu Rust it links with third_party/llvm-mingw (scripts/fetch_deps.py).
 """
 import argparse
 import hashlib
@@ -15,7 +16,6 @@ import platform
 import shutil
 import subprocess
 import sys
-import tempfile
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[1]
@@ -86,63 +86,19 @@ def gnu_env(src: Path, env: dict) -> dict:
     return env
 
 
-def build(src: Path, target: str) -> Path:
-    env = dict(os.environ)
-    env["PATH"] = f"{Path(cargo()).parent}{os.pathsep}{env['PATH']}"
-    env["CARGO_PROFILE_RELEASE_DEBUG"] = "0"
-    env["CARGO_PROFILE_RELEASE_STRIP"] = "symbols"
-    if target == "windows":
-        env = gnu_env(src, env)
-    run([cargo(), "build", "--release", "--locked", "-p", "zakuro"], cwd=src, env=env)
-    out = src / "target" / "release" / ("zakuro.exe" if target == "windows" else "zakuro")
-    if not out.is_file():
-        raise BuildError(f"no {out}")
-    return out
-
-
-def install(program: Path, target: str, dest: Path) -> Path:
-    if target == "windows":
-        place = dest / "zakuro" / "zakuro.exe"
-        if not place.parent.is_dir():
-            raise BuildError(f"{place.parent} is missing: run scripts/fetch_deps.py first")
-        shutil.copyfile(program, place)
-        return place
-    if target == "linux-x64":
-        place = dest / "zakuro-linux" / "zakuro"
-        if not place.parent.is_dir():
-            raise BuildError(f"{place.parent} is missing: run scripts/fetch_deps.py first")
-        shutil.copyfile(program, place)
-        os.chmod(place, 0o755)
-        return place
-    bundle = dest / "zakuro-macos"
-    programs = [p for p in (bundle / "Contents" / "MacOS").glob("*") if p.is_file()]
-    if len(programs) != 1:
-        raise BuildError(f"expected one program in {bundle / 'Contents' / 'MacOS'}, found {len(programs)}")
-    shutil.copyfile(program, programs[0])
-    os.chmod(programs[0], 0o755)
-    # codesign takes a bundle by its .app name
-    with tempfile.TemporaryDirectory() as tmp:
-        app = Path(tmp) / "Zakuro.app"
-        shutil.copytree(bundle / "Contents", app / "Contents", symlinks=True)
-        run(["codesign", "--force", "--deep", "--sign", "-", app])
-        shutil.rmtree(bundle / "Contents")
-        shutil.copytree(app / "Contents", bundle / "Contents", symlinks=True)
-    return programs[0]
-
-
 def main(argv=None) -> int:
-    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument("--platform", default=host_platform(), choices=["windows", "macos-arm64", "linux-x64"])
-    ap.add_argument("--src", type=Path, default=REPO / "build" / "zakuro-src")
-    ap.add_argument("--dest", type=Path, default=REPO / "third_party")
-    args = ap.parse_args(argv)
+    argparse.ArgumentParser(description=__doc__.splitlines()[0]).parse_args(argv)
+    src = REPO / "build" / "zakuro-src"
     try:
-        checkout(args.src)
-        place = install(build(args.src, args.platform), args.platform, args.dest)
+        checkout(src)
+        env = dict(os.environ)
+        env["PATH"] = f"{Path(cargo()).parent}{os.pathsep}{env['PATH']}"
+        if os.name == "nt":
+            env = gnu_env(src, env)
+        run([cargo(), "build", "--release", "--locked", "-p", "zakuro"], cwd=src, env=env)
     except BuildError as e:
         print(f"build_zakuro: {e}", file=sys.stderr)
         return 1
-    print(f"Zakuro {TAG} with {len(PATCHES)} patch(es) -> {place}")
     return 0
 
 

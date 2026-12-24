@@ -90,7 +90,7 @@ def extract_tar(archive: Path, dest: Path) -> None:
     tmp = dest.parent / (dest.name + ".tar-tmp")
     shutil.rmtree(tmp, ignore_errors=True)
     try:
-        with tarfile.open(archive, "r:gz") as tf:
+        with tarfile.open(archive, "r:*") as tf:
             if hasattr(tarfile, "data_filter"):  # Python 3.12+ and security backports
                 tf.extractall(tmp, filter="data")
             else:  # older Python: the archive's hash is already pinned; still refuse escapes
@@ -186,7 +186,7 @@ def fetch(entry: dict, dest: Path) -> Path:
 
     url = entry["url"]
     kind = entry.get("kind", "archive")
-    if kind != "file" and not url.endswith((".zip", ".whl", ".tar.gz")):
+    if kind != "file" and not url.endswith((".zip", ".whl", ".tar.gz", ".tar.xz", ".tar")):
         raise FetchError(f"{entry['name']}: unsupported archive type: {url}")
 
     part = parent / (dest.name + ".download.part")
@@ -205,7 +205,7 @@ def fetch(entry: dict, dest: Path) -> Path:
         if kind == "file":
             staging.mkdir(parents=True)
             shutil.copy2(part, staging / url.rsplit("/", 1)[-1])
-        elif url.endswith(".tar.gz"):
+        elif url.endswith((".tar.gz", ".tar.xz", ".tar")):
             extract_tar(part, staging)
         else:
             extract_zip(part, staging)
