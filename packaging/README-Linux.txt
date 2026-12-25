@@ -10,6 +10,8 @@ REQUIREMENTS
 
 - 64-bit PC (x86_64) with glibc 2.35 or later (Ubuntu 22.04, Debian 12, Fedora 36 or newer), a
   Vulkan or OpenGL driver, and the ALSA library (libasound2 on Debian and Ubuntu, alsa-lib elsewhere).
+- On an X11 desktop also libxkbcommon-x11 (libxkbcommon-x11-0 on Debian and Ubuntu). Most desktops
+  have it already; without it FabStyle closes at once. Wayland doesn't need it.
 - Your own DECRYPTED Japanese dump of the game, product code CTR-P-AFVJ, as a .3ds or .cci file.
   Encrypted dumps are rejected. No game data is included in this package.
 - Nothing else: the C compiler for the smooth movies (Zig) is included.

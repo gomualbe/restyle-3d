@@ -91,6 +91,10 @@ fn main() {
         let before = config.clone();
         start.first = Some(Box::new(move |settings: &mut Settings| bring_settings(&before, settings)));
         config.set("launcher", "settings", "1");
+        // now and not at the end: Steam stops games without asking, and the old settings would come back
+        if let Err(error) = config.save() {
+            eprintln!("FabStyle: config.ini is not saved, {error}");
+        }
     }
     if std::env::args().any(|arg| arg == "--play") {
         start.play = data::ready(&data, &config).map(|rom| (rom, data::recompiled(&data)));

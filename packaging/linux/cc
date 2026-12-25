@@ -1,3 +1,4 @@
 #!/bin/sh
 # The C compiler for the smooth movies, for systems without one (Steam Deck).
-exec "$(dirname "$(readlink -f "$0")")/zig" cc "$@"
+# Naming the target makes Zig use its own C headers: a Steam Deck has none, and "native" looks for them.
+exec "$(dirname "$(readlink -f "$0")")/zig" cc -target x86_64-linux-gnu.2.35 -g0 -fomit-frame-pointer "$@"

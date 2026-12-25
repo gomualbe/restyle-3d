@@ -448,6 +448,8 @@ def test_package_linux_layout(tmp_path):
     for rel in ("zakuro", "recomp/zig/lib/libc/mingw", "recomp/zig/lib/libcxx"):
         assert not (pkg / rel).exists(), rel
     assert b"\r" not in (pkg / "recomp/zig/cc").read_bytes()
+    # a Steam Deck has no C headers: only with a named target does Zig use its own
+    assert b" -target x86_64-linux-gnu." in (pkg / "recomp/zig/cc").read_bytes()
     assert not list(pkg.rglob("guide.md")) and not list(pkg.rglob("glossary.json"))
     assert not (pkg / "python/.sha256").exists()
     manifest = json.loads((pkg / "recomplauncher.json").read_text(encoding="utf-8"))

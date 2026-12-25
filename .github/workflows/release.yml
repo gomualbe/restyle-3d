@@ -176,7 +176,8 @@ jobs:
             "$P/FabStyle" --test-pattern --headless 1 --mute
             "$P/python/bin/python3" -I -c "import fabstyle_tools.build, capstone; print('ok')"
             "$P/recomp/3dsrecomp" 2>&1 | grep -q "3dsrecomp build"
-            "$P/recomp/zig/cc" -O2 -shared -fPIC -o "$RUNNER_TEMP/t.so" "$RUNNER_TEMP/t.c" -lm
+            # like a Steam Deck, which has no C headers
+            sudo unshare -m sh -c 'mount -t tmpfs none /usr/include && "$1/recomp/zig/cc" -O2 -shared -fPIC -o "$2/t.so" "$2/t.c" -lm' - "$P" "$RUNNER_TEMP"
           done
           python -c "import ctypes, sys; f = ctypes.CDLL(sys.argv[1]).f; f.restype = ctypes.c_float; f.argtypes = [ctypes.c_float]; assert f(9) == 3" "$RUNNER_TEMP/t.so"
           APPIMAGE_EXTRACT_AND_RUN=1 "dist/FabStyle-v${VERSION}-Linux-x64.AppImage" --test-pattern --headless 1 --mute
