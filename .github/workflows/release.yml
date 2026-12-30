@@ -79,6 +79,9 @@ jobs:
           The Zakuro emulator (https://github.com/fearkov/zakuro, MIT), v0.2.33 with our patches (packaging/zakuro
           in the repository), is inside the program. Our own static-recompilation runtime is still in development.
 
+          New in v0.5.2: the launcher has a Ko-fi card with a QR code for those who want to support the project, and
+          the README is in six languages.
+
           Coming from an older version: your saves, settings and setup stay where they are.
 
           Also installable from RecompLauncher (recomplauncher.json is in every package): Play opens the game directly,

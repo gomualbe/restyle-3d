@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.25)
-project(fabstyle LANGUAGES C CXX VERSION 0.5.1)
+project(fabstyle LANGUAGES C CXX VERSION 0.5.2)
 
 # Icon of the game exe (packaging/icon.rc); SDL also uses it for the window.
 set(FAB_ICON_RC "")

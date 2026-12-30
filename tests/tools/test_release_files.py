@@ -220,3 +220,15 @@ def test_readmes_no_longer_mention_the_patch():
     for name in ("README.txt", "README-macOS.txt", "README-Linux.txt"):
         text = (REPO / "packaging" / name).read_text(encoding="utf-8")
         assert "No-Check9467" not in text and "338 MB" not in text, name
+
+
+def test_translated_readmes_keep_up():
+    """Same downloads, links, commands and releases as README.md."""
+    def facts(text):
+        links = [x for x in re.findall(r"\]\(([^)]+)\)", text) if "shields.io" not in x and not x.startswith("README")]
+        return sorted(links), sorted(re.findall(r"`[^`]+`", text)), re.findall(r"^\| \**(v[\d.]+)", text, re.M)
+
+    english = (REPO / "README.md").read_text(encoding="utf-8").split("## Developers")[0]
+    for lang in ("de", "es", "fr", "it", "pt"):
+        assert facts((REPO / f"README.{lang}.md").read_text(encoding="utf-8")) == facts(english), lang
+        assert f"(README.{lang}.md)" in english

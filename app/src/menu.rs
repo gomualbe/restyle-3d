@@ -471,6 +471,47 @@ fn triangle(painter: &egui::Painter, center: Pos2, reach: f32) {
 mod tests {
     use super::*;
 
+    /// Where a click hits the card, looking over the whole window; each click is two frames, as from a mouse.
+    fn support_clicks(panel: &str, progress: Option<Option<f32>>) -> Vec<Pos2> {
+        let ctx = egui::Context::default();
+        let rows = [Row { label: "Cancel".into(), value: None, turns: false, heart: false }];
+        let window = Rect::from_min_size(Pos2::ZERO, vec2(1200.0, 720.0));
+        let frame = |events| {
+            let page = Page {
+                over: String::new(), title: "Title", rows: &rows, panel_title: "Panel", panel, progress,
+                prompts: &[], device: "Mouse", over_game: false, support: Some(("Like it?", "Buy me a coffee.")),
+            };
+            let mut hit = None;
+            let input = egui::RawInput { events, screen_rect: Some(window), ..Default::default() };
+            let _ = ctx.run_ui(input, |ui| hit = show(ui, &page, &mut 0, Moves::default()));
+            matches!(hit, Some(Hit::Support))
+        };
+        let mut found = Vec::new();
+        frame(vec![]);
+        for x in (0..1200).step_by(100) {
+            for y in (0..720).step_by(40) {
+                let pos = pos2(x as f32, y as f32);
+                let button = |pressed| egui::Event::PointerButton { pos, button: egui::PointerButton::Primary, pressed, modifiers: egui::Modifiers::NONE };
+                frame(vec![egui::Event::PointerMoved(pos)]);
+                let down = frame(vec![button(true)]);
+                if frame(vec![button(false)]) || down {
+                    found.push(pos);
+                }
+            }
+        }
+        found
+    }
+
+    #[test]
+    fn a_click_on_the_card_asks_for_support() {
+        // in the panel, above the progress bar
+        let there = support_clicks("Short.", Some(Some(0.5)));
+        assert!(!there.is_empty() && there.iter().all(|at| at.x > 600.0), "{there:?}");
+        // the panel is full: under the list
+        let there = support_clicks(&"A long text that fills the panel. ".repeat(14), Some(None));
+        assert!(!there.is_empty() && there.iter().all(|at| at.x < 600.0), "{there:?}");
+    }
+
     #[test]
     fn the_selection_goes_round() {
         assert_eq!(step(0, -1, 4), 3);

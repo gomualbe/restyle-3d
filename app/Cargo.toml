@@ -2,7 +2,7 @@
 # puts the pinned Zakuro with packaging/zakuro/*.patch in build/zakuro-src first.
 [package]
 name = "fabstyle"
-version = "0.5.1"
+version = "0.5.2"
 edition = "2021"
 license = "MIT"
 

@@ -1,5 +1,7 @@
 # FabStyle in your language, on your PC, Mac and Steam Deck
 
+**English** · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português](README.pt.md)
+
 [![Support on Ko-fi](https://img.shields.io/badge/Ko--fi-support%20the%20project-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/gomualbe)
 [![Latest release](https://img.shields.io/github/v/release/gomualbe/restyle-3d?include_prereleases&label=download)](https://github.com/gomualbe/restyle-3d/releases)
 
@@ -76,7 +78,8 @@ Movies then play about ten times faster. You can skip it; the game still runs.
 
 | Version | What's new |
 |---------|------------|
-| **v0.5.1** | RecompLauncher: Play opens the game directly, settings and smooth movies are in the launcher, and the AppImage works with it. |
+| **v0.5.2** | The launcher has a way to support the project: a Ko-fi card with a QR code. READMEs in six languages. |
+| v0.5.1 | RecompLauncher: Play opens the game directly, settings and smooth movies are in the launcher, and the AppImage works with it. |
 | v0.5.0 | Menu and game in one window, controls page, saved states, everything in your language; AppImage for Linux and Steam Deck. |
 | v0.4.5 | German, Spanish, French and Brazilian Portuguese. |
 | v0.4.1 | Italian, a language list in the launcher, a first Linux version, glossary entries under the right letter, about a hundred English corrections. |
@@ -165,8 +168,8 @@ and builds into `build/app/release`.
 ### Package and acceptance
 
     python -I scripts/package.py --platform windows|macos-arm64|linux-x64
-    python -I scripts/check_package.py dist/FabStyle-v0.5.1-Windows-x64.zip
-    python -I scripts/acceptance.py --zip dist/FabStyle-v0.5.1-Windows-x64.zip --rom "<dump.3ds>"
+    python -I scripts/check_package.py dist/FabStyle-v0.5.2-Windows-x64.zip
+    python -I scripts/acceptance.py --zip dist/FabStyle-v0.5.2-Windows-x64.zip --rom "<dump.3ds>"
 
 Each package is made on its own system; Linux also gets an AppImage. `acceptance.py` (Windows) unpacks the
 zip into a temporary folder (with spaces and non-ASCII characters), runs the setup tool for
