@@ -165,11 +165,11 @@ and builds into `build/app/release`.
 ### Package and acceptance
 
     python -I scripts/package.py --platform windows|macos-arm64|linux-x64
-    python -I scripts/check_package.py dist/FabStyle-v0.5.0-Windows-x64.zip
-    python -I scripts/acceptance.py --zip dist/FabStyle-v0.5.0-Windows-x64.zip --rom "<dump.3ds>"
+    python -I scripts/check_package.py dist/FabStyle-v0.5.1-Windows-x64.zip
+    python -I scripts/acceptance.py --zip dist/FabStyle-v0.5.1-Windows-x64.zip --rom "<dump.3ds>"
 
 Each package is made on its own system; Linux also gets an AppImage. `acceptance.py` (Windows) unpacks the
-zip into a temporary folder (with spaces and non-ASCII characters), runs the manifest's prepare command for
+zip into a temporary folder (with spaces and non-ASCII characters), runs the setup tool for
 Japanese and English with the packaged Python and a reduced PATH, then runs the game in `FabStyle.exe`
 with no window and checks that it draws.
 
