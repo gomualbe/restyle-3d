@@ -60,8 +60,9 @@ Linux version is new: please report problems.
 
 ### RecompLauncher
 
-FabStyle can also be installed from [RecompLauncher](https://recomplauncher.com): the zip ships
-`recomplauncher.json`. Tick one language during setup.
+FabStyle can also be installed from [RecompLauncher](https://recomplauncher.com): every package ships
+`recomplauncher.json`. Tick one language during setup, and leave **Smooth movies** on to build their code then.
+Play opens the game directly; its settings are on the game's page.
 
 ### Smooth movies
 
@@ -75,7 +76,8 @@ Movies then play about ten times faster. You can skip it; the game still runs.
 
 | Version | What's new |
 |---------|------------|
-| **v0.5.0** | Menu and game in one window, controls page, saved states, everything in your language; AppImage for Linux and Steam Deck. |
+| **v0.5.1** | RecompLauncher: Play opens the game directly, settings and smooth movies are in the launcher, and the AppImage works with it. |
+| v0.5.0 | Menu and game in one window, controls page, saved states, everything in your language; AppImage for Linux and Steam Deck. |
 | v0.4.5 | German, Spanish, French and Brazilian Portuguese. |
 | v0.4.1 | Italian, a language list in the launcher, a first Linux version, glossary entries under the right letter, about a hundred English corrections. |
 | v0.4.0 | Our own English translation, included (no download, no third-party patch), English subtitles, month names, English sound menu. |

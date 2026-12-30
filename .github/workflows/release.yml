@@ -81,7 +81,8 @@ jobs:
 
           Coming from an older version: your saves, settings and setup stay where they are.
 
-          Also installable from RecompLauncher (recomplauncher.json is in the zip).
+          Also installable from RecompLauncher (recomplauncher.json is in every package): Play opens the game directly,
+          and its settings are on the game's page.
 
           English: our own translation, included and written from your dump at setup, no download. Dialogue,
           menus, names, glossary, text in pictures, month names, and subtitles for the movies and voiced scenes.
@@ -174,6 +175,10 @@ jobs:
           printf '#include <math.h>\n#include <stdint.h>\n#include <string.h>\nfloat f(float x) { return sqrtf(x); }\n' > "$RUNNER_TEMP/t.c"
           for P in "$RUNNER_TEMP/a zip" "$RUNNER_TEMP/squashfs-root"; do
             "$P/FabStyle" --test-pattern --headless 1 --mute
+            test -f "$P/recomplauncher.json"
+            # RecompLauncher's setup, with a file that isn't the game
+            "$P/FabStyle" --prepare --rom README.md --data "$RUNNER_TEMP/data" --language it > "$RUNNER_TEMP/setup.txt" || true
+            grep "^wrong-input game " "$RUNNER_TEMP/setup.txt"
             "$P/python/bin/python3" -I -c "import fabstyle_tools.build, capstone; print('ok')"
             "$P/recomp/3dsrecomp" 2>&1 | grep -q "3dsrecomp build"
             # like a Steam Deck, which has no C headers
@@ -229,6 +234,10 @@ jobs:
           plutil -lint "$APP/Contents/Info.plist"
           codesign --verify --strict "$APP"
           "$APP/Contents/MacOS/FabStyle" --test-pattern --headless 1 --mute
+          test -f "$(dirname "$APP")/recomplauncher.json"
+          # RecompLauncher's setup, with a file that isn't the game
+          "$APP/Contents/MacOS/FabStyle" --prepare --rom README.md --data "$RUNNER_TEMP/data" --language it > "$RUNNER_TEMP/setup.txt" || true
+          grep "^wrong-input game " "$RUNNER_TEMP/setup.txt"
           "$APP/Contents/Resources/python/bin/python3" -B -I -c "import fabstyle_tools.build, capstone; print('ok')"
           codesign --verify --strict "$APP"
 

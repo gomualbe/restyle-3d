@@ -309,7 +309,6 @@ def assemble_linux(build: Path, out: Path, version: str, src: Sources) -> Path:
 def make_appdir(pkg: Path, dst: Path) -> Path:
     """The Linux package as an AppDir: the same files, plus what an AppImage needs at its top."""
     shutil.copytree(pkg, new_folder(dst), symlinks=True, dirs_exist_ok=True)
-    (dst / "recomplauncher.json").unlink(missing_ok=True)  # RecompLauncher installs the zip
     (dst / "AppRun").symlink_to("FabStyle")
     shutil.copy2(REPO / "packaging" / "linux" / "fabstyle.desktop", dst / "fabstyle.desktop")
     shutil.copy2(REPO / "packaging" / "icon.png", dst / "fabstyle.png")

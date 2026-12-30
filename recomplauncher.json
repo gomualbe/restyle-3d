@@ -12,21 +12,39 @@
       "formats": [
         {
           "type": "file",
-          "extensions": ["3ds", "cci"]
+          "extensions": [
+            "3ds",
+            "cci"
+          ]
         }
       ]
     }
   ],
   "prepare": {
-    "program": ["python/python.exe", "FabStyle.app/Contents/Resources/python/bin/python3.13", "python/bin/python3.13"],
-    "args": ["-I", "-m", "fabstyle_tools.build", "prepare", "--rom", "{input:game}", "--data", "{data}"],
+    "program": [
+      "FabStyle.exe",
+      "FabStyle.app",
+      "FabStyle"
+    ],
+    "args": [
+      "--prepare",
+      "--rom",
+      "{input:game}",
+      "--data",
+      "{data}"
+    ],
     "label": "Checking your copy and setting up the game",
-    "done": ["{data}/prepared-0.4.5"],
+    "done": [
+      "{data}/prepared-0.4.5"
+    ],
     "options": [
       {
         "id": "english",
         "label": "English translation (included, no download)",
-        "args": ["--english"],
+        "args": [
+          "--language",
+          "en"
+        ],
         "note": "Menus, dialogue and movie subtitles. Free project: support it at ko-fi.com/gomualbe",
         "license": {
           "name": "restyle-3d English text (MIT)",
@@ -36,7 +54,10 @@
       {
         "id": "german",
         "label": "Deutsche Übersetzung (enthalten, kein Download)",
-        "args": ["--language", "de"],
+        "args": [
+          "--language",
+          "de"
+        ],
         "note": "Wähle nur eine Sprache. Kostenloses Projekt: ko-fi.com/gomualbe",
         "license": {
           "name": "restyle-3d German text (MIT)",
@@ -46,7 +67,10 @@
       {
         "id": "spanish",
         "label": "Traducción al español (incluida, sin descargas)",
-        "args": ["--language", "es"],
+        "args": [
+          "--language",
+          "es"
+        ],
         "note": "Elige un solo idioma. Proyecto gratuito: ko-fi.com/gomualbe",
         "license": {
           "name": "restyle-3d Spanish text (MIT)",
@@ -56,7 +80,10 @@
       {
         "id": "french",
         "label": "Traduction française (incluse, rien à télécharger)",
-        "args": ["--language", "fr"],
+        "args": [
+          "--language",
+          "fr"
+        ],
         "note": "Choisis une seule langue. Projet gratuit : ko-fi.com/gomualbe",
         "license": {
           "name": "restyle-3d French text (MIT)",
@@ -66,7 +93,10 @@
       {
         "id": "italian",
         "label": "Traduzione italiana (inclusa, niente da scaricare)",
-        "args": ["--language", "it"],
+        "args": [
+          "--language",
+          "it"
+        ],
         "note": "Scegli una sola lingua. Progetto gratuito: ko-fi.com/gomualbe",
         "license": {
           "name": "restyle-3d Italian text (MIT)",
@@ -76,20 +106,279 @@
       {
         "id": "portuguese",
         "label": "Tradução em português do Brasil (incluída, sem downloads)",
-        "args": ["--language", "pt"],
+        "args": [
+          "--language",
+          "pt"
+        ],
         "note": "Escolha só um idioma. Projeto gratuito: ko-fi.com/gomualbe",
         "license": {
           "name": "restyle-3d Portuguese text (MIT)",
           "url": "https://github.com/gomualbe/restyle-3d"
         }
+      },
+      {
+        "id": "movies",
+        "label": "Smooth movies",
+        "note": "Builds the game's code for this computer, once: from one to a few minutes. Movies then play much faster.",
+        "args": [
+          "--movies"
+        ]
       }
     ]
   },
   "start": {
-    "program": ["FabStyle.exe", "FabStyle.app", "FabStyle"],
-    "args": ["--rom", "{input:game}", "--data", "{data}"]
+    "program": [
+      "FabStyle.exe",
+      "FabStyle.app",
+      "FabStyle"
+    ],
+    "args": [
+      "--rom",
+      "{input:game}",
+      "--data",
+      "{data}",
+      "--play"
+    ],
+    "opens": "game"
   },
-  "saves": ["{data}/user/savedata"],
+  "config": [
+    {
+      "id": "main",
+      "format": "toml",
+      "file": [
+        {
+          "path": "{data}/zakuro-home/Library/Application Support/zakuro/settings.toml",
+          "if": "{install}/FabStyle.app"
+        },
+        {
+          "path": "{data}/zakuro-appdata/zakuro/settings.toml"
+        }
+      ]
+    }
+  ],
+  "settings": [
+    {
+      "id": "layout",
+      "label": "Screens",
+      "help": "How the console's two screens are arranged.",
+      "group": "Display",
+      "choices": [
+        {
+          "label": "Side by side",
+          "set": {
+            "layout": "\"side_by_side\""
+          }
+        },
+        {
+          "label": "Top over bottom",
+          "set": {
+            "layout": "\"stacked\""
+          }
+        },
+        {
+          "label": "Big top, small bottom",
+          "set": {
+            "layout": "\"large_top\""
+          }
+        },
+        {
+          "label": "Top screen only",
+          "set": {
+            "layout": "\"top_only\""
+          }
+        },
+        {
+          "label": "Bottom screen only",
+          "set": {
+            "layout": "\"bottom_only\""
+          }
+        }
+      ],
+      "defaults": {
+        "layout": "\"side_by_side\""
+      }
+    },
+    {
+      "id": "resolution",
+      "label": "Resolution",
+      "help": "How many times the console's own resolution the 3D is drawn at.",
+      "group": "Display",
+      "choices": [
+        {
+          "label": "1x (the console's)",
+          "set": {
+            "resolution": "1"
+          }
+        },
+        {
+          "label": "2x",
+          "set": {
+            "resolution": "2"
+          }
+        },
+        {
+          "label": "3x",
+          "set": {
+            "resolution": "3"
+          }
+        },
+        {
+          "label": "4x",
+          "set": {
+            "resolution": "4"
+          }
+        },
+        {
+          "label": "5x",
+          "set": {
+            "resolution": "5"
+          }
+        },
+        {
+          "label": "6x",
+          "set": {
+            "resolution": "6"
+          }
+        },
+        {
+          "label": "7x",
+          "set": {
+            "resolution": "7"
+          }
+        },
+        {
+          "label": "8x",
+          "set": {
+            "resolution": "8"
+          }
+        }
+      ],
+      "defaults": {
+        "resolution": "3"
+      }
+    },
+    {
+      "id": "filter",
+      "label": "Picture Scaling",
+      "help": "How the picture is enlarged to your screen.",
+      "group": "Display",
+      "choices": [
+        {
+          "label": "Smooth",
+          "set": {
+            "filter": "\"smooth\""
+          }
+        },
+        {
+          "label": "Sharp",
+          "set": {
+            "filter": "\"sharp\""
+          }
+        },
+        {
+          "label": "Pixels",
+          "set": {
+            "filter": "\"pixels\""
+          }
+        }
+      ],
+      "defaults": {
+        "filter": "\"smooth\""
+      }
+    },
+    {
+      "id": "top_shape",
+      "label": "Top Screen Shape",
+      "group": "Display",
+      "choices": [
+        {
+          "label": "The console's, 5:3",
+          "set": {
+            "top_shape": "\"console\""
+          }
+        },
+        {
+          "label": "16:9",
+          "set": {
+            "top_shape": "\"wide16x9\""
+          }
+        },
+        {
+          "label": "21:9",
+          "set": {
+            "top_shape": "\"wide21x9\""
+          }
+        }
+      ],
+      "defaults": {
+        "top_shape": "\"console\""
+      }
+    },
+    {
+      "id": "frame_interpolation",
+      "label": "Frame Interpolation",
+      "help": "Draws an extra picture between every two frames of the game.",
+      "group": "Display",
+      "choices": [
+        {
+          "label": "Off",
+          "set": {
+            "frame_interpolation": "false"
+          }
+        },
+        {
+          "label": "On",
+          "set": {
+            "frame_interpolation": "true"
+          }
+        }
+      ],
+      "defaults": {
+        "frame_interpolation": "false"
+      }
+    },
+    {
+      "id": "renderer",
+      "label": "Graphics API",
+      "help": "Try OpenGL if the picture is wrong or missing.",
+      "group": "Display",
+      "choices": [
+        {
+          "label": "Vulkan",
+          "set": {
+            "renderer": "\"vulkan\""
+          }
+        },
+        {
+          "label": "OpenGL",
+          "set": {
+            "renderer": "\"opengl\""
+          }
+        }
+      ],
+      "defaults": {
+        "renderer": "\"vulkan\""
+      }
+    },
+    {
+      "id": "volume",
+      "label": "Volume",
+      "group": "Sound",
+      "slider": {
+        "key": "volume",
+        "min": 0,
+        "max": 1,
+        "step": 0.05,
+        "format": "%.2f"
+      },
+      "defaults": {
+        "volume": "1.0"
+      }
+    }
+  ],
+  "saves": [
+    "{data}/user/savedata"
+  ],
   "exit_codes": {
     "0": "ok"
   }

@@ -1,4 +1,4 @@
-FabStyle (Linux x64) v0.5.0
+FabStyle (Linux x64) v0.5.1
 
 Free project, made in spare time. If you enjoy it: https://ko-fi.com/gomualbe
 

@@ -487,7 +487,7 @@ def test_appdir_has_what_an_appimage_needs(tmp_path):
     assert (app / "AppRun").resolve() == (app / "FabStyle").resolve()
     entry = (app / "fabstyle.desktop").read_text(encoding="utf-8")
     assert "Icon=fabstyle\n" in entry and (app / "fabstyle.png").exists() and (app / ".DirIcon").exists()
-    assert (app / "fonts/a.ttf").exists() and not (app / "recomplauncher.json").exists()
+    assert (app / "fonts/a.ttf").exists() and (app / "recomplauncher.json").exists()  # RecompLauncher unpacks the AppImage
 
 
 def test_versions_agree():

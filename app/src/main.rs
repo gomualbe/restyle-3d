@@ -5,6 +5,7 @@ mod data;
 mod ini;
 mod launcher;
 mod menu;
+mod prepare;
 mod process;
 mod setup;
 mod text;
@@ -52,6 +53,26 @@ fn hand_over(data: &Path, rom: &Path, config: &mut Ini) {
     }
 }
 
+/// The setup RecompLauncher runs, with no window. Without a language the game stays in Japanese.
+fn prepare_for_launcher(data: PathBuf, tools: Tools, config: &mut Ini) -> i32 {
+    use std::io::Write;
+    let args: Vec<_> = std::env::args_os().collect();
+    // the player can tick more than one language: the last one counts
+    let language = args.iter().rposition(|arg| arg == "--language").and_then(|at| args.get(at + 1)?.to_str()).unwrap_or("jp");
+    let movies = args.iter().any(|arg| arg == "--movies");
+    let mut say = |line: &str| {
+        let mut out = std::io::stdout().lock();
+        let _ = writeln!(out, "{line}").and_then(|()| out.flush());
+    };
+    let code = prepare::run(data.clone(), tools, config, &flag("--rom").unwrap_or_default(), language, movies, &mut say);
+    if code == 0 {
+        if let Err(error) = prepare::first_settings(&data::settings_file(&data), config) {
+            eprintln!("FabStyle: the settings are not written, {error}");
+        }
+    }
+    code
+}
+
 fn main() {
     // the checks run the game with no window, that's all Zakuro's own command line
     if std::env::args().any(|arg| arg == "--headless") {
@@ -75,6 +96,10 @@ fn main() {
             std::process::exit(1);
         }
     };
+
+    if std::env::args().any(|arg| arg == "--prepare") {
+        std::process::exit(prepare_for_launcher(data, tools, &mut config));
+    }
 
     if let Some(rom) = flag("--rom") {
         hand_over(&data, &rom, &mut config);

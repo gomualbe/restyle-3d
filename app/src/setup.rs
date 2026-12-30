@@ -112,6 +112,13 @@ impl Setup {
         setup
     }
 
+    /// Whether this run builds the smooth movies when they're missing.
+    pub fn want_movies(&mut self, wanted: bool, config: &Ini) {
+        self.skip_movies = !wanted;
+        self.wanted = None;
+        self.advance(config);
+    }
+
     fn movies_built(&self) -> bool {
         let made_by = std::fs::read_to_string(self.data.join("recompiled.txt")).unwrap_or_default();
         made_by.lines().next() == Some(MOVIES) && data::recompiled(&self.data).is_some()
