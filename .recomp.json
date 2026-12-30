@@ -1,0 +1,18 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "FabStyle",
+  "wikidata": "Q5854136",
+  "system": "3DS",
+  "type": "recomp",
+  "project": "restyle-3d",
+  "status": "released",
+  "original": {"region": "Japan", "serial": "CTR-P-AFVJ"},
+  "targets": ["Windows", "Linux", "Steam Deck", "macOS"],
+  "toolchain": ["3dsrecomp", "Zakuro"],
+  "approach": "Runs in the built-in Zakuro emulator, with the game's code optionally recompiled on the player's computer; a recompilation runtime of our own is in development",
+  "launchers": [{"path": "recomplauncher.json", "format": "RecompLauncher"}],
+  "maintainers": [{"name": "gomualbe", "link": "https://github.com/gomualbe"}],
+  "links": [{"label": "Ko-fi", "url": "https://ko-fi.com/gomualbe"}],
+  "help": ["Reading through the Italian, German, Spanish, French and Brazilian Portuguese texts", "Problem reports from Linux"],
+  "notes": "Needs a decrypted .3ds or .cci dump. Playable in Japanese, English, German, Spanish, French, Italian and Brazilian Portuguese, with subtitles on movies and voiced scenes."
+}
