@@ -15,6 +15,14 @@ const ACCENT: Color32 = Color32::from_rgb(0xB0, 0x4A, 0x8C);
 const PINK: Color32 = Color32::from_rgb(0xF2, 0xA7, 0xCF);
 const TEXT: Color32 = Color32::from_rgb(0xF4, 0xEE, 0xF6);
 const DIM: Color32 = Color32::from_rgb(0xA8, 0x98, 0xB0);
+const HEART: Color32 = Color32::from_rgb(0xFF, 0x5E, 0x5B);
+
+/// https://ko-fi.com/gomualbe as a QR code (version 2): a row each, the leftmost module in bit 24.
+const SUPPORT_CODE: [u32; 25] = [
+    0x1fc887f, 0x105bf41, 0x174e75d, 0x175ac5d, 0x174515d, 0x1054f41, 0x1fd557f, 0x0001500, 0x1f7dcaa,
+    0x07a8922, 0x0bcbfbb, 0x162e491, 0x147be57, 0x1b1592a, 0x12f46bb, 0x148c5f1, 0x1d65df4, 0x0016718,
+    0x1fd5557, 0x104b718, 0x175dff4, 0x175a0df, 0x175530d, 0x105c7f9, 0x1fdbc3f,
+];
 
 /// What the player did this frame.
 #[derive(Default, Clone, Copy, PartialEq, Debug)]
@@ -166,6 +174,8 @@ pub struct Row {
     pub value: Option<String>,
     /// Left and right change the value; otherwise the row is picked to change it.
     pub turns: bool,
+    /// A heart before the words.
+    pub heart: bool,
 }
 
 pub enum Hit {
@@ -173,6 +183,8 @@ pub enum Hit {
     Pick(usize),
     /// Its value goes back or forward.
     Change(usize, i32),
+    /// The card that asks for support.
+    Support,
 }
 
 pub struct Page<'a> {
@@ -188,6 +200,8 @@ pub struct Page<'a> {
     pub device: &'a str,
     /// The game shows through.
     pub over_game: bool,
+    /// The card that asks for support: its title and its words.
+    pub support: Option<(&'a str, &'a str)>,
 }
 
 /// Draws a page, moves the selection, and tells what was done.
@@ -264,7 +278,12 @@ pub fn show(ui: &mut Ui, page: &Page, at: &mut usize, moves: Moves) -> Option<Hi
             painter.rect_filled(rect, 8.0 * s, ACCENT);
         }
         let color = if chosen { Color32::WHITE } else { TEXT };
-        painter.text(pos2(left + 12.0 * s, rect.center().y), Align2::LEFT_CENTER, &row.label, font(22.0), color);
+        let mut words = left + 12.0 * s;
+        if row.heart {
+            heart(&painter, pos2(words + 10.0 * s, rect.center().y), 20.0 * s, if chosen { Color32::WHITE } else { HEART });
+            words += 30.0 * s;
+        }
+        painter.text(pos2(words, rect.center().y), Align2::LEFT_CENTER, &row.label, font(22.0), color);
         let arrows = rect.right() - 210.0 * s;
         if let Some(value) = &row.value {
             let middle = (arrows + rect.right()) / 2.0;
@@ -303,7 +322,19 @@ pub fn show(ui: &mut Ui, page: &Page, at: &mut usize, moves: Moves) -> Option<Hi
             let under = inside.top() + title.size().y + 12.0 * s;
             clipped.galley(inside.min, title, PINK);
             let body = clipped.layout(page.panel.to_owned(), font(17.0), TEXT, inside.width());
+            let mut free = Rect::from_min_max(pos2(inside.left(), under + body.size().y + 12.0 * s), inside.max);
             clipped.galley(pos2(inside.left(), under), body, TEXT);
+            if page.progress.is_some() {
+                free.max.y = card.bottom() - 80.0 * s;
+            }
+            if let Some(words) = page.support {
+                // beside a long text there's no room, but then the list is short
+                let under_list = Rect::from_min_max(pos2(left - 10.0 * s, y + row_height * shown as f32 + 12.0 * s), pos2(left + menu_width, card.bottom()));
+                let clicked = support(ui, &clipped, free, s, words).or_else(|| if wide { support(ui, &painter, under_list, s, words) } else { None });
+                if clicked == Some(true) {
+                    hit = Some(Hit::Support);
+                }
+            }
             if let Some(progress) = page.progress {
                 bar(&painter, Rect::from_min_max(pos2(inside.left(), card.bottom() - 40.0 * s), pos2(inside.right(), card.bottom() - 24.0 * s)), progress, ui.input(|input| input.time));
                 if let Some(part) = progress {
@@ -327,6 +358,73 @@ pub fn show(ui: &mut Ui, page: &Page, at: &mut usize, moves: Moves) -> Option<Hi
         painter.text(pos2(all.right() - margin, foot), Align2::RIGHT_CENTER, page.device, font(15.0), DIM);
     }
     hit
+}
+
+/// The card that asks for support, at the bottom of the room and whether it's clicked; None when there isn't enough room.
+/// The code is for a phone: in a Steam Deck's game mode a browser is awkward.
+fn support(ui: &Ui, painter: &egui::Painter, room: Rect, s: f32, (title, words): (&str, &str)) -> Option<bool> {
+    // whole pixels for every module, 3 modules of white around
+    let scale = ui.ctx().pixels_per_point();
+    let module = (4.0 * s * scale).floor().max(2.0) / scale;
+    let (side, pad) = (module * 31.0, 14.0 * s);
+    let width = room.width() - side - pad * 3.0;
+    if width < 150.0 * s {
+        return None;
+    }
+    let font = |size: f32| FontId::proportional(size * s);
+    let title = painter.layout(title.to_owned(), font(19.0), TEXT, width - 28.0 * s);
+    let words = painter.layout(words.to_owned(), font(15.0), DIM, width);
+    let link = painter.layout("ko-fi.com/gomualbe".to_owned(), font(15.0), PINK, width);
+    let tall = title.size().y + words.size().y + link.size().y + 10.0 * s;
+    let height = tall.max(side) + pad * 2.0;
+    if height > room.height() {
+        return None;
+    }
+    let card = Rect::from_min_max(pos2(room.left(), room.bottom() - height), room.max);
+    let response = ui.interact(card, ui.id().with("support"), Sense::CLICK);
+    let edge = if response.hovered() { HEART } else { ACCENT };
+    painter.rect(card, 10.0 * s, KEYCAP, Stroke::new(1.0, edge), egui::StrokeKind::Inside);
+
+    let snap = |at: f32| (at * scale).round() / scale;
+    let corner = pos2(snap(card.right() - pad - side), snap(card.center().y - side / 2.0));
+    painter.rect_filled(Rect::from_min_size(corner, vec2(side, side)), 0.0, Color32::WHITE);
+    for (y, row) in SUPPORT_CODE.iter().enumerate() {
+        for x in (0..25).filter(|x| row >> (24 - x) & 1 == 1) {
+            let at = corner + vec2((x + 3) as f32, (y + 3) as f32) * module;
+            painter.rect_filled(Rect::from_min_size(at, vec2(module, module)), 0.0, Color32::BLACK);
+        }
+    }
+
+    let left = card.left() + pad;
+    let mut y = card.center().y - tall / 2.0;
+    heart(painter, pos2(left + 9.0 * s, y + 13.0 * s), 18.0 * s, HEART);
+    for (galley, at, gap) in [(title, left + 28.0 * s, 6.0 * s), (words, left, 4.0 * s), (link, left, 0.0)] {
+        let next = y + galley.size().y + gap;
+        painter.galley(pos2(at, y), galley, TEXT);
+        y = next;
+    }
+    Some(response.clicked())
+}
+
+/// A heart this wide.
+fn heart(painter: &egui::Painter, center: Pos2, width: f32, color: Color32) {
+    let r = width / 32.0;
+    let edge = |at: usize| {
+        let t = at as f32 / 48.0 * std::f32::consts::TAU;
+        center + vec2(16.0 * t.sin().powi(3), -(13.0 * t.cos() - 5.0 * (2.0 * t).cos() - 2.0 * (3.0 * t).cos() - (4.0 * t).cos())) * r
+    };
+    // not convex, but every point of its edge is seen from the center
+    let mut mesh = egui::Mesh::default();
+    mesh.colored_vertex(center, color);
+    for at in 0..=48 {
+        mesh.colored_vertex(edge(at), color);
+        if at > 0 {
+            mesh.add_triangle(0, at as u32, at as u32 + 1);
+        }
+    }
+    painter.add(egui::Shape::mesh(mesh));
+    // smooths the edge, open at the point: a corner that sharp would stick out
+    painter.add(egui::Shape::line((25..72).map(edge).collect(), Stroke::new(1.0, color)));
 }
 
 /// Text centered there, smaller when it's wider than there's room.

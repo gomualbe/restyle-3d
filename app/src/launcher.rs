@@ -19,6 +19,7 @@ const MOST_DETAIL: u32 = 8;
 /// The bindings shown, the first ones of Keys::all_mut and PadButtons::all_mut: the rest came with later consoles, the game has no use for them.
 const KEYS: usize = 16;
 const BUTTONS: usize = 12;
+const SUPPORT: &str = "https://ko-fi.com/gomualbe";
 /// Zakuro's own keys while a game runs.
 const TAKEN: [&str; 7] = ["F1", "F5", "F8", "F9", "F10", "F11", "Tab"];
 
@@ -68,6 +69,7 @@ enum Item {
     ResetButtons,
     Notices,
     Folder,
+    Support,
 }
 
 pub struct Launcher {
@@ -108,7 +110,7 @@ fn items(step: Step, place: Place, paused: bool) -> Vec<Item> {
         }
     }
     match (place, paused) {
-        (Place::Top, false) => vec![Item::Play, Item::Open(Place::Screen), Item::Open(Place::Sound), Item::Open(Place::Controls), Item::Open(Place::Language), Item::Open(Place::About), Item::Quit],
+        (Place::Top, false) => vec![Item::Play, Item::Open(Place::Screen), Item::Open(Place::Sound), Item::Open(Place::Controls), Item::Open(Place::Language), Item::Open(Place::About), Item::Support, Item::Quit],
         (Place::Top, true) => vec![
             Item::Resume,
             Item::SaveState,
@@ -117,6 +119,7 @@ fn items(step: Step, place: Place, paused: bool) -> Vec<Item> {
             Item::Open(Place::Screen),
             Item::Open(Place::Sound),
             Item::Open(Place::Controls),
+            Item::Support,
             Item::ToMenu,
         ],
         (Place::Screen, _) => vec![Item::Layout, Item::Detail, Item::Filter, Item::FullScreen, Item::FrameRate, Item::Back],
@@ -263,14 +266,15 @@ impl Launcher {
                 } else {
                     self.family(state).name(*settings.pad.clone().all_mut()[index].1).to_owned()
                 };
-                return Row { label: self.console_button(index), value: Some(value), turns: false };
+                return Row { label: self.console_button(index), value: Some(value), turns: false, heart: false };
             }
             Item::ResetKeys | Item::ResetButtons => (Text::AsBefore, None),
             Item::Notices => (Text::Notices, None),
             Item::Folder => (Text::Folder, None),
+            Item::Support => (Text::Support, None),
             Item::Speak(index) => {
                 let label = LANGUAGES.get(index).map_or_else(|| say(Text::Original), |(_, name)| name);
-                return Row { label: label.to_owned(), value: None, turns: false };
+                return Row { label: label.to_owned(), value: None, turns: false, heart: false };
             }
             Item::PickDump if self.step == Step::Dump => (Text::PickDump, None),
             Item::PickDump => (Text::PickOther, None),
@@ -307,7 +311,7 @@ impl Launcher {
             Item::Mute => (Text::Mute, switch(settings.mute)),
         };
         let turns = value.is_some();
-        Row { label: say(label).to_owned(), value, turns }
+        Row { label: say(label).to_owned(), value, turns, heart: item == Item::Support }
     }
 
     /// A button of the console, by its place in the bindings.
@@ -412,6 +416,15 @@ impl Launcher {
                 }
                 return None;
             }
+            Item::Support => {
+                // a test opens no browser
+                if !cfg!(test) {
+                    if let Err(error) = process::open(Path::new(SUPPORT)) {
+                        log::warn!("{SUPPORT} can't be opened, {error}");
+                    }
+                }
+                return None;
+            }
             Item::Layout => settings.layout = next(&Screens::ALL, settings.layout, by),
             Item::Detail => settings.resolution = settings.resolution.saturating_add_signed(by).clamp(1, MOST_DETAIL),
             Item::Filter => settings.filter = next(&Filter::ALL, settings.filter, by),
@@ -447,6 +460,7 @@ impl Launcher {
             (_, _, Item::Detail) => (Text::Detail, Text::DetailNote),
             (_, _, Item::SaveState | Item::LoadState | Item::Slot) => (Text::SaveState, Text::StateNote),
             (_, _, Item::ToMenu) => (Text::ToMenu, Text::ToMenuNote),
+            (_, _, Item::Support) => (Text::Support, Text::SupportNote),
             (Step::Dump, ..) => (Text::DumpTitle, Text::DumpNote),
             (_, _, Item::PickDump) => (Text::DumpTitle, Text::DumpNote),
             (_, _, Item::Speak(index)) if index == LANGUAGES.len() => (Text::Original, Text::OriginalNote),
@@ -568,6 +582,9 @@ impl Shell for Launcher {
         let does = if rows[self.at].value.is_some() { Text::Change } else { Text::Select };
         let (leave, _) = self.way_back(state.paused);
         let (panel_title, panel) = self.panel(items[self.at], state);
+        // while there's something to wait for, on the first page, and on its own row; not beside a problem
+        let quiet = self.error.is_none() && self.setup.problem.is_none();
+        let shown = items[self.at] == Item::Support || !state.paused && self.place == Place::Top && matches!(self.step, Step::Preparing | Step::Movies | Step::Ready);
         let page = Page {
             over: format!("FabStyle v{}", env!("CARGO_PKG_VERSION")),
             title,
@@ -578,6 +595,7 @@ impl Shell for Launcher {
             prompts: &[(ok, say(does)), (back, say(leave))],
             device: if pad { state.pad.as_deref().unwrap_or("") } else { say(Text::Keyboard) },
             over_game: state.paused,
+            support: (quiet && shown).then(|| (say(Text::LikeIt), say(Text::Coffee))),
         };
         let mut at = self.at;
         let hit = menu::show(ui, &page, &mut at, moves);
@@ -585,7 +603,11 @@ impl Shell for Launcher {
         let picked = match hit {
             Some(Hit::Pick(index)) => Some((index, 1)),
             Some(Hit::Change(index, by)) => Some((index, by)),
-            None => None,
+            Some(Hit::Support) if !state.rebinding => {
+                actions.extend(self.act(Item::Support, 1, state, settings));
+                None
+            }
+            Some(Hit::Support) | None => None,
         };
         if state.rebinding {
             // a click or a finger anywhere on the list gives up the change
@@ -690,6 +712,21 @@ mod tests {
         assert_eq!(settings.layout, Screens::SideBySide);
         assert!(frame(&mut launcher, &ctx, &state(false), &mut settings, &[egui::Key::Escape], size).is_empty());
         assert_eq!((launcher.place, launcher.at), (Place::Top, 1));
+    }
+
+    #[test]
+    fn the_support_row_is_next_to_last_and_stays_on_the_page() {
+        let (mut launcher, ctx, mut settings) = (launcher(), egui::Context::default(), Settings::default());
+        for paused in [false, true] {
+            let rows = items(Step::Ready, Place::Top, paused);
+            let at = rows.iter().position(|&item| item == Item::Support).unwrap();
+            // next to last: leaving stays at the end
+            assert_eq!(at + 2, rows.len());
+            launcher.open = paused;
+            launcher.at = at;
+            assert!(frame(&mut launcher, &ctx, &state(paused), &mut settings, &[egui::Key::Enter], [1200.0, 720.0]).is_empty());
+            assert_eq!((launcher.place, launcher.at), (Place::Top, at));
+        }
     }
 
     #[test]
